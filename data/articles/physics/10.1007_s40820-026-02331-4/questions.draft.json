@@ -1,0 +1,228 @@
+{
+  "doi": "10.1007/s40820-026-02331-4",
+  "lit_review_sections": [
+    "Introduction"
+  ],
+  "notes": "The article has no separate literature review; only the Introduction (5 paragraphs, refs 1-45) reviews earlier work. Citations are given as number ranges, so each theme uses the full range cited for one claim.",
+  "questions": [
+    {
+      "n": 1,
+      "theme": "Memristors as hardware for brain-inspired computing",
+      "section": "Introduction",
+      "paragraph": "Neuromorphic computing has emerged as a promising paradigm for overcoming the intrinsic limitations of conventional von Neumann architectures in energy efficiency and parallelism [[1 ref:CR1]–[3 ref:CR3]]. By emulating synaptic plasticity in biological neural systems at the hardware level, memristors provide a fundamental device platform for efficient and massively parallel brain-inspired computing systems [[4 ref:CR4]–[8 ref:CR8]]. Meanwhile, the increasing demand for intelligent visual perception has accelerated the development of in-sensor computing architectures, in which sensing, memory, and computation are tightly integrated within the same hardware unit [[9 ref:CR9]–[12 ref:CR12]]. In this context, optoelectronic memristors that directly respond to optical stimuli and modulate synaptic weights have attracted considerable interest as promising building blocks for neuromorphic vision systems [[13 ref:CR13]–[18 ref:CR18]].",
+      "question": "How are memristor devices and arrays used to build energy-efficient neuromorphic hardware that avoids the memory bottleneck of von Neumann computers?",
+      "cited": [
+        {
+          "label": "[1]",
+          "ref_id": "ref:CR1",
+          "reference": "1. F. Aguirre, A. Sebastian, M. Le Gallo, W. Song, T. Wang et al., Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15 , 1974 (2024). 10.1038/s41467-024-45670-9",
+          "doi": "10.1038/s41467-024-45670-9"
+        },
+        {
+          "label": "[2]",
+          "ref_id": "ref:CR2",
+          "reference": "2. Z. Jiang, H. Zhao, J. Tang, Y. Lu, Q. Qin et al., Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence. Nat. Mater. 25 , 1110–1124 (2026). 10.1038/s41563-026-02600-y",
+          "doi": "10.1038/s41563-026-02600-y"
+        },
+        {
+          "label": "[3]",
+          "ref_id": "ref:CR3",
+          "reference": "3. M. Martemucci, F. Rummens, Y. Malot, T. Hirtzlin, O. Guille et al., A ferroelectric–memristor memory for both training and inference. Nat. Electron. 8 , 921–933 (2025). 10.1038/s41928-025-01454-7",
+          "doi": "10.1038/s41928-025-01454-7"
+        },
+        {
+          "label": "[4]",
+          "ref_id": "ref:CR4",
+          "reference": "4. Y. Zhang, L. Chu, W. Li, A fully-integrated memristor chip for edge learning. Nano-Micro Lett. 16 (1), 166 (2024). 10.1007/s40820-024-01368-7",
+          "doi": "10.1007/s40820-024-01368-7"
+        },
+        {
+          "label": "[5]",
+          "ref_id": "ref:CR5",
+          "reference": "5. Z. Liu, J. Mei, J. Tang, M. Xu, B. Gao et al., A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8 (4), 362–372 (2025). 10.1038/s41928-025-01340-2",
+          "doi": "10.1038/s41928-025-01340-2"
+        },
+        {
+          "label": "[6]",
+          "ref_id": "ref:CR6",
+          "reference": "6. Y. Kim, J.H. Baek, I.H. Im, D.H. Lee, M.H. Park et al., Two-terminal neuromorphic devices for spiking neural networks: neurons, synapses, and array integration. ACS Nano 18 (51), 34531–34571 (2024). 10.1021/acsnano.4c12884",
+          "doi": "10.1021/acsnano.4c12884"
+        },
+        {
+          "label": "[7]",
+          "ref_id": "ref:CR7",
+          "reference": "7. D. Yang, Y. Lin, W. Meng, Z. Wang, H. Li et al., Relaxor antiferroelectric dynamics for neuromorphic computing. Adv. Mater. 37 (27), 2419204 (2025). 10.1002/adma.202419204",
+          "doi": "10.1002/adma.202419204"
+        },
+        {
+          "label": "[8]",
+          "ref_id": "ref:CR8",
+          "reference": "8. Y. Chen, J. Xia, Y. Qu, H. Zhang, T. Mei et al., Ephaptic coupling in ultralow-power ion-gel nanofiber artificial synapses for enhanced working memory. Adv. Mater. 37 (16), 2419013 (2025). 10.1002/adma.202419013",
+          "doi": "10.1002/adma.202419013"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "theme": "In-sensor computing for machine vision",
+      "section": "Introduction",
+      "paragraph": "Neuromorphic computing has emerged as a promising paradigm for overcoming the intrinsic limitations of conventional von Neumann architectures in energy efficiency and parallelism [[1 ref:CR1]–[3 ref:CR3]]. By emulating synaptic plasticity in biological neural systems at the hardware level, memristors provide a fundamental device platform for efficient and massively parallel brain-inspired computing systems [[4 ref:CR4]–[8 ref:CR8]]. Meanwhile, the increasing demand for intelligent visual perception has accelerated the development of in-sensor computing architectures, in which sensing, memory, and computation are tightly integrated within the same hardware unit [[9 ref:CR9]–[12 ref:CR12]]. In this context, optoelectronic memristors that directly respond to optical stimuli and modulate synaptic weights have attracted considerable interest as promising building blocks for neuromorphic vision systems [[13 ref:CR13]–[18 ref:CR18]].",
+      "question": "What hardware approaches combine image sensing, data storage and processing in a single device or array for machine vision applications?",
+      "cited": [
+        {
+          "label": "[9]",
+          "ref_id": "ref:CR9",
+          "reference": "9. Y. Chai, In-sensor computing for machine vision. Nature 579 (7797), 32–33 (2020). 10.1038/d41586-020-00592-6",
+          "doi": "10.1038/d41586-020-00592-6"
+        },
+        {
+          "label": "[10]",
+          "ref_id": "ref:CR10",
+          "reference": "10. H. Huang, X. Liang, Y. Wang, J. Tang, Y. Li et al., Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing. Nat. Nanotechnol. 20 (1), 93–103 (2025). 10.1038/s41565-024-01794-z",
+          "doi": "10.1038/s41565-024-01794-z"
+        },
+        {
+          "label": "[11]",
+          "ref_id": "ref:CR11",
+          "reference": "11. Y. Yang, W. Ran, Y. Li, Y. Chen, D. Chen et al., Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics. Nat. Commun. 16 , 5665 (2025). 10.1038/s41467-025-61361-5",
+          "doi": "10.1038/s41467-025-61361-5"
+        },
+        {
+          "label": "[12]",
+          "ref_id": "ref:CR12",
+          "reference": "12. Y. Yang, Y. Wang, C. Zhu, Z. Xie, Z. Qin et al., Bioinspired and biointegrated vision for artificial sight convergence. Nat. Rev. Bioeng. 3 (11), 939–954 (2025). 10.1038/s44222-025-00324-3",
+          "doi": "10.1038/s44222-025-00324-3"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "theme": "Optoelectronic synapses for neuromorphic vision",
+      "section": "Introduction",
+      "paragraph": "Neuromorphic computing has emerged as a promising paradigm for overcoming the intrinsic limitations of conventional von Neumann architectures in energy efficiency and parallelism [[1 ref:CR1]–[3 ref:CR3]]. By emulating synaptic plasticity in biological neural systems at the hardware level, memristors provide a fundamental device platform for efficient and massively parallel brain-inspired computing systems [[4 ref:CR4]–[8 ref:CR8]]. Meanwhile, the increasing demand for intelligent visual perception has accelerated the development of in-sensor computing architectures, in which sensing, memory, and computation are tightly integrated within the same hardware unit [[9 ref:CR9]–[12 ref:CR12]]. In this context, optoelectronic memristors that directly respond to optical stimuli and modulate synaptic weights have attracted considerable interest as promising building blocks for neuromorphic vision systems [[13 ref:CR13]–[18 ref:CR18]].",
+      "question": "Which light-responsive synaptic devices have been developed to emulate retina-like visual perception and image recognition in brain-inspired vision hardware?",
+      "cited": [
+        {
+          "label": "[13]",
+          "ref_id": "ref:CR13",
+          "reference": "13. B.H. Jeong, J. Lee, M. Ku, J. Lee, D. Kim et al., RGB color-discriminable photonic synapse for neuromorphic vision system. Nano-Micro Lett. 17 (1), 78 (2024). 10.1007/s40820-024-01579-y",
+          "doi": "10.1007/s40820-024-01579-y"
+        },
+        {
+          "label": "[14]",
+          "ref_id": "ref:CR14",
+          "reference": "14. Y. Wang, Y. Zha, C. Bao, F. Hu, Y. Di et al., Monolithic 2D perovskites enabled artificial photonic synapses for neuromorphic vision sensors. Adv. Mater. 36 (18), 2311524 (2024). 10.1002/adma.202311524",
+          "doi": "10.1002/adma.202311524"
+        },
+        {
+          "label": "[15]",
+          "ref_id": "ref:CR15",
+          "reference": "15. M. Dong, Y. Zhang, J. Zhu, X. Zhu, J. Zhao et al., All-in-one 2D molecular crystal optoelectronic synapse for polarization-sensitive neuromorphic visual system. Adv. Mater. 36 (40), 2409550 (2024). 10.1002/adma.202409550",
+          "doi": "10.1002/adma.202409550"
+        },
+        {
+          "label": "[16]",
+          "ref_id": "ref:CR16",
+          "reference": "16. Z. Wang, G. Zhang, X. Zhang, C. Wu, Z. Xia et al., Polarization-sensitive artificial optoelectronic synapse based on anisotropic β-Ga 2 O 3 single crystal for neuromorphic vision systems and information encryption. Adv. Opt. Mater. 12 (29), 2401256 (2024). 10.1002/adom.202401256",
+          "doi": "10.1002/adom.202401256"
+        },
+        {
+          "label": "[17]",
+          "ref_id": "ref:CR17",
+          "reference": "17. T. Guo, B. Zhang, X. Wang, Y. Xiao, B. Sun et al., Broadband optoelectronic synapse enables compact monolithic neuromorphic machine vision for information processing. Adv. Funct. Mater. 33 (49), 2303879 (2023). 10.1002/adfm.202303879",
+          "doi": "10.1002/adfm.202303879"
+        },
+        {
+          "label": "[18]",
+          "ref_id": "ref:CR18",
+          "reference": "18. J. Zhao, D. Liu, K. Zhao, J. Wang, Y. Shang et al., Optically controlled memristor enabling synergistic sensing-memory-computing for neuromorphic vision systems. Adv. Mater. 38 (1), e11411 (2026). 10.1002/adma.202511411",
+          "doi": "10.1002/adma.202511411"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "theme": "Linear and symmetric conductance updates for accurate training",
+      "section": "Introduction",
+      "paragraph": "Compared with electrically controlled memristors, optoelectronic memristors introduce light as an additional degree of freedom, enabling richer device functionalities and potential system-level simplification [[19 ref:CR19]–[22 ref:CR22]]. However, many reported optoelectronic memristors still rely on cooperative electrical and optical stimulation for conductance modulation [[23 ref:CR23]–[25 ref:CR25]]. Such hybrid operation increases energy consumption and peripheral-circuit complexity, while limiting scalability toward large-area and massively parallel arrays [[26 ref:CR26], [27 ref:CR27]]. Although all-optical memristors can reduce electrical intervention during weight programming, their conductance modulation often suffers from pronounced nonlinearity, limited reversibility, or rapid saturation, making it difficult to meet the requirements of high-precision neural networks for linear, stable, and symmetric weight updates [[28 ref:CR28]–[31 ref:CR31]]. Moreover, most existing devices operate within a single spectral-response window, which restricts wavelength-programmable bidirectional modulation, such as potentiation and depression within the same device [[32 ref:CR32]–[35 ref:CR35]]. These limitations remain a major obstacle to scalable, energy-efficient, and spectrally programmable neuromorphic vision hardware.",
+      "question": "How do nonlinear or asymmetric conductance changes in synaptic devices affect neural network accuracy, and what techniques achieve linear, precise weight programming?",
+      "cited": [
+        {
+          "label": "[28]",
+          "ref_id": "ref:CR28",
+          "reference": "28. S.J. Kim, I.H. Im, J.H. Baek, S. Choi, S.H. Park et al., Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing. Nat. Nanotechnol. 20 (1), 83–92 (2025). 10.1038/s41565-024-01790-3",
+          "doi": "10.1038/s41565-024-01790-3"
+        },
+        {
+          "label": "[29]",
+          "ref_id": "ref:CR29",
+          "reference": "29. Y. Sun, H. Wang, D. Xie, Recent advance in synaptic plasticity modulation techniques for neuromorphic applications. Nano-Micro Lett. 16 (1), 211 (2024). 10.1007/s40820-024-01445-x",
+          "doi": "10.1007/s40820-024-01445-x"
+        },
+        {
+          "label": "[30]",
+          "ref_id": "ref:CR30",
+          "reference": "30. W. Song, M. Rao, Y. Li, C. Li, Y. Zhuo et al., Programming memristor arrays with arbitrarily high precision for analog computing. Science 383 (6685), 903–910 (2024). 10.1126/science.adi9405",
+          "doi": "10.1126/science.adi9405"
+        },
+        {
+          "label": "[31]",
+          "ref_id": "ref:CR31",
+          "reference": "31. Y. Liang, H. Li, H. Tang, C. Zhang, D. Men et al., Bioinspired electrolyte-gated organic synaptic transistors: from fundamental requirements to applications. Nano-Micro Lett. 17 (1), 198 (2025). 10.1007/s40820-025-01708-1",
+          "doi": "10.1007/s40820-025-01708-1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "theme": "Defect engineering and vanadium oxide for light-controlled synapses",
+      "section": "Introduction",
+      "paragraph": "From a materials perspective, coupling photosensitive semiconductors with defect-state engineering provides an effective route for optically controlled memristive modulation [[36 ref:CR36]–[39 ref:CR39]]. In particular, transition-metal oxides containing abundant oxygen vacancies are attractive because their continuously distributed defect states can regulate carrier transport and enable tunable conductivity. Nevertheless, without rational interfacial regulation, photogenerated carriers are prone to uncontrolled injection or recombination, resulting in abrupt conductance changes, poor update linearity, and degraded cycling stability [[40 ref:CR40]–[42 ref:CR42]]. These problems become more critical when devices are extended from individual cells to large-area fabrication and array-level integration [[43 ref:CR43]–[45 ref:CR45]]. Therefore, a key challenge for all-optical memristors is to achieve reversible, gradual, and wavelength-selective carrier modulation while preserving material scalability and process compatibility.",
+      "question": "How can defect states, photo-induced doping and heterostructures in semiconductors and vanadium oxide films be used to control device conductance with light?",
+      "cited": [
+        {
+          "label": "[36]",
+          "ref_id": "ref:CR36",
+          "reference": "36. Z. Liu, Y. Wang, Y. Zhang, S. Sun, T. Zhang et al., Harnessing defects in SnSe film via photo-induced doping for fully light-controlled artificial synapse. Adv. Mater. 37 (4), 2410783 (2025). 10.1002/adma.202410783",
+          "doi": "10.1002/adma.202410783"
+        },
+        {
+          "label": "[37]",
+          "ref_id": "ref:CR37",
+          "reference": "37. C.-Y. Wang, S.-J. Liang, S. Wang, P. Wang, Z.-A. Li et al., Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor. Sci. Adv. 6 (26), eaba6173 (2020). 10.1126/sciadv.aba6173",
+          "doi": "10.1126/sciadv.aba6173"
+        },
+        {
+          "label": "[38]",
+          "ref_id": "ref:CR38",
+          "reference": "38. W. Wang, G. Pedretti, V. Milo, R. Carboni, A. Calderoni et al., Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses. Sci. Adv. 4 (9), eaat4752 (2018). 10.1126/sciadv.aat4752",
+          "doi": "10.1126/sciadv.aat4752"
+        },
+        {
+          "label": "[39]",
+          "ref_id": "ref:CR39",
+          "reference": "39. X. Han, J. Tao, Y. Liang, F. Guo, Z. Xu et al., Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception. Nat. Commun. 15 , 10430 (2024). 10.1038/s41467-024-54845-3",
+          "doi": "10.1038/s41467-024-54845-3"
+        },
+        {
+          "label": "[40]",
+          "ref_id": "ref:CR40",
+          "reference": "40. Z. Shao, X. Cao, H. Luo, P. Jin, Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials. NPG Asia Mater. 10 (7), 581–605 (2018). 10.1038/s41427-018-0061-2",
+          "doi": "10.1038/s41427-018-0061-2"
+        },
+        {
+          "label": "[41]",
+          "ref_id": "ref:CR41",
+          "reference": "41. S.M. Bohaichuk, S. Kumar, G. Pitner, C.J. McClellan, J. Jeong et al., Fast spiking of a Mott VO 2 –carbon nanotube composite device. Nano Lett. 19 (10), 6751–6755 (2019). 10.1021/acs.nanolett.9b01554",
+          "doi": "10.1021/acs.nanolett.9b01554"
+        },
+        {
+          "label": "[42]",
+          "ref_id": "ref:CR42",
+          "reference": "42. G. Li, D. Xie, Z. Zhang, Q. Zhou, H. Zhong et al., Flexible VO 2 films for in-sensor computing with ultraviolet light. Adv. Funct. Mater. 32 (29), 2203074 (2022). 10.1002/adfm.202203074",
+          "doi": "10.1002/adfm.202203074"
+        }
+      ]
+    }
+  ]
+}

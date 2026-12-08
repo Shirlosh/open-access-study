@@ -1,0 +1,1768 @@
+{
+ "doi": "10.1007/s40820-026-02331-4",
+ "key": "10.1007_s40820-026-02331-4",
+ "field": "physics",
+ "journal": "Nano-Micro Letters",
+ "title": "Spectrally Partitioned All-Optical Memristors for Highly Linear Neuromorphic Vision Systems",
+ "publication_date": "2026-08-31",
+ "authors": [
+  "Junchao Zhang",
+  "Bai Sun",
+  "Songling Wang",
+  "Guangdong Zhou",
+  "Linfeng Sun",
+  "Zelin Cao",
+  "Kaikai Gao",
+  "Xiaojun Li",
+  "Xiaoliang Chen",
+  "Jinyou Shao"
+ ],
+ "openalex_id": "https://openalex.org/W7204689857",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13529625",
+ "words": 9572,
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. F. Aguirre, A. Sebastian, M. Le Gallo, W. Song, T. Wang et al., Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15 , 1974 (2024). 10.1038/s41467-024-45670-9",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Z. Jiang, H. Zhao, J. Tang, Y. Lu, Q. Qin et al., Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence. Nat. Mater. 25 , 1110–1124 (2026). 10.1038/s41563-026-02600-y",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. M. Martemucci, F. Rummens, Y. Malot, T. Hirtzlin, O. Guille et al., A ferroelectric–memristor memory for both training and inference. Nat. Electron. 8 , 921–933 (2025). 10.1038/s41928-025-01454-7",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Y. Zhang, L. Chu, W. Li, A fully-integrated memristor chip for edge learning. Nano-Micro Lett. 16 (1), 166 (2024). 10.1007/s40820-024-01368-7",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Z. Liu, J. Mei, J. Tang, M. Xu, B. Gao et al., A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8 (4), 362–372 (2025). 10.1038/s41928-025-01340-2",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Y. Kim, J.H. Baek, I.H. Im, D.H. Lee, M.H. Park et al., Two-terminal neuromorphic devices for spiking neural networks: neurons, synapses, and array integration. ACS Nano 18 (51), 34531–34571 (2024). 10.1021/acsnano.4c12884",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. D. Yang, Y. Lin, W. Meng, Z. Wang, H. Li et al., Relaxor antiferroelectric dynamics for neuromorphic computing. Adv. Mater. 37 (27), 2419204 (2025). 10.1002/adma.202419204",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Y. Chen, J. Xia, Y. Qu, H. Zhang, T. Mei et al., Ephaptic coupling in ultralow-power ion-gel nanofiber artificial synapses for enhanced working memory. Adv. Mater. 37 (16), 2419013 (2025). 10.1002/adma.202419013",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Y. Chai, In-sensor computing for machine vision. Nature 579 (7797), 32–33 (2020). 10.1038/d41586-020-00592-6",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. H. Huang, X. Liang, Y. Wang, J. Tang, Y. Li et al., Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing. Nat. Nanotechnol. 20 (1), 93–103 (2025). 10.1038/s41565-024-01794-z",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Y. Yang, W. Ran, Y. Li, Y. Chen, D. Chen et al., Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics. Nat. Commun. 16 , 5665 (2025). 10.1038/s41467-025-61361-5",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Y. Yang, Y. Wang, C. Zhu, Z. Xie, Z. Qin et al., Bioinspired and biointegrated vision for artificial sight convergence. Nat. Rev. Bioeng. 3 (11), 939–954 (2025). 10.1038/s44222-025-00324-3",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. B.H. Jeong, J. Lee, M. Ku, J. Lee, D. Kim et al., RGB color-discriminable photonic synapse for neuromorphic vision system. Nano-Micro Lett. 17 (1), 78 (2024). 10.1007/s40820-024-01579-y",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Y. Wang, Y. Zha, C. Bao, F. Hu, Y. Di et al., Monolithic 2D perovskites enabled artificial photonic synapses for neuromorphic vision sensors. Adv. Mater. 36 (18), 2311524 (2024). 10.1002/adma.202311524",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. M. Dong, Y. Zhang, J. Zhu, X. Zhu, J. Zhao et al., All-in-one 2D molecular crystal optoelectronic synapse for polarization-sensitive neuromorphic visual system. Adv. Mater. 36 (40), 2409550 (2024). 10.1002/adma.202409550",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Z. Wang, G. Zhang, X. Zhang, C. Wu, Z. Xia et al., Polarization-sensitive artificial optoelectronic synapse based on anisotropic β-Ga 2 O 3 single crystal for neuromorphic vision systems and information encryption. Adv. Opt. Mater. 12 (29), 2401256 (2024). 10.1002/adom.202401256",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. T. Guo, B. Zhang, X. Wang, Y. Xiao, B. Sun et al., Broadband optoelectronic synapse enables compact monolithic neuromorphic machine vision for information processing. Adv. Funct. Mater. 33 (49), 2303879 (2023). 10.1002/adfm.202303879",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. J. Zhao, D. Liu, K. Zhao, J. Wang, Y. Shang et al., Optically controlled memristor enabling synergistic sensing-memory-computing for neuromorphic vision systems. Adv. Mater. 38 (1), e11411 (2026). 10.1002/adma.202511411",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Y. Wang, E. Liu, A. Gao, T. Cao, M. Long et al., Negative photoconductance in van der Waals heterostructure-based floating gate phototransistor. ACS Nano 12 (9), 9513–9520 (2018). 10.1021/acsnano.8b04885",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Z. Gao, R. Jiang, M. Deng, C. Zhao, Z. Hong et al., Tunable negative and positive photoconductance in van der Waals heterostructure for image preprocessing. Adv. Mater. 36 (29), 2401585 (2024). 10.1002/adma.202401585",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Z. Dang, F. Guo, Y. Zhao, K. Jin, W. Jie et al., Ferroelectric modulation of ReS 2 -based multifunctional optoelectronic neuromorphic devices for wavelength-selective artificial visual system. Adv. Funct. Mater. 34 (28), 2400105 (2024). 10.1002/adfm.202400105",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. B. Dang, T. Zhang, X. Wu, K. Liu, R. Huang et al., Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array. Nat. Electron. 7 (11), 991–1003 (2024). 10.1038/s41928-024-01280-3",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. B. Dang, K. Sun, H. Su, J. Chen, P. Yao et al., HZO/HSO superlattice ReFET array integrating optical sensing for neuromorphic vision computing. Adv. Mater. 37 (50), e08889 (2025). 10.1002/adma.202508889",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. D. Gu, B. Yan, B. Zhang, C. Liao, X. Yang et al., In-sensor reservoir computing based on self-rectifying TiO x photosynapse for image recognition and speech signal processing. ACS Photonics (2024). 10.1021/acsphotonics.4c01415",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Z. Zhou, Z. Zhang, P. Li, Z. Guan, Y. Li et al., Low energy consumption photoelectric memristors with multi-level linear conductance modulation in artificial visual systems application. Nano-Micro Lett. 17 (1), 317 (2025). 10.1007/s40820-025-01816-y",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. W. Chen, D. Wang, X. Liu, Y. Luo, Z. Gao et al., Bioinspired reconfigurable vision sensor based on InGaN semiconductor/hydrogel heterostructure for dynamic-static fusion perception. Adv. Mater. 38 (6), e12894 (2026). 10.1002/adma.202512894",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. D. Kumar, H. Li, D.D. Kumbhar, M.K. Rajbhar, U.K. Das et al., Highly efficient back-end-of-line compatible flexible Si-based optical memristive crossbar array for edge neuromorphic physiological signal processing and bionic machine vision. Nano-Micro Lett. 16 (1), 238 (2024). 10.1007/s40820-024-01456-8",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. S.J. Kim, I.H. Im, J.H. Baek, S. Choi, S.H. Park et al., Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing. Nat. Nanotechnol. 20 (1), 83–92 (2025). 10.1038/s41565-024-01790-3",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Y. Sun, H. Wang, D. Xie, Recent advance in synaptic plasticity modulation techniques for neuromorphic applications. Nano-Micro Lett. 16 (1), 211 (2024). 10.1007/s40820-024-01445-x",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. W. Song, M. Rao, Y. Li, C. Li, Y. Zhuo et al., Programming memristor arrays with arbitrarily high precision for analog computing. Science 383 (6685), 903–910 (2024). 10.1126/science.adi9405",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Y. Liang, H. Li, H. Tang, C. Zhang, D. Men et al., Bioinspired electrolyte-gated organic synaptic transistors: from fundamental requirements to applications. Nano-Micro Lett. 17 (1), 198 (2025). 10.1007/s40820-025-01708-1",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. C. Chen, Y. He, H. Mao, L. Zhu, X. Wang et al., A photoelectric spiking neuron for visual depth perception. Adv. Mater. 34 (20), 2201895 (2022). 10.1002/adma.202201895",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Z. Zhang, S. Wang, C. Liu, R. Xie, W. Hu et al., All-in-one two-dimensional retinomorphic hardware device for motion detection and recognition. Nat. Nanotechnol. 17 (1), 27–32 (2022). 10.1038/s41565-021-01003-1",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. X. Wang, Q. He, H. Li, X. Zhang, H. Wang et al., Bio-inspired wide-field visual neuron implemented with ultra-low information loss population coding. Adv. Mater. 38 (2), e08803 (2026). 10.1002/adma.202508803",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. S. Zhong, L. Su, M. Xu, D. Loke, B. Yu et al., Recent advances in artificial sensory neurons: biological fundamentals, devices, applications, and challenges. Nano-Micro Lett. 17 (1), 61 (2024). 10.1007/s40820-024-01550-x",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Z. Liu, Y. Wang, Y. Zhang, S. Sun, T. Zhang et al., Harnessing defects in SnSe film via photo-induced doping for fully light-controlled artificial synapse. Adv. Mater. 37 (4), 2410783 (2025). 10.1002/adma.202410783",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. C.-Y. Wang, S.-J. Liang, S. Wang, P. Wang, Z.-A. Li et al., Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor. Sci. Adv. 6 (26), eaba6173 (2020). 10.1126/sciadv.aba6173",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. W. Wang, G. Pedretti, V. Milo, R. Carboni, A. Calderoni et al., Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses. Sci. Adv. 4 (9), eaat4752 (2018). 10.1126/sciadv.aat4752",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. X. Han, J. Tao, Y. Liang, F. Guo, Z. Xu et al., Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception. Nat. Commun. 15 , 10430 (2024). 10.1038/s41467-024-54845-3",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Z. Shao, X. Cao, H. Luo, P. Jin, Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials. NPG Asia Mater. 10 (7), 581–605 (2018). 10.1038/s41427-018-0061-2",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. S.M. Bohaichuk, S. Kumar, G. Pitner, C.J. McClellan, J. Jeong et al., Fast spiking of a Mott VO 2 –carbon nanotube composite device. Nano Lett. 19 (10), 6751–6755 (2019). 10.1021/acs.nanolett.9b01554",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. G. Li, D. Xie, Z. Zhang, Q. Zhou, H. Zhong et al., Flexible VO 2 films for in-sensor computing with ultraviolet light. Adv. Funct. Mater. 32 (29), 2203074 (2022). 10.1002/adfm.202203074",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. S. Jain, S. Li, H. Zheng, L. Li, X. Fong et al., Heterogeneous integration of 2D memristor arrays and silicon selectors for compute-in-memory hardware in convolutional neural networks. Nat. Commun. 16 , 2719 (2025). 10.1038/s41467-025-58039-3",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. O. Alharbi, S. Pazos, K. Zhu, F. Aguirre, Y. Yuan et al., Integration of Ag-based threshold switching devices in silicon microchips. Mater. Sci. Eng. R. Rep. 161 , 100837 (2024). 10.1016/j.mser.2024.100837",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Y. Zhu, T. Nyberg, L. Nyholm, D. Primetzhofer, X. Shi et al., Wafer-scale Ag 2 S-based memristive crossbar arrays with ultra-low switching-energies reaching biological synapses. Nano-Micro Lett. 17 (1), 69 (2024). 10.1007/s40820-024-01559-2",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. X. Song, J. Wang, W. Li, W. Xiao, G. Zhang et al., Local electronic regulation of Na 5 V 12 O 32 cathode suppressing structural distortion toward enhanced sodium storage. Nat. Commun. 16 , 10200 (2025). 10.1038/s41467-025-63879-0",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. L. Ding, Y. Zhu, Q. Zhang, Y. Li, J. Hou et al., Oxygen vacancy modulation in two-dimensional metal oxides for biomedical applications. Chem. Synth. 6 (1), 16 (2026). 10.20517/cs.2024.203",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Y. van de Burgt, E. Lubberman, E.J. Fuller, S.T. Keene, G.C. Faria et al., A non-volatile organic electrochemical device as a low-voltage artificial synapse for neuromorphic computing. Nat. Mater. 16 (4), 414–418 (2017). 10.1038/nmat4856",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. N. Kumar, M. Patel, T.T. Nguyen, J. Lee, C. Choi et al., 2D-SnS-embedded Schottky device with neurotransmitter-like functionality produced using proximity vapor transfer method for photonic neurocomputing. Adv. Mater. 37 (1), 2411420 (2025). 10.1002/adma.202411420",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. S. Choi, S.H. Tan, Z. Li, Y. Kim, C. Choi et al., SiGe epitaxial memory for neuromorphic computing with reproducible high performance based on engineered dislocations. Nat. Mater. 17 (4), 335–340 (2018). 10.1038/s41563-017-0001-5",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Y. Li, Z. Wang, R. Midya, Q. Xia, J.J. Yang, Review of memristor devices in neuromorphic computing: materials sciences and device challenges. J. Phys. D Appl. Phys. 51 (50), 503002 (2018). 10.1088/1361-6463/aade3f",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Z. Wang, H. Wu, G.W. Burr, C.S. Hwang, K.L. Wang et al., Resistive switching materials for information processing. Nat. Rev. Mater. 5 (3), 173–195 (2020). 10.1038/s41578-019-0159-3",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. A. Chanthbouala, V. Garcia, R.O. Cherifi, K. Bouzehouane, S. Fusil et al., A ferroelectric memristor. Nat. Mater. 11 (10), 860–864 (2012). 10.1038/nmat3415",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Y. Li, J. Wang, Y. Gao, H. Chen, X. Zhang et al., Flexible optoelectronic synapse based on organic–inorganic hybrid for neuromorphic computing. ACS Appl. Mater. Interfaces 13 (15), 18085–18092 (2021). 10.1021/acsami.1c03202",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2331_CR1",
+   "doi": "10.1038/s41467-024-45670-9",
+   "author": "F Aguirre",
+   "year": "2024",
+   "title": "",
+   "unstructured": "F. Aguirre, A. Sebastian, M. Le Gallo, W. Song, T. Wang et al., Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15, 1974 (2024). https://doi.org/10.1038/s41467-024-45670-9"
+  },
+  {
+   "n": 2,
+   "key": "2331_CR2",
+   "doi": "10.1038/s41563-026-02600-y",
+   "author": "Z Jiang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Z. Jiang, H. Zhao, J. Tang, Y. Lu, Q. Qin et al., Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence. Nat. Mater. 25, 1110–1124 (2026). https://doi.org/10.1038/s41563-026-02600-y"
+  },
+  {
+   "n": 3,
+   "key": "2331_CR3",
+   "doi": "10.1038/s41928-025-01454-7",
+   "author": "M Martemucci",
+   "year": "2025",
+   "title": "",
+   "unstructured": "M. Martemucci, F. Rummens, Y. Malot, T. Hirtzlin, O. Guille et al., A ferroelectric–memristor memory for both training and inference. Nat. Electron. 8, 921–933 (2025). https://doi.org/10.1038/s41928-025-01454-7"
+  },
+  {
+   "n": 4,
+   "key": "2331_CR4",
+   "doi": "10.1007/s40820-024-01368-7",
+   "author": "Y Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Zhang, L. Chu, W. Li, A fully-integrated memristor chip for edge learning. Nano-Micro Lett. 16(1), 166 (2024). https://doi.org/10.1007/s40820-024-01368-7"
+  },
+  {
+   "n": 5,
+   "key": "2331_CR5",
+   "doi": "10.1038/s41928-025-01340-2",
+   "author": "Z Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Z. Liu, J. Mei, J. Tang, M. Xu, B. Gao et al., A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8(4), 362–372 (2025). https://doi.org/10.1038/s41928-025-01340-2"
+  },
+  {
+   "n": 6,
+   "key": "2331_CR6",
+   "doi": "10.1021/acsnano.4c12884",
+   "author": "Y Kim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Kim, J.H. Baek, I.H. Im, D.H. Lee, M.H. Park et al., Two-terminal neuromorphic devices for spiking neural networks: neurons, synapses, and array integration. ACS Nano 18(51), 34531–34571 (2024). https://doi.org/10.1021/acsnano.4c12884"
+  },
+  {
+   "n": 7,
+   "key": "2331_CR7",
+   "doi": "10.1002/adma.202419204",
+   "author": "D Yang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "D. Yang, Y. Lin, W. Meng, Z. Wang, H. Li et al., Relaxor antiferroelectric dynamics for neuromorphic computing. Adv. Mater. 37(27), 2419204 (2025). https://doi.org/10.1002/adma.202419204"
+  },
+  {
+   "n": 8,
+   "key": "2331_CR8",
+   "doi": "10.1002/adma.202419013",
+   "author": "Y Chen",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Chen, J. Xia, Y. Qu, H. Zhang, T. Mei et al., Ephaptic coupling in ultralow-power ion-gel nanofiber artificial synapses for enhanced working memory. Adv. Mater. 37(16), 2419013 (2025). https://doi.org/10.1002/adma.202419013"
+  },
+  {
+   "n": 9,
+   "key": "2331_CR9",
+   "doi": "10.1038/d41586-020-00592-6",
+   "author": "Y Chai",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Y. Chai, In-sensor computing for machine vision. Nature 579(7797), 32–33 (2020). https://doi.org/10.1038/d41586-020-00592-6"
+  },
+  {
+   "n": 10,
+   "key": "2331_CR10",
+   "doi": "10.1038/s41565-024-01794-z",
+   "author": "H Huang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "H. Huang, X. Liang, Y. Wang, J. Tang, Y. Li et al., Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing. Nat. Nanotechnol. 20(1), 93–103 (2025). https://doi.org/10.1038/s41565-024-01794-z"
+  },
+  {
+   "n": 11,
+   "key": "2331_CR11",
+   "doi": "10.1038/s41467-025-61361-5",
+   "author": "Y Yang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Yang, W. Ran, Y. Li, Y. Chen, D. Chen et al., Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics. Nat. Commun. 16, 5665 (2025). https://doi.org/10.1038/s41467-025-61361-5"
+  },
+  {
+   "n": 12,
+   "key": "2331_CR12",
+   "doi": "10.1038/s44222-025-00324-3",
+   "author": "Y Yang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Yang, Y. Wang, C. Zhu, Z. Xie, Z. Qin et al., Bioinspired and biointegrated vision for artificial sight convergence. Nat. Rev. Bioeng. 3(11), 939–954 (2025). https://doi.org/10.1038/s44222-025-00324-3"
+  },
+  {
+   "n": 13,
+   "key": "2331_CR13",
+   "doi": "10.1007/s40820-024-01579-y",
+   "author": "BH Jeong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "B.H. Jeong, J. Lee, M. Ku, J. Lee, D. Kim et al., RGB color-discriminable photonic synapse for neuromorphic vision system. Nano-Micro Lett. 17(1), 78 (2024). https://doi.org/10.1007/s40820-024-01579-y"
+  },
+  {
+   "n": 14,
+   "key": "2331_CR14",
+   "doi": "10.1002/adma.202311524",
+   "author": "Y Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Wang, Y. Zha, C. Bao, F. Hu, Y. Di et al., Monolithic 2D perovskites enabled artificial photonic synapses for neuromorphic vision sensors. Adv. Mater. 36(18), 2311524 (2024). https://doi.org/10.1002/adma.202311524"
+  },
+  {
+   "n": 15,
+   "key": "2331_CR15",
+   "doi": "10.1002/adma.202409550",
+   "author": "M Dong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "M. Dong, Y. Zhang, J. Zhu, X. Zhu, J. Zhao et al., All-in-one 2D molecular crystal optoelectronic synapse for polarization-sensitive neuromorphic visual system. Adv. Mater. 36(40), 2409550 (2024). https://doi.org/10.1002/adma.202409550"
+  },
+  {
+   "n": 16,
+   "key": "2331_CR16",
+   "doi": "10.1002/adom.202401256",
+   "author": "Z Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Z. Wang, G. Zhang, X. Zhang, C. Wu, Z. Xia et al., Polarization-sensitive artificial optoelectronic synapse based on anisotropic β-Ga2O3 single crystal for neuromorphic vision systems and information encryption. Adv. Opt. Mater. 12(29), 2401256 (2024). https://doi.org/10.1002/adom.202401256"
+  },
+  {
+   "n": 17,
+   "key": "2331_CR17",
+   "doi": "10.1002/adfm.202303879",
+   "author": "T Guo",
+   "year": "2023",
+   "title": "",
+   "unstructured": "T. Guo, B. Zhang, X. Wang, Y. Xiao, B. Sun et al., Broadband optoelectronic synapse enables compact monolithic neuromorphic machine vision for information processing. Adv. Funct. Mater. 33(49), 2303879 (2023). https://doi.org/10.1002/adfm.202303879"
+  },
+  {
+   "n": 18,
+   "key": "2331_CR18",
+   "doi": "10.1002/adma.202511411",
+   "author": "J Zhao",
+   "year": "2026",
+   "title": "",
+   "unstructured": "J. Zhao, D. Liu, K. Zhao, J. Wang, Y. Shang et al., Optically controlled memristor enabling synergistic sensing-memory-computing for neuromorphic vision systems. Adv. Mater. 38(1), e11411 (2026). https://doi.org/10.1002/adma.202511411"
+  },
+  {
+   "n": 19,
+   "key": "2331_CR19",
+   "doi": "10.1021/acsnano.8b04885",
+   "author": "Y Wang",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Y. Wang, E. Liu, A. Gao, T. Cao, M. Long et al., Negative photoconductance in van der Waals heterostructure-based floating gate phototransistor. ACS Nano 12(9), 9513–9520 (2018). https://doi.org/10.1021/acsnano.8b04885"
+  },
+  {
+   "n": 20,
+   "key": "2331_CR20",
+   "doi": "10.1002/adma.202401585",
+   "author": "Z Gao",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Z. Gao, R. Jiang, M. Deng, C. Zhao, Z. Hong et al., Tunable negative and positive photoconductance in van der Waals heterostructure for image preprocessing. Adv. Mater. 36(29), 2401585 (2024). https://doi.org/10.1002/adma.202401585"
+  },
+  {
+   "n": 21,
+   "key": "2331_CR21",
+   "doi": "10.1002/adfm.202400105",
+   "author": "Z Dang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Z. Dang, F. Guo, Y. Zhao, K. Jin, W. Jie et al., Ferroelectric modulation of ReS2-based multifunctional optoelectronic neuromorphic devices for wavelength-selective artificial visual system. Adv. Funct. Mater. 34(28), 2400105 (2024). https://doi.org/10.1002/adfm.202400105"
+  },
+  {
+   "n": 22,
+   "key": "2331_CR22",
+   "doi": "10.1038/s41928-024-01280-3",
+   "author": "B Dang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "B. Dang, T. Zhang, X. Wu, K. Liu, R. Huang et al., Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array. Nat. Electron. 7(11), 991–1003 (2024). https://doi.org/10.1038/s41928-024-01280-3"
+  },
+  {
+   "n": 23,
+   "key": "2331_CR23",
+   "doi": "10.1002/adma.202508889",
+   "author": "B Dang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "B. Dang, K. Sun, H. Su, J. Chen, P. Yao et al., HZO/HSO superlattice ReFET array integrating optical sensing for neuromorphic vision computing. Adv. Mater. 37(50), e08889 (2025). https://doi.org/10.1002/adma.202508889"
+  },
+  {
+   "n": 24,
+   "key": "2331_CR24",
+   "doi": "10.1021/acsphotonics.4c01415",
+   "author": "D Gu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "D. Gu, B. Yan, B. Zhang, C. Liao, X. Yang et al., In-sensor reservoir computing based on self-rectifying TiOx photosynapse for image recognition and speech signal processing. ACS Photonics (2024). https://doi.org/10.1021/acsphotonics.4c01415"
+  },
+  {
+   "n": 25,
+   "key": "2331_CR25",
+   "doi": "10.1007/s40820-025-01816-y",
+   "author": "Z Zhou",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Z. Zhou, Z. Zhang, P. Li, Z. Guan, Y. Li et al., Low energy consumption photoelectric memristors with multi-level linear conductance modulation in artificial visual systems application. Nano-Micro Lett. 17(1), 317 (2025). https://doi.org/10.1007/s40820-025-01816-y"
+  },
+  {
+   "n": 26,
+   "key": "2331_CR26",
+   "doi": "10.1002/adma.202512894",
+   "author": "W Chen",
+   "year": "2026",
+   "title": "",
+   "unstructured": "W. Chen, D. Wang, X. Liu, Y. Luo, Z. Gao et al., Bioinspired reconfigurable vision sensor based on InGaN semiconductor/hydrogel heterostructure for dynamic-static fusion perception. Adv. Mater. 38(6), e12894 (2026). https://doi.org/10.1002/adma.202512894"
+  },
+  {
+   "n": 27,
+   "key": "2331_CR27",
+   "doi": "10.1007/s40820-024-01456-8",
+   "author": "D Kumar",
+   "year": "2024",
+   "title": "",
+   "unstructured": "D. Kumar, H. Li, D.D. Kumbhar, M.K. Rajbhar, U.K. Das et al., Highly efficient back-end-of-line compatible flexible Si-based optical memristive crossbar array for edge neuromorphic physiological signal processing and bionic machine vision. Nano-Micro Lett. 16(1), 238 (2024). https://doi.org/10.1007/s40820-024-01456-8"
+  },
+  {
+   "n": 28,
+   "key": "2331_CR28",
+   "doi": "10.1038/s41565-024-01790-3",
+   "author": "SJ Kim",
+   "year": "2025",
+   "title": "",
+   "unstructured": "S.J. Kim, I.H. Im, J.H. Baek, S. Choi, S.H. Park et al., Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing. Nat. Nanotechnol. 20(1), 83–92 (2025). https://doi.org/10.1038/s41565-024-01790-3"
+  },
+  {
+   "n": 29,
+   "key": "2331_CR29",
+   "doi": "10.1007/s40820-024-01445-x",
+   "author": "Y Sun",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Sun, H. Wang, D. Xie, Recent advance in synaptic plasticity modulation techniques for neuromorphic applications. Nano-Micro Lett. 16(1), 211 (2024). https://doi.org/10.1007/s40820-024-01445-x"
+  },
+  {
+   "n": 30,
+   "key": "2331_CR30",
+   "doi": "10.1126/science.adi9405",
+   "author": "W Song",
+   "year": "2024",
+   "title": "",
+   "unstructured": "W. Song, M. Rao, Y. Li, C. Li, Y. Zhuo et al., Programming memristor arrays with arbitrarily high precision for analog computing. Science 383(6685), 903–910 (2024). https://doi.org/10.1126/science.adi9405"
+  },
+  {
+   "n": 31,
+   "key": "2331_CR31",
+   "doi": "10.1007/s40820-025-01708-1",
+   "author": "Y Liang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Liang, H. Li, H. Tang, C. Zhang, D. Men et al., Bioinspired electrolyte-gated organic synaptic transistors: from fundamental requirements to applications. Nano-Micro Lett. 17(1), 198 (2025). https://doi.org/10.1007/s40820-025-01708-1"
+  },
+  {
+   "n": 32,
+   "key": "2331_CR32",
+   "doi": "10.1002/adma.202201895",
+   "author": "C Chen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "C. Chen, Y. He, H. Mao, L. Zhu, X. Wang et al., A photoelectric spiking neuron for visual depth perception. Adv. Mater. 34(20), 2201895 (2022). https://doi.org/10.1002/adma.202201895"
+  },
+  {
+   "n": 33,
+   "key": "2331_CR33",
+   "doi": "10.1038/s41565-021-01003-1",
+   "author": "Z Zhang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Z. Zhang, S. Wang, C. Liu, R. Xie, W. Hu et al., All-in-one two-dimensional retinomorphic hardware device for motion detection and recognition. Nat. Nanotechnol. 17(1), 27–32 (2022). https://doi.org/10.1038/s41565-021-01003-1"
+  },
+  {
+   "n": 34,
+   "key": "2331_CR34",
+   "doi": "10.1002/adma.202508803",
+   "author": "X Wang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "X. Wang, Q. He, H. Li, X. Zhang, H. Wang et al., Bio-inspired wide-field visual neuron implemented with ultra-low information loss population coding. Adv. Mater. 38(2), e08803 (2026). https://doi.org/10.1002/adma.202508803"
+  },
+  {
+   "n": 35,
+   "key": "2331_CR35",
+   "doi": "10.1007/s40820-024-01550-x",
+   "author": "S Zhong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "S. Zhong, L. Su, M. Xu, D. Loke, B. Yu et al., Recent advances in artificial sensory neurons: biological fundamentals, devices, applications, and challenges. Nano-Micro Lett. 17(1), 61 (2024). https://doi.org/10.1007/s40820-024-01550-x"
+  },
+  {
+   "n": 36,
+   "key": "2331_CR36",
+   "doi": "10.1002/adma.202410783",
+   "author": "Z Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Z. Liu, Y. Wang, Y. Zhang, S. Sun, T. Zhang et al., Harnessing defects in SnSe film via photo-induced doping for fully light-controlled artificial synapse. Adv. Mater. 37(4), 2410783 (2025). https://doi.org/10.1002/adma.202410783"
+  },
+  {
+   "n": 37,
+   "key": "2331_CR37",
+   "doi": "10.1126/sciadv.aba6173",
+   "author": "C-Y Wang",
+   "year": "2020",
+   "title": "",
+   "unstructured": "C.-Y. Wang, S.-J. Liang, S. Wang, P. Wang, Z.-A. Li et al., Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor. Sci. Adv. 6(26), eaba6173 (2020). https://doi.org/10.1126/sciadv.aba6173"
+  },
+  {
+   "n": 38,
+   "key": "2331_CR38",
+   "doi": "10.1126/sciadv.aat4752",
+   "author": "W Wang",
+   "year": "2018",
+   "title": "",
+   "unstructured": "W. Wang, G. Pedretti, V. Milo, R. Carboni, A. Calderoni et al., Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses. Sci. Adv. 4(9), eaat4752 (2018). https://doi.org/10.1126/sciadv.aat4752"
+  },
+  {
+   "n": 39,
+   "key": "2331_CR39",
+   "doi": "10.1038/s41467-024-54845-3",
+   "author": "X Han",
+   "year": "2024",
+   "title": "",
+   "unstructured": "X. Han, J. Tao, Y. Liang, F. Guo, Z. Xu et al., Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception. Nat. Commun. 15, 10430 (2024). https://doi.org/10.1038/s41467-024-54845-3"
+  },
+  {
+   "n": 40,
+   "key": "2331_CR40",
+   "doi": "10.1038/s41427-018-0061-2",
+   "author": "Z Shao",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Z. Shao, X. Cao, H. Luo, P. Jin, Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials. NPG Asia Mater. 10(7), 581–605 (2018). https://doi.org/10.1038/s41427-018-0061-2"
+  },
+  {
+   "n": 41,
+   "key": "2331_CR41",
+   "doi": "10.1021/acs.nanolett.9b01554",
+   "author": "SM Bohaichuk",
+   "year": "2019",
+   "title": "",
+   "unstructured": "S.M. Bohaichuk, S. Kumar, G. Pitner, C.J. McClellan, J. Jeong et al., Fast spiking of a Mott VO2–carbon nanotube composite device. Nano Lett. 19(10), 6751–6755 (2019). https://doi.org/10.1021/acs.nanolett.9b01554"
+  },
+  {
+   "n": 42,
+   "key": "2331_CR42",
+   "doi": "10.1002/adfm.202203074",
+   "author": "G Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "G. Li, D. Xie, Z. Zhang, Q. Zhou, H. Zhong et al., Flexible VO2 films for in-sensor computing with ultraviolet light. Adv. Funct. Mater. 32(29), 2203074 (2022). https://doi.org/10.1002/adfm.202203074"
+  },
+  {
+   "n": 43,
+   "key": "2331_CR43",
+   "doi": "10.1038/s41467-025-58039-3",
+   "author": "S Jain",
+   "year": "2025",
+   "title": "",
+   "unstructured": "S. Jain, S. Li, H. Zheng, L. Li, X. Fong et al., Heterogeneous integration of 2D memristor arrays and silicon selectors for compute-in-memory hardware in convolutional neural networks. Nat. Commun. 16, 2719 (2025). https://doi.org/10.1038/s41467-025-58039-3"
+  },
+  {
+   "n": 44,
+   "key": "2331_CR44",
+   "doi": "10.1016/j.mser.2024.100837",
+   "author": "O Alharbi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "O. Alharbi, S. Pazos, K. Zhu, F. Aguirre, Y. Yuan et al., Integration of Ag-based threshold switching devices in silicon microchips. Mater. Sci. Eng. R. Rep. 161, 100837 (2024). https://doi.org/10.1016/j.mser.2024.100837"
+  },
+  {
+   "n": 45,
+   "key": "2331_CR45",
+   "doi": "10.1007/s40820-024-01559-2",
+   "author": "Y Zhu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Zhu, T. Nyberg, L. Nyholm, D. Primetzhofer, X. Shi et al., Wafer-scale Ag2S-based memristive crossbar arrays with ultra-low switching-energies reaching biological synapses. Nano-Micro Lett. 17(1), 69 (2024). https://doi.org/10.1007/s40820-024-01559-2"
+  },
+  {
+   "n": 46,
+   "key": "2331_CR46",
+   "doi": "10.1038/s41467-025-63879-0",
+   "author": "X Song",
+   "year": "2025",
+   "title": "",
+   "unstructured": "X. Song, J. Wang, W. Li, W. Xiao, G. Zhang et al., Local electronic regulation of Na5V12O32 cathode suppressing structural distortion toward enhanced sodium storage. Nat. Commun. 16, 10200 (2025). https://doi.org/10.1038/s41467-025-63879-0"
+  },
+  {
+   "n": 47,
+   "key": "2331_CR47",
+   "doi": "10.20517/cs.2024.203",
+   "author": "L Ding",
+   "year": "2026",
+   "title": "",
+   "unstructured": "L. Ding, Y. Zhu, Q. Zhang, Y. Li, J. Hou et al., Oxygen vacancy modulation in two-dimensional metal oxides for biomedical applications. Chem. Synth. 6(1), 16 (2026). https://doi.org/10.20517/cs.2024.203"
+  },
+  {
+   "n": 48,
+   "key": "2331_CR48",
+   "doi": "10.1038/nmat4856",
+   "author": "Y van de Burgt",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Y. van de Burgt, E. Lubberman, E.J. Fuller, S.T. Keene, G.C. Faria et al., A non-volatile organic electrochemical device as a low-voltage artificial synapse for neuromorphic computing. Nat. Mater. 16(4), 414–418 (2017). https://doi.org/10.1038/nmat4856"
+  },
+  {
+   "n": 49,
+   "key": "2331_CR49",
+   "doi": "10.1002/adma.202411420",
+   "author": "N Kumar",
+   "year": "2025",
+   "title": "",
+   "unstructured": "N. Kumar, M. Patel, T.T. Nguyen, J. Lee, C. Choi et al., 2D-SnS-embedded Schottky device with neurotransmitter-like functionality produced using proximity vapor transfer method for photonic neurocomputing. Adv. Mater. 37(1), 2411420 (2025). https://doi.org/10.1002/adma.202411420"
+  },
+  {
+   "n": 50,
+   "key": "2331_CR50",
+   "doi": "10.1038/s41563-017-0001-5",
+   "author": "S Choi",
+   "year": "2018",
+   "title": "",
+   "unstructured": "S. Choi, S.H. Tan, Z. Li, Y. Kim, C. Choi et al., SiGe epitaxial memory for neuromorphic computing with reproducible high performance based on engineered dislocations. Nat. Mater. 17(4), 335–340 (2018). https://doi.org/10.1038/s41563-017-0001-5"
+  },
+  {
+   "n": 51,
+   "key": "2331_CR51",
+   "doi": "10.1088/1361-6463/aade3f",
+   "author": "Y Li",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Y. Li, Z. Wang, R. Midya, Q. Xia, J.J. Yang, Review of memristor devices in neuromorphic computing: materials sciences and device challenges. J. Phys. D Appl. Phys. 51(50), 503002 (2018). https://doi.org/10.1088/1361-6463/aade3f"
+  },
+  {
+   "n": 52,
+   "key": "2331_CR52",
+   "doi": "10.1038/s41578-019-0159-3",
+   "author": "Z Wang",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Z. Wang, H. Wu, G.W. Burr, C.S. Hwang, K.L. Wang et al., Resistive switching materials for information processing. Nat. Rev. Mater. 5(3), 173–195 (2020). https://doi.org/10.1038/s41578-019-0159-3"
+  },
+  {
+   "n": 53,
+   "key": "2331_CR53",
+   "doi": "10.1038/nmat3415",
+   "author": "A Chanthbouala",
+   "year": "2012",
+   "title": "",
+   "unstructured": "A. Chanthbouala, V. Garcia, R.O. Cherifi, K. Bouzehouane, S. Fusil et al., A ferroelectric memristor. Nat. Mater. 11(10), 860–864 (2012). https://doi.org/10.1038/nmat3415"
+  },
+  {
+   "n": 54,
+   "key": "2331_CR54",
+   "doi": "10.1021/acsami.1c03202",
+   "author": "Y Li",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Y. Li, J. Wang, Y. Gao, H. Chen, X. Zhang et al., Flexible optoelectronic synapse based on organic–inorganic hybrid for neuromorphic computing. ACS Appl. Mater. Interfaces 13(15), 18085–18092 (2021). https://doi.org/10.1021/acsami.1c03202"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2591029953",
+   "doi": "10.1038/nmat4856",
+   "title": "A non-volatile organic electrochemical device as a low-voltage artificial synapse for neuromorphic computing",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yoeri van de Burgt",
+    "Ewout Lubberman",
+    "Elliot James Fuller",
+    "Scott Tom Keene",
+    "Gregório Couto Faria",
+    "Sapan Agarwal",
+    "Matthew J. Marinella",
+    "Albert Alec Talin",
+    "Alberto Salleo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094325813",
+   "doi": "10.1038/nmat3415",
+   "title": "A ferroelectric memristor",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "André Chanthbouala",
+    "Vincent Garcia",
+    "R. O. Cherifi",
+    "K. Bouzéhouane",
+    "S. Fusil",
+    "Xavier Moya",
+    "Stéphane Xavier",
+    "Hiroyuki Yamada",
+    "C. Deranlot",
+    "N. D. Mathur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000505821",
+   "doi": "10.1038/s41578-019-0159-3",
+   "title": "Resistive switching materials for information processing",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhongrui Wang",
+    "Huaqiang Wu",
+    "Geoffrey W. Burr",
+    "Cheol Seong Hwang",
+    "K.L. Wang",
+    "Qiangfei Xia",
+    "J. Joshua Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888961626",
+   "doi": "10.1088/1361-6463/aade3f",
+   "title": "Review of memristor devices in neuromorphic computing: materials sciences and device challenges",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yibo Li",
+    "Zhongrui Wang",
+    "Rivu Midya",
+    "Qiangfei Xia",
+    "J. Joshua Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2790669755",
+   "doi": "10.1038/s41563-017-0001-5",
+   "title": "SiGe epitaxial memory for neuromorphic computing with reproducible high performance based on engineered dislocations",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shinhyun Choi",
+    "Scott H. Tan",
+    "Zefan Li",
+    "Yunjo Kim",
+    "Chanyeol Choi",
+    "Pai-Yu Chen",
+    "Han‐Wool Yeon",
+    "Shimeng Yu",
+    "Jeehwan Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392367648",
+   "doi": "10.1038/s41467-024-45670-9",
+   "title": "Hardware implementation of memristor-based artificial neural networks",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fernando Leonel Aguirre",
+    "Abu Sebastian",
+    "Manuel Le Gallo",
+    "Wenhao Song",
+    "Tong Wang",
+    "J. Joshua Yang",
+    "Wei Dong Lu",
+    "Meng‐Fan Chang",
+    "Daniele Ielmini",
+    "Yuchao Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212414181",
+   "doi": "10.1038/s41565-021-01003-1",
+   "title": "All-in-one two-dimensional retinomorphic hardware device for motion detection and recognition",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhenhan Zhang",
+    "Shuiyuan Wang",
+    "Chunsen Liu",
+    "Runzhang Xie",
+    "Weida Hu",
+    "Peng Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884042457",
+   "doi": "10.1038/s41427-018-0061-2",
+   "title": "Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zewei Shao",
+    "Xun Cao",
+    "Hongjie Luo",
+    "Ping Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3042432496",
+   "doi": "10.1126/sciadv.aba6173",
+   "title": "Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenyu Wang",
+    "Shi‐Jun Liang",
+    "Shuang Wang",
+    "Pengfei Wang",
+    "Zhu‐An Li",
+    "Zhongrui Wang",
+    "Anyuan Gao",
+    "Chen Pan",
+    "Chuan Liu",
+    "Jian Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009114326",
+   "doi": "10.1038/d41586-020-00592-6",
+   "title": "In-sensor computing for machine vision",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Chai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2889886075",
+   "doi": "10.1126/sciadv.aat4752",
+   "title": "Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Juan Wang",
+    "Giacomo Pedretti",
+    "Valerio Milo",
+    "Roberto Carboni",
+    "Alessandro Calderoni",
+    "Nirmal Ramaswamy",
+    "Alessandro Sottocornola Spinelli",
+    "Daniele Ielmini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404162488",
+   "doi": "10.1038/s41565-024-01794-z",
+   "title": "Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Heyi Huang",
+    "Xiangpeng Liang",
+    "Yuyan Wang",
+    "Jianshi Tang",
+    "Yuankun Li",
+    "Yiwei Du",
+    "Wen Bang Sun",
+    "Jianing Zhang",
+    "Peng Yao",
+    "Xing Mou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392028216",
+   "doi": "10.1126/science.adi9405",
+   "title": "Programming memristor arrays with arbitrarily high precision for analog computing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenhao Song",
+    "Mingyi Rao",
+    "Yunning Li",
+    "Can Li",
+    "Ye Zhuo",
+    "Fuxi Cai",
+    "Ming-Che Wu",
+    "Wenbo Yin",
+    "Li Zongze",
+    "Qiang Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403547493",
+   "doi": "10.1038/s41565-024-01790-3",
+   "title": "Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seung Ju Kim",
+    "In Hyuk Im",
+    "Ji Hyun Baek",
+    "Sungkyun Choi",
+    "Sung Hyuk Park",
+    "Da Eun Lee",
+    "Jae Young Kim",
+    "Soo Young Kim",
+    "Nam‐Gyu Park",
+    "Donghwa Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404280582",
+   "doi": "10.1038/s41928-024-01280-3",
+   "title": "Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bingjie Dang",
+    "Teng Zhang",
+    "Xulei Wu",
+    "Keqin Liu",
+    "Ru Huang",
+    "Yuchao Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221130265",
+   "doi": "10.1002/adma.202201895",
+   "title": "A Photoelectric Spiking Neuron for Visual Depth Perception",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chunsheng Chen",
+    "Yongli He",
+    "Huiwu Mao",
+    "Li Qiang Zhu",
+    "Xiangjing Wang",
+    "Ying Zhu",
+    "Yixin Zhu",
+    "Yi Shi",
+    "Changjin Wan",
+    "Qing Cui Wan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407661905",
+   "doi": "10.1038/s41928-025-01340-2",
+   "title": "A memristor-based adaptive neuromorphic decoder for brain–computer interfaces",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhengwu Liu",
+    "Jie Mei",
+    "Jianshi Tang",
+    "Minpeng Xu",
+    "Bin Gao",
+    "Kun Wang",
+    "Sanchuang Ding",
+    "Qi Liu",
+    "Qi Qin",
+    "Weize Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404872267",
+   "doi": "10.1038/s41467-024-54845-3",
+   "title": "Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xun Han",
+    "Juan Tao",
+    "Yegang Liang",
+    "Feng Guo",
+    "Zhangsheng Xu",
+    "Wenqiang Wu",
+    "Jiahui Tong",
+    "Mengxiao Chen",
+    "Caofeng Pan",
+    "Jianhua Hao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391262045",
+   "doi": "10.1002/adma.202311524",
+   "title": "Monolithic 2D Perovskites Enabled Artificial Photonic Synapses for Neuromorphic Vision Sensors",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yun Wang",
+    "Yanfang Zha",
+    "Chunxiong Bao",
+    "Fengrui Hu",
+    "Yunsong Di",
+    "Cihui Liu",
+    "Fangjian Xing",
+    "Xingyuan Xu",
+    "Xiaoming Wen",
+    "Zhixing Gan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399385872",
+   "doi": "10.1007/s40820-024-01445-x",
+   "title": "Recent Advance in Synaptic Plasticity Modulation Techniques for Neuromorphic Applications",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yilin Sun",
+    "Huaipeng Wang",
+    "Dan Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408591400",
+   "doi": "10.1038/s41467-025-58039-3",
+   "title": "Heterogeneous integration of 2D memristor arrays and silicon selectors for compute-in-memory hardware in convolutional neural networks",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Samarth Jain",
+    "Sifan Li",
+    "Haofei Zheng",
+    "Lingqi Li",
+    "Xuanyao Fong",
+    "Kah‐Wee Ang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409774667",
+   "doi": "10.1002/adma.202419204",
+   "title": "Relaxor Antiferroelectric Dynamics for Neuromorphic Computing",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongliang Yang",
+    "Yinan Lin",
+    "Weifan Meng",
+    "Zhongyi Wang",
+    "Huihan Li",
+    "Ce Li",
+    "Zirui Zhang",
+    "Qianyu Zhang",
+    "Junqi You",
+    "Jiarui Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411887771",
+   "doi": "10.1038/s41467-025-61361-5",
+   "title": "Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yaqian Yang",
+    "Wenhao Ran",
+    "Ying Li",
+    "Yancheng Chen",
+    "Di Chen",
+    "Guozhen Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414428210",
+   "doi": "10.1038/s41928-025-01454-7",
+   "title": "A ferroelectric–memristor memory for both training and inference",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michele Martemucci",
+    "François Rummens",
+    "Yannick Malot",
+    "Tifenn Hirtzlin",
+    "Olivier Guille",
+    "Simon Martin",
+    "Catherine Carabasse",
+    "Adrien F. Vincent",
+    "Sylvain Saïghi",
+    "L. Grenouillet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408765642",
+   "doi": "10.1007/s40820-025-01708-1",
+   "title": "Bioinspired Electrolyte-Gated Organic Synaptic Transistors: From Fundamental Requirements to Applications",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuanying Liang",
+    "Hangyu Li",
+    "Hu Tang",
+    "Chunyang Zhang",
+    "Dong Men",
+    "Dirk Mayer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408301532",
+   "doi": "10.1002/adma.202419013",
+   "title": "Ephaptic Coupling in Ultralow‐Power Ion‐Gel Nanofiber Artificial Synapses for Enhanced Working Memory",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuanxia Chen",
+    "Junfeng Xia",
+    "Youzhi Qu",
+    "Hongjie Zhang",
+    "Tingting Mei",
+    "Xinyi Zhu",
+    "Guoheng Xu",
+    "Dongyang Li",
+    "Li Wang",
+    "Quanying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2887137457",
+   "doi": "10.1021/acsnano.8b04885",
+   "title": "Negative Photoconductance in van der Waals Heterostructure-Based Floating Gate Phototransistor",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yu Wang",
+    "Erfu Liu",
+    "Anyuan Gao",
+    "Tianjun Cao",
+    "Mingsheng Long",
+    "Chen Pan",
+    "Lili Zhang",
+    "Junwen Zeng",
+    "Chenyu Wang",
+    "Weida Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969255209",
+   "doi": "10.1021/acs.nanolett.9b01554",
+   "title": "Fast Spiking of a Mott VO 2 –Carbon Nanotube Composite Device",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stephanie M. Bohaichuk",
+    "Suhas Kumar",
+    "Gregory Pitner",
+    "Connor J. McClellan",
+    "Jaewoo Jeong",
+    "Mahesh G. Samant",
+    "H.‐S. Philip Wong",
+    "S. Parkin",
+    "Richard Stanley Williams",
+    "Eric Pop"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3176435182",
+   "doi": "10.1021/acsami.1c03202",
+   "title": "Optoelectronic Artificial Synapses Based on Two-Dimensional Transitional-Metal Trichalcogenide",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lei Liu",
+    "Ziqiang Cheng",
+    "Bei Jiang",
+    "Yanxin Liu",
+    "Yanli L. Zhang",
+    "Fan Yang",
+    "Jiahong Wang",
+    "Xue‐Feng Yu",
+    "Paul Kim-Ho Chu",
+    "Cong Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401923980",
+   "doi": "10.1002/adma.202409550",
+   "title": "All‐in‐One 2D Molecular Crystal Optoelectronic Synapse for Polarization‐Sensitive Neuromorphic Visual System",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Meiqiu Dong",
+    "Yu Long Zhang",
+    "Jie Zhu",
+    "Xiaoting Zhu",
+    "Jinjin Zhao",
+    "Qiang Zhao",
+    "Lingjie Sun",
+    "Yajing Sun",
+    "Fangxu Yang",
+    "Wenping Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405328847",
+   "doi": "10.1021/acsnano.4c12884",
+   "title": "Two-Terminal Neuromorphic Devices for Spiking Neural Networks: Neurons, Synapses, and Array Integration",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Y. S. Kim",
+    "Ji Hyun Baek",
+    "In Hyuk Im",
+    "Dong Hyun Lee",
+    "Min Hyuk Park",
+    "Ho Won Jang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405201279",
+   "doi": "10.1002/adma.202410783",
+   "title": "Harnessing Defects in SnSe Film via Photo‐Induced Doping for Fully Light‐Controlled Artificial Synapse",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zihui Liu",
+    "Yao Wang",
+    "Yumin Zhang",
+    "Shuyi Sun",
+    "Tao Zhang",
+    "Y. J. Zeng",
+    "Lingxiang Hu",
+    "Fei Zhuge",
+    "Bin Lu",
+    "Xinhua Pan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400011328",
+   "doi": "10.1002/adom.202401256",
+   "title": "Polarization‐Sensitive Artificial Optoelectronic Synapse Based on Anisotropic β‐Ga2O3 Single Crystal for Neuromorphic Vision Systems and Information Encryption",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhenyang Wang",
+    "Guang Zhang",
+    "Xinjiang Zhang",
+    "Chao Wu",
+    "Zihui Xia",
+    "Haizheng Hu",
+    "Fengmin Wu",
+    "Daoyou Guo",
+    "Shunli Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396573064",
+   "doi": "10.1002/adma.202401585",
+   "title": "Tunable Negative and Positive Photoconductance in Van Der Waals Heterostructure for Image Preprocessing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhaotan Gao",
+    "Ruiqi Jiang",
+    "Menghan Deng",
+    "Can Zhao",
+    "Zian Hong",
+    "Liyan Shang",
+    "Yawei Li",
+    "Liangqing Zhu",
+    "Jinzhong Zhang",
+    "Jian Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400416586",
+   "doi": "10.1007/s40820-024-01456-8",
+   "title": "Highly Efficient Back-End-of-Line Compatible Flexible Si-Based Optical Memristive Crossbar Array for Edge Neuromorphic Physiological Signal Processing and Bionic Machine Vision",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dayanand Kumar",
+    "Hanrui Li",
+    "Dhananjay D. Kumbhar",
+    "Manoj K. Rajbhar",
+    "Uttam Kumar Das",
+    "Abdul Momin Syed",
+    "Georgian A. Melinte",
+    "Nazek El‐Atab"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392631643",
+   "doi": "10.1002/adfm.202400105",
+   "title": "Ferroelectric Modulation of ReS2‐Based Multifunctional Optoelectronic Neuromorphic Devices for Wavelength‐Selective Artificial Visual System",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zhaoying Dang",
+    "Feng Guo",
+    "Yifei Zhao",
+    "Kui Jin",
+    "Wenjing Jie",
+    "Jianhua Hao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404332258",
+   "doi": "10.1007/s40820-024-01550-x",
+   "title": "Recent Advances in Artificial Sensory Neurons: Biological Fundamentals, Devices, Applications, and Challenges",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuai Zhong",
+    "Lirou Su",
+    "Mingkun Xu",
+    "Desmond K. Loke",
+    "Bin Yu",
+    "Yishu Zhang",
+    "Rong Juan Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404836419",
+   "doi": "10.1007/s40820-024-01579-y",
+   "title": "RGB Color-Discriminable Photonic Synapse for Neuromorphic Vision System",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bum Ho Jeong",
+    "Jaewon Lee",
+    "Miju Ku",
+    "Jong‐Min Lee",
+    "Dohyung Kim",
+    "S.Y. Ham",
+    "Kyu‐Tae Lee",
+    "Young‐Beom Kim",
+    "Hui Joon Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414084170",
+   "doi": "10.1002/adma.202511411",
+   "title": "Optically Controlled Memristor Enabling Synergistic Sensing‐Memory‐Computing for Neuromorphic Vision Systems",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianhui Zhao",
+    "Dingxin Liu",
+    "Kangbo Zhao",
+    "Jianning Wang",
+    "Yufei Shang",
+    "Fengyuan Wang",
+    "Shuang Ma",
+    "Yifei Pei",
+    "Jianzhong Lou",
+    "Xiaobing Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411917402",
+   "doi": "10.1007/s40820-025-01816-y",
+   "title": "Low Energy Consumption Photoelectric Memristors with Multi-Level Linear Conductance Modulation in Artificial Visual Systems Application",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhenyu Zhou",
+    "Zixuan Zhang",
+    "Pengfei Li",
+    "Zhiyuan Guan",
+    "Yuchen Li",
+    "Xiaoxu Li",
+    "Shan Xu",
+    "Jianhui Zhao",
+    "Xiaobing Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411622428",
+   "doi": "10.1038/s44222-025-00324-3",
+   "title": "Bioinspired and biointegrated vision for artificial sight convergence",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yifei Yang",
+    "Yifei Wang",
+    "Chaoyi Zhu",
+    "Zhengdao Xie",
+    "Zhenyuan Qin",
+    "Zhaoqing Wang",
+    "Yang Chai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225384844",
+   "doi": "10.1002/adfm.202203074",
+   "title": "Flexible VO2 Films for In‐Sensor Computing with Ultraviolet Light",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ge Li",
+    "Donggang Xie",
+    "Ziye Zhang",
+    "Qingli Zhou",
+    "Hai Zhong",
+    "Hao Ni",
+    "Jiaou Wang",
+    "Er‐Jia Guo",
+    "Meng He",
+    "Can Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385456901",
+   "doi": "10.1002/adfm.202303879",
+   "title": "Broadband Optoelectronic Synapse Enables Compact Monolithic Neuromorphic Machine Vision for Information Processing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Guo",
+    "Baizhou Zhang",
+    "Xiyang Wang",
+    "Yi Feng Xiao",
+    "Bai Tao Sun",
+    "Y. Zhou",
+    "Yimin A. Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393516895",
+   "doi": "10.1007/s40820-024-01368-7",
+   "title": "A Fully-Integrated Memristor Chip for Edge Learning",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanhong Zhang",
+    "Liang Chu",
+    "Wenjun Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404578556",
+   "doi": "10.1007/s40820-024-01559-2",
+   "title": "Wafer-Scale Ag2S-Based Memristive Crossbar Arrays with Ultra-Low Switching-Energies Reaching Biological Synapses",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuan Zhu",
+    "Tomas Nyberg",
+    "Leif Nyholm",
+    "Daniel Primetzhofer",
+    "Xun Shi",
+    "Zhen Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415221798",
+   "doi": "10.1002/adma.202508889",
+   "title": "HZO/HSO Superlattice ReFET Array Integrating Optical Sensing for Neuromorphic Vision Computing",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bingjie Dang",
+    "Kaixuan Sun",
+    "Hanxin Su",
+    "Jiaxin Chen",
+    "Pengyu Yao",
+    "Tao Zeng",
+    "Shu Shi",
+    "Guowei Zhou",
+    "Liang Liu",
+    "Xiaohong Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402901399",
+   "doi": "10.1021/acsphotonics.4c01415",
+   "title": "In-Sensor Reservoir Computing Based on Self-Rectifying TiOx Photosynapse for Image Recognition and Speech Signal Processing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dengshun Gu",
+    "Bingtao Yan",
+    "Bochang Zhang",
+    "Changrong Liao",
+    "Xiude Yang",
+    "Ping Li",
+    "Bo Wu",
+    "Bai Tao Sun",
+    "Guangdong Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414415645",
+   "doi": "10.1002/adma.202508803",
+   "title": "Bio‐Inspired Wide‐Field Visual Neuron Implemented with Ultra‐Low Information Loss Population Coding",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xi Wang",
+    "He Qian",
+    "Hanxi Li",
+    "Xinwei Zhang",
+    "Hailiang Wang",
+    "Zuqi Zhu",
+    "Jian Chai",
+    "Yongqing Bai",
+    "Yishu Zhang",
+    "Yang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404222192",
+   "doi": "10.1002/adma.202411420",
+   "title": "2D‐SnS‐Embedded Schottky Device with Neurotransmitter‐Like Functionality Produced Using Proximity Vapor Transfer Method for Photonic Neurocomputing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Naveen Kumar",
+    "Malkeshkumar Patel",
+    "Thanh Tai Nguyen",
+    "Jung‐Hyun Lee",
+    "Chanhyuk Choi",
+    "P. K. Bhatnagar",
+    "Joondong Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401988696",
+   "doi": "10.1016/j.mser.2024.100837",
+   "title": "Integration of Ag-based threshold switching devices in silicon microchips",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Osamah Alharbi",
+    "Sebastian Matias Pazos",
+    "Kaichen Zhu",
+    "Fernando Leonel Aguirre",
+    "Yue Jin Yuan",
+    "Xinyi Li",
+    "Huaqiang Wu",
+    "Mario Lanza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160842405",
+   "doi": "10.1038/s41563-026-02600-y",
+   "title": "Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhixing Jiang",
+    "H Zhao",
+    "Jianshi Tang",
+    "Yuyao Lu",
+    "Qi Qin",
+    "Ze Wang",
+    "Ruofei Hu",
+    "Ruihua Yu",
+    "Yuan He",
+    "Junyang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125931867",
+   "doi": "10.20517/cs.2024.203",
+   "title": "Oxygen vacancy modulation in two-dimensional metal oxides for biomedical applications",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Longjiang Ding",
+    "Yu Zhu",
+    "Qi Zhang",
+    "Yanping Li",
+    "Junyu Hou",
+    "Zuohui Xiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416187665",
+   "doi": "10.1002/adma.202512894",
+   "title": "Bioinspired Reconfigurable Vision Sensor Based on InGaN Semiconductor/Hydrogel Heterostructure for Dynamic‐Static Fusion Perception",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Wei Chen",
+    "D. W. Wang",
+    "Xin Liu",
+    "Yuanmin Luo",
+    "Zhixiang Gao",
+    "Weiyi Wang",
+    "Menglong Wang",
+    "Dongyang Luo",
+    "Yuying Liu",
+    "Yang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416946476",
+   "doi": "10.1038/s41467-025-63879-0",
+   "title": "Local electronic regulation of Na5V12O32 cathode suppressing structural distortion toward enhanced sodium storage",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuexia Song",
+    "Jingjing Wang",
+    "Wenbin Li",
+    "Xiao Wei",
+    "Gaini Zhang",
+    "Shuling Liu",
+    "Yunkai Xu",
+    "Jun Biao Lu",
+    "Xifei Li"
+   ]
+  }
+ ]
+}
