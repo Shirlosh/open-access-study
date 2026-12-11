@@ -12,12 +12,14 @@ Every folder has a `README.md` (report) and `pilot-*.docx` (Word table). v3 also
 
 ## Prompts checker
 
-`prompts-checker.html` (open in a browser), online at https://claude.ai/artifact/15iFbRrztW8B1CZ26dYVco (shared from claude.ai). Tabs switch between the pilot articles; each shows the article's review text beside its v3 topics. Click a topic to highlight the sentences it is based on and list its cited papers (OA or closed).
+`prompts-checker.html` (open in a browser), online at https://shirlosh.github.io/open-access-study/ (public, GitHub Pages from `docs/index.html`) and https://claude.ai/artifact/15iFbRrztW8B1CZ26dYVco (shared from claude.ai). Tabs switch between the pilot articles; each shows the article's review text beside its v3 topics. Click a topic to highlight the sentences it is based on and list its cited papers (OA or closed).
 
 - **Education (pilot):** Zagami (2026), our topics next to the mentor's GPT topics.
-- **Biology, Physics:** our topics.
+- **Biology, Physics, Computer science, Psychology, Mathematics:** our topics.
 
 To rebuild it after changing topics or adding articles (list them in `ARTICLES` at the top of the script):
 ```
 python toolkit/skills/extract-review-prompts/scripts/build_checker.py . toolkit/skills/extract-review-prompts/test/prompts-checker.html toolkit/skills/extract-review-prompts/scripts/checker_template.html
+cp toolkit/skills/extract-review-prompts/test/prompts-checker.html docs/index.html
 ```
+Then commit and push (the public page updates in a minute or two) and republish the artifact.
