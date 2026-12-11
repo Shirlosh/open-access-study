@@ -1,0 +1,227 @@
+{
+  "doi": "10.1142/s1664360726500281",
+  "lit_review_sections": [
+    "Introduction (1.1 Research motivation and related work)"
+  ],
+  "notes": "Mathematics article with only an Introduction; the review is subsection 1.1 (pp. 3-5). Subsection 1.2 (variational setting, main results, proof ideas) is not review and was not used; its later citations ([17], [22], [2, 29], [15]) are method references. Dropped: the study's motivation/aim sentences (p3 opening, end of p4, end of p5) - not earlier literature. No DOIs printed in the PDF and no Crossref/OpenAlex reference list; DOIs added by hand from a Crossref bibliographic search (title/authors/year checked). [23] (in press, Opuscula Math.) has no DOI found.",
+  "prompts": [
+    {
+      "n": 1,
+      "topic": "The Coulomb–Sobolev space framework for zero-mass Schrödinger–Poisson equations",
+      "type": "theoretical",
+      "section": "Introduction",
+      "page": "3",
+      "paragraph": "ferent variational geometries. The zero-mass setting is naturally associated with\na Coulomb–Sobolev space: the energy contains a Dirichlet term and a positive\nCoulomb term, but no quadratic L2 term. Ruiz [22] developed this framework for\nstatic Schr¨ odinger–Poisson–Slater equations and established estimates that distin-\nguish radial and nonradial functions. Ianni–Ruiz [7] obtained ground and bound\nstates for local power nonlinearities. Mercuri–Moroz–Van Schaftingen [17] extended\nthe Coulomb–Sobolev theory to general dimensions N≥ 3 and Riesz interactions.\nThey established optimal interpolation inequalities and used them to study the\nexistence of ground states and radial solutions.",
+      "cited": [
+        {
+          "label": "[22]",
+          "ref_id": "",
+          "reference": "D. Ruiz, On the Schr¨ odinger–Poisson–Slater system: Behavior of minimizers, radial and nonradial cases, Arch. Ration. Mech. Anal. 198 (2010) 349–368.",
+          "doi": "10.1007/s00205-010-0299-5"
+        },
+        {
+          "label": "[7]",
+          "ref_id": "",
+          "reference": "I. Ianni and D. Ruiz, Ground and bound states for a static Schr¨ odinger–Poisson– Slater problem, Commun. Contemp. Math. 14 (2012) 1250003.",
+          "doi": "10.1142/s0219199712500034"
+        },
+        {
+          "label": "[17]",
+          "ref_id": "",
+          "reference": "C. Mercuri, V. Moroz and J. Van Schaftingen, Groundstates and radial solutions to nonlinear Schr¨ odinger–Poisson–Slater equations at the critical frequency,Calc. Var. Partial Diﬀerential Equations 55 (2016) 146.",
+          "doi": "10.1007/s00526-016-1079-3"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Ground states of zero-mass Schrödinger–Poisson equations with critical Sobolev growth",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "3",
+      "paragraph": "For (1.4) with N = 3 and k≡ 1, Liu–Zhang–Huang [16] established positive\nground states for 4 < p <6 and every λ >0, and for 3 < p≤ 4 when λ is suﬃ-\nciently large. They also obtained positive radial solutions for 18 /7 < p <3 when\nλ > 0 is suﬃciently small. Thus the same local critical equation exhibits diﬀer-\nent existence mechanisms depending on the exponent p. Gu–Liao [6] subsequently\nimproved the results under more general parameter assumptions via a direct varia-\ntional approach in the range 3 <p< 6. In a more general Riesz-interaction setting,\nLei–R˘ adulescu–Zhang [8] studied a zero-mass Schr¨ odinger–Poisson-Slater equation\nwith local Sobolev critical growth in higher dimensions N ≥ 3. They obtained\npositive ground states by the Nehari–Pohozaev method and established qualitative\nproperties of these solutions. This work provides a comparison for local critical\nproblems in general Coulomb–Sobolev spaces.",
+      "cited": [
+        {
+          "label": "[16]",
+          "ref_id": "",
+          "reference": "Z. S. Liu, Z. T. Zhang and S. B. Huang, Existence and nonexistence of positive solutions for a static Schr¨ odinger–Poisson–Slater equation,J. Diﬀerential Equations 266 (2019) 5912–5941.",
+          "doi": "10.1016/j.jde.2018.10.048"
+        },
+        {
+          "label": "[6]",
+          "ref_id": "",
+          "reference": "Y. Gu and F. F. Liao, Groundstate solutions of Nehari–Pohozaev type for Schr¨ odinger–Poisson–Slater equation with zero mass and critical growth, J. Geom. Anal. 34 (2024) 221.",
+          "doi": "10.1007/s12220-024-01656-z"
+        },
+        {
+          "label": "[8]",
+          "ref_id": "",
+          "reference": "C. Y. Lei, V. D. R˘ adulescu and B. L. Zhang, Groundstates of the Schr¨ odinger– Poisson–Slater equation with critical growth, Rev. R. Acad. Cienc. Exactas F´ ıs. Nat. Ser. A Mat. RACSAM 117 (2023) 128.",
+          "doi": "10.1007/s13398-023-01457-z"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Multiple positive solutions of critical Schrödinger–Poisson equations with a spatial weight",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "3-4",
+      "paragraph": "For related nonautonomous critical problems, Zheng–Lei–Liao [31] linked the\nmultiplicity of positive solutions to strict local maxima of a spatial coeﬃcient. Un-\nder the corresponding assumptions and in a suitable small-parameter regime, they\nobtained at least m distinct positive solutions associated with m such maxima.\nMore recently, Liu [12] obtained multiple solutions of the weighted local critical\nequation (1.4) for 4 <p< 6 and suﬃciently large λ, with the weight belonging to\nL6/(6−p)(R3). Their proof uses a simpliﬁed veriﬁcation of the Palais–Smale condi-\ntion at suitable levels. These results involving higher-power weighted nonlinearities\nlead naturally to the question of how the variational structure changes in the sub-\nquadratic range.",
+      "cited": [
+        {
+          "label": "[31]",
+          "ref_id": "",
+          "reference": "T.-T. Zheng, C.-Y. Lei and J.-F. Liao, Multiple positive solutions for a Schr¨ odinger– Poisson–Slater equation with critical growth, J. Math. Anal. Appl. 525 (2023) 127206.",
+          "doi": "10.1016/j.jmaa.2023.127206"
+        },
+        {
+          "label": "[12]",
+          "ref_id": "",
+          "reference": "S. B. Liu, Multiple solutions for Schr¨ odinger–Poisson–Slater equations with critical growth, Partial Diﬀer. Equ. Appl. 7 (2026) 19.",
+          "doi": "10.1007/s42985-026-00382-1"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Concave weighted perturbations and small solutions in critical Schrödinger–Poisson equations",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "4",
+      "paragraph": "For the subquadratic case 1 < p <2, an integrable spatial weight makes it\npossible to deﬁne the perturbation without an unweighted Lp embedding. Yang–\nLiu [28] assumed k ∈ L6/(6−p)(R3) and required the set {x ∈ R3 : k(x) > 0}\nto be open with ﬁnite positive measure. They proved that, for suﬃciently small\nλ> 0, Eq. (1.4) has a sequence of solutions converging to zero. Their argument uses\ntruncation, a local Palais–Smale condition and a symmetric critical point theorem.\nA directly related weighted concave–convex equation was studied by Zheng–Lei–\nLiao [30]:\n−∆u + (I2∗u2)u =λf(x)|u|p−2u +g(x)|u|4u, x ∈ R3, 1<p< 2.\nTheir assumptions include f ∈ L6/(6−p)(R3) and continuity and positivity of the\nweights. Under the additional conditions imposed on g, they obtained two positive\nsolutions for suﬃciently small λ >0 when g has one local maximum, and at least\nm + 1 distinct positive solutions when it has m strict local maxima. One of these\nsolutions is a ground state. Their argument uses Ekeland’s variational principle, a\nconcentration–compactness argument and minimization on suitable subsets of the\nNehari manifold. These results concern multiplicity of positive solutions for the\nabove equation with a weighted local critical term. More recently, Zhang–Gong–\nQin–Sahara–Wu [29] established a ground state solution with negative energy under\nadditional conditions on the weight and also obtained a sequence of small solutions\nby using a truncation argument. This line of work shows how a weighted sub-\nquadratic term can produce small solutions despite the presence of critical growth.",
+      "cited": [
+        {
+          "label": "[28]",
+          "ref_id": "",
+          "reference": "L. Yang and Z. S. Liu, Inﬁnitely many solutions for a zero mass Schr¨ odinger–Poisson– Slater problem with critical growth, J. Appl. Anal. Comput. 9 (2019) 1706–1718.",
+          "doi": "10.11948/20180273"
+        },
+        {
+          "label": "[30]",
+          "ref_id": "",
+          "reference": "T.-T. Zheng, C.-Y. Lei and J.-F. Liao, Multiple positive solutions for a class of concave–convex Schr¨ odinger–Poisson–Slater equations with critical exponent, Adv. Nonlinear Anal. 13 (2024) 20230129.",
+          "doi": "10.1515/anona-2023-0129"
+        },
+        {
+          "label": "[29]",
+          "ref_id": "",
+          "reference": "J. Zhang, W. Gong, D. D. Qin, S. Sahara and Q. F. Wu, Critical Schr¨ odinger– Poisson–Slater equation with lower order perturbation: Existence and multiplicity of solutions, Math. Methods Appl. Sci. 49 (2026) 916–925.",
+          "doi": "10.1002/mma.70199"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "topic": "Critical Choquard equations with concave or concave–convex perturbations in bounded domains",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "4",
+      "paragraph": "Another motivation in this paper comes from the Brezis–Nirenberg-type prob-\nlem for the Choquard equation with the upper critical exponent:\n−∆u +ωu =λ|u|p−2u + (Iα∗|u|q)|u|q−2u, x ∈ RN, (1.5)\nwhere λ > 0, 2 < p <2∗, ω > 0 is ﬁxed and q = (N +α)/(N− 2). The upper\ncritical exponent makes the Choquard energy continuous in the natural Sobolev\nspace, but its compactness does not follow from the Sobolev embedding. In bounded\ndomains, Gao–Yang [3, 4] established existence and multiplicity results for critical\nChoquard equations with a local subcritical power perturbation, including concave\nand concave–convex nonlinearities. Their analysis recovers compactness at suitable\nenergy levels and uses critical test functions to control the corresponding energy\nlevels.",
+      "cited": [
+        {
+          "label": "[3]",
+          "ref_id": "",
+          "reference": "F. S. Gao and M. B. Yang, On nonlocal Choquard equations with Hardy–Littlewood– Sobolev critical exponents, J. Math. Anal. Appl. 448 (2017) 1006–1041.",
+          "doi": "10.1016/j.jmaa.2016.11.015"
+        },
+        {
+          "label": "[4]",
+          "ref_id": "",
+          "reference": "F. S. Gao and M. B. Yang, The Brezis–Nirenberg type critical problem for the non- linear Choquard equation, Sci. China Math. 61 (2018) 1219–1242.",
+          "doi": "10.1007/s11425-016-9067-5"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "topic": "Ground states of upper critical Choquard equations with a power perturbation",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "5",
+      "paragraph": "For the whole-space problem (1.5), Li–Ma [9] obtained positive, radially nonin-\ncreasing ground states by subcritical approximation and the Pohozaev constraint\nmethod. In particular, in dimension three they proved existence results for 4<p< 6\nand every λ >0, and for 2 < p≤ 4 when λ is suﬃciently large. They also treated\nhigher dimensions and the lower critical Choquard exponent. We refer to Moroz–\nVan Schaftingen [19] for a broader account of Choquard equations and their vari-\national properties. These results demonstrate the role of a local subcritical power\nperturbation in upper critical Choquard problems. For further recent studies on",
+      "cited": [
+        {
+          "label": "[9]",
+          "ref_id": "",
+          "reference": "X. F. Li and S. W. Ma, Choquard equations with critical nonlinearities, Commun. Contemp. Math. 22 (2020) 1950023.",
+          "doi": "10.1142/s0219199719500238"
+        },
+        {
+          "label": "[19]",
+          "ref_id": "",
+          "reference": "V. Moroz and J. Van Schaftingen, A guide to the Choquard equation, J. Fixed Point Theory Appl. 19 (2017) 773–813.",
+          "doi": "10.1007/s11784-016-0373-1"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "topic": "Recent results on Schrödinger–Poisson and Choquard equations",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "5",
+      "paragraph": "perturbation in upper critical Choquard problems. For further recent studies on\nSchr¨ odinger–Poisson and Choquard equations, we refer to [10, 13, 14, 20, 23] and\nthe references therein.",
+      "cited": [
+        {
+          "label": "[10]",
+          "ref_id": "",
+          "reference": "S. H. Liang, P. Pucci and X. Q. Sun, Bifurcation problems for double critical Schr¨ odinger–Poisson systems,Bull. Math. Sci. 15 (2025) 2550029.",
+          "doi": "10.1142/s1664360725500298"
+        },
+        {
+          "label": "[13]",
+          "ref_id": "",
+          "reference": "K. Liu and X. M. He, Normalized solutions to the p-Laplacian Schr¨ odinger–Poisson system with mass supercritical growth, Bull. Math. Sci. 16 (2026) 2550021.",
+          "doi": "10.1142/s1664360725500213"
+        },
+        {
+          "label": "[14]",
+          "ref_id": "",
+          "reference": "K. Liu and X. M. He, Solutions with prescribed mass for the Sobolev critical Schr¨ odinger–Poisson system withp-Laplacian, Bull. Math. Sci. 15 (2025) 2550006.",
+          "doi": "10.1142/s1664360725500067"
+        },
+        {
+          "label": "[20]",
+          "ref_id": "",
+          "reference": "N. Nidhi and K. Sreenadh, Solutions with prescribed mass for a critical Choquard equation driven by a local-nonlocal operator, Opuscula Math. 46 (2026) 235–266.",
+          "doi": "10.7494/opmath.202603181"
+        },
+        {
+          "label": "[23]",
+          "ref_id": "",
+          "reference": "S. Sahara, D. D. Qin, Q. F. Wu and D. Xu, Radial ground states for a nonautonomous Schr¨ odinger–Poisson–Slater equation with a subcritical Choquard interaction,Opus- cula Math. (2026), in press, https://opuscula.agh.edu.pl/online-ﬁrst-articles/.",
+          "doi": ""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "topic": "Zero-mass Schrödinger–Poisson equations with a Choquard convolution term",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "5",
+      "paragraph": "Combining the zero-mass Schr¨ odinger–Poisson structure and weighted sub-\nquadratic term of the ﬁrst problem with the upper critical Choquard nonlinearity of\nthe second model leads naturally to problem (1.3). Tang–Wei [25, 26] investigated a\nzero-mass equation with Newton repulsion and a subcritical Choquard interaction,\nwithout a local weighted term:\n−∆u + (I2∗u2)u =ν(Iα∗|u|r)|u|r−2u, x ∈ R3.\nThey established the existence of ground states and radial ground states in suit-\nable parameter ranges. Chen–R˘ adulescu–Shu–Wei [2] studied the following closely\nrelated unweighted problem with the same Newton interaction and upper critical\nChoquard nonlinearity:\n−∆u + (I2∗u2)u =λ|u|p−2u + (Iα∗|u|α+3)|u|α+1u, x ∈ R3, (1.6)\nwhere λ > 0, 0 < α < 3 and 18 /7 < p≤ 6. For 18/7 < p < 3 and λ > 0\nbelow an explicit threshold, they obtained a radial local minimizer with negative\nenergy and a second radial solution at a positive mountain-pass level. They also\ntreated the Coulomb–Sobolev critical case p = 3, established ground-state results\nfor 3 < p <6 under some parameter conditions, and proved a nonexistence result\nat p = 6. Compared with the problem studied in [2], problem (1.3) concerns the\nsubquadratic range 1 <p< 2 and allows general dimensions N≥ 3. In this sense,\nour work extends their study to weighted subquadratic perturbations in general\ndimensions.",
+      "cited": [
+        {
+          "label": "[25]",
+          "ref_id": "",
+          "reference": "X. Y. Tang and J. Y. Wei, Corrigendum to “The existence of solutions for Schr¨ odinger–Poisson equation with zero mass and a convolution nonlinearity” [ J. Math. Anal. Appl . 550(2) (2025) 129632], J. Math. Anal. Appl. 555 (2026) 130141.",
+          "doi": "10.1016/j.jmaa.2025.130141"
+        },
+        {
+          "label": "[26]",
+          "ref_id": "",
+          "reference": "X. Y. Tang and J. Y. Wei, The existence of solutions for Schr¨ odinger–Poisson equation with zero mass and a convolution nonlinearity, J. Math. Anal. Appl. 550 (2025) 129632.",
+          "doi": "10.1016/j.jmaa.2025.129632"
+        },
+        {
+          "label": "[2]",
+          "ref_id": "",
+          "reference": "S. T. Chen, V. D. R˘ adulescu, M. H. Shu and J. Y. Wei, Static solutions for Choquard equations with Coulomb potential and upper critical growth, Math. Ann. 392 (2025) 2081–2130.",
+          "doi": "10.1007/s00208-025-03143-4"
+        }
+      ]
+    }
+  ]
+}

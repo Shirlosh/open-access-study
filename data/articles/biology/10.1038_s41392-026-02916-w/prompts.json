@@ -10,7 +10,7 @@
  "lit_review_sections": [
   "Introduction"
  ],
- "notes": "Science article with only an Introduction that reviews earlier work (three paragraphs); the fourth paragraph states the study's own aim and findings and was dropped. Each of the three review paragraphs carries several distinct ideas, so they were split into nine topics. All topics are descriptive: the article builds on no named theory or model.",
+ "notes": "Science article with only an Introduction reviewing earlier work; Results, Discussion and Methods were not used. The final Introduction paragraph (the study's own aim, system and findings) was dropped as it is not about earlier literature. Three sentences closing the first three Introduction paragraphs state research gaps (role of quiescent BCSC awakening in TNBC, role of ENO1 in activating quiescent breast cancer stem-like cells, mechanism of ENO1-lactate-derived histone lactylation) and cite no papers, so they give no prompts.",
  "status": "ok",
  "prompt_template": "Write a paragraph for the literature review about <topic>",
  "warnings": [],
@@ -18,12 +18,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p1",
    "n": 1,
-   "topic": "Stem-like cells driving recurrence in triple-negative breast tumors",
-   "prompt": "Write a paragraph for the literature review about stem-like cells driving recurrence in triple-negative breast tumors",
+   "topic": "The role of cancer stem cells in aggressive breast tumors",
+   "prompt": "Write a paragraph for the literature review about the role of cancer stem cells in aggressive breast tumors",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Triple-negative breast cancer is the most aggressive subtype and is characterized by high recurrence, metastasis, and therapeutic resistance, all of which are strongly associated with breast cancer stem-like cells (BCSCs), leading to poor prognosis.[1 ref:CR1],[2 ref:CR2] Dynamic transitions between quiescence and activation occur in cancer stem cells (CSCs), and the awakening of quiescent CSCs contributes to aggressive progression;[3 ref:CR3],[4 ref:CR4] however, its role in TNBC malignancy remains elusive. Cell surface protein F3-positive quiescent glioblastoma cancer stem cells are activated upon chemotherapy, leading to tumor initiation, expansion, and recurrence.[5 ref:CR5] LGR5+ colon cancer stem cells exit dormancy via FAK–YAP activation to promote tumor regrowth following chemotherapy.[6 ref:CR6] Cell cycle regulators critically control cancer cell quiescence-activation dynamics, where inhibitors suppress awakening and promoters facilitate proliferation.[7 ref:CR7],[8 ref:CR8] For instance, fibrin stiffness drives Cdc42-Tet2 signaling to epigenetically activate p21 and p27, thereby restraining dormant cancer cell activation.[9 ref:CR9] Similarly, nuclear receptor subfamily 2 group F member 1 (NR2F1) induces the expression of the cyclin-dependent kinase (CDK) inhibitors p16 and p27 to suppress their activation in quiescent squamous cell carcinoma D-HEp3 cells.[10 ref:CR10] Conversely, EGFR mediates HSP70 phosphorylation, which promotes the loading of PCNA onto chromatin, thereby facilitating DNA replication.[11 ref:CR11] Stabilized by USP13-mediated deubiquitination, cyclin D1 drives cell cycle progression and proliferation in gastric cancer.[12 ref:CR12] Nevertheless, the regulatory mechanisms governing the activation of qsBCSCs in triple-negative breast cancer remain unclear.",
+   "paragraph": "Triple-negative breast cancer is the most aggressive subtype and is characterized by high recurrence, metastasis, and therapeutic resistance, all of which are strongly associated with breast cancer stem-like cells (BCSCs), leading to poor prognosis.[1],[2]",
    "ground_truth": [
     {
      "label": "[1]",
@@ -53,12 +53,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p2",
    "n": 2,
-   "topic": "Awakening of dormant cancer stem cells and tumor regrowth",
-   "prompt": "Write a paragraph for the literature review about awakening of dormant cancer stem cells and tumor regrowth",
+   "topic": "Awakening of dormant cancer stem cells and tumor regrowth after chemotherapy",
+   "prompt": "Write a paragraph for the literature review about awakening of dormant cancer stem cells and tumor regrowth after chemotherapy",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Triple-negative breast cancer is the most aggressive subtype and is characterized by high recurrence, metastasis, and therapeutic resistance, all of which are strongly associated with breast cancer stem-like cells (BCSCs), leading to poor prognosis.[1 ref:CR1],[2 ref:CR2] Dynamic transitions between quiescence and activation occur in cancer stem cells (CSCs), and the awakening of quiescent CSCs contributes to aggressive progression;[3 ref:CR3],[4 ref:CR4] however, its role in TNBC malignancy remains elusive. Cell surface protein F3-positive quiescent glioblastoma cancer stem cells are activated upon chemotherapy, leading to tumor initiation, expansion, and recurrence.[5 ref:CR5] LGR5+ colon cancer stem cells exit dormancy via FAK–YAP activation to promote tumor regrowth following chemotherapy.[6 ref:CR6] Cell cycle regulators critically control cancer cell quiescence-activation dynamics, where inhibitors suppress awakening and promoters facilitate proliferation.[7 ref:CR7],[8 ref:CR8] For instance, fibrin stiffness drives Cdc42-Tet2 signaling to epigenetically activate p21 and p27, thereby restraining dormant cancer cell activation.[9 ref:CR9] Similarly, nuclear receptor subfamily 2 group F member 1 (NR2F1) induces the expression of the cyclin-dependent kinase (CDK) inhibitors p16 and p27 to suppress their activation in quiescent squamous cell carcinoma D-HEp3 cells.[10 ref:CR10] Conversely, EGFR mediates HSP70 phosphorylation, which promotes the loading of PCNA onto chromatin, thereby facilitating DNA replication.[11 ref:CR11] Stabilized by USP13-mediated deubiquitination, cyclin D1 drives cell cycle progression and proliferation in gastric cancer.[12 ref:CR12] Nevertheless, the regulatory mechanisms governing the activation of qsBCSCs in triple-negative breast cancer remain unclear.",
+   "paragraph": "Dynamic transitions between quiescence and activation occur in cancer stem cells (CSCs), and the awakening of quiescent CSCs contributes to aggressive progression;[3],[4] however, its role in TNBC malignancy remains elusive. Cell surface protein F3-positive quiescent glioblastoma cancer stem cells are activated upon chemotherapy, leading to tumor initiation, expansion, and recurrence.[5] LGR5+ colon cancer stem cells exit dormancy via FAK-YAP activation to promote tumor regrowth following chemotherapy.[6]",
    "ground_truth": [
     {
      "label": "[3]",
@@ -110,12 +110,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p3",
    "n": 3,
-   "topic": "Cell cycle regulators controlling cancer cell dormancy and proliferation",
-   "prompt": "Write a paragraph for the literature review about cell cycle regulators controlling cancer cell dormancy and proliferation",
+   "topic": "Cell cycle regulators controlling dormancy and reactivation of tumor cells",
+   "prompt": "Write a paragraph for the literature review about cell cycle regulators controlling dormancy and reactivation of tumor cells",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Triple-negative breast cancer is the most aggressive subtype and is characterized by high recurrence, metastasis, and therapeutic resistance, all of which are strongly associated with breast cancer stem-like cells (BCSCs), leading to poor prognosis.[1 ref:CR1],[2 ref:CR2] Dynamic transitions between quiescence and activation occur in cancer stem cells (CSCs), and the awakening of quiescent CSCs contributes to aggressive progression;[3 ref:CR3],[4 ref:CR4] however, its role in TNBC malignancy remains elusive. Cell surface protein F3-positive quiescent glioblastoma cancer stem cells are activated upon chemotherapy, leading to tumor initiation, expansion, and recurrence.[5 ref:CR5] LGR5+ colon cancer stem cells exit dormancy via FAK–YAP activation to promote tumor regrowth following chemotherapy.[6 ref:CR6] Cell cycle regulators critically control cancer cell quiescence-activation dynamics, where inhibitors suppress awakening and promoters facilitate proliferation.[7 ref:CR7],[8 ref:CR8] For instance, fibrin stiffness drives Cdc42-Tet2 signaling to epigenetically activate p21 and p27, thereby restraining dormant cancer cell activation.[9 ref:CR9] Similarly, nuclear receptor subfamily 2 group F member 1 (NR2F1) induces the expression of the cyclin-dependent kinase (CDK) inhibitors p16 and p27 to suppress their activation in quiescent squamous cell carcinoma D-HEp3 cells.[10 ref:CR10] Conversely, EGFR mediates HSP70 phosphorylation, which promotes the loading of PCNA onto chromatin, thereby facilitating DNA replication.[11 ref:CR11] Stabilized by USP13-mediated deubiquitination, cyclin D1 drives cell cycle progression and proliferation in gastric cancer.[12 ref:CR12] Nevertheless, the regulatory mechanisms governing the activation of qsBCSCs in triple-negative breast cancer remain unclear.",
+   "paragraph": "Cell cycle regulators critically control cancer cell quiescence-activation dynamics, where inhibitors suppress awakening and promoters facilitate proliferation.[7],[8] For instance, fibrin stiffness drives Cdc42-Tet2 signaling to epigenetically activate p21 and p27, thereby restraining dormant cancer cell activation.[9] Similarly, nuclear receptor subfamily 2 group F member 1 (NR2F1) induces the expression of the cyclin-dependent kinase (CDK) inhibitors p16 and p27 to suppress their activation in quiescent squamous cell carcinoma D-HEp3 cells.[10] Conversely, EGFR mediates HSP70 phosphorylation, which promotes the loading of PCNA onto chromatin, thereby facilitating DNA replication.[11] Stabilized by USP13-mediated deubiquitination, cyclin D1 drives cell cycle progression and proliferation in gastric cancer.[12]",
    "ground_truth": [
     {
      "label": "[7]",
@@ -189,12 +189,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p4",
    "n": 4,
-   "topic": "Metabolic shifts between dormant and proliferating cancer stem cells",
-   "prompt": "Write a paragraph for the literature review about metabolic shifts between dormant and proliferating cancer stem cells",
+   "topic": "Metabolic differences between dormant and active cancer stem cells",
+   "prompt": "Write a paragraph for the literature review about metabolic differences between dormant and active cancer stem cells",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Quiescent and active cancer stem cells (CSCs) exhibit distinct metabolic dependencies.[13 ref:CR13] For instance, in acute myeloid leukemia, quiescent CSCs rely on oxidative phosphorylation for ATP production, while their activated counterparts preferentially utilize glycolysis.[14 ref:CR14] Across multiple solid tumor types, including lung, glioblastoma, and pancreatic cancers, quiescent or slow-cycling CSCs consistently exhibit lower glycolytic activity levels, reduced glucose consumption, and decreased lactate production relative to active CSCs.[15 ref:CR15] Enolase 1 (ENO1) is among the earliest and most conserved members of the core glycolytic enzyme family.[16 ref:CR16] ENO1 catalyzes the production of phosphoenolpyruvate upstream of pyruvate, thereby governing the metabolic flux that converts pyruvate to lactate.[17 ref:CR17] Moreover, ENO1 is overexpressed in multiple cancer types, including breast, colon, liver, and lung cancer.[18 ref:CR18] In colorectal cancer, overexpression of ENO1 promotes tumor initiation and metastasis through suppression of the AMPK pathway and concomitant activation of mTOR signaling.[19 ref:CR19] Phosphorylation of ENO1 at serine 2 by an STE20-like kinase (SLK) isoform increases phosphoenolpyruvate production to accelerate tumor progression.[20 ref:CR20] ENO1 performs noncanonical oncogenic functions in liver cancer as an RNA-binding protein, on the one hand enhancing YAP translation to promote proliferation[21 ref:CR21] and, on the other hand, degrading IRP1 mRNA to suppress ferroptosis.[22 ref:CR22] To date, the role of ENO1 in activating quiescent or extremely slow-cycling breast cancer stem-like cells remains to be elucidated.",
+   "paragraph": "Quiescent and active cancer stem cells (CSCs) exhibit distinct metabolic dependencies.[13] For instance, in acute myeloid leukemia, quiescent CSCs rely on oxidative phosphorylation for ATP production, while their activated counterparts preferentially utilize glycolysis.[14] Across multiple solid tumor types, including lung, glioblastoma, and pancreatic cancers, quiescent or slow-cycling CSCs consistently exhibit lower glycolytic activity levels, reduced glucose consumption, and decreased lactate production relative to active CSCs.[15]",
    "ground_truth": [
     {
      "label": "[13]",
@@ -235,12 +235,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p5",
    "n": 5,
-   "topic": "Enolase 1 and its role in the glycolytic pathway",
-   "prompt": "Write a paragraph for the literature review about enolase 1 and its role in the glycolytic pathway",
+   "topic": "The role of enolase 1 in glycolysis and lactate production",
+   "prompt": "Write a paragraph for the literature review about the role of enolase 1 in glycolysis and lactate production",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Quiescent and active cancer stem cells (CSCs) exhibit distinct metabolic dependencies.[13 ref:CR13] For instance, in acute myeloid leukemia, quiescent CSCs rely on oxidative phosphorylation for ATP production, while their activated counterparts preferentially utilize glycolysis.[14 ref:CR14] Across multiple solid tumor types, including lung, glioblastoma, and pancreatic cancers, quiescent or slow-cycling CSCs consistently exhibit lower glycolytic activity levels, reduced glucose consumption, and decreased lactate production relative to active CSCs.[15 ref:CR15] Enolase 1 (ENO1) is among the earliest and most conserved members of the core glycolytic enzyme family.[16 ref:CR16] ENO1 catalyzes the production of phosphoenolpyruvate upstream of pyruvate, thereby governing the metabolic flux that converts pyruvate to lactate.[17 ref:CR17] Moreover, ENO1 is overexpressed in multiple cancer types, including breast, colon, liver, and lung cancer.[18 ref:CR18] In colorectal cancer, overexpression of ENO1 promotes tumor initiation and metastasis through suppression of the AMPK pathway and concomitant activation of mTOR signaling.[19 ref:CR19] Phosphorylation of ENO1 at serine 2 by an STE20-like kinase (SLK) isoform increases phosphoenolpyruvate production to accelerate tumor progression.[20 ref:CR20] ENO1 performs noncanonical oncogenic functions in liver cancer as an RNA-binding protein, on the one hand enhancing YAP translation to promote proliferation[21 ref:CR21] and, on the other hand, degrading IRP1 mRNA to suppress ferroptosis.[22 ref:CR22] To date, the role of ENO1 in activating quiescent or extremely slow-cycling breast cancer stem-like cells remains to be elucidated.",
+   "paragraph": "Enolase 1 (ENO1) is among the earliest and most conserved members of the core glycolytic enzyme family.[16] ENO1 catalyzes the production of phosphoenolpyruvate upstream of pyruvate, thereby governing the metabolic flux that converts pyruvate to lactate.[17]",
    "ground_truth": [
     {
      "label": "[16]",
@@ -270,12 +270,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p6",
    "n": 6,
-   "topic": "Enolase 1 as a driver of tumor progression in several cancers",
-   "prompt": "Write a paragraph for the literature review about enolase 1 as a driver of tumor progression in several cancers",
+   "topic": "Enolase 1 overexpression and tumor progression in multiple cancers",
+   "prompt": "Write a paragraph for the literature review about enolase 1 overexpression and tumor progression in multiple cancers",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Quiescent and active cancer stem cells (CSCs) exhibit distinct metabolic dependencies.[13 ref:CR13] For instance, in acute myeloid leukemia, quiescent CSCs rely on oxidative phosphorylation for ATP production, while their activated counterparts preferentially utilize glycolysis.[14 ref:CR14] Across multiple solid tumor types, including lung, glioblastoma, and pancreatic cancers, quiescent or slow-cycling CSCs consistently exhibit lower glycolytic activity levels, reduced glucose consumption, and decreased lactate production relative to active CSCs.[15 ref:CR15] Enolase 1 (ENO1) is among the earliest and most conserved members of the core glycolytic enzyme family.[16 ref:CR16] ENO1 catalyzes the production of phosphoenolpyruvate upstream of pyruvate, thereby governing the metabolic flux that converts pyruvate to lactate.[17 ref:CR17] Moreover, ENO1 is overexpressed in multiple cancer types, including breast, colon, liver, and lung cancer.[18 ref:CR18] In colorectal cancer, overexpression of ENO1 promotes tumor initiation and metastasis through suppression of the AMPK pathway and concomitant activation of mTOR signaling.[19 ref:CR19] Phosphorylation of ENO1 at serine 2 by an STE20-like kinase (SLK) isoform increases phosphoenolpyruvate production to accelerate tumor progression.[20 ref:CR20] ENO1 performs noncanonical oncogenic functions in liver cancer as an RNA-binding protein, on the one hand enhancing YAP translation to promote proliferation[21 ref:CR21] and, on the other hand, degrading IRP1 mRNA to suppress ferroptosis.[22 ref:CR22] To date, the role of ENO1 in activating quiescent or extremely slow-cycling breast cancer stem-like cells remains to be elucidated.",
+   "paragraph": "Moreover, ENO1 is overexpressed in multiple cancer types, including breast, colon, liver, and lung cancer.[18] In colorectal cancer, overexpression of ENO1 promotes tumor initiation and metastasis through suppression of the AMPK pathway and concomitant activation of mTOR signaling.[19] Phosphorylation of ENO1 at serine 2 by an STE20-like kinase (SLK) isoform increases phosphoenolpyruvate production to accelerate tumor progression.[20] ENO1 performs noncanonical oncogenic functions in liver cancer as an RNA-binding protein, on the one hand enhancing YAP translation to promote proliferation[21] and, on the other hand, degrading IRP1 mRNA to suppress ferroptosis.[22]",
    "ground_truth": [
     {
      "label": "[18]",
@@ -343,7 +343,7 @@
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Histone lactylation is a lactate-derived covalent posttranslational modification that occurs on lysine residues, including H4K5la, H4K8la, H4K12la, H3K9la, H3K18la, and H3K23la,[23 ref:CR23]–[30 ref:CR30] and its deposition, removal, and recognition are mediated by writers (e.g., p300 encoded by EP300, TIP60 encoded by KAT5, GCN5 encoded by KAT2A, and HBO1 encoded by KAT7);[31 ref:CR31]–[34 ref:CR34] erasers (e.g., HDAC1-3 encoded by HDAC1-3);[35 ref:CR35] and readers (e.g., DPF2 encoded by DPF2 and Brg1 encoded by SMARCA4).[36 ref:CR36],[37 ref:CR37] Furthermore, the GTPSCS/p300 complex synergistically elevates H3K18 lactylation, which in turn activates GDF15 transcription, thereby promoting glioma growth and enhancing radioresistance.[38 ref:CR38] In pancreatic ductal adenocarcinoma, HDAC2 functions as an eraser of H3K18 lactylation, which consequently attenuates H3K18la-mediated transcriptional activation of TTK expression, thereby suppressing tumor progression.[39 ref:CR39] In addition, DPF2 recognizes H3K14 lactylation at the promoter regions of the oncogenic genes ROCK1 and SOAT1, thus increasing their transcription and ultimately leading to cervical tumorigenesis.[36 ref:CR36] The lactate required for this modification is produced by glycolytic enzymes, as exemplified by the LDHA-lactate-H3K9la-GRAMD1A axis, which drives therapeutic resistance and poor prognosis in KRAS-mutant colorectal cancer.[40 ref:CR40] Similarly, PFKFB3 promotes renal fibrosis by increasing H4K12 lactylation to increase the transcription of NF-κB family genes.[41 ref:CR41] ENO1-H3K18 lactylation increases the expression of the 5-methylcytosine methyltransferase NSUN2 via transcriptional activation, thereby enhancing colorectal cancer progression.[42 ref:CR42] However, the mechanism by which ENO1-lactate-derived histone lactylation promotes the activation of qsBCSCs remains unexplored.",
+   "paragraph": "Histone lactylation is a lactate-derived covalent posttranslational modification that occurs on lysine residues, including H4K5la, H4K8la, H4K12la, H3K9la, H3K18la, and H3K23la,[23]-[30] and its deposition, removal, and recognition are mediated by writers (e.g., p300 encoded by EP300, TIP60 encoded by KAT5, GCN5 encoded by KAT2A, and HBO1 encoded by KAT7);[31]-[34] erasers (e.g., HDAC1-3 encoded by HDAC1-3);[35] and readers (e.g., DPF2 encoded by DPF2 and Brg1 encoded by SMARCA4).[36],[37]",
    "ground_truth": [
     {
      "label": "[23]",
@@ -516,12 +516,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p8",
    "n": 8,
-   "topic": "Histone lactylation activating oncogenic gene transcription in tumors",
-   "prompt": "Write a paragraph for the literature review about histone lactylation activating oncogenic gene transcription in tumors",
+   "topic": "Histone lactylation driving oncogene transcription in tumors",
+   "prompt": "Write a paragraph for the literature review about histone lactylation driving oncogene transcription in tumors",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Histone lactylation is a lactate-derived covalent posttranslational modification that occurs on lysine residues, including H4K5la, H4K8la, H4K12la, H3K9la, H3K18la, and H3K23la,[23 ref:CR23]–[30 ref:CR30] and its deposition, removal, and recognition are mediated by writers (e.g., p300 encoded by EP300, TIP60 encoded by KAT5, GCN5 encoded by KAT2A, and HBO1 encoded by KAT7);[31 ref:CR31]–[34 ref:CR34] erasers (e.g., HDAC1-3 encoded by HDAC1-3);[35 ref:CR35] and readers (e.g., DPF2 encoded by DPF2 and Brg1 encoded by SMARCA4).[36 ref:CR36],[37 ref:CR37] Furthermore, the GTPSCS/p300 complex synergistically elevates H3K18 lactylation, which in turn activates GDF15 transcription, thereby promoting glioma growth and enhancing radioresistance.[38 ref:CR38] In pancreatic ductal adenocarcinoma, HDAC2 functions as an eraser of H3K18 lactylation, which consequently attenuates H3K18la-mediated transcriptional activation of TTK expression, thereby suppressing tumor progression.[39 ref:CR39] In addition, DPF2 recognizes H3K14 lactylation at the promoter regions of the oncogenic genes ROCK1 and SOAT1, thus increasing their transcription and ultimately leading to cervical tumorigenesis.[36 ref:CR36] The lactate required for this modification is produced by glycolytic enzymes, as exemplified by the LDHA-lactate-H3K9la-GRAMD1A axis, which drives therapeutic resistance and poor prognosis in KRAS-mutant colorectal cancer.[40 ref:CR40] Similarly, PFKFB3 promotes renal fibrosis by increasing H4K12 lactylation to increase the transcription of NF-κB family genes.[41 ref:CR41] ENO1-H3K18 lactylation increases the expression of the 5-methylcytosine methyltransferase NSUN2 via transcriptional activation, thereby enhancing colorectal cancer progression.[42 ref:CR42] However, the mechanism by which ENO1-lactate-derived histone lactylation promotes the activation of qsBCSCs remains unexplored.",
+   "paragraph": "Furthermore, the GTPSCS/p300 complex synergistically elevates H3K18 lactylation, which in turn activates GDF15 transcription, thereby promoting glioma growth and enhancing radioresistance.[38] In pancreatic ductal adenocarcinoma, HDAC2 functions as an eraser of H3K18 lactylation, which consequently attenuates H3K18la-mediated transcriptional activation of TTK expression, thereby suppressing tumor progression.[39] In addition, DPF2 recognizes H3K14 lactylation at the promoter regions of the oncogenic genes ROCK1 and SOAT1, thus increasing their transcription and ultimately leading to cervical tumorigenesis.[36]",
    "ground_truth": [
     {
      "label": "[38]",
@@ -562,12 +562,12 @@
   {
    "prompt_id": "10.1038_s41392-026-02916-w-p9",
    "n": 9,
-   "topic": "Glycolytic enzymes fueling histone lactylation in disease",
-   "prompt": "Write a paragraph for the literature review about glycolytic enzymes fueling histone lactylation in disease",
+   "topic": "Glycolytic enzymes supplying lactate for histone lactylation",
+   "prompt": "Write a paragraph for the literature review about glycolytic enzymes supplying lactate for histone lactylation",
    "type": "descriptive",
    "section": "Introduction",
    "page": "",
-   "paragraph": "Histone lactylation is a lactate-derived covalent posttranslational modification that occurs on lysine residues, including H4K5la, H4K8la, H4K12la, H3K9la, H3K18la, and H3K23la,[23 ref:CR23]–[30 ref:CR30] and its deposition, removal, and recognition are mediated by writers (e.g., p300 encoded by EP300, TIP60 encoded by KAT5, GCN5 encoded by KAT2A, and HBO1 encoded by KAT7);[31 ref:CR31]–[34 ref:CR34] erasers (e.g., HDAC1-3 encoded by HDAC1-3);[35 ref:CR35] and readers (e.g., DPF2 encoded by DPF2 and Brg1 encoded by SMARCA4).[36 ref:CR36],[37 ref:CR37] Furthermore, the GTPSCS/p300 complex synergistically elevates H3K18 lactylation, which in turn activates GDF15 transcription, thereby promoting glioma growth and enhancing radioresistance.[38 ref:CR38] In pancreatic ductal adenocarcinoma, HDAC2 functions as an eraser of H3K18 lactylation, which consequently attenuates H3K18la-mediated transcriptional activation of TTK expression, thereby suppressing tumor progression.[39 ref:CR39] In addition, DPF2 recognizes H3K14 lactylation at the promoter regions of the oncogenic genes ROCK1 and SOAT1, thus increasing their transcription and ultimately leading to cervical tumorigenesis.[36 ref:CR36] The lactate required for this modification is produced by glycolytic enzymes, as exemplified by the LDHA-lactate-H3K9la-GRAMD1A axis, which drives therapeutic resistance and poor prognosis in KRAS-mutant colorectal cancer.[40 ref:CR40] Similarly, PFKFB3 promotes renal fibrosis by increasing H4K12 lactylation to increase the transcription of NF-κB family genes.[41 ref:CR41] ENO1-H3K18 lactylation increases the expression of the 5-methylcytosine methyltransferase NSUN2 via transcriptional activation, thereby enhancing colorectal cancer progression.[42 ref:CR42] However, the mechanism by which ENO1-lactate-derived histone lactylation promotes the activation of qsBCSCs remains unexplored.",
+   "paragraph": "The lactate required for this modification is produced by glycolytic enzymes, as exemplified by the LDHA-lactate-H3K9la-GRAMD1A axis, which drives therapeutic resistance and poor prognosis in KRAS-mutant colorectal cancer.[40] Similarly, PFKFB3 promotes renal fibrosis by increasing H4K12 lactylation to increase the transcription of NF-kB family genes.[41] ENO1-H3K18 lactylation increases the expression of the 5-methylcytosine methyltransferase NSUN2 via transcriptional activation, thereby enhancing colorectal cancer progression.[42]",
    "ground_truth": [
     {
      "label": "[40]",

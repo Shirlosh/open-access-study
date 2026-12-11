@@ -23,7 +23,8 @@ python toolkit/skills/extract-review-prompts/scripts/prepare_article.py <doi>
 
 It creates `data/articles/<field>/<key>/` with the full text (`source.xml|pdf|html`), `text.md` (plain text; PDF pages are marked `<!-- page N -->`) and `meta.json` (article details and its reference list with DOIs).
 
-- If it prints `text: missing`, stop: tell the user to download the PDF by hand, save it in that folder as `source.pdf`, and run Step 1 again.
+- It gets the full text through each publisher's official route for scripts (`scripts/fetch_fulltext.py`): Europe PMC, the Elsevier API (`ELSEVIER_API_KEY` in `.env`), the Wiley TDM API (`WILEY_TDM_TOKEN`), the publisher's text-mining links in Crossref, then open-access PDF links. It identifies itself honestly and never pretends to be a browser.
+- If it prints `text: missing`, it lists every route it tried and why each failed. Stop and tell the user: a missing key goes in `.env` (the user creates it; never ask for it in chat), otherwise the user saves the PDF in that folder as `source.pdf`. Then run Step 1 again. Never try to get around a publisher's block.
 - If `text.md` looks broken, read `source.pdf` directly with the Read tool.
 
 **Screen the article.** Exclude it (do not invent topics) when it has no part that reviews earlier work, or no in-text citations there (e.g. a business plan, report, editorial or data note). To exclude, write `prompts.draft.json` with `"status": "excluded"`, a one-sentence `"exclude_reason"` and empty `"prompts"`, then run Step 6.
@@ -37,12 +38,15 @@ Use only the parts that review earlier work: **Introduction, Background, Literat
 Go through the review from start to end and write down each topic the authors build from the literature: each topic they would have needed to read up on. A topic can be a paragraph, a few neighbouring paragraphs, or (in dense science introductions) one sentence with its group of citations.
 
 Then keep the **core topics, at most 10**:
-- **one idea per topic, kept simple**: when a passage holds two different ideas, make two topics, even if they share the same paragraph and many cited papers (e.g. "Student attitudes and ambivalence toward generative AI" and "Benefits and risks of generative AI for student learning"). Closely tied parts of one idea stay together (benefits and risks of the same thing are one idea);
+- **one idea per topic, kept simple**: when a passage holds two different ideas, make two topics, even if they share the same paragraph and many cited papers (e.g. "Parent attitudes toward childhood vaccination" and "Benefits and risks of childhood vaccination"). Closely tied parts of one idea stay together (benefits and risks of the same thing are one idea);
 - **merge** only what is really the same idea said twice, or neighbouring theoretical topics that each rest on one paper and form one argument; if there are more than 10 ideas, merge the closest pair: neighbouring sentences about the same thing (e.g. a method and the problem it solves), never two different subjects;
 - **split** a paragraph that covers two unrelated subjects into two topics;
 - a topic that comes back later in the review (same citations) is one topic: give both paragraphs, page e.g. `"2, 5"`;
-- **drop** requests that are not about earlier literature: the research gap, the study's aim, its contribution, its own data or method;
-- **drop** topics with no cited paper in the reference list (only the authors' own claims, which is often the case for the research gap).
+- **drop** requests that are not about earlier literature: the study's aim, its contribution, its own data or method;
+- **no citations, no prompt.** Every prompt must have at least one cited paper, because the cited papers are the ground truth we score the tools against. Drop any topic whose sentences cite no paper in the reference list, even when it is a real subject the author could have asked an AI about.
+  - This is usually the **research gap**: e.g. "Most studies have looked at urban workers ... Little is known about whether rural workers respond differently." It talks about the literature but names no paper, so it gives no prompt.
+  - If a gap passage does cite papers, keep only what those papers are about as the topic, not the gap itself.
+  - Mention dropped uncited topics in `notes` in one line (e.g. "Research gap on p3 (rural vs urban workers) dropped: no citations").
 
 Keep them **in the order they appear**. A short review gives fewer topics: fine, say why in `notes`. Fewer than 3 is an error.
 
@@ -59,7 +63,7 @@ The topic must complete the sentence "Write a paragraph for the literature revie
 - the angle may simply be the subject's usual setting when that is what the paragraph stresses ("for neuromorphic vision"); an uncited sentence of the paragraph may supply the angle, but the subject must come from cited sentences;
 - add the angle **only when the paragraph makes that link** (it applies the subject to the article's problem); if the paragraph only describes the subject in general, keep it general;
 - a short list of 2-3 **closely related** items is fine ("Academic achievement, academic self-concept and motivation"); do not join unrelated subjects;
-- named theories and concepts are kept as they are ("possible selves", "self-authorship", "epistemic agency") and, where the paragraph applies them, followed by the angle ("Self-authorship and intellectual independence in AI-supported learning");
+- named theories and concepts are kept as they are ("self-efficacy", "cognitive load", "social capital") and, where the paragraph applies them, followed by the angle ("Cognitive load in online video lectures");
 - not a list of details from the paragraph.
 
 Good (clear) vs too complex:
@@ -88,8 +92,8 @@ Check each topic: would a researcher in the field understand it at a glance, wit
 - English.
 
 Mark each topic's **type**:
-- `descriptive`: background on a phenomenon, field, practice or earlier findings (e.g. "The evolution of AI applications in higher education", "The role of enolase 1 in cancer");
-- `theoretical`: a named theory, model or concept used as the study's framework (e.g. "Student identity, possible selves and identity-based motivation"). In science articles most topics are descriptive; mark one theoretical only for a named theory or model the study builds on (e.g. "Self-determination theory", "Marcus theory of electron transfer"), not for a device mechanism or method.
+- `descriptive`: background on a phenomenon, field, practice or earlier findings (e.g. "The evolution of telemedicine in rural health care", "The role of gut microbiota in obesity");
+- `theoretical`: a named theory, model or concept used as the study's framework (e.g. "Self-efficacy and social cognitive theory in teacher training"). In science articles most topics are descriptive; mark one theoretical only for a named theory or model the study builds on (e.g. "Self-determination theory", "Marcus theory of electron transfer"), not for a device mechanism or method.
 
 ## Step 5. List the cited papers and save the draft
 
@@ -111,7 +115,7 @@ Write `data/articles/<field>/<key>/prompts.draft.json`:
   "prompts": [
     {
       "n": 1,
-      "topic": "Student attitudes and ambivalence toward generative AI",
+      "topic": "Parent attitudes toward childhood vaccination",
       "type": "descriptive",
       "section": "Literature review",
       "page": "4",
@@ -126,12 +130,14 @@ Write `data/articles/<field>/<key>/prompts.draft.json`:
 
 `page`: the PDF page (from `<!-- page N -->`), e.g. `"4"` or `"4-5"`; empty for XML and HTML articles.
 
+`paragraph`: when several topics come from one paragraph, give each topic **only its own sentences** (the sentences with its citations, plus an uncited sentence only if it gives the angle), so each topic can be traced to its exact text.
+
 ## Step 6. Check and save
 
 ```
 python toolkit/skills/extract-review-prompts/scripts/finalize_prompts.py data/articles/<field>/<key> [--prompts-dir data/prompts]
 ```
-For a test run set `--prompts-dir` to `toolkit/skills/extract-review-prompts/test/results`.
+For a test run set `--prompts-dir` to the results folder of the current test version, e.g. `toolkit/skills/extract-review-prompts/test/v3-simple-prompts/results`.
 
 It finds the DOI and OA status of every cited paper and checks the rules.
 - `ERROR` lines must be fixed: edit the draft and run again, up to 3 times. If an error still cannot be fixed, tell the user.

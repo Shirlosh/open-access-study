@@ -1,0 +1,25 @@
+# Downloaded articles: large files, kept local
+data/articles/**/*.pdf
+data/articles/**/*.html
+data/articles/**/*.xml
+data/articles/**/text.md
+
+# Local Claude Code settings (may contain personal paths or keys)
+.claude/settings.local.json
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+~$*
+
+# Claude Code project folder (skill pointers, local settings)
+.claude/

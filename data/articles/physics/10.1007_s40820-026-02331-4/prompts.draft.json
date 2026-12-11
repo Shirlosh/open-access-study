@@ -3,79 +3,69 @@
   "lit_review_sections": [
     "Introduction"
   ],
-  "notes": "Science article with only an Introduction reviewing earlier work (paragraphs 1-3, refs 1-45); paragraphs 4-5 state the study's own device and results and are dropped. The materials passage (defect engineering, oxygen-vacancy oxides and their carrier-control problems, refs 36-42) is kept as one topic (benefits and risks of the same thing), which also keeps the count at 10.",
+  "notes": "Only an Introduction reviews earlier work (3 cited paragraphs); the 4th-5th paragraphs describe the study's own device and results and were dropped. Eleven cited ideas were found; the two opening sentences (neuromorphic computing beyond von Neumann [1-3] and memristors as its hardware platform [4-8]) were merged as a method and the problem it solves, to keep 10. Uncited closing sentences of paragraphs 2 and 3 (remaining obstacles; key challenge for all-optical memristors) dropped: no citations. The uncited sentence on oxygen-vacancy-rich transition-metal oxides is kept in topic 8 as the angle.",
   "prompts": [
     {
       "n": 1,
-      "topic": "Neuromorphic computing as an alternative to von Neumann architectures",
+      "topic": "Memristor-based neuromorphic computing beyond von Neumann architectures",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
-      "paragraph": "Neuromorphic computing has emerged as a promising paradigm for overcoming the intrinsic limitations of conventional von Neumann architectures in energy efficiency and parallelism [[1 ref:CR1]–[3 ref:CR3]].",
+      "paragraph": "Neuromorphic computing has emerged as a promising paradigm for overcoming the intrinsic limitations of conventional von Neumann architectures in energy efficiency and parallelism [[1 ref:CR1]–[3 ref:CR3]]. By emulating synaptic plasticity in biological neural systems at the hardware level, memristors provide a fundamental device platform for efficient and massively parallel brain-inspired computing systems [[4 ref:CR4]–[8 ref:CR8]].",
       "cited": [
         {
           "label": "[1]",
           "ref_id": "ref:CR1",
-          "reference": "1. F. Aguirre, A. Sebastian, M. Le Gallo, W. Song, T. Wang et al., Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15 , 1974 (2024). 10.1038/s41467-024-45670-9",
+          "reference": "F. Aguirre, A. Sebastian, M. Le Gallo, W. Song, T. Wang et al., Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15 , 1974 (2024). 10.1038/s41467-024-45670-9",
           "doi": "10.1038/s41467-024-45670-9"
         },
         {
           "label": "[2]",
           "ref_id": "ref:CR2",
-          "reference": "2. Z. Jiang, H. Zhao, J. Tang, Y. Lu, Q. Qin et al., Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence. Nat. Mater. 25 , 1110–1124 (2026). 10.1038/s41563-026-02600-y",
+          "reference": "Z. Jiang, H. Zhao, J. Tang, Y. Lu, Q. Qin et al., Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence. Nat. Mater. 25 , 1110–1124 (2026). 10.1038/s41563-026-02600-y",
           "doi": "10.1038/s41563-026-02600-y"
         },
         {
           "label": "[3]",
           "ref_id": "ref:CR3",
-          "reference": "3. M. Martemucci, F. Rummens, Y. Malot, T. Hirtzlin, O. Guille et al., A ferroelectric–memristor memory for both training and inference. Nat. Electron. 8 , 921–933 (2025). 10.1038/s41928-025-01454-7",
+          "reference": "M. Martemucci, F. Rummens, Y. Malot, T. Hirtzlin, O. Guille et al., A ferroelectric–memristor memory for both training and inference. Nat. Electron. 8 , 921–933 (2025). 10.1038/s41928-025-01454-7",
           "doi": "10.1038/s41928-025-01454-7"
-        }
-      ]
-    },
-    {
-      "n": 2,
-      "topic": "Memristors as artificial synapses for brain-inspired computing",
-      "type": "descriptive",
-      "section": "Introduction",
-      "page": "",
-      "paragraph": "By emulating synaptic plasticity in biological neural systems at the hardware level, memristors provide a fundamental device platform for efficient and massively parallel brain-inspired computing systems [[4 ref:CR4]–[8 ref:CR8]].",
-      "cited": [
+        },
         {
           "label": "[4]",
           "ref_id": "ref:CR4",
-          "reference": "4. Y. Zhang, L. Chu, W. Li, A fully-integrated memristor chip for edge learning. Nano-Micro Lett. 16 (1), 166 (2024). 10.1007/s40820-024-01368-7",
+          "reference": "Y. Zhang, L. Chu, W. Li, A fully-integrated memristor chip for edge learning. Nano-Micro Lett. 16 (1), 166 (2024). 10.1007/s40820-024-01368-7",
           "doi": "10.1007/s40820-024-01368-7"
         },
         {
           "label": "[5]",
           "ref_id": "ref:CR5",
-          "reference": "5. Z. Liu, J. Mei, J. Tang, M. Xu, B. Gao et al., A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8 (4), 362–372 (2025). 10.1038/s41928-025-01340-2",
+          "reference": "Z. Liu, J. Mei, J. Tang, M. Xu, B. Gao et al., A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8 (4), 362–372 (2025). 10.1038/s41928-025-01340-2",
           "doi": "10.1038/s41928-025-01340-2"
         },
         {
           "label": "[6]",
           "ref_id": "ref:CR6",
-          "reference": "6. Y. Kim, J.H. Baek, I.H. Im, D.H. Lee, M.H. Park et al., Two-terminal neuromorphic devices for spiking neural networks: neurons, synapses, and array integration. ACS Nano 18 (51), 34531–34571 (2024). 10.1021/acsnano.4c12884",
+          "reference": "Y. Kim, J.H. Baek, I.H. Im, D.H. Lee, M.H. Park et al., Two-terminal neuromorphic devices for spiking neural networks: neurons, synapses, and array integration. ACS Nano 18 (51), 34531–34571 (2024). 10.1021/acsnano.4c12884",
           "doi": "10.1021/acsnano.4c12884"
         },
         {
           "label": "[7]",
           "ref_id": "ref:CR7",
-          "reference": "7. D. Yang, Y. Lin, W. Meng, Z. Wang, H. Li et al., Relaxor antiferroelectric dynamics for neuromorphic computing. Adv. Mater. 37 (27), 2419204 (2025). 10.1002/adma.202419204",
+          "reference": "D. Yang, Y. Lin, W. Meng, Z. Wang, H. Li et al., Relaxor antiferroelectric dynamics for neuromorphic computing. Adv. Mater. 37 (27), 2419204 (2025). 10.1002/adma.202419204",
           "doi": "10.1002/adma.202419204"
         },
         {
           "label": "[8]",
           "ref_id": "ref:CR8",
-          "reference": "8. Y. Chen, J. Xia, Y. Qu, H. Zhang, T. Mei et al., Ephaptic coupling in ultralow-power ion-gel nanofiber artificial synapses for enhanced working memory. Adv. Mater. 37 (16), 2419013 (2025). 10.1002/adma.202419013",
+          "reference": "Y. Chen, J. Xia, Y. Qu, H. Zhang, T. Mei et al., Ephaptic coupling in ultralow-power ion-gel nanofiber artificial synapses for enhanced working memory. Adv. Mater. 37 (16), 2419013 (2025). 10.1002/adma.202419013",
           "doi": "10.1002/adma.202419013"
         }
       ]
     },
     {
-      "n": 3,
-      "topic": "In-sensor computing for intelligent visual perception",
+      "n": 2,
+      "topic": "In-sensor computing for intelligent machine vision",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
@@ -84,31 +74,31 @@
         {
           "label": "[9]",
           "ref_id": "ref:CR9",
-          "reference": "9. Y. Chai, In-sensor computing for machine vision. Nature 579 (7797), 32–33 (2020). 10.1038/d41586-020-00592-6",
+          "reference": "Y. Chai, In-sensor computing for machine vision. Nature 579 (7797), 32–33 (2020). 10.1038/d41586-020-00592-6",
           "doi": "10.1038/d41586-020-00592-6"
         },
         {
           "label": "[10]",
           "ref_id": "ref:CR10",
-          "reference": "10. H. Huang, X. Liang, Y. Wang, J. Tang, Y. Li et al., Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing. Nat. Nanotechnol. 20 (1), 93–103 (2025). 10.1038/s41565-024-01794-z",
+          "reference": "H. Huang, X. Liang, Y. Wang, J. Tang, Y. Li et al., Fully integrated multi-mode optoelectronic memristor array for diversified in-sensor computing. Nat. Nanotechnol. 20 (1), 93–103 (2025). 10.1038/s41565-024-01794-z",
           "doi": "10.1038/s41565-024-01794-z"
         },
         {
           "label": "[11]",
           "ref_id": "ref:CR11",
-          "reference": "11. Y. Yang, W. Ran, Y. Li, Y. Chen, D. Chen et al., Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics. Nat. Commun. 16 , 5665 (2025). 10.1038/s41467-025-61361-5",
+          "reference": "Y. Yang, W. Ran, Y. Li, Y. Chen, D. Chen et al., Multi-dimensional visual information processing under complex light environments using time-evolved polarization-sensitive synaptic electronics. Nat. Commun. 16 , 5665 (2025). 10.1038/s41467-025-61361-5",
           "doi": "10.1038/s41467-025-61361-5"
         },
         {
           "label": "[12]",
           "ref_id": "ref:CR12",
-          "reference": "12. Y. Yang, Y. Wang, C. Zhu, Z. Xie, Z. Qin et al., Bioinspired and biointegrated vision for artificial sight convergence. Nat. Rev. Bioeng. 3 (11), 939–954 (2025). 10.1038/s44222-025-00324-3",
+          "reference": "Y. Yang, Y. Wang, C. Zhu, Z. Xie, Z. Qin et al., Bioinspired and biointegrated vision for artificial sight convergence. Nat. Rev. Bioeng. 3 (11), 939–954 (2025). 10.1038/s44222-025-00324-3",
           "doi": "10.1038/s44222-025-00324-3"
         }
       ]
     },
     {
-      "n": 4,
+      "n": 3,
       "topic": "Optoelectronic memristors for neuromorphic vision systems",
       "type": "descriptive",
       "section": "Introduction",
@@ -118,43 +108,43 @@
         {
           "label": "[13]",
           "ref_id": "ref:CR13",
-          "reference": "13. B.H. Jeong, J. Lee, M. Ku, J. Lee, D. Kim et al., RGB color-discriminable photonic synapse for neuromorphic vision system. Nano-Micro Lett. 17 (1), 78 (2024). 10.1007/s40820-024-01579-y",
+          "reference": "B.H. Jeong, J. Lee, M. Ku, J. Lee, D. Kim et al., RGB color-discriminable photonic synapse for neuromorphic vision system. Nano-Micro Lett. 17 (1), 78 (2024). 10.1007/s40820-024-01579-y",
           "doi": "10.1007/s40820-024-01579-y"
         },
         {
           "label": "[14]",
           "ref_id": "ref:CR14",
-          "reference": "14. Y. Wang, Y. Zha, C. Bao, F. Hu, Y. Di et al., Monolithic 2D perovskites enabled artificial photonic synapses for neuromorphic vision sensors. Adv. Mater. 36 (18), 2311524 (2024). 10.1002/adma.202311524",
+          "reference": "Y. Wang, Y. Zha, C. Bao, F. Hu, Y. Di et al., Monolithic 2D perovskites enabled artificial photonic synapses for neuromorphic vision sensors. Adv. Mater. 36 (18), 2311524 (2024). 10.1002/adma.202311524",
           "doi": "10.1002/adma.202311524"
         },
         {
           "label": "[15]",
           "ref_id": "ref:CR15",
-          "reference": "15. M. Dong, Y. Zhang, J. Zhu, X. Zhu, J. Zhao et al., All-in-one 2D molecular crystal optoelectronic synapse for polarization-sensitive neuromorphic visual system. Adv. Mater. 36 (40), 2409550 (2024). 10.1002/adma.202409550",
+          "reference": "M. Dong, Y. Zhang, J. Zhu, X. Zhu, J. Zhao et al., All-in-one 2D molecular crystal optoelectronic synapse for polarization-sensitive neuromorphic visual system. Adv. Mater. 36 (40), 2409550 (2024). 10.1002/adma.202409550",
           "doi": "10.1002/adma.202409550"
         },
         {
           "label": "[16]",
           "ref_id": "ref:CR16",
-          "reference": "16. Z. Wang, G. Zhang, X. Zhang, C. Wu, Z. Xia et al., Polarization-sensitive artificial optoelectronic synapse based on anisotropic β-Ga 2 O 3 single crystal for neuromorphic vision systems and information encryption. Adv. Opt. Mater. 12 (29), 2401256 (2024). 10.1002/adom.202401256",
+          "reference": "Z. Wang, G. Zhang, X. Zhang, C. Wu, Z. Xia et al., Polarization-sensitive artificial optoelectronic synapse based on anisotropic β-Ga 2 O 3 single crystal for neuromorphic vision systems and information encryption. Adv. Opt. Mater. 12 (29), 2401256 (2024). 10.1002/adom.202401256",
           "doi": "10.1002/adom.202401256"
         },
         {
           "label": "[17]",
           "ref_id": "ref:CR17",
-          "reference": "17. T. Guo, B. Zhang, X. Wang, Y. Xiao, B. Sun et al., Broadband optoelectronic synapse enables compact monolithic neuromorphic machine vision for information processing. Adv. Funct. Mater. 33 (49), 2303879 (2023). 10.1002/adfm.202303879",
+          "reference": "T. Guo, B. Zhang, X. Wang, Y. Xiao, B. Sun et al., Broadband optoelectronic synapse enables compact monolithic neuromorphic machine vision for information processing. Adv. Funct. Mater. 33 (49), 2303879 (2023). 10.1002/adfm.202303879",
           "doi": "10.1002/adfm.202303879"
         },
         {
           "label": "[18]",
           "ref_id": "ref:CR18",
-          "reference": "18. J. Zhao, D. Liu, K. Zhao, J. Wang, Y. Shang et al., Optically controlled memristor enabling synergistic sensing-memory-computing for neuromorphic vision systems. Adv. Mater. 38 (1), e11411 (2026). 10.1002/adma.202511411",
+          "reference": "J. Zhao, D. Liu, K. Zhao, J. Wang, Y. Shang et al., Optically controlled memristor enabling synergistic sensing-memory-computing for neuromorphic vision systems. Adv. Mater. 38 (1), e11411 (2026). 10.1002/adma.202511411",
           "doi": "10.1002/adma.202511411"
         }
       ]
     },
     {
-      "n": 5,
+      "n": 4,
       "topic": "Advantages of light-controlled over electrically controlled memristors",
       "type": "descriptive",
       "section": "Introduction",
@@ -164,32 +154,32 @@
         {
           "label": "[19]",
           "ref_id": "ref:CR19",
-          "reference": "19. Y. Wang, E. Liu, A. Gao, T. Cao, M. Long et al., Negative photoconductance in van der Waals heterostructure-based floating gate phototransistor. ACS Nano 12 (9), 9513–9520 (2018). 10.1021/acsnano.8b04885",
+          "reference": "Y. Wang, E. Liu, A. Gao, T. Cao, M. Long et al., Negative photoconductance in van der Waals heterostructure-based floating gate phototransistor. ACS Nano 12 (9), 9513–9520 (2018). 10.1021/acsnano.8b04885",
           "doi": "10.1021/acsnano.8b04885"
         },
         {
           "label": "[20]",
           "ref_id": "ref:CR20",
-          "reference": "20. Z. Gao, R. Jiang, M. Deng, C. Zhao, Z. Hong et al., Tunable negative and positive photoconductance in van der Waals heterostructure for image preprocessing. Adv. Mater. 36 (29), 2401585 (2024). 10.1002/adma.202401585",
+          "reference": "Z. Gao, R. Jiang, M. Deng, C. Zhao, Z. Hong et al., Tunable negative and positive photoconductance in van der Waals heterostructure for image preprocessing. Adv. Mater. 36 (29), 2401585 (2024). 10.1002/adma.202401585",
           "doi": "10.1002/adma.202401585"
         },
         {
           "label": "[21]",
           "ref_id": "ref:CR21",
-          "reference": "21. Z. Dang, F. Guo, Y. Zhao, K. Jin, W. Jie et al., Ferroelectric modulation of ReS 2 -based multifunctional optoelectronic neuromorphic devices for wavelength-selective artificial visual system. Adv. Funct. Mater. 34 (28), 2400105 (2024). 10.1002/adfm.202400105",
+          "reference": "Z. Dang, F. Guo, Y. Zhao, K. Jin, W. Jie et al., Ferroelectric modulation of ReS 2 -based multifunctional optoelectronic neuromorphic devices for wavelength-selective artificial visual system. Adv. Funct. Mater. 34 (28), 2400105 (2024). 10.1002/adfm.202400105",
           "doi": "10.1002/adfm.202400105"
         },
         {
           "label": "[22]",
           "ref_id": "ref:CR22",
-          "reference": "22. B. Dang, T. Zhang, X. Wu, K. Liu, R. Huang et al., Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array. Nat. Electron. 7 (11), 991–1003 (2024). 10.1038/s41928-024-01280-3",
+          "reference": "B. Dang, T. Zhang, X. Wu, K. Liu, R. Huang et al., Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array. Nat. Electron. 7 (11), 991–1003 (2024). 10.1038/s41928-024-01280-3",
           "doi": "10.1038/s41928-024-01280-3"
         }
       ]
     },
     {
-      "n": 6,
-      "topic": "Limitations of combined electrical and optical programming in optoelectronic memristors",
+      "n": 5,
+      "topic": "Drawbacks of combined electrical and optical programming in optoelectronic memristors",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
@@ -198,38 +188,38 @@
         {
           "label": "[23]",
           "ref_id": "ref:CR23",
-          "reference": "23. B. Dang, K. Sun, H. Su, J. Chen, P. Yao et al., HZO/HSO superlattice ReFET array integrating optical sensing for neuromorphic vision computing. Adv. Mater. 37 (50), e08889 (2025). 10.1002/adma.202508889",
+          "reference": "B. Dang, K. Sun, H. Su, J. Chen, P. Yao et al., HZO/HSO superlattice ReFET array integrating optical sensing for neuromorphic vision computing. Adv. Mater. 37 (50), e08889 (2025). 10.1002/adma.202508889",
           "doi": "10.1002/adma.202508889"
         },
         {
           "label": "[24]",
           "ref_id": "ref:CR24",
-          "reference": "24. D. Gu, B. Yan, B. Zhang, C. Liao, X. Yang et al., In-sensor reservoir computing based on self-rectifying TiO x photosynapse for image recognition and speech signal processing. ACS Photonics (2024). 10.1021/acsphotonics.4c01415",
+          "reference": "D. Gu, B. Yan, B. Zhang, C. Liao, X. Yang et al., In-sensor reservoir computing based on self-rectifying TiO x photosynapse for image recognition and speech signal processing. ACS Photonics (2024). 10.1021/acsphotonics.4c01415",
           "doi": "10.1021/acsphotonics.4c01415"
         },
         {
           "label": "[25]",
           "ref_id": "ref:CR25",
-          "reference": "25. Z. Zhou, Z. Zhang, P. Li, Z. Guan, Y. Li et al., Low energy consumption photoelectric memristors with multi-level linear conductance modulation in artificial visual systems application. Nano-Micro Lett. 17 (1), 317 (2025). 10.1007/s40820-025-01816-y",
+          "reference": "Z. Zhou, Z. Zhang, P. Li, Z. Guan, Y. Li et al., Low energy consumption photoelectric memristors with multi-level linear conductance modulation in artificial visual systems application. Nano-Micro Lett. 17 (1), 317 (2025). 10.1007/s40820-025-01816-y",
           "doi": "10.1007/s40820-025-01816-y"
         },
         {
           "label": "[26]",
           "ref_id": "ref:CR26",
-          "reference": "26. W. Chen, D. Wang, X. Liu, Y. Luo, Z. Gao et al., Bioinspired reconfigurable vision sensor based on InGaN semiconductor/hydrogel heterostructure for dynamic-static fusion perception. Adv. Mater. 38 (6), e12894 (2026). 10.1002/adma.202512894",
+          "reference": "W. Chen, D. Wang, X. Liu, Y. Luo, Z. Gao et al., Bioinspired reconfigurable vision sensor based on InGaN semiconductor/hydrogel heterostructure for dynamic-static fusion perception. Adv. Mater. 38 (6), e12894 (2026). 10.1002/adma.202512894",
           "doi": "10.1002/adma.202512894"
         },
         {
           "label": "[27]",
           "ref_id": "ref:CR27",
-          "reference": "27. D. Kumar, H. Li, D.D. Kumbhar, M.K. Rajbhar, U.K. Das et al., Highly efficient back-end-of-line compatible flexible Si-based optical memristive crossbar array for edge neuromorphic physiological signal processing and bionic machine vision. Nano-Micro Lett. 16 (1), 238 (2024). 10.1007/s40820-024-01456-8",
+          "reference": "D. Kumar, H. Li, D.D. Kumbhar, M.K. Rajbhar, U.K. Das et al., Highly efficient back-end-of-line compatible flexible Si-based optical memristive crossbar array for edge neuromorphic physiological signal processing and bionic machine vision. Nano-Micro Lett. 16 (1), 238 (2024). 10.1007/s40820-024-01456-8",
           "doi": "10.1007/s40820-024-01456-8"
         }
       ]
     },
     {
-      "n": 7,
-      "topic": "Linear and symmetric weight updates in all-optical memristors for neural networks",
+      "n": 6,
+      "topic": "Nonlinear weight updates in all-optical memristors for neural networks",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
@@ -238,32 +228,32 @@
         {
           "label": "[28]",
           "ref_id": "ref:CR28",
-          "reference": "28. S.J. Kim, I.H. Im, J.H. Baek, S. Choi, S.H. Park et al., Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing. Nat. Nanotechnol. 20 (1), 83–92 (2025). 10.1038/s41565-024-01790-3",
+          "reference": "S.J. Kim, I.H. Im, J.H. Baek, S. Choi, S.H. Park et al., Linearly programmable two-dimensional halide perovskite memristor arrays for neuromorphic computing. Nat. Nanotechnol. 20 (1), 83–92 (2025). 10.1038/s41565-024-01790-3",
           "doi": "10.1038/s41565-024-01790-3"
         },
         {
           "label": "[29]",
           "ref_id": "ref:CR29",
-          "reference": "29. Y. Sun, H. Wang, D. Xie, Recent advance in synaptic plasticity modulation techniques for neuromorphic applications. Nano-Micro Lett. 16 (1), 211 (2024). 10.1007/s40820-024-01445-x",
+          "reference": "Y. Sun, H. Wang, D. Xie, Recent advance in synaptic plasticity modulation techniques for neuromorphic applications. Nano-Micro Lett. 16 (1), 211 (2024). 10.1007/s40820-024-01445-x",
           "doi": "10.1007/s40820-024-01445-x"
         },
         {
           "label": "[30]",
           "ref_id": "ref:CR30",
-          "reference": "30. W. Song, M. Rao, Y. Li, C. Li, Y. Zhuo et al., Programming memristor arrays with arbitrarily high precision for analog computing. Science 383 (6685), 903–910 (2024). 10.1126/science.adi9405",
+          "reference": "W. Song, M. Rao, Y. Li, C. Li, Y. Zhuo et al., Programming memristor arrays with arbitrarily high precision for analog computing. Science 383 (6685), 903–910 (2024). 10.1126/science.adi9405",
           "doi": "10.1126/science.adi9405"
         },
         {
           "label": "[31]",
           "ref_id": "ref:CR31",
-          "reference": "31. Y. Liang, H. Li, H. Tang, C. Zhang, D. Men et al., Bioinspired electrolyte-gated organic synaptic transistors: from fundamental requirements to applications. Nano-Micro Lett. 17 (1), 198 (2025). 10.1007/s40820-025-01708-1",
+          "reference": "Y. Liang, H. Li, H. Tang, C. Zhang, D. Men et al., Bioinspired electrolyte-gated organic synaptic transistors: from fundamental requirements to applications. Nano-Micro Lett. 17 (1), 198 (2025). 10.1007/s40820-025-01708-1",
           "doi": "10.1007/s40820-025-01708-1"
         }
       ]
     },
     {
-      "n": 8,
-      "topic": "Wavelength-selective potentiation and depression in optoelectronic synaptic devices",
+      "n": 7,
+      "topic": "Limits of single-band photoresponse for bidirectional optical weight modulation",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
@@ -272,84 +262,94 @@
         {
           "label": "[32]",
           "ref_id": "ref:CR32",
-          "reference": "32. C. Chen, Y. He, H. Mao, L. Zhu, X. Wang et al., A photoelectric spiking neuron for visual depth perception. Adv. Mater. 34 (20), 2201895 (2022). 10.1002/adma.202201895",
+          "reference": "C. Chen, Y. He, H. Mao, L. Zhu, X. Wang et al., A photoelectric spiking neuron for visual depth perception. Adv. Mater. 34 (20), 2201895 (2022). 10.1002/adma.202201895",
           "doi": "10.1002/adma.202201895"
         },
         {
           "label": "[33]",
           "ref_id": "ref:CR33",
-          "reference": "33. Z. Zhang, S. Wang, C. Liu, R. Xie, W. Hu et al., All-in-one two-dimensional retinomorphic hardware device for motion detection and recognition. Nat. Nanotechnol. 17 (1), 27–32 (2022). 10.1038/s41565-021-01003-1",
+          "reference": "Z. Zhang, S. Wang, C. Liu, R. Xie, W. Hu et al., All-in-one two-dimensional retinomorphic hardware device for motion detection and recognition. Nat. Nanotechnol. 17 (1), 27–32 (2022). 10.1038/s41565-021-01003-1",
           "doi": "10.1038/s41565-021-01003-1"
         },
         {
           "label": "[34]",
           "ref_id": "ref:CR34",
-          "reference": "34. X. Wang, Q. He, H. Li, X. Zhang, H. Wang et al., Bio-inspired wide-field visual neuron implemented with ultra-low information loss population coding. Adv. Mater. 38 (2), e08803 (2026). 10.1002/adma.202508803",
+          "reference": "X. Wang, Q. He, H. Li, X. Zhang, H. Wang et al., Bio-inspired wide-field visual neuron implemented with ultra-low information loss population coding. Adv. Mater. 38 (2), e08803 (2026). 10.1002/adma.202508803",
           "doi": "10.1002/adma.202508803"
         },
         {
           "label": "[35]",
           "ref_id": "ref:CR35",
-          "reference": "35. S. Zhong, L. Su, M. Xu, D. Loke, B. Yu et al., Recent advances in artificial sensory neurons: biological fundamentals, devices, applications, and challenges. Nano-Micro Lett. 17 (1), 61 (2024). 10.1007/s40820-024-01550-x",
+          "reference": "S. Zhong, L. Su, M. Xu, D. Loke, B. Yu et al., Recent advances in artificial sensory neurons: biological fundamentals, devices, applications, and challenges. Nano-Micro Lett. 17 (1), 61 (2024). 10.1007/s40820-024-01550-x",
           "doi": "10.1007/s40820-024-01550-x"
         }
       ]
     },
     {
-      "n": 9,
-      "topic": "Oxygen vacancies and defect engineering for light-controlled memristors",
+      "n": 8,
+      "topic": "Defect engineering in photosensitive semiconductors for optically controlled memristors",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
-      "paragraph": "From a materials perspective, coupling photosensitive semiconductors with defect-state engineering provides an effective route for optically controlled memristive modulation [[36 ref:CR36]–[39 ref:CR39]]. In particular, transition-metal oxides containing abundant oxygen vacancies are attractive because their continuously distributed defect states can regulate carrier transport and enable tunable conductivity. Nevertheless, without rational interfacial regulation, photogenerated carriers are prone to uncontrolled injection or recombination, resulting in abrupt conductance changes, poor update linearity, and degraded cycling stability [[40 ref:CR40]–[42 ref:CR42]].",
+      "paragraph": "From a materials perspective, coupling photosensitive semiconductors with defect-state engineering provides an effective route for optically controlled memristive modulation [[36 ref:CR36]–[39 ref:CR39]]. In particular, transition-metal oxides containing abundant oxygen vacancies are attractive because their continuously distributed defect states can regulate carrier transport and enable tunable conductivity.",
       "cited": [
         {
           "label": "[36]",
           "ref_id": "ref:CR36",
-          "reference": "36. Z. Liu, Y. Wang, Y. Zhang, S. Sun, T. Zhang et al., Harnessing defects in SnSe film via photo-induced doping for fully light-controlled artificial synapse. Adv. Mater. 37 (4), 2410783 (2025). 10.1002/adma.202410783",
+          "reference": "Z. Liu, Y. Wang, Y. Zhang, S. Sun, T. Zhang et al., Harnessing defects in SnSe film via photo-induced doping for fully light-controlled artificial synapse. Adv. Mater. 37 (4), 2410783 (2025). 10.1002/adma.202410783",
           "doi": "10.1002/adma.202410783"
         },
         {
           "label": "[37]",
           "ref_id": "ref:CR37",
-          "reference": "37. C.-Y. Wang, S.-J. Liang, S. Wang, P. Wang, Z.-A. Li et al., Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor. Sci. Adv. 6 (26), eaba6173 (2020). 10.1126/sciadv.aba6173",
+          "reference": "C.-Y. Wang, S.-J. Liang, S. Wang, P. Wang, Z.-A. Li et al., Gate-tunable van der Waals heterostructure for reconfigurable neural network vision sensor. Sci. Adv. 6 (26), eaba6173 (2020). 10.1126/sciadv.aba6173",
           "doi": "10.1126/sciadv.aba6173"
         },
         {
           "label": "[38]",
           "ref_id": "ref:CR38",
-          "reference": "38. W. Wang, G. Pedretti, V. Milo, R. Carboni, A. Calderoni et al., Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses. Sci. Adv. 4 (9), eaat4752 (2018). 10.1126/sciadv.aat4752",
+          "reference": "W. Wang, G. Pedretti, V. Milo, R. Carboni, A. Calderoni et al., Learning of spatiotemporal patterns in a spiking neural network with resistive switching synapses. Sci. Adv. 4 (9), eaat4752 (2018). 10.1126/sciadv.aat4752",
           "doi": "10.1126/sciadv.aat4752"
         },
         {
           "label": "[39]",
           "ref_id": "ref:CR39",
-          "reference": "39. X. Han, J. Tao, Y. Liang, F. Guo, Z. Xu et al., Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception. Nat. Commun. 15 , 10430 (2024). 10.1038/s41467-024-54845-3",
+          "reference": "X. Han, J. Tao, Y. Liang, F. Guo, Z. Xu et al., Ultraweak light-modulated heterostructure with bidirectional photoresponse for static and dynamic image perception. Nat. Commun. 15 , 10430 (2024). 10.1038/s41467-024-54845-3",
           "doi": "10.1038/s41467-024-54845-3"
-        },
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "topic": "Photocarrier control and switching stability in vanadium oxide devices",
+      "type": "descriptive",
+      "section": "Introduction",
+      "page": "",
+      "paragraph": "Nevertheless, without rational interfacial regulation, photogenerated carriers are prone to uncontrolled injection or recombination, resulting in abrupt conductance changes, poor update linearity, and degraded cycling stability [[40 ref:CR40]–[42 ref:CR42]].",
+      "cited": [
         {
           "label": "[40]",
           "ref_id": "ref:CR40",
-          "reference": "40. Z. Shao, X. Cao, H. Luo, P. Jin, Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials. NPG Asia Mater. 10 (7), 581–605 (2018). 10.1038/s41427-018-0061-2",
+          "reference": "Z. Shao, X. Cao, H. Luo, P. Jin, Recent progress in the phase-transition mechanism and modulation of vanadium dioxide materials. NPG Asia Mater. 10 (7), 581–605 (2018). 10.1038/s41427-018-0061-2",
           "doi": "10.1038/s41427-018-0061-2"
         },
         {
           "label": "[41]",
           "ref_id": "ref:CR41",
-          "reference": "41. S.M. Bohaichuk, S. Kumar, G. Pitner, C.J. McClellan, J. Jeong et al., Fast spiking of a Mott VO 2 –carbon nanotube composite device. Nano Lett. 19 (10), 6751–6755 (2019). 10.1021/acs.nanolett.9b01554",
+          "reference": "S.M. Bohaichuk, S. Kumar, G. Pitner, C.J. McClellan, J. Jeong et al., Fast spiking of a Mott VO 2 –carbon nanotube composite device. Nano Lett. 19 (10), 6751–6755 (2019). 10.1021/acs.nanolett.9b01554",
           "doi": "10.1021/acs.nanolett.9b01554"
         },
         {
           "label": "[42]",
           "ref_id": "ref:CR42",
-          "reference": "42. G. Li, D. Xie, Z. Zhang, Q. Zhou, H. Zhong et al., Flexible VO 2 films for in-sensor computing with ultraviolet light. Adv. Funct. Mater. 32 (29), 2203074 (2022). 10.1002/adfm.202203074",
+          "reference": "G. Li, D. Xie, Z. Zhang, Q. Zhou, H. Zhong et al., Flexible VO 2 films for in-sensor computing with ultraviolet light. Adv. Funct. Mater. 32 (29), 2203074 (2022). 10.1002/adfm.202203074",
           "doi": "10.1002/adfm.202203074"
         }
       ]
     },
     {
       "n": 10,
-      "topic": "Scaling memristors from single devices to large-area crossbar arrays",
+      "topic": "Large-area fabrication and array integration of memristor devices",
       "type": "descriptive",
       "section": "Introduction",
       "page": "",
@@ -358,19 +358,19 @@
         {
           "label": "[43]",
           "ref_id": "ref:CR43",
-          "reference": "43. S. Jain, S. Li, H. Zheng, L. Li, X. Fong et al., Heterogeneous integration of 2D memristor arrays and silicon selectors for compute-in-memory hardware in convolutional neural networks. Nat. Commun. 16 , 2719 (2025). 10.1038/s41467-025-58039-3",
+          "reference": "S. Jain, S. Li, H. Zheng, L. Li, X. Fong et al., Heterogeneous integration of 2D memristor arrays and silicon selectors for compute-in-memory hardware in convolutional neural networks. Nat. Commun. 16 , 2719 (2025). 10.1038/s41467-025-58039-3",
           "doi": "10.1038/s41467-025-58039-3"
         },
         {
           "label": "[44]",
           "ref_id": "ref:CR44",
-          "reference": "44. O. Alharbi, S. Pazos, K. Zhu, F. Aguirre, Y. Yuan et al., Integration of Ag-based threshold switching devices in silicon microchips. Mater. Sci. Eng. R. Rep. 161 , 100837 (2024). 10.1016/j.mser.2024.100837",
+          "reference": "O. Alharbi, S. Pazos, K. Zhu, F. Aguirre, Y. Yuan et al., Integration of Ag-based threshold switching devices in silicon microchips. Mater. Sci. Eng. R. Rep. 161 , 100837 (2024). 10.1016/j.mser.2024.100837",
           "doi": "10.1016/j.mser.2024.100837"
         },
         {
           "label": "[45]",
           "ref_id": "ref:CR45",
-          "reference": "45. Y. Zhu, T. Nyberg, L. Nyholm, D. Primetzhofer, X. Shi et al., Wafer-scale Ag 2 S-based memristive crossbar arrays with ultra-low switching-energies reaching biological synapses. Nano-Micro Lett. 17 (1), 69 (2024). 10.1007/s40820-024-01559-2",
+          "reference": "Y. Zhu, T. Nyberg, L. Nyholm, D. Primetzhofer, X. Shi et al., Wafer-scale Ag 2 S-based memristive crossbar arrays with ultra-low switching-energies reaching biological synapses. Nano-Micro Lett. 17 (1), 69 (2024). 10.1007/s40820-024-01559-2",
           "doi": "10.1007/s40820-024-01559-2"
         }
       ]

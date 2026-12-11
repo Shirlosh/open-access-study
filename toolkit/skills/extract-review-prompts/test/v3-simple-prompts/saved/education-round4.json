@@ -1,0 +1,433 @@
+{
+ "article": {
+  "doi": "10.1186/s41239-026-00625-6",
+  "key": "10.1186_s41239-026-00625-6",
+  "field": "education",
+  "journal": "International Journal of Educational Technology in Higher Education",
+  "title": "Guarded adoption of generative AI in higher education: high-achieving students, successful-student identity, and epistemic agency in a single-university mixed-methods survey",
+  "publication_date": "2026-09-09"
+ },
+ "lit_review_sections": [
+  "Introduction",
+  "Literature review"
+ ],
+ "notes": "Review = Introduction (pre-generative AI research paragraph, p2) plus the Literature review (p4-7). The pre-generative AI topic appears in both the Introduction (p2) and the Literature review (p5) with the same four citations, so it is one topic. Hall (2024) is cited in the ambivalence paragraph only for the closing sentence on what counts as evidence of learning, so it is assigned to the assessment topic. Dropped: gap/contribution passages; RQ section; Methods citations (Owen & Froman, Pintrich et al., Wang et al.; Braun & Clarke). Several theoretical topics rest on one key paper each (Guay, Baxter Magolda, Nieminen & Ketonen, Ryan & Deci). Topic 2 of round 3 split into attitudes (2) and benefits/risks (3): different ideas, shared citations. Research gap on p4-5 (differences in AI use between students) dropped: no citations.",
+ "status": "ok",
+ "prompt_template": "Write a paragraph for the literature review about <topic>",
+ "warnings": [
+  "P1: shares 6 words with the paragraph ['of ai applications in higher education']; fine if it is a common phrase",
+  "P2: shares 4 words in a row with the article title ['ai in higher education']",
+  "P5: theoretical topic with a single cited paper",
+  "P7: theoretical topic with a single cited paper",
+  "P8: theoretical topic with a single cited paper",
+  "P9: theoretical topic with a single cited paper",
+  "P2 and P3 share most of their cited papers; fine if they are different ideas"
+ ],
+ "prompts": [
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p1",
+   "n": 1,
+   "topic": "The evolution of AI applications in higher education",
+   "prompt": "Write a paragraph for the literature review about the evolution of AI applications in higher education",
+   "type": "descriptive",
+   "section": "Introduction; Literature review",
+   "page": "2, 5",
+   "paragraph": "The expansion of generative AI in higher education has unfolded against an older field of artificial intelligence in education and educational technology research. Zawacki- Richter et al. ( 2019), in a major review of AI applications in higher education prior to the ChatGPT moment, found that most work clustered around profiling and predic - tion, assessment and evaluation, adaptive systems and personalisation, and intelligent tutoring systems, with relatively limited educator-centred critical reflection. Webb et al. (2021) similarly argued that machine learning was already becoming increasingly conse - quential for education through applications such as curriculum design, grade prediction, course recommendation, student modelling, and intelligent tutoring, while also stress - ing that explainability and accountability needed to be built into educational machine learning systems from the outset. Crompton and Burke ( 2023) later showed that AI in higher education became markedly more visible in the period from 2016 to 2022, with growing interest in adaptive support, feedback, prediction, and administrative uses. These reviews matter for the present study because they show that generative AI did not arrive in a conceptual vacuum. Universities were already confronting questions about personalisation, automation, educational judgment, explainability, and accountability in AI-supported learning environments (Crompton & Burke, 2023; Dwivedi et al., 2023; Webb et al., 2021; Zawacki-Richter et al., 2019). What generative AI changed was not the existence of these concerns, but their visibility, accessibility, and immediacy for everyday student use. To understand why that gap matters, it is useful to recall that generative AI did not emerge into a field that was previously untouched by artificial intelligence. Long before conversational systems became easily available to students, higher education researchers were already examining AI-supported profiling, prediction, assessment, tutoring, and personalisation. Zawacki-Richter et al. ( 2019) found that the dominant clusters of work centred on profiling and prediction, intelligent tutoring systems, assessment and evalua - tion, and adaptive systems and personalisation. Their review is important not only for its taxonomy, but also because it showed how strongly the field was oriented towards opti - misation, support, and automation, often with comparatively limited critical attention to the educational implications of delegating judgment to AI systems. Webb et al. (2021) help clarify what changed with generative AI. The underlying edu - cational issues were not entirely new. Universities were already confronting the implica - tions of systems that personalised, predicted, classified, and guided. What changed was the visibility and intimacy of AI. Generative systems made these questions immediate for everyday student use. The machine was no longer working mainly in the background of analytics, adaptive delivery, or institutional decision-making. It had become an acces - sible interlocutor in the student’s study process itself (Crompton & Burke, 2023; Dwivedi et al., 2023; Webb et al., 2021).",
+   "ground_truth": [
+    {
+     "label": "Zawacki-Richter et al., 2019",
+     "ref_id": "",
+     "reference": "Zawacki-Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applica- tions in higher education: Where are the educators? International Journal of Educational Technology in Higher Education, 16, 39. https://doi.org/10.1186/s41239-019-0171-0",
+     "doi": "10.1186/s41239-019-0171-0",
+     "resolved_by": "doi given",
+     "title": "Systematic review of research on artificial intelligence applications in higher education – where are the educators?",
+     "year": 2019,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Webb et al., 2021",
+     "ref_id": "",
+     "reference": "Webb, M. E., Fluck, A., Magenheim, J., Malyn-Smith, J., Waters, J., Deschênes, M., & Zagami, J. (2021). Machine learning for human learners: Opportunities, issues, tensions and threats. Educational Technology Research and Development, 69, 2109–2130. https://doi.org/10.1007/s11423-020-09858-2",
+     "doi": "10.1007/s11423-020-09858-2",
+     "resolved_by": "doi given",
+     "title": "Machine learning for human learners: opportunities, issues, tensions and threats",
+     "year": 2020,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Crompton & Burke, 2023",
+     "ref_id": "",
+     "reference": "Crompton, H., & Burke, D. (2023). Artificial intelligence in higher education: The state of the field. International Journal of Educa- tional Technology in Higher Education, 20. Article 22. https://doi.org/10.1186/s41239-023-00392-8.",
+     "doi": "10.1186/s41239-023-00392-8",
+     "resolved_by": "doi given",
+     "title": "Artificial intelligence in higher education: the state of the field",
+     "year": 2023,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Dwivedi et al., 2023",
+     "ref_id": "",
+     "reference": "Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E. L., Jeyaraj, A., Kar, A. K., Baabdullah, A. M., Koohang, A., Raghavan, V., Ahuja, M.,",
+     "doi": "10.1016/j.ijinfomgt.2023.102642",
+     "resolved_by": "doi given",
+     "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+     "year": 2023,
+     "oa_status": "hybrid",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p2",
+   "n": 2,
+   "topic": "Student attitudes and ambivalence toward generative AI in higher education",
+   "prompt": "Write a paragraph for the literature review about student attitudes and ambivalence toward generative AI in higher education",
+   "type": "descriptive",
+   "section": "Literature review",
+   "page": "4",
+   "paragraph": "The speed with which generative AI entered higher education has sometimes obscured the fact that the most important questions it raises are not purely technical. They are educational questions, and more specifically, questions about learning, judgment, authorship, trust, and the kinds of work universities still expect students to do for them - selves. Early public discourse often cast generative AI either as a revolution in person - alised learning or as an existential threat to academic integrity, but these binary framings quickly proved inadequate. Students did not simply divide into supporters and resisters, nor did educational value map neatly onto either enthusiasm or suspicion. Rather, what began to emerge was a more complex field of use in which convenience, productivity, curiosity, dependence, caution, and critique were all present at once (Chan & Hu, 2023; Jensen et al., 2025; Johnston et al., 2024; Yusuf et al., 2024). The present study enters this conversation at a point where one broad finding is already well established: students are ambivalent. Generative AI is rarely encountered by students as either wholly enabling or wholly threatening. Rather, it is more commonly described as useful for clarification, structuring, and productivity, while at the same time raising concerns about accuracy, dependence, shallow learning, and the weakening of independent academic judgment (Chan & Hu, 2023; Johnston et al., 2024; Qian, 2025; Saúde et al., 2024).",
+   "ground_truth": [
+    {
+     "label": "Chan & Hu, 2023",
+     "ref_id": "",
+     "reference": "Chan, C. K. Y., & Hu, W. (2023). Students’ voices on generative AI: Perceptions, benefits, and challenges in higher education. International Journal of Educational Technology in Higher Education, 20, 43. https://doi.org/10.1186/s41239-023-00411-8",
+     "doi": "10.1186/s41239-023-00411-8",
+     "resolved_by": "doi given",
+     "title": "Students’ voices on generative AI: perceptions, benefits, and challenges in higher education",
+     "year": 2023,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Jensen et al., 2025",
+     "ref_id": "",
+     "reference": "Jensen, L. X., Buhl, A., Sharma, A., & Bearman, M. (2025). Generative AI and higher education: A review of claims from the first months of ChatGPT. Higher Education, 89, 1145–1161. https://doi.org/10.1007/s10734-024-01265-3",
+     "doi": "10.1007/s10734-024-01265-3",
+     "resolved_by": "doi given",
+     "title": "Generative AI and higher education: a review of claims from the first months of ChatGPT",
+     "year": 2024,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Johnston et al., 2024",
+     "ref_id": "",
+     "reference": "Johnston, H., Wells, R. F., Shanks, E. M., Boey, T., & Parsons, B. N. (2024). Student perspectives on the use of generative artificial intelligence technologies in higher education. International Journal for Educational Integrity, 20., Article 2.  h t t p s : / / d o i . o r g / 1 0 . 1 0 0 7 / s 4 0 9 7 9 - 0 2 4 - 0 0 1 4 9 - 4",
+     "doi": "10.1007/s40979-024-00149-4",
+     "resolved_by": "doi given",
+     "title": "Student perspectives on the use of generative artificial intelligence technologies in higher education",
+     "year": 2024,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "Yusuf et al., 2024",
+     "ref_id": "",
+     "reference": "Yusuf, A., Pervin, N., & Román-González, M. (2024). Generative AI and the future of higher education: A threat to academic integrity or reformation? Evidence from multicultural perspectives. International Journal of Educational Technology in Higher Education, 21, 21. https://doi.org/10.1186/s41239-024-00453-6",
+     "doi": "10.1186/s41239-024-00453-6",
+     "resolved_by": "doi given",
+     "title": "Generative AI and the future of higher education: a threat to academic integrity or reformation? Evidence from multicultural perspectives",
+     "year": 2024,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Qian, 2025",
+     "ref_id": "",
+     "reference": "Qian, Y. (2025). Pedagogical applications of generative AI in higher education: A systematic review of the field. TechTrends, 69, 1105–1120. https://doi.org/10.1007/s11528-025-01100-1",
+     "doi": "10.1007/s11528-025-01100-1",
+     "resolved_by": "doi given",
+     "title": "Pedagogical Applications of Generative AI in Higher Education: A Systematic Review of the Field",
+     "year": 2025,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Saúde et al., 2024",
+     "ref_id": "",
+     "reference": "Saúde, S., Barros, J. P ., & Almeida, I. (2024). Impacts of generative artificial intelligence in higher education: Research trends and students’ perceptions. Social Sciences, 13(8). https://doi.org/10.3390/socsci13080410",
+     "doi": "10.3390/socsci13080410",
+     "resolved_by": "doi given",
+     "title": "Impacts of Generative Artificial Intelligence in Higher Education: Research Trends and Students’ Perceptions",
+     "year": 2024,
+     "oa_status": "gold",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p3",
+   "n": 3,
+   "topic": "Benefits and risks of generative AI for student learning",
+   "prompt": "Write a paragraph for the literature review about benefits and risks of generative AI for student learning",
+   "type": "descriptive",
+   "section": "Literature review",
+   "page": "4",
+   "paragraph": "This mixed terrain is now visible across the higher education literature. Students commonly describe generative AI as helpful for brainstorming, summarising, drafting, restructuring written work, clarifying difficult ideas, and providing rapid conversational support when teachers or peers are unavailable (Chan & Hu, 2023; Johnston et al., 2024; Qian, 2025). Yet these same studies also report persistent concerns about hallucinated information, fabricated references, shallow learning, over-reliance, and the displacement of thinking by production (Chan & Hu, 2023; Xia et al., 2024; Yusuf et al., 2024).",
+   "ground_truth": [
+    {
+     "label": "Chan & Hu, 2023",
+     "ref_id": "",
+     "reference": "Chan, C. K. Y., & Hu, W. (2023). Students’ voices on generative AI: Perceptions, benefits, and challenges in higher education. International Journal of Educational Technology in Higher Education, 20, 43. https://doi.org/10.1186/s41239-023-00411-8",
+     "doi": "10.1186/s41239-023-00411-8",
+     "resolved_by": "doi given",
+     "title": "Students’ voices on generative AI: perceptions, benefits, and challenges in higher education",
+     "year": 2023,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Johnston et al., 2024",
+     "ref_id": "",
+     "reference": "Johnston, H., Wells, R. F., Shanks, E. M., Boey, T., & Parsons, B. N. (2024). Student perspectives on the use of generative artificial intelligence technologies in higher education. International Journal for Educational Integrity, 20., Article 2.  h t t p s : / / d o i . o r g / 1 0 . 1 0 0 7 / s 4 0 9 7 9 - 0 2 4 - 0 0 1 4 9 - 4",
+     "doi": "10.1007/s40979-024-00149-4",
+     "resolved_by": "doi given",
+     "title": "Student perspectives on the use of generative artificial intelligence technologies in higher education",
+     "year": 2024,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "Qian, 2025",
+     "ref_id": "",
+     "reference": "Qian, Y. (2025). Pedagogical applications of generative AI in higher education: A systematic review of the field. TechTrends, 69, 1105–1120. https://doi.org/10.1007/s11528-025-01100-1",
+     "doi": "10.1007/s11528-025-01100-1",
+     "resolved_by": "doi given",
+     "title": "Pedagogical Applications of Generative AI in Higher Education: A Systematic Review of the Field",
+     "year": 2025,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Xia et al., 2024",
+     "ref_id": "",
+     "reference": "Xia, Q., Weng, X., Ouyang, F., Lin, T. J., Liu, J., & Chiu, T. K. F. (2024). A scoping review on how generative artificial intelligence transforms assessment in higher education. International Journal of Educational Technology in Higher Education, 21., Article 40. https://doi.org/10.1186/s41239-024-00468-z",
+     "doi": "10.1186/s41239-024-00468-z",
+     "resolved_by": "doi given",
+     "title": "A scoping review on how generative artificial intelligence transforms assessment in higher education",
+     "year": 2024,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Yusuf et al., 2024",
+     "ref_id": "",
+     "reference": "Yusuf, A., Pervin, N., & Román-González, M. (2024). Generative AI and the future of higher education: A threat to academic integrity or reformation? Evidence from multicultural perspectives. International Journal of Educational Technology in Higher Education, 21, 21. https://doi.org/10.1186/s41239-024-00453-6",
+     "doi": "10.1186/s41239-024-00453-6",
+     "resolved_by": "doi given",
+     "title": "Generative AI and the future of higher education: a threat to academic integrity or reformation? Evidence from multicultural perspectives",
+     "year": 2024,
+     "oa_status": "diamond",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p4",
+   "n": 4,
+   "topic": "The impact of generative AI on assessment and pedagogy in higher education",
+   "prompt": "Write a paragraph for the literature review about the impact of generative AI on assessment and pedagogy in higher education",
+   "type": "descriptive",
+   "section": "Literature review",
+   "page": "5",
+   "paragraph": "This concern has been only partially visible in the literature to date. It is present, though often indirectly, in work on academic integrity, assessment, and authorship. Xia et al. ( 2024) argue that AI transforms assessment because it unsettles assumptions about what performances can be taken as evidence of student learning. When polished text, explanation, or even problem-solving pathways can be machine-generated, the link between output and underlying competence becomes less secure. This is not merely a technical problem for assessment design. It is also a problem for students, because suc - cess in higher education has long depended on producing forms of work that can be socially recognised as one’s own and that signal effort, understanding, and judgment. Hall ( 2024) makes this point in more theoretical terms, arguing that generative AI should not be interpreted only through an efficiency lens. The deeper issue is what kinds of pedagogical and intellectual relations are being reconfigured when AI becomes a nor - mal presence in learning. The present study extends these conversations by suggesting that one of the key changes may lie in how some students experience AI as a challenge not simply to assessment procedures, but to the basis on which they have come to think of themselves as successful students.",
+   "ground_truth": [
+    {
+     "label": "Xia et al., 2024",
+     "ref_id": "",
+     "reference": "Xia, Q., Weng, X., Ouyang, F., Lin, T. J., Liu, J., & Chiu, T. K. F. (2024). A scoping review on how generative artificial intelligence transforms assessment in higher education. International Journal of Educational Technology in Higher Education, 21., Article 40. https://doi.org/10.1186/s41239-024-00468-z",
+     "doi": "10.1186/s41239-024-00468-z",
+     "resolved_by": "doi given",
+     "title": "A scoping review on how generative artificial intelligence transforms assessment in higher education",
+     "year": 2024,
+     "oa_status": "diamond",
+     "is_oa": true
+    },
+    {
+     "label": "Hall, 2024",
+     "ref_id": "",
+     "reference": "Hall, R. (2024). Generative AI and re-weaving a pedagogical horizon of social possibility. International Journal of Educational Technology in Higher Education, 21., Article 12. https://doi.org/10.1186/s41239-024-00445-6",
+     "doi": "10.1186/s41239-024-00445-6",
+     "resolved_by": "doi given",
+     "title": "Generative AI and re-weaving a pedagogical horizon of social possibility",
+     "year": 2024,
+     "oa_status": "diamond",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p5",
+   "n": 5,
+   "topic": "Academic self-concept and motivation in high-achieving students",
+   "prompt": "Write a paragraph for the literature review about academic self-concept and motivation in high-achieving students",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "5-6",
+   "paragraph": "Research on academic self-concept and motivation has long shown that students’ his - tories of success shape how they approach tasks, evaluate support, and position them - selves in relation to challenge. Guay et al. ( 2010) found that academic self-concept and autonomous academic motivation were closely connected to academic achievement, suggesting that stronger students often carry not only higher performance records but also more consolidated beliefs about themselves as capable academic actors.",
+   "ground_truth": [
+    {
+     "label": "Guay et al., 2010",
+     "ref_id": "",
+     "reference": "Guay, F., Ratelle, C. F., Roy, A., & Litalien, D. (2010). Academic self-concept, autonomous academic motivation, and academic achievement: Mediating and additive effects. Learning and Individual Differences, 20(6), 644–653.  h t t p s : / / d o i . o r g / 1 0 . 1 0 1 6 / j . l i n d i f . 2 0 1 0 . 0 8 . 0 0 1",
+     "doi": "10.1016/j.lindif.2010.08.001",
+     "resolved_by": "doi given",
+     "title": "Academic self-concept, autonomous academic motivation, and academic achievement: Mediating and additive effects",
+     "year": 2010,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p6",
+   "n": 6,
+   "topic": "Student identity, possible selves and identity-based motivation in AI use",
+   "prompt": "Write a paragraph for the literature review about student identity, possible selves and identity-based motivation in AI use",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "6",
+   "paragraph": "Markus and Nurius ( 1986) help make sense of this through the concept of possible selves, which captures how people orient action in relation to who they hope to become, expect to become, or fear becoming. A successful student identity is not just a record of prior achievement. It also projects a future self: the capable graduate, the scholar, the professional, the person whose effort and competence can be trusted. Oyserman’s (2009) work on identity-based motivation similarly suggests that people are more likely to sus - tain behaviours that feel congruent with valued identities. From this perspective, AI use is not only a pragmatic decision. It may also be an identity decision.",
+   "ground_truth": [
+    {
+     "label": "Markus & Nurius, 1986",
+     "ref_id": "",
+     "reference": "Markus, H., & Nurius, P . (1986). Possible selves. American Psychologist, 41(9), 954–969. https://doi.org/10.1037/0003-066X.41.9.954",
+     "doi": "10.1037/0003-066x.41.9.954",
+     "resolved_by": "doi given",
+     "title": "Possible selves.",
+     "year": 1986,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Oyserman, 2009",
+     "ref_id": "",
+     "reference": "Oyserman, D. (2009). Identity-based motivation: Implications for action-readiness, procedural-readiness, and consumer behav- ior. Journal of Consumer Psychology, 19(3), 250–260. https://doi.org/10.1016/j.jcps.2009.05.008 Pintrich, P . R., Smith, D. A. F., García, T., & McKeachie, W. J. (1991). A manual for the use of the Motivated Strategies for Learning Questionnaire (MSLQ). National Center for Research to Improve Postsecondary Teaching and Learning. University of Michigan. ERIC Document ED338122.",
+     "doi": "10.1016/j.jcps.2009.05.008",
+     "resolved_by": "doi given",
+     "title": "Identity‐based motivation: Implications for action‐readiness, procedural‐readiness, and consumer behavior",
+     "year": 2009,
+     "oa_status": "green",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p7",
+   "n": 7,
+   "topic": "Self-authorship and intellectual independence in AI-supported learning",
+   "prompt": "Write a paragraph for the literature review about self-authorship and intellectual independence in AI-supported learning",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "6",
+   "paragraph": "A closely related body of work concerns self-authorship. Baxter Magolda ( 2007) uses this concept to describe students’ development towards internally grounded ways of knowing and deciding. Although self-authorship has typically been discussed in broader developmental terms, it is especially resonant in the present context because genera - tive AI introduces a new and unusually persuasive form of external assistance. Students are no longer dealing only with teacher expectations, textbook authority, or peer influ - ence. They are also dealing with a system that can produce plausible language, direction, structure, and argument on demand. The educational significance of this is not simply that students might outsource work. It is that the line between assistance and authorship becomes harder to hold. When a student says that AI helped them write, structure, or clarify, what remains theirs? The present study does not attempt to solve that problem philosophically, but it does suggest that some students are acutely aware of it.",
+   "ground_truth": [
+    {
+     "label": "Baxter Magolda, 2007",
+     "ref_id": "",
+     "reference": "Baxter Magolda, M. B. (2007). Self-authorship: The foundation for twenty-first-century education. New Directions for Teaching and Learning, 2007(109), 69–83. https://doi.org/10.1002/tl.266",
+     "doi": "10.1002/tl.266",
+     "resolved_by": "doi given",
+     "title": "Self‐authorship: The foundation for twenty‐first‐century education",
+     "year": 2007,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p8",
+   "n": 8,
+   "topic": "Student epistemic agency in learning with generative AI",
+   "prompt": "Write a paragraph for the literature review about student epistemic agency in learning with generative AI",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "6",
+   "paragraph": "While the above concepts are helpful, epistemic agency provides the strongest primary frame for the paper. Nieminen and Ketonen (2024) define epistemic agency in ways that foreground students’ active relation to knowledge, assessment, and society. This mat - ters because the key question raised by generative AI is not whether students possess information, but whether they remain responsible agents in relation to information that increasingly arrives pre-processed, pre-phrased, and apparently ready for use. Epistemic agency helps shift attention from tool adoption to knowledge positioning. A student may use AI extensively and still exercise strong epistemic agency if they treat outputs as provisional, interrogate their warrants, verify their claims, and subordinate them to their own judgment. Conversely, a student may use AI relatively lightly but weakly if they accept outputs uncritically or allow them to displace thinking. This dis - tinction is crucial. It means that low AI use is not automatically educationally valuable, and high AI use is not automatically suspect. What matters is the relation the learner establishes with the output.",
+   "ground_truth": [
+    {
+     "label": "Nieminen & Ketonen, 2024",
+     "ref_id": "",
+     "reference": "Nieminen, J. H., & Ketonen, L. (2024). Epistemic agency: A link between assessment, knowledge and society. Higher Education, 88(4), 777–794. https://doi.org/10.1007/s10734-023-01142-5",
+     "doi": "10.1007/s10734-023-01142-5",
+     "resolved_by": "doi given",
+     "title": "Epistemic agency: a link between assessment, knowledge and society",
+     "year": 2023,
+     "oa_status": "hybrid",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p9",
+   "n": 9,
+   "topic": "Learner autonomy and competence in motivation when students use AI",
+   "prompt": "Write a paragraph for the literature review about learner autonomy and competence in motivation when students use AI",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "7",
+   "paragraph": "Motivation-related concepts remain relevant to the study, but they do not organise the analysis. Ryan and Deci (2020) argue that autonomy and competence are central to high- quality motivation, and it is easy to see why generative AI might appear need-supportive. Yet the same technology may also appear autonomy-undermining or competence-erod - ing if students feel they are no longer doing enough of the intellectual work themselves. This ambivalence can help explain why some survey items concerning autonomy, confi - dence, and perceived effectiveness are important.",
+   "ground_truth": [
+    {
+     "label": "Ryan & Deci, 2020",
+     "ref_id": "",
+     "reference": "Ryan, R. M., & Deci, E. L. (2020). Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions. Contemporary Educational Psychology, 61, 101860.  h t t p s : / / d o i . o r g / 1 0 . 1  0  1 6 / j . c e d p s y c h . 2 0 2 0 . 1 0 1 8 6 0",
+     "doi": "10.1016/j.cedpsych.2020.101860",
+     "resolved_by": "doi given",
+     "title": "Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions",
+     "year": 2020,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1186_s41239-026-00625-6-p10",
+   "n": 10,
+   "topic": "Student engagement and disengagement in learning",
+   "prompt": "Write a paragraph for the literature review about student engagement and disengagement in learning",
+   "type": "theoretical",
+   "section": "Literature review",
+   "page": "7",
+   "paragraph": "Even so, the present paper does not attempt to test a full motivational model. The sur - vey measures are not psychometrically strong enough for that, and the educational prob- lem at stake is not reducible to motivation. Similarly, engagement-disaffection theory provides a useful vocabulary for distinguishing active, focused involvement from passive or disengaged use (Skinner et al., 2008, 2009), but it is not the central explanatory frame.",
+   "ground_truth": [
+    {
+     "label": "Skinner et al., 2008",
+     "ref_id": "",
+     "reference": "Skinner, E. A., Furrer, C., Marchand, G., & Kindermann, T. (2008). Engagement and disaffection in the classroom: Part of a larger motivational dynamic? Journal of Educational Psychology, 100(4), 765–781. https://doi.org/10.1037/a0012840",
+     "doi": "10.1037/a0012840",
+     "resolved_by": "doi given",
+     "title": "Engagement and disaffection in the classroom: Part of a larger motivational dynamic?",
+     "year": 2008,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Skinner et al., 2009",
+     "ref_id": "",
+     "reference": "Skinner, E. A., Kindermann, T. A., & Furrer, C. J. (2009). A motivational perspective on engagement and disaffection: Conceptual- ization and assessment of children’s behavioral and emotional participation in academic activities in the classroom. Educa- tional and Psychological Measurement, 69(3), 493–525. https://doi.org/10.1177/0013164408323233",
+     "doi": "10.1177/0013164408323233",
+     "resolved_by": "doi given",
+     "title": "A Motivational Perspective on Engagement and Disaffection: Conceptualization and Assessment of Children's Behavioral and Emotional Participation in Academic Activities in the Classroom",
+     "year": 2008,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  }
+ ]
+}

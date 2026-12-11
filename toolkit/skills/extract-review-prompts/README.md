@@ -39,6 +39,7 @@ The first version wrote 5 long research questions per article (`test/v1-question
 | Rule | Why |
 |---|---|
 | 3 to 10 prompts, numbered in review order | Core topics only; the order shows where each comes from. |
+| No citations, no prompt: topics whose sentences cite no paper (usually the research gap) are dropped and listed in `notes` | The cited papers are the ground truth; without them a prompt cannot be scored. Decided 11 Dec 2026 after comparing with the mentor's GPT list, which kept the research gap as a topic. |
 | Topic: noun phrase of 4 to 15 words, not a question or sentence | It must complete the fixed prompt. |
 | Simple and clear: general subject + context, everyday words of the field (not checked by the script; examples in SKILL.md) | Like a real request to an AI tool; the mentor's example. |
 | Type `descriptive` or `theoretical` | Two aims of a literature search: background vs framework. Theory topics tend to cite older, more often closed papers. |
@@ -85,8 +86,9 @@ Papers cited without a DOI (books, reports) are kept in the file but left out of
 | `SKILL.md` | Steps Claude follows |
 | `scripts/prepare_article.py` | Full text and references for one or more DOIs |
 | `scripts/finalize_prompts.py` | DOI resolution, rule checks, saving |
+| `scripts/build_checker.py`, `scripts/checker_template.html` | Prompts checker page (click a topic to highlight its sentences); see `test/README.md` |
 | `scripts/make_word_table.py` | Word table of results: `python .../make_word_table.py <results_dir> <out.docx>` (heading text is set for the pilot) |
-| `test/` | Pilot of v2 (prompts); `test/v1-questions/` has the first pilot (questions) |
+| `test/` | One folder per version: `v1-questions/`, `v2-prompts/`, `v3-simple-prompts/` (current); see `test/README.md` |
 
 Article folders (`data/articles/<field>/<key>/`) hold `source.*`, `text.md`, `meta.json`, `prompts.draft.json`, `prompts.json` (and the v1 `questions.*` files for the pilot articles). The downloaded `source.*` files are not pushed to GitHub (see `.gitignore`).
 
@@ -129,4 +131,4 @@ Articles with neither are tried through the publisher's web page; the rest need 
 ## Open points
 
 - Which model writes the prompts (bias if the same model is also tested): to decide with the mentor.
-- Pilot: v1 (questions) in `test/v1-questions/`; v2 (prompts) in `test/`.
+- Pilot: v1 (questions) in `test/v1-questions/`, v2 (first prompts) in `test/v2-prompts/`, v3 (current, simple prompts) in `test/v3-simple-prompts/`.

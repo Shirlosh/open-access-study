@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts checker</title>
+<meta name="claude:search" content="A reading page for checking literature-review prompt topics against the articles they come from. Tabs switch between articles; each shows the article's review text beside a table of topics, and clicking a topic highlights the sentences it is based on and lists the cited papers with their open-access status. The pilot article also compares the topics with a ChatGPT list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research reading aid, calm and exact
+   IDEA printed journal offprints marked up with a highlighter, a topic list clipped beside each
+   PICTURE the article text itself; the clicked topic lights up its sentences in highlighter yellow
+   COLOUR white paper, near-black ink, highlighter yellow #ffe45c, coral #ff9f8a for the uncited research gap, ink-blue links
+   TYPE Schibsted Grotesk for tables and titles, Source Serif 4 for the article
+   LAYOUT laptop: tabs, then table sticky on the left and article on the right; phone: tabs, table, article */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--ink:light-dark(#16181d,#e9e7e2);--mute:light-dark(#5d6169,#a3a6ad);--rule:light-dark(#e3e3e0,#2c2e33);--panel:light-dark(#f6f6f3,#1c1d21);--hl:#ffe45c;--gap:#ff9f8a;--link:light-dark(#1d4ed8,#8fb0ff);--sel:light-dark(#fff6c4,#3a3410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link)}
+header{padding:26px max(4vw,16px) 0;border-bottom:1px solid var(--rule)}
+h1{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
+.lede{margin:0 0 16px;max-width:78ch;color:var(--mute)}
+.lede b{color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:4px}
+.tab{font-weight:600;text-decoration:none;color:var(--mute);padding:10px 16px;border:1px solid transparent;border-bottom:0;border-radius:8px 8px 0 0;margin-bottom:-1px;min-height:44px;display:inline-flex;align-items:center}
+.tab:hover{color:var(--ink)}
+.tab[aria-current=page]{color:var(--ink);background:var(--bg);border-color:var(--rule)}
+.tab:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.wrap{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.wrap[hidden]{display:none}
+.side{border-right:1px solid var(--rule);padding:18px max(2vw,16px) 40px max(4vw,16px)}
+.art{padding:18px max(4vw,16px) 80px max(3vw,16px)}
+.intro{margin:0 0 8px;font-size:14.5px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 8px;border-bottom:2px solid var(--ink)}
+th.r{text-align:right}
+td{padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top;cursor:pointer}
+td.n{width:2.2em;color:var(--mute);font-variant-numeric:tabular-nums}
+td.c{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+td.ty{color:var(--mute);font-size:13.5px;white-space:nowrap}
+td:hover{background:var(--panel)}
+td.on{background:var(--sel)}
+td:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.none{color:var(--mute);font-style:italic}
+.g+.g{margin-top:6px;padding-top:6px;border-top:1px dashed var(--rule)}
+.tag{display:inline-block;font-size:12.5px;color:var(--mute)}
+.th{font-weight:600}
+.note{display:block;font-size:13px;color:var(--mute);margin-top:3px}
+.prefix{font-size:13.5px;color:var(--mute);margin:0 0 10px}
+.prefix em{color:var(--ink);font-style:normal;font-weight:600}
+.detail{margin-top:16px;background:var(--panel);border-radius:8px;padding:14px 16px;font-size:14.5px;min-height:96px}
+.detail h4{margin:0 0 6px;font-size:15px}
+.detail h4+.tag{margin-bottom:2px}
+.detail ul{margin:6px 0 10px;padding-left:1.1em}
+.detail li{margin:3px 0}
+.oa{font-size:12.5px;padding:1px 6px;border-radius:9px;white-space:nowrap;margin-left:4px}
+.oa.y{background:light-dark(#d7f5e3,#123a24);color:light-dark(#0b6b38,#8fe0b0)}
+.oa.n{background:light-dark(#fde2dd,#3d1914);color:light-dark(#a3271a,#ffb3a6)}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:12px}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:5px}
+.art h2{font-size:22px;margin:0 0 4px;line-height:1.2;text-wrap:balance}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 18px}
+.art h3{font:600 18px/1.2 "Schibsted Grotesk",sans-serif;margin:26px 0 8px}
+.art p{font:17px/1.65 "Source Serif 4",Georgia,serif;margin:0 0 14px;max-width:68ch}
+.art p.rq{margin:0 0 6px 1.2em;font-size:16px}
+.cite{text-decoration:underline dotted color-mix(in srgb,var(--ink) 45%,transparent);text-underline-offset:3px}
+.hl{transition:background-color .25s}
+.hl.on{background:var(--hl);color:#16181d;box-shadow:0 0 0 1px var(--hl);border-radius:1px}
+.hl.on.cite{font-weight:600;text-decoration-color:#16181d}
+.hl.on.gapc{background:var(--gap)}
+.pg{font:600 11.5px "Schibsted Grotesk",sans-serif;color:var(--mute);border:1px solid var(--rule);border-radius:4px;padding:0 4px;margin:0 4px;vertical-align:2px;white-space:nowrap}
+footer{font-size:13px;color:var(--mute);padding:18px max(4vw,16px) 30px;border-top:1px solid var(--rule)}
+@media(prefers-reduced-motion:reduce){.hl{transition:none}}
+@media(min-width:901px){.wrap{height:100vh;height:100svh}.side,.art{height:100%;overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--rule);padding-right:max(4vw,16px)}}
+@media(max-width:600px){table{font-size:13.5px}td,th{padding:7px 4px}.art p{font-size:16px}.tab{padding:10px 12px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Prompts checker</h1>
+<p class="lede">Literature-review prompts extracted from each article with our custom-made skill, <b>extract-review-prompts</b>, checked against the articles they come from. Pick an article, then click a topic to highlight the sentences it is based on and see the papers cited there. Citations are underlined with dots.</p>
+<nav class="tabs" aria-label="Articles"><!--TABS--></nav>
+</header>
+<!--PANELS-->
+<footer>Article texts © their authors, open access under Creative Commons licences (CC BY or CC BY-NC-ND); shown in part for research comment (the review sections), with PDF line breaks, page headers and XML reference ids removed. Topics: extract-review-prompts skill, v3. GPT topics (pilot only): the mentor's list of 10 core topics.</footer>
+<script>
+{
+const DATA = /*DATA*/{};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const OPEN = ["gold", "diamond", "hybrid", "green", "bronze"];
+const lower = s => s.length > 1 && s[1] !== s[1].toUpperCase() ? s[0].toLowerCase() + s.slice(1) : s;
+
+for (const [id, d] of Object.entries(DATA)) {
+  const sec = document.getElementById("p-" + id);
+  const body = sec.querySelector("tbody");
+  const by = Object.fromEntries(d.topics.map(t => [t.n, t]));
+  const rows = d.rows || d.topics.map(t => ({o: t.n}));
+  const gpt = !!d.rows;
+  body.innerHTML = rows.map((r, i) => {
+    const t = by[r.o];
+    const hl = r.gap ? "gap" : r.o ? "o" + r.o : "none";
+    const at = (h, who) => `data-hl="${h}" data-row="${i}" data-who="${who}" tabindex="0"`;
+    const num = `<td class="n" ${at(hl, "ours")}>${t ? t.n : "–"}</td>`;
+    const ours = t ? `<td ${at(hl, "ours")}><span class="th">${esc(t.topic)}</span>${gpt ? `<span class="note">${esc(t.type)}${t.page ? " · p. " + esc(t.page) : ""}</span>` : (t.page ? `<span class="note">p. ${esc(t.page)}</span>` : "")}</td>`
+                   : `<td ${at(hl, "ours")}><span class="none">${r.removed ? "removed" : "left out"}</span></td>`;
+    let mid = "";
+    if (gpt) {
+      const gHl = r.gap ? "gap" : !r.o ? "none" : ["o" + r.o].concat((r.also || []).map(x => "o" + x)).join(" ");
+      mid = r.g ? `<td ${r.span ? `rowspan="${r.span}"` : ""} ${at(gHl, "gpt")}>${r.g.map(x => `<div class="g">${esc(x)}</div>`).join("")}${r.note ? `<span class="note">${esc(r.note)}</span>` : ""}</td>` : (r.none ? `<td ${at(hl, "ours")}><span class="none">no match</span>${r.note ? `<span class="note">${esc(r.note)}</span>` : ""}</td>` : "");
+    } else {
+      mid = `<td class="ty" ${at(hl, "ours")}>${esc(t.type)}</td>`;
+    }
+    const c = `<td class="c" ${at(hl, "ours")}>${t ? `${t.cited} (${t.oa})` : "–"}</td>`;
+    return `<tr>${num}${ours}${mid}${c}</tr>`;
+  }).join("");
+
+  const spans = [...sec.querySelectorAll(".art .hl")];
+  spans.forEach(s => { if (s.dataset.t.split(" ").includes("gap")) s.classList.add("gapc"); });
+  const detail = sec.querySelector(".detail");
+
+  const select = td => {
+    const want = td.dataset.hl.split(" ");
+    sec.querySelectorAll("td.on").forEach(x => x.classList.remove("on"));
+    td.classList.add("on");
+    let first = null;
+    spans.forEach(s => {
+      const on = s.dataset.t.split(" ").some(x => want.includes(x));
+      s.classList.toggle("on", on);
+      if (on && !first) first = s;
+    });
+    const r = rows[+td.dataset.row];
+    const ns = want.filter(x => x.startsWith("o")).map(x => +x.slice(1));
+    detail.innerHTML = !ns.length
+      ? `<h4>${r.gap ? "Research gap" : "No topic"}</h4><span class="none">No cited papers.</span>`
+      : ns.map(n => {
+          const t = by[n];
+          return `<h4>${ns.length > 1 || td.dataset.who === "gpt" ? "Our topic " + n + ": " : ""}${esc(t.topic)}</h4><span class="tag">${esc(t.type)} · ${t.cited} cited paper${t.cited === 1 ? "" : "s"}, ${t.oa} open access</span><ul>` +
+            t.refs.map(g => `<li>${esc(g.label)}${g.title ? ": " + esc(g.title) : ""}<span class="oa ${OPEN.includes(g.oa) ? "y" : "n"}">${esc(g.oa || "unknown")}</span></li>`).join("") + "</ul>";
+        }).join("");
+    if (first) {
+      const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+      const art = sec.querySelector(".art");
+      if (getComputedStyle(art).overflowY === "auto") {
+        // two panels: scroll only the article panel, so the topic table stays where it is
+        const box = art.getBoundingClientRect();
+        const visible = Math.min(box.bottom, innerHeight) - Math.max(box.top, 0);
+        const y = first.getBoundingClientRect().top - box.top + art.scrollTop;
+        art.scrollTo({top: Math.max(0, y - visible / 3), behavior});
+      } else {
+        first.scrollIntoView({behavior, block: "center"});
+      }
+    }
+  };
+  body.addEventListener("click", e => { const td = e.target.closest("td[data-hl]"); if (td) select(td); });
+  body.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("td[data-hl]")) { e.preventDefault(); select(e.target); } });
+}
+
+const ids = Object.keys(DATA);
+const show = () => {
+  const id = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : ids[0];
+  document.querySelectorAll(".wrap").forEach(s => { s.hidden = s.dataset.art !== id; });
+  document.querySelectorAll(".tab").forEach(a => { if (a.dataset.art === id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+};
+addEventListener("hashchange", show);
+show();
+}
+</script>
+</body>
+</html>

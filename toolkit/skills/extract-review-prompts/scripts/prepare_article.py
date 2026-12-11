@@ -36,6 +36,9 @@ import urllib.request
 from lxml import etree, html as lhtml
 from openpyxl import load_workbook
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fetch_fulltext  # noqa: E402
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 UA = {"User-Agent": "Mozilla/5.0 (research script; ai-open-access-study)"}
@@ -176,6 +179,58 @@ def jats_to_md(xml):
     return "\n".join(out), refs
 
 
+def elsevier_to_md(xml):
+    """Elsevier full-text XML (Article Retrieval API) -> same markdown and refs as jats_to_md."""
+    root = etree.fromstring(xml, parser=etree.XMLParser(recover=True, resolve_entities=False, no_network=True))
+    ln = lambda el: etree.QName(el).localname if isinstance(el.tag, str) else ""
+    first = lambda name: next((e for e in root.iter() if ln(e) == name), None)
+    out = []
+    t = first("title")
+    out.append(f"# {' '.join(''.join(t.itertext()).split()) if t is not None else ''}\n")
+    labels = {}
+    for b in root.iter():
+        if ln(b) == "bib-reference":
+            lab = next((e for e in b if ln(e) == "label"), None)
+            labels[b.get("id")] = "".join(lab.itertext()).strip() if lab is not None else ""
+
+    def inline(el):
+        parts = [el.text or ""]
+        for ch in el:
+            tag = ln(ch)
+            if tag in ("cross-ref", "cross-refs") and any(r in labels for r in ch.get("refid", "").split()):
+                parts.append(f"[{''.join(ch.itertext()).strip()} ref:{','.join(ch.get('refid', '').split())}]")
+            elif tag in ("float-anchor", "display", "formula", "table", "figure"):
+                pass
+            else:
+                parts.append(inline(ch))
+            parts.append(ch.tail or "")
+        return "".join(parts)
+
+    def walk(sec, level):
+        for ch in sec:
+            tag = ln(ch)
+            if tag == "section-title":
+                out.append(f"\n{'#' * min(level, 6)} {' '.join(''.join(ch.itertext()).split())}\n")
+            elif tag == "para":
+                out.append(" ".join(inline(ch).split()) + "\n")
+            elif tag == "section":
+                walk(ch, level + 1)
+
+    secs = first("sections")
+    if secs is not None:
+        walk(secs, 1)
+    refs = []
+    for b in root.iter():
+        if ln(b) != "bib-reference":
+            continue
+        doi = next(("".join(e.itertext()).strip().lower() for e in b.iter() if ln(e) == "doi"), "")
+        refs.append({"id": b.get("id"), "text": " ".join(" ".join(b.itertext()).split()), "doi": doi})
+    out.append("\n## References\n")
+    for r in refs:
+        out.append(f"[ref:{r['id']}] {r['text']}\n")
+    return "\n".join(out), refs
+
+
 def pdf_to_md(data, path):
     from pypdf import PdfReader
     reader = PdfReader(str(path))
@@ -249,32 +304,42 @@ def prepare(doi, sel, articles_dir, force):
         return folder
 
     w = oa(f"works/{row['openalex_id'].rsplit('/', 1)[-1]}",
-           select="id,doi,title,publication_date,ids,authorships,best_oa_location,locations,referenced_works,primary_location") or {}
+           select="id,doi,title,publication_date,ids,authorships,open_access,best_oa_location,locations,referenced_works,primary_location") or {}
     meta = {"doi": doi, "key": article_key(doi), "field": row["field"], "journal": row["journal"],
             "title": w.get("title") or row.get("title"), "publication_date": w.get("publication_date"),
             "authors": [((a.get("author") or {}).get("display_name") or "") for a in (w.get("authorships") or [])],
             "openalex_id": row["openalex_id"]}
 
-    # full text: a hand-placed file wins, then Europe PMC, PDF, HTML
+    # full text: a hand-placed file wins, then the publisher routes in fetch_fulltext.py, then the web page
     got = None
-    for ext in ("xml", "pdf", "html"):
+    pdfs = [f for f in folder.glob("*.pdf") if f.name != "source.pdf"]
+    if not (folder / "source.pdf").exists() and len(pdfs) == 1:
+        pdfs[0].rename(folder / "source.pdf")  # a PDF saved by hand under its download name
+    for ext in ("xml", "elsevier", "pdf", "html"):
         if (folder / f"source.{ext}").exists():
-            got = (ext, (folder / f"source.{ext}").read_bytes(), "file already in folder")
+            got = (ext, (folder / f"source.{ext}").read_bytes(), "file saved by hand")
             break
+    tried = []
     if not got:
-        got = try_europepmc((w.get("ids") or {}).get("pmcid"))
-    if not got:
-        pdfs = [l.get("pdf_url") for l in [w.get("best_oa_location") or {}] + (w.get("locations") or []) if l.get("pdf_url")]
-        got = try_pdf(list(dict.fromkeys(pdfs)))
+        res, publisher, tried = fetch_fulltext.fetch(doi, w)
+        meta["publisher"] = publisher
+        if res:
+            got = res
     if not got:
         got = try_html("https://doi.org/" + doi)
+        if got is None:
+            tried.append(("article web page", "no full text (blocked or abstract only)"))
 
     jats_refs = []
     if got:
         kind, data, src = got
+        if kind == "jats":
+            kind = "xml"
         (folder / f"source.{kind}").write_bytes(data)
         if kind == "xml":
             text, jats_refs = jats_to_md(data)
+        elif kind == "elsevier":
+            text, jats_refs = elsevier_to_md(data)
         elif kind == "pdf":
             text = pdf_to_md(data, folder / "source.pdf")
         else:
@@ -283,7 +348,8 @@ def prepare(doi, sel, articles_dir, force):
         meta.update(fulltext=kind, fulltext_source=src, words=len(text.split()))
     else:
         meta.update(fulltext="missing", fulltext_source="",
-                    note="Download the article by hand, save it here as source.pdf, and run again.")
+                    note="No route worked (see fulltext_tried). Add the publisher's key to .env, or save the PDF here as source.pdf, and run again.")
+    meta["fulltext_tried"] = [f"{n}: {why}" for n, why in tried]
 
     meta["references_jats"] = jats_refs
     meta["references_crossref"] = crossref_refs(doi)
@@ -291,7 +357,11 @@ def prepare(doi, sel, articles_dir, force):
     meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{'OK' if got else '!!'} {row['field']:16} {doi:40} text: {meta['fulltext']:7} "
           f"words: {meta.get('words', 0):6} refs crossref/openalex/jats: "
-          f"{len(meta['references_crossref'])}/{len(meta['references_openalex'])}/{len(jats_refs)}")
+          f"{len(meta['references_crossref'])}/{len(meta['references_openalex'])}/{len(jats_refs)}"
+          + (f"  via {meta.get('fulltext_source')}" if got else ""))
+    if not got:
+        for line in meta["fulltext_tried"]:
+            print(f"     - {line}")
     return folder
 
 
