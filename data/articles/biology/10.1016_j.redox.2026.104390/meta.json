@@ -1,0 +1,2556 @@
+{
+ "doi": "10.1016/j.redox.2026.104390",
+ "key": "10.1016_j.redox.2026.104390",
+ "field": "biology",
+ "journal": "Redox Biology",
+ "title": "Induction of ferroptotic and amyloidogenic signatures linked to Alzheimer's disease by chemically distinct air pollutants",
+ "publication_date": "2026-09-15",
+ "authors": [
+  "Kristina Shkirkova",
+  "Naomi S. Sta Maria",
+  "Herbert Anson",
+  "Yashar Aghaei",
+  "Mohammad Mahdi Badami",
+  "Ararat Chakhoyan",
+  "José A. Godoy-Lugo",
+  "Claire S Chung",
+  "Salma Durra",
+  "Angela M. Tang-Tan",
+  "Lifu Zhao",
+  "Alexandra N. Demetriou",
+  "Manuel Morales",
+  "Sindhu Daggupati",
+  "Isabella Bent",
+  "Hyoungjin Park",
+  "Caleb Franklin",
+  "Selena Chen",
+  "Giovanni Chahine",
+  "Skyye Dodds-Lewis",
+  "Masako Morishita",
+  "Russell E. Jacobs",
+  "Jean-François Goût",
+  "Wendy Jean Mack",
+  "Henry Jay Forman",
+  "Bérénice Anath Benayoun",
+  "Marc Vermulst",
+  "Mitchell D. Cohen",
+  "Matthew J. Campen",
+  "Constantinos Sioutas",
+  "William J. Mack",
+  "Caleb E. Finch",
+  "Max Andrew Thorwald"
+ ],
+ "openalex_id": "https://openalex.org/W7213317740",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13595015",
+ "words": 11352,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the global burden of disease study 2019 - the lancet public health. https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(21)00249-8/fulltext . 10.1016/S2468-2667(21)00249-8 PMC8810394 34998485",
+   "doi": "10.1016/s2468-2667(21)00249-8"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Karran E. Mercken M. Strooper B.D. The amyloid cascade hypothesis for Alzheimer's disease: an appraisal for the development of therapeutics Nat. Rev. Drug Discov. 10 2011 698 712 10.1038/nrd3505 21852788",
+   "doi": "10.1038/nrd3505"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Glabe C.G. Structural classification of toxic amyloid oligomers J. Biol. Chem. 283 2008 29639 29643 10.1074/jbc.R800016200 PMC2573087 18723507",
+   "doi": "10.1074/jbc.r800016200"
+  },
+  {
+   "id": "bib4",
+   "text": "4 Haghani A. Thorwald M. Morgan T.E. Finch C.E. The APOE gene cluster responds to air pollution factors in mice with coordinated expression of genes that differs by age in humans Alzheimer's Dement. 17 2 2021 175 190 Feb 10.1002/alz.12230 PMC7914175 33215813",
+   "doi": "10.1002/alz.12230"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Franz C.E. Gustavson D.E. Elman J.A. Fennema-Notestine C. Associations between ambient air pollution and cognitive abilities from midlife to early old Age: modification by APOE genotype J. Alzheimers Dis. 93 2023 193 209 10.3233/JAD-221054 PMC10827529 36970897",
+   "doi": "10.3233/jad-221054"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Finch C.E. Kulminski A.M. The alzheimer's disease exposome Alzheimer's Dement. 15 9 2019 1123 1132 Sep 10.1016/j.jalz.2019.06.3914 PMC6788638 31519494",
+   "doi": "10.1016/j.jalz.2019.06.3914"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Finch C. Thorwald M. Inhaled pollutants of the Gero-Exposome and later life health J. Gerontol., Ser. A Biol. Sci. Med. Sci. 2024 10.1093/gerona/glae107 10.1093/gerona/glae107 PMC11170295 38644649",
+   "doi": "10.1093/gerona/glae107"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Cacciottolo M. Particulate air pollutants, APOE alleles and their contributions to cognitive impairment in older women and to amyloidogenesis in experimental models Transl. Psychiatry 7 2017 e1022 e1022 10.1038/tp.2016.280 PMC5299391 28140404",
+   "doi": "10.1038/tp.2016.280"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Wang X. Ambient air pollution and long-term trajectories of episodic memory decline among older women in the WHIMS-ECHO cohort Environ. Health Perspect. 129 2021 97009 10.1289/EHP7668 PMC8437247 34516296",
+   "doi": "10.1289/ehp7668"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Kilian J. Kitazawa M. The emerging risk of exposure to air pollution on cognitive decline and Alzheimer's disease – evidence from epidemiological and animal studies Biomed. J. 41 2018 141 162 10.1016/j.bj.2018.06.001 PMC6138768 30080655",
+   "doi": "10.1016/j.bj.2018.06.001"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Calderón-Garcidueñas L. Interactive and additive influences of Gender, BMI and Apolipoprotein 4 on cognition in children chronically exposed to high concentrations of PM2.5 and ozone. APOE 4 females are at highest risk in Mexico City Environ. Res. 150 2016 411 422 10.1016/j.envres.2016.06.026 27376929",
+   "doi": "10.1016/j.envres.2016.06.026"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Zhang H. Urban air pollution nanoparticles from Los Angeles: recently decreased neurotoxicity J. Alzheimers Dis. 82 2021 307 316 10.3233/JAD-201577 33967042",
+   "doi": "10.3233/jad-201577"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Cory-Slechta D.A. Merrill A. Sobolewski M. Air pollution-related neurotoxicity across the life span Annu. Rev. Pharmacol. Toxicol. 63 2023 143 163 10.1146/annurev-pharmtox-051921-020812 PMC10251506 36028225",
+   "doi": "10.1146/annurev-pharmtox-051921-020812"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Iban-Arias R. Exposure to world trade Center dust exacerbates cognitive impairment and evokes a central and peripheral pro-inflammatory transcriptional profile in an animal model of alzheimer's disease J. Alzheimers Dis. 91 2023 779 794 10.3233/JAD-221046 PMC9912736 36502334",
+   "doi": "10.3233/jad-221046"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Xue Y. Environmental aluminum oxide inducing neurodegeneration in human neurovascular unit with immunity Sci. Rep. 14 2024 744 10.1038/s41598-024-51206-4 PMC10772095 38185738",
+   "doi": "10.1038/s41598-024-51206-4"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Calderón-Garcidueñas L. The impact of environmental metals in young urbanites' brains Exp. Toxicol. Pathol. 65 2013 503 511 10.1016/j.etp.2012.02.006 PMC3383886 22436577",
+   "doi": "10.1016/j.etp.2012.02.006"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Smith M.A. Harris P.L.R. Sayre L.M. Perry G. Iron accumulation in Alzheimer disease is a source of redox-generated free radicals Proc. Natl. Acad. Sci. 94 1997 9866 9868 10.1073/pnas.94.18.9866 PMC23283 9275217",
+   "doi": "10.1073/pnas.94.18.9866"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Ashraf A. Jeandriens J. Parkes H.G. So P.-W. Iron dyshomeostasis, lipid peroxidation and perturbed expression of cystine/glutamate antiporter in Alzheimer's disease: evidence of ferroptosis Redox Biol. 32 2020 101494 10.1016/j.redox.2020.101494 PMC7083890 32199332",
+   "doi": "10.1016/j.redox.2020.101494"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Dedman D.J. Iron and aluminium in relation to brain ferritin in normal individuals and alzheimer’s-disease and chronic renal-dialysis patients Biochem. J. 287 1992 509 514 10.1042/bj2870509 PMC1133194 1445209",
+   "doi": "10.1042/bj2870509"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Adivi A. Lucero J. Simpson N. McDonald J.D. Lund A.K. Exposure to traffic-generated air pollution promotes alterations in the integrity of the brain microvasculature and inflammation in female ApoE−/− mice Toxicol. Lett. 339 2021 39 50 10.1016/j.toxlet.2020.12.016 PMC7864563 33373663",
+   "doi": "10.1016/j.toxlet.2020.12.016"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Hartz A.M.S. Bauer B. Block M.L. Hong J.-S. Miller D.S. Diesel exhaust particles induce oxidative stress, proinflammatory signaling, and P-glycoprotein up-regulation at the blood-brain barrier FASEB J. 22 2008 2723 2733 10.1096/fj.08-106997 PMC2493447 18474546",
+   "doi": "10.1096/fj.08-106997"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Calderón-Garcidueñas L. Urban air pollution: influences on olfactory function and pathology in exposed children and young adults Exp. Toxicol. Pathol. 62 2010 91 102 10.1016/j.etp.2009.02.117 PMC2832203 19297138",
+   "doi": "10.1016/j.etp.2009.02.117"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Nag S. Ex vivo MRI facilitates localization of cerebral microbleeds of different ages during neuropathology assessment Free Neuropathology 2 2021 35 35 10.17879/freeneuropathology-2021-3638 PMC10209859 37284642",
+   "doi": "10.17879/freeneuropathology-2021-3638"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Yates P.A. Incidence of cerebral microbleeds in preclinical Alzheimer disease Neurology 82 2014 1266 1273 10.1212/WNL.0000000000000285 PMC4001205 24623839",
+   "doi": "10.1212/wnl.0000000000000285"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Shkirkova K. Demetriou A.N. Sizdahkhani S. Microglial TLR4 mediates white matter injury in a combined model of diesel exhaust exposure and cerebral hypoperfusion Stroke 55 2024 1090 1093 10.1161/STROKEAHA.124.046412 PMC10978264 38299349",
+   "doi": "10.1161/strokeaha.124.046412"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Halliwell B. Adhikary A. Dingfelder M. Dizdaroglu M. Hydroxyl radical is a significant player in oxidative DNA damage in vivo Chem. Soc. Rev. 50 2021 8355 10.1039/d1cs00044f PMC8328964 34128512",
+   "doi": "10.1039/d1cs00044f"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Thorwald M.A. Iron-associated lipid peroxidation in Alzheimer's disease is increased in lipid rafts with decreased ferroptosis suppressors, tested by chelation in mice Alzheimer's Dementia 21 2025 e14541 10.1002/alz.14541 PMC11775463 39876821",
+   "doi": "10.1002/alz.14541"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Thorwald M.A. Down syndrome with Alzheimer's disease brains have increased iron and associated lipid peroxidation consistent with ferroptosis Alzheimer's Dementia 21 2025 e70322 10.1002/alz.70322 PMC12177674 40536124",
+   "doi": "10.1002/alz.70322"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Buxton G.V. Elliot A.J. Rate constant for reaction of hydroxyl radicals with bicarbonate ions Int. J. Radiat. Appl. Instrum. C Radiat. Phys. Chem. 27 1986 241 243",
+   "doi": ""
+  },
+  {
+   "id": "bib30",
+   "text": "30 Dixon S.J. Ferroptosis: an iron-dependent form of nonapoptotic cell death Cell 149 2012 1060 1072 10.1016/j.cell.2012.03.042 PMC3367386 22632970",
+   "doi": "10.1016/j.cell.2012.03.042"
+  },
+  {
+   "id": "bib31",
+   "text": "31 Ayton S. Regional brain iron associated with deterioration in Alzheimer's disease: a large cohort study and theoretical significance Alzheimer's Dementia 17 2021 1244 1256 10.1002/alz.12282 PMC9701539 33491917",
+   "doi": "10.1002/alz.12282"
+  },
+  {
+   "id": "bib32",
+   "text": "32 Lane D.J.R. Alves F. Ayton S. Bush A.I. Striking a NRF2: the rusty and rancid vulnerabilities toward ferroptosis in Alzheimer's disease Antioxid Redox Signal 2023 10.1089/ars.2023.0318 10.1089/ars.2023.0318 37212212",
+   "doi": "10.1089/ars.2023.0318"
+  },
+  {
+   "id": "bib33",
+   "text": "33 Mandal P.K. Saharan S. Tripathi M. Murari G. Brain glutathione levels--a novel biomarker for mild cognitive impairment and Alzheimer's disease Biol. Psychiatry 78 2015 702 710 10.1016/j.biopsych.2015.04.005 26003861",
+   "doi": "10.1016/j.biopsych.2015.04.005"
+  },
+  {
+   "id": "bib34",
+   "text": "34 Zhang H. Morgan T.E. Forman H.J. Age-related alteration in HNE elimination enzymes Arch. Biochem. Biophys. 699 2021 108749 10.1016/j.abb.2020.108749 33417945",
+   "doi": "10.1016/j.abb.2020.108749"
+  },
+  {
+   "id": "bib35",
+   "text": "35 Castro J.P. Jung T. Grune T. Siems W. 4-Hydroxynonenal (HNE) modified proteins in metabolic diseases Free Radic. Biol. Med. 111 2017 309 315 10.1016/j.freeradbiomed.2016.10.497 27815191",
+   "doi": "10.1016/j.freeradbiomed.2016.10.497"
+  },
+  {
+   "id": "bib36",
+   "text": "36 Kwak Y.-D. Differential regulation of BACE1 expression by oxidative and nitrosative signals Mol. Neurodegener. 6 2011 17 10.1186/1750-1326-6-17 PMC3059281 21371311",
+   "doi": "10.1186/1750-1326-6-17"
+  },
+  {
+   "id": "bib37",
+   "text": "37 Chen L. Na R. Gu M. Richardson A. Ran Q. Lipid peroxidation upregulates BACE1 expression in vivo: a possible early event of amyloidogenesis in Alzheimer's disease J. Neurochem. 107 2008 197 207 10.1111/j.1471-4159.2008.05603.x PMC2716044 18680556",
+   "doi": "10.1111/j.1471-4159.2008.05603.x"
+  },
+  {
+   "id": "bib38",
+   "text": "38 Godoy-Lugo J.A. Air pollution decreases postsynaptic PSD-95 and NMDA receptor subunits in synaptosomes from mouse cerebral cortex Environ Pollut 2025 126845 10.1016/j.envpol.2025.126845 PMC12288758 40681078",
+   "doi": "10.1016/j.envpol.2025.126845"
+  },
+  {
+   "id": "bib39",
+   "text": "39 Godoy-Lugo J.A. Air pollution amyloidogenesis is attenuated by the gamma-secretase modulator GSM-15606 Alzheimer's Dement. 2024 10.1002/alz.14086 10.1002/alz.14086 PMC11497728 39132765",
+   "doi": "10.1002/alz.14086"
+  },
+  {
+   "id": "bib40",
+   "text": "40 Clouston S.A.P. Incidence of dementia before Age 65 years among world trade Center attack responders JAMA Netw. Open 7 2024 e2416504 10.1001/jamanetworkopen.2024.16504 PMC11170296 38865124",
+   "doi": "10.1001/jamanetworkopen.2024.16504"
+  },
+  {
+   "id": "bib41",
+   "text": "41 Huang C. World trade Center site exposure duration is associated with hippocampal and cerebral White matter neuroinflammation Mol. Neurobiol. 60 2023 160 170 10.1007/s12035-022-03059-z PMC9758101 36242735",
+   "doi": "10.1007/s12035-022-03059-z"
+  },
+  {
+   "id": "bib42",
+   "text": "42 McGee J.K. Chemical analysis of World Trade Center fine particulate matter for use in toxicologic assessment Environ. Health Perspect. 111 2003 972 980 10.1289/ehp.5930 PMC1241534 12782501",
+   "doi": "10.1289/ehp.5930"
+  },
+  {
+   "id": "bib43",
+   "text": "43 Lippmann M. Cohen M.D. Chen L.-C. Health effects of World Trade Center (WTC) dust: an unprecedented disaster's inadequate risk management Crit. Rev. Toxicol. 45 2015 492 530 10.3109/10408444.2015.1044601 PMC4686342 26058443",
+   "doi": "10.3109/10408444.2015.1044601"
+  },
+  {
+   "id": "bib44",
+   "text": "44 Scieszka D. Neurometabolomic impacts of wood smoke and protective benefits of anti-aging therapeutics in aged female C57BL/6J mice Part. Fibre Toxicol. 22 2025 23 10.1186/s12989-025-00639-4 PMC12400709 40890725",
+   "doi": "10.1186/s12989-025-00639-4"
+  },
+  {
+   "id": "bib45",
+   "text": "45 Scieszka D. Biomass smoke inhalation promotes neuroinflammatory and metabolomic temporal changes in the hippocampus of female mice J. Neuroinflammation 20 2023 192 10.1186/s12974-023-02874-y PMC10464132 37608305",
+   "doi": "10.1186/s12974-023-02874-y"
+  },
+  {
+   "id": "bib46",
+   "text": "46 Cunningham C.X. Climate-linked escalation of societally disastrous wildfires Science 390 2025 53 58 10.1126/science.adr5127 41037597",
+   "doi": "10.1126/science.adr5127"
+  },
+  {
+   "id": "bib47",
+   "text": "47 Chow J.C. The IMPROVE_A temperature protocol for thermal/optical carbon analysis: maintaining consistency with a long-term database J. Air Waste Manag. Assoc. 57 2007 1014 1023 10.3155/1047-3289.57.9.1014 17912920",
+   "doi": "10.3155/1047-3289.57.9.1014"
+  },
+  {
+   "id": "bib48",
+   "text": "48 Karthikeyan S. Balasubramanian R. Determination of water-soluble inorganic and organic species in atmospheric fine particulate matter Microchem. J. 82 2006 49 55",
+   "doi": ""
+  },
+  {
+   "id": "bib49",
+   "text": "49 Watson J.G. Ion Chromatography in Elemental Analysis of Airborne Particles 1999 https://www.researchgate.net/publication/235341492",
+   "doi": ""
+  },
+  {
+   "id": "bib50",
+   "text": "50 Herner J.D. Green P.G. Kleeman M.J. Measuring the trace elemental composition of size-resolved airborne particles Environ. Sci. Technol. 40 2006 1925 1933 10.1021/es052315q 16570617",
+   "doi": "10.1021/es052315q"
+  },
+  {
+   "id": "bib51",
+   "text": "51 Lough G.C. Emissions of metals associated with motor vehicle roadways Environ. Sci. Technol. 39 2005 826 836 10.1021/es048715f 15757346",
+   "doi": "10.1021/es048715f"
+  },
+  {
+   "id": "bib52",
+   "text": "52 Alander T.J.A. Leskinen A.P. Raunemaa T.M. Rantanen L. Characterization of diesel particles: effects of fuel reformulation, exhaust aftertreatment, and engine operation on particle carbon composition and volatility Environ. Sci. Technol. 38 2004 2707 2714 10.1021/es030129j 15180069",
+   "doi": "10.1021/es030129j"
+  },
+  {
+   "id": "bib53",
+   "text": "53 Barnes S.R. ROCKETSHIP: a flexible and modular software tool for the planning, processing and analysis of dynamic MRI studies BMC Med. Imag. 15 2015 19 10.1186/s12880-015-0062-3 PMC4466867 26076957",
+   "doi": "10.1186/s12880-015-0062-3"
+  },
+  {
+   "id": "bib54",
+   "text": "54 Yeh F.-C. DSI Studio: an integrated tractography platform and fiber data hub for accelerating brain research Nat. Methods 22 2025 1617 1619 10.1038/s41592-025-02762-8 PMC12394933 40707713",
+   "doi": "10.1038/s41592-025-02762-8"
+  },
+  {
+   "id": "bib55",
+   "text": "55 Thorwald M.A. Silva J. Head E. Finch C.E. Amyloid futures in the expanding pathology of brain aging and dementia Alzheimer's Dement. 2022 10.1002/alz.12896 10.1002/alz.12896 PMC10271937 36536382",
+   "doi": "10.1002/alz.12896"
+  },
+  {
+   "id": "bib56",
+   "text": "56 Godoy-Lugo J.A. Increase of brain Aβ peptides and secretase activity during normal aging in rodent and human GeroScience 2025 10.1007/s11357-025-01926-w 10.1007/s11357-025-01926-w PMC13355960 41087621",
+   "doi": "10.1007/s11357-025-01926-w"
+  },
+  {
+   "id": "bib57",
+   "text": "57 Stolwijk J.M. Falls-Hubert K.C. Searby C.C. Wagner B.A. Buettner G.R. Simultaneous detection of the enzyme activities of GPx1 and GPx4 guide optimization of selenium in cell biological experiments Redox Biol. 32 2020 101518 10.1016/j.redox.2020.101518 PMC7150527 32278283",
+   "doi": "10.1016/j.redox.2020.101518"
+  },
+  {
+   "id": "bib58",
+   "text": "58 Arevalo J.A. Age-related declines in mitochondrial Prdx6 contribute to dysregulated muscle bioenergetics Redox Biol. 86 2025 103808 10.1016/j.redox.2025.103808 PMC12355596 40774144",
+   "doi": "10.1016/j.redox.2025.103808"
+  },
+  {
+   "id": "bib59",
+   "text": "59 Dobin A. STAR: ultrafast universal RNA-seq aligner Bioinformatics 29 2013 15 21 10.1093/bioinformatics/bts635 PMC3530905 23104886",
+   "doi": "10.1093/bioinformatics/bts635"
+  },
+  {
+   "id": "bib60",
+   "text": "60 Liao Y. Smyth G.K. Shi W. The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads Nucleic Acids Res. 47 2019 e47 10.1093/nar/gkz114 PMC6486549 30783653",
+   "doi": "10.1093/nar/gkz114"
+  },
+  {
+   "id": "bib61",
+   "text": "61 Love M.I. Huber W. Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2 Genome Biol. 15 2014 550 10.1186/s13059-014-0550-8 PMC4302049 25516281",
+   "doi": "10.1186/s13059-014-0550-8"
+  },
+  {
+   "id": "bib62",
+   "text": "62 Wang X. Park J. Susztak K. Zhang N.R. Li M. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference Nat. Commun. 10 2019 380 10.1038/s41467-018-08023-x PMC6342984 30670690",
+   "doi": "10.1038/s41467-018-08023-x"
+  },
+  {
+   "id": "bib63",
+   "text": "63 Schraufnagel D.E. The health effects of ultrafine particles Exp. Mol. Med. 52 2020 311 317 10.1038/s12276-020-0403-3 PMC7156741 32203102",
+   "doi": "10.1038/s12276-020-0403-3"
+  },
+  {
+   "id": "bib64",
+   "text": "64 McGee J.K. Chemical analysis of World Trade Center fine particulate matter for use in toxicologic assessment Environ. Health Perspect. 111 2003 972 980 10.1289/ehp.5930 PMC1241534 12782501",
+   "doi": "10.1289/ehp.5930"
+  },
+  {
+   "id": "bib65",
+   "text": "65 Gwon A.-R. Oxidative lipid modification of nicastrin enhances amyloidogenic γ-secretase activity in Alzheimer's disease Aging Cell 11 2012 559 568 10.1111/j.1474-9726.2012.00817.x PMC4217088 22404891",
+   "doi": "10.1111/j.1474-9726.2012.00817.x"
+  },
+  {
+   "id": "bib66",
+   "text": "66 Cui C. Yang F. Li Q. Post-Translational modification of GPX4 is a promising target for treating ferroptosis-related diseases Front. Mol. Biosci. 9 2022 901565 10.3389/fmolb.2022.901565 PMC9133406 35647032",
+   "doi": "10.3389/fmolb.2022.901565"
+  },
+  {
+   "id": "bib67",
+   "text": "67 Cacciottolo M. Traffic-related air pollutants (TRAP-PM) promote neuronal amyloidogenesis through oxidative damage to lipid rafts Free Radic. Biol. Med. 147 2020 242 251 10.1016/j.freeradbiomed.2019.12.023 PMC7075030 31883973",
+   "doi": "10.1016/j.freeradbiomed.2019.12.023"
+  },
+  {
+   "id": "bib68",
+   "text": "68 Sezgin E. Levental I. Mayor S. Eggeling C. The mystery of membrane organization: composition, regulation and roles of lipid rafts Nat. Rev. Mol. Cell Biol. 18 2017 361 374 10.1038/nrm.2017.16 PMC5500228 28356571",
+   "doi": "10.1038/nrm.2017.16"
+  },
+  {
+   "id": "bib69",
+   "text": "69 Cotter D.L. Exposure to multiple ambient air pollutants changes white matter microstructure during early adolescence with sex-specific differences Commun. Med. 4 2024 155 10.1038/s43856-024-00576-x PMC11294340 39090375",
+   "doi": "10.1038/s43856-024-00576-x"
+  },
+  {
+   "id": "bib70",
+   "text": "70 Kusters M.S.W. Residential ambient air pollution exposure and the development of white matter microstructure throughout adolescence Environ. Res. 262 2024 119828 10.1016/j.envres.2024.119828 39182751",
+   "doi": "10.1016/j.envres.2024.119828"
+  },
+  {
+   "id": "bib71",
+   "text": "71 Akoudad S. Association of cerebral microbleeds with cognitive decline and dementia JAMA Neurol. 73 2016 934 943 10.1001/jamaneurol.2016.1017 PMC5966721 27271785",
+   "doi": "10.1001/jamaneurol.2016.1017"
+  },
+  {
+   "id": "bib72",
+   "text": "72 Haller S. Radiologic-Histopathologic correlation of cerebral microbleeds using pre-mortem and post-mortem MRI PLoS One 11 2016 e0167743 10.1371/journal.pone.0167743 PMC5147972 27936213",
+   "doi": "10.1371/journal.pone.0167743"
+  },
+  {
+   "id": "bib73",
+   "text": "73 Damulina A. Cross-sectional and longitudinal assessment of brain iron level in alzheimer disease using 3-T MRI Radiology 296 2020 619 626 10.1148/radiol.2020192541 32602825",
+   "doi": "10.1148/radiol.2020192541"
+  },
+  {
+   "id": "bib74",
+   "text": "74 Ayton S. Faux N.G. Bush A.I. Alzheimer’s Disease Neuroimaging Initiative Ferritin levels in the cerebrospinal fluid predict Alzheimer's disease outcomes and are regulated by APOE Nat. Commun. 6 2015 6760 10.1038/ncomms7760 PMC4479012 25988319",
+   "doi": "10.1038/ncomms7760"
+  },
+  {
+   "id": "bib75",
+   "text": "75 Ayton S. Brain iron is associated with accelerated cognitive decline in people with Alzheimer pathology Mol Psychiatry 25 2020 2932 2941 10.1038/s41380-019-0375-7 PMC6698435 30778133",
+   "doi": "10.1038/s41380-019-0375-7"
+  },
+  {
+   "id": "bib76",
+   "text": "76 Lin M. He H. Schifitto G. Zhong J. Simulation of changes in diffusion related to different pathologies at cellular level after traumatic brain injury Magn. Reson. Med. 76 2016 290 300 10.1002/mrm.25816 PMC4769952 26256558",
+   "doi": "10.1002/mrm.25816"
+  },
+  {
+   "id": "bib77",
+   "text": "77 Lee J.K. Fractional anisotropy from diffusion tensor imaging correlates with acute astrocyte and myelin swelling in neonatal swine models of excitotoxic and hypoxic-ischemic brain injury J. Comp. Neurol. 529 2021 2750 2770 10.1002/cne.25121 PMC8113130 33543493",
+   "doi": "10.1002/cne.25121"
+  },
+  {
+   "id": "bib78",
+   "text": "78 Grande G. Long-term exposure to ambient particulate matter and structural brain changes in older adults Stroke 56 2025 1816 1822 10.1161/STROKEAHA.124.048096 PMC12180693 40353588",
+   "doi": "10.1161/strokeaha.124.048096"
+  },
+  {
+   "id": "bib79",
+   "text": "79 Huuskonen M.T. Air pollution particulate matter amplifies white matter vascular pathology and demyelination caused by hypoperfusion Front. Immunol. 12 2021 785519 10.3389/fimmu.2021.785519 PMC8635097 34868068",
+   "doi": "10.3389/fimmu.2021.785519"
+  },
+  {
+   "id": "bib80",
+   "text": "80 Garnier-Crussard A. Cotton F. Krolak-Salmon P. Chételat G. White matter hyperintensities in Alzheimer's disease: beyond vascular contribution Alzheimer's Dementia 19 2023 3738 3748 10.1002/alz.13057 37027506",
+   "doi": "10.1002/alz.13057"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.redox.2026.104390_bib1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the global burden of disease study 2019 - the lancet public health. https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(21)00249-8/fulltext."
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.redox.2026.104390_bib2",
+   "doi": "10.1038/nrd3505",
+   "author": "Karran",
+   "year": "2011",
+   "title": "The amyloid cascade hypothesis for Alzheimer's disease: an appraisal for the development of therapeutics",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.redox.2026.104390_bib3",
+   "doi": "10.1074/jbc.r800016200",
+   "author": "Glabe",
+   "year": "2008",
+   "title": "Structural classification of toxic amyloid oligomers",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.redox.2026.104390_bib4",
+   "doi": "10.1002/alz.12230",
+   "author": "Haghani",
+   "year": "2021",
+   "title": "The APOE gene cluster responds to air pollution factors in mice with coordinated expression of genes that differs by age in humans",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.redox.2026.104390_bib5",
+   "doi": "10.3233/jad-221054",
+   "author": "Franz",
+   "year": "2023",
+   "title": "Associations between ambient air pollution and cognitive abilities from midlife to early old Age: modification by APOE genotype",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.redox.2026.104390_bib6",
+   "doi": "10.1016/j.jalz.2019.06.3914",
+   "author": "Finch",
+   "year": "2019",
+   "title": "The alzheimer's disease exposome",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.redox.2026.104390_bib7",
+   "doi": "10.1093/gerona/glae107",
+   "author": "Finch",
+   "year": "2024",
+   "title": "Inhaled pollutants of the Gero-Exposome and later life health",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.redox.2026.104390_bib8",
+   "doi": "10.1038/tp.2016.280",
+   "author": "Cacciottolo",
+   "year": "2017",
+   "title": "Particulate air pollutants, APOE alleles and their contributions to cognitive impairment in older women and to amyloidogenesis in experimental models",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.redox.2026.104390_bib9",
+   "doi": "10.1289/ehp7668",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Ambient air pollution and long-term trajectories of episodic memory decline among older women in the WHIMS-ECHO cohort",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.redox.2026.104390_bib10",
+   "doi": "10.1016/j.bj.2018.06.001",
+   "author": "Kilian",
+   "year": "2018",
+   "title": "The emerging risk of exposure to air pollution on cognitive decline and Alzheimer's disease – evidence from epidemiological and animal studies",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.redox.2026.104390_bib11",
+   "doi": "10.1016/j.envres.2016.06.026",
+   "author": "Calderón-Garcidueñas",
+   "year": "2016",
+   "title": "Interactive and additive influences of Gender, BMI and Apolipoprotein 4 on cognition in children chronically exposed to high concentrations of PM2.5 and ozone. APOE 4 females are at highest risk in Mexico City",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.redox.2026.104390_bib12",
+   "doi": "10.3233/jad-201577",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "Urban air pollution nanoparticles from Los Angeles: recently decreased neurotoxicity",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.redox.2026.104390_bib13",
+   "doi": "10.1146/annurev-pharmtox-051921-020812",
+   "author": "Cory-Slechta",
+   "year": "2023",
+   "title": "Air pollution-related neurotoxicity across the life span",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.redox.2026.104390_bib14",
+   "doi": "10.3233/jad-221046",
+   "author": "Iban-Arias",
+   "year": "2023",
+   "title": "Exposure to world trade Center dust exacerbates cognitive impairment and evokes a central and peripheral pro-inflammatory transcriptional profile in an animal model of alzheimer's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.redox.2026.104390_bib15",
+   "doi": "10.1038/s41598-024-51206-4",
+   "author": "Xue",
+   "year": "2024",
+   "title": "Environmental aluminum oxide inducing neurodegeneration in human neurovascular unit with immunity",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.redox.2026.104390_bib16",
+   "doi": "10.1016/j.etp.2012.02.006",
+   "author": "Calderón-Garcidueñas",
+   "year": "2013",
+   "title": "The impact of environmental metals in young urbanites' brains",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.redox.2026.104390_bib17",
+   "doi": "10.1073/pnas.94.18.9866",
+   "author": "Smith",
+   "year": "1997",
+   "title": "Iron accumulation in Alzheimer disease is a source of redox-generated free radicals",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.redox.2026.104390_bib18",
+   "doi": "10.1016/j.redox.2020.101494",
+   "author": "Ashraf",
+   "year": "2020",
+   "title": "Iron dyshomeostasis, lipid peroxidation and perturbed expression of cystine/glutamate antiporter in Alzheimer's disease: evidence of ferroptosis",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.redox.2026.104390_bib19",
+   "doi": "10.1042/bj2870509",
+   "author": "Dedman",
+   "year": "1992",
+   "title": "Iron and aluminium in relation to brain ferritin in normal individuals and alzheimer’s-disease and chronic renal-dialysis patients",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.redox.2026.104390_bib20",
+   "doi": "10.1016/j.toxlet.2020.12.016",
+   "author": "Adivi",
+   "year": "2021",
+   "title": "Exposure to traffic-generated air pollution promotes alterations in the integrity of the brain microvasculature and inflammation in female ApoE−/− mice",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.redox.2026.104390_bib21",
+   "doi": "10.1096/fj.08-106997",
+   "author": "Hartz",
+   "year": "2008",
+   "title": "Diesel exhaust particles induce oxidative stress, proinflammatory signaling, and P-glycoprotein up-regulation at the blood-brain barrier",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.redox.2026.104390_bib22",
+   "doi": "10.1016/j.etp.2009.02.117",
+   "author": "Calderón-Garcidueñas",
+   "year": "2010",
+   "title": "Urban air pollution: influences on olfactory function and pathology in exposed children and young adults",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.redox.2026.104390_bib23",
+   "doi": "",
+   "author": "Nag",
+   "year": "2021",
+   "title": "Ex vivo MRI facilitates localization of cerebral microbleeds of different ages during neuropathology assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.redox.2026.104390_bib24",
+   "doi": "10.1212/wnl.0000000000000285",
+   "author": "Yates",
+   "year": "2014",
+   "title": "Incidence of cerebral microbleeds in preclinical Alzheimer disease",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.redox.2026.104390_bib25",
+   "doi": "10.1161/strokeaha.124.046412",
+   "author": "Shkirkova",
+   "year": "2024",
+   "title": "Microglial TLR4 mediates white matter injury in a combined model of diesel exhaust exposure and cerebral hypoperfusion",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.redox.2026.104390_bib26",
+   "doi": "10.1039/d1cs00044f",
+   "author": "Halliwell",
+   "year": "2021",
+   "title": "Hydroxyl radical is a significant player in oxidative DNA damage in vivo",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.redox.2026.104390_bib27",
+   "doi": "10.1002/alz70855_105930",
+   "author": "Thorwald",
+   "year": "2025",
+   "title": "Iron-associated lipid peroxidation in Alzheimer's disease is increased in lipid rafts with decreased ferroptosis suppressors, tested by chelation in mice",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.redox.2026.104390_bib28",
+   "doi": "10.1002/alz70855_105930",
+   "author": "Thorwald",
+   "year": "2025",
+   "title": "Down syndrome with Alzheimer's disease brains have increased iron and associated lipid peroxidation consistent with ferroptosis",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.redox.2026.104390_bib29",
+   "doi": "",
+   "author": "Buxton",
+   "year": "1986",
+   "title": "Rate constant for reaction of hydroxyl radicals with bicarbonate ions",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.redox.2026.104390_bib30",
+   "doi": "10.1016/j.cell.2012.03.042",
+   "author": "Dixon",
+   "year": "2012",
+   "title": "Ferroptosis: an iron-dependent form of nonapoptotic cell death",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.redox.2026.104390_bib31",
+   "doi": "10.1002/alz.12282",
+   "author": "Ayton",
+   "year": "2021",
+   "title": "Regional brain iron associated with deterioration in Alzheimer's disease: a large cohort study and theoretical significance",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.redox.2026.104390_bib32",
+   "doi": "10.1089/ars.2023.0318",
+   "author": "Lane",
+   "year": "2023",
+   "title": "Striking a NRF2: the rusty and rancid vulnerabilities toward ferroptosis in Alzheimer's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.redox.2026.104390_bib33",
+   "doi": "10.1016/j.biopsych.2015.04.005",
+   "author": "Mandal",
+   "year": "2015",
+   "title": "Brain glutathione levels--a novel biomarker for mild cognitive impairment and Alzheimer's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.redox.2026.104390_bib34",
+   "doi": "10.1016/j.abb.2020.108749",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "Age-related alteration in HNE elimination enzymes",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.redox.2026.104390_bib35",
+   "doi": "10.1016/j.freeradbiomed.2016.10.497",
+   "author": "Castro",
+   "year": "2017",
+   "title": "4-Hydroxynonenal (HNE) modified proteins in metabolic diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.redox.2026.104390_bib36",
+   "doi": "10.1186/1750-1326-6-17",
+   "author": "Kwak",
+   "year": "2011",
+   "title": "Differential regulation of BACE1 expression by oxidative and nitrosative signals",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.redox.2026.104390_bib37",
+   "doi": "10.1111/j.1471-4159.2008.05603.x",
+   "author": "Chen",
+   "year": "2008",
+   "title": "Lipid peroxidation upregulates BACE1 expression in vivo: a possible early event of amyloidogenesis in Alzheimer's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.redox.2026.104390_bib38",
+   "doi": "10.1016/j.envpol.2025.126845",
+   "author": "Godoy-Lugo",
+   "year": "2025",
+   "title": "Air pollution decreases postsynaptic PSD-95 and NMDA receptor subunits in synaptosomes from mouse cerebral cortex",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.redox.2026.104390_bib39",
+   "doi": "10.1002/alz.14086",
+   "author": "Godoy-Lugo",
+   "year": "2024",
+   "title": "Air pollution amyloidogenesis is attenuated by the gamma-secretase modulator GSM-15606",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.redox.2026.104390_bib40",
+   "doi": "10.1001/jamanetworkopen.2024.16504",
+   "author": "Clouston",
+   "year": "2024",
+   "title": "Incidence of dementia before Age 65 years among world trade Center attack responders",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.redox.2026.104390_bib41",
+   "doi": "10.1007/s12035-022-03059-z",
+   "author": "Huang",
+   "year": "2023",
+   "title": "World trade Center site exposure duration is associated with hippocampal and cerebral White matter neuroinflammation",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.redox.2026.104390_bib42",
+   "doi": "10.1289/ehp.5930",
+   "author": "McGee",
+   "year": "2003",
+   "title": "Chemical analysis of World Trade Center fine particulate matter for use in toxicologic assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.redox.2026.104390_bib43",
+   "doi": "10.3109/10408444.2015.1044601",
+   "author": "Lippmann",
+   "year": "2015",
+   "title": "Health effects of World Trade Center (WTC) dust: an unprecedented disaster's inadequate risk management",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.redox.2026.104390_bib44",
+   "doi": "10.1186/s12989-025-00639-4",
+   "author": "Scieszka",
+   "year": "2025",
+   "title": "Neurometabolomic impacts of wood smoke and protective benefits of anti-aging therapeutics in aged female C57BL/6J mice",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.redox.2026.104390_bib45",
+   "doi": "10.1186/s12974-023-02874-y",
+   "author": "Scieszka",
+   "year": "2023",
+   "title": "Biomass smoke inhalation promotes neuroinflammatory and metabolomic temporal changes in the hippocampus of female mice",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.redox.2026.104390_bib46",
+   "doi": "10.1126/science.adr5127",
+   "author": "Cunningham",
+   "year": "2025",
+   "title": "Climate-linked escalation of societally disastrous wildfires",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.redox.2026.104390_bib47",
+   "doi": "10.3155/1047-3289.57.9.1014",
+   "author": "Chow",
+   "year": "2007",
+   "title": "The IMPROVE_A temperature protocol for thermal/optical carbon analysis: maintaining consistency with a long-term database",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.redox.2026.104390_bib48",
+   "doi": "10.1016/j.microc.2005.07.003",
+   "author": "Karthikeyan",
+   "year": "2006",
+   "title": "Determination of water-soluble inorganic and organic species in atmospheric fine particulate matter",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.redox.2026.104390_bib49",
+   "doi": "",
+   "author": "Watson",
+   "year": "1999",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.redox.2026.104390_bib50",
+   "doi": "10.1021/es052315q",
+   "author": "Herner",
+   "year": "2006",
+   "title": "Measuring the trace elemental composition of size-resolved airborne particles",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.redox.2026.104390_bib51",
+   "doi": "10.1021/es048715f",
+   "author": "Lough",
+   "year": "2005",
+   "title": "Emissions of metals associated with motor vehicle roadways",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.redox.2026.104390_bib52",
+   "doi": "10.1021/es030129j",
+   "author": "Alander",
+   "year": "2004",
+   "title": "Characterization of diesel particles: effects of fuel reformulation, exhaust aftertreatment, and engine operation on particle carbon composition and volatility",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.redox.2026.104390_bib53",
+   "doi": "10.1186/s12880-015-0062-3",
+   "author": "Barnes",
+   "year": "2015",
+   "title": "ROCKETSHIP: a flexible and modular software tool for the planning, processing and analysis of dynamic MRI studies",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.redox.2026.104390_bib54",
+   "doi": "10.1038/s41592-025-02762-8",
+   "author": "Yeh",
+   "year": "2025",
+   "title": "DSI Studio: an integrated tractography platform and fiber data hub for accelerating brain research",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.redox.2026.104390_bib55",
+   "doi": "",
+   "author": "Thorwald",
+   "year": "2022",
+   "title": "Amyloid futures in the expanding pathology of brain aging and dementia",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.redox.2026.104390_bib56",
+   "doi": "10.1007/s11357-025-01926-w",
+   "author": "Godoy-Lugo",
+   "year": "2025",
+   "title": "Increase of brain Aβ peptides and secretase activity during normal aging in rodent and human",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.redox.2026.104390_bib57",
+   "doi": "10.1016/j.redox.2020.101518",
+   "author": "Stolwijk",
+   "year": "2020",
+   "title": "Simultaneous detection of the enzyme activities of GPx1 and GPx4 guide optimization of selenium in cell biological experiments",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.redox.2026.104390_bib58",
+   "doi": "10.1016/j.redox.2025.103808",
+   "author": "Arevalo",
+   "year": "2025",
+   "title": "Age-related declines in mitochondrial Prdx6 contribute to dysregulated muscle bioenergetics",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.redox.2026.104390_bib59",
+   "doi": "10.1093/bioinformatics/bts635",
+   "author": "Dobin",
+   "year": "2013",
+   "title": "STAR: ultrafast universal RNA-seq aligner",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.redox.2026.104390_bib60",
+   "doi": "10.1093/nar/gkz114",
+   "author": "Liao",
+   "year": "2019",
+   "title": "The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.redox.2026.104390_bib61",
+   "doi": "10.1186/s13059-014-0550-8",
+   "author": "Love",
+   "year": "2014",
+   "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.redox.2026.104390_bib62",
+   "doi": "10.1038/s41467-018-08023-x",
+   "author": "Wang",
+   "year": "2019",
+   "title": "Bulk tissue cell type deconvolution with multi-subject single-cell expression reference",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.redox.2026.104390_bib63",
+   "doi": "10.1038/s12276-020-0403-3",
+   "author": "Schraufnagel",
+   "year": "2020",
+   "title": "The health effects of ultrafine particles",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.redox.2026.104390_bib64",
+   "doi": "10.1289/ehp.5930",
+   "author": "McGee",
+   "year": "2003",
+   "title": "Chemical analysis of World Trade Center fine particulate matter for use in toxicologic assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.redox.2026.104390_bib65",
+   "doi": "10.1111/j.1474-9726.2012.00817.x",
+   "author": "Gwon",
+   "year": "2012",
+   "title": "Oxidative lipid modification of nicastrin enhances amyloidogenic γ-secretase activity in Alzheimer's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.redox.2026.104390_bib66",
+   "doi": "10.3389/fmolb.2022.901565",
+   "author": "Cui",
+   "year": "2022",
+   "title": "Post-Translational modification of GPX4 is a promising target for treating ferroptosis-related diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.redox.2026.104390_bib67",
+   "doi": "10.1016/j.freeradbiomed.2019.12.023",
+   "author": "Cacciottolo",
+   "year": "2020",
+   "title": "Traffic-related air pollutants (TRAP-PM) promote neuronal amyloidogenesis through oxidative damage to lipid rafts",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.redox.2026.104390_bib68",
+   "doi": "10.1038/nrm.2017.16",
+   "author": "Sezgin",
+   "year": "2017",
+   "title": "The mystery of membrane organization: composition, regulation and roles of lipid rafts",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.redox.2026.104390_bib69",
+   "doi": "10.1038/s43856-024-00576-x",
+   "author": "Cotter",
+   "year": "2024",
+   "title": "Exposure to multiple ambient air pollutants changes white matter microstructure during early adolescence with sex-specific differences",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.redox.2026.104390_bib70",
+   "doi": "10.1016/j.envres.2024.119828",
+   "author": "Kusters",
+   "year": "2024",
+   "title": "Residential ambient air pollution exposure and the development of white matter microstructure throughout adolescence",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.redox.2026.104390_bib71",
+   "doi": "10.1001/jamaneurol.2016.1017",
+   "author": "Akoudad",
+   "year": "2016",
+   "title": "Association of cerebral microbleeds with cognitive decline and dementia",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.redox.2026.104390_bib72",
+   "doi": "10.1371/journal.pone.0167743",
+   "author": "Haller",
+   "year": "2016",
+   "title": "Radiologic-Histopathologic correlation of cerebral microbleeds using pre-mortem and post-mortem MRI",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "10.1016/j.redox.2026.104390_bib73",
+   "doi": "10.1148/radiol.2020192541",
+   "author": "Damulina",
+   "year": "2020",
+   "title": "Cross-sectional and longitudinal assessment of brain iron level in alzheimer disease using 3-T MRI",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "10.1016/j.redox.2026.104390_bib74",
+   "doi": "10.1038/ncomms7760",
+   "author": "Ayton",
+   "year": "2015",
+   "title": "Ferritin levels in the cerebrospinal fluid predict Alzheimer's disease outcomes and are regulated by APOE",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "10.1016/j.redox.2026.104390_bib75",
+   "doi": "10.1038/s41380-019-0375-7",
+   "author": "Ayton",
+   "year": "2020",
+   "title": "Brain iron is associated with accelerated cognitive decline in people with Alzheimer pathology",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "10.1016/j.redox.2026.104390_bib76",
+   "doi": "10.1002/mrm.25816",
+   "author": "Lin",
+   "year": "2016",
+   "title": "Simulation of changes in diffusion related to different pathologies at cellular level after traumatic brain injury",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "10.1016/j.redox.2026.104390_bib77",
+   "doi": "",
+   "author": "Lee",
+   "year": "2021",
+   "title": "Fractional anisotropy from diffusion tensor imaging correlates with acute astrocyte and myelin swelling in neonatal swine models of excitotoxic and hypoxic-ischemic brain injury",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "10.1016/j.redox.2026.104390_bib78",
+   "doi": "10.1161/strokeaha.124.048096",
+   "author": "Grande",
+   "year": "2025",
+   "title": "Long-term exposure to ambient particulate matter and structural brain changes in older adults",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "10.1016/j.redox.2026.104390_bib79",
+   "doi": "10.3389/fimmu.2021.785519",
+   "author": "Huuskonen",
+   "year": "2021",
+   "title": "Air pollution particulate matter amplifies white matter vascular pathology and demyelination caused by hypoperfusion",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "10.1016/j.redox.2026.104390_bib80",
+   "doi": "10.1002/alz.13057",
+   "author": "Garnier-Crussard",
+   "year": "2023",
+   "title": "White matter hyperintensities in Alzheimer's disease: beyond vascular contribution",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2179438025",
+   "doi": "10.1186/s13059-014-0550-8",
+   "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael I. Love",
+    "Wolfgang K. Huber",
+    "Simon Anders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169456326",
+   "doi": "10.1093/bioinformatics/bts635",
+   "title": "STAR: ultrafast universal RNA-seq aligner",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexander Dobin",
+    "Carrie Davis",
+    "Felix J. Schlesinger",
+    "Jörg Drenkow",
+    "Chris Zaleski",
+    "Sonali Jha",
+    "Philippe J. Batut",
+    "Mark Chaisson",
+    "T Gingeras"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997183854",
+   "doi": "10.1016/j.cell.2012.03.042",
+   "title": "Ferroptosis: An Iron-Dependent Form of Nonapoptotic Cell Death",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Scott J. Dixon",
+    "Kathryn M. Lemberg",
+    "Michael R. Lamprecht",
+    "Rachid Skouta",
+    "Eleina M Zaitsev",
+    "Caroline E. Gleason",
+    "Darpan N. Patel",
+    "Andras J. Bauer",
+    "Alexandra M. Cantley",
+    "Wan Seok Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2165021720",
+   "doi": "10.1073/pnas.95.11.6448",
+   "title": "Diffusible, nonfibrillar ligands derived from Aβ 1–42 are potent central nervous system neurotoxins",
+   "year": 1998,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mary P. Lambert",
+    "Avlin K. Barlow",
+    "Brett A. Chromy",
+    "C. Edwards",
+    "R. Freed",
+    "M. Liosatos",
+    "Todd E. Morgan",
+    "Irina Rozovsky",
+    "Barbara L. Trommer",
+    "Kirsten L. Viola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950464315",
+   "doi": "10.1093/nar/gkz114",
+   "title": "The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Liao",
+    "Gordon K. Smyth",
+    "Wei Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079749054",
+   "doi": "10.1038/nrd3505",
+   "title": "The amyloid cascade hypothesis for Alzheimer's disease: an appraisal for the development of therapeutics",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric H. Karran",
+    "Marc H. Mercken",
+    "Bart De Strooper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071953900",
+   "doi": "10.1021/bi00069a001",
+   "title": "The carboxy terminus of the .beta. amyloid protein is critical for the seeding of amyloid formation: Implications for the pathogenesis of Alzheimer's disease",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joseph T. Jarrett",
+    "Elizabeth P. Berger",
+    "Peter T. Lansbury"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2599649240",
+   "doi": "10.1038/nrm.2017.16",
+   "title": "The mystery of membrane organization: composition, regulation and roles of lipid rafts",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erdinç Sezgin",
+    "Ilya Levental",
+    "Satyajit Mayor",
+    "Christian Eggeling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2112587738",
+   "doi": "10.1073/pnas.94.18.9866",
+   "title": "Iron accumulation in Alzheimer disease is a source of redox-generated free radicals",
+   "year": 1997,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mark A. Smith",
+    "Peggy L.R. Harris",
+    "Lawrence M. Sayre",
+    "George L. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012311085",
+   "doi": "10.1038/s12276-020-0403-3",
+   "title": "The health effects of ultrafine particles",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dean E. Schraufnagel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952240309",
+   "doi": "10.1038/s41467-018-08023-x",
+   "title": "Bulk tissue cell type deconvolution with multi-subject single-cell expression reference",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuran Wang",
+    "Jihwan Park",
+    "Katalin Suszták",
+    "Nancy Ruonan Zhang",
+    "Mingyao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993847517",
+   "doi": "10.3155/1047-3289.57.9.1014",
+   "title": "The IMPROVE_A Temperature Protocol for Thermal/Optical Carbon Analysis: Maintaining Consistency with a Long-Term Database",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Judith C. Chow",
+    "John G. Watson",
+    "L.‐W. Antony Chen",
+    "Ming-Chih Oliver Chang",
+    "Norman F. Robinson",
+    "Dana L. Trimble",
+    "Steven D. Kohl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084280842",
+   "doi": "10.1074/jbc.r800016200",
+   "title": "Structural Classification of Toxic Amyloid Oligomers",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Charles G. Glabe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1986887669",
+   "doi": "10.1021/es048715f",
+   "title": "Emissions of Metals Associated with Motor Vehicle Roadways",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Glynis C. Lough",
+    "James Jay Schauer",
+    "June-Soo Park",
+    "Martin Merrill Shafer",
+    "Jeffrey T. DeMinter",
+    "Jason P. Weinstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2584621797",
+   "doi": "10.1038/tp.2016.280",
+   "title": "Particulate air pollutants, APOE alleles and their contributions to cognitive impairment in older women and to amyloidogenesis in experimental models",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mafalda Cacciottolo",
+    "X Wang",
+    "Ira Frahmand Driscoll",
+    "N Woodward",
+    "Alexander Saffari",
+    "Jeanette M. Reyes",
+    "Marc L. Serre",
+    "William Vizuete",
+    "Constantinos Sioutas",
+    "Todd E. Morgan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2410623364",
+   "doi": "10.1001/jamaneurol.2016.1017",
+   "title": "Association of Cerebral Microbleeds With Cognitive Decline and Dementia",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Saloua Akoudad",
+    "Frank J. Wolters",
+    "Anand Viswanathan",
+    "Renée F.A.G. de Bruijn",
+    "Aad van der Lugt",
+    "Albert Hofman",
+    "Peter J. Koudstaal",
+    "M. Arfan Ikram",
+    "Meike Willemijn Vernooij"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2914888345",
+   "doi": "10.1038/s41380-019-0375-7",
+   "title": "Brain iron is associated with accelerated cognitive decline in people with Alzheimer pathology",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Ayton",
+    "Yamin Wang",
+    "Ibrahima Diouf",
+    "Julie A. Schneider",
+    "John Douglas Brockman",
+    "Martha Clare Morris",
+    "Ashley Ian Bush"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2269600757",
+   "doi": "10.1038/ncomms7760",
+   "title": "Ferritin levels in the cerebrospinal fluid predict Alzheimer’s disease outcomes and are regulated by APOE",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Scott Ayton",
+    "Noel Garry Faux",
+    "Ashley Ian Bush",
+    "Alzheimer’s Disease Neuroimaging Initiative",
+    "Michael Walter Weiner",
+    "Paul S. S. Aisen",
+    "Ronald Carl Petersen",
+    "Clifford R. Jack",
+    "William Jagust",
+    "John Q. Trojanowki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094288240",
+   "doi": "10.1016/j.etp.2009.02.117",
+   "title": "Urban air pollution: Influences on olfactory function and pathology in exposed children and young adults",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lilian Calderón‐Garcidueñas",
+    "Maricela Franco-Lira",
+    "Carlos Felipe Henríquez-Roldán",
+    "Norma Osnaya Brizuela",
+    "Angélica González-Maciel",
+    "Rafael Reynoso-Robles",
+    "Rafael Villarreal‐Calderon",
+    "Lou Herritt",
+    "Diane M. Brooks",
+    "Sheyla Keefe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026844934",
+   "doi": "10.1016/j.biopsych.2015.04.005",
+   "title": "Brain Glutathione Levels – A Novel Biomarker for Mild Cognitive Impairment and Alzheimer’s Disease",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pravat Kumar Mandal",
+    "Sumiti Saharan",
+    "Manjari Tripathi",
+    "Geetanjali Murari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010188616",
+   "doi": "10.1016/j.redox.2020.101494",
+   "title": "Iron dyshomeostasis, lipid peroxidation and perturbed expression of cystine/glutamate antiporter in Alzheimer’s disease: Evidence of ferroptosis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Azhaar Ashraf",
+    "Jérôme Jeandriens",
+    "Harold G. Parkes",
+    "Po‐Wah So"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883951072",
+   "doi": "10.1016/j.bj.2018.06.001",
+   "title": "The emerging risk of exposure to air pollution on cognitive decline and Alzheimer's disease – Evidence from epidemiological and animal studies",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jason Kilian",
+    "Masashi Kitazawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2547550880",
+   "doi": "10.1016/j.freeradbiomed.2016.10.497",
+   "title": "4-Hydroxynonenal (HNE) modified proteins in metabolic diseases",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "José Pedro Castro",
+    "Tobias Jung",
+    "Tilman Grune",
+    "Werner Siems"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3122909401",
+   "doi": "10.1002/alz.12282",
+   "title": "Regional brain iron associated with deterioration in Alzheimer's disease: A large cohort study and theoretical significance",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Ayton",
+    "Stuart D Portbury",
+    "Pawel Kalinowski",
+    "Puja Agarwal",
+    "Ibrahima Diouf",
+    "Julie A. Schneider",
+    "Martha Clare Morris",
+    "Ashley Ian Bush"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1974572321",
+   "doi": "10.1096/fj.08-106997",
+   "title": "Diesel exhaust particles induce oxidative stress, proinflammatory signaling, and P‐glycoprotein up‐regulation at the blood‐brain barrier",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anika M. S. Hartz",
+    "Björn Bauer",
+    "Michelle L. Block",
+    "Jau‐Shyong Hong",
+    "David S. Miller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2077639808",
+   "doi": "10.1016/1359-0197(86)90059-7",
+   "title": "Rate constant for reaction of hydroxyl radicals with bicarbonate ions",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George V. Buxton",
+    "Allen John Elliot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2063926999",
+   "doi": "10.1289/ehp.5930",
+   "title": "Chemical analysis of World Trade Center fine particulate matter for use in toxicologic assessment.",
+   "year": 2002,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John K. McGee",
+    "Lung‐Chi Chen",
+    "Mitchell D. Cohen",
+    "Glen R Chee",
+    "Colette Prophete",
+    "Najwa Haykal-Coates",
+    "Shirley J. Wasson",
+    "Teri L. Conner",
+    "Daniel L. Costa",
+    "Stephen H. Gavett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167762661",
+   "doi": "10.1016/j.etp.2012.02.006",
+   "title": "The impact of environmental metals in young urbanites’ brains",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lilian Calderón‐Garcidueñas",
+    "Alejandro Serrano-Sierra",
+    "Ricardo Torres‐Jardón",
+    "Hongtu Zhu",
+    "Ying Yuan",
+    "Donna A. Smith",
+    "Ricardo Delgado‐Chávez",
+    "Janet V. Cross",
+    "Humberto Medina‐Cortina",
+    "Michael Kavanaugh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992608632",
+   "doi": "10.1212/wnl.0000000000000285",
+   "title": "Incidence of cerebral microbleeds in preclinical Alzheimer disease",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paul Andrew Yates",
+    "Patricia M. Desmond",
+    "Pramit M. Phal",
+    "Christopher E. Steward",
+    "Cassandra E. I. Szoeke",
+    "Olivier Salvado",
+    "Kathryn A. Ellis",
+    "Ralph Nigel Martins",
+    "Colin Louis Masters",
+    "David J. Ames"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1702265518",
+   "doi": "10.3109/10408444.2015.1044601",
+   "title": "Health effects of World Trade Center (WTC) Dust: An unprecedented disaster with inadequate risk management",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Morton Lippmann",
+    "Mitchell D. Cohen",
+    "Lung‐Chi Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2973204012",
+   "doi": "10.1016/j.jalz.2019.06.3914",
+   "title": "The Alzheimer's Disease Exposome",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Caleb E. Finch",
+    "Alexander M. Kulminski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3039622828",
+   "doi": "10.1148/radiol.2020192541",
+   "title": "Cross-sectional and Longitudinal Assessment of Brain Iron Level in Alzheimer Disease Using 3-T MRI",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anna Damulina",
+    "Lukas Pirpamer",
+    "Martin Soellradl",
+    "Maximilian Sackl",
+    "Christian Tinauer",
+    "Edith Hofer",
+    "Christian Enzinger",
+    "Benno G. Gesierich",
+    "Marco Duering",
+    "Stefan Ropele"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069945406",
+   "doi": "10.1021/es052315q",
+   "title": "Measuring the Trace Elemental Composition of Size-Resolved Airborne Particles",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jorn Dinh Herner",
+    "Peter G. Green",
+    "Michael J. Kleeman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971820093",
+   "doi": "10.1111/j.1471-4159.2008.05603.x",
+   "title": "Lipid peroxidation up‐regulates BACE1 expression in vivo: a possible early event of amyloidogenesis in Alzheimer’s disease",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liuji Chen",
+    "Ren Na",
+    "Mingjun Gu",
+    "Arlan G Richardson",
+    "Qitao Ran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1898524070",
+   "doi": "10.1111/j.1474-9726.2012.00817.x",
+   "title": "Oxidative lipid modification of nicastrin enhances amyloidogenic γ‐secretase activity in Alzheimer’s disease",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "A‐Ryeong Gwon",
+    "Jong‐Sung Park",
+    "Thiruma Valavan Arumugam",
+    "Yong‐Kook Kwon",
+    "Sic L. Chan",
+    "Seol-Hee Kim",
+    "Sang‐Ha Baik",
+    "Sung-Hee Yang",
+    "Young‐Kwang Yun",
+    "Yuri Choi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041402562",
+   "doi": "10.1186/1750-1326-6-17",
+   "title": "Differential regulation of BACE1 expression by oxidative and nitrosative signals",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Young-Don Kwak",
+    "Ruishan Wang",
+    "Jing Jing Li",
+    "Yun‐wu Zhang",
+    "Huaxi Xu",
+    "Francesca‐Fang Liao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1485255591",
+   "doi": "10.1186/s12880-015-0062-3",
+   "title": "ROCKETSHIP: a flexible and modular software tool for the planning, processing and analysis of dynamic MRI studies",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Samuel R. Barnes",
+    "Thomas S.C. Ng",
+    "Naomi S. Sta Maria",
+    "Axel Montagne",
+    "Berislav V. Zloković",
+    "Russell E. Jacobs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013127633",
+   "doi": "10.1016/j.redox.2020.101518",
+   "title": "Simultaneous detection of the enzyme activities of GPx1 and GPx4 guide optimization of selenium in cell biological experiments",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeffrey M. Stolwijk",
+    "Kelly C. Falls-Hubert",
+    "Charles C. Searby",
+    "Brett Alan Wagner",
+    "Garry R. Buettner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2997213273",
+   "doi": "10.1016/j.freeradbiomed.2019.12.023",
+   "title": "Traffic-related air pollutants (TRAP-PM) promote neuronal amyloidogenesis through oxidative damage to lipid rafts",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mafalda Cacciottolo",
+    "Todd E. Morgan",
+    "Arian A. Saffari",
+    "Farimah Shirmohammadi",
+    "Henry Jay Forman",
+    "Constantinos Sioutas",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1941045849",
+   "doi": "10.1042/bj2870509",
+   "title": "Iron and aluminium in relation to brain ferritin in normal individuals and Alzheimer's-disease and chronic renal-dialysis patients",
+   "year": 1992,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel Dedman",
+    "Amyra Treffry",
+    "John M. Candy",
+    "Geoffrey A. Taylor",
+    "Christopher M. Morris",
+    "C A Bloxham",
+    "Robert Henry Perry",
+    "James Alexander Edwardson",
+    "Pauline May Harrison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2465189407",
+   "doi": "10.1016/j.envres.2016.06.026",
+   "title": "Interactive and additive influences of Gender, BMI and Apolipoprotein 4 on cognition in children chronically exposed to high concentrations of PM2.5 and ozone. APOE 4 females are at highest risk in Mexico City",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lilian Calderón‐Garcidueñas",
+    "Valerie L. Jewells",
+    "Carolina I. Galaz-Montoya",
+    "Brigitte van Zundert",
+    "Ángel Augusto Pérez-Calatayud",
+    "Eric Ascencio-Ferrel",
+    "Gildardo Valencia‐Salazar",
+    "Marcela Sandoval-Cano",
+    "Esperanza Carlos",
+    "Edelmira Solorio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2013493473",
+   "doi": "10.1016/j.microc.2005.07.003",
+   "title": "Determination of water-soluble inorganic and organic species in atmospheric fine particulate matter",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "S. Karthikeyan",
+    "Rajasekhar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028128223",
+   "doi": "10.1021/es030129j",
+   "title": "Characterization of Diesel Particles: Effects of Fuel Reformulation, Exhaust Aftertreatment, and Engine Operation on Particle Carbon Composition and Volatility",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "T. Ålander",
+    "Ari Leskinen",
+    "Taisto M. Raunemaa",
+    "Leena Rantanen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1565383050",
+   "doi": "10.1002/mrm.25816",
+   "title": "Simulation of changes in diffusion related to different pathologies at cellular level after traumatic brain injury",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lin Mu",
+    "Hongjian He",
+    "Giovanni Schifitto",
+    "Jianhui Zhong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126760047",
+   "doi": "10.1002/cne.25121",
+   "title": "Fractional anisotropy from diffusion tensor imaging correlates with acute astrocyte and myelin swelling in neonatal swine models of excitotoxic and hypoxic‐ischemic brain injury",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jennifer K. Lee",
+    "Dapeng Liu",
+    "Dengrong Jiang",
+    "Ewa Kulikowicz",
+    "Aylin Tekes",
+    "Peiying Liu",
+    "Qin Qin",
+    "Raymond C. Koehler",
+    "Manisha Aggarwal",
+    "Jiangyang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2559923924",
+   "doi": "10.1371/journal.pone.0167743",
+   "title": "Radiologic-Histopathologic Correlation of Cerebral Microbleeds Using Pre-Mortem and Post-Mortem MRI",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sven Haller",
+    "Marie‐Louise Montandon",
+    "François Lazeyras",
+    "Max Scheffler",
+    "Stephan Meckel",
+    "François Richard Herrmann",
+    "Pantéleimon Giannakopoulos",
+    "Enikò Kövari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3117137908",
+   "doi": "10.1016/j.toxlet.2020.12.016",
+   "title": "Exposure to traffic-generated air pollution promotes alterations in the integrity of the brain microvasculature and inflammation in female ApoE-/- mice",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anna Adivi",
+    "JoAnn Lucero",
+    "Nicholas Simpson",
+    "Jacob D. McDonald",
+    "Amie K. Lund"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3102925354",
+   "doi": "10.1002/alz.12230",
+   "title": "The APOE gene cluster responds to air pollution factors in mice with coordinated expression of genes that differs by age in humans",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amin Haghani",
+    "Max Andrew Thorwald",
+    "Todd E. Morgan",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119242710",
+   "doi": "10.1016/j.abb.2020.108749",
+   "title": "Age-related alteration in HNE elimination enzymes",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongqiao Zhang",
+    "Todd E. Morgan",
+    "Henry Jay Forman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3159161673",
+   "doi": "10.3233/jad-201577",
+   "title": "Urban Air Pollution Nanoparticles from Los Angeles: Recently Decreased Neurotoxicity",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongqiao Zhang",
+    "Carla D’Agostino",
+    "Henry Jay Forman",
+    "Mafalda Cacciottolo",
+    "Max Andrew Thorwald",
+    "William J. Mack",
+    "Qinghai Liu",
+    "Kristina Shkirkova",
+    "Krista Lamorie‐Foote",
+    "Constantinos Sioutas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206055706",
+   "doi": "10.1016/s2468-2667(21)00249-8",
+   "title": "Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the Global Burden of Disease Study 2019",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Emma Nichols",
+    "Jaimie D Steinmetz",
+    "S. E. Vollset",
+    "Kai Glenn Fukutaki",
+    "Julian Chalek",
+    "Foad Abd-Allah",
+    "Amir Abdoli",
+    "Ahmed Abualhasan",
+    "Eman Abu‐Gharbieh",
+    "Tayyaba Akram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3169592085",
+   "doi": "10.1039/d1cs00044f",
+   "title": "Hydroxyl radical is a significant player in oxidative DNA damage in vivo",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Barry B. Halliwell",
+    "Amitava Adhikary",
+    "Michael Dingfelder",
+    "Miral Dizdaroğlu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362705667",
+   "doi": "10.1002/alz.13057",
+   "title": "White matter hyperintensities in Alzheimer's disease: Beyond vascular contribution",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Antoine Garnier‐Crussard",
+    "François Cotton",
+    "Pierre Krolak‐Salmon",
+    "Gaël Chételat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280608348",
+   "doi": "10.3389/fmolb.2022.901565",
+   "title": "Post-Translational Modification of GPX4 is a Promising Target for Treating Ferroptosis-Related Diseases",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Can Cui",
+    "Fei Yang",
+    "Qian Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412640250",
+   "doi": "10.1038/s41592-025-02762-8",
+   "title": "DSI Studio: an integrated tractography platform and fiber data hub for accelerating brain research",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fang-Cheng F. Yeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414760337",
+   "doi": "10.1126/science.adr5127",
+   "title": "Climate-linked escalation of societally disastrous wildfires",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Calum X. Cunningham",
+    "John T. Abatzoglou",
+    "Crystal A. Kolden",
+    "Grant James Williamson",
+    "Markus Steuer",
+    "David M. J. S. Bowman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406933054",
+   "doi": "10.1002/alz.14541",
+   "title": "Iron‐associated lipid peroxidation in Alzheimer's disease is increased in lipid rafts with decreased ferroptosis suppressors, tested by chelation in mice",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Max Andrew Thorwald",
+    "José A. Godoy-Lugo",
+    "Gilberto Garcia",
+    "Justine A. Silva",
+    "Minhoo Kim",
+    "Amy Christensen",
+    "Wendy Jean Mack",
+    "Elizabeth Head",
+    "Peggy A. O’Day",
+    "Bérénice Anath Benayoun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293439770",
+   "doi": "10.1146/annurev-pharmtox-051921-020812",
+   "title": "Air Pollution–Related Neurotoxicity Across the Life Span",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Deborah A. Cory‐Slechta",
+    "Alyssa K. Merrill",
+    "Marissa Sobolewski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412200468",
+   "doi": "10.1038/s41467-025-61555-x",
+   "title": "The mutational landscape of SARS-CoV-2 provides new insight into viral evolution and fitness",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jori Symons",
+    "Claire Chung",
+    "Bert M. Verheijen",
+    "Sarah J. Shemtov",
+    "Dorien C. M. de Jong",
+    "Gimano D. Amatngalim",
+    "Monique Nijhuis",
+    "Marc Vermulst",
+    "Jean-François Goût"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401207867",
+   "doi": "10.1038/s43856-024-00576-x",
+   "title": "Exposure to multiple ambient air pollutants changes white matter microstructure during early adolescence with sex-specific differences",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Devyn L. Cotter",
+    "Hedyeh Ahmadi",
+    "Carlos Cardenas‐Iniguez",
+    "Katherine L. Bottenhorn",
+    "W. James Gauderman",
+    "Rob McConnell",
+    "Kiros T Berhane",
+    "Joel David Schwartz",
+    "Daniel A. Hackman",
+    "Jiu‐Chiuan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117233315",
+   "doi": "10.1002/alz70855_105930",
+   "title": "Down syndrome with Alzheimer's disease brains have increased iron and associated lipid peroxidation consistent with ferroptosis",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Max Andrew Thorwald",
+    "José A. Godoy-Lugo",
+    "Marc Vermulst",
+    "Henry Jay Forman",
+    "Elizabeth Head",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386068998",
+   "doi": "10.1186/s12974-023-02874-y",
+   "title": "Biomass smoke inhalation promotes neuroinflammatory and metabolomic temporal changes in the hippocampus of female mice",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David P. Scieszka",
+    "Yan Jin",
+    "Shahani Noor",
+    "Ed Barr",
+    "Marcus A. Garcia",
+    "Jessica Begay",
+    "Guy Herbert",
+    "Russell P. Hunter",
+    "Kiran Bhaskar",
+    "Rahul Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377220174",
+   "doi": "10.1089/ars.2023.0318",
+   "title": "Striking a NRF2: The Rusty and Rancid Vulnerabilities Toward Ferroptosis in Alzheimer's Disease",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Darius J.R. Lane",
+    "Francesca M. Alves",
+    "Scott Ayton",
+    "Ashley Ian Bush"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411450882",
+   "doi": "10.1002/alz.70322",
+   "title": "Down syndrome with Alzheimer's disease brains have increased iron and associated lipid peroxidation consistent with ferroptosis",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Max Andrew Thorwald",
+    "José A. Godoy-Lugo",
+    "Elizabeth Kerstiens",
+    "Gilberto Garcia",
+    "Minhoo Kim",
+    "Sarah J. Shemtov",
+    "Justine A. Silva",
+    "Salma Durra",
+    "Peggy A. O’Day",
+    "Wendy Jean Mack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410305808",
+   "doi": "10.1161/strokeaha.124.048096",
+   "title": "Long-Term Exposure to Ambient Particulate Matter and Structural Brain Changes in Older Adults",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giulia Grande",
+    "Bolin Wu",
+    "Jing Wu",
+    "Grégoria Kalpouzos",
+    "Erika J. Laukka",
+    "Tom Bellander",
+    "Debora Rizzuto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360841632",
+   "doi": "10.3233/jad-221054",
+   "title": "Associations Between Ambient Air Pollution and Cognitive Abilities from Midlife to Early Old Age: Modification by APOE Genotype",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carol E. Franz",
+    "Daniel E. Gustavson",
+    "Jeremy A. Elman",
+    "Christine Fennema‐Notestine",
+    "Donald J. Hagler",
+    "Aaron J. Baraff",
+    "Xin Ming Tu",
+    "Tsung‐Chin Wu",
+    "Jaden De Anda",
+    "Asad I. Beck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399578765",
+   "doi": "10.1001/jamanetworkopen.2024.16504",
+   "title": "Incidence of Dementia Before Age 65 Years Among World Trade Center Attack Responders",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sean Clouston",
+    "Frank D. Mann",
+    "Jaymie R. Meliker",
+    "Pei Fen Kuan",
+    "Roman Kotov",
+    "Lauren L. Richmond",
+    "Tesleem Kayode Babalola",
+    "Minos Kritikos",
+    "Yuan Yang",
+    "Melissa Anne Carr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391447941",
+   "doi": "10.1161/strokeaha.124.046412",
+   "title": "Microglial TLR4 Mediates White Matter Injury in a Combined Model of Diesel Exhaust Exposure and Cerebral Hypoperfusion",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kristina Shkirkova",
+    "Alexandra N. Demetriou",
+    "Saman Sizdahkhani",
+    "Krista Lamorie‐Foote",
+    "Hongqiao Zhang",
+    "Manuel Morales",
+    "Selena Ying Chen",
+    "Lifu Zhao",
+    "Arnold Diaz",
+    "José A. Godoy-Lugo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214034441",
+   "doi": "10.3389/fimmu.2021.785519",
+   "title": "Air Pollution Particulate Matter Amplifies White Matter Vascular Pathology and Demyelination Caused by Hypoperfusion",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mikko T. Huuskonen",
+    "Qinghai Liu",
+    "Krista Lamorie‐Foote",
+    "Kristina Shkirkova",
+    "Michelle Connor",
+    "Arati B. Patel",
+    "Axel Montagne",
+    "Hans Baertsch",
+    "Constantinos Sioutas",
+    "Todd E. Morgan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390650764",
+   "doi": "10.1038/s41598-024-51206-4",
+   "title": "Environmental aluminum oxide inducing neurodegeneration in human neurovascular unit with immunity",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingqi Xue",
+    "Minh Tran",
+    "Yen Ngoc Diep",
+    "Seonghun Shin",
+    "Jinkee Lee",
+    "Hansang Cho",
+    "You Jung Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403189417",
+   "doi": "10.1038/s41467-024-52886-2",
+   "title": "Transcript errors generate amyloid-like proteins in human cells",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Claire S. Chung",
+    "Yi Kou",
+    "Sarah J. Shemtov",
+    "Bert M. Verheijen",
+    "Ilse Flores",
+    "Kayla Love",
+    "Ashley Del Dosso",
+    "Max Andrew Thorwald",
+    "Yuchen Liu",
+    "Daniel Hicks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401799105",
+   "doi": "10.1016/j.envres.2024.119828",
+   "title": "Residential ambient air pollution exposure and the development of white matter microstructure throughout adolescence",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michelle S.W. Kusters",
+    "Mònica López-Vicente",
+    "Ryan L. Muetzel",
+    "Anne-Claire Binter",
+    "Sami Petricola",
+    "Henning W. Tiemeier",
+    "Mònica Guxens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412522467",
+   "doi": "10.1016/j.envpol.2025.126845",
+   "title": "Air pollution decreases postsynaptic PSD-95 and NMDA receptor subunits in synaptosomes from mouse cerebral cortex",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "José A. Godoy-Lugo",
+    "Daniel Hicks",
+    "Salma Durra",
+    "Emma R Massey",
+    "Kristina Shkirkova",
+    "Ariel I Sauri",
+    "Elizabeth Kerstiens",
+    "Selena Ying Chen",
+    "Lifu Zhao",
+    "Constantinos Sioutas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412978855",
+   "doi": "10.1016/j.redox.2025.103808",
+   "title": "Age-related declines in mitochondrial Prdx6 contribute to dysregulated muscle bioenergetics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "José A. Arevalo",
+    "Dianna Xing",
+    "Roberto G. Leija",
+    "Max Andrew Thorwald",
+    "Diana D. Moreno-Santillán",
+    "Kaitlin N. Allen",
+    "Giovanna Selleghin-Veiga",
+    "Heidi C Avalos",
+    "Eva Utke",
+    "Justin L. Conner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413868922",
+   "doi": "10.1186/s12989-025-00639-4",
+   "title": "Neurometabolomic impacts of wood smoke and protective benefits of anti-aging therapeutics in aged female C57BL/6J mice",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David P. Scieszka",
+    "Jonathan P. Hulse",
+    "Haiwei Gu",
+    "Amanda M. Barkley‐Levenson",
+    "Ed Barr",
+    "Marcus A. Garcia",
+    "Jessica Begay",
+    "Guy Herbert",
+    "Mark A. McCormick",
+    "Jonathan L. Brigman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311939682",
+   "doi": "10.1002/alz.12896",
+   "title": "Amyloid futures in the expanding pathology of brain aging and dementia",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Max Andrew Thorwald",
+    "Justine A. Silva",
+    "Elizabeth Head",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311114314",
+   "doi": "10.3233/jad-221046",
+   "title": "Exposure to World Trade Center Dust Exacerbates Cognitive Impairment and Evokes a Central and Peripheral Pro-Inflammatory Transcriptional Profile in an Animal Model of Alzheimer’s Disease",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ruth Iban‐Arias",
+    "Kyle J. Trageser",
+    "Eun‐Jeong Yang",
+    "Elizabeth Griggs",
+    "A Radu",
+    "Sean X. Naughton",
+    "Md Al Rahim",
+    "Tatsunori Oguchi",
+    "Urdhva Raval",
+    "Joshua Palmieri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395009141",
+   "doi": "10.1093/gerona/glae107",
+   "title": "Inhaled Pollutants of the Gero-Exposome and Later-Life Health",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Caleb E. Finch",
+    "Max Andrew Thorwald"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415163725",
+   "doi": "10.1007/s11357-025-01926-w",
+   "title": "Increase of brain Aβ peptides and secretase activity during normal aging in rodent and human",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "José A. Godoy-Lugo",
+    "Max Andrew Thorwald",
+    "Elizabeth Head",
+    "Ashley Gomm",
+    "Can Zhang",
+    "Rudolph E. Tanzi",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306291367",
+   "doi": "10.1007/s12035-022-03059-z",
+   "title": "World Trade Center Site Exposure Duration Is Associated with Hippocampal and Cerebral White Matter Neuroinflammation",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chuan Huang",
+    "Minos Kritikos",
+    "Mario Serrano‐Sosa",
+    "Thomas Hagan",
+    "Alan Domkan",
+    "Jaymie R. Meliker",
+    "Alison C. Pellecchia",
+    "Stephanie Santiago‐Michels",
+    "Melissa Anne Carr",
+    "Roman Kotov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199313493",
+   "doi": "10.1289/ehp7668",
+   "title": "Ambient Air Pollution and Long-Term Trajectories of Episodic Memory Decline among Older Women in the WHIMS-ECHO Cohort",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinhui Wang",
+    "Diana Younan",
+    "Andrew John Petkus",
+    "Daniel P. Beavers",
+    "Mark Andrew Espeland",
+    "Helena Chang Chui",
+    "Susan M. Resnick",
+    "Margaret Gatz",
+    "Joel D. Kaufman",
+    "Gregory A. Wellenius"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401517377",
+   "doi": "10.1002/alz.14086",
+   "title": "Air pollution amyloidogenesis is attenuated by the gamma‐secretase modulator GSM‐15606",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "José A. Godoy-Lugo",
+    "Max Andrew Thorwald",
+    "Mafalda Cacciottolo",
+    "Carla D’Agostino",
+    "Ararat Chakhoyan",
+    "Constantinos Sioutas",
+    "Rudolph E. Tanzi",
+    "Kevin D. Rynearson",
+    "Caleb E. Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379599439",
+   "doi": "10.17879/freeneuropathology-2021-3638",
+   "title": "Ex vivo MRI facilitates localization of cerebral microbleeds of different ages during neuropathology assessment",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sukriti Nag",
+    "Er‐Yun Chen",
+    "Ryan Johnson",
+    "Ashish A. Tamhane",
+    "Konstantinos Arfanakis",
+    "Julie A. Schneider"
+   ]
+  }
+ ]
+}

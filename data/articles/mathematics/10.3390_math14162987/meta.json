@@ -1,0 +1,943 @@
+{
+ "doi": "10.3390/math14162987",
+ "key": "10.3390_math14162987",
+ "field": "mathematics",
+ "journal": "Mathematics",
+ "title": "Finite-Time Global Mittag-Leffler Projective Synchronization of Uncertain Fractional-Order Delayed Neural Networks with Heterogeneous Fractional Orders via Integral Sliding Mode Control",
+ "publication_date": "2026-08-18",
+ "authors": [
+  "Mani Suresh",
+  "Rajendran Samidurai",
+  "M. Mubeen Tajudeen",
+  "M. T. Alharthi",
+  "Ibraheem M. Alsulami",
+  "Najat A. Alghamdi"
+ ],
+ "openalex_id": "https://openalex.org/W7203687482",
+ "publisher": "MDPI AG",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.mdpi.com/2227-7390/14/16/2987/pdf",
+ "words": 9102,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref_1",
+   "doi": "10.1007/s11071-014-1375-4",
+   "author": "Stamova",
+   "year": "2014",
+   "title": "Global Mittag-Leffler stability and synchronization of impulsive fractional-order neural networks with time-varying delays",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref_2",
+   "doi": "10.1016/j.neunet.2013.11.016",
+   "author": "Chen",
+   "year": "2014",
+   "title": "Global Mittag-Leffler stability and synchronization of memristor-based fractional-order neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref_3",
+   "doi": "10.1016/j.neucom.2018.06.029",
+   "author": "Chen",
+   "year": "2018",
+   "title": "Global Mittag-Leffler projective synchronization of nonidentical fractional-order neural networks with delay via sliding mode control",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref_4",
+   "doi": "10.1016/j.knosys.2021.107404",
+   "author": "Xiao",
+   "year": "2021",
+   "title": "Mittag-Leffler synchronization and stability analysis for neural networks in the fractional-order multi-dimension field",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref_5",
+   "doi": "10.1016/j.nahs.2014.10.001",
+   "author": "Zhang",
+   "year": "2015",
+   "title": "Mittag-Leffler stability of fractional-order Hopfield neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref_6",
+   "doi": "10.20944/preprints202305.1659.v1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Agarwal, R.P., Hristova, S., and O’Regan, D. (2023). Mittag-Leffler-Type Stability of BAM Neural Networks Modeled by the Generalized Proportional Riemann-Liouville Fractional Derivative. Axioms, 12."
+  },
+  {
+   "n": 7,
+   "key": "ref_7",
+   "doi": "10.1016/j.neunet.2025.108367",
+   "author": "Tajudeen",
+   "year": "2026",
+   "title": "Secure event-triggered control of discrete-time Markovian jump systems under deception attacks: A case study on DC motor devices",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref_8",
+   "doi": "10.1016/j.jfranklin.2020.08.015",
+   "author": "Fu",
+   "year": "2020",
+   "title": "Projective synchronization of fuzzy memristive neural networks with pinning impulsive control",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref_9",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2017",
+   "title": "Projective synchronization of fractional-order memristor-based neural networks with switching jumps mismatch",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref_10",
+   "doi": "10.1016/j.cnsns.2024.107986",
+   "author": "Zhou",
+   "year": "2024",
+   "title": "Projective synchronization for distinct fractional-order neural networks consist of inconsistent orders via sliding mode control",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref_11",
+   "doi": "10.1007/s11071-015-2337-1",
+   "author": "Velmurugan",
+   "year": "2016",
+   "title": "Hybrid projective synchronization of fractional-order memristor-based neural networks with time delays",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref_12",
+   "doi": "10.1007/s00521-018-3391-7",
+   "author": "Gu",
+   "year": "2019",
+   "title": "Projective synchronization for fractional-order memristor-based neural networks with time delays",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref_13",
+   "doi": "10.1016/j.neunet.2014.10.007",
+   "author": "Bao",
+   "year": "2015",
+   "title": "Projective synchronization of fractional-order memristor-based neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref_14",
+   "doi": "10.1016/j.physleta.2007.07.053",
+   "author": "Wang",
+   "year": "2008",
+   "title": "Projective synchronization of fractional-order chaotic system based on linear separation",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref_15",
+   "doi": "10.1016/j.physleta.2006.02.049",
+   "author": "Li",
+   "year": "2006",
+   "title": "Generalized projective synchronization between two different chaotic systems using active backstepping control",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref_16",
+   "doi": "",
+   "author": "Song",
+   "year": "2018",
+   "title": "Mixed Hinfnity and passive projective synchronization for fractional-order memristor-based neural networks with time delays via adaptive sliding mode control",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref_17",
+   "doi": "10.1007/s11063-024-11550-y",
+   "author": "Zhao",
+   "year": "2024",
+   "title": "Exponential Synchronization of Complex Dynamic Networks with Time Delay and Uncertainty via Adaptive Event-Triggered Control",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref_18",
+   "doi": "10.1109/tnnls.2015.2475737",
+   "author": "Bao",
+   "year": "2016",
+   "title": "Exponential synchronization of coupled stochastic memristor-based neural networks with time-varying probabilistic delay coupling and impulsive delay",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref_19",
+   "doi": "10.1007/s11063-024-11700-2",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Finite-Time Synchronization of Memristive Neural Networks with Uncertainties and External Disturbances",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref_20",
+   "doi": "10.1109/tfuzz.2023.3292233",
+   "author": "Tang",
+   "year": "2023",
+   "title": "Finite-Time Stabilization of Uncertain Delayed T-S Fuzzy Systems via Intermittent Control",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref_21",
+   "doi": "",
+   "author": "Tang",
+   "year": "2024",
+   "title": "Finite-time synchronization of fractional-order memristive fuzzy neural networks: Event-based control with linear measurement error",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref_22",
+   "doi": "10.1109/tsmc.2024.3518513",
+   "author": "Tang",
+   "year": "2025",
+   "title": "Finite-Time Synchronization of Coupled Fractional-Order Systems via Intermittent IT-2 Fuzzy Control",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref_23",
+   "doi": "10.1016/j.neucom.2019.02.051",
+   "author": "Li",
+   "year": "2019",
+   "title": "Finite-time synchronization of memristive neural networks with discontinuous activation functions and mixed time-varying delays",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref_24",
+   "doi": "10.1016/j.neunet.2017.06.011",
+   "author": "Peng",
+   "year": "2017",
+   "title": "Global synchronization in finite-time for fractional-order neural networks with discontinuous activations and time delays",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref_25",
+   "doi": "10.1063/1.2980046",
+   "author": "Roopaei",
+   "year": "2008",
+   "title": "Synchronization of two different chaotic systems using novel adaptive fuzzy sliding mode control",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref_26",
+   "doi": "10.1016/j.neucom.2023.126942",
+   "author": "Mao",
+   "year": "2024",
+   "title": "Synchronizations control of fractional-order multidimension-valued memristive neural networks with delays",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref_27",
+   "doi": "10.1016/j.chaos.2022.112095",
+   "author": "Alsaedi",
+   "year": "2022",
+   "title": "Synchronization of master-slave memristive neural networks via fuzzy output-based adaptive strategy",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref_28",
+   "doi": "10.1016/j.jfranklin.2020.06.025",
+   "author": "Gu",
+   "year": "2020",
+   "title": "Synchronization for commensurate Riemann-Liouville fractional-order memristor-based neural networks with unknown parameters",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref_29",
+   "doi": "10.1016/j.chaos.2018.03.016",
+   "author": "Yang",
+   "year": "2018",
+   "title": "Synchronization of fractional-order memristor-based complex-valued neural networks with uncertain parameters and time delays",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref_30",
+   "doi": "10.1016/j.camwa.2009.08.019",
+   "author": "Li",
+   "year": "2010",
+   "title": "Stability of fractional-order nonlinear dynamic systems: Lyapunov direct method and generalized Mittag-Leffler stability",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref_31",
+   "doi": "10.1109/tnse.2020.3042781",
+   "author": "Tang",
+   "year": "2021",
+   "title": "Impulsive effects based distributed synchronization of heterogeneous coupled neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref_32",
+   "doi": "10.1016/j.chaos.2024.115226",
+   "author": "Fan",
+   "year": "2024",
+   "title": "Distributed delayed impulsive control for µ-synchronization of multi-link structure networks with bounded uncertainties and time-varying delays of unmeasured bounds: A novel Halanay impulsive inequality approach",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref_33",
+   "doi": "10.3390/fractalfract8050301",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fan, H.G., Rao, Y., Shi, K.B., and Wen, H. (2024). Time-varying function matrix projection synchronization of Caputo fractional-order uncertain memristive neural networks with multiple delays via mixed open loop feedback control and impulsive control. Fractal Fract., 8."
+  },
+  {
+   "n": 34,
+   "key": "ref_34",
+   "doi": "10.3934/math.2026378",
+   "author": "Zhou",
+   "year": "2026",
+   "title": "Novel adaptive synchronization criteria of fractional-order fuzzy neural networks with parameter uncertainties and information interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref_35",
+   "doi": "10.1007/s11071-026-12599-1",
+   "author": "Xiao",
+   "year": "2026",
+   "title": "The new quadratic inequality and particle swarm optimization method for the relaxed synchronization criteria of fractional-order lower-dimension-valued bilayer neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref_36",
+   "doi": "10.1016/j.chaos.2026.118232",
+   "author": "Nie",
+   "year": "2026",
+   "title": "Novel stability analysis for time-delay systems via two new lemmas and genetic algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref_37",
+   "doi": "10.1016/0165-1765(79)90183-6",
+   "author": "Takatoshi",
+   "year": "1979",
+   "title": "A Filippov solution of a system of differential equations with discontinuous right-hand sides",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref_38",
+   "doi": "10.1109/tac.2022.3190962",
+   "author": "Chen",
+   "year": "2023",
+   "title": "Filippov’s Solution and Finite-Time Stability of Stochastic Systems for Discontinuous Control",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref_39",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Podlubny, I. (1998). Fractional Differential Equations: An Introduction to Fractional Derivatives, Fractional Differential Equations, to Methods of Their Solution and Some of Their Applications, Elsevier."
+  },
+  {
+   "n": 40,
+   "key": "ref_40",
+   "doi": "",
+   "author": "Li",
+   "year": "2007",
+   "title": "Remarks on fractional derivatives",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref_41",
+   "doi": "10.1016/j.cnsns.2014.01.022",
+   "author": "Gallegos",
+   "year": "2014",
+   "title": "Lyapunov functions for fractional-order systems",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref_42",
+   "doi": "10.1016/j.automatica.2009.04.003",
+   "author": "Li",
+   "year": "2009",
+   "title": "Mittag-Leffler stability of fractional-order nonlinear dynamic systems",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2058860728",
+   "doi": "10.1016/j.camwa.2009.08.019",
+   "title": "Stability of fractional-order nonlinear dynamic systems: Lyapunov direct method and generalized Mittag–Leffler stability",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yan Li",
+    "YangQuan Chen",
+    "Igor Podlubný"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2004202105",
+   "doi": "10.1016/j.automatica.2009.04.003",
+   "title": "Mittag–Leffler stability of fractional order nonlinear dynamic systems",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yan Li",
+    "YangQuan Chen",
+    "Igor Podlubný"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2092861539",
+   "doi": "10.1016/j.cnsns.2014.01.022",
+   "title": "Lyapunov functions for fractional order systems",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Norelys Aguila‐Camacho",
+    "Manuel A. Duarte‐Mermoud",
+    "Javier A. Gallegos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050580331",
+   "doi": "10.1016/j.amc.2006.08.163",
+   "title": "Remarks on fractional derivatives",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Changpin Li",
+    "Weihua Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975003303",
+   "doi": "10.1016/j.neunet.2013.11.016",
+   "title": "Global Mittag-Leffler stability and synchronization of memristor-based fractional-order neural networks",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiejie Chen",
+    "Zhigang Zeng",
+    "Ping Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020625830",
+   "doi": "10.1016/j.nahs.2014.10.001",
+   "title": "Mittag-Leffler stability of fractional-order Hopfield neural networks",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuo Zhang",
+    "Yongguang Yu",
+    "Wang Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057773692",
+   "doi": "10.1016/j.neunet.2014.10.007",
+   "title": "Projective synchronization of fractional-order memristor-based neural networks",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haibo Bao",
+    "Jinde Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416662390",
+   "doi": "10.1016/j.neunet.2025.108367",
+   "title": "Secure event-triggered control of discrete-time markovian jump systems under deception attacks: a case study on DC motor devices",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M. Mubeen Tajudeen",
+    "K. Asmiya Banu",
+    "K. Manoj",
+    "Wing‐Keung Wong",
+    "Grienggrai Rajchakit",
+    "Mohamed Abdalla",
+    "Chee Peng Lim",
+    "Tingwen Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139975226",
+   "doi": "10.1016/j.chaos.2026.118232",
+   "title": "Novel stability analysis for time-delay systems via two new lemmas and genetic algorithm",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yujia Nie",
+    "Can Zhao",
+    "Kaibo Shi",
+    "Yunpei Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7148627026",
+   "doi": "10.3934/math.2026378",
+   "title": "Novel adaptive synchronization criteria of fractional-order fuzzy neural networks with parameter uncertainties and information interactions",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anran Zhou",
+    "Hongguang Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161003371",
+   "doi": "10.1007/s11071-026-12599-1",
+   "title": "The new quadratic inequality and particle swarm optimization method for the relaxed synchronization criteria of fractional-order lower-dimension-valued bilayer neural networks",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianying Xiao",
+    "Benkun Huang",
+    "Shiping Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2067002012",
+   "doi": "10.1007/s11071-014-1375-4",
+   "title": "Global Mittag-Leffler stability and synchronization of impulsive fractional-order neural networks with time-varying delays",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ivanka Milkova Stamova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2180609870",
+   "doi": "10.1109/tnnls.2015.2475737",
+   "title": "Exponential Synchronization of Coupled Stochastic Memristor-Based Neural Networks With Time-Varying Probabilistic Delay Coupling and Impulsive Delay",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haibo Bao",
+    "Ju H. Park",
+    "Jinde Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057645973",
+   "doi": "10.1016/j.physleta.2007.07.053",
+   "title": "Projective synchronization of fractional order chaotic system based on linear separation",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xingyuan Wang",
+    "Yijie He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406028161",
+   "doi": "10.1109/tsmc.2024.3518513",
+   "title": "Finite-Time Synchronization of Coupled Fractional-Order Systems via Intermittent IT-2 Fuzzy Control",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rongqiang Tang",
+    "Peng Shi",
+    "Xinsong Yang",
+    "Guanghui Wen",
+    "Lei Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789829871",
+   "doi": "10.1016/j.chaos.2018.03.016",
+   "title": "Synchronization of fractional-order memristor-based complex-valued neural networks with uncertain parameters and time delays",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xujun Yang",
+    "Chuandong Li",
+    "Tingwen Huang",
+    "Qiankun Song",
+    "Junjian Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735513498",
+   "doi": "10.1016/j.neunet.2017.06.011",
+   "title": "Global synchronization in finite time for fractional-order neural networks with discontinuous activations and time delays",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiao Peng",
+    "Huaiqin Wu",
+    "Ka Song",
+    "Jiaxin Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383113468",
+   "doi": "10.1109/tfuzz.2023.3292233",
+   "title": "Finite-Time Stabilization of Uncertain Delayed T–S Fuzzy Systems via Intermittent Control",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rongqiang Tang",
+    "Xinsong Yang",
+    "Peng Jia Shi",
+    "Zhengrong Xiang",
+    "Linbo Qing"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400810413",
+   "doi": "10.1109/tnnls.2024.3424519",
+   "title": "Finite-Time Synchronization of Fractional-Order Memristive Fuzzy Neural Networks: Event-Based Control With Linear Measurement Error",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rongqiang Tang",
+    "Xinsong Yang",
+    "Guanghui Wen",
+    "Jianquan Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056794517",
+   "doi": "10.1016/0165-1765(79)90183-6",
+   "title": "A Filippov solution of a system of differential equations with discontinuous right-hand sides",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Takatoshi Ito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1149035429",
+   "doi": "10.1007/s11071-015-2337-1",
+   "title": "Hybrid projective synchronization of fractional-order memristor-based neural networks with time delays",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gandhi Velmurugan",
+    "Rajan Rakkiyappan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809873871",
+   "doi": "10.1016/j.neucom.2018.06.029",
+   "title": "Global Mittag–Leffler projective synchronization of nonidentical fractional-order neural networks with delay via sliding mode control",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiyang Chen",
+    "Chuandong Li",
+    "Xujun Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3113033368",
+   "doi": "10.1109/tnse.2020.3042781",
+   "title": "Impulsive Effects Based Distributed Synchronization of Heterogeneous Coupled Neural Networks",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ze Tang",
+    "Deli Xuan",
+    "Ju H. Park",
+    "Yan Wang",
+    "Jianwen Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400381912",
+   "doi": "10.1016/j.chaos.2024.115226",
+   "title": "Distributed delayed impulsive control for μ -synchronization of multi-link structure networks with bounded uncertainties and time-varying delays of unmeasured bounds: A novel Halanay impulsive inequality approach",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongguang Fan",
+    "Xijie Chen",
+    "Kaibo Shi",
+    "Hui Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398134815",
+   "doi": "10.3390/fractalfract8050301",
+   "title": "Time-Varying Function Matrix Projection Synchronization of Caputo Fractional-Order Uncertain Memristive Neural Networks with Multiple Delays via Mixed Open Loop Feedback Control and Impulsive Control",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongguang Fan",
+    "Yue Rao",
+    "Kaibo Shi",
+    "Hui Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392878223",
+   "doi": "10.1016/j.cnsns.2024.107986",
+   "title": "Projective synchronization for distinct fractional-order neural networks consist of inconsistent orders via sliding mode control",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junshuang Zhou",
+    "Deyi Li",
+    "Guici Chen",
+    "Shiping Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3080490719",
+   "doi": "10.1016/j.jfranklin.2020.08.015",
+   "title": "Projective synchronization of fuzzy memristive neural networks with pinning impulsive control",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qianhua Fu",
+    "Shouming Zhong",
+    "Wenbo Jiang",
+    "Wenqian Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2793958965",
+   "doi": "10.1007/s00521-018-3391-7",
+   "title": "Projective synchronization for fractional-order memristor-based neural networks with time delays",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yajuan Gu",
+    "Yongguang Yu",
+    "Wang Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984061387",
+   "doi": "10.1016/j.physleta.2006.02.049",
+   "title": "Generalized projective synchronization between two different chaotic systems using active backstepping control",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guo Hui Li",
+    "Shi Ping Zhou",
+    "Kui Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041197124",
+   "doi": "10.1063/1.2980046",
+   "title": "Synchronization of two different chaotic systems using novel adaptive fuzzy sliding mode control",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mehdi Roopaei",
+    "Mansoor Zolghadri Jahromi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2918304524",
+   "doi": "10.1016/j.neucom.2019.02.051",
+   "title": "Finite-time synchronization of memristive neural networks with discontinuous activation functions and mixed time-varying delays",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaofan Li",
+    "Wenbing Zhang",
+    "Jian‐an Fang",
+    "Huiyuan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224261506",
+   "doi": "10.1016/j.chaos.2022.112095",
+   "title": "Synchronization of master-slave memristive neural networks via fuzzy output-based adaptive strategy",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ahmed Alsaedi",
+    "Jinde Cao",
+    "Bashir Ahmad",
+    "Ahmed Mohammed Alshehri",
+    "Xuegang Tan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041617331",
+   "doi": "10.1016/j.jfranklin.2020.06.025",
+   "title": "Synchronization for commensurate Riemann-Liouville fractional-order memristor-based neural networks with unknown parameters",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yajuan Gu",
+    "Wang Hu",
+    "Yongguang Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3194138615",
+   "doi": "10.1016/j.knosys.2021.107404",
+   "title": "Mittag-Leffler synchronization and stability analysis for neural networks in the fractional-order multi-dimension field",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianying Xiao",
+    "Yongtao Li",
+    "Shiping Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387747802",
+   "doi": "10.1016/j.neucom.2023.126942",
+   "title": "Synchronizations control of fractional-order multidimension-valued memristive neural networks with delays",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xinyu Mao",
+    "Xiaomei Wang",
+    "Yuxi Lu",
+    "Hongying Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392348279",
+   "doi": "10.1007/s11063-024-11550-y",
+   "title": "Exponential Synchronization of Complex Dynamic Networks with Time Delay and Uncertainty via Adaptive Event-Triggered Control",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yinguang Zhao",
+    "Yuechao Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404566279",
+   "doi": "10.1007/s11063-024-11700-2",
+   "title": "Finite-Time Synchronization of Memristive Neural Networks with Uncertainties and External Disturbances",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shaofu Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2616026328",
+   "doi": "10.1142/s0217984917501603",
+   "title": "Mixed H∞ and passive projective synchronization for fractional-order memristor-based neural networks with time delays via adaptive sliding mode control",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuai Song",
+    "Xiaona Song",
+    "Ines Tejado Balsera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380995371",
+   "doi": "10.3390/axioms12060588",
+   "title": "Mittag-Leffler-Type Stability of BAM Neural Networks Modeled by the Generalized Proportional Riemann–Liouville Fractional Derivative",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ravi P. Agarwal",
+    "Snezhana G. Hristova",
+    "Donal O’Regan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285411976",
+   "doi": "10.1109/tac.2022.3190962",
+   "title": "Filippov's Solution and Finite-Time Stability of Stochastic Systems for Discontinuous Control",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sheng Chen",
+    "Tao Li",
+    "Qiang Zang",
+    "Yunping Liu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "doi": "10.1162/tacl.a.819",
+ "key": "10.1162_tacl.a.819",
+ "field": "computer-science",
+ "journal": "Transactions of the Association for Computational Linguistics",
+ "title": "Geometric Signatures of Post-Training in LLM Reasoning Trajectories: Separating Observability from Transferability",
+ "publication_date": "2026-10-13",
+ "authors": [
+  "Tianlin Chen",
+  "Yiting Cai"
+ ],
+ "openalex_id": "https://openalex.org/W7224949946",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 10207,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026103012390464900_bib1",
+   "doi": "10.18653/v1/2025.findings-acl.662",
+   "author": "Afzal",
+   "year": "2025",
+   "title": "Knowing before saying: LLM representations encode information about chain-of-thought success before completion",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026103012390464900_bib2",
+   "doi": "",
+   "author": "Bayat",
+   "year": "2025",
+   "title": "Steering large language model activations in sparse spaces",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026103012390464900_bib3",
+   "doi": "10.1162/tacl_a_00254",
+   "author": "Belinkov",
+   "year": "2019",
+   "title": "Analysis methods in neural language processing: A survey",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026103012390464900_bib4",
+   "doi": "",
+   "author": "Chuang",
+   "year": "2024",
+   "title": "DoLa: Decoding by contrasting layers improves factuality in large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026103012390464900_bib5",
+   "doi": "",
+   "author": "Cobbe",
+   "year": "2021",
+   "title": "Training verifiers to solve math word problems",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026103012390464900_bib6",
+   "doi": "10.18653/v1/2025.acl-long.974",
+   "author": "Da Silva",
+   "year": "2025",
+   "title": "Steering off course: Reliability challenges in steering language models",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026103012390464900_bib7",
+   "doi": "10.1038/s41586-025-09422-z",
+   "author": "Seek-AI",
+   "year": "2025",
+   "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026103012390464900_bib8",
+   "doi": "",
+   "author": "Elhage",
+   "year": "2022",
+   "title": "Toy models of superposition",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026103012390464900_bib9",
+   "doi": "",
+   "author": "Geiger",
+   "year": "2025",
+   "title": "Causal abstraction: A theoretical foundation for mechanistic interpretability",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026103012390464900_bib10",
+   "doi": "",
+   "author": "Hendrycks",
+   "year": "2021",
+   "title": "Measuring mathematical problem solving with the MATH dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026103012390464900_bib11",
+   "doi": "10.18653/v1/2025.acl-long.185",
+   "author": "Huang",
+   "year": "2025",
+   "title": "Cross-model transferability among large language models on the Platonic representations of concepts",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026103012390464900_bib12",
+   "doi": "",
+   "author": "Lightman",
+   "year": "2024",
+   "title": "Let’s verify step by step",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026103012390464900_bib13",
+   "doi": "10.52202/068431-2011",
+   "author": "Ouyang",
+   "year": "2022",
+   "title": "Training language models to follow instructions with human feedback",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026103012390464900_bib14",
+   "doi": "",
+   "author": "Park",
+   "year": "2024",
+   "title": "The linear representation hypothesis and the geometry of large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026103012390464900_bib15",
+   "doi": "",
+   "author": "Patel",
+   "year": "2021",
+   "title": "Are NLP models really able to solve simple math word problems?",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026103012390464900_bib16",
+   "doi": "",
+   "author": "Team",
+   "year": "2024",
+   "title": "Qwen2.5-Math technical report: Toward mathematical expert model via self-improvement",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026103012390464900_bib17",
+   "doi": "",
+   "author": "Team",
+   "year": "2024",
+   "title": "Qwen2.5 technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026103012390464900_bib18",
+   "doi": "10.52202/075280-2338",
+   "author": "Rafailov",
+   "year": "2023",
+   "title": "Direct preference optimization: Your language model is secretly a reward model",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026103012390464900_bib19",
+   "doi": "10.18653/v1/2024.acl-long.828",
+   "author": "Rimsky",
+   "year": "2024",
+   "title": "Steering Llama 2 via contrastive activation addition",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026103012390464900_bib20",
+   "doi": "10.18653/v1/2025.emnlp-main.467",
+   "author": "Sinii",
+   "year": "2025",
+   "title": "Steering LLM reasoning through bias-only adaptation",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026103012390464900_bib21",
+   "doi": "",
+   "author": "Snell",
+   "year": "2025",
+   "title": "Scaling LLM test-time compute optimally can be more effective than scaling parameters for reasoning",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026103012390464900_bib22",
+   "doi": "10.1162/neco_a_00409",
+   "author": "Sussillo",
+   "year": "2013",
+   "title": "Opening the black box: Low-dimensional dynamics in high-dimensional recurrent neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026103012390464900_bib23",
+   "doi": "10.18653/v1/2025.findings-acl.1030",
+   "author": "Taubenfeld",
+   "year": "2025",
+   "title": "Confidence improves self-consistency in LLMs",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026103012390464900_bib24",
+   "doi": "10.18653/v1/p19-1452",
+   "author": "Tenney",
+   "year": "2019",
+   "title": "BERT rediscovers the classical NLP pipeline",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026103012390464900_bib25",
+   "doi": "",
+   "author": "Todd",
+   "year": "2024",
+   "title": "Function vectors in large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026103012390464900_bib26",
+   "doi": "",
+   "author": "Turner",
+   "year": "2023",
+   "title": "Activation addition: Steering language models without optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026103012390464900_bib27",
+   "doi": "10.18653/v1/2024.acl-short.28",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Soft self-consistency improves language model agents",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026103012390464900_bib28",
+   "doi": "",
+   "author": "Wang",
+   "year": "2023",
+   "title": "Self-consistency improves chain of thought reasoning in language models",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026103012390464900_bib29",
+   "doi": "",
+   "author": "Wei",
+   "year": "2022",
+   "title": "Finetuned language models are zero-shot learners",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026103012390464900_bib30",
+   "doi": "10.52202/085713-5364",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Improved representation steering for language models",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026103012390464900_bib31",
+   "doi": "",
+   "author": "Zou",
+   "year": "2023",
+   "title": "Representation engineering: A top-down approach to AI transparency",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W7133211372",
+   "doi": "10.52202/068431-2011",
+   "title": "Training Language Models to Follow Instructions with Human Feedback",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Long Ouyang",
+    "Jeffrey Wu",
+    "Xu Jiang",
+    "Diogo Almeida",
+    "Carroll L. Wainwright",
+    "Pamela Mishkin",
+    "Chong Zhang",
+    "Sandhini Agarwal",
+    "Katarina Slama",
+    "Alex Ray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414281281",
+   "doi": "10.1038/s41586-025-09422-z",
+   "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Daya Guo",
+    "Dejian Yang",
+    "Haowei Zhang",
+    "Junxiao Song",
+    "Peiyi Wang",
+    "Qihao Zhu",
+    "Runxin Xu",
+    "Ruoyu Zhang",
+    "Shirong Ma",
+    "Xiao Bi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133208539",
+   "doi": "10.52202/075280-2338",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rafael Rafailov",
+    "Archit Sharma",
+    "Eric Mitchell",
+    "Christopher D. Manning",
+    "Stefano Ermon",
+    "Chelsea Finn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405655184",
+   "doi": "10.48550/arxiv.2412.15115",
+   "title": "Qwen2.5 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qwen",
+    ":",
+    "Yang An",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "B. Zheng",
+    "Bowen Yu",
+    "Chengyuan Li",
+    "Dayiheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134642945",
+   "doi": "10.48550/arxiv.2103.03874",
+   "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dan Hendrycks",
+    "Collin Burns",
+    "Saurav Kadavath",
+    "Akul Arora",
+    "Steven Basart",
+    "Eric Tang",
+    "Dawn Xiaodong Song",
+    "Jacob Steinhardt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198002980",
+   "doi": "10.48550/arxiv.2109.01652",
+   "title": "Finetuned Language Models Are Zero-Shot Learners",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jason Wei",
+    "Maarten Bosma",
+    "Vincent Zhao",
+    "Kelvin Guu",
+    "Adams Wei Yu",
+    "Lester, Brian",
+    "Nan Du",
+    "Andrew M. Dai",
+    "Quoc Viet Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387355345",
+   "doi": "10.48550/arxiv.2310.01405",
+   "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andy Zou",
+    "Long Phan",
+    "Sarah Chen",
+    "James Campbell",
+    "Phillip Guo",
+    "Richard Ren",
+    "Alexander Pan",
+    "Xuwang Yin",
+    "Mantas Mazeika",
+    "Ann-Kathrin Dombrowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2946417913",
+   "doi": "10.18653/v1/p19-1452",
+   "title": "BERT Rediscovers the Classical NLP Pipeline",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ian Tenney",
+    "Dipanjan Das",
+    "Ellie Pavlick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296932880",
+   "doi": "10.48550/arxiv.2209.10652",
+   "title": "Toy Models of Superposition",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nelson Elhage",
+    "Tristan Hume",
+    "Catherine Olsson",
+    "Nicholas Schiefer",
+    "Tom Henighan",
+    "Shauna Kravec",
+    "Zac Hatfield-Dodds",
+    "Robert Lasenby",
+    "Dawn Drain",
+    "Carol Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402671231",
+   "doi": "10.18653/v1/2024.acl-long.828",
+   "title": "Steering Llama 2 via Contrastive Activation Addition",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nina Rimsky",
+    "Nick Gabrieli",
+    "Julian Schulz",
+    "Meg Tong",
+    "Evan Hubinger",
+    "Alexander Turner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138392969",
+   "doi": "10.18653/v1/2021.naacl-main.168",
+   "title": "Are NLP Models really able to Solve Simple Math Word Problems?",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Arkil Patel",
+    "Satwik Bhattamishra",
+    "Navin Goyal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403746689",
+   "doi": "10.48550/arxiv.2409.12122",
+   "title": "Qwen2.5-Math Technical Report: Toward Mathematical Expert Model via Self-Improvement",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "An Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bofei Gao",
+    "Bowen Yu",
+    "Chengpeng Li",
+    "Dayiheng Liu",
+    "Jianhong Tu",
+    "Jingren Zhou",
+    "Junyang Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2906152891",
+   "doi": "10.1162/tacl_a_00254",
+   "title": "Analysis Methods in Neural Language Processing: A Survey",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yonatan Belinkov",
+    "James Robert Glass"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388514540",
+   "doi": "10.48550/arxiv.2311.03658",
+   "title": "The Linear Representation Hypothesis and the Geometry of Large Language Models",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kiho Park",
+    "Yo Joong Choe",
+    "Victor Veitch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980324747",
+   "doi": "10.1162/neco_a_00409",
+   "title": "Opening the Black Box: Low-Dimensional Dynamics in High-Dimensional Recurrent Neural Networks",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Sussillo",
+    "Omri Barak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387946951",
+   "doi": "10.48550/arxiv.2310.15213",
+   "title": "Function Vectors in Large Language Models",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Eric Todd",
+    "Millicent Li",
+    "Arnab Sen Sharma",
+    "Aaron Mueller",
+    "Byron Wallace",
+    "David Bau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412887774",
+   "doi": "10.18653/v1/2025.findings-acl.1030",
+   "title": "Confidence Improves Self-Consistency in LLMs",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Amir Taubenfeld",
+    "Tom Sheffer",
+    "Eran Oded Ofek",
+    "Amir Feder",
+    "Ariel Goldstein",
+    "Zorik Gekhman",
+    "Gal Yona"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415081115",
+   "doi": "10.52202/087201-0356",
+   "title": "Steering Large Language Model Activations in Sparse Spaces",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Reza Bayat",
+    "Ali Rahimi-Kalahroudi",
+    "Mohammad Pezeshki",
+    "Sarath Chandar",
+    "Pascal Vincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402683938",
+   "doi": "10.18653/v1/2024.acl-short.28",
+   "title": "Soft Self-Consistency Improves Language Models Agents",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Han Wang",
+    "Archiki Prasad",
+    "Elias Stengel-Eskin",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415036317",
+   "doi": "10.52202/085713-5364",
+   "title": "Improved Representation Steering for Language Models",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhengxuan Wu",
+    "Qinan Yu",
+    "Aryaman Arora",
+    "Christopher D. Manning",
+    "Christopher Potts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412888294",
+   "doi": "10.18653/v1/2025.findings-acl.662",
+   "title": "Knowing Before Saying: LLM Representations Encode Information About Chain-of-Thought Success Before Completion",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Anum Afzal",
+    "Florian Matthes",
+    "Gal Chechik",
+    "Yftah Ziser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416036596",
+   "doi": "10.18653/v1/2025.emnlp-main.467",
+   "title": "Steering LLM Reasoning Through Bias-Only Adaptation",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Viacheslav Sinii",
+    "Alexey Gorbatovski",
+    "Artem Cherepanov",
+    "Boris Shaposhnikov",
+    "Nikita Balagansky",
+    "Daniil Gavrilov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412944951",
+   "doi": "10.18653/v1/2025.acl-long.974",
+   "title": "Steering off Course: Reliability Challenges in Steering Language Models",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Patrick Queiroz Da Silva",
+    "Hari Sethuraman",
+    "Dheeraj Rajagopal",
+    "Hannaneh Hajishirzi",
+    "Sachin Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412886637",
+   "doi": "10.18653/v1/2025.acl-long.185",
+   "title": "Cross-model Transferability among Large Language Models on the Platonic Representations of Concepts",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Youcheng Huang",
+    "Chen Huang",
+    "Duanyu Feng",
+    "Wenqiang Lei",
+    "Jiancheng Lv"
+   ]
+  }
+ ]
+}

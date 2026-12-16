@@ -1,0 +1,897 @@
+{
+ "doi": "10.1016/j.hcc.2026.100455",
+ "key": "10.1016_j.hcc.2026.100455",
+ "field": "computer-science",
+ "journal": "High-Confidence Computing",
+ "title": "Adaptive fusion for EEG-signature authentication under heterogeneity and temporal structure variation",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Qian Zhang",
+  "Jun Xiao",
+  "Jijie Han",
+  "Ruilin Zhang",
+  "Yifan Liu",
+  "Xun Han",
+  "Lingju Meng"
+ ],
+ "openalex_id": "https://openalex.org/W7234585925",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7234585925.pdf",
+ "words": 6605,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.hcc.2026.100455_b1",
+   "doi": "",
+   "author": "Rajarajan",
+   "year": "2019",
+   "title": "UTP: a novel PIN number based user authentication scheme",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.hcc.2026.100455_b2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Mare, M.G. Baker, J. Gummeson, A Study of Authentication in Daily Life, in: Symposium on Usable Privacy and Security, 2016."
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.hcc.2026.100455_b3",
+   "doi": "10.1109/infocom42981.2021.9488737",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "W. Xu, J. Liu, S. Zhang, Y. Zheng, F. Lin, J. Han, F. Xiao, K. Ren, RFace: Anti-Spoofing Facial Authentication Using COTS RFID, in: IEEE INFOCOM 2021 - IEEE Conference on Computer Communications, 2021, pp. 1–10."
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.hcc.2026.100455_b4",
+   "doi": "10.1109/tifs.2024.3364092",
+   "author": "Jiang",
+   "year": "2024",
+   "title": "Cross-modal learning based flexible bimodal biometric authentication with template protection",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.hcc.2026.100455_b5",
+   "doi": "10.1109/percom56429.2023.10099367",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Fallahi, T. Strufe, P. Arias-Cabarcos, BrainNet: Improving Brainwave-based Biometric Recognition with Siamese Networks, in: IEEE International Conference on Pervasive Computing and Communications, PerCom, 2023, pp. 53–60."
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.hcc.2026.100455_b6",
+   "doi": "10.1016/j.patrec.2024.11.021",
+   "author": "Diaz",
+   "year": "2025",
+   "title": "Neural network modelling of kinematic and dynamic features for signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.hcc.2026.100455_b7",
+   "doi": "10.1016/j.inffus.2021.01.004",
+   "author": "Chakladar",
+   "year": "2021",
+   "title": "A multimodal-Siamese Neural Network (mSNN) for person verification using signatures and EEG",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.hcc.2026.100455_b8",
+   "doi": "10.3390/s19214641",
+   "author": "Kumar",
+   "year": "2019",
+   "title": "Fusion of neuro-signals and dynamic signatures for person authentication",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.hcc.2026.100455_b9",
+   "doi": "",
+   "author": "Szucs",
+   "year": "2024",
+   "title": "The importance of feature selection in online signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.hcc.2026.100455_b10",
+   "doi": "10.1007/s00521-020-05247-1",
+   "author": "Yousefi",
+   "year": "2021",
+   "title": "SaS-BCI: a new strategy to predict image memorability and use mental imagery as a brain-based biometric authentication",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.hcc.2026.100455_b11",
+   "doi": "10.1109/icecs.1999.812278",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Poulos, M. Rangoussi, V. Chrissikopoulos, A. Evangelou, Person identification based on parametric processing of the EEG, in: IEEE International Conference on Electronics, Circuits and Systems, Vol. 1, 1999, pp. 283–286."
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.hcc.2026.100455_b12",
+   "doi": "10.1109/icisip.2005.1619442",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Palaniappan, Identifying individuality using mental task based brain computer interface, in: International Conference on Intelligent Sensing and Information Processing, 2005, pp. 238–242."
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.hcc.2026.100455_b13",
+   "doi": "10.1109/iecbes.2016.7843496",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M.K. Bashar, I. Chiaki, H. Yoshida, Human identification from brain EEG signals using advanced machine learning method EEG-based biometrics, in: IEEE EMBS Conference on Biomedical Engineering and Sciences, IECBES, 2016, pp. 475–479."
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.hcc.2026.100455_b14",
+   "doi": "10.3390/s22186929",
+   "author": "Stergiadis",
+   "year": "2022",
+   "title": "A personalized user authentication system based on EEG signals",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.hcc.2026.100455_b15",
+   "doi": "10.1007/s13369-023-07798-6",
+   "author": "Gorur",
+   "year": "2023",
+   "title": "EEG-driven biometric authentication for investigation of Fourier synchrosqueezed transform-ICA robust framework",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.hcc.2026.100455_b16",
+   "doi": "10.1109/tce.2025.3571744",
+   "author": "Adil",
+   "year": "2025",
+   "title": "A tri-fusion approach for brainwave based biometric authentication, using consumer EEG devices",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.hcc.2026.100455_b17",
+   "doi": "10.1016/j.eswa.2020.114249",
+   "author": "Ghosh",
+   "year": "2021",
+   "title": "A Recurrent Neural Network based deep learning model for offline signature verification and recognition system",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.hcc.2026.100455_b18",
+   "doi": "10.1016/j.eswa.2022.119306",
+   "author": "Arab",
+   "year": "2023",
+   "title": "A new synthetic feature generation scheme based on artificial immune systems for robust offline signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.hcc.2026.100455_b19",
+   "doi": "10.1007/s12652-021-03356-w",
+   "author": "Kaur",
+   "year": "2023",
+   "title": "Signature identification and verification techniques: state-of-the-art work",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.hcc.2026.100455_b20",
+   "doi": "10.1016/j.neucom.2025.129751",
+   "author": "Kumar",
+   "year": "2025",
+   "title": "Person verification and recognition by combining voice signal and online handwritten signature using hyperbolic function based transformer neural network",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.hcc.2026.100455_b21",
+   "doi": "10.1145/3605945",
+   "author": "Han",
+   "year": "2024",
+   "title": "mmSign: mmWave-based few-shot online handwritten signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.hcc.2026.100455_b22",
+   "doi": "10.1016/j.patcog.2019.03.030",
+   "author": "Ghosh",
+   "year": "2019",
+   "title": "RNN based online handwritten word recognition in Devanagari and Bengali scripts using horizontal zoning",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.hcc.2026.100455_b23",
+   "doi": "10.1109/tsp63128.2024.10605935",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Faundez-Zanuy, Biometric Signature Recognition Using DTW and Fractional Distances, in: International Conference on Telecommunications and Signal Processing, TSP, 2024, pp. 83–86."
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.hcc.2026.100455_b24",
+   "doi": "10.1109/cfis.2018.8336639",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S.A. Farimani, M.V. Jahan, An HMM for online signature verification based on velocity and hand movement directions, in: Iranian Joint Congress on Fuzzy and Intelligent Systems, CFIS, 2018, pp. 205–209."
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.hcc.2026.100455_b25",
+   "doi": "10.1109/access.2022.3167413",
+   "author": "Okawa",
+   "year": "2022",
+   "title": "Online signature verification using locally weighted dynamic time warping via multiple fusion strategies",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.hcc.2026.100455_b26",
+   "doi": "",
+   "author": "Otte",
+   "year": "2014",
+   "title": "Investigating long short-term memory networks for various pattern recognition problems",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.hcc.2026.100455_b27",
+   "doi": "10.1007/s00521-018-3844-z",
+   "author": "Ahrabian",
+   "year": "2019",
+   "title": "Usage of autoencoders and Siamese networks for online handwritten signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.hcc.2026.100455_b28",
+   "doi": "10.1109/tbiom.2021.3054533",
+   "author": "Tolosana",
+   "year": "2021",
+   "title": "DeepSign: Deep on-line signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.hcc.2026.100455_b29",
+   "doi": "10.1007/s10489-022-03318-5",
+   "author": "Shen",
+   "year": "2022",
+   "title": "Multi-scale residual based siamese neural network for writer-independent online signature verification",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.hcc.2026.100455_b30",
+   "doi": "10.1007/s11571-025-10389-w",
+   "author": "Das",
+   "year": "2026",
+   "title": "Multimodal biometric authentication systems: exploring EEG and signature",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.hcc.2026.100455_b31",
+   "doi": "10.3897/jucs.150681",
+   "author": "Mishra",
+   "year": "2025",
+   "title": "DeepV-Net: A deep learning technique for multimodal biometric authentication using EEG signals and handwritten signatures",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.hcc.2026.100455_b32",
+   "doi": "10.1038/s41597-024-03546-z",
+   "author": "Mishra",
+   "year": "2024",
+   "title": "SignEEG v1. 0: Multimodal dataset with electroencephalography and hand-written signature for biometric systems",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.hcc.2026.100455_b33",
+   "doi": "10.1016/j.cose.2023.103198",
+   "author": "TajDini",
+   "year": "2023",
+   "title": "Brainwave-based authentication using features fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.hcc.2026.100455_b34",
+   "doi": "10.1016/j.patcog.2025.112009",
+   "author": "Zhao",
+   "year": "2026",
+   "title": "A brainwave verification system integrating passwords with EEG templates for online identification and authentication",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.hcc.2026.100455_b35",
+   "doi": "",
+   "author": "Lai",
+   "year": "2020",
+   "title": "SynSig2Vec: Learning representations from synthetic dynamic signatures for real-world verification",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.hcc.2026.100455_b36",
+   "doi": "10.24963/ijcai.2019/409",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Li, Q. Wang, Z. Tao, Q. Gao, Z. Yang, Deep adversarial multi-view clustering network, in: International Joint Conference on Artificial Intelligence, IJCAI, ISBN: 9780999241141, 2019, pp. 2952–2958."
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.hcc.2026.100455_b37",
+   "doi": "10.1109/cvpr42600.2020.01463",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Zhou, Y.-D. Shen, End-to-End Adversarial-Attention Network for Multi-Modal Clustering, in: IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2020, pp. 14607–14616."
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.hcc.2026.100455_b38",
+   "doi": "10.1109/infocom48880.2022.9796802",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Zhang, M. Li, X. Xie, L. Fu, X. Tong, X. Liu, RC6D: An RFID and CV Fusion System for Real-time 6D Object Pose Estimation, in: IEEE INFOCOM 2022 - IEEE Conference on Computer Communications, 2022, pp. 690–699."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2966840649",
+   "doi": "10.24963/ijcai.2019/409",
+   "title": "Deep Adversarial Multi-view Clustering Network",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Zhaoyang Li",
+    "Qianqian Wang",
+    "Zhiqiang Tao",
+    "Quanxue Gao",
+    "Zhaohua Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035663159",
+   "doi": "10.1109/cvpr42600.2020.01463",
+   "title": "End-to-End Adversarial-Attention Network for Multi-Modal Clustering",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Runwu Zhou",
+    "Yi-Dong Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3007924715",
+   "doi": "10.1109/tbiom.2021.3054533",
+   "title": "DeepSign: Deep On-Line Signature Verification",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rubén Tolosana",
+    "Rubén Vera-Rodríguez",
+    "Julián Fiérrez",
+    "Javier Ortega-García"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096567402",
+   "doi": "10.1016/j.eswa.2020.114249",
+   "title": "A Recurrent Neural Network based deep learning model for offline signature verification and recognition system",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rajib Ghosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1903340714",
+   "doi": "10.1109/icecs.1999.812278",
+   "title": "Person identification based on parametric processing of the EEG",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marios Poulos",
+    "Maria Rangoussi",
+    "Vasilios Chrissikopoulos",
+    "Agelos Evangelou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773198688",
+   "doi": "10.1007/s00521-018-3844-z",
+   "title": "Usage of autoencoders and Siamese networks for online handwritten signature verification",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kian Ahrabian",
+    "Bagher BabaAli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2932402324",
+   "doi": "10.1016/j.patcog.2019.03.030",
+   "title": "RNN based online handwritten word recognition in Devanagari and Bengali scripts using horizontal zoning",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rajib Ghosh",
+    "Chirumavila Vamshi",
+    "Prabhat Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174314233",
+   "doi": "10.1007/s12652-021-03356-w",
+   "title": "Signature identification and verification techniques: state-of-the-art work",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Harmandeep Kaur",
+    "Munish Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3125266251",
+   "doi": "10.1016/j.inffus.2021.01.004",
+   "title": "A multimodal-Siamese Neural Network (mSNN) for person verification using signatures and EEG",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Debashis Das Chakladar",
+    "Pradeep Kumar",
+    "Partha Pratim Roy",
+    "Debi Prosad Dogra",
+    "Erik Scheme",
+    "Victor I. C. Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381856592",
+   "doi": "10.1145/3605945",
+   "title": "mmSign: mmWave-based Few-Shot Online Handwritten Signature Verification",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mingda Han",
+    "Huanqi Yang",
+    "Tao Ni",
+    "Di Duan",
+    "Mengzhe Ruan",
+    "Yongliang Chen",
+    "Jia Zhang",
+    "Weitao Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3153665222",
+   "doi": "10.1109/infocom42981.2021.9488737",
+   "title": "RFace: Anti-Spoofing Facial Authentication Using COTS RFID",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Weiye Xu",
+    "Jianwei Liu",
+    "Shimin Zhang",
+    "Yuanqing Zheng",
+    "Feng Lin",
+    "Jinsong Han",
+    "Fu Xiao",
+    "Kui Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296761232",
+   "doi": "10.3390/s22186929",
+   "title": "A Personalized User Authentication System Based on EEG Signals",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christos Stergiadis",
+    "Vasiliki-Despoina Kostaridou",
+    "Simeon Veloudis",
+    "Dimitrios A. Kazis",
+    "Manousos A. Klados"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4353049662",
+   "doi": "10.1016/j.cose.2023.103198",
+   "title": "Brainwave-based authentication using features fusion",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mahyar TajDini",
+    "Volodymyr Yu. Sokolov",
+    "Ievgeniia Kuzminykh",
+    "Bogdan Ghita"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2585659631",
+   "doi": "10.1109/iecbes.2016.7843496",
+   "title": "Human identification from brain EEG signals using advanced machine learning method EEG-based biometrics",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Md. Khayrul Bashar",
+    "Chiaki Ishio",
+    "Hiroaki Yoshida"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391641502",
+   "doi": "10.1109/tifs.2024.3364092",
+   "title": "Cross-Modal Learning Based Flexible Bimodal Biometric Authentication With Template Protection",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qi Gang Jiang",
+    "Guichuan Zhao",
+    "Xindi Ma",
+    "Meng Li",
+    "Youliang Tian",
+    "Xinghua Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2410385976",
+   "doi": "",
+   "title": "A Study of Authentication in Daily Life.",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shrirang Mare",
+    "Mary G. Baker",
+    "Jeremy Gummeson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998295334",
+   "doi": "10.1609/aaai.v34i01.5416",
+   "title": "SynSig2Vec: Learning Representations from Synthetic Dynamic Signatures for Real-World Verification",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Songxuan Lai",
+    "Lianwen Jin",
+    "Luojun Lin",
+    "Yecheng Zhu",
+    "Huiyun Mao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362548959",
+   "doi": "10.1007/s13369-023-07798-6",
+   "title": "EEG-Driven Biometric Authentication for Investigation of Fourier Synchrosqueezed Transform-ICA Robust Framework",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kutlucan Görür",
+    "Emre ÖLMEZ",
+    "Zeynep Özer",
+    "Onursal Çetin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411297629",
+   "doi": "10.1016/j.patcog.2025.112009",
+   "title": "A brainwave verification system integrating passwords with EEG templates for online identification and authentication",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongze Zhao",
+    "Yijun Wang",
+    "Xiaorong Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982174979",
+   "doi": "10.3390/s19214641",
+   "title": "Fusion of Neuro-Signals and Dynamic Signatures for Person Authentication",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pradeep Kumar",
+    "Rajkumar Saini",
+    "Barjinder Kaur",
+    "Partha Pratim Roy",
+    "Erik Scheme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366250326",
+   "doi": "10.1109/percom56429.2023.10099367",
+   "title": "BrainNet: Improving Brainwave-based Biometric Recognition with Siamese Networks",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matin Fallahi",
+    "Thorsten Strufe",
+    "Patricia Arias-Cabarcos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404733553",
+   "doi": "10.1016/j.patrec.2024.11.021",
+   "title": "Neural network modelling of kinematic and dynamic features for signature verification",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Moises Díaz",
+    "Miguel A. Ferrer",
+    "José J. Quintana",
+    "Adam Wolniakowski",
+    "Roman Trochimczuk",
+    "Kanstantsin Miatliuk",
+    "Giovanna Castellano",
+    "Gennaro Vessio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221036444",
+   "doi": "10.1007/s10489-022-03318-5",
+   "title": "Multi-scale residual based siamese neural network for writer-independent online signature verification",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qi Shen",
+    "Fangjun Luan",
+    "Shuai Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309569869",
+   "doi": "10.1016/j.eswa.2022.119306",
+   "title": "A new synthetic feature generation scheme based on artificial immune systems for robust offline signature verification",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Naouel Arab",
+    "Hassiba Nemmour",
+    "Youcef Chibani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410536400",
+   "doi": "10.1109/tce.2025.3571744",
+   "title": "A Tri-Fusion Approach for Brainwave-Based Biometric Authentication Using Consumer EEG Devices",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Adil",
+    "Houbing Song",
+    "Zhanpeng Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3047538778",
+   "doi": "10.1007/s00521-020-05247-1",
+   "title": "SaS-BCI: a new strategy to predict image memorability and use mental imagery as a brain-based biometric authentication",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fares Yousefi",
+    "Hoshang Kolivand",
+    "Thar Baker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400240116",
+   "doi": "10.1038/s41597-024-03546-z",
+   "title": "SignEEG v1.0: Multimodal Dataset with Electroencephalography and Hand-written Signature for Biometric Systems",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ashish Ranjan Mishra",
+    "Rakesh Kumar",
+    "Vibha Gupta",
+    "Sameer M. Prabhu",
+    "Richa Upadhyay",
+    "Prakash Chandra Chhipa",
+    "Sumit Rakesh",
+    "Hamam Mokayed",
+    "Debashis Das Chakladar",
+    "Kanjar De"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968058591",
+   "doi": "10.1109/icisip.2005.1619442",
+   "title": "Identifying Individuality Using Mental Task Based Brain Computer Interface",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ramaswamy Palaniappan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417183794",
+   "doi": "10.1007/s11571-025-10389-w",
+   "title": "Multimodal biometric authentication systems: exploring EEG and signature",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Banee Bandana Das",
+    "Chinthala Varnitha Reddy",
+    "Ujwala Matha",
+    "Chinni Yandapalli",
+    "Saswat Kumar Ram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226039974",
+   "doi": "10.1109/access.2022.3167413",
+   "title": "Online Signature Verification Using Locally Weighted Dynamic Time Warping via Multiple Fusion Strategies",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manabu Okawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407947943",
+   "doi": "10.1016/j.neucom.2025.129751",
+   "title": "Person verification and recognition by combining voice signal and online handwritten signature using hyperbolic function based transformer neural network",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rohitesh Kumar",
+    "Rajib Ghosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2797212153",
+   "doi": "10.1109/cfis.2018.8336639",
+   "title": "An HMM for online signature verification based on velocity and hand movement directions",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saeede Anbaee Farimani",
+    "Majid Vafaei Jahan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283205687",
+   "doi": "10.1109/infocom48880.2022.9796802",
+   "title": "RC6D: An RFID and CV Fusion System for Real-time 6D Object Pose Estimation",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bojun Zhang",
+    "Mengning Li",
+    "Xin Nan Xie",
+    "Luoyi Fu",
+    "Xinyu Tong",
+    "Xiulong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W292810525",
+   "doi": "10.1007/978-3-319-08979-9_37",
+   "title": "Investigating Long Short-Term Memory Networks for Various Pattern Recognition Problems",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sebastian Otte",
+    "Marcus Liwicki",
+    "Dirk Krechel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414479771",
+   "doi": "10.3897/jucs.150681",
+   "title": "DeepV-Net: A Deep Learning Technique for Multimodal Biometric Authentication Using EEG Signals and Handwritten Signatures",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ashish Ranjan Mishra",
+    "Rakesh Kumar",
+    "Rajkumar Saini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2977649419",
+   "doi": "",
+   "title": "UTP: a novel PIN number based user authentication scheme.",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "S. Rajarajan",
+    "P. L. K. Priyadarsini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405384174",
+   "doi": "10.1007/s00521-024-10506-6",
+   "title": "The importance of feature selection in online signature verification",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cintia Lia Szücs",
+    "Bence Kővári"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401110075",
+   "doi": "10.1109/tsp63128.2024.10605935",
+   "title": "Biometric Signature Recognition Using DTW and Fractional Distances",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marcos Faúndez-Zanuy"
+   ]
+  }
+ ]
+}

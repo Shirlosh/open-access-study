@@ -1,0 +1,897 @@
+{
+ "doi": "10.18637/jss.v117.i04",
+ "key": "10.18637_jss.v117.i04",
+ "field": "computer-science",
+ "journal": "Journal of Statistical Software",
+ "title": "BACE: A gretl Package for Model Averaging in Bounded Dependent Variable Models",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Marcin Błażejowski",
+  "Jacek Kwiatkowski"
+ ],
+ "openalex_id": "https://openalex.org/W7214218529",
+ "publisher": "Foundation for Open Access Statistic",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7214218529.pdf",
+ "words": 13245,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2582743722",
+   "doi": "10.32614/r.manuals",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "year": 2000,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R Core Team"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146855196",
+   "doi": "10.1214/aos/1176344136",
+   "title": "Estimating the Dimension of a Model",
+   "year": 1978,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gideon Schwarz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045656233",
+   "doi": "10.1201/9780429258480",
+   "title": "Bayesian Data Analysis",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andrew Gelman",
+    "John B. Carlin",
+    "Hal S. Stern",
+    "David B. Dunson",
+    "Aki Vehtari",
+    "Donald B. Rubin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158196600",
+   "doi": "10.1177/0049124104268644",
+   "title": "Multimodel Inference: Understanding AIC and BIC in Model Selection",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth P. Burnham",
+    "David R. Anderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973628995",
+   "doi": "10.1017/cbo9781139013567",
+   "title": "Regression Analysis of Count Data",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "A. Colin Cameron",
+    "Pravin K. Trivedi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967058415",
+   "doi": "10.1086/209048",
+   "title": "Culture and Consumption: A Theoretical Account of the Structure and Movement of the Cultural Meaning of Consumer Goods",
+   "year": 1986,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Grant David McCracken"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966026240",
+   "doi": "10.1086/209431",
+   "title": "How Consumers Consume: A Typology of Consumption Practices",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Douglas B. Holt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2053061982",
+   "doi": "10.1093/biomet/asn034",
+   "title": "Extended Bayesian information criteria for model selection with large model spaces",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Chen",
+    "Zehua Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1800261609",
+   "doi": "10.1080/01621459.1997.10473615",
+   "title": "Bayesian Model Averaging for Linear Regression Models",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adrian E. Raftery",
+    "David Madigan",
+    "Jennifer A. Hoeting"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047905873",
+   "doi": "10.1002/jae.3950010104",
+   "title": "Econometric models based on count data. Comparisons and applications of some estimators and tests",
+   "year": 1986,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "A. Colin Cameron",
+    "Pravin K. Trivedi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1638753340",
+   "doi": "10.1111/j.2517-6161.1994.tb01956.x",
+   "title": "Approximate Bayesian Inference with the Weighted Likelihood Bootstrap",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael A. Newton",
+    "Adrian E. Raftery"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999974018",
+   "doi": "10.1080/01621459.1988.10478694",
+   "title": "Bayesian Variable Selection in Linear Regression",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Toby J. Mitchell",
+    "John J. Beauchamp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2115430170",
+   "doi": "10.1086/378613",
+   "title": "The Fire of Desire: A Multisited Inquiry into Consumer Passion",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Russell William Belk",
+    "Gülız Ger",
+    "Søren Askegaard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2330192890",
+   "doi": "10.2307/1403615",
+   "title": "Bayesian Graphical Models for Discrete Data",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Madigan",
+    "Jeremy C. York",
+    "Denis Allard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135728169",
+   "doi": "10.1002/jae.623",
+   "title": "Model uncertainty in cross‐country growth regressions",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carmen Fernández",
+    "Eduardo Ley",
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2082811497",
+   "doi": "10.1086/208892",
+   "title": "Developmental Recognition of Consumption Symbolism",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Russell William Belk",
+    "Kenneth D. Bahn",
+    "Robert Nathan Mayer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074282020",
+   "doi": "10.1093/biomet/83.2.251",
+   "title": "Approximate Bayes factors and accounting for model uncertainty in generalised linear models",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adrian E. Raftery"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2602449753",
+   "doi": "10.1002/jae.1057",
+   "title": "On the effect of prior assumptions in Bayesian model averaging with applications to growth regression",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eduardo Ley",
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1482121314",
+   "doi": "10.2307/2297773",
+   "title": "On Least Squares Estimation when the Dependent Variable is Grouped",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark B. Stewart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060161465",
+   "doi": "10.1214/aos/1176350709",
+   "title": "On the Choice of a Model to Fit Data from an Exponential Family",
+   "year": 1988,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dominique Marie-Annick Haughton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2257327159",
+   "doi": "10.1017/cbo9780511802447",
+   "title": "Bayesian Econometric Methods",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary M. Koop",
+    "Dale J. Poirier",
+    "Justin L. Tobias"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W624912034",
+   "doi": "10.1007/978-1-4419-0925-1",
+   "title": "Bayesian and Frequentist Regression Methods",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jon C. Wakefield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163788593",
+   "doi": "10.1016/s0165-1889(00)00058-0",
+   "title": "Computer automation of general-to-specific model selection procedures",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hans‐Martin Krolzig",
+    "David F. Hendry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2010529280",
+   "doi": "10.1177/0049124199027003002",
+   "title": "A Critique of the Bayesian Information Criterion for Model Selection",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David L. Weakliem"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2176683074",
+   "doi": "10.18637/jss.v068.i04",
+   "title": "Bayesian Model Averaging Employing Fixed and Flexible Priors: The BMS Package forR",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Stefan Zeugner",
+    "Martin Feldkircher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151458481",
+   "doi": "10.1080/10705511.2014.856691",
+   "title": "BIC and Alternative Bayesian Information Criteria in the Selection of Structural Equation Models",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kenneth A. Bollen",
+    "Jeffrey Joseph Harden",
+    "Surajit Ray",
+    "Jane R. Zavisca"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992248426",
+   "doi": "10.1111/j.1540-5885.2008.00323.x",
+   "title": "Analyzing the Effects of Market and Resource Orientations on Innovative Outcomes in Times of Turbulence*",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ángela Paladino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2115621436",
+   "doi": "10.1198/jasa.2010.tm09414",
+   "title": "Composite Likelihood Bayesian Information Criteria for Model Selection in High-Dimensional Data",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xin Gao",
+    "Peter X.‐K. Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100031071",
+   "doi": "10.1016/j.ijresmar.2012.07.001",
+   "title": "Marketing capabilities, institutional development, and the performance of emerging market firms: A multinational study",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156207388",
+   "doi": "10.1111/j.1540-5885.2010.00769.x",
+   "title": "The Role of Value‐Informed Pricing in Market‐Oriented Product Innovation Management*",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul T. M. Ingenbleek",
+    "R.T. Frambach",
+    "Theo M. M. Verhallen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1608858831",
+   "doi": "10.1111/j.1540-5885.2010.00732.x",
+   "title": "Market Vision and Market Visioning Competence: Impact on Early Performance for Radically New, High‐Tech Products*",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Susan Emily Reid",
+    "Ulrike de Brentani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072105163",
+   "doi": "10.1002/jae.704",
+   "title": "GRETL: Econometric software for the GNU generation",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Giovanni Baiocchi",
+    "Walter Distaso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1626308529",
+   "doi": "10.3233/jem-2011-0350",
+   "title": "Bayesian model averaging in R",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shahram M. Amini",
+    "Christopher F. Parmeter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2613486607",
+   "doi": "10.1111/insr.12249",
+   "title": "Methods and Tools for Bayesian Variable Selection and Model Averaging in Normal Linear Regression",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anabel Forte",
+    "Gonzalo García‐Donato",
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2337551207",
+   "doi": "10.1214/16-ba1001",
+   "title": "Estimating the Marginal Likelihood Using the Arithmetic Mean Identity",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Anna Pajor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2124221527",
+   "doi": "10.17016/ifdp.2003.780",
+   "title": "Forecasting U.S. Inflation by Bayesian Model Averaging",
+   "year": 2003,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jonathan H. Wright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993330637",
+   "doi": "10.1007/bf01720588",
+   "title": "Estimation of parameters in the beta binomial model",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ram C. Tripathi",
+    "Ramesh C. Gupta",
+    "John Gurland"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985488671",
+   "doi": "10.1080/03610919708813451",
+   "title": "Information and other criteria in structural equation model selection",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dominique Marie-Annick Haughton",
+    "Johan H. L. Oud",
+    "Robert A.R.G. Jansen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W282027532",
+   "doi": "10.1080/10618600.2012.694756",
+   "title": "Adaptive Monte Carlo for Bayesian Variable Selection in Regression Models",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Demetris Lamnisos",
+    "Jim E. Griffin",
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061034974",
+   "doi": "10.1007/s11199-007-9201-9",
+   "title": "Truly Toffee and Raisin Hell: A Textual Analysis of Lipstick Names",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Debra Merskin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078603034",
+   "doi": "10.1177/0049124112452393",
+   "title": "A Comparison of Bayes Factor Approximation Methods Including Two New Methods",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth A. Bollen",
+    "Surajit Ray",
+    "Jane R. Zavisca",
+    "Jeffrey Joseph Harden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1544897468",
+   "doi": "",
+   "title": "Needs and basic needs : a clarification of meanings, levels and different streams of work",
+   "year": 1996,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Des Gasper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2091581020",
+   "doi": "10.1002/jae.946",
+   "title": "GRETL 1.6.0 and its numerical accuracy",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "A. Talha Yalta",
+    "A. Yasemin Yalta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104616399",
+   "doi": "10.1007/s00181-011-0493-9",
+   "title": "Interval regression models with endogenous explanatory variables",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giulia Bettin",
+    "Riccardo Lucchetti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146474769",
+   "doi": "10.18637/jss.v068.i05",
+   "title": "Bayesian Model Averaging and Jointness Measures for gretl",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marcin Błażejowski",
+    "Jacek Kwiatkowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2023176572",
+   "doi": "10.1007/s10663-013-9227-x",
+   "title": "Bayesian averaging of classical estimates in forecasting macroeconomic indicators with application of business survey data",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Piotr Białowolski",
+    "Tomasz Kuszewski",
+    "Bartosz Witkowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103312867",
+   "doi": "10.1002/jae.1050",
+   "title": "Comment on ‘Jointness of growth determinants’ by Gernot Doppelhofer and Melvyn Weeks",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rodney W. Strachan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094151643",
+   "doi": "10.1002/jae.1228",
+   "title": "Using gretl for Monte Carlo experiments",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lee C. Adkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166846825",
+   "doi": "10.18637/jss.v025.s01",
+   "title": "gretl1.7.3",
+   "year": 2008,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andreas Rosenblad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058897595",
+   "doi": "10.1177/0049124199027003001",
+   "title": "Editor's Introduction to the Special Issue on the Bayesian Information Criterion",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher Winship"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4299689471",
+   "doi": "10.1002/0471722146",
+   "title": "Applied Logistic Regression",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David W. Hosmer",
+    "Stanley A. Lemeshow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211177544",
+   "doi": "10.1080/01621459.1995.10476572",
+   "title": "Bayes Factors",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert E. Kass",
+    "Adrian E. Raftery"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2778476917",
+   "doi": "10.1017/cbo9780511814365",
+   "title": "Regression Analysis of Count Data",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adrian Colin Cameron",
+    "Pravin K. Trivedi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3124636723",
+   "doi": "10.1257/0002828042002570",
+   "title": "Determinants of Long-Term Growth: A Bayesian Averaging of Classical Estimates (BACE) Approach",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xavier Sala-i-Martín",
+    "Gernot Doppelhofer",
+    "Ronald I Miller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4300750760",
+   "doi": "10.1007/978-3-540-78389-3",
+   "title": "Econometric Analysis of Count Data",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rainer Winkelmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2800559265",
+   "doi": "10.2307/2340126",
+   "title": "On the Methods of Measuring Association Between Two Attributes",
+   "year": 1912,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "G. Udny Yule"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2759653811",
+   "doi": "10.1257/jel.20191385",
+   "title": "Model Averaging and Its Use in Economics",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3122586743",
+   "doi": "10.1162/rest_a_00154",
+   "title": "Determinants of Economic Growth: A Bayesian Panel Data Approach",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Enrique Moral‐Benito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3124818913",
+   "doi": "10.1002/jae.1046",
+   "title": "Jointness of growth determinants",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gernot Doppelhofer",
+    "Melvyn J. Weeks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121572889",
+   "doi": "10.1016/j.jmacro.2006.12.002",
+   "title": "Jointness in Bayesian variable selection with applications to growth regression",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eduardo Ley",
+    "Mark F. J. Steel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2774584957",
+   "doi": "10.1007/978-3-319-64410-3",
+   "title": "Probability and Statistics for Computer Science",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Alexander Forsyth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2908428604",
+   "doi": "10.3390/su11010275",
+   "title": "Sources of Economic Growth: A Global Perspective",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marcin Błażejowski",
+    "Jacek Kwiatkowski",
+    "Jakub Gazda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803440954",
+   "doi": "10.1016/j.jmacro.2018.05.005",
+   "title": "Bivariate jointness measures in Bayesian Model Averaging: Solving the conundrum",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paul Hofmarcher",
+    "Jesús Crespo Cuaresma",
+    "Bettina Grün",
+    "Stefan Humer",
+    "Mathias Moser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794064027",
+   "doi": "10.14254/2071-789x.2016/9-4/10",
+   "title": "Bayesian Model Averaging in the Studies on Economic Growth in the EU Regions – Application of the gretl BMA package",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marcin Błażejowski",
+    "Jakub Gazda",
+    "Jacek Kwiatkowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399588028",
+   "doi": "10.32614/cran.package.bma",
+   "title": "BMA: Bayesian Model Averaging",
+   "year": 2005,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adrian Raftery",
+    "Jennifer Hoeting",
+    "Chris Volinsky",
+    "Ian S Painter",
+    "Ka Yee Yeung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2920858446",
+   "doi": "10.1080/24754269.2019.1582126",
+   "title": "Prior-based Bayesian information criterion",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "M. J. Bayarri",
+    "James O. Berger",
+    "Woncheol Jang",
+    "Surajit Ray",
+    "Luis R. Pericchi",
+    "Ingmar Visser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399570991",
+   "doi": "10.32614/cran.package.bas",
+   "title": "BAS: Bayesian Variable Selection and Model Averaging using Bayesian Adaptive Sampling",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Merlise A. Clyde"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015514918",
+   "doi": "10.1002/jae.2760",
+   "title": "Model simplification and variable selection: A replication of the UK inflation model by Hendry (2001)",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marcin Błażejowski",
+    "Paweł Kufel",
+    "Jacek Kwiatkowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297310240",
+   "doi": "10.18637/jss.v104.i02",
+   "title": "ParMA: Parallelized Bayesian Model Averaging for Generalized Linear Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Riccardo Lucchetti",
+    "Luca Pedini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393093086",
+   "doi": "10.1007/s00180-024-01461-w",
+   "title": "Which C compiler and BLAS/LAPACK library should I use: gretl’s numerical efficiency in different configurations",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marcin Błażejowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2943439442",
+   "doi": "10.1080/24754269.2019.1611145",
+   "title": "Discussion of prior-based Bayesian information criterion (PBIC) by M.J. Bayarria, James O. Berger, Woncheol Jang, Surajit Ray, Luis R. Pericchi, and Ingmar Visser",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ryan Peterson",
+    "Joseph E. Cavanaugh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399585479",
+   "doi": "10.32614/cran.package.mlogitbma",
+   "title": "mlogitBMA: Bayesian Model Averaging for Multinomial Logit Models",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hana Sevcikova",
+    "Adrian Raftery"
+   ]
+  }
+ ]
+}

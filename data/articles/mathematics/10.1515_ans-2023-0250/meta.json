@@ -1,0 +1,978 @@
+{
+ "doi": "10.1515/ans-2023-0250",
+ "key": "10.1515_ans-2023-0250",
+ "field": "mathematics",
+ "journal": "ADVANCED NONLINEAR STUDIES",
+ "title": "Multi-peak solutions to a singularly perturbed fractional Kirchhoff-Schrödinger equation",
+ "publication_date": "2026-11-23",
+ "authors": [
+  "Xi Kong",
+  "Anmin Mao"
+ ],
+ "openalex_id": "https://openalex.org/W7238888277",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 23350,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_001",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Kirchhoff, Mechanik. Leipzig, Germany: Teubner, 1883."
+  },
+  {
+   "n": 2,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_002",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Bernstein, “Sur une classe d’é$\\check{d}{e}$quations fonctionnelles aux dé$\\check{d}{e}$rivé$\\check{d}{e}$es partielles,” Izv. Akad. Nauk SSSR Ser. Mat., vol. 4, no. 1, pp. 17–26, 1940."
+  },
+  {
+   "n": 3,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_003",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. I. Pohoz̆\\breve {z}aevaev, “A certain class of quasilinear hyperbolic equations,” Mat. Sb. (N.S.), vol. 96, no. 1, pp. 152–166, 1975. (in Russian)."
+  },
+  {
+   "n": 4,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_004",
+   "doi": "10.1016/s0304-0208(08)70870-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. L. Lions, “On some questions in boundary value problems of mathematical physics,” in Contemporary Developments in Continuum Mechanics and Partial Differential Equations (Rio de Janeiro, 1977), North-Holland Math. Stud., vol. 30, Amsterdam, The Netherlands, North-Holland, 1978, pp. 284–346."
+  },
+  {
+   "n": 5,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_005",
+   "doi": "10.1016/j.jde.2005.03.006",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Perera and Z. Zhang, “Nontrivial solutions of Kirchhoff-type problems via the Yang index,” J. Differ. Equ., vol. 221, no. 1, pp. 246–255, 2006, https://doi.org/10.1016/j.jde.2005.03.006."
+  },
+  {
+   "n": 6,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_006",
+   "doi": "10.1016/j.na.2008.02.011",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Mao and Z. Zhang, “Sign-changing and multiple solutions of Kirchhoff type problems without the P.S. condition,” Nonlinear Anal, vol. 70, no. 3, pp. 1275–1287, 2009, https://doi.org/10.1016/j.na.2008.02.011."
+  },
+  {
+   "n": 7,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_007",
+   "doi": "10.1007/s00205-014-0747-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. M. Figueiredo, N. Ikoma, and J. R. Santos Júnior, “Existence and concentration result for the Kirchhoff type equations with general nonlinearities,” Arch. Ration. Mech. Anal., vol. 213, no. 3, pp. 931–979, 2014, https://doi.org/10.1007/s00205-014-0747-8."
+  },
+  {
+   "n": 8,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_008",
+   "doi": "10.1016/j.jde.2011.08.035",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. He and W. Zou, “Existence and concentration behavior of positive solutions for a Kirchhoff equation in R3${\\mathbb{R}}^{3}$,” J. Differ. Equ., vol. 252, no. 2, pp. 1813–1834, 2012, https://doi.org/10.1016/j.jde.2011.08.035."
+  },
+  {
+   "n": 9,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_009",
+   "doi": "10.1016/j.jde.2016.08.034",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. He, “Concentrating bounded states for a class of singularly perturbed Kirchhoff type equations with a general nonlinearity,” J. Differ. Equ., vol. 261, no. 11, pp. 6178–6220, 2016, https://doi.org/10.1016/j.jde.2016.08.034."
+  },
+  {
+   "n": 10,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_010",
+   "doi": "10.1007/s00526-015-0894-2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. He and G. Li, “Standing waves for a class of Kirchhoff type problems in R3${\\mathbb{R}}^{3}$ involving critical Sobolev exponents,” Calc. Var. Partial Differ. Equ., vol. 54, no. 3, pp. 3067–3106, 2015, https://doi.org/10.1007/s00526-015-0894-2."
+  },
+  {
+   "n": 11,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_011",
+   "doi": "10.1515/ans-2014-0214",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. He, G. Li, and S. Peng, “Concentrating bound states for Kirchhoff type problems in R3${\\mathbb{R}}^{3}$ involving critical Sobolev exponents,” Adv. Nonlinear Stud., vol. 14, no. 2, pp. 483–510, 2014, https://doi.org/10.1515/ans-2014-0214."
+  },
+  {
+   "n": 12,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_012",
+   "doi": "10.1007/s11784-023-01077-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Hu and A. Mao, “Normalized solutions to nonlocal Schrödinger systems with L2-subcritical and supercritical nonlinearities,” J. Fixed Point Theory Appl., vol. 25, no. 3, 2023, Art. no. 77, https://doi.org/10.1007/s11784-023-01077-5."
+  },
+  {
+   "n": 13,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_013",
+   "doi": "10.1016/j.jde.2018.05.012",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Hu and W. Shuai, “Multi-peak solutions to Kirchhoff equations in R3${\\mathbb{R}}^{3}$ with general nonlinearity,” J. Differ. Equ., vol. 265, no. 8, pp. 3587–3617, 2018, https://doi.org/10.1016/j.jde.2018.05.012."
+  },
+  {
+   "n": 14,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_014",
+   "doi": "10.1007/s12220-022-00959-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Luo, A. Mao, and S. Mo, “On nonlocal Choquard system with Hardy–Littlewood–Sobolev critical exponents,” J. Geom. Anal., vol. 32, no. 8, 2022, Art. no. 220, https://doi.org/10.1007/s12220-022-00959-3."
+  },
+  {
+   "n": 15,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_015",
+   "doi": "10.1007/bf00946631",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. H. Rabinowitz, “On a class of nonlinear Schrödinger equations,” Z. Angew. Math. Phys., vol. 43, no. 2, pp. 270–291, 1992, https://doi.org/10.1007/bf00946631."
+  },
+  {
+   "n": 16,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_016",
+   "doi": "10.1016/j.jde.2012.05.023",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Wang, L. Tian, J. Xu, and F. Zhang, “Multiplicity and concentration of positive solutions for a Kirchhoff type problem with critical growth,” J. Differ. Equ., vol. 253, no. 7, pp. 2314–2351, 2012, https://doi.org/10.1016/j.jde.2012.05.023."
+  },
+  {
+   "n": 17,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_017",
+   "doi": "10.1017/s0013091518000056",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Zhang, D. G. Costa, and J. M. do Ó, “Existence and concentration of positive solutions for nonlinear Kirchhoff-type problems with a general critical nonlinearity,” Proc. Edinb. Math. Soc., vol. 61, no. 4, pp. 1023–1040, 2018, https://doi.org/10.1017/s0013091518000056."
+  },
+  {
+   "n": 18,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_018",
+   "doi": "10.1007/bf00250555",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Berestycki and P. L. Lions, “Nonlinear scalar field equations. I. Existence of a ground state,” Arch. Ration. Mech. Anal., vol. 82, no. 4, pp. 313–345, 1983, https://doi.org/10.1007/bf00250555."
+  },
+  {
+   "n": 19,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_019",
+   "doi": "10.1007/bf00251502",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. K. Kwong, “Uniqueness of positive solutions of Δu − u + up = 0 in Rn${\\mathbb{R}}^{n}$,” Arch. Ration. Mech. Anal., vol. 105, no. 3, pp. 243–266, 1989."
+  },
+  {
+   "n": 20,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_020",
+   "doi": "10.1016/s0294-1449(16)30115-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Cao and E. S. Noussair, “Multiplicity of positive and nodal solutions for nonlinear elliptic problems in RN${\\mathbb{R}}^{N}$,” Ann. Inst. H. Poincaré Anal. Non Linéaire, vol. 13, no. 5, pp. 567–588, 1996."
+  },
+  {
+   "n": 21,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_021",
+   "doi": "10.1007/s00023-012-0212-x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Hajaiej, “On the optimality of the assumptions used to prove the existence and symmetry of minimizers of some fractional constrained variational problems,” Ann. Henri Poincaré, vol. 14, no. 5, pp. 1425–1433, 2013, https://doi.org/10.1007/s00023-012-0212-x."
+  },
+  {
+   "n": 22,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_022",
+   "doi": "10.1080/00036811.2014.898273",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Hajaiej, “Symmetry of minimizers of some fractional problems,” Appl. Anal., vol. 94, no. 4, pp. 694–700, 2015, https://doi.org/10.1080/00036811.2014.898273."
+  },
+  {
+   "n": 23,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_023",
+   "doi": "10.1619/fesi.56.193",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Cho, H. Hajaiej, G. Hwang, and T. Ozawa, “On the Cauchy problem of fractional Schrödinger equation with Hartree type nonlinearity,” Funkc. Ekvacioj, vol. 56, no. 2, pp. 193–224, 2013, https://doi.org/10.1619/fesi.56.193."
+  },
+  {
+   "n": 24,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_024",
+   "doi": "10.3934/cpaa.2014.13.1267",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Cho, H. Hajaiej, G. Hwang, and T. Ozawa, “On the orbital stability of fractional Schrödinger equations,” Commun. Pure Appl. Anal., vol. 13, no. 3, pp. 1267–1282, 2014, https://doi.org/10.3934/cpaa.2014.13.1267."
+  },
+  {
+   "n": 25,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_025",
+   "doi": "10.1002/cpa.21591",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. L. Frank, E. Lenzmann, and L. Silvestre, “Uniqueness of radial solutions for the fractional Laplacian,” Commun. Pure Appl. Math., vol. 69, no. 9, pp. 1671–1726, 2016, https://doi.org/10.1002/cpa.21591."
+  },
+  {
+   "n": 26,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_026",
+   "doi": "10.1515/ans-2022-0013",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Luo and H. Hajaiej, “Normalized solutions for a class of scalar field equations involving mixed fractional Laplacians,” Adv. Nonlinear Stud., vol. 22, no. 1, pp. 228–247, 2022, https://doi.org/10.1515/ans-2022-0013."
+  },
+  {
+   "n": 27,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_027",
+   "doi": "10.1016/s0294-1449(99)80021-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Cao, E. S. Noussair, and S. Yan, “Existence and uniqueness results on single-peaked solutions of a semilinear problem,” Ann. Inst. H. Poincaré Anal. Non Linéaire, vol. 15, no. 1, pp. 73–111, 1998, https://doi.org/10.1016/s0294-1449(99)80021-3."
+  },
+  {
+   "n": 28,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_028",
+   "doi": "10.1017/s030821050002134x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Cao, E. S. Noussair, and S. Yan, “Solutions with multiple peaks for nonlinear elliptic equations,” Proc. R. Soc. Edinburgh, Sect. A, vol. 129, no. 2, pp. 235–264, 1999, https://doi.org/10.1017/s030821050002134x."
+  },
+  {
+   "n": 29,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_029",
+   "doi": "10.1112/s002461070000898x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. S. Noussair and S. Yan, “On positive multipeak solutions of a nonlinear elliptic problem,” J. Lond. Math. Soc., vol. 62, no. 1, pp. 213–227, 2000, https://doi.org/10.1112/s002461070000898x."
+  },
+  {
+   "n": 30,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_030",
+   "doi": "10.1515/ans-2015-5019",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "W. Liu, “Multi-peak positive solutions for nonlinear fractional Schrödinger systems in RN${\\mathbb{R}}^{N}$,” Adv. Nonlinear Stud., vol. 16, no. 2, pp. 231–247, 2016."
+  },
+  {
+   "n": 31,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_031",
+   "doi": "10.1515/ans-2022-0079",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. Chen, H.-S. Ding, B. Li, and J. Ye, “Non-degeneracy of multi-peak solutions for the Schrödinger–Poisson problem,” Adv. Nonlinear Stud., vol. 23, no. 1, 2023, Art. no. 20220079, https://doi.org/10.1515/ans-2022-0079."
+  },
+  {
+   "n": 32,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_032",
+   "doi": "10.1515/ans-2019-2066",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Gheraibia and C. Wang, “Multi-peak positive solutions of a nonlinear Schrödinger–Newton type system,” Adv. Nonlinear Stud., vol. 20, no. 1, pp. 53–75, 2020, https://doi.org/10.1515/ans-2019-2066."
+  },
+  {
+   "n": 33,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_033",
+   "doi": "10.1016/j.jde.2019.08.016",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Li, P. Luo, S. Peng, C. Wang, and C. Xiang, “A singularly perturbed Kirchhoff problem revisited,” J. Differ. Equ., vol. 268, no. 2, pp. 541–589, 2020, https://doi.org/10.1016/j.jde.2019.08.016."
+  },
+  {
+   "n": 34,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_034",
+   "doi": "10.1017/prm.2018.108",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Luo, S. Peng, C. Wang, and C. Xiang, “Multi-peak positive solutions to a class of Kirchhoff equations,” Proc. R. Soc. Edinburgh, Sect. A, vol. 149, no. 4, pp. 1097–1122, 2019, https://doi.org/10.1017/prm.2018.108."
+  },
+  {
+   "n": 35,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_035",
+   "doi": "10.5186/aasfm.2020.4503",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Li, Y. Niu, and C. Xiang, “Local uniqueness of multi-peak solutions to a class of Kirchhoff equations,” Ann. Acad. Sci. Fenn. Math, vol. 45, no. 1, pp. 121–137, 2020, https://doi.org/10.5186/aasfm.2020.4503."
+  },
+  {
+   "n": 36,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_036",
+   "doi": "10.1007/s10473-020-0107-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Li and Y. Niu, “The existence and local uniqueness of multi-peak positive solutions to a class of Kirchhoff equation,” Acta Math. Sci. Ser. B, vol. 40, no. 1, pp. 90–112, 2020, https://doi.org/10.1007/s10473-020-0107-y."
+  },
+  {
+   "n": 37,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_037",
+   "doi": "10.1016/j.bulsci.2024.103537",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Lian, B. Ge, and L. Jia, “Multiplicity of solutions for a class of new p(x)-Kirchhoff problem,” Bull. Sci. Math., vol. 198, 2025, Art. no. 103537, https://doi.org/10.1016/j.bulsci.2024.103537."
+  },
+  {
+   "n": 38,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_038",
+   "doi": "10.1016/j.bulsci.2022.103170",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Li, J. He, H. Xu, and M. Yang, “Ground state solution for a critical fractional Kirchhoff equation with L2-constraint,” Bull. Sci. Math., vol. 179, 2022, Art. no. 103170, https://doi.org/10.1016/j.bulsci.2022.103170."
+  },
+  {
+   "n": 39,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_039",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. K. Mahanta, T. Mukherjee, and A. Sarkar, “Degenerate Schrödinger–Kirchhoff (p, N)-Laplacian problem with singular Trudinger–Moser nonlinearity in RN${\\mathbb{R}}^{N}$,” Forum Math, vol. 37, no. 2, pp. 459–483, 2025."
+  },
+  {
+   "n": 40,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_040",
+   "doi": "10.1515/forum-2023-0366",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. V. Nguyen and V. D. Rădulescu, “Multiple normalized solutions for fractional elliptic problems,” Forum Math, vol. 36, no. 5, pp. 1225–1248, 2024, https://doi.org/10.1515/forum-2023-0366."
+  },
+  {
+   "n": 41,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_041",
+   "doi": "10.1007/s12220-022-00880-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Yang, “Non-degeneracy of positive solutions for fractional Kirchhoff problems: High dimensional cases,” J. Geom. Anal., vol. 32, no. 4, 2022, Art. no. 139, https://doi.org/10.1007/s12220-022-00880-9."
+  },
+  {
+   "n": 42,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_042",
+   "doi": "10.1515/anona-2022-0234",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Gu and Z. Yang, “On the singularly perturbation fractional Kirchhoff equations: Critical case,” Adv. Nonlinear Anal., vol. 11, no. 1, pp. 1097–1116, 2022, https://doi.org/10.1515/anona-2022-0234."
+  },
+  {
+   "n": 43,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_043",
+   "doi": "10.1080/03605300903346721",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Cao and S. Peng, “Semi-classical bound states for Schrödinger equations with potentials vanishing or unbounded at infinity,” Commun. Partial Differ. Equ., vol. 34, nos. 10–12, pp. 1566–1591, 2009, https://doi.org/10.1080/03605300903346721."
+  },
+  {
+   "n": 44,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_044",
+   "doi": "10.1016/j.bulsci.2011.12.004",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. Di Nezza, G. Palatucci, and E. Valdinoci, “Hitchhiker’s guide to the fractional Sobolev spaces,” Bull. Sci. Math., vol. 136, no. 5, pp. 521–573, 2012, https://doi.org/10.1016/j.bulsci.2011.12.004."
+  },
+  {
+   "n": 45,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_045",
+   "doi": "10.1007/978-0-85729-227-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Badiale and E. Serra, Semilinear Elliptic Equations for Beginners: Existence Results via the Variational Approach, Ser. Universitext, London, U.K., Springer, 2011."
+  },
+  {
+   "n": 46,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_046",
+   "doi": "10.1016/j.jfa.2009.12.008",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Wei and S. Yan, “Infinitely many solutions for the prescribed scalar curvature problem on SN,” J. Funct. Anal., vol. 258, no. 9, pp. 3048–3081, 2010, https://doi.org/10.1016/j.jfa.2009.12.008."
+  },
+  {
+   "n": 47,
+   "key": "2026112315583658297_j_ans-2023-0250_ref_047",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. D. Rădulescu and Z. Yang, “A singularly perturbed fractional Kirchhoff problem,” arXiv:2203.07464, 2022."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2011095781",
+   "doi": "10.1016/j.bulsci.2011.12.004",
+   "title": "Hitchhikerʼs guide to the fractional Sobolev spaces",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eleonora Di Nezza",
+    "Giampiero Palatucci",
+    "Enrico Valdinoci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071132730",
+   "doi": "10.1007/bf00250555",
+   "title": "Nonlinear scalar field equations, I existence of a ground state",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Henri Berestycki",
+    "Pierre‐Louis Lions"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977212986",
+   "doi": "10.1007/bf00251502",
+   "title": "Uniqueness of positive solutions of Δu−u+up=0 in Rn",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Man Kam Kwong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2509548217",
+   "doi": "10.1007/bf00946631",
+   "title": "On a class of nonlinear Schrödinger equations",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul H. Rabinowitz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1578461620",
+   "doi": "10.1016/s0304-0208(08)70870-3",
+   "title": "On Some Questions in Boundary Value Problems of Mathematical Physics",
+   "year": 1978,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. L. Lions"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1695100291",
+   "doi": "10.1002/cpa.21591",
+   "title": "Uniqueness of Radial Solutions for the Fractional Laplacian",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rupert L. Frank",
+    "Enno Lenzmann",
+    "Luis E. Silvestre"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079911808",
+   "doi": "10.1016/j.jde.2011.08.035",
+   "title": "Existence and concentration behavior of positive solutions for a Kirchhoff equation in R3",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiaoming He",
+    "Wenming Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025094778",
+   "doi": "10.1016/j.jde.2005.03.006",
+   "title": "Nontrivial solutions of Kirchhoff-type problems via the Yang index",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kanishka Perera",
+    "Zhitao Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2023191117",
+   "doi": "10.1016/j.na.2008.02.011",
+   "title": "Sign-changing and multiple solutions of Kirchhoff type problems without the P.S. condition",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anmin Mao",
+    "Zhitao Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984423183",
+   "doi": "10.1016/j.jde.2012.05.023",
+   "title": "Multiplicity and concentration of positive solutions for a Kirchhoff type problem with critical growth",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jun Wang",
+    "Lixin Tian",
+    "Junxiang Xu",
+    "Fubao Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001383411",
+   "doi": "10.1007/s00205-014-0747-8",
+   "title": "Existence and Concentration Result for the Kirchhoff Type Equations with General Nonlinearities",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Giovany Malcher Figueiredo",
+    "Norihisa Ikoma",
+    "João R. Santos Júnior"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4237950784",
+   "doi": "10.1007/978-0-85729-227-8",
+   "title": "Semilinear Elliptic Equations for Beginners: Existence Results via the Variational Approach",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marino Badiale",
+    "Enrico Serra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098404304",
+   "doi": "10.1016/j.jfa.2009.12.008",
+   "title": "Infinitely many solutions for the prescribed scalar curvature problem on S N",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Juncheng Wei",
+    "Shusen Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963964985",
+   "doi": "10.1515/ans-2014-0214",
+   "title": "Concentrating Bound States for Kirchhoff Type Problems in ℝ 3 Involving Critical Sobolev Exponents",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yi He",
+    "Gongbao Li",
+    "Shuangjie Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W850063213",
+   "doi": "10.1007/s00526-015-0894-2",
+   "title": "Standing waves for a class of Kirchhoff type problems in $${\\mathbb {R}^3}$$ R 3 involving critical Sobolev exponents",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yi He",
+    "Gongbao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2013971261",
+   "doi": "10.1619/fesi.56.193",
+   "title": "On the Cauchy Problem of Fractional Schrödinger Equation with Hartree Type Nonlinearity",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yonggeun Cho",
+    "Hichem Hajaiej",
+    "Gyeongha Hwang",
+    "Tohru Ozawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195535592",
+   "doi": "10.1016/j.jde.2019.08.016",
+   "title": "A singularly perturbed Kirchhoff problem revisited",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gongbao Li",
+    "Peng Luo",
+    "Shuangjie Peng",
+    "Chunhua Wang",
+    "Chang-Lin Xiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2225790440",
+   "doi": "10.1016/s0294-1449(16)30115-9",
+   "title": "Multiplicity of positive and nodal solutions for nonlinear elliptic problems in $ℝ^N$",
+   "year": 1996,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daomin Cao",
+    "Ezzat S. Noussair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2509266855",
+   "doi": "10.1016/j.jde.2016.08.034",
+   "title": "Concentrating bounded states for a class of singularly perturbed Kirchhoff type equations with a general nonlinearity",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yi He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390703130",
+   "doi": "10.1515/forum-2023-0366",
+   "title": "Multiple normalized solutions for fractional elliptic problems",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thin Van Nguyen",
+    "Vicenţiu D. Rădulescu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022867701",
+   "doi": "10.1017/s030821050002134x",
+   "title": "Solutions with multiple peaks for nonlinear elliptic equations",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daomin Cao",
+    "Ezzat S. Noussair",
+    "Shusen Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069920060",
+   "doi": "10.1080/03605300903346721",
+   "title": "Semi-Classical Bound States for Schrödinger Equations with Potentials Vanishing or Unbounded at Infinity",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daomin Cao",
+    "Shuangjie Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1989642741",
+   "doi": "10.3934/cpaa.2014.13.1267",
+   "title": "On the orbital stability of fractional Schrödinger equations",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yonggeun Cho",
+    "Hichem Hajaiej",
+    "Gyeongha Hwang",
+    "Tohru Ozawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285296483",
+   "doi": "10.1515/ans-2022-0013",
+   "title": "Normalized solutions for a class of scalar field equations involving mixed fractional Laplacians",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tingjian Luo",
+    "Hichem Hajaiej"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110135774",
+   "doi": "10.1112/s002461070000898x",
+   "title": "On Positive Multipeak Solutions of a Nonlinear Elliptic Problem",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ezzat S. Noussair",
+    "Shusen Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971332460",
+   "doi": "10.1016/s0294-1449(99)80021-3",
+   "title": "Existence and uniqueness results on Single-Peaked solutions of a semilinear problem",
+   "year": 1998,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daomin Cao",
+    "Ezzat S. Noussair",
+    "Shusen Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2744599609",
+   "doi": "10.1017/prm.2018.108",
+   "title": "Multi-peak positive solutions to a class of Kirchhoff equations",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peng Luo",
+    "Shuangjie Peng",
+    "Chunhua Wang",
+    "Chang-Lin Xiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226297096",
+   "doi": "10.1515/anona-2022-0234",
+   "title": "On the singularly perturbation fractional Kirchhoff equations: Critical case",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guangze Gu",
+    "Zhipeng Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803658303",
+   "doi": "10.1016/j.jde.2018.05.012",
+   "title": "Multi-peak solutions to Kirchhoff equations in R3 with general nonlinearity",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tingxi Hu",
+    "Wei Shuai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970116373",
+   "doi": "10.1007/s00023-012-0212-x",
+   "title": "On the Optimality of the Assumptions Used to Prove the Existence and Symmetry of Minimizers of Some Fractional Constrained Variational Problems",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hichem Hajaiej"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055670118",
+   "doi": "10.1080/00036811.2014.898273",
+   "title": "Symmetry of minimizers of some fractional problems",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hichem Hajaiej"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2599867732",
+   "doi": "10.1017/s0013091518000056",
+   "title": "Existence and Concentration of Positive Solutions for Nonlinear Kirchhoff-Type Problems with a General Critical Nonlinearity",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jianjun Zhang",
+    "David Goldstein Costa",
+    "João Marcos do Ó"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210891505",
+   "doi": "10.1007/s12220-022-00880-9",
+   "title": "Non-degeneracy of Positive Solutions for Fractional Kirchhoff Problems: High Dimensional Cases",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zhipeng Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385808874",
+   "doi": "10.1007/s11784-023-01077-5",
+   "title": "Normalized solutions to nonlocal Schrödinger systems with $$L^2$$-subcritical and supercritical nonlinearities",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiaqing Hu",
+    "Anmin Mao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404504744",
+   "doi": "10.1016/j.bulsci.2024.103537",
+   "title": "Multiplicity of solutions for a class of new p(x)-Kirchhoff problem",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chun‐Bo Lian",
+    "Bin Ge",
+    "Li-Jiang Jia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3006328803",
+   "doi": "10.1007/s10473-020-0107-y",
+   "title": "The Existence and Local Uniqueness of Multi-Peak Positive Solutions to a Class of Kirchhoff Equation",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gongbao Li",
+    "Yahui Niu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286559452",
+   "doi": "10.1016/j.bulsci.2022.103170",
+   "title": "Ground state solution for a critical fractional Kirchhoff equation with L2-constraint",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Menghui Li",
+    "Jinchun He",
+    "Haoyuan Xu",
+    "Meihua Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221141233",
+   "doi": "10.48550/arxiv.2203.07464",
+   "title": "A singularly perturbed fractional Kirchhoff problem",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vicenţiu D. Rădulescu",
+    "Zhipeng Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281626356",
+   "doi": "10.1007/s12220-022-00959-3",
+   "title": "On Nonlocal Choquard System with Hardy–Littlewood–Sobolev Critical Exponents",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaorong Luo",
+    "Anmin Mao",
+    "Shuai Mo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383671848",
+   "doi": "10.1515/ans-2022-0079",
+   "title": "Non-degeneracy of multi-peak solutions for the Schrödinger-Poisson problem",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lin Chen",
+    "Hui-Sheng Ding",
+    "Benniao Li",
+    "Jianghua Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2316361585",
+   "doi": "10.1515/ans-2015-5019",
+   "title": "Multi-Peak Positive Solutions for Nonlinear Fractional Schr\\\"{o}dinger Systems in ℝ N",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weiming Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2983025361",
+   "doi": "10.1515/ans-2019-2066",
+   "title": "Multi-peak Positive Solutions of a Nonlinear Schrödinger–Newton Type System",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Billel Gheraibia",
+    "Chunhua Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000887479",
+   "doi": "10.5186/aasfm.2020.4503",
+   "title": "Local uniqueness of multi-peak solutions to a class of Kirchhoff equations",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gongbao Li",
+    "Yahui Niu",
+    "Chang-Lin Xiang"
+   ]
+  }
+ ]
+}

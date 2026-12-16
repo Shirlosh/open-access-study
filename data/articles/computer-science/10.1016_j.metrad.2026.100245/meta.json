@@ -1,0 +1,1280 @@
+{
+ "doi": "10.1016/j.metrad.2026.100245",
+ "key": "10.1016_j.metrad.2026.100245",
+ "field": "computer-science",
+ "journal": "Meta-Radiology",
+ "title": "RadOnc-GPT: An exploratory feasibility study of a prototype LLM agent for radiation oncology outcomes labeling and registry auditing",
+ "publication_date": "2026-10-15",
+ "authors": [
+  "Jason Holmes",
+  "Yuexing Hao",
+  "Mariana Borras-Osorio",
+  "Federico Mastroleo",
+  "Santiago Romero Brufau",
+  "Valentina Carducci",
+  "Kathryn Mary Abel",
+  "David M. Routman",
+  "Andrew Y. K. Foong",
+  "Olivia M. Muller",
+  "Satomi Shiraishi",
+  "Daniel K. Ebner",
+  "Daniel J. Ma",
+  "Sameer R. Keole",
+  "Samir H. Patel",
+  "Mirek Fatyga",
+  "Martin Bues",
+  "Brad J. Stish",
+  "Yolanda I. Garces",
+  "Michelle A. Neben Wittich",
+  "Robert L. Foote",
+  "Sujay A. Vora",
+  "Nadia N. Laack",
+  "Mark Raymond Waddle",
+  "Wei Liu"
+ ],
+ "openalex_id": "https://openalex.org/W7222187035",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7222187035.pdf",
+ "words": 9015,
+ "fulltext_tried": [
+  "Europe PMC: HTTP 500",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.metrad.2026.100245_bib1",
+   "doi": "10.1109/tbdata.2025.3536934",
+   "author": "Dai",
+   "year": "2025",
+   "title": "Auggpt: leveraging chatgpt for text data augmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.metrad.2026.100245_bib2",
+   "doi": "10.1038/s41746-025-01824-7",
+   "author": "Yuexing",
+   "year": "2025",
+   "title": "Large language model integrations in cancer decision-making: a systematic review and meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.metrad.2026.100245_bib3",
+   "doi": "",
+   "author": "Liu",
+   "year": "2022",
+   "title": "Survey on natural language processing in medical image analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.metrad.2026.100245_bib4",
+   "doi": "10.1016/j.metrad.2025.100153",
+   "author": "Liu",
+   "year": "2025",
+   "title": "Radiology-gpt: a large language model for radiology",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.metrad.2026.100245_bib5",
+   "doi": "",
+   "author": "Liu",
+   "year": "2023",
+   "title": "Surviving chatgpt in healthcare",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.metrad.2026.100245_bib6",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "Tailoring large language models to radiology: a preliminary approach to llm adaptation for a highly specialized domain",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.metrad.2026.100245_bib7",
+   "doi": "",
+   "author": "Rezayi",
+   "year": "2022",
+   "title": "Clinicalradiobert: knowledge-Infused few shot learning for clinical notes named entity recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.metrad.2026.100245_bib8",
+   "doi": "10.1109/tbdata.2025.3536928",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Exploring the trade-offs: unified large language models vs local fine-tuned models for highly-specific radiology nli task",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.metrad.2026.100245_bib9",
+   "doi": "",
+   "author": "Xiao",
+   "year": "2023",
+   "title": "Instruction-vit: multi-Modal prompts for instruction learning in vision transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.metrad.2026.100245_bib10",
+   "doi": "",
+   "author": "Zhong",
+   "year": "2025",
+   "title": "Chatradio-valuer: a chat large language model for generalizable radiology impression generation on multi-institution and multi-system data",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.metrad.2026.100245_bib11",
+   "doi": "10.3389/fonc.2023.1219326",
+   "author": "Holmes",
+   "year": "2023",
+   "title": "Evaluating large language models on a highly-specialized topic, radiation oncology physics",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.metrad.2026.100245_bib12",
+   "doi": "",
+   "author": "Wang",
+   "year": "2025",
+   "title": "A recent evaluation on the performance of llms on radiation oncology physics using questions of randomly shuffled options",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.metrad.2026.100245_bib13",
+   "doi": "10.1016/j.radonc.2024.110645",
+   "author": "Ramadan",
+   "year": "2025",
+   "title": "Evaluating chatgpt's competency in radiation oncology: a comprehensive assessment across clinical scenarios",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.metrad.2026.100245_bib14",
+   "doi": "10.1001/jamanetworkopen.2024.17641",
+   "author": "Longwell",
+   "year": "2024",
+   "title": "Performance of large language models on medical oncology examination questions",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.metrad.2026.100245_bib15",
+   "doi": "",
+   "author": "Dennstädt",
+   "year": "2024",
+   "title": "Exploring capabilities of large language models such as chatgpt in radiation oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.metrad.2026.100245_bib16",
+   "doi": "",
+   "author": "Yuexing",
+   "year": "2025",
+   "title": "Retrospective comparative analysis of prostate cancer in-basket messages: responses from closed-domain large language models versus clinical teams",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.metrad.2026.100245_bib17",
+   "doi": "",
+   "author": "Kiser",
+   "year": "2024",
+   "title": "Large language models to help appeal denied radiotherapy services",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.metrad.2026.100245_bib18",
+   "doi": "10.1002/acm2.70310",
+   "author": "Cao",
+   "year": "2025",
+   "title": "Using large language models to automate summarization of ct simulation orders in radiation oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.metrad.2026.100245_bib19",
+   "doi": "10.1186/s12911-025-03230-1",
+   "author": "Liu",
+   "year": "2025",
+   "title": "Pharmacygpt: exploration of artificial intelligence for medication management in the intensive care unit",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.metrad.2026.100245_bib20",
+   "doi": "10.1038/s41746-025-02166-0",
+   "author": "Yuexing",
+   "year": "2025",
+   "title": "Personalizing prostate cancer education for patients using an ehr-integrated llm agent",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.metrad.2026.100245_bib21",
+   "doi": "10.1016/j.prro.2024.04.017",
+   "author": "Holmes",
+   "year": "2024",
+   "title": "Benchmarking a foundation large language model on its ability to relabel structure names in accordance with the American association of physicists in medicine task group-263 report",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.metrad.2026.100245_bib22",
+   "doi": "10.1002/mp.17985",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Fine-tuning open-source large language models to improve their performance on radiation oncology tasks: a feasibility study to investigate their potential clinical applications in radiation oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.metrad.2026.100245_bib23",
+   "doi": "10.1002/mp.70616",
+   "author": "Sharon Qi",
+   "year": "2026",
+   "title": "Generative ai, foundation models and large language models in radiation therapy physics: clinical applications, challenges and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.metrad.2026.100245_bib24",
+   "doi": "10.1056/aioa2400181",
+   "author": "Unlu",
+   "year": "2024",
+   "title": "Retrieval-augmented generation–enabled gpt-4 for clinical trial screening",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.metrad.2026.100245_bib25",
+   "doi": "10.1038/s41467-024-53081-z",
+   "author": "Jin",
+   "year": "2024",
+   "title": "Matching patients to clinical trials with large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.metrad.2026.100245_bib26",
+   "doi": "10.1016/j.jbi.2024.104734",
+   "author": "Rybinski",
+   "year": "2024",
+   "title": "Learning to match patients to clinical trials using large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.metrad.2026.100245_bib27",
+   "doi": "",
+   "author": "Ferber",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.metrad.2026.100245_bib28",
+   "doi": "10.1038/s41746-024-01274-7",
+   "author": "Gupta",
+   "year": "2024",
+   "title": "Prism: patient records interpretation for semantic clinical trial matching system using large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.metrad.2026.100245_bib29",
+   "doi": "10.1177/2993091x261446348",
+   "author": "Thaker",
+   "year": "2026",
+   "title": "Retrieval-augmented generation in oncology: promises, pitfalls, and early applications",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.metrad.2026.100245_bib30",
+   "doi": "",
+   "author": "Geevarghese",
+   "year": "2024",
+   "title": "Extraction and classification of structured data from unstructured hepatobiliary pathology reports using large language models: a feasibility study compared with rules-based natural language processing",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.metrad.2026.100245_bib31",
+   "doi": "10.1148/radiol.231362",
+   "author": "Fink",
+   "year": "2023",
+   "title": "Potential of chatgpt and gpt-4 for data mining of free-text ct reports on lung cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.metrad.2026.100245_bib32",
+   "doi": "10.1016/j.health.2024.100378",
+   "author": "Siepmann",
+   "year": "2025",
+   "title": "An automated information extraction model for unstructured discharge letters using large language models and gpt-4",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.metrad.2026.100245_bib33",
+   "doi": "10.1016/j.ijrobp.2024.07.1392",
+   "author": "Khanmohammadi",
+   "year": "2024",
+   "title": "A novel localized student-teacher llm for enhanced toxicity extraction in radiation oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.metrad.2026.100245_bib34",
+   "doi": "",
+   "author": "Rio",
+   "year": "2025",
+   "title": "The transformative potential of large language models in mining electronic health records data: content analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.metrad.2026.100245_bib35",
+   "doi": "",
+   "author": "Geevarghese",
+   "year": "2024",
+   "title": "Utility of a large language model for extraction of clinical findings from healthcare data following lung ablation: a feasibility study",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.metrad.2026.100245_bib36",
+   "doi": "10.1200/cci.23.00258",
+   "author": "Luo",
+   "year": "2024",
+   "title": "Automated extraction of patient-centered outcomes after breast cancer treatment: an open-source large language model–based toolkit",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.metrad.2026.100245_bib37",
+   "doi": "10.1038/s41467-024-53387-y",
+   "author": "Oh",
+   "year": "2024",
+   "title": "Llm-driven multimodal target volume contouring in radiation oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.metrad.2026.100245_bib38",
+   "doi": "",
+   "author": "Zhao",
+   "year": "2025",
+   "title": "Med-vlm: enhancing medical image segmentation accuracy through vision-language model",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.metrad.2026.100245_bib39",
+   "doi": "10.3390/cancers16132402",
+   "author": "Sun",
+   "year": "2024",
+   "title": "Outcome prediction using multi-modal information: integrating large language model-extracted clinical information and image analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.metrad.2026.100245_bib40",
+   "doi": "10.1002/qub2.70014",
+   "author": "Ruan",
+   "year": "2026",
+   "title": "Large language models for bioinformatics",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.metrad.2026.100245_bib41",
+   "doi": "10.1007/s10462-025-11423-3",
+   "author": "Fang",
+   "year": "2026",
+   "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.metrad.2026.100245_bib42",
+   "doi": "",
+   "author": "Qi",
+   "year": "2026",
+   "title": "Toward vibe medicine: a self-evolving multi-agent framework for clinical decision support",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.metrad.2026.100245_bib43",
+   "doi": "",
+   "author": "Sutton",
+   "year": "2024",
+   "title": "Accuracy of a cancer registry versus clinical care team chart abstraction in identifying cancer recurrence",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4406983345",
+   "doi": "10.1109/tbdata.2025.3536934",
+   "title": "AugGPT: Leveraging ChatGPT for Text Data Augmentation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haixing Dai",
+    "Zhengliang Liu",
+    "Wenxiong Liao",
+    "Xiaoke Huang",
+    "Yihan Cao",
+    "Zihao Wu",
+    "Lin Zhao",
+    "Shaochen Xu",
+    "Fang Zeng",
+    "Wei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404486407",
+   "doi": "10.1038/s41467-024-53081-z",
+   "title": "Matching patients to clinical trials with large language models",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qiao Jin",
+    "Zifeng Wang",
+    "Charalampos S. Floudas",
+    "Fangyuan Chen",
+    "Changlin Gong",
+    "Dara Mark Bracken-Clarke",
+    "Elisabetta Xue",
+    "Yifan Yang",
+    "Jimeng Sun",
+    "Zhiyong Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386865118",
+   "doi": "10.1148/radiol.231362",
+   "title": "Potential of ChatGPT and GPT-4 for Data Mining of Free-Text CT Reports on Lung Cancer",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Matthias Alexander Fink",
+    "Arved Bischoff",
+    "Christoph A. Fink",
+    "Martin Moll",
+    "Jonas Kroschke",
+    "Luca Dulz",
+    "Claus Peter Heußel",
+    "Hans‐Ulrich Kauczor",
+    "Tim Frederik Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384484700",
+   "doi": "10.3389/fonc.2023.1219326",
+   "title": "Evaluating large language models on a highly-specialized topic, radiation oncology physics",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jason Holmes",
+    "Zhengliang Liu",
+    "Lian Zhang",
+    "Yuzhen Ding",
+    "Terence Tai Weng Sio",
+    "L.A. McGee",
+    "Jonathan B. Ashman",
+    "Xiang Li",
+    "Tianming Liu",
+    "Jiajian Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399738410",
+   "doi": "10.1056/aioa2400181",
+   "title": "Retrieval-Augmented Generation–Enabled GPT-4 for Clinical Trial Screening",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ozan Ünlü",
+    "Jiyeon Shin",
+    "Charlotte J. Mailly",
+    "Michael Oates",
+    "Michela R. Tucci",
+    "Matthew Varugheese",
+    "Kavishwar B. Wagholikar",
+    "Fei Wang",
+    "Benjamin M. Scirica",
+    "Alexander J. Blood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416383678",
+   "doi": "10.1007/s10462-025-11423-3",
+   "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luyang Fang",
+    "Xiaowei Yu",
+    "Jiazhang Cai",
+    "Yongkai Chen",
+    "Shushan Wu",
+    "Zhengliang Liu",
+    "Zhenyuan Yang",
+    "Haoran Lu",
+    "Xilin Gong",
+    "Yufang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410430985",
+   "doi": "10.1016/j.metrad.2025.100153",
+   "title": "Radiology-GPT: A large language model for radiology",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhengliang Liu",
+    "Yiwei Li",
+    "Peng Shu",
+    "Aoxiao Zhong",
+    "Hanqi Jiang",
+    "Yi Pan",
+    "Longtao Yang",
+    "Chao Ju",
+    "Zihao Wu",
+    "Chong Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403705814",
+   "doi": "10.1038/s41467-024-53387-y",
+   "title": "LLM-driven multimodal target volume contouring in radiation oncology",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yujin Oh",
+    "Sang Joon Park",
+    "Hwa Kyung Byun",
+    "Yeona Cho",
+    "Ik Jae Lee",
+    "Jin Sung Kim",
+    "Jong Chul Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399774223",
+   "doi": "10.1001/jamanetworkopen.2024.17641",
+   "title": "Performance of Large Language Models on Medical Oncology Examination Questions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jack Longwell",
+    "Ian Hirsch",
+    "Fernando Binder",
+    "Galileo Arturo Gonzalez Conchas",
+    "Daniel Mau",
+    "Raymond Jang",
+    "Rahul G. Krishnan",
+    "Robert C. Grant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412490346",
+   "doi": "10.1038/s41746-025-01824-7",
+   "title": "Large language model integrations in cancer decision-making: a systematic review and meta-analysis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuexing Hao",
+    "Zhiwen Qiu",
+    "Jason Holmes",
+    "Corinna E. Löckenhoff",
+    "Wei Liu",
+    "Marzyeh Ghassemi",
+    "Shakiba Kalantari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403825982",
+   "doi": "10.1038/s41746-024-01274-7",
+   "title": "PRISM: Patient Records Interpretation for Semantic clinical trial Matching system using large language models",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shashi Kant Gupta",
+    "Aditya Basu",
+    "Mauro Andrés Nievas Offidani",
+    "Jaslin Thomas",
+    "Nathan M. Wolfrath",
+    "Adhitya Ramamurthi",
+    "Bradley Taylor",
+    "Anai N. Kothari",
+    "Regina M. Schwind",
+    "Therica M. Miller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407433432",
+   "doi": "10.1109/tbdata.2025.3536928",
+   "title": "Exploring the Trade-Offs: Unified Large Language Models vs Local Fine-Tuned Models for Highly-Specific Radiology NLI Task",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zihao Wu",
+    "Lu Zhang",
+    "Chao Cao",
+    "Xiaowei Yu",
+    "Zhengliang Liu",
+    "Lin Zhao",
+    "Yiwei Li",
+    "Haixing Dai",
+    "Chong Ma",
+    "Gang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414587556",
+   "doi": "10.1002/qub2.70014",
+   "title": "Large language models for bioinformatics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Ruan",
+    "Yanjun Lyu",
+    "Jing Zhang",
+    "Jiazhang Cai",
+    "Peng Shu",
+    "Ge Yang",
+    "Yao Lu",
+    "Shang Gao",
+    "Yue Wang",
+    "Peilong Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417464235",
+   "doi": "10.1038/s41746-025-02166-0",
+   "title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuexing Hao",
+    "Jason Holmes",
+    "Mark Raymond Waddle",
+    "Brian J. Davis",
+    "Nathan Y. Yu",
+    "Kristin S. Vickers",
+    "Heather R. Preston",
+    "Drew Margolin",
+    "Corinna E. Löckenhoff",
+    "Aditya Vashistha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161279959",
+   "doi": "10.1016/j.metrad.2026.100223",
+   "title": "Toward vibe medicine: A self-evolving multi-agent framework for clinical decision support",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Qianxue Zhang",
+    "Yiming Ren",
+    "Shihuan Qin",
+    "Xiao Zhang",
+    "Liao Zhang",
+    "Jinyang Huang",
+    "Zhengliang Liu",
+    "Chenbin Liu",
+    "Hongying Feng",
+    "Jingyuan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387642400",
+   "doi": "10.1007/978-3-031-45673-2_46",
+   "title": "Tailoring Large Language Models to Radiology: A Preliminary Approach to LLM Adaptation for a Highly Specialized Domain",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhengliang Liu",
+    "Aoxiao Zhong",
+    "Yiwei Li",
+    "Longtao Yang",
+    "Chao Ju",
+    "Zihao Wu",
+    "Chong Ma",
+    "Peng Shu",
+    "Cheng Chen",
+    "Sekeun Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388343109",
+   "doi": "10.1016/j.adro.2023.101400",
+   "title": "Exploring Capabilities of Large Language Models such as ChatGPT in Radiation Oncology",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fabio Dennstädt",
+    "Janna Hastings",
+    "Paul Martin Putora",
+    "Erwin Vu",
+    "Galina Farina Fischer",
+    "Krisztian Süveg",
+    "Markus Glatzer",
+    "Elena Riggenbach",
+    "Hông-Linh Hà",
+    "Nikola Čihorić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392109210",
+   "doi": "10.3389/fradi.2023.1224682",
+   "title": "Surviving ChatGPT in healthcare",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhengliang Liu",
+    "Lu Zhang",
+    "Zihao Wu",
+    "Xiaowei Yu",
+    "Chao Cao",
+    "Haixing Dai",
+    "Ninghao Liu",
+    "Jun Liu",
+    "Wei Liu",
+    "Quanzheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413107515",
+   "doi": "10.1109/tbme.2025.3597325",
+   "title": "ChatRadio-Valuer: A Chat Large Language Model for Generalizable Radiology Impression Generation on Multi-Institution and Multi-System Data",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tianyang Zhong",
+    "Wei Zhao",
+    "Yutong Zhang",
+    "Yi Pan",
+    "Peixin Dong",
+    "Zuowei Jiang",
+    "Hanqi Jiang",
+    "Yifan Zhou",
+    "Xiaoyan Kui",
+    "Youlan Shang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406015091",
+   "doi": "10.2196/58457",
+   "title": "The Transformative Potential of Large Language Models in Mining Electronic Health Records Data: Content Analysis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amadeo Wals-Zurita",
+    "Hector Miras",
+    "Nerea Ugarte Ruiz de Aguirre",
+    "Cristina Nebrera Navarro",
+    "María Rubio Jiménez",
+    "David Muñoz Carmona",
+    "Carlos Míguez Sánchez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407205299",
+   "doi": "10.1016/j.mcpdig.2025.100198",
+   "title": "Retrospective Comparative Analysis of Prostate Cancer In-Basket Messages: Responses From Closed-Domain Large Language Models Versus Clinical Teams",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuexing Hao",
+    "Jason Holmes",
+    "Jared N. Hobson",
+    "Alexandra Bennett",
+    "Elizabeth L. McKone",
+    "Daniel K. Ebner",
+    "David M. Routman",
+    "Satomi Shiraishi",
+    "Samir H. Patel",
+    "Nathan Y. Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406250361",
+   "doi": "10.1016/j.health.2024.100378",
+   "title": "An automated information extraction model for unstructured discharge letters using large language models and GPT-4",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Robert Malte Siepmann",
+    "Giulia Baldini",
+    "Cynthia Sabrina Schmidt",
+    "Daniel Truhn",
+    "Gustav Anton Müller‐Franzes",
+    "Amin Dada",
+    "Jens Kleesiek",
+    "Felix Nensa",
+    "René Hosch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412465129",
+   "doi": "10.1002/mp.17985",
+   "title": "Fine‐tuning open‐source large language models to improve their performance on radiation oncology tasks: A feasibility study to investigate their potential clinical applications in radiation oncology",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peilong Wang",
+    "Zhengliang Liu",
+    "Yiwei Li",
+    "Jason Holmes",
+    "Peng Shu",
+    "Lian Zhang",
+    "Xiang Li",
+    "Quanzheng Li",
+    "Brady Laughlin",
+    "Diego A.S. Toesca"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7159573898",
+   "doi": "10.1177/2993091x261446348",
+   "title": "Retrieval-Augmented Generation in Oncology: Promises, Pitfalls, and Early Applications",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nikhil Gautam Thaker",
+    "Wei Liu",
+    "Mark Waddle",
+    "Timothy Norman Showalter",
+    "Federico Mastroleo",
+    "Join Y. Luh",
+    "Chad Levitt",
+    "Matthew Ning",
+    "Arturo Loaiza‐Bonilla",
+    "Julian C. Hong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312318847",
+   "doi": "10.1007/978-3-031-21014-3_28",
+   "title": "ClinicalRadioBERT: Knowledge-Infused Few Shot Learning for Clinical Notes Named Entity Recognition",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saed Rezayi",
+    "Haixing Dai",
+    "Zhengliang Liu",
+    "Zihao Wu",
+    "Akarsh Hebbar",
+    "Andrew H Burns",
+    "Lin Zhao",
+    "Dajiang Zhu",
+    "Quanzheng Li",
+    "Wei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389903841",
+   "doi": "10.1016/j.inffus.2023.102204",
+   "title": "Instruction-ViT: Multi-modal prompts for instruction learning in vision transformer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhenxiang Xiao",
+    "Yuzhong Chen",
+    "Junjie Yao",
+    "Lu Zhang",
+    "Zhengliang Liu",
+    "Zihao Wu",
+    "Xiaowei Yu",
+    "Yi Pan",
+    "Lin Zhao",
+    "Chong Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400202790",
+   "doi": "10.3390/cancers16132402",
+   "title": "Outcome Prediction Using Multi-Modal Information: Integrating Large Language Model-Extracted Clinical Information and Image Analysis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Di Sun",
+    "Lubomir M. Hadjiiski",
+    "John Gormley",
+    "Heang‐Ping Chan",
+    "Elaine M. Caoili",
+    "Richard H. Cohan",
+    "Ajjai Shivaram Alva",
+    "Grace Bruno",
+    "Rada F. Mihalcea",
+    "Chuan Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403257570",
+   "doi": "10.1016/j.jbi.2024.104734",
+   "title": "Learning to match patients to clinical trials using large language models",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Maciej Rybinski",
+    "Wojciech Kusa",
+    "Sarvnaz Karimi",
+    "Allan Hanbury"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402304793",
+   "doi": "10.1016/j.prro.2024.04.017",
+   "title": "Benchmarking a Foundation Large Language Model on its Ability to Relabel Structure Names in Accordance With the American Association of Physicists in Medicine Task Group-263 Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jason Holmes",
+    "Lian Zhang",
+    "Yuzhen Ding",
+    "Hongying Feng",
+    "Zhengliang Liu",
+    "Tianming Liu",
+    "William W. Wong",
+    "Sujay A. Vora",
+    "Jonathan B. Ashman",
+    "Wei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405468527",
+   "doi": "10.3389/fonc.2025.1557064",
+   "title": "A recent evaluation on the performance of LLMs on radiation oncology physics using questions of randomly shuffled options",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "P. Wang",
+    "Jason Holmes",
+    "Zhengliang Liu",
+    "Dequan Chen",
+    "Tianming Liu",
+    "Jiajian Shen",
+    "Wei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7196985422",
+   "doi": "10.1002/mp.70616",
+   "title": "Generative AI, foundation models and large language models in radiation therapy physics: Clinical applications, challenges, and future directions",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "X. Sharon Qi",
+    "Yi Wang",
+    "Xiaofeng Yang",
+    "Lei Ren",
+    "Wei Liu",
+    "Stanley Benedict",
+    "Ying Xiao",
+    "Lei Xing",
+    "Issam M. El Naqa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295492613",
+   "doi": "10.11817/j.issn.1672-7347.2022.220376",
+   "title": "Survey on natural language processing in medical image analysis.",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhengliang Liu",
+    "Mengshen He",
+    "Zuowei Jiang",
+    "Zihao Wu",
+    "Haixing Dai",
+    "Lian Zhang",
+    "Siyi Luo",
+    "Tianle Han",
+    "Xiang Li",
+    "Xi Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402345273",
+   "doi": "10.48550/arxiv.2407.13463",
+   "title": "End-To-End Clinical Trial Matching with Large Language Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dyke Ferber",
+    "Lars Hilgers",
+    "Isabella C. Wiest",
+    "Marie-Elisabeth Leßmann",
+    "Jan Clusmann",
+    "Peter Neidlinger",
+    "Jiefu Zhu",
+    "Georg Wölflein",
+    "Jacqueline Lammert",
+    "Maximilian Tschochohei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7131064031",
+   "doi": "10.1109/iccvw69036.2025.00756",
+   "title": "Med-VLM: Enhancing Medical Image Segmentation Accuracy Through Vision-Language Model",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yihao Zhao",
+    "Enhao Zhong",
+    "Cuiyun Yuan",
+    "Yang Li",
+    "Man Zhao",
+    "Chunxia Li",
+    "Jun Hu",
+    "Wei Liu",
+    "Chaoying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415620200",
+   "doi": "10.1186/s12911-025-03230-1",
+   "title": "PharmacyGPT: exploration of artificial intelligence for medication management in the intensive care unit",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhengliang Liu",
+    "Shaochen Xu",
+    "Zihao Wu",
+    "Brian Murray",
+    "Erin Frazee Barreto",
+    "Sheng Li",
+    "Wei Liu",
+    "Xiang Li",
+    "Tianming Liu",
+    "Andrea N. Sikora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415618793",
+   "doi": "10.1002/acm2.70310",
+   "title": "Using large language models to automate summarization of CT simulation orders in radiation oncology",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Meiyun Cao",
+    "Shaw Hu",
+    "Jason Sharp",
+    "Edward Clouser",
+    "Jason Holmes",
+    "Louis Lam",
+    "Xiaoning Ding",
+    "Diego A.S. Toesca",
+    "Brianne C Raulston",
+    "Wendy S. Lindholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401793366",
+   "doi": "10.1200/cci.23.00258",
+   "title": "Automated Extraction of Patient-Centered Outcomes After Breast Cancer Treatment: An Open-Source Large Language Model–Based Toolkit",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Man Luo",
+    "Shubham Trivedi",
+    "Allison W. Kurian",
+    "Kevin C. Ward",
+    "Theresa H.M. Keegan",
+    "Daniel L. Rubin",
+    "Imon Banerjee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402674664",
+   "doi": "10.1136/jcp-2024-209669",
+   "title": "Extraction and classification of structured data from unstructured hepatobiliary pathology reports using large language models: a feasibility study compared with rules-based natural language processing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruben Geevarghese",
+    "Carlie Sigel",
+    "John A. Cadley",
+    "Subrata Chatterjee",
+    "Pulkit Jain",
+    "Alex Hollingsworth",
+    "Avijit Chatterjee",
+    "Nathaniel Swinburne",
+    "Khawaja Hasan Bilal",
+    "Brett S. Marinelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404515893",
+   "doi": "10.1016/j.radonc.2024.110645",
+   "title": "Evaluating ChatGPT’s competency in radiation oncology: A comprehensive assessment across clinical scenarios",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sherif Ramadan",
+    "Adam Mutsaers",
+    "Po-Hsuan Cameron Chen",
+    "Glenn S. Bauman",
+    "Vikram M. Velker",
+    "Belal Ahmad",
+    "Andrew J. Arifin",
+    "Timothy K. Nguyen",
+    "David Palma",
+    "Christopher D. Goodman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402349376",
+   "doi": "10.1200/cci.24.00129",
+   "title": "Large Language Models to Help Appeal Denied Radiotherapy Services",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kendall J. Kiser",
+    "Michael R. Waters",
+    "Jocelyn Reckford",
+    "Christopher Lundeberg",
+    "Christopher D. Abraham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405183692",
+   "doi": "10.1016/j.jvir.2024.11.029",
+   "title": "Utility of a Large Language Model for Extraction of Clinical Findings from Healthcare Data following Lung Ablation: A Feasibility Study",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ruben Geevarghese",
+    "Stephen Barnett Solomon",
+    "Erica S. Alexander",
+    "Brett S. Marinelli",
+    "Subrata Chatterjee",
+    "Pulkit Jain",
+    "John A. Cadley",
+    "Alex Hollingsworth",
+    "Avijit Chatterjee",
+    "Etay Ziv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408857256",
+   "doi": "10.1016/j.prro.2024.06.019",
+   "title": "Primary Cutaneous Diffuse Large B-Cell Lymphoma, Leg Type",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaoling Cao",
+    "Jie Yu",
+    "Xuan Zhou",
+    "Nan Chen",
+    "Ying Wang",
+    "Guojie Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394991584",
+   "doi": "10.1016/j.mayocpiqo.2024.03.005",
+   "title": "Accuracy of a Cancer Registry Versus Clinical Care Team Chart Abstraction in Identifying Cancer Recurrence",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elsa A. Sutton",
+    "Benjamin Kamdem Talom",
+    "Daniel K. Ebner",
+    "Taylor Weisskittel",
+    "William G. Breen",
+    "Roman O. Kowalchuk",
+    "Heather Gunn",
+    "Courtney N. Day",
+    "Eric J. Moore",
+    "Sara J. Holton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402907157",
+   "doi": "10.1016/j.ijrobp.2024.07.1392",
+   "title": "A Novel Localized Student-Teacher LLM for Enhanced Toxicity Extraction in Radiation Oncology",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Reza Khanmohammadi",
+    "Ahmed I. Ghanem",
+    "Kyle Verdecchia",
+    "R. Hall",
+    "Mohammed A. Elshaikh",
+    "Benjamin Movsas",
+    "Hassan Bagher‐Ebadian",
+    "I.J. Chetty",
+    "Mohammad M. Ghassemi",
+    "Kundan S. Thind"
+   ]
+  }
+ ]
+}

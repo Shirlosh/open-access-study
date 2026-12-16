@@ -1,0 +1,2768 @@
+{
+ "doi": "10.1162/tacl.a.810",
+ "key": "10.1162_tacl.a.810",
+ "field": "computer-science",
+ "journal": "Transactions of the Association for Computational Linguistics",
+ "title": "Byte-pair Encoding Captures Aspects of Word Meaning that Distributional Semantics Overlooks",
+ "publication_date": "2026-09-28",
+ "authors": [
+  "David A. Haslett",
+  "Antoni B. Chan",
+  "Janet H. Hsiao"
+ ],
+ "openalex_id": "https://openalex.org/W7216218188",
+ "publisher": "MIT Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7216218188.pdf",
+ "words": 14707,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026100213570622800_bib1",
+   "doi": "",
+   "author": "Abdin",
+   "year": "2024",
+   "title": "Phi-4 technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026100213570622800_bib2",
+   "doi": "",
+   "author": "Adcock",
+   "year": "2026",
+   "title": "The llama 4 herd: Architecture, training, evaluation, and deployment notes",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026100213570622800_bib3",
+   "doi": "",
+   "author": "Al-Rfou",
+   "year": "2013",
+   "title": "Polyglot: Distributed word representations for multilingual nlp",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026100213570622800_bib4",
+   "doi": "10.18653/v1/2025.findings-emnlp.601",
+   "author": "Algayres",
+   "year": "2025",
+   "title": "Longtail-swap: benchmarking language models’ abilities on rare words",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026100213570622800_bib5",
+   "doi": "",
+   "author": "Ali",
+   "year": "2024",
+   "title": "Teuken-7b-base & teuken-7b-instruct: Towards european llms",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026100213570622800_bib6",
+   "doi": "10.1075/ml.00014.ame",
+   "author": "Amenta",
+   "year": "2020",
+   "title": "A (distributional) semantic perspective on the processing of morphologically complex words",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026100213570622800_bib7",
+   "doi": "10.1037/a0016261",
+   "author": "Andrews",
+   "year": "2009",
+   "title": "Integrating experiential and distributional data to learn semantic representations",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026100213570622800_bib8",
+   "doi": "",
+   "author": "Apertus",
+   "year": "2025",
+   "title": "Apertus: Democratizing open and compliant llms for global language environments",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026100213570622800_bib9",
+   "doi": "10.18653/v1/2024.sigmorphon-1.4",
+   "author": "Arnett",
+   "year": "2024",
+   "title": "Different tokenization schemes lead to comparable performance in spanish number agreement",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026100213570622800_bib10",
+   "doi": "10.63317/56v8mmew9qgi",
+   "author": "Arnett",
+   "year": "2024",
+   "title": "A bit of a problem: Measurement disparities in dataset sizes across languages",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026100213570622800_bib11",
+   "doi": "",
+   "author": "Arnett",
+   "year": "2025",
+   "title": "Evaluating morphological alignment of tokenizers in 70 languages",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026100213570622800_bib12",
+   "doi": "",
+   "author": "Auguste",
+   "year": "2017",
+   "title": "Evaluation of word embeddings against cognitive processes: primed reaction times in lexical decision and naming tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026100213570622800_bib13",
+   "doi": "10.1155/2019/4895891",
+   "author": "Baayen",
+   "year": "2019",
+   "title": "The discriminative lexicon: A unified computational model for the lexicon and lexical processing in comprehension and production grounded not in (de) composition but in linear discriminative learning",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026100213570622800_bib14",
+   "doi": "10.1037/a0023851",
+   "author": "Baayen",
+   "year": "2011",
+   "title": "An amorphous model for morphological processing in visual comprehension based on naive discriminative learning",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026100213570622800_bib15",
+   "doi": "10.18653/v1/2022.sigmorphon-1.11",
+   "author": "Batsuren",
+   "year": "2022",
+   "title": "The sigmorphon 2022 shared task on morpheme segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026100213570622800_bib16",
+   "doi": "",
+   "author": "Batsuren",
+   "year": "2024",
+   "title": "Evaluating subword tokenization: Alien subword composition and oov generalization challenge",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026100213570622800_bib17",
+   "doi": "",
+   "author": "Becker",
+   "year": "1979",
+   "title": "Semantic context and word frequency effects in visual word recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026100213570622800_bib18",
+   "doi": "10.18653/v1/2023.emnlp-main.272",
+   "author": "Beinborn",
+   "year": "2023",
+   "title": "Analyzing cognitive plausibility of subword tokenization",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026100213570622800_bib19",
+   "doi": "10.1353/lan.2004.0056",
+   "author": "Bergen",
+   "year": "2004",
+   "title": "The psychological reality of phonaesthemes",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026100213570622800_bib20",
+   "doi": "10.1073/pnas.1605782113",
+   "author": "Blasi",
+   "year": "2016",
+   "title": "Sound–meaning association biases evidenced across thousands of languages",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026100213570622800_bib21",
+   "doi": "10.1162/tacl_a_00051",
+   "author": "Bojanowski",
+   "year": "2017",
+   "title": "Enriching word vectors with subword information",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026100213570622800_bib22",
+   "doi": "10.18653/v1/2020.findings-emnlp.414",
+   "author": "Bostrom",
+   "year": "2020",
+   "title": "Byte pair encoding is suboptimal for language model pretraining",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026100213570622800_bib23",
+   "doi": "",
+   "author": "Brown",
+   "year": "1960",
+   "title": "Word association and the acquisition of grammar",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026100213570622800_bib24",
+   "doi": "10.3758/brm.41.4.977",
+   "author": "Brysbaert",
+   "year": "2009",
+   "title": "Moving beyond kučera and francis: A critical evaluation of current word frequency norms and the introduction of a new and improved word frequency measure for american english",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026100213570622800_bib25",
+   "doi": "10.3389/fpsyg.2016.01116",
+   "author": "Brysbaert",
+   "year": "2016",
+   "title": "How many words do we know? practical estimates of vocabulary size dependent on word definition, the degree of language input and the participant’s age",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026100213570622800_bib26",
+   "doi": "10.1038/s41562-025-02254-x",
+   "author": "Buchanan",
+   "year": "2026",
+   "title": "Measuring the semantic priming effect across many languages",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026100213570622800_bib27",
+   "doi": "10.3758/bf03193020",
+   "author": "Bullinaria",
+   "year": "2007",
+   "title": "Extracting semantic representations from word cooccurrence statistics: A computational study",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026100213570622800_bib28",
+   "doi": "10.18653/v1/2025.acl-short.24",
+   "author": "Bunzeck",
+   "year": "2025",
+   "title": "Subword models struggle with word learning, but surprisal hides it",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026100213570622800_bib29",
+   "doi": "",
+   "author": "Cassani",
+   "year": "2020",
+   "title": "On the semantics of nonwords and their lexical category",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026100213570622800_bib30",
+   "doi": "10.31234/osf.io/b45ys",
+   "author": "Cassani",
+   "year": "2023",
+   "title": "Meaning modulations and stability in large language models: An analysis of bert embeddings for psycholinguistic research",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026100213570622800_bib31",
+   "doi": "10.1111/cogs.12881",
+   "author": "Castro",
+   "year": "2020",
+   "title": "Quantifying the interplay of semantics and phonology during failures of word retrieval by people with aphasia using a multiplex lexical network",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026100213570622800_bib32",
+   "doi": "10.1017/s1351324920000145",
+   "author": "Church",
+   "year": "2020",
+   "title": "Emerging trends: Subwords, seriously?",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026100213570622800_bib33",
+   "doi": "10.1515/ling.1985.23.5.723",
+   "author": "Cutler",
+   "year": "1985",
+   "title": "The suffixing preference: A processing explanation",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026100213570622800_bib34",
+   "doi": "10.1098/rstb.2020.0390",
+   "author": "Ćwiek",
+   "year": "2022",
+   "title": "The bouba/kiki effect is robust across cultures and writing systems",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026100213570622800_bib35",
+   "doi": "10.1111/cogs.12922",
+   "author": "Deyne",
+   "year": "2021",
+   "title": "Visual and affective multimodal models of word meaning in language and mind",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026100213570622800_bib36",
+   "doi": "",
+   "author": "Deyne",
+   "year": "2016",
+   "title": "Predicting human similarity judgments with distributional models: The value of word associations",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026100213570622800_bib37",
+   "doi": "",
+   "author": "Devlin",
+   "year": "2018",
+   "title": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026100213570622800_bib38",
+   "doi": "10.1016/j.tics.2015.07.013",
+   "author": "Dingemanse",
+   "year": "2015",
+   "title": "Arbitrariness, iconicity, and systematicity in language",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026100213570622800_bib39",
+   "doi": "10.1016/s0022-5371(66)80091-9",
+   "author": "Entwisle",
+   "year": "1966",
+   "title": "Form class and children’s word associations",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026100213570622800_bib40",
+   "doi": "10.3765/sp.9.17",
+   "author": "Erk",
+   "year": "2016",
+   "title": "What do you know about an alligator when you know the company it keeps?",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026100213570622800_bib41",
+   "doi": "",
+   "author": "Feldman",
+   "year": "2000",
+   "title": "Are morphological effects distinguishable from the effects of shared meaning and shared form?",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026100213570622800_bib42",
+   "doi": "",
+   "author": "Firth",
+   "year": "1957",
+   "title": "A synopsis of linguistic theory 1930–1955",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026100213570622800_bib43",
+   "doi": "",
+   "author": "Forster",
+   "year": "1984",
+   "title": "Repetition priming and frequency attenuation in lexical access",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026100213570622800_bib44",
+   "doi": "",
+   "author": "Forster",
+   "year": "1998",
+   "title": "The prime lexicality effect: form-priming as a function of prime awareness, lexical status, and discrimination difficulty",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026100213570622800_bib45",
+   "doi": "",
+   "author": "Gage",
+   "year": "1994",
+   "title": "A new algorithm for data compression",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026100213570622800_bib46",
+   "doi": "10.1037/xge0001304",
+   "author": "Gatti",
+   "year": "2023",
+   "title": "Out-of-vocabulary but not meaningless: Evidence for semantic-priming effects in pseudoword processing",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026100213570622800_bib47",
+   "doi": "",
+   "author": "Team",
+   "year": "2024",
+   "title": "Gemma: Open models based on gemini research and technology",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026100213570622800_bib48",
+   "doi": "",
+   "author": "Team",
+   "year": "2024",
+   "title": "Chatglm: A family of large language models from glm-130b to glm-4 all tools",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026100213570622800_bib49",
+   "doi": "10.1016/0749-596x(91)90042-i",
+   "author": "Grainger",
+   "year": "1991",
+   "title": "Masked morphological priming in visual word recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "2026100213570622800_bib50",
+   "doi": "10.63317/2dwkd5xar3i5",
+   "author": "Grave",
+   "year": "2018",
+   "title": "Learning word vectors for 157 languages",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "2026100213570622800_bib51",
+   "doi": "",
+   "author": "Greenberg",
+   "year": "1957",
+   "title": "Essays in linguistics.",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "2026100213570622800_bib52",
+   "doi": "10.1080/17470218.2015.1038280",
+   "author": "Günther",
+   "year": "2016",
+   "title": "Latent semantic analysis cosines as a cognitive similarity measure: Evidence from priming studies",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "2026100213570622800_bib53",
+   "doi": "10.18653/v1/2023.bionlp-1.32",
+   "author": "Gutierrez",
+   "year": "2023",
+   "title": "Biomedical language models are robust to sub-optimal tokenization",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "2026100213570622800_bib54",
+   "doi": "10.1162/coli_a_00489",
+   "author": "Gutierrez-Vasques",
+   "year": "2023",
+   "title": "Languages through the looking glass of bpe compression",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "2026100213570622800_bib55",
+   "doi": "10.18653/v1/2021.sigtyp-1.8",
+   "author": "Hammarström",
+   "year": "2021",
+   "title": "Measuring prefixation and suffixation in the languages of the world",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "2026100213570622800_bib56",
+   "doi": "10.1080/00437956.1954.11659520",
+   "author": "Harris",
+   "year": "1954",
+   "title": "Distributional structure",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "2026100213570622800_bib57",
+   "doi": "",
+   "author": "Haslett",
+   "year": "2025",
+   "title": "Tokenization changes meaning in large language models: Evidence from chinese",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "2026100213570622800_bib58",
+   "doi": "",
+   "author": "Haslett",
+   "year": "2023",
+   "title": "Similar-sounding words flesh out fuzzy meanings",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "2026100213570622800_bib59",
+   "doi": "10.3758/s13423-023-02395-y",
+   "author": "Haslett",
+   "year": "2024",
+   "title": "Systematic mappings of sound to meaning: A theoretical review",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "2026100213570622800_bib60",
+   "doi": "10.1162/tacl_a_00747",
+   "author": "Haslett",
+   "year": "2025",
+   "title": "How much semantic information is available in large language model tokens?",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "2026100213570622800_bib61",
+   "doi": "10.1162/opmi.a.360",
+   "author": "Haslett",
+   "year": "2026",
+   "title": "Incipient constituents: Phonesthemes facilitate word processing in english",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "2026100213570622800_bib62",
+   "doi": "",
+   "author": "Hendrix",
+   "year": "2021",
+   "title": "A word or two about nonwords: Frequency, semantic neighborhood density, and orthography-to-semantics consistency effects for nonwords in the lexical decision task",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "2026100213570622800_bib63",
+   "doi": "10.1162/coli_a_00237",
+   "author": "Hill",
+   "year": "2015",
+   "title": "Simlex-999: Evaluating semantic models with (genuine) similarity estimation",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "2026100213570622800_bib64",
+   "doi": "",
+   "author": "Hofmann",
+   "year": "2021",
+   "title": "Superbizarre is not superb: Derivational morphology improves bert’s interpretation of complex words",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "2026100213570622800_bib65",
+   "doi": "10.18653/v1/2022.acl-short.43",
+   "author": "Hofmann",
+   "year": "2022",
+   "title": "An embarrassingly simple method to mitigate undesirable properties of pretrained language model tokenizers",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "2026100213570622800_bib66",
+   "doi": "",
+   "author": "Humphreys",
+   "year": "1987",
+   "title": "Orthographic priming: Qualitative differences between priming from identified and unidentified primes",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "2026100213570622800_bib67",
+   "doi": "10.3758/bf03196544",
+   "author": "Hutchison",
+   "year": "2003",
+   "title": "Is semantic priming due to association strength or feature overlap? a microanalytic review",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "2026100213570622800_bib68",
+   "doi": "",
+   "author": "Jabbar",
+   "year": "2023",
+   "title": "Morphpiece: A linguistic tokenizer for large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "2026100213570622800_bib69",
+   "doi": "10.1016/j.jml.2006.07.003",
+   "author": "Jones",
+   "year": "2006",
+   "title": "High-dimensional semantic space accounts of priming",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "2026100213570622800_bib70",
+   "doi": "",
+   "author": "Kallens",
+   "year": "2020",
+   "title": "Phonological cues to semantic class membership across hundreds of languages",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "2026100213570622800_bib71",
+   "doi": "",
+   "author": "Karamcheti",
+   "year": "2021",
+   "title": "Mistral–a journey towards reproducible language model training",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "2026100213570622800_bib72",
+   "doi": "10.1037/0033-295x.99.2.349",
+   "author": "Kelly",
+   "year": "1992",
+   "title": "Using sound to solve syntactic problems: the role of phonology in grammatical category assignments",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "2026100213570622800_bib73",
+   "doi": "",
+   "author": "Team",
+   "year": "2025",
+   "title": "Kimi k2: Open agentic intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "2026100213570622800_bib74",
+   "doi": "10.31234/osf.io/2bazx",
+   "author": "Kumar",
+   "year": "2022",
+   "title": "Mouse-mole-vole: The inconspicuous benefit of phonology during retrieval from semantic memory",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "2026100213570622800_bib75",
+   "doi": "10.1007/s11525-014-9250-z",
+   "author": "Kwon",
+   "year": "2015",
+   "title": "Phonaesthemes in morphological theory",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "2026100213570622800_bib76",
+   "doi": "10.1037/0033-295x.104.2.211",
+   "author": "Landauer",
+   "year": "1997",
+   "title": "A solution to plato’s problem: The latent semantic analysis theory of acquisition, induction, and representation of knowledge",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "2026100213570622800_bib77",
+   "doi": "10.1007/s10579-021-09575-z",
+   "author": "Lenci",
+   "year": "2022",
+   "title": "A comparative evaluation and analysis of three generations of distributional semantic models",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "2026100213570622800_bib78",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "Quantifying multilingual performance of large language models across languages",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "2026100213570622800_bib79",
+   "doi": "10.18653/v1/2024.acl-long.804",
+   "author": "Limisiewicz",
+   "year": "2024",
+   "title": "Myte: Morphology-driven byte encoding for better and fairer multilingual language modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "2026100213570622800_bib80",
+   "doi": "10.63317/3fi26b3nobqg",
+   "author": "Lison",
+   "year": "2016",
+   "title": "Opensubtitles2016: Extracting large parallel corpora from movie and tv subtitles",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "2026100213570622800_bib81",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "Deepseek-v3 technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "2026100213570622800_bib82",
+   "doi": "10.3758/bf03212999",
+   "author": "Lucas",
+   "year": "2000",
+   "title": "Semantic priming without association: A meta-analytic review",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "2026100213570622800_bib83",
+   "doi": "10.3758/bf03204766",
+   "author": "Lund",
+   "year": "1996",
+   "title": "Producing high-dimensional semantic spaces from lexical co-occurrence",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "2026100213570622800_bib84",
+   "doi": "10.1017/langcog.2014.21",
+   "author": "Lupyan",
+   "year": "2015",
+   "title": "Meaningless words promote meaningful categorization",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "2026100213570622800_bib85",
+   "doi": "10.18653/v1/2022.findings-acl.78",
+   "author": "Mager",
+   "year": "2022",
+   "title": "Bpe vs. morphological segmentation: A case study on machine translation of four polysynthetic languages",
+   "unstructured": ""
+  },
+  {
+   "n": 86,
+   "key": "2026100213570622800_bib86",
+   "doi": "10.1016/j.jml.2016.04.001",
+   "author": "Mandera",
+   "year": "2017",
+   "title": "Explaining human performance in psycholinguistic tasks with models of semantic similarity based on prediction and counting: A review and empirical validation",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "2026100213570622800_bib87",
+   "doi": "10.1037/a0039267",
+   "author": "Marelli",
+   "year": "2015",
+   "title": "Affixation in semantic space: Modeling morpheme meanings with compositional distributional semantics",
+   "unstructured": ""
+  },
+  {
+   "n": 88,
+   "key": "2026100213570622800_bib88",
+   "doi": "",
+   "author": "Martins",
+   "year": "2025",
+   "title": "Eurollm-9b: Technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "2026100213570622800_bib89",
+   "doi": "10.1037/h0031564",
+   "author": "Meyer",
+   "year": "1971",
+   "title": "Facilitation in recognizing pairs of words: evidence of a dependence between retrieval operations",
+   "unstructured": ""
+  },
+  {
+   "n": 90,
+   "key": "2026100213570622800_bib90",
+   "doi": "",
+   "author": "Mikolov",
+   "year": "2013",
+   "title": "Efficient estimation of word representations in vector space",
+   "unstructured": ""
+  },
+  {
+   "n": 91,
+   "key": "2026100213570622800_bib91",
+   "doi": "10.1037/a0022924",
+   "author": "Monaghan",
+   "year": "2011",
+   "title": "The arbitrariness of the sign: learning advantages from the structure of the vocabulary",
+   "unstructured": ""
+  },
+  {
+   "n": 92,
+   "key": "2026100213570622800_bib92",
+   "doi": "10.3758/bf03194940",
+   "author": "Norris",
+   "year": "2002",
+   "title": "Bias effects in facilitatory phonological priming",
+   "unstructured": ""
+  },
+  {
+   "n": 93,
+   "key": "2026100213570622800_bib93",
+   "doi": "10.18653/v1/n18-1202",
+   "author": "Peters",
+   "year": "2018",
+   "title": "Deep contextualized word representations",
+   "unstructured": ""
+  },
+  {
+   "n": 94,
+   "key": "2026100213570622800_bib94",
+   "doi": "10.52202/075280-1608",
+   "author": "Petrov",
+   "year": "2023",
+   "title": "Language model tokenizers introduce unfairness between languages",
+   "unstructured": ""
+  },
+  {
+   "n": 95,
+   "key": "2026100213570622800_bib95",
+   "doi": "10.18653/v1/p19-1171",
+   "author": "Pimentel",
+   "year": "2019",
+   "title": "Meaning to form: Measuring systematicity as information",
+   "unstructured": ""
+  },
+  {
+   "n": 96,
+   "key": "2026100213570622800_bib96",
+   "doi": "",
+   "author": "Pimienta",
+   "year": "2022",
+   "title": "Resource: Indicators on the presence of languages in internet",
+   "unstructured": ""
+  },
+  {
+   "n": 97,
+   "key": "2026100213570622800_bib97",
+   "doi": "10.1080/01690960050119661",
+   "author": "Plaut",
+   "year": "2000",
+   "title": "Are non-semantic morphological effects incompatible with a distributed connectionist approach to lexical processing?",
+   "unstructured": ""
+  },
+  {
+   "n": 98,
+   "key": "2026100213570622800_bib98",
+   "doi": "",
+   "author": "Team",
+   "year": "2025",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "unstructured": ""
+  },
+  {
+   "n": 99,
+   "key": "2026100213570622800_bib99",
+   "doi": "10.1016/s0301-0511(98)00012-x",
+   "author": "Radeau",
+   "year": "1998",
+   "title": "Semantic, repetition and rime priming between spoken words: behavioral and electrophysiological evidence",
+   "unstructured": ""
+  },
+  {
+   "n": 100,
+   "key": "2026100213570622800_bib100",
+   "doi": "",
+   "author": "Radford",
+   "year": "2019",
+   "title": "Language models are unsupervised multitask learners",
+   "unstructured": ""
+  },
+  {
+   "n": 101,
+   "key": "2026100213570622800_bib101",
+   "doi": "",
+   "author": "Rane",
+   "year": "2024",
+   "title": "Concept alignment",
+   "unstructured": ""
+  },
+  {
+   "n": 102,
+   "key": "2026100213570622800_bib102",
+   "doi": "10.1080/01690960050119689",
+   "author": "Rastle",
+   "year": "2000",
+   "title": "Morphological and semantic effects in visual word recognition: A time-course study",
+   "unstructured": ""
+  },
+  {
+   "n": 103,
+   "key": "2026100213570622800_bib103",
+   "doi": "10.1207/s15516709cog2204_2",
+   "author": "Redington",
+   "year": "1998",
+   "title": "Distributional information: A powerful cue for acquiring syntactic categories",
+   "unstructured": ""
+  },
+  {
+   "n": 104,
+   "key": "2026100213570622800_bib104",
+   "doi": "10.1111/cogs.12361",
+   "author": "Reilly",
+   "year": "2017",
+   "title": "Non-arbitrariness in mapping word form to meaning: Cross-linguistic formal markers of word concreteness",
+   "unstructured": ""
+  },
+  {
+   "n": 105,
+   "key": "2026100213570622800_bib105",
+   "doi": "10.18653/v1/d16-1099",
+   "author": "Sahlgren",
+   "year": "2016",
+   "title": "The effects of data size and frequency range on distributional semantic models",
+   "unstructured": ""
+  },
+  {
+   "n": 106,
+   "key": "2026100213570622800_bib106",
+   "doi": "10.3758/s13428-017-0981-8",
+   "author": "Sánchez-Gutiérrez",
+   "year": "2018",
+   "title": "Morpholex: A derivational morphological database for 70,000 english words",
+   "unstructured": ""
+  },
+  {
+   "n": 107,
+   "key": "2026100213570622800_bib107",
+   "doi": "10.1609/aaai.v34i05.6403",
+   "author": "Schick",
+   "year": "2020",
+   "title": "Rare words: A major problem for contextualized embeddings and how to fix it by attentive mimicking",
+   "unstructured": ""
+  },
+  {
+   "n": 108,
+   "key": "2026100213570622800_bib108",
+   "doi": "10.18653/v1/p16-1162",
+   "author": "Sennrich",
+   "year": "2016",
+   "title": "Neural machine translation of rare words with subword units",
+   "unstructured": ""
+  },
+  {
+   "n": 109,
+   "key": "2026100213570622800_bib109",
+   "doi": "",
+   "author": "Singh",
+   "year": "2025",
+   "title": "Openai gpt-5 system card",
+   "unstructured": ""
+  },
+  {
+   "n": 110,
+   "key": "2026100213570622800_bib110",
+   "doi": "",
+   "author": "Speer",
+   "year": "2022",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 111,
+   "key": "2026100213570622800_bib111",
+   "doi": "10.1111/j.1551-6709.2009.01065.x",
+   "author": "St. Clair",
+   "year": "2009",
+   "title": "Relationships between language structure and language learning: The suffixing preference and grammatical categorization",
+   "unstructured": ""
+  },
+  {
+   "n": 112,
+   "key": "2026100213570622800_bib112",
+   "doi": "10.1038/srep46730",
+   "author": "Stella",
+   "year": "2017",
+   "title": "Multiplex lexical networks reveal patterns in early word acquisition in children",
+   "unstructured": ""
+  },
+  {
+   "n": 113,
+   "key": "2026100213570622800_bib113",
+   "doi": "10.3758/bf03209225",
+   "author": "Stemberger",
+   "year": "1986",
+   "title": "Frequency and the lexical storage of regularly inflected forms",
+   "unstructured": ""
+  },
+  {
+   "n": 114,
+   "key": "2026100213570622800_bib114",
+   "doi": "10.3758/s13423-022-02086-0",
+   "author": "Stevens",
+   "year": "2022",
+   "title": "From decomposition to distributed theories of morphological processing in reading",
+   "unstructured": ""
+  },
+  {
+   "n": 115,
+   "key": "2026100213570622800_bib115",
+   "doi": "10.1073/pnas.2215710120",
+   "author": "Sun",
+   "year": "2023",
+   "title": "Syllables and their beginnings have a special role in the mental lexicon",
+   "unstructured": ""
+  },
+  {
+   "n": 116,
+   "key": "2026100213570622800_bib116",
+   "doi": "10.3758/bf03213770",
+   "author": "Tanenhaus",
+   "year": "1980",
+   "title": "Orthographic and phonological activation in auditory and visual word recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 117,
+   "key": "2026100213570622800_bib117",
+   "doi": "10.1609/aaai.v40i39.40615",
+   "author": "Uzan",
+   "year": "2026",
+   "title": "Charbench: Evaluating the role of tokenization in character-level tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 118,
+   "key": "2026100213570622800_bib118",
+   "doi": "10.3758/s13428-020-01406-3",
+   "author": "Paridon",
+   "year": "2021",
+   "title": "subs2vec: Word embeddings from subtitles in 55 languages",
+   "unstructured": ""
+  },
+  {
+   "n": 119,
+   "key": "2026100213570622800_bib119",
+   "doi": "10.1162/coli_a_00527",
+   "author": "de Varda",
+   "year": "2024",
+   "title": "Meaning beyond lexicality: Capturing pseudoword definitions with language models",
+   "unstructured": ""
+  },
+  {
+   "n": 120,
+   "key": "2026100213570622800_bib120",
+   "doi": "",
+   "author": "Wei",
+   "year": "2022",
+   "title": "Emergent abilities of large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 121,
+   "key": "2026100213570622800_bib121",
+   "doi": "10.1371/journal.pone.0220449",
+   "author": "Winter",
+   "year": "2019",
+   "title": "The sound of soft alcohol: Crossmodal associations between interjections and liquor",
+   "unstructured": ""
+  },
+  {
+   "n": 122,
+   "key": "2026100213570622800_bib122",
+   "doi": "10.18653/v1/2025.conll-1.38",
+   "author": "Xiao",
+   "year": "2025",
+   "title": "Human-likeness of llms in the mental lexicon",
+   "unstructured": ""
+  },
+  {
+   "n": 123,
+   "key": "2026100213570622800_bib123",
+   "doi": "",
+   "author": "Yang",
+   "year": "2025",
+   "title": "Qwen3 technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 124,
+   "key": "2026100213570622800_bib124",
+   "doi": "10.3389/frai.2022.731615",
+   "author": "Yang",
+   "year": "2022",
+   "title": "Unsupervised text segmentation predicts eye fixations during reading",
+   "unstructured": ""
+  },
+  {
+   "n": 125,
+   "key": "2026100213570622800_bib125",
+   "doi": "",
+   "author": "de Zubicaray",
+   "year": "2023",
+   "title": "On the roles of form systematicity and sensorimotor effects in language processing",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1614298861",
+   "doi": "10.48550/arxiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tomáš Mikolov",
+    "Kai Chen",
+    "Greg S. Corrado",
+    "Jeffrey Dean"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2493916176",
+   "doi": "10.1162/tacl_a_00051",
+   "title": "Enriching Word Vectors with Subword Information",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Piotr Bojanowski",
+    "Édouard Grave",
+    "Armand Joulin",
+    "Tomáš Mikolov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rico Sennrich",
+    "Barry Haddow",
+    "Alexandra Birch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983578042",
+   "doi": "10.1037/0033-295x.104.2.211",
+   "title": "A solution to Plato's problem: The latent semantic analysis theory of acquisition, induction, and representation of knowledge.",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas K. Landauer",
+    "Susan Dumais"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990948551",
+   "doi": "10.1037/h0031564",
+   "title": "Facilitation in recognizing pairs of words: Evidence of a dependence between retrieval operations.",
+   "year": 1971,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David E. Meyer",
+    "Roger W. Schvaneveldt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997161938",
+   "doi": "10.3758/brm.41.4.977",
+   "title": "Moving beyond Kučera and Francis: A critical evaluation of current word frequency norms and the introduction of a new and improved word frequency measure for American English",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marc Brysbaert",
+    "Boris New"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981617416",
+   "doi": "10.3758/bf03204766",
+   "title": "Producing high-dimensional semantic spaces from lexical co-occurrence",
+   "year": 1996,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kevin Lund",
+    "Curt Burgess"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140353017",
+   "doi": "10.1037/0278-7393.10.4.680",
+   "title": "Repetition priming and frequency attenuation in lexical access.",
+   "year": 1984,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth I. Forster",
+    "Chris Davis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W46679369",
+   "doi": "",
+   "title": "A new algorithm for data compression",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Philip Gage"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1854884267",
+   "doi": "10.1162/coli_a_00237",
+   "title": "SimLex-999: Evaluating Semantic Models With (Genuine) Similarity Estimation",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Felix Hill",
+    "Roi Reichart",
+    "Anna Korhonen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2419539795",
+   "doi": "10.63317/3fi26b3nobqg",
+   "title": "OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pierre Lison",
+    "Jörg Tiedemann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1978400666",
+   "doi": "10.3758/bf03193020",
+   "title": "Extracting semantic representations from word co-occurrence statistics: A computational study",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "John A. Bullinaria",
+    "Joseph P. Levy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159230047",
+   "doi": "10.1016/j.tics.2015.07.013",
+   "title": "Arbitrariness, Iconicity, and Systematicity in Language",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mark Dingemanse",
+    "Damián E. Blasí",
+    "Gary Lupyan",
+    "Morten H. Christiansen",
+    "Padraic Monaghan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2520627926",
+   "doi": "10.1073/pnas.1605782113",
+   "title": "Sound–meaning association biases evidenced across thousands of languages",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Damián E. Blasí",
+    "Søren Wichmann",
+    "Harald Hammarström",
+    "Peter Florian Stadler",
+    "Morten H. Christiansen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1989462718",
+   "doi": "10.1037/a0023851",
+   "title": "An amorphous model for morphological processing in visual comprehension based on naive discriminative learning.",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R. Harald Baayen",
+    "Petar Milin",
+    "Dušica Filipović Đurđević",
+    "Peter Hendrix",
+    "Marco Marelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146861208",
+   "doi": "10.1080/01690960050119689",
+   "title": "Morphological and semantic effects in visual word recognition: A time-course study",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kathleen Rastle",
+    "Matthew H. Davis",
+    "William D. Marslen‐Wilson",
+    "Lorraine Komisarjevsky Tyler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026519308",
+   "doi": "10.3758/bf03196544",
+   "title": "Is semantic priming due to association strength or feature overlap? A microanalytic review",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Keith A. Hutchison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051123508",
+   "doi": "10.1207/s15516709cog2204_2",
+   "title": "Distributional Information: A Powerful Cue for Acquiring Syntactic Categories",
+   "year": 1998,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Martin Redington",
+    "Nick Chater",
+    "Steven Finch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2506660467",
+   "doi": "10.3389/fpsyg.2016.01116",
+   "title": "How Many Words Do We Know? Practical Estimates of Vocabulary Size Dependent on Word Definition, the Degree of Language Input and the Participant’s Age",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marc Brysbaert",
+    "Michaël Stevens",
+    "Paweł Mandera",
+    "Emmanuel Keuleers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1523296404",
+   "doi": "10.48550/arxiv.1307.1662",
+   "title": "Polyglot: Distributed Word Representations for Multilingual NLP",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rami Al‐Rfou",
+    "Bryan Perozzi",
+    "Steven Skiena"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1974312763",
+   "doi": "10.1353/lan.2004.0056",
+   "title": "The Psychological Reality of Phonaesthemes",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benjamin K. Bergen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2036931463",
+   "doi": "10.1037/a0016261",
+   "title": "Integrating experiential and distributional data to learn semantic representations.",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark W. Andrews",
+    "Gabriella Vigliocco",
+    "David Vinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2091845522",
+   "doi": "10.3758/bf03212999",
+   "title": "Semantic priming without association: A meta-analytic review",
+   "year": 2000,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Margery Lucas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2415973339",
+   "doi": "10.1016/j.jml.2016.04.001",
+   "title": "Explaining human performance in psycholinguistic tasks with models of semantic similarity based on prediction and counting: A review and empirical validation",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paweł Mandera",
+    "Emmanuel Keuleers",
+    "Marc Brysbaert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061430448",
+   "doi": "10.1080/01690960050119661",
+   "title": "Are non-semantic morphological effects incompatible with a distributed connectionist approach to lexical processing?",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David C. Plaut",
+    "Laura M. Gonnerman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060762641",
+   "doi": "10.3758/bf03209225",
+   "title": "Frequency and the lexical storage of regularly inflected forms",
+   "year": 1986,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Joseph Paul Stemberger",
+    "Brian MacWhinney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102598904",
+   "doi": "10.1037/0096-1523.5.2.252",
+   "title": "Semantic context and word frequency effects in visual word recognition.",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Curtis A. Becker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001256456",
+   "doi": "",
+   "title": "Essays in linguistics",
+   "year": 1957,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joseph Harold Greenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026412924",
+   "doi": "10.1037/0033-295x.99.2.349",
+   "title": "Using sound to solve syntactic problems: The role of phonology in grammatical category assignments.",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael H. Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966787580",
+   "doi": "10.1515/ling.1985.23.5.723",
+   "title": "The suffixing preference: a processing explanation",
+   "year": 1985,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anne Cutler",
+    "John A. Hawkins",
+    "Gary Gilligan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028571613",
+   "doi": "10.1016/0749-596x(91)90042-i",
+   "title": "Masked morphological priming in visual word recognition",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jonathan Grainger",
+    "Pascale Colé",
+    "Juan Seguí"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140690392",
+   "doi": "10.1016/j.jml.2006.07.003",
+   "title": "High-dimensional semantic space accounts of priming",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael N. Jones",
+    "Walter Kintsch",
+    "Douglas J. K. Mewhort"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1937704532",
+   "doi": "10.1037/a0039267",
+   "title": "Affixation in semantic space: Modeling morpheme meanings with compositional distributional semantics.",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marco Marelli",
+    "Marco Baroni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975594172",
+   "doi": "10.3758/bf03213770",
+   "title": "Orthographic and phonological activation in auditory and visual word recognition",
+   "year": 1980,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael K. Tanenhaus",
+    "Helen P. Flanigan",
+    "Mark S. Seidenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074397157",
+   "doi": "10.1037/a0022924",
+   "title": "The arbitrariness of the sign: Learning advantages from the structure of the vocabulary.",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Padraic Monaghan",
+    "Morten H. Christiansen",
+    "Stanka A. Fitneva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2519079174",
+   "doi": "10.1038/srep46730",
+   "title": "Multiplex lexical networks reveal patterns in early word acquisition in children",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Massimo Stella",
+    "Nicole Beckage",
+    "Markus Brede"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2525539774",
+   "doi": "10.18653/v1/d16-1099",
+   "title": "The Effects of Data Size and Frequency Range on Distributional Semantic Models",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Magnus Sahlgren",
+    "Alessandro Lenci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1998859248",
+   "doi": "10.1037/0278-7393.26.6.1431",
+   "title": "Are morphological effects distinguishable from the effects of shared meaning and shared form?",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laurie Beth Feldman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2063670517",
+   "doi": "10.1037/0278-7393.24.2.498",
+   "title": "The prime lexicality effect: Form-priming as a function of prime awareness, lexical status, and discrimination difficulty.",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth I. Forster",
+    "Csaba Veres"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125641050",
+   "doi": "10.1017/langcog.2014.21",
+   "title": "Meaningless words promote meaningful categorization",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary Lupyan",
+    "Daniel J. Casasanto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1694003152",
+   "doi": "10.1080/17470218.2015.1038280",
+   "title": "Latent semantic analysis cosines as a cognitive similarity measure: Evidence from priming studies",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fritz Günther",
+    "Carolin Dudschig",
+    "Barbara Kaup"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122491409",
+   "doi": "10.1016/s0301-0511(98)00012-x",
+   "title": "Semantic, repetition and rime priming between spoken words: behavioral and electrophysiological evidence",
+   "year": 1998,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Monique Radeau",
+    "Mireille Besson",
+    "Elisabeth Fonteneau",
+    "São Luís Castro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156261631",
+   "doi": "10.1111/j.1551-6709.2009.01065.x",
+   "title": "Relationships Between Language Structure and Language Learning: The Suffixing Preference and Grammatical Categorization",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michelle St Clair",
+    "Padraic Monaghan",
+    "Michael Ramscar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166508811",
+   "doi": "10.1007/s11525-014-9250-z",
+   "title": "Phonaesthemes in morphological theory",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nahyun Kwon",
+    "Erich R. Round"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2343872880",
+   "doi": "10.3765/sp.9.17",
+   "title": "What do you know about an alligator when you know the company it keeps?",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Katrin Erk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2575124246",
+   "doi": "10.24963/ijcai.2017/671",
+   "title": "Predicting Human Similarity Judgments with Distributional Models: The Value of Word Associations",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Simon De Deyne",
+    "Andrew Perfors",
+    "Danielle Navarro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1978118348",
+   "doi": "10.1016/s0022-5371(66)80091-9",
+   "title": "Form class and children's word associations",
+   "year": 1966,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Doris R. Entwisle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024735637",
+   "doi": "10.3758/bf03194940",
+   "title": "Bias effects in facilitatory phonological priming",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dennis Graham Norris",
+    "James M. McQueen",
+    "Anne Cutler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2299532797",
+   "doi": "10.1111/cogs.12361",
+   "title": "Non‐Arbitrariness in Mapping Word Form to Meaning: Cross‐Linguistic Formal Markers of Word Concreteness",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jamie J. Reilly",
+    "Jinyi Hung",
+    "Chris F. Westbury"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2758207462",
+   "doi": "10.18653/v1/w17-5304",
+   "title": "Evaluation of word embeddings against cognitive processes: primed reaction times in lexical decision and naming tasks",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jérémy Auguste",
+    "Arnaud Rey",
+    "Benoît Favre"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jacob Devlin",
+    "Ming-Wei Chang",
+    "Kenton Lee",
+    "Kristina Toutanova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2787560479",
+   "doi": "10.18653/v1/n18-1202",
+   "title": "Deep Contextualized Word Representations",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matthew E. Peters",
+    "Mark Neumann",
+    "Mohit Iyyer",
+    "Matt Gardner",
+    "Christopher Clark",
+    "Kenton Lee",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405903187",
+   "doi": "10.48550/arxiv.2412.19437",
+   "title": "DeepSeek-V3 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "DeepSeek-AI",
+    "Aixin Liu",
+    "Bei Feng",
+    "Bing Xue",
+    "Bingxuan Wang",
+    "Bowen Wu",
+    "Chengda Lu",
+    "Chenggang Zhao",
+    "Chengqi Deng",
+    "Chenyu Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283026156",
+   "doi": "10.48550/arxiv.2206.07682",
+   "title": "Emergent Abilities of Large Language Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wei, Jason",
+    "Yi Tay",
+    "Rishi Bommasani",
+    "Colin Raffel",
+    "Barret Zoph",
+    "Sebastian Borgeaud",
+    "Dani Yogatama",
+    "Maarten Bosma",
+    "Denny Zhou",
+    "Donald Metzler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2882319491",
+   "doi": "10.1080/00437956.1954.11659520",
+   "title": "Distributional Structure",
+   "year": 1954,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zellig Sabbettai Harris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392822465",
+   "doi": "10.48550/arxiv.2403.08295",
+   "title": "Gemma: Open Models Based on Gemini Research and Technology",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gemma Team",
+    "Thomas Mesnard",
+    "Cassidy Hardin",
+    "Robert Dadashi",
+    "Surya Bhupatiraju",
+    "Shreya Pathak",
+    "Laurent Sifre",
+    "Morgane Rivière",
+    "Mihir Kale",
+    "Juliette Love"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979401726",
+   "doi": "",
+   "title": "A Synopsis of Linguistic Theory, 1930-1955",
+   "year": 1957,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. R. Firth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399837985",
+   "doi": "10.48550/arxiv.2406.12793",
+   "title": "ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Team GLM",
+    ":",
+    "Aohan Zeng",
+    "Bin Xu",
+    "Bowen Wang",
+    "Chenhui Zhang",
+    "Da Yin",
+    "Dan Zhang",
+    "Diego Rojas",
+    "Guanyu Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405354744",
+   "doi": "10.48550/arxiv.2412.08905",
+   "title": "Phi-4 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marah Abdin",
+    "Jyoti Aneja",
+    "Harkirat Singh Behl",
+    "Sébastien Bubeck",
+    "Ronen Eldan",
+    "Suriya Gunasekar",
+    "Michael Harrison",
+    "Hewett, Russell J.",
+    "Mojan Javaheripi",
+    "Piero Kauffmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788784374",
+   "doi": "10.63317/2dwkd5xar3i5",
+   "title": "Learning Word Vectors for 157 Languages",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Édouard Grave",
+    "Piotr Bojanowski",
+    "Prakhar Gupta",
+    "Armand Joulin",
+    "Tomáš Mikolov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015650676",
+   "doi": "10.18653/v1/2020.findings-emnlp.414",
+   "title": "Byte Pair Encoding is Suboptimal for Language Model Pretraining",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kaj Bostrom",
+    "Greg Durrett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4247892512",
+   "doi": "10.2307/1126377",
+   "title": "WORD ASSOCIATION AND THE ACQUISITION OF GRAMMAR",
+   "year": 1960,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roger W. Brown",
+    "Jean Berko Gleason"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3211858612",
+   "doi": "10.1098/rstb.2020.0390",
+   "title": "The bouba/kiki effect is robust across cultures and writing systems",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aleksandra Ćwiek",
+    "Susanne I. Fuchs",
+    "Christoph Draxler",
+    "Eva Liina Asu",
+    "Dan Dediu",
+    "Katri Hiovain",
+    "Shigeto Kawahara",
+    "Sofia Koutalidis",
+    "Manfred Krifka",
+    "Pärtel Lippus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2907162900",
+   "doi": "10.1155/2019/4895891",
+   "title": "The Discriminative Lexicon: A Unified Computational Model for the Lexicon and Lexical Processing in Comprehension and Production Grounded Not in (De)Composition but in Linear Discriminative Learning",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R. Harald Baayen",
+    "Yu‐Ying Chuang",
+    "Elnaz Shafaei-Bajestan",
+    "James P. Blevins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767253414",
+   "doi": "10.3758/s13428-017-0981-8",
+   "title": "MorphoLex: A derivational morphological database for 70,000 English words",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Claudia Sánchez‐Gutiérrez",
+    "Hugo Mailhot",
+    "S. Hélène Deacon",
+    "Maximiliano A. Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3159613532",
+   "doi": "10.18653/v1/2021.acl-long.279",
+   "title": "Superbizarre Is Not Superb: Derivational Morphology Improves BERT’s Interpretation of Complex Words",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Valentin Hofmann",
+    "Janet B. Pierrehumbert",
+    "Hinrich Schütze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214812012",
+   "doi": "10.1007/s10579-021-09575-z",
+   "title": "A comparative evaluation and analysis of three generations of Distributional Semantic Models",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alessandro Lenci",
+    "Magnus Sahlgren",
+    "Patrick P. J. M. H. Jeuniaux",
+    "Amaru Cuba Gyllensten",
+    "Martina Miliani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2940152587",
+   "doi": "10.1609/aaai.v34i05.6403",
+   "title": "Rare Words: A Major Problem for Contextualized Embeddings and How to Fix it by Attentive Mimicking",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Timo Schick",
+    "Hinrich Schütze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285267582",
+   "doi": "10.18653/v1/2022.acl-short.43",
+   "title": "An Embarrassingly Simple Method to Mitigate Undesirable Properties of Pretrained Language Model Tokenizers",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Valentin Hofmann",
+    "Hinrich Schuetze",
+    "Janet B. Pierrehumbert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4287855085",
+   "doi": "10.18653/v1/2022.sigmorphon-1.11",
+   "title": "The SIGMORPHON 2022 Shared Task on Morpheme Segmentation",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Khuyagbaatar Batsuren",
+    "Gábor Bella",
+    "Aryaman Arora",
+    "Viktor Martinović",
+    "Kyle Gorman",
+    "Zdeněk Žabokrtský",
+    "Amarsanaa Ganbold",
+    "Šárka Dohnalová",
+    "Magda Ševčíková",
+    "Kateřina Pelegrinová"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297998383",
+   "doi": "10.1037/xge0001304",
+   "title": "Out-of-vocabulary but not meaningless: Evidence for semantic-priming effects in pseudoword processing.",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniele Gatti",
+    "Marco Marelli",
+    "Luca Rinaldi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402671099",
+   "doi": "10.18653/v1/2024.acl-long.804",
+   "title": "MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tomasz Limisiewicz",
+    "Terra Blevins",
+    "Hila Gonen",
+    "Orevaoghene Ahia",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003814985",
+   "doi": "10.1037/xlm0000819",
+   "title": "A word or two about nonwords: Frequency, semantic neighborhood density, and orthography-to-semantics consistency effects for nonwords in the lexical decision task.",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter Hendrix",
+    "Ching Chu Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951117913",
+   "doi": "10.18653/v1/p19-1171",
+   "title": "Meaning to Form: Measuring Systematicity as Information",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tiago Pimentel",
+    "Arya D. McCarthy",
+    "Damián E. Blasí",
+    "Brian Roark",
+    "Ryan Cotterell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120008787",
+   "doi": "10.1111/cogs.12922",
+   "title": "Visual and Affective Multimodal Models of Word Meaning in Language and Mind",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Simon De Deyne",
+    "Danielle Navarro",
+    "Guillem Collell",
+    "Andrew Perfors"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280559151",
+   "doi": "10.3758/s13423-022-02086-0",
+   "title": "From decomposition to distributed theories of morphological processing in reading",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Patience Stevens",
+    "David C. Plaut"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389518703",
+   "doi": "10.18653/v1/2023.emnlp-main.272",
+   "title": "Analyzing Cognitive Plausibility of Subword Tokenization",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Lisa Beinborn",
+    "Yuval Pinter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383533102",
+   "doi": "10.1162/coli_a_00489",
+   "title": "Languages Through the Looking Glass of BPE Compression",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ximena Gutierrez-Vasques",
+    "Christian Bentz",
+    "Tanja Samardżić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384615785",
+   "doi": "10.48550/arxiv.2307.07262",
+   "title": "MorphPiece : A Linguistic Tokenizer for Large Language Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haris Jabbar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395064864",
+   "doi": "10.48550/arxiv.2404.13292",
+   "title": "Evaluating Subword Tokenization: Alien Subword Composition and OOV Generalization Challenge",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Khuyagbaatar Batsuren",
+    "Ekaterina Vylomova",
+    "Verna Dankers",
+    "Tsetsuukhei Delgerbaatar",
+    "Omri Uzan",
+    "Yuval Pinter",
+    "Gábor Bella"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391012748",
+   "doi": "10.48550/arxiv.2401.08672",
+   "title": "Concept Alignment",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sunayana Rane",
+    "Polyphony Bruna",
+    "Ilia Sucholutsky",
+    "Christopher T. Kello",
+    "Thomas L. Griffiths"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048747054",
+   "doi": "10.3758/s13428-020-01406-3",
+   "title": "subs2vec: Word embeddings from subtitles in 55 languages",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jeroen van Paridon",
+    "Bill Thompson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964264437",
+   "doi": "10.1037/xlm0000747",
+   "title": "On the semantics of nonwords and their lexical category.",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giovanni Cassani",
+    "Yu‐Ying Chuang",
+    "R. Harald Baayen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226232729",
+   "doi": "10.18653/v1/2022.findings-acl.78",
+   "title": "BPE vs. Morphological Segmentation: A Case Study on Machine Translation of Four Polysynthetic Languages",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Manuel Mager",
+    "Arturo Oncevay",
+    "Elisabeth Mager",
+    "Katharina Kann",
+    "Ngoc Thang Vu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401123558",
+   "doi": "10.1162/coli_a_00527",
+   "title": "Meaning Beyond Lexicality: Capturing Pseudoword Definitions with Language Models",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andrea Gregor de Varda",
+    "Daniele Gatti",
+    "Marco Marelli",
+    "Fritz Günther"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998355559",
+   "doi": "10.1111/cogs.12881",
+   "title": "Quantifying the Interplay of Semantics and Phonology During Failures of Word Retrieval by People With Aphasia Using a Multiplex Lexical Network",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nichol M. Castro",
+    "Massimo Stella",
+    "Cynthia S. Q. Siew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386211814",
+   "doi": "10.1073/pnas.2215710120",
+   "title": "Syllables and their beginnings have a special role in the mental lexicon",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yue Sun",
+    "David Poeppel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387575740",
+   "doi": "10.31234/osf.io/b45ys",
+   "title": "Meaning Modulations and Stability in Large Language Models: An Analysis of BERT Embeddings for Psycholinguistic Research",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giovanni Cassani",
+    "Federico Bianchi",
+    "Giuseppe Attanasio",
+    "Marco Marelli",
+    "Fritz Günther"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387395714",
+   "doi": "10.3758/s13423-023-02395-y",
+   "title": "Systematic mappings of sound to meaning: A theoretical review",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David A. Haslett",
+    "Zhenguang Garry Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097061863",
+   "doi": "10.1075/ml.00014.ame",
+   "title": "A (distributional) semantic perspective on the processing of morphologically complex words",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Simona Amenta",
+    "Fritz Günther",
+    "Marco Marelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998554035",
+   "doi": "",
+   "title": "Rare Words: A Major Problem for Contextualized Embeddings and How to Fix it by Attentive Mimicking",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Timo Schick",
+    "Hinrich Schütze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3016107616",
+   "doi": "10.1017/s1351324920000145",
+   "title": "Emerging trends: Subwords, seriously?",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kenneth Church"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214641528",
+   "doi": "10.3389/frai.2022.731615",
+   "title": "Unsupervised Text Segmentation Predicts Eye Fixations During Reading",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinbiao Yang",
+    "Antal P. J. van den Bosch",
+    "Stefan L. Frank"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385570317",
+   "doi": "10.18653/v1/2023.bionlp-1.32",
+   "title": "Biomedical Language Models are Robust to Sub-optimal Tokenization",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Bernal Jiménez Gutiérrez",
+    "Huan Sun",
+    "Yu Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2968539668",
+   "doi": "10.1371/journal.pone.0220449",
+   "title": "The sound of soft alcohol: Crossmodal associations between interjections and liquor",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bodo Winter",
+    "Paula Pérez Sobrino",
+    "Lucien Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401042633",
+   "doi": "10.18653/v1/2024.sigmorphon-1.4",
+   "title": "Different Tokenization Schemes Lead to Comparable Performance in Spanish Number Agreement",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Catherine Arnett",
+    "Tyler A. Chang",
+    "Sean Trott"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380360441",
+   "doi": "10.1037/xge0001409",
+   "title": "Similar-sounding words flesh out fuzzy meanings.",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David A. Haslett",
+    "Zhenguang Garry Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312094168",
+   "doi": "10.1037/xlm0001201",
+   "title": "On the roles of form systematicity and sensorimotor effects in language processing.",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Greig Ian de Zubicaray",
+    "Joanne Arciuli",
+    "Elaine Kearney",
+    "Frank H. Guenther",
+    "Katie Louise McMahon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280653060",
+   "doi": "10.31234/osf.io/2bazx",
+   "title": "Mouse-mole-vole: The inconspicuous benefit of phonology during retrieval from semantic memory",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Abhilasha Ashok Kumar",
+    "Nancy B. Lundin",
+    "Michael N. Jones"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3167504395",
+   "doi": "10.18653/v1/2021.sigtyp-1.8",
+   "title": "Measuring Prefixation and Suffixation in the Languages of the World",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Harald Hammarström"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414939355",
+   "doi": "10.48550/arxiv.2505.09388",
+   "title": "Qwen3 Technical Report",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "An Yang",
+    "A. Li",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bo Zheng",
+    "B. X. Yu",
+    "Chang Gao",
+    "C. Huang",
+    "Chenxu Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119523234",
+   "doi": "10.48550/arxiv.2601.03267",
+   "title": "OpenAI GPT-5 System Card",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaditya Singh",
+    "Adam Fry",
+    "Adam Perelman",
+    "Adam Tart",
+    "Adi Ganesh",
+    "Ahmed El-Kishky",
+    "Aidan McLaughlin",
+    "Aiden Low",
+    "AJ Ostrow",
+    "Akhila Ananthram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133205974",
+   "doi": "10.52202/075280-1608",
+   "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aleksandar Petrov",
+    "Emanuele La Malfa",
+    "Philip Torr",
+    "Adel Bibi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409362017",
+   "doi": "10.1609/aaai.v39i27.35038",
+   "title": "Language Ranker: A Metric for Quantifying LLM Performance Across High and Low-Resource Languages",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zihao Li",
+    "Yucheng Shi",
+    "Zirui Liu",
+    "Fan Yang",
+    "Ali Payani",
+    "Ninghao Liu",
+    "Mengnan Du"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416255919",
+   "doi": "10.18653/v1/2026.acl-long.2172",
+   "title": "Apertus: Democratizing Open and Compliant LLMs for Global Language Environments",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alejandro Hernández-Cano",
+    "Alexander Hägele",
+    "Allen Hao Huang",
+    "Angelika Romanou",
+    "Antoni-Joan Solergibert",
+    "Barna Pásztor",
+    "Bettina Messmer",
+    "Dhia Garbaya",
+    "Eduard Durech",
+    "Ido Hakimi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416075033",
+   "doi": "10.48550/arxiv.2506.04079",
+   "title": "EuroLLM-9B: Technical Report",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pedro Henrique Martins",
+    "João Alves",
+    "Patrick Fernandes",
+    "Nuno Miguel Guerreiro",
+    "Ricardo Rei",
+    "M. Amin Farajian",
+    "Mateusz Klimaszewski",
+    "Duarte Miguel Alves",
+    "José Pombal",
+    "Nicolas Boizard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124180303",
+   "doi": "10.48550/arxiv.2601.11659",
+   "title": "The Llama 4 Herd: Architecture, Training, Evaluation, and Deployment Notes",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Redacted by arXiv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139045741",
+   "doi": "10.1609/aaai.v40i39.40615",
+   "title": "CharBench: Evaluating the Role of Tokenization in Character-Level Tasks",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Omri Uzan",
+    "Yuval Pinter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7131793505",
+   "doi": "10.63317/56v8mmew9qgi",
+   "title": "A Bit of a Problem: Measurement Disparities in Dataset Sizes across Languages",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Catherine Arnett",
+    "Tyler A. Chang",
+    "Benjamin K. Bergen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415428102",
+   "doi": "10.3233/faia251328",
+   "title": "Teuken-7B-Base & Teuken-7B-Instruct: Towards European LLMs",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mehdi Ali",
+    "Michael Fromm",
+    "Klaudia Thellmann",
+    "Jan Ebert",
+    "Alexander Arno Weber",
+    "Richard Rutmann",
+    "Charvi Jain",
+    "Max Lübbering",
+    "Daniel Steinigen",
+    "Johannes Leveling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416101698",
+   "doi": "10.48550/arxiv.2507.06378",
+   "title": "Evaluating Morphological Alignment of Tokenizers in 70 Languages",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Catherine Arnett",
+    "Marisa Hudspeth",
+    "Brendan O'Connor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408293219",
+   "doi": "10.1162/coli_a_00557",
+   "title": "Tokenization Changes Meaning in Large Language Models: Evidence from Chinese",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "David A. Haslett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414478557",
+   "doi": "10.1038/s41562-025-02254-x",
+   "title": "Measuring the semantic priming effect across many languages",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erin Michelle Buchanan",
+    "Kelly Cuccolo",
+    "Tom Heyman",
+    "Niels van Berkel",
+    "Nicholas Alvaro Coles",
+    "Aishwarya Iyer",
+    "Kim Peters",
+    "Anna van 't Veer",
+    "Maria Montefinese",
+    "Nicholas P. Maxwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409872456",
+   "doi": "10.1162/tacl_a_00747",
+   "title": "How Much Semantic Information is Available in Large Language Model Tokens?",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "David A. Haslett",
+    "Zhenguang Garry Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412889050",
+   "doi": "10.18653/v1/2025.conll-1.38",
+   "title": "Human-likeness of LLMs in the Mental Lexicon",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Bei Xiao",
+    "Xufeng Duan",
+    "David A. Haslett",
+    "Zhenguang Garry Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416034643",
+   "doi": "10.18653/v1/2025.findings-emnlp.601",
+   "title": "LongTail-Swap: benchmarking language models’ abilities on rare words",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Robin Algayres",
+    "Charles-Éric Saint-James",
+    "Mahi Luthra",
+    "Jiayi Shen",
+    "Youssef Benchekroun",
+    "Dongyan Lin",
+    "Rashel Moritz",
+    "Juan Pino",
+    "Emmanuel Dupoux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412889478",
+   "doi": "10.18653/v1/2025.acl-short.24",
+   "title": "Subword models struggle with word learning, but surprisal hides it",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Bastian Bunzeck",
+    "Sina Zarrieß"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7166030359",
+   "doi": "10.1162/opmi.a.360",
+   "title": "Incipient Constituents: Phonesthemes Facilitate Word Processing in English",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "David A. Haslett",
+    "Bo Yao",
+    "Xufeng Duan",
+    "Zhenguang Garry Cai"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1634 @@
+{
+ "doi": "10.3390/math14193574",
+ "key": "10.3390_math14193574",
+ "field": "mathematics",
+ "journal": "Mathematics",
+ "title": "Stochastic Mirror-Prox Optimisation of Group Distributionally Robust Multimodal Logistic Regression for Multilingual Fact-Checking Verdict Prediction",
+ "publication_date": "2026-10-02",
+ "authors": [
+  "Shuyun Li",
+  "Fan Si",
+  "Dongxu Mo",
+  "Chao He"
+ ],
+ "openalex_id": "https://openalex.org/W7216214909",
+ "publisher": "MDPI AG",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.mdpi.com/2227-7390/14/19/3574/pdf",
+ "words": 19635,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref_1",
+   "doi": "10.1162/tacl_a_00454",
+   "author": "Guo",
+   "year": "2022",
+   "title": "A Survey on Automated Fact-Checking",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref_2",
+   "doi": "10.24963/ijcai.2021/619",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nakov, P., Corney, D., Hasanain, M., Alam, F., Elsayed, T., Barrón-Cedeño, A., Papotti, P., Shaar, S., and Da San Martino, G. (2021, January 19–27). Automated Fact-Checking for Assisting Human Fact-Checkers. Proceedings of the Thirtieth International Joint Conference on Artificial Intelligence (IJCAI-21), Montreal, QC, Canada."
+  },
+  {
+   "n": 3,
+   "key": "ref_3",
+   "doi": "10.1016/j.esr.2026.102097",
+   "author": "Mao",
+   "year": "2026",
+   "title": "Dynamic evolution and frontiers of energy decentralization research: A bibliometric-based review",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref_4",
+   "doi": "",
+   "author": "Chen",
+   "year": "2021",
+   "title": "Research on the Influence Mechanism of the Across-Industrial-Chain Investment Speed on Innovation Performance of AI Enterprises: Improvement Path of Artificial Intelligence Technology Application",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref_5",
+   "doi": "",
+   "author": "Melenberg",
+   "year": "2013",
+   "title": "Robust Solutions of Optimization Problems Affected by Uncertain Probabilities",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref_6",
+   "doi": "10.1214/20-aos2004",
+   "author": "Duchi",
+   "year": "2021",
+   "title": "Learning models with uniform performance via distributionally robust optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref_7",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sagawa, S., Koh, P.W., Hashimoto, T.B., and Liang, P. (May, January 26). Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization. Proceedings of the 8th International Conference on Learning Representations (ICLR), Virtual."
+  },
+  {
+   "n": 8,
+   "key": "ref_8",
+   "doi": "10.18653/v1/d19-1432",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Oren, Y., Sagawa, S., Hashimoto, T., and Liang, P. (2019). Distributionally Robust Language Modeling. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Association for Computational Linguistics."
+  },
+  {
+   "n": 9,
+   "key": "ref_9",
+   "doi": "10.1137/s1052623403425629",
+   "author": "Nemirovski",
+   "year": "2004",
+   "title": "Prox-Method with Rate of Convergence O(1/t) for Variational Inequalities with Lipschitz Continuous Monotone Operators and Smooth Convex-Concave Saddle Point Problems",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref_10",
+   "doi": "10.1287/10-ssy011",
+   "author": "Juditsky",
+   "year": "2011",
+   "title": "Solving Variational Inequalities with Stochastic Mirror-Prox Algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref_11",
+   "doi": "10.18653/v1/n18-1074",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Thorne, J., Vlachos, A., Christodoulopoulos, C., and Mittal, A. (2018). FEVER: A Large-scale Dataset for Fact Extraction and VERification. Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers), Association for Computational Linguistics."
+  },
+  {
+   "n": 12,
+   "key": "ref_12",
+   "doi": "10.18653/v1/p17-2067",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wang, W.Y. (2017). “Liar, Liar Pants on Fire”: A New Benchmark Dataset for Fake News Detection. Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), Association for Computational Linguistics."
+  },
+  {
+   "n": 13,
+   "key": "ref_13",
+   "doi": "10.18653/v1/2021.acl-short.86",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gupta, A., and Srikumar, V. (2021). X-Fact: A New Benchmark Dataset for Multilingual Fact Checking. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 2: Short Papers), Association for Computational Linguistics."
+  },
+  {
+   "n": 14,
+   "key": "ref_14",
+   "doi": "10.1007/s13735-017-0143-x",
+   "author": "Boididou",
+   "year": "2018",
+   "title": "Detection and visualization of misleading content on Twitter",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref_15",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nakamura, K., Levy, S., and Wang, W.Y. (2020, January 11–16). Fakeddit: A New Multimodal Benchmark Dataset for Fine-grained Fake News Detection. Proceedings of the Language Resources and Evaluation, Marseille, France."
+  },
+  {
+   "n": 16,
+   "key": "ref_16",
+   "doi": "10.1145/3477495.3531744",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nielsen, D.S., and McConville, R. (2022). MuMiN: A Large-Scale Multilingual Multimodal Fact-Checked Misinformation Social Network Dataset. Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval, ACM."
+  },
+  {
+   "n": 17,
+   "key": "ref_17",
+   "doi": "10.1145/3539618.3591879",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yao, B.M., Shah, A., Sun, L., Cho, J.H., and Huang, L. (2023). End-to-End Multimodal Fact-Checking and Explanation Generation: A Challenging Dataset and Models. Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval, ACM."
+  },
+  {
+   "n": 18,
+   "key": "ref_18",
+   "doi": "10.1145/3137597.3137600",
+   "author": "Shu",
+   "year": "2017",
+   "title": "Fake News Detection on Social Media: A Data Mining Perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref_19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Alam, F., Cresci, S., Chakraborty, T., Silvestri, F., Dimitrov, D., Da San Martino, G., Shaar, S., Firooz, H., and Nakov, P. (2022, January 12–17). A Survey on Multimodal Disinformation Detection. Proceedings of the 29th International Conference on Computational Linguistics (COLING), Gyeongju, Republic of Korea."
+  },
+  {
+   "n": 20,
+   "key": "ref_20",
+   "doi": "10.1145/3219819.3219903",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wang, Y., Ma, F., Jin, Z., Yuan, Y., Xun, G., Jha, K., Su, L., and Gao, J. (2018). EANN: Event Adversarial Neural Networks for Multi-Modal Fake News Detection. Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, ACM."
+  },
+  {
+   "n": 21,
+   "key": "ref_21",
+   "doi": "10.1145/3487553.3524650",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Singhal, S., Pandey, T., Mrig, S., Shah, R.R., and Kumaraguru, P. (2022). Leveraging Intra and Inter Modality Relationship for Multimodal Fake News Detection. Proceedings of the Companion Proceedings of the Web Conference 2022, ACM."
+  },
+  {
+   "n": 22,
+   "key": "ref_22",
+   "doi": "10.18653/v1/d19-1216",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zlatkova, D., Nakov, P., and Koychev, I. (2019). Fact-Checking Meets Fauxtography: Verifying Claims About Images. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Association for Computational Linguistics."
+  },
+  {
+   "n": 23,
+   "key": "ref_23",
+   "doi": "",
+   "author": "Rahimian",
+   "year": "2022",
+   "title": "Frameworks and Results in Distributionally Robust Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref_24",
+   "doi": "10.1287/educ.2019.0198",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kuhn, D., Esfahani, P.M., Nguyen, V.A., and Shafieezadeh-Abadeh, S. (2019). Wasserstein Distributionally Robust Optimization: Theory and Applications in Machine Learning. Operations Research & Management Science in the Age of Analytics, INFORMS."
+  },
+  {
+   "n": 25,
+   "key": "ref_25",
+   "doi": "",
+   "author": "Namkoong",
+   "year": "2016",
+   "title": "Stochastic Gradient Methods for Distributionally Robust Optimization with f-divergences",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref_26",
+   "doi": "10.21314/jor.2000.038",
+   "author": "Rockafellar",
+   "year": "2000",
+   "title": "Optimization of conditional value-at-risk",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref_27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hashimoto, T., Srivastava, M., Namkoong, H., and Liang, P. (2018, January 10–15). Fairness Without Demographics in Repeated Loss Minimization. Proceedings of the International Conference on Machine Learning, Stockholmsmässan, Stockholm."
+  },
+  {
+   "n": 28,
+   "key": "ref_28",
+   "doi": "",
+   "author": "Liu",
+   "year": "2021",
+   "title": "Just Train Twice: Improving Group Robustness without Training Group Information",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref_29",
+   "doi": "",
+   "author": "Levy",
+   "year": "2020",
+   "title": "Large-Scale Methods for Distributionally Robust Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref_30",
+   "doi": "",
+   "author": "Idrissi",
+   "year": "2022",
+   "title": "Simple data balancing achieves competitive worst-group-accuracy",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref_31",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hu, W., Niu, G., Sato, I., and Sugiyama, M. (2018, January 10–15). Does Distributionally Robust Supervised Learning Give Robust Classifiers?. Proceedings of the 35th International Conference on Machine Learning, Stockholmsmässan, Stockholm."
+  },
+  {
+   "n": 32,
+   "key": "ref_32",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Koh, P.W., Sagawa, S., Marklund, H., Xie, S.M., Zhang, M., Balsubramani, A., Hu, W., Yasunaga, M., Phillips, R.L., and Gao, I. (2021, January 18–24). WILDS: A Benchmark of in-the-Wild Distribution Shifts. Proceedings of the 38th International Conference on Machine Learning, Virtual."
+  },
+  {
+   "n": 33,
+   "key": "ref_33",
+   "doi": "10.1016/s0167-6377(02)00231-6",
+   "author": "Beck",
+   "year": "2003",
+   "title": "Mirror descent and nonlinear projected subgradient methods for convex optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref_34",
+   "doi": "10.1137/070704277",
+   "author": "Nemirovski",
+   "year": "2009",
+   "title": "Robust Stochastic Approximation Approach to Stochastic Programming",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref_35",
+   "doi": "",
+   "author": "Korpelevich",
+   "year": "1976",
+   "title": "The extragradient method for finding saddle points and other problems",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref_36",
+   "doi": "10.1007/s10107-006-0034-z",
+   "author": "Nesterov",
+   "year": "2007",
+   "title": "Dual extrapolation and its applications to solving variational inequalities and related problems",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref_37",
+   "doi": "10.1007/s10851-010-0251-1",
+   "author": "Chambolle",
+   "year": "2011",
+   "title": "A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref_38",
+   "doi": "10.1007/s10589-014-9723-3",
+   "author": "He",
+   "year": "2015",
+   "title": "Mirror Prox algorithm for multi-term composite minimization and semi-separable problems",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref_39",
+   "doi": "",
+   "author": "Hsieh",
+   "year": "2019",
+   "title": "On the convergence of single-call stochastic extra-gradient methods",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref_40",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gidel, G., Berard, H., Vignoud, G., Vincent, P., and Lacoste-Julien, S. (2019, January 6–9). A Variational Inequality Perspective on Generative Adversarial Networks. Proceedings of the International Conference on Learning Representations, New Orleans, LA, USA."
+  },
+  {
+   "n": 41,
+   "key": "ref_41",
+   "doi": "10.1109/icpr.2010.764",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Brodersen, K.H., Ong, C.S., Stephan, K.E., and Buhmann, J.M. (2010). The Balanced Accuracy and Its Posterior Distribution. Proceedings of the 2010 20th International Conference on Pattern Recognition, IEEE."
+  },
+  {
+   "n": 42,
+   "key": "ref_42",
+   "doi": "",
+   "author": "Cooper",
+   "year": "2015",
+   "title": "Obtaining Well Calibrated Probabilities Using Bayesian Binning",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref_43",
+   "doi": "",
+   "author": "Guo",
+   "year": "2017",
+   "title": "On Calibration of Modern Neural Networks",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref_44",
+   "doi": "10.1145/3457607",
+   "author": "Mehrabi",
+   "year": "2022",
+   "title": "A Survey on Bias and Fairness in Machine Learning",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref_45",
+   "doi": "",
+   "author": "Hardt",
+   "year": "2016",
+   "title": "Equality of Opportunity in Supervised Learning",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref_46",
+   "doi": "10.1503/cmaj.110977",
+   "author": "Groenwold",
+   "year": "2012",
+   "title": "Missing covariate data in clinical research: When and when not to use the missing-indicator method for analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref_47",
+   "doi": "10.1002/9781118548387",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hosmer, D.W., Lemeshow, S., and Sturdivant, R.X. (2013). Applied Logistic Regression, Wiley. [3rd ed.]."
+  },
+  {
+   "n": 48,
+   "key": "ref_48",
+   "doi": "10.1198/016214505000000907",
+   "author": "Bartlett",
+   "year": "2006",
+   "title": "Convexity, Classification, and Risk Bounds",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "ref_49",
+   "doi": "",
+   "author": "Koyejo",
+   "year": "2014",
+   "title": "Consistent Binary Classification with Generalized Performance Metrics",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "ref_50",
+   "doi": "10.2140/pjm.1958.8.171",
+   "author": "Sion",
+   "year": "1958",
+   "title": "On general minimax theorems",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "ref_51",
+   "doi": "10.1007/s10107-004-0552-5",
+   "author": "Nesterov",
+   "year": "2005",
+   "title": "Smooth minimization of non-smooth functions",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "ref_52",
+   "doi": "10.1561/2200000050",
+   "author": "Bubeck",
+   "year": "2015",
+   "title": "Convex Optimization: Algorithms and Complexity",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "ref_53",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lui, M., and Baldwin, T. (2012, January 8–14). langid.py: An Off-the-shelf Language Identification Tool. Proceedings of the Meeting of the Association for Computational Linguistics, Jeju Island, Republic of Korea."
+  },
+  {
+   "n": 54,
+   "key": "ref_54",
+   "doi": "10.1080/10941665.2025.2511781",
+   "author": "Liu",
+   "year": "2025",
+   "title": "Tourist perception of city marketing quality: Scale development and validation",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "ref_55",
+   "doi": "10.63317/4fhqtpvii3vg",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Barbieri, F., Espinosa Anke, L., and Camacho-Collados, J. (2022). XLM-T: Multilingual Language Models in Twitter for Sentiment Analysis and Beyond. Proceedings of the Language Resources and Evaluation Conference, European Language Resources Association (ELRA)."
+  },
+  {
+   "n": 56,
+   "key": "ref_56",
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Conneau, A., Khandelwal, K., Goyal, N., Chaudhary, V., Wenzek, G., Guzmán, F., Grave, E., Ott, M., Zettlemoyer, L., and Stoyanov, V. (2020). Unsupervised Cross-lingual Representation Learning at Scale. Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, Association for Computational Linguistics."
+  },
+  {
+   "n": 57,
+   "key": "ref_57",
+   "doi": "10.18653/v1/2020.emnlp-main.365",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Reimers, N., and Gurevych, I. (2020). Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), Association for Computational Linguistics."
+  },
+  {
+   "n": 58,
+   "key": "ref_58",
+   "doi": "10.1016/j.knosys.2026.115578",
+   "author": "Yang",
+   "year": "2026",
+   "title": "EFSRNet: Multi-scale exposure normalization and dual-branch aggregation for overexposed face super-resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "ref_59",
+   "doi": "10.1117/12.477378",
+   "author": "Hasler",
+   "year": "2003",
+   "title": "Measuring colorfulness in natural images",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "ref_60",
+   "doi": "",
+   "author": "Radford",
+   "year": "2021",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "ref_61",
+   "doi": "10.1038/s41586-020-2649-2",
+   "author": "Harris",
+   "year": "2020",
+   "title": "Array programming with NumPy",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "ref_62",
+   "doi": "10.1038/s41592-019-0686-2",
+   "author": "Virtanen",
+   "year": "2020",
+   "title": "SciPy 1.0: Fundamental algorithms for scientific computing in Python",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "ref_63",
+   "doi": "",
+   "author": "Pedregosa",
+   "year": "2011",
+   "title": "Scikit-learn: Machine Learning in Python",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "ref_64",
+   "doi": "10.1007/978-1-4899-4541-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Efron, B., and Tibshirani, R.J. (1993). An Introduction to the Bootstrap, Chapman & Hall."
+  },
+  {
+   "n": 65,
+   "key": "ref_65",
+   "doi": "10.1080/01621459.1937.10503522",
+   "author": "Friedman",
+   "year": "1937",
+   "title": "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "ref_66",
+   "doi": "",
+   "author": "",
+   "year": "2006",
+   "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "ref_67",
+   "doi": "10.1016/j.chaos.2026.118375",
+   "author": "Guo",
+   "year": "2026",
+   "title": "Self-organized logic inference through 2-satisfiability dynamics in neural energy systems",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "ref_68",
+   "doi": "",
+   "author": "Holm",
+   "year": "1979",
+   "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "ref_69",
+   "doi": "10.3390/math14183283",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Qi, Z., Chen, Z., and Si, F. (2026). Multi-Algorithm Optimization of Explanation Stability in Ensemble Learning for Human Capital Attrition Risk Prediction. Mathematics, 14."
+  },
+  {
+   "n": 70,
+   "key": "ref_70",
+   "doi": "10.1007/s11356-024-33687-y",
+   "author": "Xiao",
+   "year": "2024",
+   "title": "Reassessing determinants of urban energy intensity in China: Insights from controllable and uncontrollable factors",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "ref_71",
+   "doi": "10.1016/j.ymssp.2026.114123",
+   "author": "Huang",
+   "year": "2026",
+   "title": "Unsupervised deep learning framework for damage identification under ambient excitations: Trait of damage localization and demonstrative applications",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "ref_72",
+   "doi": "10.1109/scset55041.2022.00060",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yan, W., Ren, J., Feng, J., Duan, Y., and Wei, C. (2022). A New Forest Fire Risk Rating Forecast Model Based on XGBoost. Proceedings of the 2022 International Seminar on Computer Science and Engineering Technology (SCSET), IEEE."
+  },
+  {
+   "n": 73,
+   "key": "ref_73",
+   "doi": "10.1109/mlbdbi54094.2021.00015",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wei, C., Guo, C., and Yan, W. (2021). Forest Fire Risk Forecast Method with Pseudo Label Based on Semi-supervised Learning. Proceedings of the 2021 3rd International Conference on Machine Learning, Big Data and Business Intelligence (MLBDBI), IEEE."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2997591727",
+   "doi": "",
+   "title": "Scikit-learn: Machine Learning in Python",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "PedregosaFabian",
+    "VaroquauxGaël",
+    "GramfortAlexandre",
+    "MichelVincent",
+    "ThirionBertrand",
+    "GriselOlivier",
+    "BlondelMathieu",
+    "PrettenhoferPeter",
+    "WeissRon",
+    "DubourgVincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135367836",
+   "doi": "10.48550/arxiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alec Radford",
+    "Jong Wook Kim",
+    "Chris Hallacy",
+    "Ramesh, Aditya",
+    "Gabriel Goh",
+    "Sandhini Agarwal",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Pamela Mishkin",
+    "Jack Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003257820",
+   "doi": "10.1038/s41592-019-0686-2",
+   "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pauli Virtanen",
+    "Ralf Gommers",
+    "Travis E. Oliphant",
+    "Matt Haberland",
+    "Tyler J. Reddy",
+    "David Cournapeau",
+    "Evgeni Burovski",
+    "Pearu Peterson",
+    "Warren Weckesser",
+    "Jonathan D. Bright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035965352",
+   "doi": "10.1038/s41586-020-2649-2",
+   "title": "Array programming with NumPy",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Charles R. Harris",
+    "KJ Millman",
+    "Stefan Johann Van Walt",
+    "Ralf Gommers",
+    "Pauli Virtanen",
+    "David Cournapeau",
+    "Eric Wieser",
+    "J Taylor",
+    "Sebastian Berg",
+    "Nathaniel J. Smith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121044470",
+   "doi": "",
+   "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sture Holm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3106889297",
+   "doi": "10.1007/978-1-4899-4541-9",
+   "title": "An Introduction to the Bootstrap",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bradley Efron",
+    "Robert John Tibshirani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1565746575",
+   "doi": "",
+   "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+   "year": 2006,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Janez Demšar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2498119267",
+   "doi": "10.1002/9781118548387",
+   "title": "Applied Logistic Regression",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David W. Hosmer",
+    "Stanley A. Lemeshow",
+    "Rodney X. Sturdivant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2626967530",
+   "doi": "10.48550/arxiv.1706.04599",
+   "title": "On Calibration of Modern Neural Networks",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chuan Guo",
+    "Geoff Pleiss",
+    "Yu Sun",
+    "Kilian Q. Weinberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2983040767",
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alexis Conneau",
+    "Kartikay Khandelwal",
+    "Naman Goyal",
+    "Vishrav Chaudhary",
+    "Guillaume Wenzek",
+    "Francisco Guzmán",
+    "Édouard Grave",
+    "Myle Ott",
+    "Luke Zettlemoyer",
+    "Veselin Stoyanov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969896603",
+   "doi": "10.1145/3457607",
+   "title": "A Survey on Bias and Fairness in Machine Learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ninareh Mehrabi",
+    "Fred Morstatter",
+    "Nripsuta Ani Saxena",
+    "Kristina Lerman",
+    "Aram Galstyan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1647779468",
+   "doi": "10.21314/jor.2000.038",
+   "title": "Optimization of conditional value-at-risk",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ralph Tyrrell Rockafellar",
+    "Stan Uryasev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2092663520",
+   "doi": "10.1007/s10851-010-0251-1",
+   "title": "A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Antonin Chambolle",
+    "Thomas Pock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2742330194",
+   "doi": "10.1145/3137597.3137600",
+   "title": "Fake News Detection on Social Media: A Data Mining Perspective",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kai Shu",
+    "Amy L. Sliva",
+    "Suhang Wang",
+    "Jiliang Tang",
+    "Huan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2530395818",
+   "doi": "10.48550/arxiv.1610.02413",
+   "title": "Equality of Opportunity in Supervised Learning",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Moritz Hardt",
+    "Eric Price",
+    "Nathan Srebro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789566302",
+   "doi": "10.18653/v1/n18-1074",
+   "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "James Thorne",
+    "Andreas Vlachos",
+    "Christos Christodoulopoulos",
+    "Arpit Mittal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167732364",
+   "doi": "10.1007/s10107-004-0552-5",
+   "title": "Smooth minimization of non-smooth functions",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yurii E. Nesterov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2192240806",
+   "doi": "10.1561/9781601988614",
+   "title": "Convex Optimization: Algorithms and Complexity",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sébastien Bubeck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992208280",
+   "doi": "10.1137/070704277",
+   "title": "Robust Stochastic Approximation Approach to Stochastic Programming",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arkadi S. Nemirovski",
+    "Anatoli Juditsky",
+    "Guanghui Lan",
+    "Alexander Shapiro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2254249950",
+   "doi": "10.1609/aaai.v29i1.9602",
+   "title": "Obtaining Well Calibrated Probabilities Using Bayesian Binning",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mahdi Pakdaman Naeini",
+    "Gregory F. Cooper",
+    "Miloš Hauskrecht"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2611921107",
+   "doi": "10.18653/v1/p17-2067",
+   "title": "\"Liar, Liar Pants on Fire\": A New Benchmark Dataset for Fake News Detection",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "William Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1519983590",
+   "doi": "",
+   "title": "The extragradient method for finding saddle points and other problems",
+   "year": 1976,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "G. M. Korpelevich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2101807845",
+   "doi": "10.1109/icpr.2010.764",
+   "title": "The Balanced Accuracy and Its Posterior Distribution",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kay Henning Brodersen",
+    "Cheng Soon Ong",
+    "Klaas Enno Stephan",
+    "Joachim M. Buhmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985077192",
+   "doi": "10.2140/pjm.1958.8.171",
+   "title": "On general minimax theorems",
+   "year": 1958,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Maurice Sion"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017604292",
+   "doi": "10.18653/v1/2020.emnlp-main.365",
+   "title": "Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nils Reimers",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809476703",
+   "doi": "10.1145/3219819.3219903",
+   "title": "EANN: Event Adversarial Neural Networks for Multi-Modal Fake News Detection",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yaqing Wang",
+    "Fenglong Ma",
+    "Zhiwei Jin",
+    "Ye Yuan",
+    "Guangxu Xun",
+    "Kishlay Jha",
+    "Lü Su",
+    "Jing Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016384870",
+   "doi": "10.1016/s0167-6377(02)00231-6",
+   "title": "Mirror descent and nonlinear projected subgradient methods for convex optimization",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Amir Beck",
+    "Marc Teboulle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982032418",
+   "doi": "10.1198/016214505000000907",
+   "title": "Convexity, Classification, and Risk Bounds",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter L. Bartlett",
+    "Michael I. Jordan",
+    "Jon McAuliffe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2089559088",
+   "doi": "10.1137/s1052623403425629",
+   "title": "Prox-Method with Rate of Convergence O (1/ t) for Variational Inequalities with Lipschitz Continuous Monotone Operators and Smooth Convex-Concave Saddle Point Problems",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arkadi S. Nemirovski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1484551447",
+   "doi": "10.1287/mnsc.1120.1641",
+   "title": "Robust Solutions of Optimization Problems Affected by Uncertain Probabilities",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aharon Ben‐Tal",
+    "Dick den Hertog",
+    "Anja M. B. De Waegenaere",
+    "Bertrand Melenberg",
+    "Gijs Rennen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2968009374",
+   "doi": "10.5802/ojmo.15",
+   "title": "Frameworks and Results in Distributionally Robust Optimization",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hamed Rahimian",
+    "Sanjay Mehrotra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2245625259",
+   "doi": "10.1117/12.477378",
+   "title": "Measuring colorfulness in natural images",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Hasler",
+    "Sabine E. Susstrunk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169200297",
+   "doi": "",
+   "title": "langid.py: An Off-the-shelf Language Identification Tool",
+   "year": 2012,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marco Lui",
+    "Timothy Baldwin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969738732",
+   "doi": "10.1287/educ.2019.0198",
+   "title": "Wasserstein Distributionally Robust Optimization: Theory and Applications in Machine Learning",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Kühn",
+    "Peyman Mohajerin Esfahani",
+    "Viet Anh Nguyen",
+    "Soroosh Shafieezadeh-Abadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2804815760",
+   "doi": "10.48550/arxiv.1806.08010",
+   "title": "Fairness Without Demographics in Repeated Loss Minimization",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tatsunori Hashimoto",
+    "Megha Srivastava",
+    "Hongseok Namkoong",
+    "Percy Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166510965",
+   "doi": "10.48550/arxiv.2107.09044",
+   "title": "Just Train Twice: Improving Group Robustness without Training Group Information",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Evan Zheran Liu",
+    "Behzad Haghgoo",
+    "Annie Chen",
+    "Aditi Raghunathan",
+    "Pang Wei Koh",
+    "Shiori Sagawa",
+    "Percy Liang",
+    "Chelsea Finn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2896534181",
+   "doi": "10.1214/20-aos2004",
+   "title": "Learning models with uniform performance via distributionally robust optimization",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "John C. Duchi",
+    "Hongseok Namkoong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122717603",
+   "doi": "10.1503/cmaj.110977",
+   "title": "Missing covariate data in clinical research: when and when not to use the missing-indicator method for analysis",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rolf H. H. Groenwold",
+    "Ian R. White",
+    "A. Rogier T. Donders",
+    "James Robert Carpenter",
+    "Douglas G. Altman",
+    "Karel G.M. Moons"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1487404723",
+   "doi": "10.1287/10-ssy011",
+   "title": "Solving Variational Inequalities with Stochastic Mirror-Prox Algorithm",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Anatoli Juditsky",
+    "Arkadi S. Nemirovski",
+    "Claire Tauvel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081316950",
+   "doi": "10.1007/s10107-006-0034-z",
+   "title": "Dual extrapolation and its applications to solving variational inequalities and related problems",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yurii E. Nesterov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2564590721",
+   "doi": "",
+   "title": "Stochastic Gradient Methods for Distributionally Robust Optimization with f-divergences",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hongseok Namkoong",
+    "John C. Duchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3136184814",
+   "doi": "10.24963/ijcai.2021/619",
+   "title": "Automated Fact-Checking for Assisting Human Fact-Checkers",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Preslav Nakov",
+    "David P. A. Corney",
+    "Maram Hasanain",
+    "Firoj Alam",
+    "Tamer Elsayed",
+    "Alberto Barrón‐Cedeño",
+    "Paolo Papotti",
+    "Shaden Shaar",
+    "Giovanni Da San Martino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3102576821",
+   "doi": "10.48550/arxiv.2010.05893",
+   "title": "Large-Scale Methods for Distributionally Robust Optimization",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Levy, Daniel",
+    "Yair Carmon",
+    "John C. Duchi",
+    "Aaron Sidford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030648110",
+   "doi": "",
+   "title": "Fakeddit: A New Multimodal Benchmark Dataset for Fine-grained Fake News Detection.",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kai Nakamura",
+    "Sharon Levy",
+    "William Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773666902",
+   "doi": "10.1007/s13735-017-0143-x",
+   "title": "Detection and visualization of misleading content on Twitter",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christina Boididou",
+    "Symeon Papadopoulos",
+    "Markos Zampoglou",
+    "Lazaros Apostolidis",
+    "Olga Papadopoulou",
+    "Ioannis Yiannis Kompatsiaris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122770142",
+   "doi": "",
+   "title": "Consistent Binary Classification with Generalized Performance Metrics",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sanmi Koyejo",
+    "Nagarajan Natarajan",
+    "Pradeep Ravikumar",
+    "Inderjit S. Dhillon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969951231",
+   "doi": "10.48550/arxiv.1908.08465",
+   "title": "On the convergence of single-call stochastic extra-gradient methods",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yu-Guan Hsieh",
+    "Franck Iutzeler",
+    "Jérôme Malick",
+    "Panayotis Mertikopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970789589",
+   "doi": "10.18653/v1/d19-1432",
+   "title": "Distributionally Robust Language Modeling",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yonatan Oren",
+    "Shiori Sagawa",
+    "Tatsunori Hashimoto",
+    "Percy Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970528279",
+   "doi": "10.18653/v1/d19-1216",
+   "title": "Fact-Checking Meets Fauxtography: Verifying Claims About Images",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dimitrina Zlatkova",
+    "Preslav Nakov",
+    "Ivan Kolev Koychev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154319048",
+   "doi": "10.1007/s10589-014-9723-3",
+   "title": "Mirror Prox algorithm for multi-term composite minimization and semi-separable problems",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Niao He",
+    "Anatoli Juditsky",
+    "Arkadi S. Nemirovski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4241727697",
+   "doi": "10.1080/01621459.1937.10503522",
+   "title": "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance",
+   "year": 1937,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Milton Friedman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196268181",
+   "doi": "10.1162/tacl_a_00454",
+   "title": "A Survey on Automated Fact-Checking",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhijiang Guo",
+    "Michael Schlichtkrull",
+    "Andreas Vlachos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4287200699",
+   "doi": "10.63317/4fhqtpvii3vg",
+   "title": "XLM-T: Multilingual Language Models in Twitter for Sentiment Analysis and Beyond",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Francesco Barbieri",
+    "Luis Espinosa-Anke",
+    "José Camacho-Collados"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210872821",
+   "doi": "10.48550/arxiv.2110.14503",
+   "title": "Simple data balancing achieves competitive worst-group-accuracy",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Badr Youbi Idrissi",
+    "Martín Arjovsky",
+    "Mohammad Pezeshki",
+    "David López-Paz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383860112",
+   "doi": "10.1145/3539618.3591879",
+   "title": "End-to-End Multimodal Fact-Checking and Explanation Generation: A Challenging Dataset and Models",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Barry Menglong Yao",
+    "Aditya Shah",
+    "Lichao Sun",
+    "Jin-Hee Cho",
+    "Lifu Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4284669411",
+   "doi": "10.1145/3477495.3531744",
+   "title": "MuMiN: A Large-Scale Multilingual Multimodal Fact-Checked Misinformation Social Network Dataset",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dan Saattrup Nielsen",
+    "Ryan McConville"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130346318",
+   "doi": "10.1016/j.knosys.2026.115578",
+   "title": "EFSRNet: Multi-scale exposure normalization and dual-branch aggregation for overexposed face super-resolution",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shengying Yang",
+    "Xiangyu Ren",
+    "Bingxin Zha",
+    "Qiqi Bao",
+    "Boyang Feng",
+    "Zhiwang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7135425262",
+   "doi": "10.1016/j.ymssp.2026.114123",
+   "title": "Unsupervised deep learning framework for damage identification under ambient excitations: trait of damage localization and demonstrative applications",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinwen Huang",
+    "Zhimeng Huang",
+    "Chunhui Xie",
+    "Yufeng Zhang",
+    "Wiesław Mieczysław Ostachowicz",
+    "Maosen Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7127447999",
+   "doi": "10.1016/j.esr.2026.102097",
+   "title": "Dynamic evolution and frontiers of energy decentralization research: A bibliometric-based review",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fengfu Mao",
+    "Jing Lin",
+    "Yuqiao Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7212156882",
+   "doi": "10.3390/math14183283",
+   "title": "Multi-Algorithm Optimization of Explanation Stability in Ensemble Learning for Human Capital Attrition Risk Prediction",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zihe Qi",
+    "Ziwei Chen",
+    "Fan Si"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172667408",
+   "doi": "10.18653/v1/2021.acl-short.86",
+   "title": "X-Fact: A New Benchmark Dataset for Multilingual Fact Checking",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ashim Gupta",
+    "Vivek Srikumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293261942",
+   "doi": "10.1145/3487553.3524650",
+   "title": "Leveraging Intra and Inter Modality Relationship for Multimodal Fake News Detection",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shivangi Singhal",
+    "Tanisha Pandey",
+    "Saksham Mrig",
+    "Rajiv Ratn Shah",
+    "Ponnurangam Kumaraguru"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160109436",
+   "doi": "10.1016/j.chaos.2026.118375",
+   "title": "Self-organized logic inference through 2-satisfiability dynamics in neural energy systems",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yueling Guo",
+    "Nur Ezlin Zamri",
+    "Alyaa Alway",
+    "Suad Abdeen",
+    "Mohd Shareduwan Mohd Kasihmuddin",
+    "Jia Li",
+    "Mohd. Asyraf Mansor",
+    "Yunjie Chang",
+    "Qianhong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411135287",
+   "doi": "10.1080/10941665.2025.2511781",
+   "title": "Tourist perception of city marketing quality: scale development and validation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yingyan Liu",
+    "Yaxuan Chen",
+    "Keru Peng",
+    "Fan Si"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210863835",
+   "doi": "10.1109/scset55041.2022.00060",
+   "title": "A New Forest Fire Risk Rating Forecast Model Based on XGBoost",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenkai Yan",
+    "Jie Ren",
+    "Jianyuan Feng",
+    "Yi Duan",
+    "Changning Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226432351",
+   "doi": "10.1109/mlbdbi54094.2021.00015",
+   "title": "Forest Fire Risk Forecast Method with Pseudo Label Based on Semi-supervised Learning",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Changning Wei",
+    "Chenxu Guo",
+    "Wenkai Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399095812",
+   "doi": "10.1007/s11356-024-33687-y",
+   "title": "Reassessing determinants of urban energy intensity in China: insights from controllable and uncontrollable factors",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bowen Xiao",
+    "Xiaodan Guo",
+    "Fan Si"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3217301090",
+   "doi": "10.1155/2021/6149746",
+   "title": "Research on the Influence Mechanism of the Across-Industrial-Chain Investment Speed on Innovation Performance of AI Enterprises: Improvement Path of Artificial Intelligence Technology Application",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yan Chen",
+    "Fan Si",
+    "Xiying Lu",
+    "Xin Li"
+   ]
+  }
+ ]
+}

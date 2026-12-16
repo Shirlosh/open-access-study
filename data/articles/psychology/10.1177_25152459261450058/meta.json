@@ -1,0 +1,921 @@
+{
+ "doi": "10.1177/25152459261450058",
+ "key": "10.1177_25152459261450058",
+ "field": "psychology",
+ "journal": "Advances in Methods and Practices in Psychological Science",
+ "title": "Mind the Gap: A Practical Guide for Effectively Addressing Missing Data in Moderation Analysis",
+ "publication_date": "2026-10-01",
+ "authors": [
+  "Guyin Zhang",
+  "Amanda Jane Fairchild",
+  "Brian Keller",
+  "Dexin Shi"
+ ],
+ "openalex_id": "https://openalex.org/W7225311325",
+ "publisher": "SAGE Publications",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225311325.pdf",
+ "words": 8066,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "e_1_3_5_2_1",
+   "doi": "10.1037/0021-9010.90.1.94",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Aguinis H. Beaty J. C. Boik R. J. Pierce C. A. (2005). Effect size and power in assessing moderating effects of categorical variables using multiple regression: A 30-year review. Journal of Applied Psychology 90(1) 94–107. https://doi.org/10.1037/0021-9010.90.1.94"
+  },
+  {
+   "n": 2,
+   "key": "e_1_3_5_3_1",
+   "doi": "",
+   "author": "Aiken L. S.",
+   "year": "1991",
+   "title": "Multiple regression: Testing and interpreting interactions",
+   "unstructured": "Aiken L. S., West S. G., Reno R. R. (1991). Multiple regression: Testing and interpreting interactions. Sage."
+  },
+  {
+   "n": 3,
+   "key": "e_1_3_5_4_1",
+   "doi": "10.1037/met0000584",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Alacam E. Enders C. K. Du H. Keller B. T. (2025). A factored regression model for composite scores with item-level missing data. Psychological Methods 30(3) 462–481. https://doi.org/10.1037/met0000584"
+  },
+  {
+   "n": 4,
+   "key": "e_1_3_5_5_1",
+   "doi": "10.2307/271029",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Allison P. D. (1987). Estimation of linear models with incomplete data. Sociological Methodology 17 71–103. https://www.jstor.org/stable/271029"
+  },
+  {
+   "n": 5,
+   "key": "e_1_3_5_6_1",
+   "doi": "",
+   "author": "Arbuckle J. L.",
+   "year": "1996",
+   "title": "Advanced structural equation modeling",
+   "unstructured": "Arbuckle J. L. (1996). Full information estimation in the presence of incomplete data. In Marcoulides G. A., Schumacker R. E. (Eds.), Advanced structural equation modeling (pp. 243–277). Psychology Press."
+  },
+  {
+   "n": 6,
+   "key": "e_1_3_5_7_1",
+   "doi": "10.1037/0022-3514.51.6.1173",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Baron R. M. Kenny D. A. (1986). The moderator–mediator variable distinction in social psychological research: Conceptual strategic and statistical considerations. Journal of Personality and Social Psychology 51(6) 1173–1182. https://doi.org/10.1037/0022-3514.51.6.1173"
+  },
+  {
+   "n": 7,
+   "key": "e_1_3_5_8_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bartlett J. Keogh R. Bonneville E. F. Ekstrøm C. T. (2021). Package ‘smcfcs’ [Computer software]. https://cran.r-project.org/web/packages/smcfcs/smcfcs.pdf"
+  },
+  {
+   "n": 8,
+   "key": "e_1_3_5_9_1",
+   "doi": "10.1177/1536867x1501500206",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bartlett J. W. Morris T. P. (2015). Multiple imputation of covariates by substantive-model compatible fully conditional specification. The Stata Journal 15(2) 437–456. https://doi.org/10.1177/1536867X1501500206"
+  },
+  {
+   "n": 9,
+   "key": "e_1_3_5_10_1",
+   "doi": "10.1207/s15327906mbr4003_5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bauer D. J. Curran P. J. (2005). Probing interactions in fixed and multilevel regression: Inferential and graphical techniques. Multivariate Behavioral Research 40(3) 373–400. https://doi.org/10.1207/s15327906mbr4003_5"
+  },
+  {
+   "n": 10,
+   "key": "e_1_3_5_11_1",
+   "doi": "10.1093/aje/kwq260",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Burgette L. F. Reiter J. P. (2010). Multiple imputation for missing data via sequential regression trees. American Journal of Epidemiology 172(9) 1070–1076. https://doi.org/10.1093/aje/kwq260"
+  },
+  {
+   "n": 11,
+   "key": "e_1_3_5_12_1",
+   "doi": "10.1037/0033-2909.98.2.310",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Cohen S. Wills T. A. (1985). Stress social support and the buffering hypothesis. Psychological Bulletin 98(2) 310–357. https://doi.org/10.1037/0033-2909.98.2.310"
+  },
+  {
+   "n": 12,
+   "key": "e_1_3_5_13_1",
+   "doi": "10.1080/00273171.2021.1874259",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Du H. Enders C. Keller B. T. Bradbury T. N. Karney B. R. (2022). A Bayesian latent variable selection model for nonignorable missingness. Multivariate Behavioral Research 57(2–3) 478–512. https://doi.org/10.1080/00273171.2021.1874259"
+  },
+  {
+   "n": 13,
+   "key": "e_1_3_5_14_1",
+   "doi": "10.1016/j.brat.2016.11.008",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Enders C. K. (2017). Multiple imputation as a flexible tool for missing data handling in clinical research. Behaviour Research and Therapy 98 4–18. https://doi.org/10.1016/j.brat.2016.11.008"
+  },
+  {
+   "n": 14,
+   "key": "e_1_3_5_15_1",
+   "doi": "",
+   "author": "Enders C. K.",
+   "year": "2022",
+   "title": "Applied missing data analysis",
+   "unstructured": "Enders C. K. (2022). Applied missing data analysis (2nd ed.). The Guilford Press."
+  },
+  {
+   "n": 15,
+   "key": "e_1_3_5_16_1",
+   "doi": "10.1037/met0000563",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Enders C. K. (2025). Missing data: An update on the state of the art. Psychological Methods 30(2) 322–339. https://doi.org/10.1037/met0000563"
+  },
+  {
+   "n": 16,
+   "key": "e_1_3_5_17_1",
+   "doi": "10.1037/a0035314",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Enders C. K. Baraldi A. N. Cham H. (2014). Estimating interaction effects with incomplete predictor variables. Psychological Methods 19(1) 39–55. https://doi.org/10.1037/a0035314"
+  },
+  {
+   "n": 17,
+   "key": "e_1_3_5_18_1",
+   "doi": "10.1080/10705511.2011.532695",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Enders C. K. Gottschall A. C. (2011). Multiple imputation strategies for multiple group structural equation models. Structural Equation Modeling: A Multidisciplinary Journal 18(1) 35–54. https://doi.org/10.1080/10705511.2011.532695"
+  },
+  {
+   "n": 18,
+   "key": "e_1_3_5_19_1",
+   "doi": "10.1007/s12144-022-04213-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Espino E. Guarini A. Del Rey R. (2023). Effective coping with cyberbullying in boys and girls: The mediating role of self-awareness responsible decision-making and social support. Current Psychology 42(36) 32134–32146. https://doi.org/10.1007/s12144-022-04213-5"
+  },
+  {
+   "n": 19,
+   "key": "e_1_3_5_20_1",
+   "doi": "10.1146/annurev.psych.58.110405.085530",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Graham J. W. (2009). Missing data analysis: Making it work in the real world. Annual Review of Psychology 60(1) 549–576. https://doi.org/10.1146/annurev.psych.58.110405.085530"
+  },
+  {
+   "n": 20,
+   "key": "e_1_3_5_21_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Guo J. Gabry J. Goodrich B. Weber S. Lee D. Sakrejda K. Martin M. Sklyar O. Oehlschlaegel-Akiyoshi J. Maddock J. Bristow P. Agrawal N. Kormanyos C. Steve B. (2020). Package ‘rstan’ [Computer software]. https://cran.r-project.org/web/packages/rstan/rstan.pdf"
+  },
+  {
+   "n": 21,
+   "key": "e_1_3_5_22_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Honaker J. King G. Blackwel M. (2021). Package ‘Amelia’ [Computer software]. https://cran.r-project.org/web/packages/Amelia/Amelia.pdf"
+  },
+  {
+   "n": 22,
+   "key": "e_1_3_5_23_1",
+   "doi": "10.1007/bf02288864",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Johnson P. O. Fay L. C. (1950). The Johnson-Neyman technique its theory and application. Psychometrika 15(4) 349–367. https://doi.org/10.1007/BF02288864"
+  },
+  {
+   "n": 23,
+   "key": "e_1_3_5_24_1",
+   "doi": "10.3390/psych4010002",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Keller B. T. (2021). An introduction to factored regression models with Blimp. Psych 4(1) 10–37. https://doi.org/10.3390/psych4010002"
+  },
+  {
+   "n": 24,
+   "key": "e_1_3_5_25_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Keller B. T. Enders C. K. (2023). Blimp user’s guide (Version 3). www.appliedmissingdata.com/blimp"
+  },
+  {
+   "n": 25,
+   "key": "e_1_3_5_26_1",
+   "doi": "10.1037/met0000381",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lee T. Shi D. (2021). A comparison of full information maximum likelihood and multiple imputation in structural equation modeling with missing data. Psychological Methods 26(4) 466–485. https://doi.org/10.1037/met0000381"
+  },
+  {
+   "n": 26,
+   "key": "e_1_3_5_27_1",
+   "doi": "10.1037/met0000443",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Levy R. McNeish D. (2023). Perspectives on Bayesian inference and their implications for data analysis. Psychological Methods 28(3) 719–739. https://doi.org/10.1037/met0000443"
+  },
+  {
+   "n": 27,
+   "key": "e_1_3_5_28_1",
+   "doi": "10.1002/9781119013563",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Little R. J. A. Rubin D. B. (2002). Statistical analysis with missing data. John Wiley & Sons. https://doi.org/10.1002/9781119013563"
+  },
+  {
+   "n": 28,
+   "key": "e_1_3_5_29_1",
+   "doi": "10.1080/00273171.2019.1640104",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lüdtke O. Robitzsch A. West S. G. (2020). Analysis of interactions and nonlinear effects with missing data: A factored regression modeling approach using maximum likelihood estimation. Multivariate Behavioral Research 55(3) 361–381. https://doi.org/10.1080/00273171.2019.1640104"
+  },
+  {
+   "n": 29,
+   "key": "e_1_3_5_30_1",
+   "doi": "10.1080/00273171.2015.1068157",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Mazza G. L. Enders C. K. Ruehlman L. S. (2015). Addressing item-level missing data: A comparison of proration and full information maximum likelihood estimation. Multivariate Behavioral Research 50(5) 504–519. https://doi.org/10.1080/00273171.2015.1068157"
+  },
+  {
+   "n": 30,
+   "key": "e_1_3_5_31_1",
+   "doi": "10.1214/ss/1177010269",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Meng X.-L. (1994). Multiple-imputation inferences with uncongenial sources of input. Statistical Science 9 538–558. https://www.jstor.org/stable/2246252"
+  },
+  {
+   "n": 31,
+   "key": "e_1_3_5_32_1",
+   "doi": "10.1177/1094428114548590",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Newman D. A. (2014). Missing data: Five practical guidelines. Organizational Research Methods 17(4) 372–411. https://doi.org/10.1177/109442811454859"
+  },
+  {
+   "n": 32,
+   "key": "e_1_3_5_33_1",
+   "doi": "10.1093/schbul/10.2.300",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nuechterlein K. H. Dawson M. E. (1984). A heuristic vulnerability/stress model of schizophrenic episodes. Schizophrenia Bulletin 10(2) 300–312. https://doi.org/10.1093/schbul/10.2.300"
+  },
+  {
+   "n": 33,
+   "key": "e_1_3_5_34_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Plummer M. (2019). Package ‘rjags’ [Computer software]. https://mcmc-jags.sourceforge.io"
+  },
+  {
+   "n": 34,
+   "key": "e_1_3_5_35_1",
+   "doi": "10.1007/s11336-022-09895-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rabe-Hesketh S. Skrondal A. (2023). Ignoring non-ignorable missingness. Psychometrika 88(1) 31–50. https://doi.org/10.1007/s11336-022-09895-1"
+  },
+  {
+   "n": 35,
+   "key": "e_1_3_5_36_1",
+   "doi": "10.1093/biomet/63.3.581",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rubin D. B. (1976). Inference and missing data. Biometrika 63(3) 581–592. https://doi.org/10.1093/biomet/63.3.581"
+  },
+  {
+   "n": 36,
+   "key": "e_1_3_5_37_1",
+   "doi": "10.1002/9780470316696",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rubin D. B. (1987). Multiple imputation for nonresponse in surveys. John Wiley & Sons. https://doi.org/10.1002/9780470316696"
+  },
+  {
+   "n": 37,
+   "key": "e_1_3_5_38_1",
+   "doi": "10.1080/10705511.2014.882692",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Savalei V. Falk C. F. (2014). Robust two-stage approach outperforms robust full information maximum likelihood with incomplete nonnormal data. Structural Equation Modeling: A Multidisciplinary Journal 21(2) 280–302. https://doi.org/10.1080/10705511.2014.882692"
+  },
+  {
+   "n": 38,
+   "key": "e_1_3_5_39_1",
+   "doi": "10.3102/1076998617694880",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Savalei V. Rhemtulla M. (2017). Normal theory two-stage ML estimator when data are missing at the item level. Journal of Educational and Behavioral Statistics 42(4) 405–431. https://doi.org/10.3102/1076998617694880"
+  },
+  {
+   "n": 39,
+   "key": "e_1_3_5_40_1",
+   "doi": "10.1186/1471-2288-12-46",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Seaman S. R. Bartlett J. W. White I. R. (2012). Multiple imputation of missing covariates with non-lineareffects and interactions: An evaluation of statistical methods. BMC Medical Research Methodology 12(1) Article 46. https://doi.org/10.1186/1471-2288-12-46"
+  },
+  {
+   "n": 40,
+   "key": "e_1_3_5_41_1",
+   "doi": "10.1111/j.1467-9531.2009.01215.x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Von Hippel P. T. (2009). How to impute interactions squares and other transformed variables. Sociological Methodology 39(1) 265–291. https://doi.org/10.1111/j.1467-9531.2009.01215.x"
+  },
+  {
+   "n": 41,
+   "key": "#cr-split#-e_1_3_5_42_1.1",
+   "doi": "10.21105/joss.01686",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wickham H. Averick M. Bryan J. Chang W. McGowan L. D. A. François R. Grolemund G. Hayes A. Henry L. Hester J. (2019). Welcome to the Tidyverse. Journal of Open Source Software 4"
+  },
+  {
+   "n": 42,
+   "key": "#cr-split#-e_1_3_5_42_1.2",
+   "doi": "10.21105/joss.01686",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "(43) Article 1686. https://doi.org/10.21105/joss.01686"
+  },
+  {
+   "n": 43,
+   "key": "e_1_3_5_43_1",
+   "doi": "10.1016/j.jmva.2013.11.006",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yuan K.-H. Savalei V. (2014). Consistency bias and efficiency of the normal-distribution-based MLE: The role of auxiliary variables. Journal of Multivariate Analysis 124 353–370. https://doi.org/10.1016/j.jmva.2013.11.006"
+  },
+  {
+   "n": 44,
+   "key": "e_1_3_5_44_1",
+   "doi": "10.1007/s11336-012-9282-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yuan K.-H. Zhang Z. Y. (2012). Robust structural equation modeling with missing data and auxiliary variables. Psychometrika 77(4) 803–826. https://doi.org/10.1007/s11336-012-9282-4"
+  },
+  {
+   "n": 45,
+   "key": "e_1_3_5_45_1",
+   "doi": "10.1177/25152459261416497",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang G. Chen L. Shi D. (2026). Handling item-level missing data in linear regression: A tutorial. Advances in Methods and Practices in Psychological Science 9(1). https://doi.org/10.1177/25152459261416497"
+  },
+  {
+   "n": 46,
+   "key": "e_1_3_5_46_1",
+   "doi": "10.1037/met0000104",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang Q. Wang L. (2017). Moderation analysis with missing data in the predictors. Psychological Methods 22(4) 649–666. https://doi.org/10.1037/met0000104"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1971440513",
+   "doi": "10.1037/0022-3514.51.6.1173",
+   "title": "The moderator-mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations.",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Reuben M. Baron",
+    "David A. Kenny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023241526",
+   "doi": "",
+   "title": "Multiple regression : testing and interpreting interactions",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leona S. Aiken",
+    "Stephen G. West",
+    "Raymond R. Reno"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055461003",
+   "doi": "10.1037/0033-2909.98.2.310",
+   "title": "Stress, social support, and the buffering hypothesis.",
+   "year": 1985,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sheldon Cohen",
+    "Thomas A. Wills"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990427812",
+   "doi": "10.21105/joss.01686",
+   "title": "Welcome to the Tidyverse",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hadley Wickham",
+    "Mara Averick",
+    "Jennifer Bryan",
+    "Winston Chang",
+    "Lucy D’Agostino McGowan",
+    "Romain François",
+    "Garrett Grolemund",
+    "Alex Hayes",
+    "Lionel Henry",
+    "Jim Hester"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118502261",
+   "doi": "10.1002/9780470316696",
+   "title": "Multiple Imputation for Nonresponse in Surveys",
+   "year": 1987,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Donald B. Rubin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2480680997",
+   "doi": "10.1002/9781119013563",
+   "title": "Statistical Analysis with Missing Data",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roderick J. A. Little",
+    "Donald B. Rubin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100358124",
+   "doi": "10.1093/biomet/63.3.581",
+   "title": "Inference and Missing Data",
+   "year": 1976,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Donald B. Rubin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2116814040",
+   "doi": "10.1146/annurev.psych.58.110405.085530",
+   "title": "Missing Data Analysis: Making It Work in the Real World",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. A. Graham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047813468",
+   "doi": "10.1177/1094428114548590",
+   "title": "Missing Data: Five Practical Guidelines",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel A. Newman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003258289",
+   "doi": "10.1207/s15327906mbr4003_5",
+   "title": "Probing Interactions in Fixed and Multilevel Regression: Inferential and Graphical Techniques",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Bauer",
+    "Patrick J. Curran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2802250175",
+   "doi": "",
+   "title": "Full Information Estimation in the Presence of Incomplete Data",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James L. Arbuckle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996179164",
+   "doi": "10.1037/0021-9010.90.1.94",
+   "title": "Effect Size and Power in Assessing Moderating Effects of Categorical Variables Using Multiple Regression: A 30-Year Review.",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Herman Aguinis",
+    "James C. Beaty",
+    "Robert J. Boik",
+    "Charles A. Pierce"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2124060650",
+   "doi": "10.1093/schbul/10.2.300",
+   "title": "A Heuristic Vulnerability/Stress Model of Schizophrenic Episodes",
+   "year": 1984,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Keith H. Nuechterlein",
+    "Michael E. Dawson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1573084488",
+   "doi": "10.1214/ss/1177010269",
+   "title": "Multiple-Imputation Inferences with Uncongenial Sources of Input",
+   "year": 1994,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiao‐Li Meng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078346832",
+   "doi": "10.1007/bf02288864",
+   "title": "The Johnson-Neyman Technique, its Theory and Application",
+   "year": 1950,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Palmer O. Johnson",
+    "Leo C. Fay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997241682",
+   "doi": "10.1111/j.1467-9531.2009.01215.x",
+   "title": "8. How to Impute Interactions, Squares, and other Transformed Variables",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul T. von Hippel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2556400449",
+   "doi": "10.1016/j.brat.2016.11.008",
+   "title": "Multiple imputation as a flexible tool for missing data handling in clinical research",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Craig K. Enders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169076391",
+   "doi": "10.1093/aje/kwq260",
+   "title": "Multiple Imputation for Missing Data via Sequential Regression Trees",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lane F. Burgette",
+    "Jerome P. Reiter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3122684892",
+   "doi": "10.1037/met0000381",
+   "title": "A comparison of full information maximum likelihood and multiple imputation in structural equation modeling with missing data.",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Taehun Lee",
+    "Dexin Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327583116",
+   "doi": "10.1037/met0000563",
+   "title": "Missing data: An update on the state of the art.",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Craig K. Enders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043340809",
+   "doi": "10.2307/271029",
+   "title": "Estimation of Linear Models with Incomplete Data",
+   "year": 1987,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul D. Allison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2184820093",
+   "doi": "10.1080/00273171.2015.1068157",
+   "title": "Addressing Item-Level Missing Data: A Comparison of Proration and Full Information Maximum Likelihood Estimation",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gina L. Mazza",
+    "Craig K. Enders",
+    "Linda S. Ruehlman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057777484",
+   "doi": "10.1186/1471-2288-12-46",
+   "title": "Multiple imputation of missing covariates with non-linear effects and interactions: an evaluation of statistical methods",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shaun R. Seaman",
+    "Jonathan W. Bartlett",
+    "Ian R. White"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130326837",
+   "doi": "10.1177/25152459261416497",
+   "title": "Handling Item-Level Missing Data in Linear Regression: A Tutorial",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guyin Zhang",
+    "Lihan Chen",
+    "Dexin Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073905286",
+   "doi": "10.1080/10705511.2011.532695",
+   "title": "Multiple Imputation Strategies for Multiple Group Structural Equation Models",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Craig K. Enders",
+    "Amanda C. Gottschall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200126060",
+   "doi": "10.1037/met0000443",
+   "title": "Perspectives on Bayesian inference and their implications for data analysis.",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roy Levy",
+    "Daniel McNeish"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2316758145",
+   "doi": "10.1037/a0035314",
+   "title": "Estimating interaction effects with incomplete predictor variables.",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Craig K. Enders",
+    "Amanda N. Baraldi",
+    "Heining Cham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1940841120",
+   "doi": "10.1177/1536867x1501500206",
+   "title": "Multiple Imputation of Covariates by Substantive-model Compatible Fully Conditional Specification",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jonathan W. Bartlett",
+    "Tim Peter Morris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313826034",
+   "doi": "10.1007/s12144-022-04213-5",
+   "title": "Effective coping with cyberbullying in boys and girls: the mediating role of self-awareness, responsible decision-making, and social support",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Esperanza Espino",
+    "Annalisa Guarini",
+    "Rosario Del Rey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2555697719",
+   "doi": "10.1037/met0000104",
+   "title": "Moderation analysis with missing data in the predictors.",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qian Zhang",
+    "Lijuan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996072914",
+   "doi": "10.1080/10705511.2014.882692",
+   "title": "Robust Two-Stage Approach Outperforms Robust Full Information Maximum Likelihood With Incomplete Nonnormal Data",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Victoria Savalei",
+    "Carl F. Falk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2127113155",
+   "doi": "10.1007/s11336-012-9282-4",
+   "title": "Robust Structural Equation Modeling with Missing Data and Auxiliary Variables",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ke‐Hai Yuan",
+    "Zhiyong Johnny Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378215793",
+   "doi": "10.1037/met0000584",
+   "title": "A factored regression model for composite scores with item-level missing data.",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Egamaria Alacam",
+    "Craig K. Enders",
+    "Han Du",
+    "Brian T Keller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127505053",
+   "doi": "10.1080/00273171.2021.1874259",
+   "title": "A Bayesian Latent Variable Selection Model for Nonignorable Missingness",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Han Du",
+    "Craig K. Enders",
+    "Brian T Keller",
+    "Thomas N. Bradbury",
+    "Benjamin R. Karney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312066611",
+   "doi": "10.1007/s11336-022-09895-1",
+   "title": "Ignoring Non-ignorable Missingness",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sophia Rabe‐Hesketh",
+    "Anders Skrondal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966518060",
+   "doi": "10.1016/j.jmva.2013.11.006",
+   "title": "Consistency, bias and efficiency of the normal-distribution-based MLE: The role of auxiliary variables",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ke‐Hai Yuan",
+    "Victoria Savalei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2966008115",
+   "doi": "10.1080/00273171.2019.1640104",
+   "title": "Analysis of Interactions and Nonlinear Effects with Missing Data: A Factored Regression Modeling Approach Using Maximum Likelihood Estimation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Oliver Lüdtke",
+    "Alexander Robitzsch",
+    "Stephen G. West"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205108443",
+   "doi": "10.3390/psych4010002",
+   "title": "An Introduction to Factored Regression Models with Blimp",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brian T Keller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2753556883",
+   "doi": "10.3102/1076998617694880",
+   "title": "Normal Theory Two-Stage ML Estimator When Data Are Missing at the Item Level",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Victoria Savalei",
+    "Mijke Rhemtulla"
+   ]
+  }
+ ]
+}

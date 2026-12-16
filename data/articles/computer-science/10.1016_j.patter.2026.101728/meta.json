@@ -1,0 +1,899 @@
+{
+ "doi": "10.1016/j.patter.2026.101728",
+ "key": "10.1016_j.patter.2026.101728",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "Decluttering tree models via quadratic unconstrained binary optimization",
+ "publication_date": "2026-12-01",
+ "authors": [
+  "Masayuki Ohzeki"
+ ],
+ "openalex_id": "https://openalex.org/W7241953186",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 11826,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101728_bib1",
+   "doi": "",
+   "author": "Ke",
+   "year": "2017",
+   "title": "Lightgbm: A highly efficient gradient boosting decision tree",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101728_bib2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lundberg, S.M., and Lee, S.I. (2017). A unified approach to interpreting model predictions. In Advances in Neural Information Processing Systems vol. 30."
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101728_bib3",
+   "doi": "10.1103/physreve.58.5355",
+   "author": "Kadowaki",
+   "year": "1998",
+   "title": "Quantum annealing in the transverse ising model",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101728_bib4",
+   "doi": "10.1126/science.284.5415.779",
+   "author": "Brooke",
+   "year": "1999",
+   "title": "Quantum annealing of a disordered magnet",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101728_bib5",
+   "doi": "10.1126/science.1057726",
+   "author": "Farhi",
+   "year": "2001",
+   "title": "A quantum adiabatic evolution algorithm applied to random instances of an np-complete problem",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101728_bib6",
+   "doi": "10.1038/nature10012",
+   "author": "Johnson",
+   "year": "2011",
+   "title": "Quantum annealing with manufactured spins",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101728_bib7",
+   "doi": "",
+   "author": "Neven",
+   "year": "2012",
+   "title": "Qboost: Large scale classifier training with adiabatic quantum optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101728_bib8",
+   "doi": "10.3389/fcomp.2019.00002",
+   "author": "Nishimura",
+   "year": "2019",
+   "title": "Item listing optimization for e-commerce websites based on diversity",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101728_bib9",
+   "doi": "",
+   "author": "Ide",
+   "year": "2022",
+   "title": "Sparse signal reconstruction with qubo formulation in l0-regularized linear regression",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101728_bib10",
+   "doi": "10.1038/s41598-025-21686-z",
+   "author": "Otsuka",
+   "year": "2025",
+   "title": "Filtering out mislabeled training instances using black-box optimization and quantum annealing",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101728_bib11",
+   "doi": "",
+   "author": "Kodama",
+   "year": "2024",
+   "title": "Ensemble learning using quantum annealing: a comparative study of qboost and black-box optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101728_bib12",
+   "doi": "10.1007/s10878-014-9734-0",
+   "author": "Kochenberger",
+   "year": "2014",
+   "title": "The unconstrained binary quadratic programming problem: a survey",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101728_bib13",
+   "doi": "10.1073/pnas.96.12.6745",
+   "author": "Alon",
+   "year": "1999",
+   "title": "Broad patterns of gene expression revealed by clustering analysis of tumor and normal colon tissues probed by oligonucleotide arrays",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101728_bib14",
+   "doi": "",
+   "author": "Guyon",
+   "year": "2004",
+   "title": "Result analysis of the nips 2003 feature selection challenge",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101728_bib15",
+   "doi": "10.1016/0893-6080(88)90023-8",
+   "author": "Gorman",
+   "year": "1988",
+   "title": "Analysis of hidden units in a layered network trained to classify sonar targets",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101728_bib16",
+   "doi": "10.5194/gmd-6-1157-2013",
+   "author": "Lucas",
+   "year": "2013",
+   "title": "Failure analysis of parameter-induced simulation crashes in climate models",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101728_bib17",
+   "doi": "",
+   "author": "Street",
+   "year": "1993",
+   "title": "Nuclear feature extraction for breast tumor diagnosis",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101728_bib18",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lohweg, V. (2012). Banknote Authentication. UCI Machine Learning Repository. https://doi.org/10.24432/C55P57."
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101728_bib19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hopkins, M., Reeber, E., Forman, G., and Suermondt, J. (1999). Spambase Data Set. UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/94/spambase."
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101728_bib20",
+   "doi": "10.1016/j.cell.2017.06.010",
+   "author": "Tsherniak",
+   "year": "2017",
+   "title": "Defining a cancer dependency map",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101728_bib21",
+   "doi": "10.1038/s41467-019-13805-y",
+   "author": "Dempster",
+   "year": "2019",
+   "title": "Agreement between two large pan-cancer crispr-cas9 gene dependency data sets",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101728_bib22",
+   "doi": "10.1038/s41467-021-21898-7",
+   "author": "Pacini",
+   "year": "2021",
+   "title": "Integrated cross-study datasets of genetic dependencies in cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101728_bib23",
+   "doi": "10.1038/ncomms14049",
+   "author": "Zheng",
+   "year": "2017",
+   "title": "Massively parallel digital transcriptional profiling of single cells",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101728_bib24",
+   "doi": "10.1186/s13059-017-1382-0",
+   "author": "Wolf",
+   "year": "2018",
+   "title": "SCANPY: large-scale single-cell gene expression data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101728_bib25",
+   "doi": "10.1016/j.cell.2016.11.048",
+   "author": "Adamson",
+   "year": "2016",
+   "title": "A multiplexed single-cell CRISPR screening platform enables systematic dissection of the unfolded protein response",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101728_bib26",
+   "doi": "10.1093/nar/gkw377",
+   "author": "Kuleshov",
+   "year": "2016",
+   "title": "Enrichr: a comprehensive gene set enrichment analysis web server 2016 update",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101728_bib27",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "author": "Liberzon",
+   "year": "2015",
+   "title": "The molecular signatures database hallmark gene set collection",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101728_bib28",
+   "doi": "10.1093/nar/gkac1000",
+   "author": "Szklarczyk",
+   "year": "2023",
+   "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101728_bib29",
+   "doi": "10.1038/s41587-020-0546-8",
+   "author": "Goldman",
+   "year": "2020",
+   "title": "Visualizing and interpreting cancer genomics data via the Xena platform",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101728_bib30",
+   "doi": "10.1016/j.cell.2015.05.044",
+   "author": "",
+   "year": "2015",
+   "title": "Genomic classification of cutaneous melanoma",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101728_bib31",
+   "doi": "10.1103/h49j-bsc6",
+   "author": "Maurizio",
+   "year": "2025",
+   "title": "Quantum computing for genomics: Conceptual challenges and practical perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101728_bib32",
+   "doi": "",
+   "author": "Fisher",
+   "year": "2019",
+   "title": "All models are wrong, but many are useful: Learning a variable’s importance by studying an entire class of prediction models simultaneously",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101728_bib33",
+   "doi": "10.1038/s42256-019-0138-9",
+   "author": "Lundberg",
+   "year": "2020",
+   "title": "From local explanations to global understanding with explainable ai for trees",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101728_bib34",
+   "doi": "10.1073/pnas.0506580102",
+   "author": "Subramanian",
+   "year": "2005",
+   "title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101728_bib35",
+   "doi": "10.1016/j.inffus.2004.04.004",
+   "author": "Brown",
+   "year": "2005",
+   "title": "Diversity creation methods: a survey and categorisation",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101728_bib36",
+   "doi": "10.1109/tpami.2013.159",
+   "author": "Johnson",
+   "year": "2014",
+   "title": "Learning nonlinear functions using regularized greedy forest",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101728_bib37",
+   "doi": "",
+   "author": "Pati",
+   "year": "1993",
+   "title": "Orthogonal matching pursuit: Recursive function approximation with applications to wavelet decomposition",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101728_bib38",
+   "doi": "",
+   "author": "Ohzeki",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2618851150",
+   "doi": "10.48550/arxiv.1705.07874",
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Scott Lundberg",
+    "Su‐In Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130410032",
+   "doi": "10.1073/pnas.0506580102",
+   "title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aravind Subramanian",
+    "Pablo Tamayo",
+    "Vamsi K. Mootha",
+    "Sayan Mukherjee",
+    "Benjamin L. Ebert",
+    "Michael A. Gillette",
+    "Amanda G. Paulovich",
+    "Scott L. Pomeroy",
+    "Todd R. Golub",
+    "Eric S. Lander"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768348081",
+   "doi": "",
+   "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Guolin Ke",
+    "Qi Meng",
+    "Thomas Finley",
+    "Taifeng Wang",
+    "Wei Chen",
+    "Weidong Ma",
+    "Qiwei Ye",
+    "Tie‐Yan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999615587",
+   "doi": "10.1038/s42256-019-0138-9",
+   "title": "From local explanations to global understanding with explainable AI for trees",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Lundberg",
+    "Gabriel Erion",
+    "Hugh Chen",
+    "Alex J. DeGrave",
+    "Jordan M. Prutkin",
+    "Bala G. Nair",
+    "Ronit Katz",
+    "Jonathan Himmelfarb",
+    "Nisha Bansal",
+    "Su‐In Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2214074259",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arthur Liberzon",
+    "Chet Birger",
+    "Helga Thorvaldsdóttir",
+    "Mahmoud Ghandi",
+    "Jill P. Mesirov",
+    "Pablo Tamayo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308834893",
+   "doi": "10.1093/nar/gkac1000",
+   "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Damian Szklarczyk",
+    "Rebecca L. Kirsch",
+    "Mikaela Koutrouli",
+    "Katerina C. Nastou",
+    "Farrokh Mehryary",
+    "Radja Hachilif",
+    "Annika L. Gable",
+    "Tao Fang",
+    "Nadezhda T. Doncheva",
+    "Sampo Pyysalo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2345356016",
+   "doi": "10.1093/nar/gkw377",
+   "title": "Enrichr: a comprehensive gene set enrichment analysis web server 2016 update",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maxim V. Kuleshov",
+    "Matthew R. Jones",
+    "Andrew D. Rouillard",
+    "Nicolas Fernandez",
+    "Qiaonan Duan",
+    "Zichen Wang",
+    "Simon Koplev",
+    "Sherry L. Jenkins",
+    "Kathleen M. Jagodnik",
+    "Alexander Lachmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2800392236",
+   "doi": "10.1186/s13059-017-1382-0",
+   "title": "SCANPY: large-scale single-cell gene expression data analysis",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "F. Alexander Wolf",
+    "Philipp Angerer",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951506174",
+   "doi": "10.1038/ncomms14049",
+   "title": "Massively parallel digital transcriptional profiling of single cells",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Grace X. Y. Zheng",
+    "Jessica M. Terry",
+    "Phillip Belgrader",
+    "Paul Ryvkin",
+    "Zachary Bent",
+    "Ryan Wilson",
+    "Solongo B. Ziraldo",
+    "Tobias D. Wheeler",
+    "Geoff P. McDermott",
+    "Junjie Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087684630",
+   "doi": "10.1073/pnas.96.12.6745",
+   "title": "Broad patterns of gene expression revealed by clustering analysis of tumor and normal colon tissues probed by oligonucleotide arrays",
+   "year": 1999,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Uri Saggie Alon",
+    "Naama Barkai",
+    "Daniel A. Notterman",
+    "Kurt Gish",
+    "Suzanne E. Ybarra",
+    "David H. Mack",
+    "Arnold Jay Levine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3028304854",
+   "doi": "10.1038/s41587-020-0546-8",
+   "title": "Visualizing and interpreting cancer genomics data via the Xena platform",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mary J. Goldman",
+    "Brian Craft",
+    "Mim Hastie",
+    "Kristupas Repečka",
+    "Fran McDade",
+    "Akhil Kamath",
+    "Ayan Banerjee",
+    "Yunhai Luo",
+    "Dave Rogers",
+    "Angela Norie Brooks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1950829641",
+   "doi": "10.1016/j.cell.2015.05.044",
+   "title": "Genomic Classification of Cutaneous Melanoma",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rehan Akbani",
+    "Kadir Caner Akdemir",
+    "Bülent Arman Aksoy",
+    "Monique Albert",
+    "Adrian Ally",
+    "Samirkumar B. Amin",
+    "Harindra Arachchi",
+    "Arshi Arora",
+    "J. Todd Auman",
+    "Brenda Ayala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2741508285",
+   "doi": "10.1016/j.cell.2017.06.010",
+   "title": "Defining a Cancer Dependency Map",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aviad Tsherniak",
+    "Francisca Vázquez",
+    "Philip G. Montgomery",
+    "Barbara A. Weir",
+    "Gregory V. Kryukov",
+    "Glenn S. Cowley",
+    "Stanley Gill",
+    "William F. Harrington",
+    "Sasha Pantel",
+    "John Michael Krill-Burger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983624953",
+   "doi": "10.1103/physreve.58.5355",
+   "title": "Quantum annealing in the transverse Ising model",
+   "year": 1998,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tadashi Kadowaki",
+    "Hidetoshi Nishimori"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105614108",
+   "doi": "10.1126/science.1057726",
+   "title": "A Quantum Adiabatic Evolution Algorithm Applied to Random Instances of an NP-Complete Problem",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Edward Farhi",
+    "Jeffrey Goldstone",
+    "Sam Gutmann",
+    "Joshua M. Lapan",
+    "A. P. Lundgren",
+    "Daniel Preda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024860775",
+   "doi": "10.1038/nature10012",
+   "title": "Quantum annealing with manufactured spins",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark W. Johnson",
+    "M. H. S. Amin",
+    "S. Gildert",
+    "Trevor M. Lanting",
+    "Firas Hamze",
+    "Neil G. Dickson",
+    "R. Harris",
+    "A. J. Berkley",
+    "J. Johansson",
+    "P. Bunyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2562947047",
+   "doi": "10.1016/j.cell.2016.11.048",
+   "title": "A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Britt Adamson",
+    "Thomas M. Norman",
+    "Marco Jost",
+    "Min Y. Cho",
+    "James K. Nuñez",
+    "Yuwen Chen",
+    "Jacqueline E. Villalta",
+    "Luke A. Gilbert",
+    "Max A. Horlbeck",
+    "Marco Y. Hein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976990135",
+   "doi": "10.1016/0893-6080(88)90023-8",
+   "title": "Analysis of hidden units in a layered network trained to classify sonar targets",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R.Paul Gorman",
+    "Terrence J. Sejnowski A B"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167055186",
+   "doi": "10.1016/j.inffus.2004.04.004",
+   "title": "Diversity creation methods: a survey and categorisation",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gavin Brown",
+    "Jeremy Wyatt",
+    "Rachel Harris",
+    "Xin Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065281378",
+   "doi": "10.1117/12.148698",
+   "title": "Nuclear feature extraction for breast tumor diagnosis",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "W. Nick Street",
+    "William H. Wolberg",
+    "Olvi L. Mangasarian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2067612530",
+   "doi": "10.1007/s10878-014-9734-0",
+   "title": "The unconstrained binary quadratic programming problem: a survey",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary A. Kochenberger",
+    "Jin‐Kao Hao",
+    "Fred Glover",
+    "Mark W. Lewis",
+    "Zhipeng Lü",
+    "Haibo Wang",
+    "Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152799677",
+   "doi": "",
+   "title": "Result Analysis of the NIPS 2003 Feature Selection Challenge",
+   "year": 2004,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Isabelle Guyon",
+    "Steve R. Gunn",
+    "Asa Ben‐Hur",
+    "Gideon Dror"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076112183",
+   "doi": "10.1126/science.284.5415.779",
+   "title": "Quantum Annealing of a Disordered Magnet",
+   "year": 1999,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "J. Brooke",
+    "D. Bitko",
+    "T. F.",
+    "T. F. Rosenbaum",
+    "G. Aeppli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134916687",
+   "doi": "10.1038/s41467-021-21898-7",
+   "title": "Integrated cross-study datasets of genetic dependencies in cancer",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Clare Pacini",
+    "Joshua M. Dempster",
+    "Isabella Boyle",
+    "Emanuel Gonçalves",
+    "Hanna Najgebauer",
+    "Emre Karakoç",
+    "Dieudonne J. van der Meer",
+    "Andrew S. Barthorpe",
+    "Howard W. Lightfoot",
+    "Patricia Jaaks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2994966800",
+   "doi": "10.1038/s41467-019-13805-y",
+   "title": "Agreement between two large pan-cancer CRISPR-Cas9 gene dependency data sets",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joshua M. Dempster",
+    "Clare Pacini",
+    "Sasha Pantel",
+    "Fiona M. Behan",
+    "Thomas M. Green",
+    "John Michael Krill-Burger",
+    "Charlotte Beaver",
+    "Scott T. Younger",
+    "Victor Zhivich",
+    "Hanna Najgebauer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149591630",
+   "doi": "10.1109/tpami.2013.159",
+   "title": "Learning Nonlinear Functions Using Regularized Greedy Forest",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rie Johnson",
+    "Tong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415719858",
+   "doi": "10.1103/h49j-bsc6",
+   "title": "Quantum Computing for Genomics: Conceptual Challenges and Practical Perspectives",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aurora Maurizio",
+    "Guglielmo Mazzola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149376583",
+   "doi": "10.5194/gmd-6-1157-2013",
+   "title": "Failure analysis of parameter-induced simulation crashes in climate models",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Donald D. Lucas",
+    "R. Klein",
+    "John Tannahill",
+    "D. Ivanova",
+    "Scott T. Brandon",
+    "David Domyancic",
+    "Yunyan Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2187345578",
+   "doi": "",
+   "title": "QBoost: Large Scale Classifier Training with Adiabatic Quantum Optimization.",
+   "year": 2012,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hartmut Neven",
+    "Vasil S. Denchev",
+    "Geordie Rose",
+    "William G. Macready"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2929269727",
+   "doi": "10.3389/fcomp.2019.00002",
+   "title": "Item Listing Optimization for E-Commerce Websites Based on Diversity",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Naoki Nishimura",
+    "Kotaro Tanahashi",
+    "Koji Suganuma",
+    "Masamichi J. Miyama",
+    "Masayuki Ohzeki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7218594377",
+   "doi": "10.5281/zenodo.23112601",
+   "title": "Code and processed results for: Decluttering Tree Models via Quadratic Unconstrained Binary Optimization",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Masayuki Ohzeki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415667501",
+   "doi": "10.1038/s41598-025-21686-z",
+   "title": "Filtering out mislabeled training instances using black-box optimization and quantum annealing",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Makoto Otsuka",
+    "Kento Kodama",
+    "Keisuke Morita",
+    "Masayuki Ohzeki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221162725",
+   "doi": "10.48550/arxiv.2202.00452",
+   "title": "Sparse Signal Reconstruction with QUBO Formulation in l0-regularized Linear Regression",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Naoki Ide",
+    "Masayuki Ohzeki"
+   ]
+  }
+ ]
+}

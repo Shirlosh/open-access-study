@@ -1,0 +1,950 @@
+{
+ "doi": "10.1162/tacl.a.817",
+ "key": "10.1162_tacl.a.817",
+ "field": "computer-science",
+ "journal": "Transactions of the Association for Computational Linguistics",
+ "title": "Event Interaction in Low-Rank Bottlenecks for Temporal Relation Extraction",
+ "publication_date": "2026-10-13",
+ "authors": [
+  "Wei Sun",
+  "Tingyu Qu",
+  "Jesse Davis",
+  "Marie‐Francine Moens"
+ ],
+ "openalex_id": "https://openalex.org/W7211337286",
+ "publisher": "MIT Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7211337286.pdf",
+ "words": 12000,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026103012385323600_bib1",
+   "doi": "",
+   "author": "Abdin",
+   "year": "2024",
+   "title": "Phi-4 technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026103012385323600_bib2",
+   "doi": "",
+   "author": "Bai",
+   "year": "2023",
+   "title": "Qwen technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026103012385323600_bib3",
+   "doi": "10.18653/v1/2020.emnlp-main.436",
+   "author": "Ballesteros",
+   "year": "2020",
+   "title": "Severing the edge between before and after: Neural architectures for temporal ordering of events",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026103012385323600_bib4",
+   "doi": "10.18653/v1/2022.acl-short.1",
+   "author": "Zaken",
+   "year": "2022",
+   "title": "BitFit: Simple parameter-efficient fine-tuning for transformer-based masked language-models",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026103012385323600_bib5",
+   "doi": "10.18653/v1/2025.acl-long.1255",
+   "author": "Borchert",
+   "year": "2025",
+   "title": "Language fusion for parameter-efficient cross-lingual transfer",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026103012385323600_bib6",
+   "doi": "10.3115/v1/p14-2082",
+   "author": "Cassidy",
+   "year": "2014",
+   "title": "An annotation framework for dense event ordering",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026103012385323600_bib7",
+   "doi": "10.18653/v1/2024.findings-eacl.47",
+   "author": "Chan",
+   "year": "2024",
+   "title": "Exploring the potential of ChatGPT on sentence level relations: A focus on temporal, causal, and discourse relations",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026103012385323600_bib8",
+   "doi": "10.18653/v1/2025.acl-long.1251",
+   "author": "Chaturvedi",
+   "year": "2025",
+   "title": "Temporal relation extraction in clinical texts: A span-based graph transformer approach",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026103012385323600_bib9",
+   "doi": "",
+   "author": "Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026103012385323600_bib10",
+   "doi": "",
+   "author": "Devlin",
+   "year": "2019",
+   "title": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026103012385323600_bib11",
+   "doi": "",
+   "author": "Fang",
+   "year": "",
+   "title": "Cross-document temporal relation extraction with temporal anchoring events",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026103012385323600_bib12",
+   "doi": "",
+   "author": "Guo",
+   "year": "2025",
+   "title": "A wander through the multimodal landscape: Efficient transfer learning via low-rank sequence multimodal adapter",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026103012385323600_bib13",
+   "doi": "",
+   "author": "Hu",
+   "year": "2022",
+   "title": "LoRA: Low-rank adaptation of large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026103012385323600_bib14",
+   "doi": "10.18653/v1/2023.acl-long.536",
+   "author": "Huang",
+   "year": "2023",
+   "title": "More than classification: A unified framework for event temporal relation extraction",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026103012385323600_bib15",
+   "doi": "",
+   "author": "Jiang",
+   "year": "2023",
+   "title": "Mistral 7b",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026103012385323600_bib16",
+   "doi": "",
+   "author": "Kim",
+   "year": "2025",
+   "title": "Rethinking safety in LLM fine-tuning: An optimization perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026103012385323600_bib17",
+   "doi": "10.1613/jair.1.11727",
+   "author": "Leeuwenberg",
+   "year": "2019",
+   "title": "A survey on temporal reasoning for temporal information extraction from text",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026103012385323600_bib18",
+   "doi": "",
+   "author": "Liu",
+   "year": "2019",
+   "title": "Roberta: A robustly optimized bert pretraining approach",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026103012385323600_bib19",
+   "doi": "",
+   "author": "Lu",
+   "year": "2024",
+   "title": "Uniadapter: Unified parameter-efficient transfer learning for cross-modal modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026103012385323600_bib20",
+   "doi": "",
+   "author": "Man",
+   "year": "2022",
+   "title": "Selecting optimal context sentences for event-event relation extraction",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026103012385323600_bib21",
+   "doi": "10.18653/v1/w19-5929",
+   "author": "Naik",
+   "year": "2019",
+   "title": "TDDiscourse: A dataset for discourse-level temporal ordering of events",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026103012385323600_bib22",
+   "doi": "10.18653/v1/p18-1212",
+   "author": "Ning",
+   "year": "2018",
+   "title": "Joint reasoning for temporal and causal relations",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026103012385323600_bib23",
+   "doi": "",
+   "author": "Ning",
+   "year": "2018",
+   "title": "Improving temporal relation extraction with a globally acquired statistical resource",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026103012385323600_bib24",
+   "doi": "10.18653/v1/p18-1122",
+   "author": "Ning",
+   "year": "2018",
+   "title": "A multi-axis annotation scheme for event temporal relations",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026103012385323600_bib25",
+   "doi": "",
+   "author": "Pareja",
+   "year": "2024",
+   "title": "Unveiling the secret recipe: A guide for supervised fine-tuning small llms",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026103012385323600_bib26",
+   "doi": "",
+   "author": "Peters",
+   "year": "2018",
+   "title": "Deep contextualized word representations",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026103012385323600_bib27",
+   "doi": "",
+   "author": "Pfeiffer",
+   "year": "2021",
+   "title": "AdapterFusion: Non-destructive task composition for transfer learning",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026103012385323600_bib28",
+   "doi": "",
+   "author": "Qin",
+   "year": "2021",
+   "title": "TIMEDIAL: Temporal commonsense reasoning in dialog",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026103012385323600_bib29",
+   "doi": "",
+   "author": "Qu",
+   "year": "2024",
+   "title": "Introducing routing functions to vision-language parameter-efficient fine-tuning with low-rank bottlenecks",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026103012385323600_bib30",
+   "doi": "10.18653/v1/2024.emnlp-main.1136",
+   "author": "Roccabruna",
+   "year": "2024",
+   "title": "Will LLMs replace the encoder-only models in temporal relation classification?",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026103012385323600_bib31",
+   "doi": "",
+   "author": "Team",
+   "year": "2024",
+   "title": "Gemma 2: Improving open language models at a practical size",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026103012385323600_bib32",
+   "doi": "",
+   "author": "Touvron",
+   "year": "2023",
+   "title": "Llama 2: Open foundation and fine-tuned chat models",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026103012385323600_bib33",
+   "doi": "10.18653/v1/2025.naacl-long.63",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Generating long-form story using dynamic hierarchical outlining with memory-enhancement",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026103012385323600_bib34",
+   "doi": "10.18653/v1/2022.emnlp-main.388",
+   "author": "Wang",
+   "year": "2022",
+   "title": "AdaMix: Mixture-of-adaptations for parameter-efficient model tuning",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026103012385323600_bib35",
+   "doi": "10.18653/v1/2021.emnlp-main.815",
+   "author": "Wen",
+   "year": "2021",
+   "title": "Utilizing relative event time to enhance event-event temporal relation extraction",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026103012385323600_bib36",
+   "doi": "10.18653/v1/p18-1050",
+   "author": "Yao",
+   "year": "2018",
+   "title": "Temporal event knowledge acquisition via identifying narratives",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026103012385323600_bib37",
+   "doi": "",
+   "author": "Ye",
+   "year": "2022",
+   "title": "Neural story planning",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026103012385323600_bib38",
+   "doi": "10.18653/v1/2023.bionlp-1.7",
+   "author": "Yuan",
+   "year": "2023",
+   "title": "Zero-shot temporal relation extraction with ChatGPT",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026103012385323600_bib39",
+   "doi": "",
+   "author": "Zhao",
+   "year": "2025",
+   "title": "GDLLM: A global distance-aware modeling approach based on large language models for event temporal relation extraction",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026103012385323600_bib40",
+   "doi": "",
+   "author": "Zhou",
+   "year": "2022",
+   "title": "RSGT: Relational structure guided temporal relation extraction",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jacob Devlin",
+    "Ming-Wei Chang",
+    "Kenton Lee",
+    "Kristina Toutanova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965373594",
+   "doi": "10.48550/arxiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yinhan Liu",
+    "Myle Ott",
+    "Naman Goyal",
+    "Jingfei Du",
+    "Mandar Joshi",
+    "Danqi Chen",
+    "Omer Levy",
+    "Mike Lewis",
+    "Luke Zettlemoyer",
+    "Veselin Stoyanov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168867926",
+   "doi": "10.48550/arxiv.2106.09685",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "J. Edward Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Wang, Lu",
+    "Chen, Weizhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384918448",
+   "doi": "10.48550/arxiv.2307.09288",
+   "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hugo Touvron",
+    "Louis Martin",
+    "Kevin Stone",
+    "Peter Albert",
+    "Amjad Almahairi",
+    "Yasmine Babaei",
+    "Nikolay Bashlykov",
+    "Soumya Batra",
+    "Prajjwal Bhargava",
+    "Shruti Bhosale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2787560479",
+   "doi": "10.18653/v1/n18-1202",
+   "title": "Deep Contextualized Word Representations",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matthew E. Peters",
+    "Mark Neumann",
+    "Mohit Iyyer",
+    "Matt Gardner",
+    "Christopher Clark",
+    "Kenton Lee",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387225871",
+   "doi": "10.48550/arxiv.2309.16609",
+   "title": "Qwen Technical Report",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jinze Bai",
+    "Shuai Bai",
+    "Yunfei Chu",
+    "Zeyu Cui",
+    "Kai Dang",
+    "Xiaodong Deng",
+    "Yang Fan",
+    "Wenbin Ge",
+    "Han Yu",
+    "Fei Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401306979",
+   "doi": "10.48550/arxiv.2408.00118",
+   "title": "Gemma 2: Improving Open Language Models at a Practical Size",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gemma Team",
+    "Morgane Rivière",
+    "Shreya Pathak",
+    "Pier Giuseppe Sessa",
+    "Cassidy Hardin",
+    "Surya Bhupatiraju",
+    "Léonard Hussenot",
+    "Thomas Mesnard",
+    "Bobak Shahriari",
+    "Alexandre Ramé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405354744",
+   "doi": "10.48550/arxiv.2412.08905",
+   "title": "Phi-4 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marah Abdin",
+    "Jyoti Aneja",
+    "Harkirat Singh Behl",
+    "Sébastien Bubeck",
+    "Ronen Eldan",
+    "Suriya Gunasekar",
+    "Michael Harrison",
+    "Hewett, Russell J.",
+    "Mojan Javaheripi",
+    "Piero Kauffmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023528699",
+   "doi": "10.18653/v1/2021.eacl-main.39",
+   "title": "AdapterFusion: Non-Destructive Task Composition for Transfer Learning",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jonas Pfeiffer",
+    "Aishwarya Kamath",
+    "Andreas Rücklé",
+    "Kyunghyun Cho",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3176828726",
+   "doi": "10.18653/v1/2022.acl-short.1",
+   "title": "BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Elad Ben Zaken",
+    "Yoav Goldberg",
+    "Shauli Ravfogel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963797084",
+   "doi": "10.18653/v1/p18-1122",
+   "title": "A Multi-Axis Annotation Scheme for Event Temporal Relations",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ning Qiang",
+    "Hao Wu",
+    "Dan Roth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385572883",
+   "doi": "10.18653/v1/2022.emnlp-main.388",
+   "title": "AdaMix: Mixture-of-Adaptations for Parameter-efficient Model Tuning",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yaqing Wang",
+    "Sahaj Agarwal",
+    "Subhabrata Mukherjee",
+    "Xiaodong Liu",
+    "Jing Gao",
+    "Ahmed Hassan Awadallah",
+    "Jianfeng Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385565111",
+   "doi": "10.18653/v1/2023.bionlp-1.7",
+   "title": "Zero-shot Temporal Relation Extraction with ChatGPT",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chenhan Yuan",
+    "Qianqian Xie",
+    "Sophia Ananiadou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7126432132",
+   "doi": "10.18653/v1/2024.findings-eacl.47",
+   "title": "Exploring the Potential of ChatGPT on Sentence Level Relations: A Focus on Temporal, Causal, and Discourse Relations",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chunkit Chan",
+    "Jiayang Cheng",
+    "Weiqi Wang",
+    "Yuxin Jiang",
+    "Tianqing Fang",
+    "Xin Liu",
+    "Yangqiu Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405626121",
+   "doi": "10.48550/arxiv.2412.13337",
+   "title": "Unveiling the Secret Recipe: A Guide For Supervised Fine-Tuning Small LLMs",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aldo Pareja",
+    "Nikhil Shivakumar Nayak",
+    "Hao Wang",
+    "Krishnateja Killamsetty",
+    "Shivchander Sudalairaj",
+    "Zhao, Wenlong",
+    "Seungwook Han",
+    "Abhishek Bhandwaldar",
+    "Guangxuan Xu",
+    "Kai Meng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411120384",
+   "doi": "10.18653/v1/2025.naacl-long.63",
+   "title": "Generating Long-form Story Using Dynamic Hierarchical Outlining with Memory-Enhancement",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Qianyue Wang",
+    "Jiawei Hu",
+    "Zhiping Li",
+    "Yufeng Wang",
+    "D Li",
+    "Yu Hu",
+    "Mingkui Tan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2798865369",
+   "doi": "10.18653/v1/p18-1212",
+   "title": "Joint Reasoning for Temporal and Causal Relations",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Qiang Ning",
+    "Zhili Feng",
+    "Hao Wu",
+    "Dan Roth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2251325107",
+   "doi": "10.3115/v1/p14-2082",
+   "title": "An Annotation Framework for Dense Event Ordering",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Taylor Cassidy",
+    "Bill McDowell",
+    "Nathanael Chambers",
+    "Steven J. Bethard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3176495666",
+   "doi": "10.18653/v1/2021.acl-long.549",
+   "title": "TIMEDIAL: Temporal Commonsense Reasoning in Dialog",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lianhui Qin",
+    "Aditya Gupta",
+    "Shyam Upadhyay",
+    "Luheng He",
+    "Yejin Choi",
+    "Manaal Faruqui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320855021",
+   "doi": "10.48550/arxiv.2302.06605",
+   "title": "UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Haoyu Lu",
+    "Yuqi Huo",
+    "Guoxing Yang",
+    "Zhiwu Lu",
+    "Wei Zhan",
+    "Masayoshi Tomizuka",
+    "Mingyu Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414487714",
+   "doi": "10.48550/arxiv.2508.12531",
+   "title": "Rethinking Safety in LLM Fine-tuning: An Optimization Perspective",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kim, Minseon",
+    "Jin Myung Kwak",
+    "Lama Alssum",
+    "Bernard Ghanem",
+    "Philip H. S. Torr",
+    "David Krueger",
+    "Fazl Barez",
+    "Adel Bibi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283792550",
+   "doi": "10.1609/aaai.v36i10.21354",
+   "title": "Selecting Optimal Context Sentences for Event-Event Relation Extraction",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hieu Man",
+    "Nghia Trung Ngo",
+    "Linh Ngo Van",
+    "Thien Huu Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412889974",
+   "doi": "10.18653/v1/2025.acl-long.1251",
+   "title": "Temporal Relation Extraction in Clinical Texts: A Span-based Graph Transformer Approach",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rochana Chaturvedi",
+    "Peyman Baghershahi",
+    "Sourav Medya",
+    "Barbara Di Eugenio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963247627",
+   "doi": "10.18653/v1/n18-1077",
+   "title": "Improving Temporal Relation Extraction with a Globally Acquired Statistical Resource",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Qiang Ning",
+    "Hao Wu",
+    "Haoruo Peng",
+    "Dan Roth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385570633",
+   "doi": "10.18653/v1/2023.acl-long.536",
+   "title": "More than Classification: A Unified Framework for Event Temporal Relation Extraction",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Quzhe Huang",
+    "Yutong Hu",
+    "Shengqi Zhu",
+    "Yansong Feng",
+    "Chang Liu",
+    "Dongyan Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979649142",
+   "doi": "10.18653/v1/w19-5929",
+   "title": "TDDiscourse: A Dataset for Discourse-Level Temporal Ordering of Events",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aakanksha Naik",
+    "Luke Breitfeller",
+    "Carolyn Penstein Rosé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3213852855",
+   "doi": "10.18653/v1/2021.emnlp-main.815",
+   "title": "Utilizing Relative Event Time to Enhance Event-Event Temporal Relation Extraction",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Haoyang Wen",
+    "Heng Ji"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2977481105",
+   "doi": "10.1613/jair.1.11727",
+   "title": "A Survey on Temporal Reasoning for Temporal Information Extraction from Text",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Artuur Leeuwenberg",
+    "Marie‐Francine Moens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409364263",
+   "doi": "10.1609/aaai.v39i16.33868",
+   "title": "A Wander Through the Multimodal Landscape: Efficient Transfer Learning via Low-rank Sequence Multimodal Adapter",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zirun Guo",
+    "Xize Cheng",
+    "Yangyang Wu",
+    "Tao Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015571765",
+   "doi": "10.18653/v1/2020.emnlp-main.436",
+   "title": "Severing the Edge Between Before and After: Neural Architectures for Temporal Ordering of Events",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Miguel Ballesteros",
+    "Rishita Anubhai",
+    "Shuai Wang",
+    "Nima Pourdamghani",
+    "Yogarshi Vyas",
+    "Jie Ma",
+    "Parminder Bhatia",
+    "Kathleen R. McKeown",
+    "Yaser Al-Onaizan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404782450",
+   "doi": "10.18653/v1/2024.emnlp-main.1136",
+   "title": "Will LLMs Replace the Encoder-Only Models in Temporal Relation Classification?",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gabriel Roccabruna",
+    "Massimo Rizzoli",
+    "Giuseppe Riccardi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963672757",
+   "doi": "10.18653/v1/p18-1050",
+   "title": "Temporal Event Knowledge Acquisition via Identifying Narratives",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenlin Yao",
+    "Ruihong Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412889936",
+   "doi": "10.18653/v1/2025.acl-long.1255",
+   "title": "Language Fusion for Parameter-Efficient Cross-lingual Transfer",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Philipp Borchert",
+    "Ivan Vulić",
+    "Marie‐Francine Moens",
+    "Jochen De Weerdt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312045682",
+   "doi": "10.48550/arxiv.2212.08718",
+   "title": "Neural Story Planning",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anbang Ye",
+    "Christopher Cui",
+    "Taiwei Shi",
+    "Mark Owen Riedl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404124918",
+   "doi": "10.1007/978-3-031-73223-2_17",
+   "title": "Introducing Routing Functions to Vision-Language Parameter-Efficient Fine-Tuning with Low-Rank Bottlenecks",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tingyu Qu",
+    "Tinne Tuytelaars",
+    "Marie‐Francine Moens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416034965",
+   "doi": "10.18653/v1/2025.findings-emnlp.428",
+   "title": "GDLLM: A Global Distance-aware Modeling Approach Based on Large Language Models for Event Temporal Relation Extraction",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jie Wen Zhao",
+    "Wanting Ning",
+    "Yuxiao Fei",
+    "Yubo Feng",
+    "Lishuang Li"
+   ]
+  }
+ ]
+}

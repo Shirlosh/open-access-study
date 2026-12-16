@@ -1,0 +1,789 @@
+{
+ "doi": "10.1186/s13321-026-01266-7",
+ "key": "10.1186_s13321-026-01266-7",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Train–test splits matter more for evaluation than for performance",
+ "publication_date": "2026-08-04",
+ "authors": [
+  "Davide Crucitti",
+  "Adrián Mosquera Orgueira"
+ ],
+ "openalex_id": "https://openalex.org/W7172442894",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13726078",
+ "words": 5787,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Kennard RW, Stone LA (1969) Computer aided design of experiments. Technometrics 11:137–148. 10.1080/00401706.1969.10490666",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Galvao R, Araujo M, Jose G et al (2005) A method for calibration and validation subset partitioning. Talanta 67:736–740. 10.1016/j.talanta.2005.03.025",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Saptoro A, Tadé MO, Vuthaluru H (2012) A modified Kennard-Stone algorithm for optimal division of data for developing artificial neural network models. Chem Prod Process Model. 10.1515/1934-2659.1645",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Morais CLM, Santos MCD, Lima KMG, Martin FL (2019) Improving data splitting for classification applications in spectrochemical analyses employing a random-mutation Kennard-Stone algorithm approach. Bioinformatics 35:5257–5263. 10.1093/bioinformatics/btz421",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Lopez E, Gorla G, Etxebarria-Elezgarai J et al (2026) The importance of choosing a proper validation strategy in predictive models. Part 2: recipes for (avoiding) overfitting–a tutorial. Anal Chim Acta 1384:344838. 10.1016/j.aca.2025.344838",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Rácz A, Bajusz D, Héberger K (2015) Consistency of QSAR models: correct split of training and test sets, ranking of models and performance parameters. SAR QSAR Environ Res 26:683–700. 10.1080/1062936X.2015.1084647",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Xu Y, Goodacre R (2018) On splitting training and validation set: a comparative study of cross-validation, bootstrap and systematic sampling for estimating the generalization performance of supervised learning. J Anal Test 2:249–262. 10.1007/s41664-018-0068-2",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Fearn T, Beleites C, Fernandez Pierna JA et al (2025) Multivariate calibration of non-destructive spectral sensors with a particular focus on food applications: validation issues and guidelines. TrAC Trends Anal Chem 192:118410. 10.1016/j.trac.2025.118410",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Bro R (2025) How to overfit. Chemom Intell Lab Syst 264:105461. 10.1016/j.chemolab.2025.105461",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Király P, Tóth G (2025) Being aware of data leakage and cross-validation scaling in chemometric model validation. J Chemom 39:e70026. 10.1002/cem.70026",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Clark RD (1997) OptiSim: an extended dissimilarity selection method for finding diverse representative subsets. J Chem Inf Comput Sci 37:1181–1188. 10.1021/ci970282v",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. May RJ, Maier HR, Dandy GC (2010) Data splitting for artificial neural networks using SOM-based stratified sampling. Neural Netw 23:283–294. 10.1016/j.neunet.2009.11.009",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Rácz A, Bajusz D, Héberger K (2021) Effect of dataset size and train/test split ratios in QSAR/QSPR multiclass classification. Molecules 26:1111. 10.3390/molecules26041111",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Ma J, Sheridan RP, Liaw A et al (2015) Deep neural nets as a method for quantitative structure-activity relationships. J Chem Inf Model 55:263–274. 10.1021/ci500747n",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Chen B, Sheridan RP, Hornak V, Voigt JH (2012) Comparison of random forest and pipeline Pilot Naïve Bayes in prospective QSAR predictions. J Chem Inf Model 52:792–803. 10.1021/ci200615h",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Butina D (1999) Unsupervised data base clustering based on daylight’s fingerprint and Tanimoto similarity: a fast and automated way to cluster small and large data sets. J Chem Inf Comput Sci 39:747–750. 10.1021/ci9803381",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Ke G, Meng Q, Finley T (2017) LightGBM: a highly efficient gradient boosting decision tree. Advances in neural information processing systems. Curran Associates Inc, Red Hook",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Ghosh P, Karmakar B, Jain E, et al (2026) MDAS: A Diagnostic Approach to Assess the Quality of Data Splitting in Machine Learning. IEEE Access 14:61547–61561. https://doi.org/10.1109/ACCESS.2026.3683764",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Bergstra J, Bardenet R, Bengio Y, Kégl B (2011) Algorithms for hyper-parameter optimization. Advances in neural information processing systems. Curran Associates Inc, Red Hook",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods: Good and bad metrics for the “Early Recognition’’ problem. J Chem Inf Model 47:488–508. 10.1021/ci600426e",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Demšar J (2006) Statistical comparisons of classifiers over multiple data sets. J Mach Learn Res 7:1–30",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Hwang C-L, Yoon K (1981) Multiple attribute decision making: methods and applications. Springer-Verlag, Berlin",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Brauers WKM, Zavadskas EK (2006) The MOORA method and its application to privatization in a transition economy. Control Cybern 35:445–469",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Satman MH, Yıldırım B, Kuruca E (2021) JMcDM: a Julia package for multiple-criteria decision-making tools. J Open Source Soft 6:3430. 10.21105/joss.03430",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Ezenarro J (2025) XYOnion: a layer-based method for splitting datasets into calibration and validation subsets. Anal Chim Acta 1364:344229. 10.1016/j.aca.2025.344229",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Sheridan RP (2013) Time-split cross-validation as a method for estimating the goodness of prospective prediction. J Chem Inf Model 53:783–790. 10.1021/ci400084k",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Guo Q, Hernandez-Hernandez S, Ballester PJ (2024) Scaffold splits overestimate virtual screening performance. In: Wand M, Malinovská K, Schmidhuber J, Tetko IV (eds) Artificial neural networks and machine learning - ICANN 2024. Springer Nature Switzerland, Cham, pp 58–72",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Landrum GA, Beckers M, Lanini J et al (2023) SIMPD: an algorithm for generating simulated time splits for validating machine learning approaches. J Cheminform 15:119. 10.1186/s13321-023-00787-9",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1266_CR1",
+   "doi": "10.1080/00401706.1969.10490666",
+   "author": "RW Kennard",
+   "year": "1969",
+   "title": "",
+   "unstructured": "Kennard RW, Stone LA (1969) Computer aided design of experiments. Technometrics 11:137–148. https://doi.org/10.1080/00401706.1969.10490666"
+  },
+  {
+   "n": 2,
+   "key": "1266_CR2",
+   "doi": "10.1016/j.talanta.2005.03.025",
+   "author": "R Galvao",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Galvao R, Araujo M, Jose G et al (2005) A method for calibration and validation subset partitioning. Talanta 67:736–740. https://doi.org/10.1016/j.talanta.2005.03.025"
+  },
+  {
+   "n": 3,
+   "key": "1266_CR3",
+   "doi": "10.1515/1934-2659.1645",
+   "author": "A Saptoro",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Saptoro A, Tadé MO, Vuthaluru H (2012) A modified Kennard-Stone algorithm for optimal division of data for developing artificial neural network models. Chem Prod Process Model. https://doi.org/10.1515/1934-2659.1645"
+  },
+  {
+   "n": 4,
+   "key": "1266_CR4",
+   "doi": "10.1093/bioinformatics/btz421",
+   "author": "CLM Morais",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Morais CLM, Santos MCD, Lima KMG, Martin FL (2019) Improving data splitting for classification applications in spectrochemical analyses employing a random-mutation Kennard-Stone algorithm approach. Bioinformatics 35:5257–5263. https://doi.org/10.1093/bioinformatics/btz421"
+  },
+  {
+   "n": 5,
+   "key": "1266_CR5",
+   "doi": "10.1016/j.aca.2025.344838",
+   "author": "E Lopez",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Lopez E, Gorla G, Etxebarria-Elezgarai J et al (2026) The importance of choosing a proper validation strategy in predictive models. Part 2: recipes for (avoiding) overfitting–a tutorial. Anal Chim Acta 1384:344838. https://doi.org/10.1016/j.aca.2025.344838"
+  },
+  {
+   "n": 6,
+   "key": "1266_CR6",
+   "doi": "10.1080/1062936x.2015.1084647",
+   "author": "A Rácz",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Rácz A, Bajusz D, Héberger K (2015) Consistency of QSAR models: correct split of training and test sets, ranking of models and performance parameters. SAR QSAR Environ Res 26:683–700. https://doi.org/10.1080/1062936X.2015.1084647"
+  },
+  {
+   "n": 7,
+   "key": "1266_CR7",
+   "doi": "10.1007/s41664-018-0068-2",
+   "author": "Y Xu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Xu Y, Goodacre R (2018) On splitting training and validation set: a comparative study of cross-validation, bootstrap and systematic sampling for estimating the generalization performance of supervised learning. J Anal Test 2:249–262. https://doi.org/10.1007/s41664-018-0068-2"
+  },
+  {
+   "n": 8,
+   "key": "1266_CR8",
+   "doi": "10.1016/j.trac.2025.118410",
+   "author": "T Fearn",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Fearn T, Beleites C, Fernandez Pierna JA et al (2025) Multivariate calibration of non-destructive spectral sensors with a particular focus on food applications: validation issues and guidelines. TrAC Trends Anal Chem 192:118410. https://doi.org/10.1016/j.trac.2025.118410"
+  },
+  {
+   "n": 9,
+   "key": "1266_CR9",
+   "doi": "10.1016/j.chemolab.2025.105461",
+   "author": "R Bro",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Bro R (2025) How to overfit. Chemom Intell Lab Syst 264:105461. https://doi.org/10.1016/j.chemolab.2025.105461"
+  },
+  {
+   "n": 10,
+   "key": "1266_CR10",
+   "doi": "10.1002/cem.70026",
+   "author": "P Király",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Király P, Tóth G (2025) Being aware of data leakage and cross-validation scaling in chemometric model validation. J Chemom 39:e70026. https://doi.org/10.1002/cem.70026"
+  },
+  {
+   "n": 11,
+   "key": "1266_CR11",
+   "doi": "10.1021/ci970282v",
+   "author": "RD Clark",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Clark RD (1997) OptiSim: an extended dissimilarity selection method for finding diverse representative subsets. J Chem Inf Comput Sci 37:1181–1188. https://doi.org/10.1021/ci970282v"
+  },
+  {
+   "n": 12,
+   "key": "1266_CR12",
+   "doi": "10.1016/j.neunet.2009.11.009",
+   "author": "RJ May",
+   "year": "2010",
+   "title": "",
+   "unstructured": "May RJ, Maier HR, Dandy GC (2010) Data splitting for artificial neural networks using SOM-based stratified sampling. Neural Netw 23:283–294. https://doi.org/10.1016/j.neunet.2009.11.009"
+  },
+  {
+   "n": 13,
+   "key": "1266_CR13",
+   "doi": "10.3390/molecules26041111",
+   "author": "A Rácz",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Rácz A, Bajusz D, Héberger K (2021) Effect of dataset size and train/test split ratios in QSAR/QSPR multiclass classification. Molecules 26:1111. https://doi.org/10.3390/molecules26041111"
+  },
+  {
+   "n": 14,
+   "key": "1266_CR14",
+   "doi": "10.1021/ci500747n",
+   "author": "J Ma",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Ma J, Sheridan RP, Liaw A et al (2015) Deep neural nets as a method for quantitative structure-activity relationships. J Chem Inf Model 55:263–274. https://doi.org/10.1021/ci500747n"
+  },
+  {
+   "n": 15,
+   "key": "1266_CR15",
+   "doi": "10.1021/ci200615h",
+   "author": "B Chen",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Chen B, Sheridan RP, Hornak V, Voigt JH (2012) Comparison of random forest and pipeline Pilot Naïve Bayes in prospective QSAR predictions. J Chem Inf Model 52:792–803. https://doi.org/10.1021/ci200615h"
+  },
+  {
+   "n": 16,
+   "key": "1266_CR16",
+   "doi": "10.1021/ci9803381",
+   "author": "D Butina",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Butina D (1999) Unsupervised data base clustering based on daylight’s fingerprint and Tanimoto similarity: a fast and automated way to cluster small and large data sets. J Chem Inf Comput Sci 39:747–750. https://doi.org/10.1021/ci9803381"
+  },
+  {
+   "n": 17,
+   "key": "1266_CR17",
+   "doi": "",
+   "author": "G Ke",
+   "year": "2017",
+   "title": "LightGBM: a highly efficient gradient boosting decision tree. Advances in neural information processing systems",
+   "unstructured": "Ke G, Meng Q, Finley T (2017) LightGBM: a highly efficient gradient boosting decision tree. Advances in neural information processing systems. Curran Associates Inc, Red Hook"
+  },
+  {
+   "n": 18,
+   "key": "1266_CR18",
+   "doi": "10.1109/access.2026.3683764",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ghosh P, Karmakar B, Jain E, et al (2026) MDAS: A Diagnostic Approach to Assess the Quality of Data Splitting in Machine Learning. IEEE Access 14:61547–61561. https://doi.org/10.1109/ACCESS.2026.3683764"
+  },
+  {
+   "n": 19,
+   "key": "1266_CR19",
+   "doi": "",
+   "author": "J Bergstra",
+   "year": "2011",
+   "title": "Algorithms for hyper-parameter optimization. Advances in neural information processing systems",
+   "unstructured": "Bergstra J, Bardenet R, Bengio Y, Kégl B (2011) Algorithms for hyper-parameter optimization. Advances in neural information processing systems. Curran Associates Inc, Red Hook"
+  },
+  {
+   "n": 20,
+   "key": "1266_CR20",
+   "doi": "10.1021/ci600426e",
+   "author": "J-F Truchon",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods: Good and bad metrics for the “Early Recognition’’ problem. J Chem Inf Model 47:488–508. https://doi.org/10.1021/ci600426e"
+  },
+  {
+   "n": 21,
+   "key": "1266_CR21",
+   "doi": "",
+   "author": "J Demšar",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Demšar J (2006) Statistical comparisons of classifiers over multiple data sets. J Mach Learn Res 7:1–30"
+  },
+  {
+   "n": 22,
+   "key": "1266_CR22",
+   "doi": "10.1007/978-3-642-48318-9",
+   "author": "C-L Hwang",
+   "year": "1981",
+   "title": "Multiple attribute decision making: methods and applications",
+   "unstructured": "Hwang C-L, Yoon K (1981) Multiple attribute decision making: methods and applications. Springer-Verlag, Berlin"
+  },
+  {
+   "n": 23,
+   "key": "1266_CR23",
+   "doi": "",
+   "author": "WKM Brauers",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Brauers WKM, Zavadskas EK (2006) The MOORA method and its application to privatization in a transition economy. Control Cybern 35:445–469"
+  },
+  {
+   "n": 24,
+   "key": "1266_CR24",
+   "doi": "10.21105/joss.03430",
+   "author": "MH Satman",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Satman MH, Yıldırım B, Kuruca E (2021) JMcDM: a Julia package for multiple-criteria decision-making tools. J Open Source Soft 6:3430. https://doi.org/10.21105/joss.03430"
+  },
+  {
+   "n": 25,
+   "key": "1266_CR25",
+   "doi": "10.1016/j.aca.2025.344229",
+   "author": "J Ezenarro",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ezenarro J (2025) XYOnion: a layer-based method for splitting datasets into calibration and validation subsets. Anal Chim Acta 1364:344229. https://doi.org/10.1016/j.aca.2025.344229"
+  },
+  {
+   "n": 26,
+   "key": "1266_CR26",
+   "doi": "10.1021/ci400084k",
+   "author": "RP Sheridan",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Sheridan RP (2013) Time-split cross-validation as a method for estimating the goodness of prospective prediction. J Chem Inf Model 53:783–790. https://doi.org/10.1021/ci400084k"
+  },
+  {
+   "n": 27,
+   "key": "1266_CR27",
+   "doi": "10.1007/978-3-031-72359-9_5",
+   "author": "Q Guo",
+   "year": "2024",
+   "title": "Artificial neural networks and machine learning - ICANN 2024",
+   "unstructured": "Guo Q, Hernandez-Hernandez S, Ballester PJ (2024) Scaffold splits overestimate virtual screening performance. In: Wand M, Malinovská K, Schmidhuber J, Tetko IV (eds) Artificial neural networks and machine learning - ICANN 2024. Springer Nature Switzerland, Cham, pp 58–72"
+  },
+  {
+   "n": 28,
+   "key": "1266_CR28",
+   "doi": "10.1186/s13321-023-00787-9",
+   "author": "GA Landrum",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Landrum GA, Beckers M, Lanini J et al (2023) SIMPD: an algorithm for generating simulated time splits for validating machine learning approaches. J Cheminform 15:119. https://doi.org/10.1186/s13321-023-00787-9"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2768348081",
+   "doi": "",
+   "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Guolin Ke",
+    "Qi Meng",
+    "Thomas Finley",
+    "Taifeng Wang",
+    "Wei Chen",
+    "Weidong Ma",
+    "Qiwei Ye",
+    "Tie‐Yan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1565746575",
+   "doi": "",
+   "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+   "year": 2006,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Janez Demšar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2506768821",
+   "doi": "10.1007/978-3-642-48318-9",
+   "title": "Multiple Attribute Decision Making",
+   "year": 1981,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "C. L. Hwang",
+    "Kwangsun Yoon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106411961",
+   "doi": "",
+   "title": "Algorithms for Hyper-Parameter Optimization",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "James Bergstra",
+    "Rémi Bardenet",
+    "Yoshua Bengio",
+    "Balázs Kégl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017422910",
+   "doi": "10.1080/00401706.1969.10490666",
+   "title": "Computer Aided Design of Experiments",
+   "year": 1969,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert W. Kennard",
+    "L. A. Stone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1607951265",
+   "doi": "",
+   "title": "The MOORA method and its application to privatization in a transition economy",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Willem K. Brauers",
+    "Edmundas Kazimieras Zavadskas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2898280479",
+   "doi": "10.1007/s41664-018-0068-2",
+   "title": "On Splitting Training and Validation Set: A Comparative Study of Cross-Validation, Bootstrap and Systematic Sampling for Estimating the Generalization Performance of Supervised Learning",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yun Xu",
+    "Royston Goodacre"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999798000",
+   "doi": "10.1021/ci500747n",
+   "title": "Deep Neural Nets as a Method for Quantitative Structure–Activity Relationships",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junshui Ma",
+    "Robert P. Sheridan",
+    "Andy I. Liaw",
+    "George E. Dahl",
+    "Vladimir Svetnik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042110087",
+   "doi": "10.1021/ci600426e",
+   "title": "Evaluating Virtual Screening Methods: Good and Bad Metrics for the “Early Recognition” Problem",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean‐François Truchon",
+    "Christopher I. Bayly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2066536516",
+   "doi": "10.1016/j.talanta.2005.03.025",
+   "title": "A method for calibration and validation subset partitioning",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roberto Kawakami Harrop Galvão",
+    "Mário César Ugulino de Araújo",
+    "Gledson Emídio José",
+    "Márcio José Coelho Pontes",
+    "Edvan Cirino Silva",
+    "Teresa Cristina Bezerra Saldanha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984994707",
+   "doi": "10.1021/ci9803381",
+   "title": "Unsupervised Data Base Clustering Based on Daylight's Fingerprint and Tanimoto Similarity: A Fast and Automated Way To Cluster Small and Large Data Sets",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Darko Butina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2019678805",
+   "doi": "10.1021/ci400084k",
+   "title": "Time-Split Cross-Validation as a Method for Estimating the Goodness of Prospective Prediction.",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert P. Sheridan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131057326",
+   "doi": "10.3390/molecules26041111",
+   "title": "Effect of Dataset Size and Train/Test Split Ratios in QSAR/QSPR Multiclass Classification",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anita Rácz",
+    "Dávid Bajusz",
+    "Károly Héberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402604262",
+   "doi": "10.1007/978-3-031-72359-9_5",
+   "title": "Scaffold Splits Overestimate Virtual Screening Performance",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qianrong Guo",
+    "Saiveth Hernández-Hernández",
+    "Pedro J. Ballester"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409076245",
+   "doi": "10.1002/cem.70026",
+   "title": "Being Aware of Data Leakage and Cross‐Validation Scaling in Chemometric Model Validation",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Péter Király",
+    "Gergely Tóth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415756823",
+   "doi": "10.1016/j.aca.2025.344838",
+   "title": "The importance of choosing a proper validation strategy in predictive models. Part 2: Recipes for (avoiding) overfitting-A tutorial",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eneko López",
+    "Giulia Gorla",
+    "Jaione Etxebarria‐Elezgarai",
+    "José Manuel Amigo",
+    "Andreas Seifert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320812504",
+   "doi": "10.1109/access.2026.3683764",
+   "title": "MDAS: A Diagnostic Approach to Assess the Quality of Data Splitting in Machine Learning",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Palash Ghosh",
+    "Bittu Karmakar",
+    "Eklavya Jain",
+    "J. Neeraja",
+    "Buddhananda Banerjee",
+    "Tanujit Chakraborty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069360745",
+   "doi": "10.1016/j.neunet.2009.11.009",
+   "title": "Data splitting for artificial neural networks using SOM-based stratified sampling",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R. May",
+    "Holger Robert Maier",
+    "Graeme C. Dandy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2080891410",
+   "doi": "10.1515/1934-2659.1645",
+   "title": "A Modified Kennard-Stone Algorithm for Optimal Division of Data for Developing Artificial Neural Network Models",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Agus Saptoro",
+    "Moses Oludayo Tadé",
+    "Hari Babu Vuthaluru"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2946458187",
+   "doi": "10.1093/bioinformatics/btz421",
+   "title": "Improving data splitting for classification applications in spectrochemical analyses employing a random-mutation Kennard-Stone algorithm approach",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Camilo L. M. Morais",
+    "Marfran C. D. Santos",
+    "Kássio M. G. Lima",
+    "Francis L Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389564374",
+   "doi": "10.1186/s13321-023-00787-9",
+   "title": "SIMPD: an algorithm for generating simulated time splits for validating machine learning approaches",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gregory A. Landrum",
+    "Maximilian Beckers",
+    "Jessica Lanini",
+    "Nadine Schneider",
+    "Nikolaus Stiefl",
+    "Sereina Riniker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413120280",
+   "doi": "10.1016/j.trac.2025.118410",
+   "title": "Multivariate calibration of non-destructive spectral sensors with a particular focus on food applications: Validation issues and guidelines",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tom Fearn",
+    "Claudia Beleites",
+    "Juan Antonio Fernández Pierna",
+    "Vincent Baeten",
+    "Martin Lagerholm",
+    "Jean‐Michel Roger",
+    "Anastasios Koidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2088387982",
+   "doi": "10.1021/ci970282v",
+   "title": "OptiSim: An Extended Dissimilarity Selection Method for Finding Diverse Representative Subsets",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert D. Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1934237883",
+   "doi": "10.1080/1062936x.2015.1084647",
+   "title": "Consistency of QSAR models: Correct split of training and test sets, ranking of models and performance parameters",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anita Rácz",
+    "Dávid Bajusz",
+    "Károly Héberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2021444228",
+   "doi": "10.1021/ci200615h",
+   "title": "Comparison of Random Forest and Pipeline Pilot Naïve Bayes in Prospective QSAR Predictions",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bin Chen",
+    "Robert P. Sheridan",
+    "Viktor Horn̆ák",
+    "Johannes H. Voigt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410544746",
+   "doi": "10.1016/j.aca.2025.344229",
+   "title": "XYOnion: a layer-based method for splitting datasets into calibration and validation subsets",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jokin Ezenarro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411202115",
+   "doi": "10.1016/j.chemolab.2025.105461",
+   "title": "How to overfit",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rasmus Bro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202302636",
+   "doi": "10.21105/joss.03430",
+   "title": "JMcDM: A Julia package for multiple-criteria decision-making tools",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mehmet Hakan Satman",
+    "Bahadır Fatih Yıldırım",
+    "Ersagun Kuruca"
+   ]
+  }
+ ]
+}

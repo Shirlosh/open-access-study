@@ -1,0 +1,1701 @@
+{
+ "doi": "10.1186/s43556-026-00617-y",
+ "key": "10.1186_s43556-026-00617-y",
+ "field": "biology",
+ "journal": "Molecular Biomedicine",
+ "title": "Epigenetically silencing gluconeogenic enzyme PCK1 by EZH2 promotes renal tubulointerstitial fibrosis",
+ "publication_date": "2026-10-14",
+ "authors": [
+  "Ming Wu",
+  "Peiqun Lin",
+  "Zhiqiang Yan",
+  "Yanzhe Wang",
+  "Anna Rinaldi",
+  "Pietro E. Cippà",
+  "Di Huang",
+  "Jiayi Qiao",
+  "杨爱东",
+  "Bo Tan",
+  "Chaoyang Ye",
+  "Dongping Chen"
+ ],
+ "openalex_id": "https://openalex.org/W7221796391",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13669293",
+ "words": 7438,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Combe C, Alencar de Pinho N, Guedes M, Frimat L, Fouque D, Liabeuf S, et al. Optimal patient care in advanced chronic kidney disease progressing to kidney failure. Nat Rev Nephrol. 2026;22(6):406–21. 10.1038/s41581-026-01056-2.",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Schoonmaker JA, Bhasin-Chhabra B, Abow Alkhier A, Swaminathan S, Hommos MS. Drugs to slow progression of chronic kidney disease: it is a whole new world! Kidney Blood Press Res. 2026;51(1):530–41. 10.1159/000552776.",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Gewin LS. Renal fibrosis: primacy of the proximal tubule. Matrix Biol. 2018;68–69:248–62. 10.1016/j.matbio.2018.02.006.",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Chevalier RL. The proximal tubule is the primary target of injury and progression of kidney disease: role of the glomerulotubular junction. Am J Physiol Renal Physiol. 2016;311(1):F145–61. 10.1152/ajprenal.00164.2016.",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Schnaper HW. The tubulointerstitial pathophysiology of progressive kidney disease. Adv Chronic Kidney Dis. 2017;24(2):107–16. 10.1053/j.ackd.2016.11.011.",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Gifford CC, Tang J, Costello A, Khakoo NS, Nguyen TQ, Goldschmeding R, et al. Negative regulators of TGF-beta1 signaling in renal fibrosis; pathological mechanisms and novel therapeutic opportunities. Clin Sci (Lond). 2021;135(2):275–303. 10.1042/CS20201213.",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Miguel V, Shaw IW, Kramann R. Metabolism at the crossroads of inflammation and fibrosis in chronic kidney disease. Nat Rev Nephrol. 2025;21(1):39–56. 10.1038/s41581-024-00889-z.",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Legouis D, Faivre A, Cippa PE, de Seigneux S. Renal gluconeogenesis: an underestimated role of the kidney in systemic glucose metabolism. Nephrol Dial Transplant. 2022;37(8):1417–25. 10.1093/ndt/gfaa302.",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Faivre A, Verissimo T, Auwerx H, Legouis D, de Seigneux S. Tubular cell glucose metabolism shift during acute and chronic injuries. Front Med (Lausanne). 2021;8:742072. 10.3389/fmed.2021.742072.",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Verissimo T, Faivre A, Rinaldi A, Lindenmeyer M, Delitsikou V, Veyrat-Durebex C, et al. Decreased renal gluconeogenesis is a hallmark of chronic kidney disease. J Am Soc Nephrol. 2022;33(4):810–27. 10.1681/ASN.2021050680.",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Li T, Yu C, Zhuang S. Histone methyltransferase EZH2: a potential therapeutic target for kidney diseases. Front Physiol. 2021;12:640700. 10.3389/fphys.2021.640700.",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Mimura I, Chen Z, Natarajan R. Epigenetic alterations and memory: key players in the development/progression of chronic kidney disease promoted by acute kidney injury and diabetes. Kidney Int. 2025;107(3):434–56. 10.1016/j.kint.2024.10.031.",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Duan R, Du W, Guo W. EZH2: a novel target for cancer treatment. J Hematol Oncol. 2020;13(1):104. 10.1186/s13045-020-00937-8.",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Chen J, Hong JH, Huang Y, Liu S, Yin J, Deng P, et al. EZH2 mediated metabolic rewiring promotes tumor growth independently of histone methyltransferase activity in ovarian cancer. Mol Cancer. 2023;22(1):85. 10.1186/s12943-023-01786-y.",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Harirah HAA, Mohammed MH, Basha SAZ, Uthirapathy S, Ganesan S, Shankhyan A, et al. Targeting EZH2 in autoimmune diseases: unraveling epigenetic regulation and therapeutic potential. Naunyn Schmiedebergs Arch Pharmacol. 2025;398(9):11519–39. 10.1007/s00210-025-04127-6.",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Zhou X, Zang X, Guan Y, Tolbert T, Zhao TC, Bayliss G, et al. Targeting enhancer of zeste homolog 2 protects against acute kidney injury. Cell Death Dis. 2018;9(11):1067. 10.1038/s41419-018-1012-0.",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Xia Q, Xu F, Zhang L, Ding W, Liu J, Liu J, et al. The EZH2 selective inhibitor ZLD1039 attenuates UUO-induced renal fibrosis by suppressing YAP activation. Mol Biomed. 2025;6(1):36. 10.1186/s43556-025-00276-5.",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Xia Y, Ye Z, Li B, Yan X, Yuan T, Li L, et al. EZH2-mediated macrophage-to-myofibroblast transition contributes to calcium oxalate crystal-induced kidney fibrosis. Commun Biol. 2025;8(1):286. 10.1038/s42003-025-07735-3.",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Liao K, Deng S, Xu L, Pan W, Yang S, Zheng F, et al. A feedback circuitry between polycomb signaling and fructose-1, 6-bisphosphatase enables hepatic and renal tumorigenesis. Cancer Res. 2020;80(4):675–88. 10.1158/0008-5472.CAN-19-2060.",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Shi ZL, Fang K, Li ZH, Ren DH, Zhang JY, Sun J. EZH2 inhibition ameliorates transverse aortic constriction-induced pulmonary arterial hypertension in mice. Can Respir J. 2018;2018:9174926. 10.1155/2018/9174926.",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Knutson SK, Wigle TJ, Warholic NM, Sneeringer CJ, Allain CJ, Klaus CR, et al. A selective inhibitor of EZH2 blocks H3K27 methylation and kills mutant lymphoma cells. Nat Chem Biol. 2012;8(11):890–6. 10.1038/nchembio.1084.",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Sasaki M, Sasako T, Kubota N, Sakurai Y, Takamoto I, Kubota T, et al. Dual regulation of gluconeogenesis by insulin and glucose in the proximal tubules of the kidney. Diabetes. 2017;66(9):2339–50. 10.2337/db16-1602.",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Luo C, Balsa E, Perry EA, Liang J, Tavares CD, Vazquez F, et al. H3K27me3-mediated PGC1alpha gene silencing promotes melanoma invasion through WNT5A and YAP. J Clin Invest. 2020;130(2):853–62. 10.1172/JCI130038.",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Qin W, Yang L, Chen X, Ye S, Liu A, Chen D, et al. Wedelolactone promotes the chondrogenic differentiation of mesenchymal stem cells by suppressing EZH2. Int J Stem Cells. 2023;16(3):326–41. 10.15283/ijsc22046.",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Brooks GA. The science and translation of lactate shuttle theory. Cell Metab. 2018;27(4):757–85. 10.1016/j.cmet.2018.03.008.",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Li X, Yang Y, Zhang B, Lin X, Fu X, An Y, et al. Lactate metabolism in human health and disease. Signal Transduct Target Ther. 2022;7(1):305. 10.1038/s41392-022-01151-3.",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Chen J, Feng Q, Qiao Y, Pan S, Liang L, Liu Y, et al. ACSF2 and lysine lactylation contribute to renal tubule injury in diabetes. Diabetologia. 2024;67(7):1429–43. 10.1007/s00125-024-06156-x.",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Qiao J, Tan Y, Liu H, Yang B, Zhang Q, Liu Q, et al. Histone H3K18 and ezrin lactylation promote renal dysfunction in sepsis-associated acute kidney injury. Adv Sci (Weinh). 2024;11(28):e2307216. 10.1002/advs.202307216.",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Zhang X, Chen J, Lin R, Huang Y, Wang Z, Xu S, et al. Lactate drives epithelial-mesenchymal transition in diabetic kidney disease via the H3K14la/KLF5 pathway. Redox Biol. 2024;75:103246. 10.1016/j.redox.2024.103246.",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Wang Y, Li H, Jiang S, Fu D, Lu X, Lu M, et al. The glycolytic enzyme PFKFB3 drives kidney fibrosis through promoting histone lactylation-mediated NF-kappaB family activation. Kidney Int. 2024;106(2):226–40. 10.1016/j.kint.2024.04.016.",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Xiang J, Wang K, Tang N. PCK1 dysregulation in cancer: metabolic reprogramming, oncogenic activation, and therapeutic opportunities. Genes Dis. 2023;10(1):101–12. 10.1016/j.gendis.2022.02.010.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Yu Y, Li J, Ren K. Phosphoenolpyruvate carboxykinases as emerging targets in cancer therapy. Front Cell Dev Biol. 2023;11:1196226. 10.3389/fcell.2023.1196226.",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Wu M, Wu J, Liu K, Jiang M, Xie F, Yin X, et al. LONP1 ameliorates liver injury and improves gluconeogenesis dysfunction in acute-on-chronic liver failure. Chin Med J (Engl). 2024;137(2):190–9. 10.1097/CM9.0000000000002969.",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Liu R, Gou D, Xiang J, Pan X, Gao Q, Zhou P, et al. O-GlcNAc modified-TIP60/KAT5 is required for PCK1 deficiency-induced HCC metastasis. Oncogene. 2021;40(50):6707–19. 10.1038/s41388-021-02058-z.",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Liu MX, Jin L, Sun SJ, Liu P, Feng X, Cheng ZL, et al. Metabolic reprogramming by PCK1 promotes TCA cataplerosis, oxidative stress and apoptosis in liver cancer cells and suppresses hepatocellular carcinoma. Oncogene. 2018;37(12):1637–53. 10.1038/s41388-017-0070-6.",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Dalga D, Rinaldi A, Fu X, Chanvillard L, Huber A, Faivre A, et al. Phosphoenolpyruvate carboxykinase 1-mediated cataplerosis is required to maintain mitochondrial fitness and to avoid kidney disease progression. Kidney Int. 2025;108(5):827–47. 10.1016/j.kint.2025.06.018.",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Kucukoner M, Demir T, Alsubaie AM, Alabalik U, Ibrahim AK, Pierobon M, et al. The role of EZH2 in malignant pleural mesothelioma and beyond: current practice and future perspectives. Curr Oncol Rep. 2026;28(1):65. 10.1007/s11912-026-01754-x.",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Li Y, Zhao J, Chen J, Zhou P, Zou S, Shen H, et al. Tubular EZH2 promotes acute kidney injury by Inhibiting SDHC-mediated mitochondrial function. Free Radic Biol Med. 2026;248:14–28. 10.1016/j.freeradbiomed.2026.02.042.",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Lawrence L. EZH2 inhibitor tazemetostat voluntarily withdrawn from market. Cancer. 2026;132(13):e70454. 10.1002/cncr.70454.",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Yin J, Leavenworth JW, Li Y, Luo Q, Xie H, Liu X, et al. Ezh2 regulates differentiation and function of natural killer cells through histone methyltransferase activity. Proc Natl Acad Sci U S A. 2015;112(52):15988–93. 10.1073/pnas.1521740112.",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Sun Y, Liu Z, Cao X, Lu Y, Mi Z, He C, et al. Activation of P-TEFb by cAMP-PKA signaling in autosomal dominant polycystic kidney disease. Sci Adv. 2019;5(6):eaaw3593. 10.1126/sciadv.aaw3593.",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Zhang Y, Yang Y, Yang F, Liu X, Zhan P, Wu J, et al. HDAC9-mediated epithelial cell cycle arrest in G2/M contributes to kidney fibrosis in male mice. Nat Commun. 2023;14(1):3007. 10.1038/s41467-023-38771-4.",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Wu M, Lin P, Li L, Chen D, Yang X, Xu L, et al. Reduced asymmetric dimethylarginine accumulation through inhibition of the type I protein arginine methyltransferases promotes renal fibrosis in obstructed kidneys. FASEB J. 2019;33(6):6948–56. 10.1096/fj.201802585RR.",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Gu X, Yang H, Sheng X, Ko YA, Qiu C, Park J, et al. Kidney disease genetic risk variants alter lysosomal beta-mannosidase (MANBA) expression and disease severity. Sci Transl Med. 2021;13(576):eaaz1458. 10.1126/scitranslmed.aaz1458.",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Wu M, Yuan M, Wang Y, Tan B, Huang D, Wang C, et al. Renal asymmetric dimethylarginine inhibits fibrosis. FEBS Open Bio. 2020;10(10):2003–9. 10.1002/2211-5463.12949.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Tonnus W, Meyer C, Steinebach C, Belavgeni A, von Massenhausen A, Gonzalez NZ, et al. Dysfunction of the key ferroptosis-surveilling systems hypersensitizes mice to tubular necrosis during acute kidney injury. Nat Commun. 2021;12(1):4402. 10.1038/s41467-021-24712-6.",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Legouis D, Ricksten SE, Faivre A, Verissimo T, Gariani K, Verney C, et al. Altered proximal tubular cell glucose metabolism during acute kidney injury is associated with mortality. Nat Metab. 2020;2(8):732–43. 10.1038/s42255-020-0238-1.",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Rinaldi A, Lazareth H, Poindessous V, Nemazanyy I, Sampaio JL, Malpetti D, et al. Impaired fatty acid metabolism perpetuates lipotoxicity along the transition to chronic kidney injury. JCI Insight. 2022;7(18):e161783. 10.1172/jci.insight.161783.",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Kirita Y, Wu H, Uchimura K, Wilson PC, Humphreys BD. Cell profiling of mouse acute kidney injury reveals conserved cellular responses to injury. Proc Natl Acad Sci U S A. 2020;117(27):15874–83. 10.1073/pnas.2005477117.",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Cippa PE, Sun B, Liu J, Chen L, Naesens M, McMahon AP. Transcriptional trajectories of human kidney injury progression. JCI Insight. 2018;3(22):e123151. 10.1172/jci.insight.123151.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "617_CR1",
+   "doi": "10.1038/s41581-026-01056-2",
+   "author": "C Combe",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Combe C, Alencar de Pinho N, Guedes M, Frimat L, Fouque D, Liabeuf S, et al. Optimal patient care in advanced chronic kidney disease progressing to kidney failure. Nat Rev Nephrol. 2026;22(6):406–21. https://doi.org/10.1038/s41581-026-01056-2."
+  },
+  {
+   "n": 2,
+   "key": "617_CR2",
+   "doi": "10.1159/000552776",
+   "author": "JA Schoonmaker",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Schoonmaker JA, Bhasin-Chhabra B, Abow Alkhier A, Swaminathan S, Hommos MS. Drugs to slow progression of chronic kidney disease: it is a whole new world! Kidney Blood Press Res. 2026;51(1):530–41. https://doi.org/10.1159/000552776."
+  },
+  {
+   "n": 3,
+   "key": "617_CR3",
+   "doi": "10.1016/j.matbio.2018.02.006",
+   "author": "LS Gewin",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Gewin LS. Renal fibrosis: primacy of the proximal tubule. Matrix Biol. 2018;68–69:248–62. https://doi.org/10.1016/j.matbio.2018.02.006."
+  },
+  {
+   "n": 4,
+   "key": "617_CR4",
+   "doi": "10.1152/ajprenal.00164.2016",
+   "author": "RL Chevalier",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Chevalier RL. The proximal tubule is the primary target of injury and progression of kidney disease: role of the glomerulotubular junction. Am J Physiol Renal Physiol. 2016;311(1):F145–61. https://doi.org/10.1152/ajprenal.00164.2016."
+  },
+  {
+   "n": 5,
+   "key": "617_CR5",
+   "doi": "10.1053/j.ackd.2016.11.011",
+   "author": "HW Schnaper",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Schnaper HW. The tubulointerstitial pathophysiology of progressive kidney disease. Adv Chronic Kidney Dis. 2017;24(2):107–16. https://doi.org/10.1053/j.ackd.2016.11.011."
+  },
+  {
+   "n": 6,
+   "key": "617_CR6",
+   "doi": "10.1042/cs20201213",
+   "author": "CC Gifford",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Gifford CC, Tang J, Costello A, Khakoo NS, Nguyen TQ, Goldschmeding R, et al. Negative regulators of TGF-beta1 signaling in renal fibrosis; pathological mechanisms and novel therapeutic opportunities. Clin Sci (Lond). 2021;135(2):275–303. https://doi.org/10.1042/CS20201213."
+  },
+  {
+   "n": 7,
+   "key": "617_CR7",
+   "doi": "10.1038/s41581-024-00889-z",
+   "author": "V Miguel",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Miguel V, Shaw IW, Kramann R. Metabolism at the crossroads of inflammation and fibrosis in chronic kidney disease. Nat Rev Nephrol. 2025;21(1):39–56. https://doi.org/10.1038/s41581-024-00889-z."
+  },
+  {
+   "n": 8,
+   "key": "617_CR8",
+   "doi": "10.1093/ndt/gfaa302",
+   "author": "D Legouis",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Legouis D, Faivre A, Cippa PE, de Seigneux S. Renal gluconeogenesis: an underestimated role of the kidney in systemic glucose metabolism. Nephrol Dial Transplant. 2022;37(8):1417–25. https://doi.org/10.1093/ndt/gfaa302."
+  },
+  {
+   "n": 9,
+   "key": "617_CR9",
+   "doi": "10.3389/fmed.2021.742072",
+   "author": "A Faivre",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Faivre A, Verissimo T, Auwerx H, Legouis D, de Seigneux S. Tubular cell glucose metabolism shift during acute and chronic injuries. Front Med (Lausanne). 2021;8:742072. https://doi.org/10.3389/fmed.2021.742072."
+  },
+  {
+   "n": 10,
+   "key": "617_CR10",
+   "doi": "10.1681/asn.2021050680",
+   "author": "T Verissimo",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Verissimo T, Faivre A, Rinaldi A, Lindenmeyer M, Delitsikou V, Veyrat-Durebex C, et al. Decreased renal gluconeogenesis is a hallmark of chronic kidney disease. J Am Soc Nephrol. 2022;33(4):810–27. https://doi.org/10.1681/ASN.2021050680."
+  },
+  {
+   "n": 11,
+   "key": "617_CR11",
+   "doi": "10.3389/fphys.2021.640700",
+   "author": "T Li",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Li T, Yu C, Zhuang S. Histone methyltransferase EZH2: a potential therapeutic target for kidney diseases. Front Physiol. 2021;12:640700. https://doi.org/10.3389/fphys.2021.640700."
+  },
+  {
+   "n": 12,
+   "key": "617_CR12",
+   "doi": "10.1016/j.kint.2024.10.031",
+   "author": "I Mimura",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Mimura I, Chen Z, Natarajan R. Epigenetic alterations and memory: key players in the development/progression of chronic kidney disease promoted by acute kidney injury and diabetes. Kidney Int. 2025;107(3):434–56. https://doi.org/10.1016/j.kint.2024.10.031."
+  },
+  {
+   "n": 13,
+   "key": "617_CR13",
+   "doi": "10.1186/s13045-020-00937-8",
+   "author": "R Duan",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Duan R, Du W, Guo W. EZH2: a novel target for cancer treatment. J Hematol Oncol. 2020;13(1):104. https://doi.org/10.1186/s13045-020-00937-8."
+  },
+  {
+   "n": 14,
+   "key": "617_CR14",
+   "doi": "10.1186/s12943-023-01786-y",
+   "author": "J Chen",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Chen J, Hong JH, Huang Y, Liu S, Yin J, Deng P, et al. EZH2 mediated metabolic rewiring promotes tumor growth independently of histone methyltransferase activity in ovarian cancer. Mol Cancer. 2023;22(1):85. https://doi.org/10.1186/s12943-023-01786-y."
+  },
+  {
+   "n": 15,
+   "key": "617_CR15",
+   "doi": "10.1007/s00210-025-04127-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Harirah HAA, Mohammed MH, Basha SAZ, Uthirapathy S, Ganesan S, Shankhyan A, et al. Targeting EZH2 in autoimmune diseases: unraveling epigenetic regulation and therapeutic potential. Naunyn Schmiedebergs Arch Pharmacol. 2025;398(9):11519–39. https://doi.org/10.1007/s00210-025-04127-6."
+  },
+  {
+   "n": 16,
+   "key": "617_CR16",
+   "doi": "10.1038/s41419-018-1012-0",
+   "author": "X Zhou",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Zhou X, Zang X, Guan Y, Tolbert T, Zhao TC, Bayliss G, et al. Targeting enhancer of zeste homolog 2 protects against acute kidney injury. Cell Death Dis. 2018;9(11):1067. https://doi.org/10.1038/s41419-018-1012-0."
+  },
+  {
+   "n": 17,
+   "key": "617_CR17",
+   "doi": "10.1186/s43556-025-00276-5",
+   "author": "Q Xia",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Xia Q, Xu F, Zhang L, Ding W, Liu J, Liu J, et al. The EZH2 selective inhibitor ZLD1039 attenuates UUO-induced renal fibrosis by suppressing YAP activation. Mol Biomed. 2025;6(1):36. https://doi.org/10.1186/s43556-025-00276-5."
+  },
+  {
+   "n": 18,
+   "key": "617_CR18",
+   "doi": "10.1038/s42003-025-07735-3",
+   "author": "Y Xia",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Xia Y, Ye Z, Li B, Yan X, Yuan T, Li L, et al. EZH2-mediated macrophage-to-myofibroblast transition contributes to calcium oxalate crystal-induced kidney fibrosis. Commun Biol. 2025;8(1):286. https://doi.org/10.1038/s42003-025-07735-3."
+  },
+  {
+   "n": 19,
+   "key": "617_CR19",
+   "doi": "10.1158/0008-5472.can-19-2060",
+   "author": "K Liao",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Liao K, Deng S, Xu L, Pan W, Yang S, Zheng F, et al. A feedback circuitry between polycomb signaling and fructose-1, 6-bisphosphatase enables hepatic and renal tumorigenesis. Cancer Res. 2020;80(4):675–88. https://doi.org/10.1158/0008-5472.CAN-19-2060."
+  },
+  {
+   "n": 20,
+   "key": "617_CR20",
+   "doi": "10.1155/2018/9174926",
+   "author": "ZL Shi",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Shi ZL, Fang K, Li ZH, Ren DH, Zhang JY, Sun J. EZH2 inhibition ameliorates transverse aortic constriction-induced pulmonary arterial hypertension in mice. Can Respir J. 2018;2018:9174926. https://doi.org/10.1155/2018/9174926."
+  },
+  {
+   "n": 21,
+   "key": "617_CR21",
+   "doi": "10.1038/nchembio.1084",
+   "author": "SK Knutson",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Knutson SK, Wigle TJ, Warholic NM, Sneeringer CJ, Allain CJ, Klaus CR, et al. A selective inhibitor of EZH2 blocks H3K27 methylation and kills mutant lymphoma cells. Nat Chem Biol. 2012;8(11):890–6. https://doi.org/10.1038/nchembio.1084."
+  },
+  {
+   "n": 22,
+   "key": "617_CR22",
+   "doi": "10.2337/db16-1602",
+   "author": "M Sasaki",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Sasaki M, Sasako T, Kubota N, Sakurai Y, Takamoto I, Kubota T, et al. Dual regulation of gluconeogenesis by insulin and glucose in the proximal tubules of the kidney. Diabetes. 2017;66(9):2339–50. https://doi.org/10.2337/db16-1602."
+  },
+  {
+   "n": 23,
+   "key": "617_CR23",
+   "doi": "10.1172/jci130038",
+   "author": "C Luo",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Luo C, Balsa E, Perry EA, Liang J, Tavares CD, Vazquez F, et al. H3K27me3-mediated PGC1alpha gene silencing promotes melanoma invasion through WNT5A and YAP. J Clin Invest. 2020;130(2):853–62. https://doi.org/10.1172/JCI130038."
+  },
+  {
+   "n": 24,
+   "key": "617_CR24",
+   "doi": "10.15283/ijsc22046",
+   "author": "W Qin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Qin W, Yang L, Chen X, Ye S, Liu A, Chen D, et al. Wedelolactone promotes the chondrogenic differentiation of mesenchymal stem cells by suppressing EZH2. Int J Stem Cells. 2023;16(3):326–41. https://doi.org/10.15283/ijsc22046."
+  },
+  {
+   "n": 25,
+   "key": "617_CR25",
+   "doi": "10.1016/j.cmet.2018.03.008",
+   "author": "GA Brooks",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Brooks GA. The science and translation of lactate shuttle theory. Cell Metab. 2018;27(4):757–85. https://doi.org/10.1016/j.cmet.2018.03.008."
+  },
+  {
+   "n": 26,
+   "key": "617_CR26",
+   "doi": "10.1038/s41392-022-01151-3",
+   "author": "X Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Li X, Yang Y, Zhang B, Lin X, Fu X, An Y, et al. Lactate metabolism in human health and disease. Signal Transduct Target Ther. 2022;7(1):305. https://doi.org/10.1038/s41392-022-01151-3."
+  },
+  {
+   "n": 27,
+   "key": "617_CR27",
+   "doi": "10.1007/s00125-024-06156-x",
+   "author": "J Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chen J, Feng Q, Qiao Y, Pan S, Liang L, Liu Y, et al. ACSF2 and lysine lactylation contribute to renal tubule injury in diabetes. Diabetologia. 2024;67(7):1429–43. https://doi.org/10.1007/s00125-024-06156-x."
+  },
+  {
+   "n": 28,
+   "key": "617_CR28",
+   "doi": "10.1002/advs.202307216",
+   "author": "J Qiao",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Qiao J, Tan Y, Liu H, Yang B, Zhang Q, Liu Q, et al. Histone H3K18 and ezrin lactylation promote renal dysfunction in sepsis-associated acute kidney injury. Adv Sci (Weinh). 2024;11(28):e2307216. https://doi.org/10.1002/advs.202307216."
+  },
+  {
+   "n": 29,
+   "key": "617_CR29",
+   "doi": "10.1016/j.redox.2024.103246",
+   "author": "X Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhang X, Chen J, Lin R, Huang Y, Wang Z, Xu S, et al. Lactate drives epithelial-mesenchymal transition in diabetic kidney disease via the H3K14la/KLF5 pathway. Redox Biol. 2024;75:103246. https://doi.org/10.1016/j.redox.2024.103246."
+  },
+  {
+   "n": 30,
+   "key": "617_CR30",
+   "doi": "10.1016/j.kint.2024.04.016",
+   "author": "Y Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wang Y, Li H, Jiang S, Fu D, Lu X, Lu M, et al. The glycolytic enzyme PFKFB3 drives kidney fibrosis through promoting histone lactylation-mediated NF-kappaB family activation. Kidney Int. 2024;106(2):226–40. https://doi.org/10.1016/j.kint.2024.04.016."
+  },
+  {
+   "n": 31,
+   "key": "617_CR31",
+   "doi": "10.1016/j.gendis.2022.02.010",
+   "author": "J Xiang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Xiang J, Wang K, Tang N. PCK1 dysregulation in cancer: metabolic reprogramming, oncogenic activation, and therapeutic opportunities. Genes Dis. 2023;10(1):101–12. https://doi.org/10.1016/j.gendis.2022.02.010."
+  },
+  {
+   "n": 32,
+   "key": "617_CR32",
+   "doi": "10.3389/fcell.2023.1196226",
+   "author": "Y Yu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Yu Y, Li J, Ren K. Phosphoenolpyruvate carboxykinases as emerging targets in cancer therapy. Front Cell Dev Biol. 2023;11:1196226. https://doi.org/10.3389/fcell.2023.1196226."
+  },
+  {
+   "n": 33,
+   "key": "617_CR33",
+   "doi": "10.1097/cm9.0000000000002969",
+   "author": "M Wu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wu M, Wu J, Liu K, Jiang M, Xie F, Yin X, et al. LONP1 ameliorates liver injury and improves gluconeogenesis dysfunction in acute-on-chronic liver failure. Chin Med J (Engl). 2024;137(2):190–9. https://doi.org/10.1097/CM9.0000000000002969."
+  },
+  {
+   "n": 34,
+   "key": "617_CR34",
+   "doi": "10.1038/s41388-021-02058-z",
+   "author": "R Liu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Liu R, Gou D, Xiang J, Pan X, Gao Q, Zhou P, et al. O-GlcNAc modified-TIP60/KAT5 is required for PCK1 deficiency-induced HCC metastasis. Oncogene. 2021;40(50):6707–19. https://doi.org/10.1038/s41388-021-02058-z."
+  },
+  {
+   "n": 35,
+   "key": "617_CR35",
+   "doi": "10.1038/s41388-017-0070-6",
+   "author": "MX Liu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Liu MX, Jin L, Sun SJ, Liu P, Feng X, Cheng ZL, et al. Metabolic reprogramming by PCK1 promotes TCA cataplerosis, oxidative stress and apoptosis in liver cancer cells and suppresses hepatocellular carcinoma. Oncogene. 2018;37(12):1637–53. https://doi.org/10.1038/s41388-017-0070-6."
+  },
+  {
+   "n": 36,
+   "key": "617_CR36",
+   "doi": "10.1016/j.kint.2025.06.018",
+   "author": "D Dalga",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Dalga D, Rinaldi A, Fu X, Chanvillard L, Huber A, Faivre A, et al. Phosphoenolpyruvate carboxykinase 1-mediated cataplerosis is required to maintain mitochondrial fitness and to avoid kidney disease progression. Kidney Int. 2025;108(5):827–47. https://doi.org/10.1016/j.kint.2025.06.018."
+  },
+  {
+   "n": 37,
+   "key": "617_CR37",
+   "doi": "10.1007/s11912-026-01754-x",
+   "author": "M Kucukoner",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Kucukoner M, Demir T, Alsubaie AM, Alabalik U, Ibrahim AK, Pierobon M, et al. The role of EZH2 in malignant pleural mesothelioma and beyond: current practice and future perspectives. Curr Oncol Rep. 2026;28(1):65. https://doi.org/10.1007/s11912-026-01754-x."
+  },
+  {
+   "n": 38,
+   "key": "617_CR38",
+   "doi": "10.1016/j.freeradbiomed.2026.02.042",
+   "author": "Y Li",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Li Y, Zhao J, Chen J, Zhou P, Zou S, Shen H, et al. Tubular EZH2 promotes acute kidney injury by Inhibiting SDHC-mediated mitochondrial function. Free Radic Biol Med. 2026;248:14–28. https://doi.org/10.1016/j.freeradbiomed.2026.02.042."
+  },
+  {
+   "n": 39,
+   "key": "617_CR39",
+   "doi": "10.1002/cncr.70454",
+   "author": "L Lawrence",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Lawrence L. EZH2 inhibitor tazemetostat voluntarily withdrawn from market. Cancer. 2026;132(13):e70454. https://doi.org/10.1002/cncr.70454."
+  },
+  {
+   "n": 40,
+   "key": "617_CR40",
+   "doi": "10.1073/pnas.1521740112",
+   "author": "J Yin",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Yin J, Leavenworth JW, Li Y, Luo Q, Xie H, Liu X, et al. Ezh2 regulates differentiation and function of natural killer cells through histone methyltransferase activity. Proc Natl Acad Sci U S A. 2015;112(52):15988–93. https://doi.org/10.1073/pnas.1521740112."
+  },
+  {
+   "n": 41,
+   "key": "617_CR41",
+   "doi": "10.1126/sciadv.aaw3593",
+   "author": "Y Sun",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Sun Y, Liu Z, Cao X, Lu Y, Mi Z, He C, et al. Activation of P-TEFb by cAMP-PKA signaling in autosomal dominant polycystic kidney disease. Sci Adv. 2019;5(6):eaaw3593. https://doi.org/10.1126/sciadv.aaw3593."
+  },
+  {
+   "n": 42,
+   "key": "617_CR42",
+   "doi": "10.1038/s41467-023-38771-4",
+   "author": "Y Zhang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhang Y, Yang Y, Yang F, Liu X, Zhan P, Wu J, et al. HDAC9-mediated epithelial cell cycle arrest in G2/M contributes to kidney fibrosis in male mice. Nat Commun. 2023;14(1):3007. https://doi.org/10.1038/s41467-023-38771-4."
+  },
+  {
+   "n": 43,
+   "key": "617_CR43",
+   "doi": "10.1096/fj.201802585rr",
+   "author": "M Wu",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Wu M, Lin P, Li L, Chen D, Yang X, Xu L, et al. Reduced asymmetric dimethylarginine accumulation through inhibition of the type I protein arginine methyltransferases promotes renal fibrosis in obstructed kidneys. FASEB J. 2019;33(6):6948–56. https://doi.org/10.1096/fj.201802585RR."
+  },
+  {
+   "n": 44,
+   "key": "617_CR44",
+   "doi": "10.1126/scitranslmed.aaz1458",
+   "author": "X Gu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Gu X, Yang H, Sheng X, Ko YA, Qiu C, Park J, et al. Kidney disease genetic risk variants alter lysosomal beta-mannosidase (MANBA) expression and disease severity. Sci Transl Med. 2021;13(576):eaaz1458. https://doi.org/10.1126/scitranslmed.aaz1458."
+  },
+  {
+   "n": 45,
+   "key": "617_CR45",
+   "doi": "10.1002/2211-5463.12949",
+   "author": "M Wu",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Wu M, Yuan M, Wang Y, Tan B, Huang D, Wang C, et al. Renal asymmetric dimethylarginine inhibits fibrosis. FEBS Open Bio. 2020;10(10):2003–9. https://doi.org/10.1002/2211-5463.12949."
+  },
+  {
+   "n": 46,
+   "key": "617_CR46",
+   "doi": "10.1038/s41467-021-24712-6",
+   "author": "W Tonnus",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Tonnus W, Meyer C, Steinebach C, Belavgeni A, von Massenhausen A, Gonzalez NZ, et al. Dysfunction of the key ferroptosis-surveilling systems hypersensitizes mice to tubular necrosis during acute kidney injury. Nat Commun. 2021;12(1):4402. https://doi.org/10.1038/s41467-021-24712-6."
+  },
+  {
+   "n": 47,
+   "key": "617_CR47",
+   "doi": "10.1038/s42255-020-0238-1",
+   "author": "D Legouis",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Legouis D, Ricksten SE, Faivre A, Verissimo T, Gariani K, Verney C, et al. Altered proximal tubular cell glucose metabolism during acute kidney injury is associated with mortality. Nat Metab. 2020;2(8):732–43. https://doi.org/10.1038/s42255-020-0238-1."
+  },
+  {
+   "n": 48,
+   "key": "617_CR48",
+   "doi": "10.1172/jci.insight.161783",
+   "author": "A Rinaldi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Rinaldi A, Lazareth H, Poindessous V, Nemazanyy I, Sampaio JL, Malpetti D, et al. Impaired fatty acid metabolism perpetuates lipotoxicity along the transition to chronic kidney injury. JCI Insight. 2022;7(18):e161783. https://doi.org/10.1172/jci.insight.161783."
+  },
+  {
+   "n": 49,
+   "key": "617_CR49",
+   "doi": "10.1073/pnas.2005477117",
+   "author": "Y Kirita",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kirita Y, Wu H, Uchimura K, Wilson PC, Humphreys BD. Cell profiling of mouse acute kidney injury reveals conserved cellular responses to injury. Proc Natl Acad Sci U S A. 2020;117(27):15874–83. https://doi.org/10.1073/pnas.2005477117."
+  },
+  {
+   "n": 50,
+   "key": "617_CR50",
+   "doi": "10.1172/jci.insight.123151",
+   "author": "PE Cippa",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Cippa PE, Sun B, Liu J, Chen L, Naesens M, McMahon AP. Transcriptional trajectories of human kidney injury progression. JCI Insight. 2018;3(22):e123151. https://doi.org/10.1172/jci.insight.123151."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2795504602",
+   "doi": "10.1016/j.cmet.2018.03.008",
+   "title": "The Science and Translation of Lactate Shuttle Theory",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "George A. Brooks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294031309",
+   "doi": "10.1038/s41392-022-01151-3",
+   "title": "Lactate metabolism in human health and disease",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaolu Li",
+    "Yanyan Yang",
+    "Bei Zhang",
+    "Xiaotong Lin",
+    "Xiuxiu Fu",
+    "Yi An",
+    "Yulin Zou",
+    "Jianxun Wang",
+    "Zhibin Wang",
+    "Tao Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078657995",
+   "doi": "10.1038/ki.2009.86",
+   "title": "Ureteral obstruction as a model of renal interstitial fibrosis and obstructive nephropathy",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Robert L. Chevalier",
+    "Michael S. Forbes",
+    "Barbara A. Thornhill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3045753156",
+   "doi": "10.1186/s13045-020-00937-8",
+   "title": "EZH2: a novel target for cancer treatment",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ran Duan",
+    "Wenfang Du",
+    "Weijian Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017492512",
+   "doi": "10.1038/nchembio.1084",
+   "title": "A selective inhibitor of EZH2 blocks H3K27 methylation and kills mutant lymphoma cells",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sarah K. Knutson",
+    "Tim J. Wigle",
+    "Natalie M. Warholic",
+    "Christopher J. Sneeringer",
+    "Christina J. Allain",
+    "Christine R. Klaus",
+    "Joelle Sacks Suarez",
+    "Alejandra Raimondi",
+    "Christina R. Majer",
+    "Jeffrey J. Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036487861",
+   "doi": "10.1073/pnas.2005477117",
+   "title": "Cell profiling of mouse acute kidney injury reveals conserved cellular responses to injury",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuhei Kirita",
+    "Hao Wu",
+    "Kohei Uchimura",
+    "Parker C. Wilson",
+    "Benjamin D. Humphreys"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2399361349",
+   "doi": "10.1152/ajprenal.00164.2016",
+   "title": "The proximal tubule is the primary target of injury and progression of kidney disease: role of the glomerulotubular junction",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert L. Chevalier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185851404",
+   "doi": "10.1038/s41467-021-24712-6",
+   "title": "Dysfunction of the key ferroptosis-surveilling systems hypersensitizes mice to tubular necrosis during acute kidney injury",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wulf Tonnus",
+    "Claudia Meyer",
+    "Christian Steinebach",
+    "Alexia Belavgeni",
+    "Anne von Mäßenhausen",
+    "Nadia Zamora Gonzalez",
+    "Francesca Maremonti",
+    "Florian Gembardt",
+    "Nina Himmerkus",
+    "Markus Latk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402601110",
+   "doi": "10.1038/s41581-024-00889-z",
+   "title": "Metabolism at the crossroads of inflammation and fibrosis in chronic kidney disease",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Verónica Miguel",
+    "Isaac Shaw",
+    "Rafael Kramann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810637147",
+   "doi": "10.1152/ajprenal.00199.2018",
+   "title": "Rodent models of AKI-CKD transition",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ying Fu",
+    "Chengyuan Tang",
+    "Juan Cai",
+    "Guochun Chen",
+    "Dongshan Zhang",
+    "Zheng Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398224823",
+   "doi": "10.1016/j.kint.2024.04.016",
+   "title": "The glycolytic enzyme PFKFB3 drives kidney fibrosis through promoting histone lactylation-mediated NF-κB family activation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yating Wang",
+    "Hongyu Li",
+    "Simin Jiang",
+    "Dongying Fu",
+    "Xiaohui Lu",
+    "Miaoqing Lu",
+    "Yi Li",
+    "Dan Luo",
+    "Kefei Wu",
+    "Yiping Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2792424265",
+   "doi": "10.1016/j.matbio.2018.02.006",
+   "title": "Renal fibrosis: Primacy of the proximal tubule",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leslie S. Gewin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398135729",
+   "doi": "10.1002/advs.202307216",
+   "title": "Histone H3K18 and Ezrin Lactylation Promote Renal Dysfunction in Sepsis‐Associated Acute Kidney Injury",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiao Qiao",
+    "Yuan Tan",
+    "Hongchao Liu",
+    "Boxin Yang",
+    "Qian Zhang",
+    "Qi Liu",
+    "Wenyuan Sun",
+    "Zhongxin Li",
+    "Qingchen Wang",
+    "Weimin Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399849881",
+   "doi": "10.1016/j.redox.2024.103246",
+   "title": "Lactate drives epithelial-mesenchymal transition in diabetic kidney disease via the H3K14la/KLF5 pathway",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuanxuan Zhang",
+    "Jicong Chen",
+    "Ruohui Lin",
+    "Yaping Huang",
+    "Ziyuan Wang",
+    "Susu Xu",
+    "Lei Wang",
+    "Fang Chen",
+    "Jian Zhang",
+    "Ke Pan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395691517",
+   "doi": "10.1007/s00125-024-06156-x",
+   "title": "ACSF2 and lysine lactylation contribute to renal tubule injury in diabetes",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jingfang Chen",
+    "Qi Feng",
+    "Yingjin Qiao",
+    "Shaokang Pan",
+    "Lulu Liang",
+    "Yong Liu",
+    "Xiaonan Zhang",
+    "Dongwei Liu",
+    "Zhihong Liu",
+    "Zhangsuo Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773639323",
+   "doi": "10.1038/s41556-017-0002-2",
+   "title": "A Pck1-directed glycogen metabolic program regulates formation and maintenance of memory CD8+ T cells",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruihua Ma",
+    "Tiantian Ji",
+    "Huafeng Zhang",
+    "Wenqian Dong",
+    "Xinfeng Chen",
+    "Pingwei Xu",
+    "Degao Chen",
+    "Xiaoyu Liang",
+    "Xiaonan Yin",
+    "Yuying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2783932169",
+   "doi": "10.1038/s41388-017-0070-6",
+   "title": "Metabolic reprogramming by PCK1 promotes TCA cataplerosis, oxidative stress and apoptosis in liver cancer cells and suppresses hepatocellular carcinoma",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Meng‐Xi Liu",
+    "Lei Jin",
+    "Si-Jia Sun",
+    "Peng Liu",
+    "Xu Feng",
+    "Zhou‐Li Cheng",
+    "Wei‐Ren Liu",
+    "Kun‐Liang Guan",
+    "Ying–Hong Shi",
+    "Hai‐Xin Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108892717",
+   "doi": "10.1093/ndt/gfaa302",
+   "title": "Renal gluconeogenesis: an underestimated role of the kidney in systemic glucose metabolism",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Legouis",
+    "Anna Faivre",
+    "Pietro E. Cippà",
+    "Sophie de Seigneux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2337844847",
+   "doi": "10.1681/asn.2015040457",
+   "title": "Enhancer of Zeste Homolog 2 Inhibition Attenuates Renal Fibrosis by Maintaining Smad7 and Phosphatase and Tensin Homolog Expression",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaoxu Zhou",
+    "Xiujuan Zang",
+    "Murugavel Ponnusamy",
+    "Monica V. Masucci",
+    "Evelyn M. Tolbert",
+    "Rujun Gong",
+    "Ting Cun Zhao",
+    "Na Liu",
+    "George P Bayliss",
+    "Lance D. Dworkin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3043510618",
+   "doi": "10.1038/s42255-020-0238-1",
+   "title": "Altered proximal tubular cell glucose metabolism during acute kidney injury is associated with mortality",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Legouis",
+    "S.‐E. Ricksten",
+    "Anna Faivre",
+    "Thomas Verissimo",
+    "Karim Gariani",
+    "Charles Verney",
+    "Pierre Galichon",
+    "Lena Berchtold",
+    "Eric Féraille",
+    "Marylise Fernandez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2199397492",
+   "doi": "10.1073/pnas.1521740112",
+   "title": "Ezh2 regulates differentiation and function of natural killer cells through histone methyltransferase activity",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jie Yin",
+    "Jianmei Wu Leavenworth",
+    "Yang Li",
+    "Qi Luo",
+    "Huafeng Xie",
+    "Xinhua Liu",
+    "Shan Huang",
+    "Han Yan",
+    "Zheng Fu",
+    "Liyun Y. Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592974986",
+   "doi": "10.1053/j.ackd.2016.11.011",
+   "title": "The Tubulointerstitial Pathophysiology of Progressive Kidney Disease",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "H. William Schnaper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087440551",
+   "doi": "10.1038/s41598-020-72179-0",
+   "title": "Optimization of tamoxifen-induced Cre activity and its effect on immune cell populations",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rachel Donocoff",
+    "Nato Teteloshvili",
+    "Hyunsoo Chung",
+    "Rivka L. Shoulson",
+    "Rémi J. Creusot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806846414",
+   "doi": "10.1172/jci.insight.123151",
+   "title": "Transcriptional trajectories of human kidney injury progression",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pietro E. Cippà",
+    "Bo Sun",
+    "Jing Liu",
+    "Liang Chen",
+    "Maarten Naesens",
+    "Andrew P. McMahon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3123972706",
+   "doi": "10.1042/cs20201213",
+   "title": "Negative regulators of TGF-β1 signaling in renal fibrosis; pathological mechanisms and novel therapeutic opportunities",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cody C. Gifford",
+    "Jiaqi Tang",
+    "Angelica Costello",
+    "Nidah Shabbir Khakoo",
+    "Tri Q. Nguyen",
+    "Roel Goldschmeding",
+    "Paul J. Higgins",
+    "Rohan Samarakoon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220670702",
+   "doi": "10.1681/asn.2021050680",
+   "title": "Decreased Renal Gluconeogenesis Is a Hallmark of Chronic Kidney Disease",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas Verissimo",
+    "Anna Faivre",
+    "Anna Rinaldi",
+    "Maja T. Lindenmeyer",
+    "Vasiliki Delitsikou",
+    "Christelle Veyrat‐Durebex",
+    "Carolyn Heckenmeyer",
+    "Marylise Fernandez",
+    "Lena Berchtold",
+    "Delal Dalga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378192683",
+   "doi": "10.1038/s41467-023-38771-4",
+   "title": "HDAC9-mediated epithelial cell cycle arrest in G2/M contributes to kidney fibrosis in male mice",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Zhang",
+    "Yujie Yang",
+    "Fan Yang",
+    "Xiaohan Liu",
+    "Ping Zhan",
+    "Jichao Wu",
+    "Xiaojie Wang",
+    "Ziying Wang",
+    "Wei Tang",
+    "Yu Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292774824",
+   "doi": "10.1172/jci.insight.161783",
+   "title": "Impaired fatty acid metabolism perpetuates lipotoxicity along the transition to chronic kidney injury",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anna Maria Rinaldi",
+    "Hélène Lazareth",
+    "Virginie Poindessous",
+    "Ivan Nemazanyy",
+    "Julio Lopes Sampaio",
+    "Daniele Malpetti",
+    "Yohan Bignon",
+    "Maarten Naesens",
+    "Marion Rabant",
+    "Dany Anglicheau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405738570",
+   "doi": "10.1016/j.kint.2024.10.031",
+   "title": "Epigenetic alterations and memory: key players in the development/progression of chronic kidney disease promoted by acute kidney injury and diabetes",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Imari Mimura",
+    "Zhuo Chen",
+    "Rama D Natarajan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407861153",
+   "doi": "10.1038/s42003-025-07735-3",
+   "title": "EZH2-mediated macrophage-to-myofibroblast transition contributes to calcium oxalate crystal-induced kidney fibrosis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuqi Xia",
+    "Zehua Ye",
+    "Bojun Li",
+    "Xinzhou Yan",
+    "Tianhui Yuan",
+    "Lei Li",
+    "Baofeng Song",
+    "Weimin Yu",
+    "Ting Rao",
+    "Jinzhuo Ning"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2629753272",
+   "doi": "10.2337/db16-1602",
+   "title": "Dual Regulation of Gluconeogenesis by Insulin and Glucose in the Proximal Tubules of the Kidney",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Motohiro Sasaki",
+    "Takayoshi Sasako",
+    "Naoto Kubota",
+    "Yoshitaka Sakurai",
+    "Iseki Takamoto",
+    "Tetsuya Kubota",
+    "Reiko Inagi",
+    "George Seki",
+    "Moritaka Goto",
+    "Kohjiro Ueki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377138103",
+   "doi": "10.1186/s12943-023-01786-y",
+   "title": "EZH2 mediated metabolic rewiring promotes tumor growth independently of histone methyltransferase activity in ovarian cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jianfeng Chen",
+    "Jing Han Hong",
+    "Yulin Huang",
+    "Shini Liu",
+    "Jiaxin Yin",
+    "Peng Deng",
+    "Yi-Chen Sun",
+    "Zhaoliang Yu",
+    "Xian Zeng",
+    "Rong Xiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3209564044",
+   "doi": "10.3389/fmed.2021.742072",
+   "title": "Tubular Cell Glucose Metabolism Shift During Acute and Chronic Injuries",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anna Faivre",
+    "Thomas Verissimo",
+    "Hannah Auwerx",
+    "David Legouis",
+    "Sophie de Seigneux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000030945",
+   "doi": "10.1172/jci130038",
+   "title": "H3K27me3-mediated PGC1α gene silencing promotes melanoma invasion through WNT5A and YAP",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Chi Luo",
+    "Eduardo Balsa",
+    "Elizabeth A. Perry",
+    "Jiaxin Liang",
+    "Clint D.J. Tavares",
+    "Francisca Vázquez",
+    "Hans R. Widlund",
+    "Pere Puigserver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133233620",
+   "doi": "10.3389/fphys.2021.640700",
+   "title": "Histone Methyltransferase EZH2: A Potential Therapeutic Target for Kidney Diseases",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tingting Li",
+    "Chao Yu",
+    "Shougang Zhuang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207366201",
+   "doi": "10.1038/s41388-021-02058-z",
+   "title": "O-GlcNAc modified-TIP60/KAT5 is required for PCK1 deficiency-induced HCC metastasis",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rui Liu",
+    "Dongmei Gou",
+    "Xiang Jin",
+    "Xuanming Pan",
+    "Qingzhu Gao",
+    "Peng Zhou",
+    "Yi Liu",
+    "Jie Hu",
+    "Kai Wang",
+    "Ni Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118823028",
+   "doi": "10.1126/scitranslmed.aaz1458",
+   "title": "Kidney disease genetic risk variants alter lysosomal beta-mannosidase (MANBA) expression and disease severity",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiangchen Gu",
+    "Hongliu Yang",
+    "Xin Sheng",
+    "Yi-An Ko",
+    "Chengxiang Qiu",
+    "Jihwan Park",
+    "Shizheng Huang",
+    "Rachel L. Kember",
+    "Renae Judy",
+    "Joseph Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803683223",
+   "doi": "10.1096/fj.201800237r",
+   "title": "Targeting histone methyltransferase enhancer of zeste homolog‐2 inhibits renal epithelial‐mesenchymal transition and attenuates renal fibrosis",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaoxu Zhou",
+    "Chongxiang Xiong",
+    "Evelyn M. Tolbert",
+    "Ting Cun Zhao",
+    "George P Bayliss",
+    "Shougang Zhuang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2896222195",
+   "doi": "10.1038/s41419-018-1012-0",
+   "title": "Targeting enhancer of zeste homolog 2 protects against acute kidney injury",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "X. Zhou",
+    "X. Zang",
+    "Yu-Ying Guan",
+    "T. Tolbert",
+    "Ting Cun Zhao",
+    "George P Bayliss",
+    "Shougang Zhuang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948788078",
+   "doi": "10.1126/sciadv.aaw3593",
+   "title": "Activation of P-TEFb by cAMP-PKA signaling in autosomal dominant polycystic kidney disease",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongzhan Sun",
+    "Zhiheng Liu",
+    "Xinyi Cao",
+    "Yi Hui Lu",
+    "Zeyun Mi",
+    "Chaoran He",
+    "Jing Liu",
+    "Zhanye Zheng",
+    "Mulin Jun Li",
+    "Tiegang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220848010",
+   "doi": "10.1016/j.gendis.2022.02.010",
+   "title": "PCK1 dysregulation in cancer: Metabolic reprogramming, oncogenic activation, and therapeutic opportunities",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiang Jin",
+    "Kai Wang",
+    "Ni Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411109894",
+   "doi": "10.1186/s43556-025-00276-5",
+   "title": "The EZH2 selective inhibitor ZLD1039 attenuates UUO-induced renal fibrosis by suppressing YAP activation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qingling Xia",
+    "Fujiang Xu",
+    "Lidan Zhang",
+    "Wenfei Ding",
+    "Jiang Liu",
+    "Jing Liu",
+    "Minhao Chen",
+    "Santao Ou",
+    "Yong Xu",
+    "Li Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999975882",
+   "doi": "10.1158/0008-5472.can-19-2060",
+   "title": "A Feedback Circuitry between Polycomb Signaling and Fructose-1, 6-Bisphosphatase Enables Hepatic and Renal Tumorigenesis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kun Lun Liao",
+    "Shuye Deng",
+    "Li‐Yan Xu",
+    "Wenfeng Pan",
+    "Shiyu Yang",
+    "Fufu Zheng",
+    "Xingui Wu",
+    "Hongrong Hu",
+    "Zhijun Liu",
+    "Junhang Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791938564",
+   "doi": "10.1155/2018/9174926",
+   "title": "EZH2 Inhibition Ameliorates Transverse Aortic Constriction-Induced Pulmonary Arterial Hypertension in Mice",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhan-Li Shi",
+    "Kun Fang",
+    "Zhi-Hui Li",
+    "Dan-Hong Ren",
+    "Jiaying Zhang",
+    "Jing Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378744990",
+   "doi": "10.3389/fcell.2023.1196226",
+   "title": "Phosphoenolpyruvate carboxykinases as emerging targets in cancer therapy",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yong Yu",
+    "Jingying Li",
+    "Kaiming Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2921059243",
+   "doi": "10.1096/fj.201802585rr",
+   "title": "Reduced asymmetric dimethylarginine accumulation through inhibition of the type I protein arginine methyltransferases promotes renal fibrosis in obstructed kidneys",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ming Wu",
+    "Pinglan Lin",
+    "Li Lin",
+    "Dongping Chen",
+    "Xuejun Yang",
+    "Lin Xu",
+    "Bing Zhou",
+    "Chen Wang",
+    "Yuanyuan Zhang",
+    "Cheng Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390650853",
+   "doi": "10.1097/cm9.0000000000002969",
+   "title": "LONP1 ameliorates liver injury and improves gluconeogenesis dysfunction in acute-on-chronic liver failure",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Muchen Wu",
+    "Jing Wu",
+    "Kai Liu",
+    "Minjie Jiang",
+    "Fang Xie",
+    "Xuehong Yin",
+    "Jushan Wu",
+    "Qinghua Meng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409255016",
+   "doi": "10.1007/s00210-025-04127-6",
+   "title": "Targeting EZH2 in autoimmune diseases: unraveling epigenetic regulation and therapeutic potential",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hashem Ahmed Abu Harirah",
+    "Mohammed H. Mohammed",
+    "Sami A. Basha",
+    "Subasini Uthirapathy",
+    "Subbulakshmi Ganesan",
+    "Aman Shankhyan",
+    "Girish Chandra Sharma",
+    "Anita Devi",
+    "Abed Jawad KADHIM",
+    "Habeeb S. Naher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307770929",
+   "doi": "10.15283/ijsc22046",
+   "title": "Wedelolactone Promotes the Chondrogenic Differentiation of Mesenchymal Stem Cells by Suppressing EZH2",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wei Qin",
+    "Lin Yang",
+    "Xiaotong Chen",
+    "Shanyu Ye",
+    "Aijun Liu",
+    "Dongfeng Chen",
+    "Kunhua Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3049641494",
+   "doi": "10.1002/2211-5463.12949",
+   "title": "Renal asymmetric dimethylarginine inhibits fibrosis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ming Wu",
+    "Meijie Yuan",
+    "Yanzhe Wang",
+    "Bo Tan",
+    "Di Huang",
+    "Chen Wang",
+    "Yun Zou",
+    "Chaoyang Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128509497",
+   "doi": "10.1038/s41581-026-01056-2",
+   "title": "Optimal patient care in advanced chronic kidney disease progressing to kidney failure",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christian Combe",
+    "Natália Alencar de Pinho",
+    "Murilo Henrique Guedes",
+    "Luc Frimat",
+    "Denis P. Fouque",
+    "Sophie Liabeuf",
+    "Abdou Niang",
+    "Talerngsak Kanjanabuch",
+    "Bénédicte Stengel",
+    "Ziad A. Massy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7129008366",
+   "doi": "10.1016/j.freeradbiomed.2026.02.042",
+   "title": "Tubular EZH2 promotes acute kidney injury by Inhibiting SDHC-mediated mitochondrial function",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yujie Li",
+    "Jiaqi Zhao",
+    "Jia-Ning Chen",
+    "Peihui Zhou",
+    "Shanshan Zou",
+    "Hanting Shen",
+    "Ming Wu",
+    "Li Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7166824595",
+   "doi": "10.1002/cncr.70454",
+   "title": "EZH2 inhibitor tazemetostat voluntarily withdrawn from market",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leah Lawrence"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412392288",
+   "doi": "10.1016/j.kint.2025.06.018",
+   "title": "Phosphoenolpyruvate carboxykinase 1-mediated cataplerosis is required to maintain mitochondrial fitness and to avoid kidney disease progression",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Delal Dalga",
+    "Anna Maria Rinaldi",
+    "Xiaorong Fu",
+    "Lucie Chanvillard",
+    "Aurélie Huber",
+    "Anna Faivre",
+    "David Antoine Jaques",
+    "Lena Berchtold",
+    "Julien Boccard",
+    "Grégoire Arnoux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7163900188",
+   "doi": "10.1007/s11912-026-01754-x",
+   "title": "The Role of EZH2 in Malignant Pleural Mesothelioma and Beyond: Current Practice and Future Perspectives",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mehmet Küçüköner",
+    "Tarık Demir",
+    "Abduljalil M. Alsubaie",
+    "Ulaş Alabalık",
+    "Aisha Kamal Ibrahim",
+    "Mariaelena Pierobon",
+    "L. A. Liotta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164126338",
+   "doi": "10.1159/000552776",
+   "title": "Drugs to Slow Progression of Chronic Kidney Disease: It Is a Whole New World!",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jennifer A. Schoonmaker",
+    "Bhavna Bhasin-Chhabra",
+    "Adam Abow Alkhier",
+    "Sundararaman Swaminathan",
+    "Musab S. Hommos"
+   ]
+  }
+ ]
+}

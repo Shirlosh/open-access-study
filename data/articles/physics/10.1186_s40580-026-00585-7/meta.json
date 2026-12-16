@@ -1,0 +1,2250 @@
+{
+ "doi": "10.1186/s40580-026-00585-7",
+ "key": "10.1186_s40580-026-00585-7",
+ "field": "physics",
+ "journal": "Nano Convergence",
+ "title": "Bias-programmable linear-to-nonlinear photoresponse for filter-free single-pixel VIS–NIR discrimination",
+ "publication_date": "2026-10-26",
+ "authors": [
+  "Jiyoon Shin",
+  "Masroor Alam",
+  "Jaeyeon Kim",
+  "Yong Geon Lee",
+  "Min Kyu Jeon",
+  "Hyeonghun Kim",
+  "Gun Young Jung"
+ ],
+ "openalex_id": "https://openalex.org/W7223669565",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13710738",
+ "words": 9293,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. O. Hamdy, Z. Abdel-Salam, M. Abdel-Harith, Optical characterization of biological tissues based on fluorescence, absorption, and scattering properties. Diagnostics 12 , 2846 (2022). 10.3390/diagnostics12112846",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. S. Shan, F. Zhao, Z. Li, L. Luo, X. Li, A comprehensive review of optical metrology and perception technologies. Sensors 25 , 6811 (2025). 10.3390/s25226811",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. J. Han, Z. Fu, J. Wei, S. Han, W. Deng, F. Hu, Z. Wang, H. Zhou, H. Yu, J. Gou, J. Wang, 2D materials-based next-generation multidimensional photodetectors. Light Sci. Appl. 14 , 362 (2025). 10.1038/s41377-025-01995-8",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. J. Li, J. Li, S. Zhou, F. Yi, Metasurface photodetectors. Micromachines 12 , 1584 (2021). 10.3390/mi12121584",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. J. Vanderspikken, W. Maes, K. Vandewal, Wavelength-selective organic photodetectors. Adv. Funct. Mater. 31 , 2104060 (2021). 10.1002/adfm.202104060",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Y. Wang, J. Kublitski, S. Xing, F. Dollinger, D. Spoltore, J. Benduhn, K. Leo, Narrowband organic photodetectors—towards miniaturized, spectroscopic sensing. Mater. Horiz. 9 , 220 (2022). 10.1039/D1MH01215K",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. H.M. Schrickx, A.A. Shafe, C. Moore, Y. Pei, F. So, M. Kudenov, B.T. O’Connor, Single-pixel spectrometer based on a bias-tunable tandem organic photodetector. Device 3 , 100866 (2025). 10.1016/j.device.2025.100866",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Z. Lan, Y.S. Lau, Y. Wang, Z. Xiao, L. Ding, D. Luo, F. Zhu, Filter-free band-selective organic photodetectors. Adv. Opt. Mater. 8 , 2001388 (2020). 10.1002/adom.202001388",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. H. Cao, Y. Si, Y. Chen, Q. Liang, H. Wu, Double-side selective spectral response organic photodetectors for demultiplexing optical signals. ACS Appl. Mater. Interfaces 14 , 34926 (2022). 10.1021/acsami.2c07924",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. M. Kumar, H. Park, H. Seo, A single-pixel event photoactive device for real-time, in-sensor spatiotemporal optical information processing. Adv. Mater. 37 , 2406607 (2025). 10.1002/adma.202406607",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Y. Zhao, X. Yin, P. Li, Z. Ren, Z. Gu, Y. Zhang, Y. Song, Multifunctional perovskite photodetectors: from molecular-scale crystal structure design to micro/nano-scale morphology manipulation. Nano-Micro Lett. 15 , 187 (2023). 10.1007/s40820-023-01161-y",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Y. Zhou, H. Sun, L. Guo, S. Yang, L. Min, M. Wang, F. Cao, L. Li, Full-color pixel with only a single perovskite photodiode. Adv. Mater. 37 , 2502889 (2025). 10.1002/adma.202502889",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. H. Ren, J.-D. Chen, Y.-Q. Li, J.-X. Tang, Recent progress in organic photodetectors and their applications. Adv. Sci. 8 , 2002418 (2021). 10.1002/advs.202002418",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Z. Lan, F. Zhu, Electrically switchable color-selective organic photodetectors for full-color imaging. ACS Nano 15 , 13674 (2021). 10.1021/acsnano.1c04908",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Q. Lin, A. Armin, P.L. Burn, P. Meredith, Filterless narrowband visible photodetectors. Nat. Photonics 9 , 687 (2015). 10.1038/nphoton.2015.175",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. R.D. Jansen-van Vuuren, A. Armin, A.K. Pandey, P.L. Burn, P. Meredith, Organic photodiodes: the future of full color detection and image sensing. Adv. Mater. 28 , 4766 (2016). 10.1002/adma.201505405",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. S. Yakunin, Y. Shynkarenko, D.N. Dirin, I. Cherniukh, M.V. Kovalenko, Non-dissipative internal optical filtering with solution-grown perovskite single crystals for full-colour imaging. NPG Asia Mater. 9 , e431 (2017). 10.1038/am.2017.163",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. S. Nishiwaki, T. Nakamura, M. Hiramoto, T. Fujii, M.-A. Suzuki, Efficient colour splitters for high-pixel-density image sensors. Nat. Photonics 7 , 240 (2013). 10.1038/nphoton.2012.345",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. E. Johlin, Nanophotonic color splitters for high-efficiency imaging. iScience 24 , 102268 (2021). 10.1016/j.isci.2021.102268",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. H. Teng, Y. Zhang, Z. Zhu, D. Song, B. Qiao, Z. Liang, Z. Xu, S. Zhao, Self-driven perovskite/organic quasi-tandem photodetectors operating in both narrowband and broadband regimes. ACS Appl. Mater. Interfaces 16 , 51212 (2024). 10.1021/acsami.4c06953",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. W. Zeng, Z. Duan, Y. Bu, X. Tang, J. Yang, Z. Yuan, Y. Jiang, H. Tai, Advances in bipolar photodetectors: working principles, constructions, and applications. Laser Photon. Rev. 19 , 2402163 (2025). 10.1002/lpor.202402163",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. J. Li, J. Wang, J. Ma, H. Shen, L. Li, X. Duan, D. Li, Self-trapped state enabled filterless narrowband photodetections in 2D layered perovskite single crystals. Nat. Commun. 10 , 806 (2019). 10.1038/s41467-019-08768-z",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. N. Li, N. Eedugurala, J.D. Azoulay, T.N. Ng, A filterless organic photodetector electrically switchable between visible and infrared detection. Cell Rep. Phys. Sci. 3 , 100711 (2022). 10.1016/j.xcrp.2021.100711",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Y. Li, S. Yu, J. Yang, K. Zhang, M. Hu, W. Qiu, F. Guo, W. Qian, S. Reinecke, T. Chen, M.I. Saidaminov, J. Wang, S. Yang, Filterless narrowband photodetectors enabled by controllable band modulation through ion migration: the case of halide perovskites. Infomat 6 , e12506 (2024). 10.1002/inf2.12506",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. W. Qarony, M. Kozawa, H.A. Khan, M.I. Hossain, A. Salleo, Y.H. Tsang, J.Y. Hardeberg, H. Fujiwara, D. Knipp, Vertically stacked perovskite detectors for color sensing and color vision. Adv. Mater. Interfaces 7 , 2000459 (2020). 10.1002/admi.202000459",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. H. Kim, W. Kim, Y. Pak, T.J. Yoo, H.W. Lee, B.H. Lee, S. Kwon, G.Y. Jung, Bias-modulated multicolor discrimination enabled by an organic–inorganic hybrid perovskite photodetector with a p-i-n-i-p configuration. Laser Photon. Rev. 14 , 2000305 (2020). 10.1002/lpor.202000305",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. W.W. Lee, J. Cho, J. Hur, H. Oh, H. Yoo, Device-level nonlinearity and temporal memory in optoelectronic reservoir computing. Nano Converg. 12 , 57 (2025). 10.1186/s40580-025-00522-0",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. D. Zhao, J. Jiang, Y. Zhou, Y. Cheng, W. Huang, Photodetectors with a bipolar stacked structure and their application. Adv. Devices Instrum. 6 , 102 (2025). 10.34133/adi.0102",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. H. Yu, M.H. Memon, M. Yao, Z. Gao, Y. Luo, Y. Kang, Q. Zhan, W. Chen, Y. Chen, S. Liu, Z. Yang, T. Hasan, H. Sun, A miniaturized cascaded-diode-array spectral imager. Nat. Photonics 19 , 1322 (2025). 10.1038/s41566-025-01754-6",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. X. Tang, M.M. Ackerman, M. Chen, P. Guyot-Sionnest, Dual-band infrared imaging using stacked colloidal quantum dot photodiodes. Nat. Photonics 13 , 277 (2019). 10.1038/s41566-019-0362-1",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. W. Kim, H. Kim, T.J. Yoo, J.Y. Lee, J.Y. Jo, B.H. Lee, A.A. Sasikala, G.Y. Jung, Y. Pak, Perovskite multifunctional logic gates via bipolar photoresponse of single photodetector. Nat. Commun. 13 , 720 (2022). 10.1038/s41467-022-28374-w",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. W. Zeng, Z. Duan, Y. Bu, H. Yu, C. Wang, X. Tang, J. Yang, Z. Yuan, Y. Jiang, H. Tai, A self-powered HgTe quantum dots/PBDB-T:Y6 bipolar broadband photodetector for logic gates. Mater. Horiz. 12 , 2179 (2025). 10.1039/D4MH01925C",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. E.T. Simola, A. De Iacovo, J. Frigerio, A. Ballabio, A. Fabbri, G. Isella, L. Colace, Voltage-tunable dual-band Ge/Si photodetector operating in VIS and NIR spectral range. Opt. Express 27 , 8529 (2019). 10.1364/OE.27.008529",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. X. Xu, Q. Liu, C. Shan, R. Li, X. Xu, T. Dai, Y. Bao, S. Zhou, D.H. Wang, A.K.K. Kyaw, Synergistic charge generation and collection enabled by incorporation of crystalline polymer for ultrafast-response dual-band perovskite/organic photodetectors. ACS Appl. Mater. Interfaces 17 , 62388 (2025). 10.1021/acsami.5c17019",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. J. Sung, M.S. Kim, H. Lee, G.J. Lee, H. Kim, S. Kwon, Low-bias, broadband photodetection enabled by MAPbI3/black silicon dual-mode photodetector for compact optoelectronic platforms. Chem. Eng. J. 527 , 171589 (2026). 10.1016/j.cej.2025.171589",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Z. Lan, Y. Lei, W.K.E. Chan, S. Chen, D. Luo, F. Zhu, Near-infrared and visible light dual-mode organic photodetectors. Sci. Adv. 6 , eaaw8065 (2020). 10.1126/sciadv.aaw8065",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. J. Zhao, X. Wang, Y. Xu, Y. Pan, Y. Li, J. Chen, Q. Li, X. Zhang, Z. Zhu, Z. Zhao, E.E. Elemike, D.C. Onwudiwe, B.S. Bae, S.B. Shafie, W. Lei, Electrically modulated near-infrared/visible light dual-mode perovskite photodetectors. ACS Appl. Mater. Interfaces 14 , 25824 (2022). 10.1021/acsami.2c01796",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Y. Tang, Z. Wang, M. Gao, J. Han, L. Yuan, F. Zhu, Dual-mode narrowband organic photodetectors for self-aligned imaging in NIR-I and NIR-II. Nat. Commun. 16 , 7144 (2025). 10.1038/s41467-025-62394-6",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Z. Lan, Y.S. Lau, L. Cai, J. Han, C.W. Suen, F. Zhu, Dual-band organic photodetectors for dual-channel optical communications. Laser Photon. Rev. 16 , 2100602 (2022). 10.1002/lpor.202100602",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. W. Kim, Y. Seo, D. Ahn, I.S. Kim, C. Balamurugan, G.Y. Jung, S. Kwon, H. Kim, Y. Pak, Monolithic perovskite–silicon dual-band photodetector for efficient spectral light discrimination. Adv. Sci. 11 , 2308840 (2024). 10.1002/advs.202308840",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. J. Cameron, P.J. Skabara, The damaging effects of the acidity in PEDOT:PSS on semiconductor device performance and solutions based on non-acidic alternatives. Mater. Horiz. 7 , 1759 (2020). 10.1039/C9MH01978B",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Y.-F. Chen, Y.-T. Tsai, L. Hirsch, D.M. Bassani, Kinetic isotope effects provide experimental evidence for proton tunneling in methylammonium lead triiodide perovskites. J. Am. Chem. Soc. 139 , 16359 (2017). 10.1021/jacs.7b09526",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Q.B. Ke, J.-R. Wu, C.-C. Lin, S.H. Chang, Understanding the PEDOT:PSS, PTAA and P3CT-X hole-transport-layer-based inverted perovskite solar cells. Polymers 14 , 823 (2022). 10.3390/polym14040823",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. F.M. Rombach, A. Dasgupta, M. Kober-Czerny, H. Jin, J.M. Ball, J.A. Smith, M.D. Farrar, H.J. Snaith, Disentangling degradation pathways of narrow bandgap lead-tin perovskite material and photovoltaic devices. Nat. Commun. 16 , 5450 (2025). 10.1038/s41467-025-58489-9",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. M. Yi, W. Jang, D.H. Wang, Controlled pH of PEDOT:PSS for reproducible efficiency in inverted perovskite solar cells: independent of active area and humidity. ACS Sustain. Chem. Eng. 7 , 8245 (2019). 10.1021/acssuschemeng.8b06619",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. J.W. Jo, M.-S. Seo, M. Park, J.-Y. Kim, J.S. Park, I.K. Han, H. Ahn, J.W. Jung, B.-H. Sohn, M.J. Ko, H.J. Son, Improving performance and stability of flexible planar-heterojunction perovskite solar cells using polymeric hole-transport material. Adv. Funct. Mater. 26 , 4464 (2016). 10.1002/adfm.201600746",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. S. Jäckle, M. Mattiza, M. Liebhaber, G. Brönstrup, M. Rommel, K. Lips, S. Christiansen, Junction formation and current transport mechanisms in hybrid n-Si/PEDOT:PSS solar cells. Sci. Rep. 5 , 13008 (2015). 10.1038/srep13008",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. S. Min, M. Jeon, J. Cho, J.H. Bang, P.V. Kamat, Spectroelectrochemical insights into the intrinsic nature of lead halide perovskites. Nano Converg. 11 , 49 (2024). 10.1186/s40580-024-00459-w",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. C. Lochner, Y. Khan, A. Pierre, A.C. Arias, All-organic optoelectronic sensor for pulse oximetry. Nat. Commun. 5 , 5745 (2014). 10.1038/ncomms6745",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. J.D. Stamford, S. Vialet-Chabrand, I. Cameron, T. Lawson, Development of an accurate low cost NDVI imaging system for assessing plant health. Plant Methods 19 , 9 (2023). 10.1186/s13007-023-00981-8",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. E.D. Chan, M.M. Chan, M.M. Chan, Pulse oximetry: understanding its basic principles facilitates appreciation of its limitations. Respir. Med. 107 , 789 (2013). 10.1016/j.rmed.2013.02.004",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. N. Pettorelli, J.O. Vik, A. Mysterud, J.-M. Gaillard, C.J. Tucker, N.C. Stenseth, Using the satellite-derived NDVI to assess ecological responses to environmental change. Trends Ecol. Evol. 20 , 503 (2005). 10.1016/j.tree.2005.05.011",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. F.P. García de Arquer, A. Armin, P. Meredith, E.H. Sargent, Solution-processed semiconductors for next-generation photodetectors. Nat. Rev. Mater. 2 , 16100 (2017). 10.1038/natrevmats.2016.100",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. P. Fan, D. Gu, G.-X. Liang, J.-T. Luo, J.-L. Chen, Z.-H. Zheng, D.-P. Zhang, High-performance perovskite CH3NH3PbI3 thin films for solar cells prepared by single-source physical vapour deposition. Sci. Rep. 6 , 29910 (2016). 10.1038/srep29910",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. G.F. Burkhard, E.T. Hoke, M.D. McGehee, Accounting for interference, scattering, and electrode absorption to make accurate internal quantum efficiency measurements in organic and other thin solar cells. Adv. Mater. 22 , 3293 (2010). 10.1002/adma.201000883",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. H. Zhen, K. Li, Z. Huang, Z. Tang, R. Wu, G. Li, X. Liu, F. Zhang, Inverted indium-tin-oxide-free cone-shaped polymer solar cells for light trapping. Appl. Phys. Lett. 100 , 213901 (2012). 10.1063/1.4720176",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. P.B. Johnson, R.W. Christy, Optical constants of the noble metals. Phys. Rev. B 6 , 4370 (1972). 10.1103/PhysRevB.6.4370",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. L. Groenendaal, F. Jonas, D. Freitag, H. Pielartzik, J.R. Reynolds, Poly(3,4-ethylenedioxythiophene) and its derivatives: past, present, and future. Adv. Mater. 12 , 481 (2000). 10.1002/(SICI)1521-4095(200004)12:7<481::AID-ADMA481>3.0.CO;2-C",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. K. van de Ruit, R.I. Cohen, D. Bollen, T. van Mol, R. Yerushalmi-Rozen, R.A.J. Janssen, M. Kemerink, Quasi-one dimensional in-plane conductivity in filamentary films of PEDOT:PSS. Adv. Funct. Mater. 23 , 5778 (2013). 10.1002/adfm.201301174",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Y. Xia, J. Ouyang, Significant different conductivities of the two grades of poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate), Clevios P and Clevios PH1000, arising from different molecular weights. ACS Appl. Mater. Interfaces 4 , 4131 (2012). 10.1021/am300881m",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. X. Fan, N.E. Stott, J. Zeng, Y. Li, J. Ouyang, L. Chu, W. Song, PEDOT:PSS materials for optoelectronics, thermoelectrics, and flexible and stretchable electronics. J. Mater. Chem. A 11 , 18561 (2023). 10.1039/D3TA03213B",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. M.H. Nawaz, T.-H. Mai, S.I.I. Seok, F.-C. Chuang, P.V. Pham, N.-G. Park, Flexible perovskite solar cells: advancements in materials, fabrication techniques, and future prospects. Nano Convergence 12 , 58 (2025). 10.1186/s40580-025-00524-y",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Z.T. Gebremichael, C. Ugokwe, S. Alam, S. Stumpf, M. Diegel, U.S. Schubert, H. Hoppe, How varying surface wettability of different PEDOT:PSS formulations and their mixtures affects perovskite crystallization and the efficiency of inverted perovskite solar cells. RSC Adv. 12 , 25593 (2022). 10.1039/D2RA03843A",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. C. Li, H. Wang, F. Wang, T. Li, M. Xu, H. Wang, Z. Wang, X. Zhan, W. Hu, L. Shen, Ultrafast and broadband photodetectors based on a perovskite/organic bulk heterojunction for large-dynamic-range imaging. Light Sci. Appl. 9 , 31 (2020). 10.1038/s41377-020-0264-5",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. X. Gong, M. Tong, Y. Xia, W. Cai, J.S. Moon, Y. Cao, G. Yu, C.-L. Shieh, B. Nilsson, A.J. Heeger, High-detectivity polymer photodetectors with spectral response from 300 nm to 1450 nm. Science 325 , 1665 (2009). 10.1126/science.1176706",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. M.A. Green, Self-consistent optical parameters of intrinsic silicon at 300 K including temperature coefficients. Sol. Energy Mater. Sol. Cells 92 , 1305 (2008). 10.1016/j.solmat.2008.06.009",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. R. Ramadhan, V. Torres-Costa, R.J. Martín-Palma, Self-powered broadband hybrid organic–inorganic photodetectors based on PEDOT:PSS and silicon micro-nanostructures. J. Mater. Chem. C 9 , 4682 (2021). 10.1039/D1TC00329A",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. A.S. Al-Ezzi, M.N.M. Ansari, Photovoltaic solar cells: a review. Appl. Syst. Innov. 5 , 67 (2022). 10.3390/asi5040067",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. G.E. Stillman, Optoelectronics, in Reference Data for Engineers: Radio, Electronics, Computer, and Communications , 9th edn., ed. by W.M. Middleton, M.E. Van Valkenburg (Newnes, Woburn, MA, 2002), pp.21-1–21-31. 10.1016/B978-075067291-7/50023-6",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. E. Vavrinsky, N.E. Esfahani, M. Hausner, A. Kuzma, V. Rezo, M. Donoval, H. Kosnacova, The current state of optical sensors in medical wearables. Biosensors 12 , 217 (2022). 10.3390/bios12040217",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. A. Lowe, N. Harrison, A.P. French, Hyperspectral image analysis techniques for the detection and classification of the early onset of plant disease and stress. Plant Methods 13 , 80 (2017). 10.1186/s13007-017-0233-z",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. W. Li, C. Bi, M. He, X. Zheng, Y. Luo, Y. Tan, C. Liu, S. Talanti, Y. Liu, G. Mu, Q. Hao, K. Weng, X. Tang, High-resolution multispectral photovoltaic imagers from visible to short-wave infrared. Adv. Sci. 13 , e19991 (2026). 10.1002/advs.202519991",
+   "doi": ""
+  },
+  {
+   "id": "CR73",
+   "text": "73. Y. Khan, D. Han, A. Pierre, J. Ting, X. Wang, C.M. Lochner, G. Bovo, N. Yaacobi-Gross, C. Newsome, R. Wilson, A.C. Arias, A flexible organic reflectance oximeter array. Proc. Natl. Acad. Sci. U. S. A. 115 , E11015 (2018). 10.1073/pnas.1813053115",
+   "doi": ""
+  },
+  {
+   "id": "CR74",
+   "text": "74. S. Prahl, Tabulated molar extinction coefficient for hemoglobin in water. Oregon Medical Laser Center. https://omlc.org/spectra/hemoglobin/summary.html . Accessed 22 July 2026",
+   "doi": ""
+  },
+  {
+   "id": "CR75",
+   "text": "75. D.A. Sims, J.A. Gamon, Relationships between leaf pigment content and spectral reflectance across a wide range of species, leaf structures and developmental stages. Remote Sens. Environ. 81 , 337 (2002). 10.1016/S0034-4257(02)00010-X",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "585_CR1",
+   "doi": "10.3390/diagnostics12112846",
+   "author": "O Hamdy",
+   "year": "2022",
+   "title": "",
+   "unstructured": "O. Hamdy, Z. Abdel-Salam, M. Abdel-Harith, Optical characterization of biological tissues based on fluorescence, absorption, and scattering properties. Diagnostics 12, 2846 (2022). https://doi.org/10.3390/diagnostics12112846"
+  },
+  {
+   "n": 2,
+   "key": "585_CR2",
+   "doi": "10.3390/s25226811",
+   "author": "S Shan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "S. Shan, F. Zhao, Z. Li, L. Luo, X. Li, A comprehensive review of optical metrology and perception technologies. Sensors 25, 6811 (2025). https://doi.org/10.3390/s25226811"
+  },
+  {
+   "n": 3,
+   "key": "585_CR3",
+   "doi": "10.1038/s41377-025-01995-8",
+   "author": "J Han",
+   "year": "2025",
+   "title": "",
+   "unstructured": "J. Han, Z. Fu, J. Wei, S. Han, W. Deng, F. Hu, Z. Wang, H. Zhou, H. Yu, J. Gou, J. Wang, 2D materials-based next-generation multidimensional photodetectors. Light Sci. Appl. 14, 362 (2025). https://doi.org/10.1038/s41377-025-01995-8"
+  },
+  {
+   "n": 4,
+   "key": "585_CR4",
+   "doi": "10.3390/mi12121584",
+   "author": "J Li",
+   "year": "2021",
+   "title": "",
+   "unstructured": "J. Li, J. Li, S. Zhou, F. Yi, Metasurface photodetectors. Micromachines 12, 1584 (2021). https://doi.org/10.3390/mi12121584"
+  },
+  {
+   "n": 5,
+   "key": "585_CR5",
+   "doi": "10.1002/adfm.202104060",
+   "author": "J Vanderspikken",
+   "year": "2021",
+   "title": "",
+   "unstructured": "J. Vanderspikken, W. Maes, K. Vandewal, Wavelength-selective organic photodetectors. Adv. Funct. Mater. 31, 2104060 (2021). https://doi.org/10.1002/adfm.202104060"
+  },
+  {
+   "n": 6,
+   "key": "585_CR6",
+   "doi": "10.1039/d1mh01215k",
+   "author": "Y Wang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Y. Wang, J. Kublitski, S. Xing, F. Dollinger, D. Spoltore, J. Benduhn, K. Leo, Narrowband organic photodetectors—towards miniaturized, spectroscopic sensing. Mater. Horiz. 9, 220 (2022). https://doi.org/10.1039/D1MH01215K"
+  },
+  {
+   "n": 7,
+   "key": "585_CR7",
+   "doi": "10.1016/j.device.2025.100866",
+   "author": "HM Schrickx",
+   "year": "2025",
+   "title": "",
+   "unstructured": "H.M. Schrickx, A.A. Shafe, C. Moore, Y. Pei, F. So, M. Kudenov, B.T. O’Connor, Single-pixel spectrometer based on a bias-tunable tandem organic photodetector. Device 3, 100866 (2025). https://doi.org/10.1016/j.device.2025.100866"
+  },
+  {
+   "n": 8,
+   "key": "585_CR8",
+   "doi": "10.1002/adom.202001388",
+   "author": "Z Lan",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Z. Lan, Y.S. Lau, Y. Wang, Z. Xiao, L. Ding, D. Luo, F. Zhu, Filter-free band-selective organic photodetectors. Adv. Opt. Mater. 8, 2001388 (2020). https://doi.org/10.1002/adom.202001388"
+  },
+  {
+   "n": 9,
+   "key": "585_CR9",
+   "doi": "10.1021/acsami.2c07924",
+   "author": "H Cao",
+   "year": "2022",
+   "title": "",
+   "unstructured": "H. Cao, Y. Si, Y. Chen, Q. Liang, H. Wu, Double-side selective spectral response organic photodetectors for demultiplexing optical signals. ACS Appl. Mater. Interfaces 14, 34926 (2022). https://doi.org/10.1021/acsami.2c07924"
+  },
+  {
+   "n": 10,
+   "key": "585_CR10",
+   "doi": "10.1002/adma.202406607",
+   "author": "M Kumar",
+   "year": "2025",
+   "title": "",
+   "unstructured": "M. Kumar, H. Park, H. Seo, A single-pixel event photoactive device for real-time, in-sensor spatiotemporal optical information processing. Adv. Mater. 37, 2406607 (2025). https://doi.org/10.1002/adma.202406607"
+  },
+  {
+   "n": 11,
+   "key": "585_CR11",
+   "doi": "10.1007/s40820-023-01161-y",
+   "author": "Y Zhao",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Y. Zhao, X. Yin, P. Li, Z. Ren, Z. Gu, Y. Zhang, Y. Song, Multifunctional perovskite photodetectors: from molecular-scale crystal structure design to micro/nano-scale morphology manipulation. Nano-Micro Lett. 15, 187 (2023). https://doi.org/10.1007/s40820-023-01161-y"
+  },
+  {
+   "n": 12,
+   "key": "585_CR12",
+   "doi": "10.1002/adma.202502889",
+   "author": "Y Zhou",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Zhou, H. Sun, L. Guo, S. Yang, L. Min, M. Wang, F. Cao, L. Li, Full-color pixel with only a single perovskite photodiode. Adv. Mater. 37, 2502889 (2025). https://doi.org/10.1002/adma.202502889"
+  },
+  {
+   "n": 13,
+   "key": "585_CR13",
+   "doi": "10.1002/advs.202002418",
+   "author": "H Ren",
+   "year": "2021",
+   "title": "",
+   "unstructured": "H. Ren, J.-D. Chen, Y.-Q. Li, J.-X. Tang, Recent progress in organic photodetectors and their applications. Adv. Sci. 8, 2002418 (2021). https://doi.org/10.1002/advs.202002418"
+  },
+  {
+   "n": 14,
+   "key": "585_CR14",
+   "doi": "10.1021/acsnano.1c04908",
+   "author": "Z Lan",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Z. Lan, F. Zhu, Electrically switchable color-selective organic photodetectors for full-color imaging. ACS Nano 15, 13674 (2021). https://doi.org/10.1021/acsnano.1c04908"
+  },
+  {
+   "n": 15,
+   "key": "585_CR15",
+   "doi": "10.1038/nphoton.2015.175",
+   "author": "Q Lin",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Q. Lin, A. Armin, P.L. Burn, P. Meredith, Filterless narrowband visible photodetectors. Nat. Photonics 9, 687 (2015). https://doi.org/10.1038/nphoton.2015.175"
+  },
+  {
+   "n": 16,
+   "key": "585_CR16",
+   "doi": "10.1002/adma.201505405",
+   "author": "RD Jansen-van Vuuren",
+   "year": "2016",
+   "title": "",
+   "unstructured": "R.D. Jansen-van Vuuren, A. Armin, A.K. Pandey, P.L. Burn, P. Meredith, Organic photodiodes: the future of full color detection and image sensing. Adv. Mater. 28, 4766 (2016). https://doi.org/10.1002/adma.201505405"
+  },
+  {
+   "n": 17,
+   "key": "585_CR17",
+   "doi": "10.1038/am.2017.163",
+   "author": "S Yakunin",
+   "year": "2017",
+   "title": "",
+   "unstructured": "S. Yakunin, Y. Shynkarenko, D.N. Dirin, I. Cherniukh, M.V. Kovalenko, Non-dissipative internal optical filtering with solution-grown perovskite single crystals for full-colour imaging. NPG Asia Mater. 9, e431 (2017). https://doi.org/10.1038/am.2017.163"
+  },
+  {
+   "n": 18,
+   "key": "585_CR18",
+   "doi": "10.1038/nphoton.2012.345",
+   "author": "S Nishiwaki",
+   "year": "2013",
+   "title": "",
+   "unstructured": "S. Nishiwaki, T. Nakamura, M. Hiramoto, T. Fujii, M.-A. Suzuki, Efficient colour splitters for high-pixel-density image sensors. Nat. Photonics 7, 240 (2013). https://doi.org/10.1038/nphoton.2012.345"
+  },
+  {
+   "n": 19,
+   "key": "585_CR19",
+   "doi": "10.1016/j.isci.2021.102268",
+   "author": "E Johlin",
+   "year": "2021",
+   "title": "",
+   "unstructured": "E. Johlin, Nanophotonic color splitters for high-efficiency imaging. iScience 24, 102268 (2021). https://doi.org/10.1016/j.isci.2021.102268"
+  },
+  {
+   "n": 20,
+   "key": "585_CR20",
+   "doi": "10.1021/acsami.4c06953",
+   "author": "H Teng",
+   "year": "2024",
+   "title": "",
+   "unstructured": "H. Teng, Y. Zhang, Z. Zhu, D. Song, B. Qiao, Z. Liang, Z. Xu, S. Zhao, Self-driven perovskite/organic quasi-tandem photodetectors operating in both narrowband and broadband regimes. ACS Appl. Mater. Interfaces 16, 51212 (2024). https://doi.org/10.1021/acsami.4c06953"
+  },
+  {
+   "n": 21,
+   "key": "585_CR21",
+   "doi": "10.1002/lpor.202402163",
+   "author": "W Zeng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "W. Zeng, Z. Duan, Y. Bu, X. Tang, J. Yang, Z. Yuan, Y. Jiang, H. Tai, Advances in bipolar photodetectors: working principles, constructions, and applications. Laser Photon. Rev. 19, 2402163 (2025). https://doi.org/10.1002/lpor.202402163"
+  },
+  {
+   "n": 22,
+   "key": "585_CR22",
+   "doi": "10.1038/s41467-019-08768-z",
+   "author": "J Li",
+   "year": "2019",
+   "title": "",
+   "unstructured": "J. Li, J. Wang, J. Ma, H. Shen, L. Li, X. Duan, D. Li, Self-trapped state enabled filterless narrowband photodetections in 2D layered perovskite single crystals. Nat. Commun. 10, 806 (2019). https://doi.org/10.1038/s41467-019-08768-z"
+  },
+  {
+   "n": 23,
+   "key": "585_CR23",
+   "doi": "10.1016/j.xcrp.2021.100711",
+   "author": "N Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "N. Li, N. Eedugurala, J.D. Azoulay, T.N. Ng, A filterless organic photodetector electrically switchable between visible and infrared detection. Cell Rep. Phys. Sci. 3, 100711 (2022). https://doi.org/10.1016/j.xcrp.2021.100711"
+  },
+  {
+   "n": 24,
+   "key": "585_CR24",
+   "doi": "10.1002/inf2.12506",
+   "author": "Y Li",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Y. Li, S. Yu, J. Yang, K. Zhang, M. Hu, W. Qiu, F. Guo, W. Qian, S. Reinecke, T. Chen, M.I. Saidaminov, J. Wang, S. Yang, Filterless narrowband photodetectors enabled by controllable band modulation through ion migration: the case of halide perovskites. Infomat 6, e12506 (2024). https://doi.org/10.1002/inf2.12506"
+  },
+  {
+   "n": 25,
+   "key": "585_CR25",
+   "doi": "10.1002/admi.202000459",
+   "author": "W Qarony",
+   "year": "2020",
+   "title": "",
+   "unstructured": "W. Qarony, M. Kozawa, H.A. Khan, M.I. Hossain, A. Salleo, Y.H. Tsang, J.Y. Hardeberg, H. Fujiwara, D. Knipp, Vertically stacked perovskite detectors for color sensing and color vision. Adv. Mater. Interfaces 7, 2000459 (2020). https://doi.org/10.1002/admi.202000459"
+  },
+  {
+   "n": 26,
+   "key": "585_CR26",
+   "doi": "10.1002/lpor.202000305",
+   "author": "H Kim",
+   "year": "2020",
+   "title": "",
+   "unstructured": "H. Kim, W. Kim, Y. Pak, T.J. Yoo, H.W. Lee, B.H. Lee, S. Kwon, G.Y. Jung, Bias-modulated multicolor discrimination enabled by an organic–inorganic hybrid perovskite photodetector with a p-i-n-i-p configuration. Laser Photon. Rev. 14, 2000305 (2020). https://doi.org/10.1002/lpor.202000305"
+  },
+  {
+   "n": 27,
+   "key": "585_CR27",
+   "doi": "10.1186/s40580-025-00522-0",
+   "author": "WW Lee",
+   "year": "2025",
+   "title": "",
+   "unstructured": "W.W. Lee, J. Cho, J. Hur, H. Oh, H. Yoo, Device-level nonlinearity and temporal memory in optoelectronic reservoir computing. Nano Converg. 12, 57 (2025). https://doi.org/10.1186/s40580-025-00522-0"
+  },
+  {
+   "n": 28,
+   "key": "585_CR28",
+   "doi": "10.34133/adi.0102",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Zhao, J. Jiang, Y. Zhou, Y. Cheng, W. Huang, Photodetectors with a bipolar stacked structure and their application. Adv. Devices Instrum. 6, 102 (2025). https://doi.org/10.34133/adi.0102"
+  },
+  {
+   "n": 29,
+   "key": "585_CR29",
+   "doi": "10.1038/s41566-025-01754-6",
+   "author": "H Yu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "H. Yu, M.H. Memon, M. Yao, Z. Gao, Y. Luo, Y. Kang, Q. Zhan, W. Chen, Y. Chen, S. Liu, Z. Yang, T. Hasan, H. Sun, A miniaturized cascaded-diode-array spectral imager. Nat. Photonics 19, 1322 (2025). https://doi.org/10.1038/s41566-025-01754-6"
+  },
+  {
+   "n": 30,
+   "key": "585_CR30",
+   "doi": "10.1038/s41566-019-0362-1",
+   "author": "X Tang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "X. Tang, M.M. Ackerman, M. Chen, P. Guyot-Sionnest, Dual-band infrared imaging using stacked colloidal quantum dot photodiodes. Nat. Photonics 13, 277 (2019). https://doi.org/10.1038/s41566-019-0362-1"
+  },
+  {
+   "n": 31,
+   "key": "585_CR31",
+   "doi": "10.1038/s41467-022-28374-w",
+   "author": "W Kim",
+   "year": "2022",
+   "title": "",
+   "unstructured": "W. Kim, H. Kim, T.J. Yoo, J.Y. Lee, J.Y. Jo, B.H. Lee, A.A. Sasikala, G.Y. Jung, Y. Pak, Perovskite multifunctional logic gates via bipolar photoresponse of single photodetector. Nat. Commun. 13, 720 (2022). https://doi.org/10.1038/s41467-022-28374-w"
+  },
+  {
+   "n": 32,
+   "key": "585_CR32",
+   "doi": "10.1039/d4mh01925c",
+   "author": "W Zeng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "W. Zeng, Z. Duan, Y. Bu, H. Yu, C. Wang, X. Tang, J. Yang, Z. Yuan, Y. Jiang, H. Tai, A self-powered HgTe quantum dots/PBDB-T:Y6 bipolar broadband photodetector for logic gates. Mater. Horiz. 12, 2179 (2025). https://doi.org/10.1039/D4MH01925C"
+  },
+  {
+   "n": 33,
+   "key": "585_CR33",
+   "doi": "10.1364/oe.27.008529",
+   "author": "ET Simola",
+   "year": "2019",
+   "title": "",
+   "unstructured": "E.T. Simola, A. De Iacovo, J. Frigerio, A. Ballabio, A. Fabbri, G. Isella, L. Colace, Voltage-tunable dual-band Ge/Si photodetector operating in VIS and NIR spectral range. Opt. Express 27, 8529 (2019). https://doi.org/10.1364/OE.27.008529"
+  },
+  {
+   "n": 34,
+   "key": "585_CR34",
+   "doi": "10.1021/acsami.5c17019",
+   "author": "X Xu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "X. Xu, Q. Liu, C. Shan, R. Li, X. Xu, T. Dai, Y. Bao, S. Zhou, D.H. Wang, A.K.K. Kyaw, Synergistic charge generation and collection enabled by incorporation of crystalline polymer for ultrafast-response dual-band perovskite/organic photodetectors. ACS Appl. Mater. Interfaces 17, 62388 (2025). https://doi.org/10.1021/acsami.5c17019"
+  },
+  {
+   "n": 35,
+   "key": "585_CR35",
+   "doi": "10.1016/j.cej.2025.171589",
+   "author": "J Sung",
+   "year": "2026",
+   "title": "",
+   "unstructured": "J. Sung, M.S. Kim, H. Lee, G.J. Lee, H. Kim, S. Kwon, Low-bias, broadband photodetection enabled by MAPbI3/black silicon dual-mode photodetector for compact optoelectronic platforms. Chem. Eng. J. 527, 171589 (2026). https://doi.org/10.1016/j.cej.2025.171589"
+  },
+  {
+   "n": 36,
+   "key": "585_CR36",
+   "doi": "10.1126/sciadv.aaw8065",
+   "author": "Z Lan",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Z. Lan, Y. Lei, W.K.E. Chan, S. Chen, D. Luo, F. Zhu, Near-infrared and visible light dual-mode organic photodetectors. Sci. Adv. 6, eaaw8065 (2020). https://doi.org/10.1126/sciadv.aaw8065"
+  },
+  {
+   "n": 37,
+   "key": "585_CR37",
+   "doi": "10.1021/acsami.2c01796",
+   "author": "J Zhao",
+   "year": "2022",
+   "title": "",
+   "unstructured": "J. Zhao, X. Wang, Y. Xu, Y. Pan, Y. Li, J. Chen, Q. Li, X. Zhang, Z. Zhu, Z. Zhao, E.E. Elemike, D.C. Onwudiwe, B.S. Bae, S.B. Shafie, W. Lei, Electrically modulated near-infrared/visible light dual-mode perovskite photodetectors. ACS Appl. Mater. Interfaces 14, 25824 (2022). https://doi.org/10.1021/acsami.2c01796"
+  },
+  {
+   "n": 38,
+   "key": "585_CR38",
+   "doi": "10.1038/s41467-025-62394-6",
+   "author": "Y Tang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Y. Tang, Z. Wang, M. Gao, J. Han, L. Yuan, F. Zhu, Dual-mode narrowband organic photodetectors for self-aligned imaging in NIR-I and NIR-II. Nat. Commun. 16, 7144 (2025). https://doi.org/10.1038/s41467-025-62394-6"
+  },
+  {
+   "n": 39,
+   "key": "585_CR39",
+   "doi": "10.1002/lpor.202100602",
+   "author": "Z Lan",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Z. Lan, Y.S. Lau, L. Cai, J. Han, C.W. Suen, F. Zhu, Dual-band organic photodetectors for dual-channel optical communications. Laser Photon. Rev. 16, 2100602 (2022). https://doi.org/10.1002/lpor.202100602"
+  },
+  {
+   "n": 40,
+   "key": "585_CR40",
+   "doi": "10.1002/advs.202308840",
+   "author": "W Kim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "W. Kim, Y. Seo, D. Ahn, I.S. Kim, C. Balamurugan, G.Y. Jung, S. Kwon, H. Kim, Y. Pak, Monolithic perovskite–silicon dual-band photodetector for efficient spectral light discrimination. Adv. Sci. 11, 2308840 (2024). https://doi.org/10.1002/advs.202308840"
+  },
+  {
+   "n": 41,
+   "key": "585_CR41",
+   "doi": "10.1039/c9mh01978b",
+   "author": "J Cameron",
+   "year": "2020",
+   "title": "",
+   "unstructured": "J. Cameron, P.J. Skabara, The damaging effects of the acidity in PEDOT:PSS on semiconductor device performance and solutions based on non-acidic alternatives. Mater. Horiz. 7, 1759 (2020). https://doi.org/10.1039/C9MH01978B"
+  },
+  {
+   "n": 42,
+   "key": "585_CR42",
+   "doi": "10.1021/jacs.7b09526",
+   "author": "Y-F Chen",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Y.-F. Chen, Y.-T. Tsai, L. Hirsch, D.M. Bassani, Kinetic isotope effects provide experimental evidence for proton tunneling in methylammonium lead triiodide perovskites. J. Am. Chem. Soc. 139, 16359 (2017). https://doi.org/10.1021/jacs.7b09526"
+  },
+  {
+   "n": 43,
+   "key": "585_CR43",
+   "doi": "10.3390/polym14040823",
+   "author": "QB Ke",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Q.B. Ke, J.-R. Wu, C.-C. Lin, S.H. Chang, Understanding the PEDOT:PSS, PTAA and P3CT-X hole-transport-layer-based inverted perovskite solar cells. Polymers 14, 823 (2022). https://doi.org/10.3390/polym14040823"
+  },
+  {
+   "n": 44,
+   "key": "585_CR44",
+   "doi": "10.1038/s41467-025-58489-9",
+   "author": "FM Rombach",
+   "year": "2025",
+   "title": "",
+   "unstructured": "F.M. Rombach, A. Dasgupta, M. Kober-Czerny, H. Jin, J.M. Ball, J.A. Smith, M.D. Farrar, H.J. Snaith, Disentangling degradation pathways of narrow bandgap lead-tin perovskite material and photovoltaic devices. Nat. Commun. 16, 5450 (2025). https://doi.org/10.1038/s41467-025-58489-9"
+  },
+  {
+   "n": 45,
+   "key": "585_CR45",
+   "doi": "10.1021/acssuschemeng.8b06619",
+   "author": "M Yi",
+   "year": "2019",
+   "title": "",
+   "unstructured": "M. Yi, W. Jang, D.H. Wang, Controlled pH of PEDOT:PSS for reproducible efficiency in inverted perovskite solar cells: independent of active area and humidity. ACS Sustain. Chem. Eng. 7, 8245 (2019). https://doi.org/10.1021/acssuschemeng.8b06619"
+  },
+  {
+   "n": 46,
+   "key": "585_CR46",
+   "doi": "10.1002/adfm.201600746",
+   "author": "JW Jo",
+   "year": "2016",
+   "title": "",
+   "unstructured": "J.W. Jo, M.-S. Seo, M. Park, J.-Y. Kim, J.S. Park, I.K. Han, H. Ahn, J.W. Jung, B.-H. Sohn, M.J. Ko, H.J. Son, Improving performance and stability of flexible planar-heterojunction perovskite solar cells using polymeric hole-transport material. Adv. Funct. Mater. 26, 4464 (2016). https://doi.org/10.1002/adfm.201600746"
+  },
+  {
+   "n": 47,
+   "key": "585_CR47",
+   "doi": "10.1038/srep13008",
+   "author": "S Jäckle",
+   "year": "2015",
+   "title": "",
+   "unstructured": "S. Jäckle, M. Mattiza, M. Liebhaber, G. Brönstrup, M. Rommel, K. Lips, S. Christiansen, Junction formation and current transport mechanisms in hybrid n-Si/PEDOT:PSS solar cells. Sci. Rep. 5, 13008 (2015). https://doi.org/10.1038/srep13008"
+  },
+  {
+   "n": 48,
+   "key": "585_CR48",
+   "doi": "10.1186/s40580-024-00459-w",
+   "author": "S Min",
+   "year": "2024",
+   "title": "",
+   "unstructured": "S. Min, M. Jeon, J. Cho, J.H. Bang, P.V. Kamat, Spectroelectrochemical insights into the intrinsic nature of lead halide perovskites. Nano Converg. 11, 49 (2024). https://doi.org/10.1186/s40580-024-00459-w"
+  },
+  {
+   "n": 49,
+   "key": "585_CR49",
+   "doi": "10.1038/ncomms6745",
+   "author": "C Lochner",
+   "year": "2014",
+   "title": "",
+   "unstructured": "C. Lochner, Y. Khan, A. Pierre, A.C. Arias, All-organic optoelectronic sensor for pulse oximetry. Nat. Commun. 5, 5745 (2014). https://doi.org/10.1038/ncomms6745"
+  },
+  {
+   "n": 50,
+   "key": "585_CR50",
+   "doi": "10.1186/s13007-023-00981-8",
+   "author": "JD Stamford",
+   "year": "2023",
+   "title": "",
+   "unstructured": "J.D. Stamford, S. Vialet-Chabrand, I. Cameron, T. Lawson, Development of an accurate low cost NDVI imaging system for assessing plant health. Plant Methods 19, 9 (2023). https://doi.org/10.1186/s13007-023-00981-8"
+  },
+  {
+   "n": 51,
+   "key": "585_CR51",
+   "doi": "10.1016/j.rmed.2013.02.004",
+   "author": "ED Chan",
+   "year": "2013",
+   "title": "",
+   "unstructured": "E.D. Chan, M.M. Chan, M.M. Chan, Pulse oximetry: understanding its basic principles facilitates appreciation of its limitations. Respir. Med. 107, 789 (2013). https://doi.org/10.1016/j.rmed.2013.02.004"
+  },
+  {
+   "n": 52,
+   "key": "585_CR52",
+   "doi": "10.1016/j.tree.2005.05.011",
+   "author": "N Pettorelli",
+   "year": "2005",
+   "title": "",
+   "unstructured": "N. Pettorelli, J.O. Vik, A. Mysterud, J.-M. Gaillard, C.J. Tucker, N.C. Stenseth, Using the satellite-derived NDVI to assess ecological responses to environmental change. Trends Ecol. Evol. 20, 503 (2005). https://doi.org/10.1016/j.tree.2005.05.011"
+  },
+  {
+   "n": 53,
+   "key": "585_CR53",
+   "doi": "10.1038/natrevmats.2016.100",
+   "author": "FP García de Arquer",
+   "year": "2017",
+   "title": "",
+   "unstructured": "F.P. García de Arquer, A. Armin, P. Meredith, E.H. Sargent, Solution-processed semiconductors for next-generation photodetectors. Nat. Rev. Mater. 2, 16100 (2017). https://doi.org/10.1038/natrevmats.2016.100"
+  },
+  {
+   "n": 54,
+   "key": "585_CR54",
+   "doi": "10.1038/srep29910",
+   "author": "P Fan",
+   "year": "2016",
+   "title": "",
+   "unstructured": "P. Fan, D. Gu, G.-X. Liang, J.-T. Luo, J.-L. Chen, Z.-H. Zheng, D.-P. Zhang, High-performance perovskite CH3NH3PbI3 thin films for solar cells prepared by single-source physical vapour deposition. Sci. Rep. 6, 29910 (2016). https://doi.org/10.1038/srep29910"
+  },
+  {
+   "n": 55,
+   "key": "585_CR55",
+   "doi": "10.1002/adma.201000883",
+   "author": "GF Burkhard",
+   "year": "2010",
+   "title": "",
+   "unstructured": "G.F. Burkhard, E.T. Hoke, M.D. McGehee, Accounting for interference, scattering, and electrode absorption to make accurate internal quantum efficiency measurements in organic and other thin solar cells. Adv. Mater. 22, 3293 (2010). https://doi.org/10.1002/adma.201000883"
+  },
+  {
+   "n": 56,
+   "key": "585_CR56",
+   "doi": "10.1063/1.4720176",
+   "author": "H Zhen",
+   "year": "2012",
+   "title": "",
+   "unstructured": "H. Zhen, K. Li, Z. Huang, Z. Tang, R. Wu, G. Li, X. Liu, F. Zhang, Inverted indium-tin-oxide-free cone-shaped polymer solar cells for light trapping. Appl. Phys. Lett. 100, 213901 (2012). https://doi.org/10.1063/1.4720176"
+  },
+  {
+   "n": 57,
+   "key": "585_CR57",
+   "doi": "10.1103/physrevb.6.4370",
+   "author": "PB Johnson",
+   "year": "1972",
+   "title": "",
+   "unstructured": "P.B. Johnson, R.W. Christy, Optical constants of the noble metals. Phys. Rev. B 6, 4370 (1972). https://doi.org/10.1103/PhysRevB.6.4370"
+  },
+  {
+   "n": 58,
+   "key": "585_CR58",
+   "doi": "10.1002/(sici)1521-4095(200004)12:7<481::aid-adma481>3.0.co;2-c",
+   "author": "L Groenendaal",
+   "year": "2000",
+   "title": "",
+   "unstructured": "L. Groenendaal, F. Jonas, D. Freitag, H. Pielartzik, J.R. Reynolds, Poly(3,4-ethylenedioxythiophene) and its derivatives: past, present, and future. Adv. Mater. 12, 481 (2000). https://doi.org/10.1002/(SICI)1521-4095(200004)12:7%3c481::AID-ADMA481%3e3.0.CO;2-C"
+  },
+  {
+   "n": 59,
+   "key": "585_CR59",
+   "doi": "10.1002/adfm.201301174",
+   "author": "K van de Ruit",
+   "year": "2013",
+   "title": "",
+   "unstructured": "K. van de Ruit, R.I. Cohen, D. Bollen, T. van Mol, R. Yerushalmi-Rozen, R.A.J. Janssen, M. Kemerink, Quasi-one dimensional in-plane conductivity in filamentary films of PEDOT:PSS. Adv. Funct. Mater. 23, 5778 (2013). https://doi.org/10.1002/adfm.201301174"
+  },
+  {
+   "n": 60,
+   "key": "585_CR60",
+   "doi": "10.1021/am300881m",
+   "author": "Y Xia",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Y. Xia, J. Ouyang, Significant different conductivities of the two grades of poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate), Clevios P and Clevios PH1000, arising from different molecular weights. ACS Appl. Mater. Interfaces 4, 4131 (2012). https://doi.org/10.1021/am300881m"
+  },
+  {
+   "n": 61,
+   "key": "585_CR61",
+   "doi": "10.1039/d3ta03213b",
+   "author": "X Fan",
+   "year": "2023",
+   "title": "",
+   "unstructured": "X. Fan, N.E. Stott, J. Zeng, Y. Li, J. Ouyang, L. Chu, W. Song, PEDOT:PSS materials for optoelectronics, thermoelectrics, and flexible and stretchable electronics. J. Mater. Chem. A 11, 18561 (2023). https://doi.org/10.1039/D3TA03213B"
+  },
+  {
+   "n": 62,
+   "key": "585_CR62",
+   "doi": "10.1186/s40580-025-00524-y",
+   "author": "MH Nawaz",
+   "year": "2025",
+   "title": "",
+   "unstructured": "M.H. Nawaz, T.-H. Mai, S.I.I. Seok, F.-C. Chuang, P.V. Pham, N.-G. Park, Flexible perovskite solar cells: advancements in materials, fabrication techniques, and future prospects. Nano Convergence 12, 58 (2025). https://doi.org/10.1186/s40580-025-00524-y"
+  },
+  {
+   "n": 63,
+   "key": "585_CR63",
+   "doi": "10.1039/d2ra03843a",
+   "author": "ZT Gebremichael",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Z.T. Gebremichael, C. Ugokwe, S. Alam, S. Stumpf, M. Diegel, U.S. Schubert, H. Hoppe, How varying surface wettability of different PEDOT:PSS formulations and their mixtures affects perovskite crystallization and the efficiency of inverted perovskite solar cells. RSC Adv. 12, 25593 (2022). https://doi.org/10.1039/D2RA03843A"
+  },
+  {
+   "n": 64,
+   "key": "585_CR64",
+   "doi": "10.1038/s41377-020-0264-5",
+   "author": "C Li",
+   "year": "2020",
+   "title": "",
+   "unstructured": "C. Li, H. Wang, F. Wang, T. Li, M. Xu, H. Wang, Z. Wang, X. Zhan, W. Hu, L. Shen, Ultrafast and broadband photodetectors based on a perovskite/organic bulk heterojunction for large-dynamic-range imaging. Light Sci. Appl. 9, 31 (2020). https://doi.org/10.1038/s41377-020-0264-5"
+  },
+  {
+   "n": 65,
+   "key": "585_CR65",
+   "doi": "10.1126/science.1176706",
+   "author": "X Gong",
+   "year": "2009",
+   "title": "",
+   "unstructured": "X. Gong, M. Tong, Y. Xia, W. Cai, J.S. Moon, Y. Cao, G. Yu, C.-L. Shieh, B. Nilsson, A.J. Heeger, High-detectivity polymer photodetectors with spectral response from 300 nm to 1450 nm. Science 325, 1665 (2009). https://doi.org/10.1126/science.1176706"
+  },
+  {
+   "n": 66,
+   "key": "585_CR66",
+   "doi": "10.1016/j.solmat.2008.06.009",
+   "author": "MA Green",
+   "year": "2008",
+   "title": "",
+   "unstructured": "M.A. Green, Self-consistent optical parameters of intrinsic silicon at 300 K including temperature coefficients. Sol. Energy Mater. Sol. Cells 92, 1305 (2008). https://doi.org/10.1016/j.solmat.2008.06.009"
+  },
+  {
+   "n": 67,
+   "key": "585_CR67",
+   "doi": "10.1039/d1tc00329a",
+   "author": "R Ramadhan",
+   "year": "2021",
+   "title": "",
+   "unstructured": "R. Ramadhan, V. Torres-Costa, R.J. Martín-Palma, Self-powered broadband hybrid organic–inorganic photodetectors based on PEDOT:PSS and silicon micro-nanostructures. J. Mater. Chem. C 9, 4682 (2021). https://doi.org/10.1039/D1TC00329A"
+  },
+  {
+   "n": 68,
+   "key": "585_CR68",
+   "doi": "10.3390/asi5040067",
+   "author": "AS Al-Ezzi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "A.S. Al-Ezzi, M.N.M. Ansari, Photovoltaic solar cells: a review. Appl. Syst. Innov. 5, 67 (2022). https://doi.org/10.3390/asi5040067"
+  },
+  {
+   "n": 69,
+   "key": "585_CR69",
+   "doi": "10.1016/b978-075067291-7/50023-6",
+   "author": "GE Stillman",
+   "year": "2002",
+   "title": "Reference Data for Engineers: Radio, Electronics, Computer, and Communications",
+   "unstructured": "G.E. Stillman, Optoelectronics, in Reference Data for Engineers: Radio, Electronics, Computer, and Communications, 9th edn., ed. by W.M. Middleton, M.E. Van Valkenburg (Newnes, Woburn, MA, 2002), pp.21-1–21-31. https://doi.org/10.1016/B978-075067291-7/50023-6"
+  },
+  {
+   "n": 70,
+   "key": "585_CR70",
+   "doi": "10.3390/bios12040217",
+   "author": "E Vavrinsky",
+   "year": "2022",
+   "title": "",
+   "unstructured": "E. Vavrinsky, N.E. Esfahani, M. Hausner, A. Kuzma, V. Rezo, M. Donoval, H. Kosnacova, The current state of optical sensors in medical wearables. Biosensors 12, 217 (2022). https://doi.org/10.3390/bios12040217"
+  },
+  {
+   "n": 71,
+   "key": "585_CR71",
+   "doi": "10.1186/s13007-017-0233-z",
+   "author": "A Lowe",
+   "year": "2017",
+   "title": "",
+   "unstructured": "A. Lowe, N. Harrison, A.P. French, Hyperspectral image analysis techniques for the detection and classification of the early onset of plant disease and stress. Plant Methods 13, 80 (2017). https://doi.org/10.1186/s13007-017-0233-z"
+  },
+  {
+   "n": 72,
+   "key": "585_CR72",
+   "doi": "10.1002/advs.202519991",
+   "author": "W Li",
+   "year": "2026",
+   "title": "",
+   "unstructured": "W. Li, C. Bi, M. He, X. Zheng, Y. Luo, Y. Tan, C. Liu, S. Talanti, Y. Liu, G. Mu, Q. Hao, K. Weng, X. Tang, High-resolution multispectral photovoltaic imagers from visible to short-wave infrared. Adv. Sci. 13, e19991 (2026). https://doi.org/10.1002/advs.202519991"
+  },
+  {
+   "n": 73,
+   "key": "585_CR73",
+   "doi": "10.1073/pnas.1813053115",
+   "author": "Y Khan",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Y. Khan, D. Han, A. Pierre, J. Ting, X. Wang, C.M. Lochner, G. Bovo, N. Yaacobi-Gross, C. Newsome, R. Wilson, A.C. Arias, A flexible organic reflectance oximeter array. Proc. Natl. Acad. Sci. U. S. A. 115, E11015 (2018). https://doi.org/10.1073/pnas.1813053115"
+  },
+  {
+   "n": 74,
+   "key": "585_CR74",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Prahl, Tabulated molar extinction coefficient for hemoglobin in water. Oregon Medical Laser Center. https://omlc.org/spectra/hemoglobin/summary.html. Accessed 22 July 2026"
+  },
+  {
+   "n": 75,
+   "key": "585_CR75",
+   "doi": "10.1016/s0034-4257(02)00010-x",
+   "author": "DA Sims",
+   "year": "2002",
+   "title": "",
+   "unstructured": "D.A. Sims, J.A. Gamon, Relationships between leaf pigment content and spectral reflectance across a wide range of species, leaf structures and developmental stages. Remote Sens. Environ. 81, 337 (2002). https://doi.org/10.1016/S0034-4257(02)00010-X"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2083926174",
+   "doi": "10.1103/physrevb.6.4370",
+   "title": "Optical Constants of the Noble Metals",
+   "year": 1972,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "P. B. Johnson",
+    "R. W. Christy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2153989276",
+   "doi": "10.1016/j.tree.2005.05.011",
+   "title": "Using the satellite-derived NDVI to assess ecological responses to environmental change",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nathalie Pettorelli",
+    "Jon Olav Vik",
+    "Atle Mysterud",
+    "Jean‐Michel Gaillard",
+    "Compton J. Tucker",
+    "Nils Chr. Stenseth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2036003376",
+   "doi": "10.1016/s0034-4257(02)00010-x",
+   "title": "Relationships between leaf pigment content and spectral reflectance across a wide range of species, leaf structures and developmental stages",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel A. Sims",
+    "John A. Gamon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968425946",
+   "doi": "10.1002/(sici)1521-4095(200004)12:7<481::aid-adma481>3.0.co;2-c",
+   "title": "Poly(3,4-ethylenedioxythiophene) and Its Derivatives: Past, Present, and Future",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lambertus Groenendaal",
+    "F. Jonas",
+    "D. Freitag",
+    "Harald Pielartzik",
+    "John R. Reynolds"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090908091",
+   "doi": "10.1126/science.1176706",
+   "title": "High-Detectivity Polymer Photodetectors with Spectral Response from 300 nm to 1450 nm",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiong Gong",
+    "Minghong Tong",
+    "Yangjun Xia",
+    "Wanzhu Cai",
+    "Ji Sun Moon",
+    "Yong Cao",
+    "Gang Yu",
+    "Chan‐Long Shieh",
+    "Boo J. L. Nilsson",
+    "Alan J. Heeger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062563238",
+   "doi": "10.1016/j.solmat.2008.06.009",
+   "title": "Self-consistent optical parameters of intrinsic silicon at 300K including temperature coefficients",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Martin Andrew Green"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2580498825",
+   "doi": "10.1038/natrevmats.2016.100",
+   "title": "Solution-processed semiconductors for next-generation photodetectors",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Francisco Pelayo García de Arquer",
+    "Ardalan Armin",
+    "Paul Meredith",
+    "Edward Hartley Sargent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071229756",
+   "doi": "10.1016/j.rmed.2013.02.004",
+   "title": "Pulse oximetry: Understanding its basic principles facilitates appreciation of its limitations",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Edward D. Chan",
+    "Michael M. Chan",
+    "Mallory M. Chan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2342804454",
+   "doi": "10.1002/adma.201505405",
+   "title": "Organic Photodiodes: The Future of Full Color Detection and Image Sensing",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ross D. Jansen‐van Vuuren",
+    "Ardalan Armin",
+    "Ajay Kumar Pandey",
+    "Paul L. Burn",
+    "Paul Meredith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143957670",
+   "doi": "10.1002/adma.201000883",
+   "title": "Accounting for Interference, Scattering, and Electrode Absorption to Make Accurate Internal Quantum Efficiency Measurements in Organic and Other Thin Solar Cells",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George F. Burkhard",
+    "Eric T. Hoke",
+    "Michael D. McGehee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2761176843",
+   "doi": "10.1186/s13007-017-0233-z",
+   "title": "Hyperspectral image analysis techniques for the detection and classification of the early onset of plant disease and stress",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amy Lowe",
+    "Nicola Harrison",
+    "Andrew P. French"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2052351374",
+   "doi": "10.1038/ncomms6745",
+   "title": "All-organic optoelectronic sensor for pulse oximetry",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Claire M. Lochner",
+    "Yasser Khan",
+    "Adrien Pierre",
+    "Ana Claudia Arias"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1898252091",
+   "doi": "10.1038/nphoton.2015.175",
+   "title": "Filterless narrowband visible photodetectors",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qianqian Lin",
+    "Ardalan Armin",
+    "Paul L. Burn",
+    "Paul Meredith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010364311",
+   "doi": "10.1038/s41377-020-0264-5",
+   "title": "Ultrafast and broadband photodetectors based on a perovskite/organic bulk heterojunction for large-dynamic-range imaging",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenglong Li",
+    "Hailu Wang",
+    "Fang Wang",
+    "Tengfei Li",
+    "Mengjian Xu",
+    "Hao Wang",
+    "Zhen Wang",
+    "Xiaowei Zhan",
+    "Weida Hu",
+    "Liang Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3099972138",
+   "doi": "10.1002/advs.202002418",
+   "title": "Recent Progress in Organic Photodetectors and their Applications",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hao Ren",
+    "Jing‐De Chen",
+    "Yanqing Li",
+    "Jianxin Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2917840800",
+   "doi": "10.1038/s41566-019-0362-1",
+   "title": "Dual-band infrared imaging using stacked colloidal quantum dot photodiodes",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xin Tang",
+    "Matthew M. Ackerman",
+    "Menglu Chen",
+    "Philippe Guyot‐Sionnest"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4284972266",
+   "doi": "10.3390/asi5040067",
+   "title": "Photovoltaic Solar Cells: A Review",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Athil S. Ibrahim Al-Ezzi",
+    "M.N.M. Ansari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013619322",
+   "doi": "10.1039/c9mh01978b",
+   "title": "The damaging effects of the acidity in PEDOT:PSS on semiconductor device performance and solutions based on non-acidic alternatives",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joseph Cameron",
+    "Peter J. Skabara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2914649180",
+   "doi": "10.1038/s41467-019-08768-z",
+   "title": "Self-trapped state enabled filterless narrowband photodetections in 2D layered perovskite single crystals",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junze Li",
+    "Jun Wang",
+    "Jiaqi Ma",
+    "Hongzhi Shen",
+    "Lu Li",
+    "Xiangfeng Duan",
+    "Dehui Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899609120",
+   "doi": "10.1073/pnas.1813053115",
+   "title": "A flexible organic reflectance oximeter array",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yasser Khan",
+    "Donggeon Han",
+    "Adrien Pierre",
+    "Jonathan Ting",
+    "Xingchun Wang",
+    "Claire M. Lochner",
+    "Gianluca Bovo",
+    "Nir Yaacobi‐Gross",
+    "Chris Newsome",
+    "Richard Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002631447",
+   "doi": "10.1126/sciadv.aaw8065",
+   "title": "Near-infrared and visible light dual-mode organic photodetectors",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhaojue Lan",
+    "Yanlian Lei",
+    "Wing-Kin Edward Chan",
+    "Shuming Chen",
+    "Dan Luo",
+    "Furong Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210913156",
+   "doi": "10.1039/d1mh01215k",
+   "title": "Narrowband organic photodetectors – towards miniaturized, spectroscopic sensing",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yazhong Wang",
+    "Jonas Kublitski",
+    "Shen Xing",
+    "Felix Dollinger",
+    "Donato Spoltore",
+    "Johannes Benduhn",
+    "Karl Leo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2476248816",
+   "doi": "10.1038/srep29910",
+   "title": "High-performance perovskite CH3NH3PbI3 thin films for solar cells prepared by single-source physical vapour deposition",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ping Fan",
+    "Di Gu",
+    "Guangxing Liang",
+    "Jingting Luo",
+    "Julong Chen",
+    "Zhuanghao Zheng",
+    "Dongping Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210529729",
+   "doi": "10.1038/s41467-022-28374-w",
+   "title": "Perovskite multifunctional logic gates via bipolar photoresponse of single photodetector",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Woochul Kim",
+    "Hyeonghun Kim",
+    "Tae Jin Yoo",
+    "Jun Young Lee",
+    "Ji Young Jo",
+    "Byoung Hun Lee",
+    "Assa Aravindh Sasikala Devi",
+    "Gun Young Jung",
+    "Yusin Pak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2331919107",
+   "doi": "10.1021/am300881m",
+   "title": "Significant Different Conductivities of the Two Grades of Poly(3,4-ethylenedioxythiophene):Poly(styrenesulfonate), Clevios P and Clevios PH1000, Arising from Different Molecular Weights",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yijie Xia",
+    "Jianyong Ouyang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2336326581",
+   "doi": "10.1002/adfm.201600746",
+   "title": "Improving Performance and Stability of Flexible Planar‐Heterojunction Perovskite Solar Cells Using Polymeric Hole‐Transport Material",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jea Woong Jo",
+    "Myung-Seok Seo",
+    "Minwoo Park",
+    "Jae‐Yup Kim",
+    "Joon‐Suh Park",
+    "Il Ki Han",
+    "Hyungju Ahn",
+    "Jae Woong Jung",
+    "B. H. Sohn",
+    "Min Jae Ko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2252742991",
+   "doi": "10.1038/srep13008",
+   "title": "Junction formation and current transport mechanisms in hybrid n-Si/PEDOT:PSS solar cells",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sara Jäckle",
+    "Matthias Mattiza",
+    "Martin Liebhaber",
+    "Gerald Brönstrup",
+    "Mathias Rommel",
+    "K. Lips",
+    "Silke H. Christiansen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045432054",
+   "doi": "10.1038/nphoton.2012.345",
+   "title": "Efficient colour splitters for high-pixel-density image sensors",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seiji Nishiwaki",
+    "Tatsuya Nakamura",
+    "M. Hiramoto",
+    "T. Fujii",
+    "Masa-aki Suzuki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093738392",
+   "doi": "10.1002/adom.202001388",
+   "title": "Filter‐Free Band‐Selective Organic Photodetectors",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhaojue Lan",
+    "Ying Suet Lau",
+    "Yiwen Wang",
+    "Zuo Xiao",
+    "Liming Ding",
+    "Dan Luo",
+    "Furong Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224239721",
+   "doi": "10.3390/bios12040217",
+   "title": "The Current State of Optical Sensors in Medical Wearables",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Erik Vavrinský",
+    "Niloofar Ebrahimzadeh Esfahani",
+    "Michal Hausner",
+    "Anton Kuzma",
+    "Vratislav Režo",
+    "Martin Donoval",
+    "Helena Kosnacova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174563242",
+   "doi": "10.1002/adfm.202104060",
+   "title": "Wavelength‐Selective Organic Photodetectors",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jochen Vanderspikken",
+    "Wouter H. Maes",
+    "Koen Vandewal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3184146505",
+   "doi": "10.1021/acsnano.1c04908",
+   "title": "Electrically Switchable Color-Selective Organic Photodetectors for Full-Color Imaging",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhaojue Lan",
+    "Furong Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225439786",
+   "doi": "10.1002/lpor.202100602",
+   "title": "Dual‐Band Organic Photodetectors for Dual‐Channel Optical Communications",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhaojue Lan",
+    "Ying Suet Lau",
+    "Linfeng Cai",
+    "Jiayin Han",
+    "Chun Wai Suen",
+    "Furong Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213101845",
+   "doi": "10.3390/polym14040823",
+   "title": "Understanding the PEDOT:PSS, PTAA and P3CT-X Hole-Transport-Layer-Based Inverted Perovskite Solar Cells",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qi Bin Ke",
+    "Jia‐Ren Wu",
+    "Chia-Chen Lin",
+    "Sheng Hsiung Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2920898300",
+   "doi": "10.1364/oe.27.008529",
+   "title": "Voltage-tunable dual-band Ge/Si photodetector operating in VIS and NIR spectral range",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Enrico Talamas Simola",
+    "Andrea De Iacovo",
+    "Jacopo Frigerio",
+    "Andrea Ballabio",
+    "Andrea Fabbri",
+    "Giovanni Isella",
+    "Lorenzo Colace"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206706252",
+   "doi": "10.1016/j.xcrp.2021.100711",
+   "title": "A filterless organic photodetector electrically switchable between visible and infrared detection",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ning Li",
+    "Naresh Eedugurala",
+    "Jason David Azoulay",
+    "Tse Nga Ng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297723920",
+   "doi": "10.1039/d2ra03843a",
+   "title": "How varying surface wettability of different PEDOT:PSS formulations and their mixtures affects perovskite crystallization and the efficiency of inverted perovskite solar cells",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zekarias Teklu Gebremichael",
+    "Chikezie Williams Ugokwe",
+    "Shahidul Alam",
+    "Steffi Stumpf",
+    "Marco Diegel",
+    "Ulrich S. Schubert",
+    "Harald Hoppe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752352231",
+   "doi": "10.1038/am.2017.163",
+   "title": "Non-dissipative internal optical filtering with solution-grown perovskite single crystals for full-colour imaging",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sergii Yakunin",
+    "Yevhen Shynkarenko",
+    "Dmitry N. Dirin",
+    "Ihor Cherniukh",
+    "Maksym V. Kovalenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281478429",
+   "doi": "10.1021/acsami.2c01796",
+   "title": "Electrically Modulated Near-Infrared/Visible Light Dual-Mode Perovskite Photodetectors",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jingda Zhao",
+    "Xin Wang",
+    "Yubing Xu",
+    "Yuzhu Pan",
+    "Yuwei Li",
+    "Jing Chen",
+    "Qing Li",
+    "Xiaobing Zhang",
+    "Zhuoya Zhu",
+    "Zhiwei Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2067520610",
+   "doi": "10.1002/adfm.201301174",
+   "title": "Quasi‐One Dimensional in‐Plane Conductivity in Filamentary Films of PEDOT:PSS",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kevin van de Ruit",
+    "Racheli Itzhak",
+    "Dirk Bollen",
+    "Ton van Mol",
+    "Rachel Yerushalmi‐Rozen",
+    "René A. J. Janssen",
+    "Martijn Kemerink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133603596",
+   "doi": "10.1016/j.isci.2021.102268",
+   "title": "Nanophotonic color splitters for high-efficiency imaging",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eric Johlin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037348166",
+   "doi": "10.1002/admi.202000459",
+   "title": "Vertically Stacked Perovskite Detectors for Color Sensing and Color Vision",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wayesh Qarony",
+    "Masayuki Kozawa",
+    "Haris Ahmad Khan",
+    "Mohammad Ismail Hossain",
+    "Alberto Salleo",
+    "Yuen Hong Tsang",
+    "Jon Yngve Hardeberg",
+    "Hiroyuki Fujiwara",
+    "Dietmar Knipp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2931347530",
+   "doi": "10.1021/acssuschemeng.8b06619",
+   "title": "Controlled pH of PEDOT:PSS for Reproducible Efficiency in Inverted Perovskite Solar Cells: Independent of Active Area and Humidity",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minji Yi",
+    "Woongsik Jang",
+    "Dong Hwan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200034262",
+   "doi": "10.3390/mi12121584",
+   "title": "Metasurface Photodetectors",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinzhao Li",
+    "Junyu Li",
+    "Shudao Zhou",
+    "Fei Yi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135134059",
+   "doi": "10.1039/d1tc00329a",
+   "title": "Self-powered broadband hybrid organic–inorganic photodetectors based on PEDOT:PSS and silicon micro-nanostructures",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rehab Ramadan",
+    "Vicente Torres‐Costa",
+    "Raúl José Martín-Palma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084667737",
+   "doi": "10.1002/lpor.202000305",
+   "title": "Bias‐Modulated Multicolor Discrimination Enabled by an Organic–Inorganic Hybrid Perovskite Photodetector with a p‐i‐n‐i‐p Configuration",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hyeonghun Kim",
+    "Woochul Kim",
+    "Yusin Pak",
+    "Tae Jin Yoo",
+    "Hae‐Won Lee",
+    "Byoung Hun Lee",
+    "Sooncheol Kwon",
+    "Gun Young Jung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766720900",
+   "doi": "10.1021/jacs.7b09526",
+   "title": "Kinetic Isotope Effects Provide Experimental Evidence for Proton Tunneling in Methylammonium Lead Triiodide Perovskites",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yan-Fang Chen",
+    "Yu‐Tang Tsai",
+    "Lionel Hirsch",
+    "Dario Maria Bassani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286471144",
+   "doi": "10.1021/acsami.2c07924",
+   "title": "Double-Side Selective Spectral Response Organic Photodetectors for Demultiplexing Optical Signals",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huan Cao",
+    "Yichuan Si",
+    "Yihui Chen",
+    "Quanbin Liang",
+    "Hongbin Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022577691",
+   "doi": "10.1063/1.4720176",
+   "title": "Inverted indium-tin-oxide-free cone-shaped polymer solar cells for light trapping",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hongyu Zhen",
+    "Kan Li",
+    "Zhuoyin Huang",
+    "Zheng Tang",
+    "Rengmao Wu",
+    "Guolong Li",
+    "Xü Liu",
+    "Fengling Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4247010359",
+   "doi": "10.1016/b978-075067291-7/50023-6",
+   "title": "Optoelectronics",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "G. E. Stillman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385935241",
+   "doi": "10.1039/d3ta03213b",
+   "title": "PEDOT:PSS materials for optoelectronics, thermoelectrics, and flexible and stretchable electronics",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xi Fan",
+    "Nathan E. Stott",
+    "Jixi Zeng",
+    "Yunfei Li",
+    "Jianyong Ouyang",
+    "Liang Chu",
+    "Weijie Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415015925",
+   "doi": "10.1038/s41377-025-01995-8",
+   "title": "2D materials-based next-generation multidimensional photodetectors",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiayue Han",
+    "Ziyi Fu",
+    "Jingxuan Wei",
+    "Song Hee Han",
+    "Wenjie Deng",
+    "Fangchen Hu",
+    "Zhen Wang",
+    "Hongxi Zhou",
+    "Yu He",
+    "Jun Gou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318586255",
+   "doi": "10.1186/s13007-023-00981-8",
+   "title": "Development of an accurate low cost NDVI imaging system for assessing plant health",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John D. Stamford",
+    "Silvère Vialet‐Chabrand",
+    "Iain Cameron",
+    "Tracy Lawson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385380147",
+   "doi": "10.1007/s40820-023-01161-y",
+   "title": "Multifunctional Perovskite Photodetectors: From Molecular-Scale Crystal Structure Design to Micro/Nano-scale Morphology Manipulation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingjie Zhao",
+    "Xing Yin",
+    "Pengwei Li",
+    "Ziqiu Ren",
+    "Zhenkun Gu",
+    "Yiqiang Zhang",
+    "Yanlin Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414559971",
+   "doi": "10.1038/s41566-025-01754-6",
+   "title": "A miniaturized cascaded-diode-array spectral imager",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huabin Yu",
+    "Muhammad Hunain Memon",
+    "Mingjia Yao",
+    "Zhixiang Gao",
+    "Yuanmin Luo",
+    "Yang Kang",
+    "Qianqian Zhan",
+    "Wei Chen",
+    "Yinpeng Chen",
+    "Sheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412940616",
+   "doi": "10.1038/s41467-025-62394-6",
+   "title": "Dual-mode narrowband organic photodetectors for self-aligned imaging in NIR-I and NIR-II",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu Tang",
+    "Zhuangmiao Wang",
+    "Mingsheng Gao",
+    "Jiayin Han",
+    "Leiming Yuan",
+    "Furong Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407372916",
+   "doi": "10.1002/lpor.202402163",
+   "title": "Advances in Bipolar Photodetectors: Working Principles, Constructions, and Applications",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenxin Zeng",
+    "Zaihua Duan",
+    "Yichen Bu",
+    "Xing Tang",
+    "Jingwen Yang",
+    "Zhen Yuan",
+    "Yadong Jiang",
+    "Huiling Tai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407206326",
+   "doi": "10.1039/d4mh01925c",
+   "title": "A self-powered HgTe quantum dots/PBDB-T:Y6 bipolar broadband photodetector for logic gates",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenxin Zeng",
+    "Zaihua Duan",
+    "Yichen Bu",
+    "Haichao Yu",
+    "Changhong Wang",
+    "Xing Tang",
+    "Jingwen Yang",
+    "Zhen Yuan",
+    "Yadong Jiang",
+    "Huiling Tai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415990953",
+   "doi": "10.3390/s25226811",
+   "title": "A Comprehensive Review of Optical Metrology and Perception Technologies",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuonan Shan",
+    "Fanzhe Zhao",
+    "Zinan Li",
+    "Linbin Luo",
+    "Xinghui Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411896084",
+   "doi": "10.1038/s41467-025-58489-9",
+   "title": "Disentangling degradation pathways of narrow bandgap lead-tin perovskite material and photovoltaic devices",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Florine M. Rombach",
+    "Akash Dasgupta",
+    "Manuel Kober‐Czerny",
+    "Heon Jin",
+    "James M. Ball",
+    "Joel A. Smith",
+    "Michael D. Farrar",
+    "Henry James Snaith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125203302",
+   "doi": "10.1002/advs.202519991",
+   "title": "High‐Resolution Multispectral Photovoltaic Imagers from Visible to Short‐Wave Infrared",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wanqing Li",
+    "Cheng Bi",
+    "Min He",
+    "Xiaolong Zheng",
+    "Yuning Luo",
+    "Yimei Tan",
+    "Chenxi Liu",
+    "Salihuojia Talanti",
+    "Yanfei Liu",
+    "Ge Mu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309284804",
+   "doi": "10.3390/diagnostics12112846",
+   "title": "Optical Characterization of Biological Tissues Based on Fluorescence, Absorption, and Scattering Properties",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Omnia Hamdy",
+    "Zienab A. Abdel‐Salam",
+    "Mohamed Abdel Harith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401742362",
+   "doi": "10.1002/adma.202406607",
+   "title": "A Single‐Pixel Event Photoactive Device for Real‐Time, In‐Sensor Spatiotemporal Optical Information Processing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohit Kumar",
+    "Hayoung Park",
+    "Hyungtak Seo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416795626",
+   "doi": "10.1186/s40580-025-00524-y",
+   "title": "Flexible perovskite solar cells: advancements in materials, fabrication techniques, and future prospects",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Haq Nawaz",
+    "The-Hung Mai",
+    "Sang Il Seok",
+    "Feng‐Chuan Chuang",
+    "Phuong Viet Pham",
+    "Nam‐Gyu Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412570960",
+   "doi": "10.1016/j.device.2025.100866",
+   "title": "Single-pixel spectrometer based on a bias-tunable tandem organic photodetector",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Harry M. Schrickx",
+    "Abdullah Al Shafe",
+    "Caleb Moore",
+    "Yusen Pei",
+    "Franky F. So",
+    "Michael W. Kudenov",
+    "Brendan T. O’Connor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404874660",
+   "doi": "10.1186/s40580-024-00459-w",
+   "title": "Spectroelectrochemical insights into the intrinsic nature of lead halide perovskites",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Seonhong Min",
+    "Minwook Jeon",
+    "Junsang Cho",
+    "Jin Ho Bang",
+    "Prashant V. Kamat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392618188",
+   "doi": "10.1002/advs.202308840",
+   "title": "Monolithic Perovskite–Silicon Dual‐Band Photodetector for Efficient Spectral Light Discrimination",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Woochul Kim",
+    "Yeonju Seo",
+    "Dante Ahn",
+    "In Soo Kim",
+    "Chandran Balamurugan",
+    "Gun Young Jung",
+    "Sooncheol Kwon",
+    "Hyeonghun Kim",
+    "Yusin Pak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410056101",
+   "doi": "10.1002/adma.202502889",
+   "title": "Full‐Color Pixel with Only a Single Perovskite Photodiode",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yicheng Zhou",
+    "Haoxuan Sun",
+    "Linqi Guo",
+    "Siping Yang",
+    "Liangliang Min",
+    "Meng Wang",
+    "Fengren Cao",
+    "Liang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416765569",
+   "doi": "10.1186/s40580-025-00522-0",
+   "title": "Device-level nonlinearity and temporal memory in optoelectronic reservoir computing",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Won Woo Lee",
+    "Jun-Hyung Cho",
+    "Jaehyun Hur",
+    "Hongseok Oh",
+    "Hocheon Yoo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389683434",
+   "doi": "10.1002/inf2.12506",
+   "title": "Filterless narrowband photodetectors enabled by controllable band modulation through ion migration: The case of halide perovskites",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu Li",
+    "Shanshan Yu",
+    "Junjie Yang",
+    "Kai Zhang",
+    "Mingyu Hu",
+    "Weitao Qiu",
+    "Fumin Guo",
+    "Wei Ping Qian",
+    "S. Reinecke",
+    "Tao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402405448",
+   "doi": "10.1021/acsami.4c06953",
+   "title": "Self-Driven Perovskite/Organic Quasi-Tandem Photodetectors Operating in Both Narrowband and Broadband Regimes",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huaxiao Teng",
+    "Yu Zhang",
+    "Ziqi Zhu",
+    "Dandan Song",
+    "Bo Qiao",
+    "Zhiqin Liang",
+    "Zheng Xu",
+    "Suling Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415726838",
+   "doi": "10.1021/acsami.5c17019",
+   "title": "Synergistic Charge Generation and Collection Enabled by Incorporation of Crystalline Polymer for Ultrafast-Response Dual-Band Perovskite/Organic Photodetectors",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xin Yang Xu",
+    "Qian Liu",
+    "Chengwei Shan",
+    "Ruicheng Li",
+    "Xiaowei Xu",
+    "Tingting Dai",
+    "Yitian Bao",
+    "Shanshan Zhou",
+    "Dong Hwan Wang",
+    "Aung Ko Ko Kyaw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7108483627",
+   "doi": "10.1016/j.cej.2025.171589",
+   "title": "Low-bias, broadband photodetection enabled by MAPbI3/black silicon dual-mode photodetector for compact optoelectronic platforms",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junyeong Sung",
+    "Min Seong Kim",
+    "Hyeonryul Lee",
+    "Gil Ju Lee",
+    "Hyeonghun Kim",
+    "Sooncheol Kwon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413068975",
+   "doi": "10.34133/adi.0102",
+   "title": "Photodetectors with a Bipolar Stacked Structure and Their Application",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dan Zhao",
+    "Jiahao Jiang",
+    "Yixin Zhou",
+    "Yuhua Cheng",
+    "Wei Huang"
+   ]
+  }
+ ]
+}

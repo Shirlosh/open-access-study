@@ -1,0 +1,538 @@
+{
+ "doi": "10.18637/jss.v117.i06",
+ "key": "10.18637_jss.v117.i06",
+ "field": "computer-science",
+ "journal": "Journal of Statistical Software",
+ "title": "LorenzRegression: An Implementation of the Lorenz and Penalized Lorenz Regressions in R",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Alexandre Jacquemain",
+  "Cédric Heuchenne"
+ ],
+ "openalex_id": "https://openalex.org/W7221535024",
+ "publisher": "Foundation for Open Access Statistic",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7221535024.pdf",
+ "words": 10698,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1951724000",
+   "doi": "10.18637/jss.v067.i01",
+   "title": "Fitting Linear Mixed-Effects Models Using lme4",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Douglas M. Bates",
+    "Martin Maechler",
+    "Benjamin M. Bolker",
+    "Steve Walker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2582743722",
+   "doi": "10.32614/r.manuals",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "year": 2000,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R Core Team"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4254687493",
+   "doi": "10.1007/978-3-319-24277-4",
+   "title": "ggplot2",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hadley Wickham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074682976",
+   "doi": "10.1198/016214501753382273",
+   "title": "Variable Selection via Nonconcave Penalized Likelihood and its Oracle Properties",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianqing Fan",
+    "Runze Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966264494",
+   "doi": "10.1109/proc.1975.9792",
+   "title": "Linear prediction: A tutorial review",
+   "year": 1975,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Makhoul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4245838404",
+   "doi": "10.7551/mitpress/1072.001.0001",
+   "title": "Acoustic Phonetics",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth Noble Stevens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159325249",
+   "doi": "10.18637/jss.v040.i08",
+   "title": "Rcpp: Seamless R and C++ Integration",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dirk Eddelbüttel",
+    "Romain François"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4235321056",
+   "doi": "10.1596/978-0-8213-6933-3",
+   "title": "Analyzing Health Equity Using Household Survey Data: A Guide to Techniques and their Implementation",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Owen O’Donnell",
+    "Eddy K.A. van Doorslaer",
+    "Adam Robert Wagstaff",
+    "Magnus Lindelöw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W181056519",
+   "doi": "10.1515/9783110873429",
+   "title": "Acoustic Theory of Speech Production: With Calculations based on X-Ray Studies of Russian Articulations",
+   "year": 1971,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gunnar Fant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171149164",
+   "doi": "10.18637/jss.v053.i04",
+   "title": "GA: A Package for Genetic Algorithms inR",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Luca Scrucca"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042983220",
+   "doi": "10.1111/j.1475-4991.2007.00247.x",
+   "title": "INEQUALITY OF OPPORTUNITY IN BRAZIL",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Françoìs Bourguignon",
+    "Francisco H. G. Ferreira",
+    "Marta Menéndez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106201557",
+   "doi": "10.1016/j.csda.2013.02.005",
+   "title": "RcppArmadillo: Accelerating R with high-performance C++ linear algebra",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dirk Eddelbüttel",
+    "Conrad Sanderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131664668",
+   "doi": "10.1109/icassp.1982.1171649",
+   "title": "A new model of LPC excitation for producing natural-sounding speech at low bit rates",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bishnu Saroop Atal",
+    "Joel R. Remde"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2748354746",
+   "doi": "10.1080/00031305.2017.1375990",
+   "title": "Extending R with C++: A Brief Introduction to Rcpp",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dirk Eddelbüttel",
+    "James Balamuta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281399692",
+   "doi": "10.1201/9781003181064",
+   "title": "Linear Mixed Models: A Practical Guide Using Statistical Software",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brady Thomas West",
+    "Kathleen B. Welch",
+    "Andrzej T. Gałecki",
+    "Brenda W. Gillespie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164952673",
+   "doi": "10.1093/biomet/asp030",
+   "title": "Improving point and interval estimators of monotone functions by rearrangement",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Victor Chernozhukov",
+    "Iván Fernández‐Val",
+    "Alfred Galichon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001918695",
+   "doi": "10.2307/3680992",
+   "title": "The Decorrelation of Audio Signals and Its Impact on Spatial Imagery",
+   "year": 1995,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gary S. Kendall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2319974186",
+   "doi": "10.3813/aaa.918778",
+   "title": "A Spatial Audio Quality Inventory (SAQI)",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexander Lindau",
+    "Vera Erbes",
+    "Steffen Lepa",
+    "Hans-Joachim Maempel",
+    "Fabian Brinkmann",
+    "Stefan Weinzierl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1860923284",
+   "doi": "10.18637/jss.v055.i14",
+   "title": "Scalable Strategies for Computing with Massive Data",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Michael J. Kane",
+    "John W. Emerson",
+    "Stephen Weston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2330821578",
+   "doi": "10.2307/3680358",
+   "title": "Designing Multi-Channel Reverberators",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John P. Stautner",
+    "Miller Puckette"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2590948386",
+   "doi": "10.1177/1536867x1601600403",
+   "title": "Estimating Lorenz and Concentration Curves",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ben Jann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1777092058",
+   "doi": "10.18637/jss.v054.i15",
+   "title": "Estimation of Social Exclusion Indicators from Complex Surveys: TheRPackage laeken",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andreas Alfons",
+    "Matthias Templ"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399650868",
+   "doi": "10.32614/cran.package.boot",
+   "title": "boot: Bootstrap Functions",
+   "year": 1999,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Angelo J. Canty",
+    "Brian David Ripley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W138486183",
+   "doi": "10.1177/1536867x1401400408",
+   "title": "Iop: Estimating Ex-Ante Inequality of Opportunity",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Florian Wendelspiess Chávez Juárez",
+    "Isidro Soloaga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1512148200",
+   "doi": "",
+   "title": "The Use of Linear Prediction of Speech in Computer Music Applications",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James Anderson Moorer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399612474",
+   "doi": "10.32614/cran.package.rsample",
+   "title": "rsample: General Resampling Infrastructure",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hannah Frick",
+    "Fanny Chow",
+    "Max Kühn",
+    "Michael Mahoney",
+    "Julia D. Silge",
+    "Hadley Wickham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145160268",
+   "doi": "10.1007/s00038-009-0105-z",
+   "title": "Decomposing socioeconomic health inequalities",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Niko Speybroeck",
+    "Peter Könings",
+    "John William Lynch",
+    "Sam B. Harper",
+    "Dirk L. Berkvens",
+    "Vincent Lorant",
+    "Andrea Madarasová Gecková",
+    "Ahmad Reza Hosseinpoor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2919623878",
+   "doi": "10.1201/9780429429422",
+   "title": "Sensory Evaluation of Sound",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brian F. G. Katz",
+    "Rozenn Nicol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058187452",
+   "doi": "10.1016/j.csda.2012.07.012",
+   "title": "Smoothed rank correlation of the linear transformation regression model",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huazhen Lin",
+    "Heng Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4249476504",
+   "doi": "10.4324/9781351018463",
+   "title": "Hack Audio: An Introduction to Computer Programming and Digital Signal Processing in MATLAB®",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric W. Tarr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4255819089",
+   "doi": "10.1007/978-3-030-23033-3",
+   "title": "Psychoacoustic Music Sound Field Synthesis: Creating Spaciousness for Composition, Performance, Acoustics and Perception",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tim Ziemer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2795278626",
+   "doi": "10.1016/j.csda.2018.03.006",
+   "title": "A Forward and Backward Stagewise algorithm for nonconvex loss functions with adaptive Lasso",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xingjie Shi",
+    "Yuan Huang",
+    "Jian Huang",
+    "Shuangge Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112040932",
+   "doi": "",
+   "title": "Velvet-Noise Feedback Delay Network",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jon Fagerström",
+    "Benoit Alary",
+    "Sebastian J. Schlecht",
+    "Vesa Välimäki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411358198",
+   "doi": "10.1111/josh.70031",
+   "title": "Are Policies Implemented Where Most Needed? Exploring Equity in School‐Based Smoking Prevention in 2013 and 2016 in Six European Cities",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nora Mélard",
+    "Alexandre Jacquemain",
+    "Julian Perelman",
+    "Vincent Lorant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W49695251",
+   "doi": "",
+   "title": "Compositional applications of linear predictive coding",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul Lansky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199577187",
+   "doi": "10.1016/j.csda.2021.107347",
+   "title": "Inference for monotone single-index conditional means: A Lorenz regression approach",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cédric Heuchenne",
+    "Alexandre Jacquemain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902035892",
+   "doi": "",
+   "title": "A DAW-Based Interactive Tool for Perceptual Spatial Audio Evaluation",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tomasz Rudzki",
+    "Damian Thomas Murphy",
+    "Gavin A. Kearney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404079949",
+   "doi": "10.1186/s13636-024-00378-y",
+   "title": "Multi-channel neural audio decorrelation using generative adversarial networks",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlotta Anemüller",
+    "Oliver Thiergart",
+    "Emanuël A. P. Habets"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1926695037",
+   "doi": "10.1109/icassp.1981.1171240",
+   "title": "Synthesis of timbral families by warped linear prediction",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Petr Lánský",
+    "Ken Steiglitz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391452932",
+   "doi": "10.1214/23-ejs2200",
+   "title": "A penalised bootstrap estimation procedure for the explained Gini coefficient",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alexandre Jacquemain",
+    "Cédric Heuchenne",
+    "Eugen Pircalabelu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399574880",
+   "doi": "10.32614/cran.package.wineq",
+   "title": "wINEQ: Inequality Measures for Weighted Data",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sebastian Wójcik",
+    "Agnieszka Giemza",
+    "Jarosław Napora"
+   ]
+  }
+ ]
+}

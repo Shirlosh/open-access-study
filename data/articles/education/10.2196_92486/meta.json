@@ -1,0 +1,1460 @@
+{
+ "doi": "10.2196/92486",
+ "key": "10.2196_92486",
+ "field": "education",
+ "journal": "JMIR Medical Education",
+ "title": "Effect of Large Language Model–Powered Virtual Standardized Patients on History-Taking Among Undergraduate Medical Students: Propensity-Matched Cohort Study",
+ "publication_date": "2026-09-09",
+ "authors": [
+  "Yuchen He",
+  "Chen Chen",
+  "Rong Yin",
+  "Wuyang Zhang",
+  "Haoli Chang",
+  "Wei Yang",
+  "Fei Li",
+  "Xinhua Li",
+  "Zhuying Xia",
+  "Xiaoyun Xie",
+  "Jing Huang",
+  "Qiuming Zeng",
+  "Guang Yang",
+  "Jing Wu"
+ ],
+ "openalex_id": "https://openalex.org/W7212014681",
+ "publisher": "JMIR Publications Inc.",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13601875",
+ "words": 7962,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1 Keifenheim KE Teufel M Ip J Speiser N Leehr EJ Zipfel S Herrmann-Werner A Teaching history taking to medical students: a systematic review BMC Med Educ 2015 15 159 10.1186/s12909-015-0443-x 26415941 10.1186/s12909-015-0443-x PMC4587833 26415941",
+   "doi": "10.1186/s12909-015-0443-x"
+  },
+  {
+   "id": "ref2",
+   "text": "2 Elendu C Amaechi DC Okatta AU Amaechi EC Elendu TC Ezeh CP Elendu ID The impact of simulation-based training in medical education: a review Medicine (Baltimore) 2024 103 27 e38813 10.1097/MD.0000000000038813 38968472 00005792-202407050-00022 PMC11224887 38968472",
+   "doi": "10.1097/md.0000000000038813"
+  },
+  {
+   "id": "ref3",
+   "text": "3 May W Park JH Lee JP A ten-year review of the literature on the use of standardized patients in teaching and learning: 1996-2005 Med Teach 2009 31 6 487 492 10.1080/01421590802530898 19811163 10.1080/01421590802530898 19811163",
+   "doi": "10.1080/01421590802530898"
+  },
+  {
+   "id": "ref4",
+   "text": "4 Barrows HS An overview of the uses of standardized patients for teaching and evaluating clinical skills. AAMC Acad Med 1993 68 6 443 51; discussion 451 10.1097/00001888-199306000-00002 8507309 8507309",
+   "doi": "10.1097/00001888-199306000-00002"
+  },
+  {
+   "id": "ref5",
+   "text": "5 Zerilli T Fidler BD Tendhar C Assessing the impact of standardized patient encounters on students' medical history-taking skills in practice Am J Pharm Educ 2023 87 4 ajpe8989 10.5688/ajpe8989 36375843 ajpe8989 PMC10159019 36375843",
+   "doi": "10.5688/ajpe8989"
+  },
+  {
+   "id": "ref6",
+   "text": "6 Cleland JA Abe K Rethans J The use of simulated patients in medical education: AMEE Guide No 42 Med Teach 2009 31 6 477 486 10.1080/01421590903002821 19811162 10.1080/01421590903002821 19811162",
+   "doi": "10.1080/01421590903002821"
+  },
+  {
+   "id": "ref7",
+   "text": "7 Yang H Xu Y Liang N Chen W Yan X Yang P Guan Z Pfeiffer CA Li Q Zhao J Pan H Standardized patient methodology in mainland China: a nationwide survey BMC Med Educ 2019 19 1 214 10.1186/s12909-019-1630-y 31208408 10.1186/s12909-019-1630-y PMC6580584 31208408",
+   "doi": "10.1186/s12909-019-1630-y"
+  },
+  {
+   "id": "ref8",
+   "text": "8 Aranda JH Monks SM Roles and Responsibilities of the Standardized Patient Director in Medical Simulation 2026 Treasure Island (FL) StatPearls Publishing 32809500",
+   "doi": ""
+  },
+  {
+   "id": "ref9",
+   "text": "9 Zhang X Zeng D Wang X Fu Y Han Y He M Chen X Pu D Analysis of virtual standardized patients for assessing clinical fundamental skills of medical students: a prospective study BMC Med Educ 2024 24 1 981 10.1186/s12909-024-05982-2 39256732 10.1186/s12909-024-05982-2 PMC11385815 39256732",
+   "doi": "10.1186/s12909-024-05982-2"
+  },
+  {
+   "id": "ref10",
+   "text": "10 Kononowicz AA Woodham LA Edelbring S Stathakarou N Davies D Saxena N Tudor Car L Carlstedt-Duke J Car J Zary N Virtual patient simulations in health professions education: systematic review and meta-analysis by the digital health education collaboration J Med Internet Res 2019 21 7 e14676 10.2196/14676 31267981 v21i7e14676 PMC6632099 31267981",
+   "doi": "10.2196/14676"
+  },
+  {
+   "id": "ref11",
+   "text": "11 Hamilton A Molzahn A McLemore K The evolution from standardized to virtual patients in medical education Cureus 2024 16 10 e71224 10.7759/cureus.71224 39525234 PMC11549952 39525234",
+   "doi": "10.7759/cureus.71224"
+  },
+  {
+   "id": "ref12",
+   "text": "12 Ellaway R Poulton T Fors U McGee JB Albright S Building a virtual patient commons Med Teach 2008 30 2 170 174 10.1080/01421590701874074 18464142 792859283 18464142",
+   "doi": "10.1080/01421590701874074"
+  },
+  {
+   "id": "ref13",
+   "text": "13 Jiang J Ye MZ Kwok TT Wong JYH GenAI-supported virtual patients in health care education: systematic review J Med Internet Res 2026 28 e82756 10.2196/82756 42098926 v28i1e82756 PMC13152703 42098926",
+   "doi": "10.2196/82756"
+  },
+  {
+   "id": "ref14",
+   "text": "14 Wang C Li S Lin N Zhang X Han Y Wang X Liu D Tan X Pu D Li K Qian G Yin R Application of large language models in medical training evaluation-using ChatGPT as a standardized patient: multimetric assessment J Med Internet Res 2025 27 e59435 10.2196/59435 39742453 v27i1e59435 PMC11736217 39742453",
+   "doi": "10.2196/59435"
+  },
+  {
+   "id": "ref15",
+   "text": "15 Helms JT Crouch TB Virtual patients, real conversations: ChatGPT advanced voice mode for pain communication training Med Teach 2026 48 3 357 359 10.1080/0142159X.2025.2536149 40705500 40705500",
+   "doi": "10.1080/0142159x.2025.2536149"
+  },
+  {
+   "id": "ref16",
+   "text": "16 Dang HNN Luong TV Vo HTH Nguyen LTK Tran TN Pham HTA Truong HT Tran H Tran TT Hoang TA Doan TC Huynh Q Marwick TH Artificial intelligence-powered virtual standardized patients in teaching history-taking skills to medical students: A randomized controlled trial BMC Med Educ 2026 26 1 984 10.1186/s12909-026-09305-5 42063049 10.1186/s12909-026-09305-5 PMC13274040 42063049",
+   "doi": "10.1186/s12909-026-09305-5"
+  },
+  {
+   "id": "ref17",
+   "text": "17 Raafat N Harbourne AD Radia K Woodman MJ Swales C Saunders KEA Virtual patients improve history-taking competence and confidence in medical students Med Teach 2024 46 5 682 688 10.1080/0142159X.2023.2273782 38084413 38084413",
+   "doi": "10.1080/0142159x.2023.2273782"
+  },
+  {
+   "id": "ref18",
+   "text": "18 Xu L Xu Q Liu C Chen B Wang C Virtual standardized patients for improving clinical thinking ability training in residents: Randomized controlled trial JMIR Med Educ 2025 11 e73196 10.2196/73196 41359953 v11i1e73196 PMC12685284 41359953",
+   "doi": "10.2196/73196"
+  },
+  {
+   "id": "ref19",
+   "text": "19 Sun N Zhou X Yang Z Zhou Y Ma R Wang Z Application of AI-based virtual standardized patients in physician-patient communication training: A study based on the SEGUE framework Front Public Health 2026 14 1768518 10.3389/fpubh.2026.1768518 41988587 PMC13076535 41988587",
+   "doi": "10.3389/fpubh.2026.1768518"
+  },
+  {
+   "id": "ref20",
+   "text": "20 Meskó B Prompt engineering as an important emerging skill for medical professionals: tutorial J Med Internet Res 2023 25 e50638 10.2196/50638 37792434 v25i1e50638 PMC10585440 37792434",
+   "doi": "10.2196/50638"
+  },
+  {
+   "id": "ref21",
+   "text": "21 Eysenbach G The role of ChatGPT, generative language models, and artificial intelligence in medical education: a conversation with ChatGPT and a call for papers JMIR Med Educ 2023 9 e46885 10.2196/46885 36863937 v9i1e46885 PMC10028514 36863937",
+   "doi": "10.2196/46885"
+  },
+  {
+   "id": "ref22",
+   "text": "22 Namvarpour M Pauwels H Razi A AI-induced sexual harassment: investigating contextual characteristics and user reactions of sexual harassment by a companion chatbot Proc ACM Hum Comput Interact 2025 9 7 1 28 10.1145/3757548",
+   "doi": "10.1145/3757548"
+  },
+  {
+   "id": "ref23",
+   "text": "23 Gilbert V Philip P Llorca P Samalin L Use of artificial intelligence-enhanced virtual patients in educational approaches to medical interview training: a systematic review BMC Med Educ 2026 26 1 588 10.1186/s12909-026-08804-9 41781962 10.1186/s12909-026-08804-9 PMC13067467 41781962",
+   "doi": "10.1186/s12909-026-08804-9"
+  },
+  {
+   "id": "ref24",
+   "text": "24 National Health Commission of the People's Republic of China MoE Ministry of ScienceTechnology National Administration of Traditional Chinese Medicine Measures for ethical review of life science and medical research involving humans NHC 2023 2026-08-14 https://www.nhc.gov.cn/qjjys/c100016/202302/6b6e447b3edc4338856c9a652a85f44b.shtml",
+   "doi": ""
+  },
+  {
+   "id": "ref25",
+   "text": "25 Reiffel JA Propensity score matching: the 'devil is in the details' where more may be hidden than you know Am J Med 2020 133 2 178 181 10.1016/j.amjmed.2019.08.055 31618617 S0002-9343(19)30853-8 31618617",
+   "doi": "10.1016/j.amjmed.2019.08.055"
+  },
+  {
+   "id": "ref26",
+   "text": "26 Stuart EA Matching methods for causal inference: a review and a look forward Stat Sci 2010 25 1 1 21 10.1214/09-STS313 20871802 PMC2943670 20871802",
+   "doi": "10.1214/09-sts313"
+  },
+  {
+   "id": "ref27",
+   "text": "27 Austin PC An introduction to propensity score methods for reducing the effects of confounding in observational studies Multivariate Behav Res 2011 46 3 399 424 10.1080/00273171.2011.568786 21818162 PMC3144483 21818162",
+   "doi": "10.1080/00273171.2011.568786"
+  },
+  {
+   "id": "ref28",
+   "text": "28 Nabizadeh S Hajian S Sheikhan Z Rafiei F Prediction of academic achievement based on learning strategies and outcome expectations among medical students BMC Med Educ 2019 19 1 99 10.1186/s12909-019-1527-9 30953500 10.1186/s12909-019-1527-9 PMC6451267 30953500",
+   "doi": "10.1186/s12909-019-1527-9"
+  },
+  {
+   "id": "ref29",
+   "text": "29 Luo M Bi S Pang J Liu L Tsui C Lai Y Chen W Yang Y Xu K Zhao L Jin L Lin D Wu X Chen J Chen R Liu Z Zou Y Yang Y Li Y Lin H A large language model digital patient system enhances ophthalmology history taking skills NPJ Digit Med 2025 8 1 502 10.1038/s41746-025-01841-6 40760042 10.1038/s41746-025-01841-6 PMC12322286 40760042",
+   "doi": "10.1038/s41746-025-01841-6"
+  },
+  {
+   "id": "ref30",
+   "text": "30 Cook DA Creating virtual patients using large language models: scalable, global, and low cost Med Teach 2025 47 1 40 42 10.1080/0142159X.2024.2376879 38992981 38992981",
+   "doi": "10.1080/0142159x.2024.2376879"
+  },
+  {
+   "id": "ref31",
+   "text": "31 Anton NE Rendina MA Hennings JM Stambro R Stanton-Maxey KJ Stefanidis D Association of medical students' stress and coping skills with simulation performance Simul Healthc 2021 16 5 327 333 10.1097/SIH.0000000000000511 33086369 01266021-202110000-00005 33086369",
+   "doi": "10.1097/sih.0000000000000511"
+  },
+  {
+   "id": "ref32",
+   "text": "32 Lipnevich AA Mattern K Feddock C Formative assessment and feedback in medical education: a practical guide: AMEE Guide No. 189 Med Teach 2026 48 6 921 940 10.1080/0142159X.2025.2569623 41134874 41134874",
+   "doi": "10.1080/0142159x.2025.2569623"
+  },
+  {
+   "id": "ref33",
+   "text": "33 Gilbert A Carnell S Lok B Miles A Using virtual patients to support empathy training in health care education: an exploratory study Simul Healthc 2024 19 3 151 157 10.1097/SIH.0000000000000742 37639216 01266021-202406000-00003 37639216",
+   "doi": "10.1097/sih.0000000000000742"
+  },
+  {
+   "id": "ref34",
+   "text": "34 Deladisma AM Cohen M Stevens A Wagner P Lok B Bernard T Oxendine C Schumacher L Johnsen K Dickerson R Raij A Wells R Duerson M Harper JG Lind DS Association for Surgical Education Do medical students respond empathetically to a virtual patient? Am J Surg 2007 193 6 756 760 10.1016/j.amjsurg.2007.01.021 17512291 S0002-9610(07)00152-3 17512291",
+   "doi": "10.1016/j.amjsurg.2007.01.021"
+  },
+  {
+   "id": "ref35",
+   "text": "35 Lorié Á Reinero DA Phillips M Zhang L Riess H Culture and nonverbal expressions of empathy in clinical settings: a systematic review Patient Educ Couns 2017 100 3 411 424 10.1016/j.pec.2016.09.018 27693082 S0738-3991(16)30446-3 27693082",
+   "doi": "10.1016/j.pec.2016.09.018"
+  },
+  {
+   "id": "ref36",
+   "text": "36 Maicher KR Zimmerman L Wilcox B Liston B Cronau H Macerollo A Jin L Jaffe E White M Fosler-Lussier E Schuler W Way DP Danforth DR Using virtual standardized patients to accurately assess information gathering skills in medical students Med Teach 2019 41 9 1053 1059 10.1080/0142159X.2019.1616683 31230496 31230496",
+   "doi": "10.1080/0142159x.2019.1616683"
+  },
+  {
+   "id": "ref37",
+   "text": "37 Ning Y Ong JCL Cheng H Wang H Ting DSW Tham YC Wong TY Liu N How can artificial intelligence transform the training of medical students and physicians? Lancet Digit Health 2025 7 10 100900 10.1016/j.landig.2025.100900 41047321 S2589-7500(25)00082-2 41047321",
+   "doi": "10.1016/j.landig.2025.100900"
+  },
+  {
+   "id": "ref38",
+   "text": "38 Sawyer T White M Zaveri P Chang T Ades A French H Anderson J Auerbach M Johnston L Kessler D Learn, see, practice, prove, do, maintain: An evidence-based pedagogical framework for procedural skill training in medicine Acad Med 2015 90 8 1025 1033 10.1097/ACM.0000000000000734 25881645 25881645",
+   "doi": "10.1097/acm.0000000000000734"
+  },
+  {
+   "id": "ref39",
+   "text": "39 Hawkins N Younan H Fyfe M Parekh R McKeown A Exploring why medical students still feel underprepared for clinical practice: a qualitative analysis of an authentic on-call simulation BMC Med Educ 2021 21 1 165 10.1186/s12909-021-02605-y 33731104 10.1186/s12909-021-02605-y PMC7972243 33731104",
+   "doi": "10.1186/s12909-021-02605-y"
+  },
+  {
+   "id": "ref40",
+   "text": "40 Burgess A van Diggele C Roberts C Mellis C Tips for teaching procedural skills BMC Med Educ 2020 20 Suppl 2 458 10.1186/s12909-020-02284-1 33272273 10.1186/s12909-020-02284-1 PMC7712522 33272273",
+   "doi": "10.1186/s12909-020-02284-1"
+  },
+  {
+   "id": "ref41",
+   "text": "41 Abraham RM Singaram VS Using deliberate practice framework to assess the quality of feedback in undergraduate clinical skills training BMC Med Educ 2019 19 1 105 10.1186/s12909-019-1547-5 30975213 10.1186/s12909-019-1547-5 PMC6460682 30975213",
+   "doi": "10.1186/s12909-019-1547-5"
+  },
+  {
+   "id": "ref42",
+   "text": "42 Izquierdo-Condoy JS Arias-Intriago M Tello-De-la-Torre A Busch F Ortiz-Prado E Generative artificial intelligence in medical education: enhancing critical thinking or undermining cognitive autonomy? J Med Internet Res 2025 27 e76340 10.2196/76340 41183320 v27i1e76340 PMC12624298 41183320",
+   "doi": "10.2196/76340"
+  },
+  {
+   "id": "ref43",
+   "text": "43 Pham TD Karunaratne N Exintaris B Liu D Lay T Yuriev E Lim A The impact of generative AI on health professional education: a systematic review in the context of student learning Med Educ 2025 59 12 1280 1289 10.1111/medu.15746 40533396 PMC12686775 40533396",
+   "doi": "10.1111/medu.15746"
+  },
+  {
+   "id": "ref44",
+   "text": "44 Weidener L Fischer M Artificial intelligence teaching as part of medical education: Qualitative analysis of expert interviews JMIR Med Educ 2023 9 e46428 10.2196/46428 36946094 v9i1e46428 PMC10167581 36946094",
+   "doi": "10.2196/46428"
+  },
+  {
+   "id": "ref45",
+   "text": "45 Lenihan D Three effective, efficient, and easily implementable ways to integrate A.I. into medical education Cureus 2023 15 10 e47204 10.7759/cureus.47204 37854479 PMC10581027 37854479",
+   "doi": "10.7759/cureus.47204"
+  },
+  {
+   "id": "ref46",
+   "text": "46 D'Alessandro A Kim J Adhikari S Goff D Bargagli-Stoffi FJ Santacatterina M Modern causal inference approaches to improve power for subgroup analysis in randomized controlled trials Stat Med 2026 45 3-5 e70436 10.1002/sim.70436 41700655 PMC13213542 41700655",
+   "doi": "10.1002/sim.70436"
+  },
+  {
+   "id": "ref47",
+   "text": "47 Merkebu J Samuel A Humanizing AI training for health professions educators Med Teach 2026 48 3 360 363 10.1080/0142159X.2025.2522237 40632734 40632734",
+   "doi": "10.1080/0142159x.2025.2522237"
+  },
+  {
+   "id": "ref48",
+   "text": "48 Kirkman M Simmonds S Pook CJ Haas-Heger T Overcoming barriers for the implementation of simulation-based education within lower-resource settings: a medical student perspective J Clin Nurs 2023 32 11-12 2941 2942 10.1111/jocn.16063 34585456 34585456",
+   "doi": "10.1111/jocn.16063"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "10.1186/s12909-015-0443-x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.1097/md.0000000000038813",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "10.1080/01421590802530898",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.1097/00001888-199306000-00002",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "10.5688/ajpe8989",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "10.1080/01421590903002821",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "10.1186/s12909-019-1630-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "",
+   "author": "Aranda, JH",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "10.1186/s12909-024-05982-2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "10.2196/14676",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "10.7759/cureus.71224",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.1080/01421590701874074",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.2196/82756",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.2196/59435",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "10.1080/0142159x.2025.2536149",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.1186/s12909-026-09305-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "10.1080/0142159x.2023.2273782",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "10.2196/73196",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "10.3389/fpubh.2026.1768518",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "10.2196/50638",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "10.2196/46885",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "10.1145/3757548",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "10.1186/s12909-026-08804-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "National Health Commission of the People's Republic of China MoEMinistry of ScienceTechnologyNational Administration of Traditional Chinese MedicineMeasures for ethical review of life science and medical research involving humansNHC20232026-08-14https://www.nhc.gov.cn/qjjys/c100016/202302/6b6e447b3edc4338856c9a652a85f44b.shtml"
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "10.1016/j.amjmed.2019.08.055",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.1214/09-sts313",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.1080/00273171.2011.568786",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "10.1186/s12909-019-1527-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.1038/s41746-025-01841-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.1080/0142159x.2024.2376879",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "10.1097/sih.0000000000000511",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref32",
+   "doi": "10.1080/0142159x.2025.2569623",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref33",
+   "doi": "10.1097/sih.0000000000000742",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref34",
+   "doi": "10.1016/j.amjsurg.2007.01.021",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref35",
+   "doi": "10.1016/j.pec.2016.09.018",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref36",
+   "doi": "10.1080/0142159x.2019.1616683",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref37",
+   "doi": "10.1016/j.landig.2025.100900",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref38",
+   "doi": "10.1097/acm.0000000000000734",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref39",
+   "doi": "10.1186/s12909-021-02605-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref40",
+   "doi": "10.1186/s12909-020-02284-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref41",
+   "doi": "10.1186/s12909-019-1547-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref42",
+   "doi": "10.2196/76340",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref43",
+   "doi": "10.1111/medu.15746",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref44",
+   "doi": "10.2196/46428",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref45",
+   "doi": "10.7759/cureus.47204",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref46",
+   "doi": "10.1002/sim.70436",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref47",
+   "doi": "10.1080/0142159x.2025.2522237",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "ref48",
+   "doi": "10.1111/jocn.16063",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2036193982",
+   "doi": "10.1080/00273171.2011.568786",
+   "title": "An Introduction to Propensity Score Methods for Reducing the Effects of Confounding in Observational Studies",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Peter C. Austin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137247190",
+   "doi": "10.1037/0033-295x.100.3.363",
+   "title": "The role of deliberate practice in the acquisition of expert performance.",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "K. Anders Ericsson",
+    "Ralf Thomas Krampe",
+    "Clemens Tesch‐Römer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155163959",
+   "doi": "10.1214/09-sts313",
+   "title": "Matching Methods for Causal Inference: A Review and a Look Forward",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth A. Stuart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400348041",
+   "doi": "10.1097/md.0000000000038813",
+   "title": "The impact of simulation-based training in medical education: A review",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chukwuka Elendu",
+    "Dependable C. Amaechi",
+    "Alexander U. Okatta",
+    "Emmanuel C. Amaechi",
+    "Tochi C. Elendu",
+    "Chiamaka P. Ezeh",
+    "Ijeoma D. Elendu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000191857",
+   "doi": "10.1097/00001888-199306000-00002",
+   "title": "An overview of the uses of standardized patients for teaching and evaluating clinical skills. AAMC",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Howard S. Barrows"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4322761615",
+   "doi": "10.2196/46885",
+   "title": "The Role of ChatGPT, Generative Language Models, and Artificial Intelligence in Medical Education: A Conversation With ChatGPT and a Call for Papers",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Günther Eysenbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386867830",
+   "doi": "10.2196/50638",
+   "title": "Prompt Engineering as an Important Emerging Skill for Medical Professionals: Tutorial",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bertalan Meskó"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2954595068",
+   "doi": "10.2196/14676",
+   "title": "Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrzej A. Kononowicz",
+    "Luke A. Woodham",
+    "Samuel Edelbring",
+    "Natalia Stathakarou",
+    "David Davies",
+    "Nakul Saxena",
+    "Lorainne Tudor Car",
+    "Jan Carlstedt‐Duke",
+    "Josip Car",
+    "Nabil Zary"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1969770760",
+   "doi": "10.1080/01421590903002821",
+   "title": "The use of simulated patients in medical education: AMEE Guide No 42",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jennifer Cleland",
+    "Keiko Abe",
+    "Jan‐Joost Rethans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976428933",
+   "doi": "10.1097/acm.0000000000000734",
+   "title": "Learn, See, Practice, Prove, Do, Maintain: An Evidence-Based Pedagogical Framework for Procedural Skill Training in Medicine",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Taylor Sawyer",
+    "Marjorie Lee White",
+    "Pavan P. Zaveri",
+    "Todd P. Chang",
+    "Anne M. Ades",
+    "Heather M. French",
+    "JoDee M. Anderson",
+    "Marc A Auerbach",
+    "Lindsay Johnston",
+    "David Oren Kessler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2523288878",
+   "doi": "10.1016/j.pec.2016.09.018",
+   "title": "Culture and nonverbal expressions of empathy in clinical settings: A systematic review",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Áine Lorié",
+    "Diego A. Reinero",
+    "Margot Phillips",
+    "Linda Zhang",
+    "Helen Riess"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2128813077",
+   "doi": "10.1186/s12909-015-0443-x",
+   "title": "Teaching history taking to medical students: a systematic review",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katharina Eva Keifenheim",
+    "Martin Teufel",
+    "Julianne Y Ip",
+    "Natalie Speiser",
+    "Elisabeth Johanna Leehr",
+    "Stephan Zipfel",
+    "Anne Herrmann‐Werner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411403091",
+   "doi": "10.1111/medu.15746",
+   "title": "The impact of generative AI on health professional education: A systematic review in the context of student learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thai Duong Pham",
+    "Nilushi S. Karunaratne",
+    "Betty Exintaris",
+    "Danny Liu",
+    "Travis Lay",
+    "Elizabeth Yuriev",
+    "Angelina S Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414436578",
+   "doi": "10.2196/76340",
+   "title": "Generative Artificial Intelligence in Medical Education: Enhancing Critical Thinking or Undermining Cognitive Autonomy?",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juan S. Izquierdo‐Condoy",
+    "Marlon Arias-Intriago",
+    "Andrea Tello-De-la-Torre",
+    "Felix Busch",
+    "Esteban Ortiz‐Prado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400593735",
+   "doi": "10.1080/0142159x.2024.2376879",
+   "title": "Creating virtual patients using large language models: scalable, global, and low cost",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David A. Cook"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414827005",
+   "doi": "10.1016/j.landig.2025.100900",
+   "title": "How can artificial intelligence transform the training of medical students and physicians?",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yilin Ning",
+    "Jasmine Chiat Ling Ong",
+    "Haoran Cheng",
+    "Haibo Wang",
+    "Daniel Shu Wei Ting",
+    "Yih Chung Tham",
+    "Tien Yin Wong",
+    "Nan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404239891",
+   "doi": "10.2196/59435",
+   "title": "Application of Large Language Models in Medical Training Evaluation—Using ChatGPT as a Standardized Patient: Multimetric Assessment",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenxu Wang",
+    "Shuhan Li",
+    "Nuoxi Lin",
+    "Xinyu Zhang",
+    "Ying Han",
+    "Xiandi Wang",
+    "Di Liu",
+    "Xiaomei Tan",
+    "Dan Pu",
+    "Kang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412929707",
+   "doi": "10.1038/s41746-025-01841-6",
+   "title": "A large language model digital patient system enhances ophthalmology history taking skills",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mingjie Luo",
+    "Shaowei Bi",
+    "Jianyu Pang",
+    "Lixue Liu",
+    "Ching‐Kit Tsui",
+    "Yunxi Lai",
+    "Wenben Chen",
+    "Yahan Yang",
+    "Kezheng Xu",
+    "Lanqin Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415524950",
+   "doi": "10.1080/0142159x.2025.2569623",
+   "title": "Formative assessment and feedback in medical education: A practical guide: AMEE Guide No. 189",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anastasiya A. Lipnevich",
+    "Krista D. Mattern",
+    "Christopher A. Feddock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415271690",
+   "doi": "10.1145/3757548",
+   "title": "AI-induced sexual harassment: Investigating Contextual Characteristics and User Reactions of Sexual Harassment by a Companion Chatbot",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Namvarpour",
+    "Harrison Pauwels",
+    "Afsaneh Razi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133504711",
+   "doi": "10.1186/s12909-026-08804-9",
+   "title": "Use of artificial intelligence–enhanced virtual patients in educational approaches to medical interview training: a systematic review",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Valentine Gilbert",
+    "Pierre Philip",
+    "Pierre‐Michel Llorca",
+    "Ludovic Samalin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7143929196",
+   "doi": "10.3389/fpubh.2026.1768518",
+   "title": "Application of AI-based virtual standardized patients in physician-patient communication training: a study based on the SEGUE framework",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ning Sun",
+    "Xintong Zhou",
+    "Zhongqian Yang",
+    "Yu Zhou",
+    "Ruihang Ma",
+    "Zhong Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7159645655",
+   "doi": "10.1186/s12909-026-09305-5",
+   "title": "Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hai Nguyen Ngoc Dang",
+    "Thang Viet Luong",
+    "Hoa Thi Ha Vo",
+    "Linh Thi Khanh Nguyen",
+    "Trung Nguyen Tran",
+    "Hong Thi Anh Pham",
+    "Huong Thanh Truong",
+    "Hoa Tran",
+    "Toan Thanh Tran",
+    "Tien Anh Hoang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106014153",
+   "doi": "10.1080/01421590500129159",
+   "title": "Formative assessment: a key to deep learning?",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alison Rushton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129397057",
+   "doi": "10.1080/01421590802530898",
+   "title": "A ten-year review of the literature on the use of standardized patients in teaching and learning: 1996–2005",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Win May",
+    "Joo Hyun Park",
+    "Justin P. Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2066231095",
+   "doi": "10.1080/01421590701874074",
+   "title": "Building a virtual patient commons",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rachel Ellaway",
+    "Terry Poulton",
+    "Uno Fors",
+    "James B. McGee",
+    "Susan Albright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2943649981",
+   "doi": "10.1186/s12909-019-1527-9",
+   "title": "Prediction of academic achievement based on learning strategies and outcome expectations among medical students",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sakineh Nabizadeh",
+    "Sepideh Hajian",
+    "Zohre Sheikhan",
+    "Fatemeh Rafiei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084311320",
+   "doi": "10.1016/j.amjsurg.2007.01.021",
+   "title": "Do medical students respond empathetically to a virtual patient?",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adeline M. Deladisma",
+    "Marc Maurice Cohen",
+    "Amy Stevens",
+    "Peggy Jo Wagner",
+    "Benjamin Chak Lum Lok",
+    "Thomas Bernard",
+    "Christopher Oxendine",
+    "Lori Schumacher",
+    "Kyle Johnsen",
+    "Robert F. Dickerson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110324878",
+   "doi": "10.1186/s12909-020-02284-1",
+   "title": "Tips for teaching procedural skills",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Annette W. Burgess",
+    "Christie van Diggele",
+    "Chris Roberts",
+    "Craig M. Mellis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979959025",
+   "doi": "10.1016/j.amjmed.2019.08.055",
+   "title": "Propensity Score Matching: The ‘Devil is in the Details’ Where More May Be Hidden than You Know",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James A. Reiffel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4353016839",
+   "doi": "10.2196/46428",
+   "title": "Artificial Intelligence Teaching as Part of Medical Education: Qualitative Analysis of Expert Interviews",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lukas S. Weidener",
+    "Michael Fischer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403294624",
+   "doi": "10.7759/cureus.71224",
+   "title": "The Evolution From Standardized to Virtual Patients in Medical Education",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Allan J. Hamilton",
+    "Allyson Molzahn",
+    "Kyle McLemore"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417136032",
+   "doi": "10.2196/73196",
+   "title": "Virtual Standardized Patients for Improving Clinical Thinking Ability Training in Residents: Randomized Controlled Trial",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liyuan Xu",
+    "Qinrong Xu",
+    "Chunya Liu",
+    "Baozhen Chen",
+    "Chunxia Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7129238951",
+   "doi": "10.1002/sim.70436",
+   "title": "Modern Causal Inference Approaches to Improve Power for Subgroup Analysis in Randomized Controlled Trials",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Antonio D'Alessandro",
+    "Jiyu Kim",
+    "Samrachana Adhikari",
+    "Donald C. Goff",
+    "Falco J. Bargagli Stoffi",
+    "Michele Santacatterina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951192900",
+   "doi": "10.1080/0142159x.2019.1616683",
+   "title": "Using virtual standardized patients to accurately assess information gathering skills in medical students",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kellen R. Maicher",
+    "Laura Zimmerman",
+    "Bruce Wilcox",
+    "Beth W. Liston",
+    "Holly Cronau",
+    "Allison A. Macerollo",
+    "Lifeng Jin",
+    "Evan Jaffe",
+    "Michael White",
+    "Eric Fosler‐Lussier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137422634",
+   "doi": "10.1186/s12909-021-02605-y",
+   "title": "Exploring why medical students still feel underprepared for clinical practice: a qualitative analysis of an authentic on‐call simulation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nichola Hawkins",
+    "Helen-Cara Younan",
+    "Molly Fyfe",
+    "Ravi Parekh",
+    "Andrew McKeown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412626979",
+   "doi": "10.1080/0142159x.2025.2536149",
+   "title": "Virtual patients, real conversations: ChatGPT advanced voice mode for pain communication training",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jeb T. Helms",
+    "Taylor Berens Crouch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2943634178",
+   "doi": "10.1186/s12909-019-1547-5",
+   "title": "Using deliberate practice framework to assess the quality of feedback in undergraduate clinical skills training",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Reina M. Abraham",
+    "Veena S. Singaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386887772",
+   "doi": "10.2196/43763",
+   "title": "Virtual Standardized Patients Versus Traditional Academic Training for Improving Clinical Competence Among Traditional Chinese Medicine Students: Prospective Randomized Controlled Trial",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Han Yang",
+    "Xiang Xiao",
+    "Xuanyu Wu",
+    "Xiaoxu Fu",
+    "Quanyu Du",
+    "Yan Luo",
+    "Bin Li",
+    "Jinhao Zeng",
+    "Yi C. Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412124157",
+   "doi": "10.1080/0142159x.2025.2522237",
+   "title": "Humanizing AI training for health professions educators",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jerusalem Merkebu",
+    "Anita Samuel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094047764",
+   "doi": "10.1097/sih.0000000000000511",
+   "title": "Association of Medical Students' Stress and Coping Skills With Simulation Performance",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nicholas Eric Anton",
+    "Megan A. Rendina",
+    "Julie M. Hennings",
+    "Ryan Stambro",
+    "Katie Jo Stanton-Maxey",
+    "Dimitrios Stefanidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386209677",
+   "doi": "10.1097/sih.0000000000000742",
+   "title": "Using Virtual Patients to Support Empathy Training in Health Care Education: An Exploratory Study",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alan Gilbert",
+    "Stephanie Carnell",
+    "Benjamin Chak Lum Lok",
+    "Anna Miles"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402395199",
+   "doi": "10.1186/s12909-024-05982-2",
+   "title": "Analysis of virtual standardized patients for assessing clinical fundamental skills of medical students: a prospective study",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinyu Zhang",
+    "Duo Zeng",
+    "Xiandi Wang",
+    "Yaoyu Fu",
+    "Ying Han",
+    "Manqing He",
+    "Xiaoling Chen",
+    "Dan Pu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389623802",
+   "doi": "10.1080/0142159x.2023.2273782",
+   "title": "Virtual patients improve history-taking competence and confidence in medical students",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nader Raafat",
+    "Alexander D. Harbourne",
+    "Kajal Radia",
+    "Myles J. Woodman",
+    "Catherine E. Swales",
+    "Kate Saunders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308969356",
+   "doi": "10.5688/ajpe8989",
+   "title": "Assessing the Impact of Standardized Patient Encounters on Students’ Medical History-taking Skills in Practice",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tina Zerilli",
+    "Brooke D. Fidler",
+    "Chosang Tendhar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951715739",
+   "doi": "10.1186/s12909-019-1630-y",
+   "title": "Standardized patient methodology in mainland China: a nationwide survey",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huaxia Yang",
+    "Yuan Xu",
+    "Naixin Liang",
+    "Wei Chen",
+    "Xue-Min Yan",
+    "Yang Ping",
+    "Zhi-Yuan Guan",
+    "Carol A Pfeiffer",
+    "Qi Li",
+    "Jun Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126707361",
+   "doi": "",
+   "title": "Roles and Responsibilities of the Standardized Patient Director in Medical Simulation",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Hector Aranda",
+    "Stormy M. Monks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387706149",
+   "doi": "10.7759/cureus.47204",
+   "title": "Three Effective, Efficient, and Easily Implementable Ways to Integrate A.I. Into Medical Education",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "D. Patrick Lenihan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2486376674",
+   "doi": "10.4324/9780203416860_chapter_3",
+   "title": "Communication skills: on being patient-centred",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jeff Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204496869",
+   "doi": "10.1111/jocn.16063",
+   "title": "Overcoming barriers for the implementation of simulation‐based education within lower‐resource settings: A medical student perspective",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Molly Kirkman",
+    "Sophie Simmonds",
+    "Celina J. Pook",
+    "Tabea Haas‐Heger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160492411",
+   "doi": "10.2196/82756",
+   "title": "GenAI-Supported Virtual Patients in Health Care Education: Systematic Review",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juming Jiang",
+    "Megan Zichen Ye",
+    "Tyrone Tai-On Kwok",
+    "Janet Yuen Ha Wong"
+   ]
+  }
+ ]
+}

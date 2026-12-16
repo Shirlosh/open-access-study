@@ -1,0 +1,1493 @@
+{
+ "doi": "10.26599/cvm.2026.9450559",
+ "key": "10.26599_cvm.2026.9450559",
+ "field": "computer-science",
+ "journal": "Computational Visual Media",
+ "title": "Unsupervised Real-World Image Super-Resolution via Rectified Flow Degradation Modeling",
+ "publication_date": "2026-08-01",
+ "authors": [
+  "Hongyang Zhou",
+  "Jingyan Qin",
+  "Liuling Chen",
+  "Junyi He",
+  "Xiaobin Zhu"
+ ],
+ "openalex_id": "https://openalex.org/W7203943605",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 8877,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "10.1007/978-3-319-10593-2_13",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.1109/cvprw.2017.151",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "10.1007/978-3-030-01234-2_18",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.1109/cvpr52734.2025.02619",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "10.1109/tpami.2022.3176122",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "10.26599/cvm.2025.9450303",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "10.1007/s41095-023-0387-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "10.1109/tpami.2022.3203009",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "10.1016/j.inffus.2021.09.005",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "10.1109/iccv.2019.00318",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "10.1007/978-3-030-58598-3_7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.1109/iccv48922.2021.00475",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.1109/iccvw54120.2021.00217",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.1109/cvprw.2018.00113",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "10.1109/cvpr42600.2020.00037",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.1109/cvpr46437.2021.01318",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "SEAL: A framework for systematic evaluation of real-world super-resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "",
+   "author": "Yang",
+   "year": "2023",
+   "title": "Synthesizing realistic image restoration training pairs: A diffusion approach",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "10.1609/aaai.v39i2.32235",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "",
+   "author": "Albergo",
+   "year": "2023",
+   "title": "Building normalizing flows with stochastic interpolants",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "10.1109/cvpr52733.2024.00010",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "10.26599/cvm.2025.9450374",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "",
+   "author": "Liu",
+   "year": "2022",
+   "title": "Rectified flow: A marginal preserving approach to optimal transport",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "",
+   "author": "Liu",
+   "year": "2022",
+   "title": "Flow straight and fast: Learning to generate and transfer data with rectified flow",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "",
+   "author": "Ho",
+   "year": "2020",
+   "title": "Advances in neural information processing systems",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.1109/cvpr.2016.90",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.1109/cvpr.2016.182",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "10.1109/cvpr.2018.00262",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.1109/iccvw.2019.00481",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.1007/978-3-030-58610-2_12",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "10.1109/iccvw54120.2021.00210",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref32",
+   "doi": "10.1109/iccv51070.2023.01131",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref33",
+   "doi": "10.1109/cvpr46437.2021.01212",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref34",
+   "doi": "10.1007/978-3-031-72649-1_13",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref35",
+   "doi": "10.1007/s11263-025-02514-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref36",
+   "doi": "",
+   "author": "Gu",
+   "year": "2024",
+   "title": "Mamba: Linear-time sequence modeling with selective state spaces",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref37",
+   "doi": "10.1109/tim.2024.3522426",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref38",
+   "doi": "10.1109/cvpr.2017.19",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref39",
+   "doi": "10.1109/cvpr52734.2025.01673",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref40",
+   "doi": "10.1109/cvpr52688.2022.01042",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref41",
+   "doi": "10.1007/s11263-024-02168-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref42",
+   "doi": "10.1109/cvpr52733.2024.02437",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref43",
+   "doi": "10.1109/cvpr52734.2025.02156",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref44",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2026",
+   "title": "Time-aware one step diffusion network for real-world image super-resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref45",
+   "doi": "",
+   "author": "Zou",
+   "year": "2026",
+   "title": "Toward real-world infrared image super-resolution: A unified autoregressive framework and benchmark dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref46",
+   "doi": "",
+   "author": "Li",
+   "year": "2026",
+   "title": "One diffusion step to real-world super-resolution via flow trajectory distillation",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref47",
+   "doi": "10.1109/icme51207.2021.9428412",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "ref48",
+   "doi": "10.1007/978-3-030-01231-1_12",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "ref49",
+   "doi": "10.1109/tpami.2024.3428546",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "ref50",
+   "doi": "10.1109/iccv51070.2023.01136",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "ref51",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "InstaFlow: One step is enough for high-quality diffusion-based text-to-image generation",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "ref52",
+   "doi": "10.1109/cvpr52729.2023.02331",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "ref53",
+   "doi": "",
+   "author": "Lipman",
+   "year": "2023",
+   "title": "Flow matching for generative modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "ref54",
+   "doi": "",
+   "author": "Tong",
+   "year": "2024",
+   "title": "Improving and generalizing flow-based generative models with minibatch optimal transport",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "ref55",
+   "doi": "",
+   "author": "Ohayon",
+   "year": "2025",
+   "title": "Posterior-mean rectified flow: Towards minimum MSEphoto-realistic image restoration",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "ref56",
+   "doi": "10.1007/978-3-319-24574-4_28",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "ref57",
+   "doi": "10.1109/cvprw63382.2024.00608",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "ref58",
+   "doi": "10.1109/cvpr52733.2024.00791",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "ref59",
+   "doi": "",
+   "author": "Kingma",
+   "year": "2014",
+   "title": "Adam: A method for stochastic optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "ref60",
+   "doi": "10.1109/cvprw.2017.150",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "ref61",
+   "doi": "10.1109/cvprw.2017.149",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "ref62",
+   "doi": "10.1109/cvpr.2018.00070",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "ref63",
+   "doi": "10.1109/tip.2003.819861",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "ref64",
+   "doi": "10.1109/cvpr.2018.00068",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "ref65",
+   "doi": "",
+   "author": "Heusel",
+   "year": "2017",
+   "title": "GANs trained by a two time-scale update rule converge to a local Nash equilibrium",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2194775991",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaiming He",
+    "Xiangyu Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1901129140",
+   "doi": "10.1007/978-3-319-24574-4_28",
+   "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Olaf Ronneberger",
+    "Philipp Fischer",
+    "Thomas Brox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1522301498",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Diederik P. Kingma",
+    "Jimmy Lei Ba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133665775",
+   "doi": "10.1109/tip.2003.819861",
+   "title": "Image quality assessment: from error visibility to structural similarity",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhou Wang",
+    "Alan Conrad Bovik",
+    "Hamid R. Sheikh",
+    "Eero P. Simoncelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312933868",
+   "doi": "10.1109/cvpr52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robin Rombach",
+    "Andreas Blattmann",
+    "Dominik Lorenz",
+    "Patrick Esser",
+    "Björn Ommer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962785568",
+   "doi": "10.1109/cvpr.2018.00068",
+   "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard Zhang",
+    "Phillip Isola",
+    "Alexei A. Efros",
+    "Eli Shechtman",
+    "Oliver Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963981733",
+   "doi": "10.48550/arxiv.1706.08500",
+   "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Martin Heusel",
+    "Hubert Ramsauer",
+    "Thomas Unterthiner",
+    "Bernhard Nessler",
+    "Sepp Hochreiter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963470893",
+   "doi": "10.1109/cvpr.2017.19",
+   "title": "Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian Ledig",
+    "Lucas Theis",
+    "Ferenc Huszár",
+    "José Caballero",
+    "Andrew Cunningham",
+    "Alejandro Acosta",
+    "Andrew P. Aitken",
+    "Alykhan Tejani",
+    "Johannes Totz",
+    "Zehan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389326242",
+   "doi": "10.48550/arxiv.2312.00752",
+   "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Albert Gu",
+    "Tri Dao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4303647933",
+   "doi": "10.48550/arxiv.2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yaron Lipman",
+    "Ricky T. Q. Chen",
+    "Heli Ben-Hamu",
+    "Maximilian Nickel",
+    "Matthew Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735224642",
+   "doi": "10.1109/cvprw.2017.151",
+   "title": "Enhanced Deep Residual Networks for Single Image Super-Resolution",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bee Oh Lim",
+    "Sanghyun Son",
+    "Heewon Kim",
+    "Seungjun Nah",
+    "Kyoung Mu Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2242218935",
+   "doi": "10.1109/cvpr.2016.182",
+   "title": "Accurate Image Super-Resolution Using Very Deep Convolutional Networks",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jiwon Kim",
+    "Jung Kwon Lee",
+    "Kyoung Mu Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207918547",
+   "doi": "10.1109/iccvw54120.2021.00210",
+   "title": "SwinIR: Image Restoration Using Swin Transformer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jingyun Liang",
+    "Jiezhang Cao",
+    "Guolei Sun",
+    "Kai Zhang",
+    "Luc Van Gool",
+    "Radu Timofte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2866634454",
+   "doi": "10.1007/978-3-030-01234-2_18",
+   "title": "Image Super-Resolution Using Very Deep Residual Channel Attention Networks",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yulun Zhang",
+    "Kunpeng Li",
+    "Kai Li",
+    "Lichen Wang",
+    "Bineng Zhong",
+    "Yun Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W54257720",
+   "doi": "10.1007/978-3-319-10593-2_13",
+   "title": "Learning a Deep Convolutional Network for Image Super-Resolution",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chao Dong",
+    "Chen Change Loy",
+    "Kaiming He",
+    "Xiaoou Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2741137940",
+   "doi": "10.1109/cvprw.2017.150",
+   "title": "NTIRE 2017 Challenge on Single Image Super-Resolution: Dataset and Study",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eirikur Agustsson",
+    "Radu Timofte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297676498",
+   "doi": "10.48550/arxiv.2209.03003",
+   "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xingchao Liu",
+    "Chengyue Gong",
+    "Qiang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964101377",
+   "doi": "10.1109/cvpr.2018.00262",
+   "title": "Residual Dense Network for Image Super-Resolution",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yulun Zhang",
+    "Yapeng Tian",
+    "Yu Kong",
+    "Bineng Zhong",
+    "Yun Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204971388",
+   "doi": "10.1109/iccvw54120.2021.00217",
+   "title": "Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xintao Wang",
+    "Liangbin Xie",
+    "Chao Dong",
+    "Ying Shan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3171125843",
+   "doi": "10.1109/cvpr46437.2021.01212",
+   "title": "Pre-Trained Image Processing Transformer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hanting Chen",
+    "Yunhe Wang",
+    "Tianyu Guo",
+    "Chang Xu",
+    "Yiping Deng",
+    "Zhenhua Liu",
+    "Siwei Ma",
+    "Chunjing Xu",
+    "Chao Xu",
+    "Wen Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2739757502",
+   "doi": "10.1109/cvprw.2017.149",
+   "title": "NTIRE 2017 Challenge on Single Image Super-Resolution: Methods and Results",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Radu Timofte",
+    "Eirikur Agustsson",
+    "Luc Van Gool",
+    "Shuicheng Yan",
+    "Lei Zhang",
+    "Bee Oh Lim",
+    "Sanghyun Son",
+    "Heewon Kim",
+    "Seungjun Nah",
+    "Kyoung Mu Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963814095",
+   "doi": "10.1109/cvpr.2018.00070",
+   "title": "Recovering Realistic Texture in Image Super-Resolution by Deep Spatial Feature Transform",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xintao Wang",
+    "Ke Yu",
+    "Chao Dong",
+    "Chen Change Loy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402952320",
+   "doi": "10.1007/978-3-031-72649-1_13",
+   "title": "MambaIR: A Simple Baseline for Image Restoration with State-Space Model",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hang Guo",
+    "Jinmin Li",
+    "Tao Dai",
+    "Zhihao Ouyang",
+    "Xudong Ren",
+    "Shu‐Tao Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4300980573",
+   "doi": "10.48550/arxiv.2209.15571",
+   "title": "Building Normalizing Flows with Stochastic Interpolants",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Michael S. Albergo",
+    "Eric Vanden‐Eijnden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137506875",
+   "doi": "10.1109/iccv48922.2021.00475",
+   "title": "Designing a Practical Degradation Model for Deep Blind Image Super-Resolution",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kai Zhang",
+    "Jingyun Liang",
+    "Luc Van Gool",
+    "Radu Timofte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096739052",
+   "doi": "10.1007/978-3-030-58610-2_12",
+   "title": "Single Image Super-Resolution via a Holistic Attention Network",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ben Niu",
+    "Weilei Wen",
+    "Wenqi Ren",
+    "Xiangde Zhang",
+    "Lianping Yang",
+    "Shuzhen Wang",
+    "Kaihao Zhang",
+    "Xiaochun Cao",
+    "Haifeng Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400524387",
+   "doi": "10.1007/s11263-024-02168-7",
+   "title": "Exploiting Diffusion Prior for Real-World Image Super-Resolution",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jianyi Wang",
+    "Zongsheng Yue",
+    "Shangchen Zhou",
+    "Kelvin C. K. Chan",
+    "Chen Change Loy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2987150909",
+   "doi": "10.1109/iccv.2019.00318",
+   "title": "Toward Real-World Single Image Super-Resolution: A New Benchmark and a New Model",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jianrui Cai",
+    "Hui Zeng",
+    "Hongwei Yong",
+    "Zisheng Cao",
+    "Lei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962903125",
+   "doi": "10.1109/cvprw.2018.00113",
+   "title": "Unsupervised Image Super-Resolution Using Cycle-in-Cycle Generative Adversarial Networks",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuan Yuan",
+    "Siyuan Liu",
+    "Jiawei Zhang",
+    "Yongbing Zhang",
+    "Chao Dong",
+    "Liang Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872911",
+   "doi": "10.1109/iccv51070.2023.01131",
+   "title": "Dual Aggregation Transformer for Image Super-Resolution",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zheng Chen",
+    "Yulun Zhang",
+    "Jinjin Gu",
+    "Linghe Kong",
+    "Xiaokang Yang",
+    "Fisher Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107811908",
+   "doi": "10.1007/978-3-030-58598-3_7",
+   "title": "Component Divide-and-Conquer for Real-World Image Super-Resolution",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pengxu Wei",
+    "Ziwei Xie",
+    "Hannan Lu",
+    "Zongyuan Zhan",
+    "Qixiang Ye",
+    "Wangmeng Zuo",
+    "Liang Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402727835",
+   "doi": "10.1109/cvpr52733.2024.02437",
+   "title": "SinSR: Diffusion-Based Image Super-Resolution in a Single Step",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yufei Wang",
+    "Wenhan Yang",
+    "Xinyuan Chen",
+    "Yaohui Wang",
+    "Lanqing Guo",
+    "Lap‐Pui Chau",
+    "Ziwei Liu",
+    "Yu Qiao",
+    "Alex Chichung Kot",
+    "Bihan Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883102461",
+   "doi": "10.1007/978-3-030-01231-1_12",
+   "title": "To Learn Image Super-Resolution, Use a GAN to Learn How to Do Image Degradation First",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Adrian Bulat",
+    "Jing Yang",
+    "Georgios Tzimiropoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207673409",
+   "doi": "10.1016/j.inffus.2021.09.005",
+   "title": "Real-world single image super-resolution: A brief review",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Honggang Chen",
+    "Xiaohai He",
+    "Linbo Qing",
+    "Yuanyuan Wu",
+    "Chao Ren",
+    "Ray E. Sheriff",
+    "Ce Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402783890",
+   "doi": "10.1109/cvpr52733.2024.00791",
+   "title": "Wavelet-based Fourier Information Interaction with Frequency Diffusion Adjustment for Underwater Image Restoration",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chen Zhao",
+    "Weiling Cai",
+    "Chenyu Dong",
+    "Chengwei Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4298183953",
+   "doi": "10.48550/arxiv.2209.14577",
+   "title": "Rectified Flow: A Marginal Preserving Approach to Optimal Transport",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qiang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3180712890",
+   "doi": "10.1109/tpami.2022.3203009",
+   "title": "Blind Image Super-Resolution: A Survey and Beyond",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anran Liu",
+    "Yihao Liu",
+    "Jinjin Gu",
+    "Yu Qiao",
+    "Chao Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3170666462",
+   "doi": "10.1109/cvpr46437.2021.01318",
+   "title": "Unsupervised Real-world Image Super Resolution via Domain-distance Aware Training",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yunxuan Wei",
+    "Shuhang Gu",
+    "Yawei Li",
+    "Radu Timofte",
+    "Longcun Jin",
+    "Hengjie Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034259513",
+   "doi": "10.1109/cvpr42600.2020.00037",
+   "title": "Unpaired Image Super-Resolution Using Pseudo-Supervision",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shunta Maeda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281250886",
+   "doi": "10.1109/tpami.2022.3176122",
+   "title": "Arbitrary Shape Text Detection via Segmentation with Probability Maps",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shi-Xue Zhang",
+    "Xiaobin Zhu",
+    "Lei Chen",
+    "Jie-Bo Hou",
+    "Xu-Cheng Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402753746",
+   "doi": "10.1109/cvpr52733.2024.00010",
+   "title": "FlowIE: Efficient Image Enhancement via Rectified Flow",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yixuan Zhu",
+    "Wenliang Zhao",
+    "Ao Li",
+    "Yansong Tang",
+    "Jie Zhou",
+    "Jiwen Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390873020",
+   "doi": "10.1109/iccv51070.2023.01136",
+   "title": "Learning Correction Filter via Degradation-Adaptive Regression for Blind Single Image Super-Resolution",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongyang Zhou",
+    "Xiaobin Zhu",
+    "Jianqing Zhu",
+    "Han Zheng",
+    "Shi-Xue Zhang",
+    "Jingyan Qin",
+    "Xu-Cheng Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386076038",
+   "doi": "10.1109/cvpr52729.2023.02331",
+   "title": "FlowGrad: Controlling the Output of Generative ODEs with Gradients",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xingchao Liu",
+    "Lemeng Wu",
+    "Shujian Zhang",
+    "Chengyue Gong",
+    "Wei Ping",
+    "Qiang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402916909",
+   "doi": "10.1109/cvprw63382.2024.00608",
+   "title": "Fourier Prior-Based Two-Stage Architecture for Image Restoration",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hemkant Nehete",
+    "Amit Monga",
+    "Partha Kaushik",
+    "Brajesh Kumar Kaushik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324297592",
+   "doi": "10.48550/arxiv.2303.06994",
+   "title": "Synthesizing Realistic Image Restoration Training Pairs: A Diffusion Approach",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tao Yang",
+    "Peiran Ren",
+    "Xuansong xie",
+    "Lei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400680574",
+   "doi": "10.1109/tpami.2024.3428546",
+   "title": "Learning Many-to-Many Mapping for Unpaired Real-World Image Super-Resolution and Downscaling",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wanjie Sun",
+    "Zhenzhong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386556275",
+   "doi": "10.48550/arxiv.2309.03020",
+   "title": "SEAL: A Framework for Systematic Evaluation of Real-World Super-Resolution",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenlong Zhang",
+    "Xiaohui Li",
+    "Xiangyu Chen",
+    "Yu Qiao",
+    "Xiao-Ming Wu",
+    "Chao Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398768691",
+   "doi": "10.1007/s41095-023-0387-8",
+   "title": "Super-resolution reconstruction of single image for latent features",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xin Wang",
+    "Jing-Ke Yan",
+    "Jingye Cai",
+    "Jian-Hua Deng",
+    "Qin Qin",
+    "Yao Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000683654",
+   "doi": "10.1109/iccvw.2019.00481",
+   "title": "Image Super-Resolution via Residual Block Attention Networks",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Dai",
+    "Hua Zha",
+    "Yong Jiang",
+    "Shu‐Tao Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3169777817",
+   "doi": "10.1109/icme51207.2021.9428412",
+   "title": "Real-World Image Super-Resolution Via Spatio-Temporal Correlation Network",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongyang Zhou",
+    "Xiaobin Zhu",
+    "Han Zheng",
+    "Xu-Cheng Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413146346",
+   "doi": "10.1109/cvpr52734.2025.02619",
+   "title": "MambaIRv2: Attentive State Space Restoration",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hang Guo",
+    "Yong Gang Guo",
+    "Yaohua Zha",
+    "Yulun Zhang",
+    "Wenbo Li",
+    "Tao Dai",
+    "Shu‐Tao Xia",
+    "Yawei Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413145024",
+   "doi": "10.1109/cvpr52734.2025.02156",
+   "title": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zongsheng Yue",
+    "Kang Liao",
+    "Chen Change Loy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7134036340",
+   "doi": "10.48550/arxiv.2603.04745",
+   "title": "Toward Real-world Infrared Image Super-Resolution: A Unified Autoregressive Framework and Benchmark Dataset",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yang Zou",
+    "Jun Ma",
+    "Zhidong Jiao",
+    "Xingyuan Li",
+    "Zhiying Jiang",
+    "Jinyuan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413144768",
+   "doi": "10.1109/cvpr52734.2025.01673",
+   "title": "Auto-Encoded Supervision for Perceptual Image Super-Resolution",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "MinKyu Lee",
+    "Sangeek Hyun",
+    "Woojin Jun",
+    "Jae‐Pil Heo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412176968",
+   "doi": "10.1007/s11263-025-02514-3",
+   "title": "Multi-Scale Texture Fusion for Reference-Based Image Super-Resolution: New Dataset and Solution",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongyang Zhou",
+    "Xiaobin Zhu",
+    "Jingyan Qin",
+    "Yu Xu",
+    "Roberto Marcondes Cesar Junior",
+    "Xu-Cheng Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409346717",
+   "doi": "10.1609/aaai.v39i2.32235",
+   "title": "Unsupervised Diffusion-Based Degradation Modeling for Real-World Super-Resolution",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yuying Chen",
+    "Mingde Yao",
+    "Wenbo Li",
+    "Renjing Pei",
+    "Jinjing Zhao",
+    "Wenqi Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405812072",
+   "doi": "10.1109/tim.2024.3522426",
+   "title": "Visual State Space Model for Image Super-Resolution",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinhang Zhang",
+    "Min Gao",
+    "Wenzhao Li",
+    "Dan Fang",
+    "Chaowang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409311073",
+   "doi": "10.26599/cvm.2025.9450374",
+   "title": "WDFSR: Normalizing Flow Based on the Wavelet-Domain for Super-Resolution",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chao Song",
+    "Shaobang Li",
+    "Frederick W. B. Li",
+    "Bailin Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407901637",
+   "doi": "10.26599/cvm.2025.9450303",
+   "title": "Exploring Contextual Priors for Real-World Image Super-Resolution",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shixiang Wu",
+    "Chao Dong",
+    "Yu Qiao"
+   ]
+  }
+ ]
+}

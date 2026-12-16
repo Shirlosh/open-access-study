@@ -1,0 +1,414 @@
+{
+ "doi": "10.18637/jss.v117.i08",
+ "key": "10.18637_jss.v117.i08",
+ "field": "computer-science",
+ "journal": "Journal of Statistical Software",
+ "title": "slca: An R Package for Structural Modeling for Multiple Latent Class Variables",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Youngsun Kim",
+  "Hwan Chung"
+ ],
+ "openalex_id": "https://openalex.org/W7225194871",
+ "publisher": "Foundation for Open Access Statistic",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225194871.pdf",
+ "words": 18545,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2582743722",
+   "doi": "10.32614/r.manuals",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "year": 2000,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R Core Team"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049633694",
+   "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+   "title": "Maximum Likelihood from Incomplete Data Via the EM Algorithm",
+   "year": 1977,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arthur P. Dempster",
+    "Nan M. Laird",
+    "Donald B. Rubin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1913957972",
+   "doi": "10.18637/jss.v048.i02",
+   "title": "lavaan: An R Package for Structural Equation Modeling",
+   "year": 2012,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yves Rosseel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090330784",
+   "doi": "10.1080/10705510701575396",
+   "title": "Deciding on the Number of Classes in Latent Class Analysis and Growth Mixture Modeling: A Monte Carlo Simulation Study",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Karen K. Nylund-Gibson",
+    "Tihomir Asparouhov",
+    "Bengt Muthén"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044579390",
+   "doi": "10.1093/biomet/88.3.767",
+   "title": "Testing the number of components in a normal mixture",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Y. Lo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068484625",
+   "doi": "10.1137/1.9781611971200",
+   "title": "Numerical Methods for Unconstrained Optimization and Nonlinear Equations",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John E. Dennis Jr.",
+    "Robert B. Schnabel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018516812",
+   "doi": "10.1093/pan/mpq025",
+   "title": "Latent Class Modeling with Covariates: Two Improved Three-Step Approaches",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jeroen Kornelis Vermunt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212792737",
+   "doi": "10.1002/9780470567333",
+   "title": "Latent Class and Latent Transition Analysis: With Applications in the Social, Behavioral, and Health Sciences",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Linda M. Collins",
+    "Stephanie T. Lanza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1522592437",
+   "doi": "",
+   "title": "Estimation and Inference in Nonlinear Structural Models",
+   "year": 1974,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ernst R. Berndt",
+    "Bronwyn H. Hall",
+    "Robert Ernest Hall",
+    "Jerry A. Hausman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3146174752",
+   "doi": "10.4135/9781412984713",
+   "title": "Latent Class Analysis",
+   "year": 1987,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Allan L. McCutcheon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171814052",
+   "doi": "10.18637/jss.v042.i10",
+   "title": "poLCA: An R Package for Polytomous Variable Latent Class Analysis",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Drew A. Linzer",
+    "Jeffrey B. Lewis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134929491",
+   "doi": "10.1109/78.668544",
+   "title": "Wavelet-based statistical signal processing using hidden Markov models",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M.S. Crouse",
+    "Robert D. Nowak",
+    "Richard G. Baraniuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159325249",
+   "doi": "10.18637/jss.v040.i08",
+   "title": "Rcpp: Seamless R and C++ Integration",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dirk Eddelbüttel",
+    "Romain François"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4255569994",
+   "doi": "10.3886/icpsr21600.v14",
+   "title": "National Longitudinal Study of Adolescent Health (Add Health), 1994-2008",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kathleen Mullan Harris",
+    "J. Richard Udry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992976319",
+   "doi": "10.1145/6187.6192",
+   "title": "A modular system of algorithms for unconstrained minimization",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert B. Schnabel",
+    "John E. Koonatz",
+    "Barry E. Weiss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3102441579",
+   "doi": "10.1111/bmsp.12227",
+   "title": "Relating latent class membership to external variables: An overview",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zsuzsa Bakk",
+    "Jouni Kuha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1627664250",
+   "doi": "10.1002/9781118133880.hop202024",
+   "title": "An Introduction to Latent Class and Latent Transition Analysis",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stephanie T. Lanza",
+    "Bethany Cara Bray",
+    "Linda M. Collins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997330507",
+   "doi": "10.1007/bf02296300",
+   "title": "Efficient Estimation and Local Identification in Latent Class Analysis",
+   "year": 1956,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard B. McHugh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767829946",
+   "doi": "10.1007/s11336-017-9592-7",
+   "title": "Two-Step Estimation of Models Between Latent Classes and External Variables",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zsuzsa Bakk",
+    "Jouni Kuha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766234915",
+   "doi": "10.18637/jss.v081.i04",
+   "title": "LMest: An R Package for Latent Markov Models for Longitudinal Categorical Data",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Francesco Bartolucci",
+    "Silvia Pandolfi",
+    "Fulvia Pennoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408846124",
+   "doi": "10.1080/00273171.2025.2473935",
+   "title": "Multilevel Latent Class Analysis: State-of-the-Art Methodologies and Their Implementation in the R Package multilevLCA",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Johan Lyrvall",
+    "Roberto Di Mari",
+    "Zsuzsa Bakk",
+    "Jennifer Lynn Oser",
+    "Jouni Kuha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103026538",
+   "doi": "10.1086/268945",
+   "title": "A Latent Class Analysis of Tolerance for Nonconformity in the American Public",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Allan L. McCutcheon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1895061061",
+   "doi": "10.18637/jss.v061.i13",
+   "title": "BayesLCA: AnRPackage for Bayesian Latent Class Analysis",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Arthur White",
+    "Thomas Brendan Murphy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1488185858",
+   "doi": "10.1111/j.1467-985x.2010.00674.x",
+   "title": "Latent Class Profile Analysis: An Application to Stage Sequential Processes in Early Onset Drinking Behaviours",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hwan Chung",
+    "James Christopher Anthony",
+    "Joseph L. Schafer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2734612852",
+   "doi": "10.1080/10705511.2017.1340844",
+   "title": "Latent Class Analysis for Multiple Discrete Latent Variables: A Study on the Association Between Violent Behavior and Drug-Using Behaviors",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Saebom Jeon",
+    "Jung Wun Lee",
+    "James Christopher Anthony",
+    "Hwan Chung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399569247",
+   "doi": "10.32614/cran.package.openmx",
+   "title": "OpenMx: Extended Structural Equation Modelling",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Steven M. Boker",
+    "Michael Churton Neale",
+    "Hermine H. M. Maes",
+    "Michael H. Spiegel",
+    "Timothy R. Brick",
+    "Ryne Estabrook",
+    "Timothy Charles Bates",
+    "Ross Joseph Gore",
+    "Michael D. Hunter",
+    "Joshua N. Pritikin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2608931308",
+   "doi": "10.5351/csam.2017.24.2.173",
+   "title": "Latent class analysis with multiple latent group variables",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jung Wun Lee",
+    "Hwan Chung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399549319",
+   "doi": "10.32614/cran.package.lcavarsel",
+   "title": "LCAvarsel: Variable Selection for Latent Class Analysis",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael Fop"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3109783536",
+   "doi": "10.1080/00273171.2020.1848515",
+   "title": "Latent Class Analysis for Repeatedly Measured Multiple Latent Class Variables",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saebom Jeon",
+    "Tae Seok Seo",
+    "James Christopher Anthony",
+    "Hwan Chung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3016627647",
+   "doi": "10.29220/csam.2020.27.2.241",
+   "title": "Joint latent class analysis for longitudinal data: an application on adolescent emotional well-being",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Eun Ah Kim",
+    "Hwan Chung",
+    "Saebom Jeon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399636243",
+   "doi": "10.32614/cran.package.slca",
+   "title": "slca: Structural Modeling for Multiple Latent Class Variables",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Youngsun Kim",
+    "Hwan Chung"
+   ]
+  }
+ ]
+}

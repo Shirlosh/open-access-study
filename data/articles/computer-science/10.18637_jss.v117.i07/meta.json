@@ -1,0 +1,611 @@
+{
+ "doi": "10.18637/jss.v117.i07",
+ "key": "10.18637_jss.v117.i07",
+ "field": "computer-science",
+ "journal": "Journal of Statistical Software",
+ "title": "Flexible Multidimensional Scaling with the R Package smacofx",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Thomas W. Rusch",
+  "Patrick Mair",
+  "Jan de Leeuw",
+  "Kurt Hornik"
+ ],
+ "openalex_id": "https://openalex.org/W7225139429",
+ "publisher": "Foundation for Open Access Statistic",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225139429.pdf",
+ "words": 14895,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2582743722",
+   "doi": "10.32614/r.manuals",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "year": 2000,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R Core Team"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W129305155",
+   "doi": "10.1111/j.2517-6161.1964.tb00553.x",
+   "title": "An Analysis of Transformations",
+   "year": 1964,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George E. P. Box",
+    "David Roxbee Cox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001141328",
+   "doi": "10.1126/science.290.5500.2319",
+   "title": "A Global Geometric Framework for Nonlinear Dimensionality Reduction",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joshua B. Tenenbaum",
+    "Vin de Silva",
+    "John C. Langford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W65738273",
+   "doi": "10.1007/bf00337288",
+   "title": "Self-organized formation of topologically correct feature maps",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Teuvo Kohonen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174993126",
+   "doi": "10.32614/cran.package.vegan",
+   "title": "vegan: Community Ecology Package",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jari Oksanen",
+    "Gavin L. Simpson",
+    "F. Guillaume Blanchet",
+    "Roeland Kindt",
+    "Pierre Legendre",
+    "Peter R. Minchin",
+    "Robert Brian O’Hara",
+    "Péter Sólymos",
+    "Martin Henry H. Stevens",
+    "Eduard Szöcs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152825437",
+   "doi": "10.1007/bf02289565",
+   "title": "Multidimensional Scaling by Optimizing Goodness of Fit to a Nonmetric Hypothesis",
+   "year": 1964,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joseph B. Kruskal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000215628",
+   "doi": "10.1007/bf02310791",
+   "title": "Analysis of Individual Differences in Multidimensional Scaling Via an N-way Generalization of “Eckart-Young” Decomposition",
+   "year": 1970,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Douglas Carroll",
+    "Jih-Jie Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134312057",
+   "doi": "10.1109/t-c.1969.222678",
+   "title": "A Nonlinear Mapping for Data Structure Analysis",
+   "year": 1969,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John W. Sammon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064683297",
+   "doi": "10.1086/209186",
+   "title": "Measurement of Consumer Susceptibility to Interpersonal Influence",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "William O. Bearden",
+    "Richard G. Netemeyer",
+    "Jesse E. Teel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2138111878",
+   "doi": "10.18637/jss.v022.i07",
+   "title": "The ecodist Package for Dissimilarity-based Analysis of Ecological Data",
+   "year": 2007,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sarah Goslee",
+    "Dean L. Urban"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155241100",
+   "doi": "10.1037/0022-3514.70.1.141",
+   "title": "Self-concept clarity: Measurement, personality correlates, and cultural boundaries.",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jennifer D. Campbell",
+    "Paul D. Trapnell",
+    "Steven J. Heine",
+    "Ilana M. Katz",
+    "Loraine F. Lavallee",
+    "Darrin R. Lehman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167834874",
+   "doi": "10.1214/ss/1177012761",
+   "title": "Monotone Regression Splines in Action",
+   "year": 1988,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "J. O. Ramsay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087196505",
+   "doi": "10.1007/bf02293745",
+   "title": "Nonmetric Individual Differences Multidimensional Scaling: An Alternating Least Squares Method with Optimal Scaling Features",
+   "year": 1977,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yoshio Takane",
+    "Forrest Wade Young",
+    "Jan de Leeuw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169507824",
+   "doi": "10.1109/72.554199",
+   "title": "Curvilinear component analysis: a self-organizing neural network for nonlinear mapping of data sets",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pierre Demartines",
+    "Jeanny Hérault"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2567576169",
+   "doi": "10.1090/qam/10667",
+   "title": "The method of steepest descent for non-linear minimization problems",
+   "year": 1944,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Haskell Brooks Curry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169065610",
+   "doi": "10.18637/jss.v031.i03",
+   "title": "Multidimensional Scaling Using Majorization: SMACOF inR",
+   "year": 2009,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jan de Leeuw",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071519987",
+   "doi": "10.1037/h0060984",
+   "title": "Psychological scaling without a unit of measurement.",
+   "year": 1950,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Clyde Hamilton Coombs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2489539531",
+   "doi": "10.1137/1.9781611974409",
+   "title": "MM Optimization Algorithms",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth L. Lange"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125914984",
+   "doi": "10.1198/106186008x318440",
+   "title": "Data Visualization With Multidimensional Scaling",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andreas Buja",
+    "Deborah F. Swayne",
+    "Michael L. Littman",
+    "Nathaniel Dean",
+    "Heike Hofmann",
+    "Lisha Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205622916",
+   "doi": "10.1007/0-387-28981-x",
+   "title": "Modern Multidimensional Scaling",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": []
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041783407",
+   "doi": "10.7155/jgaa.00154",
+   "title": "Energy Models for Graph Clustering",
+   "year": 2007,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andreas Noack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158037974",
+   "doi": "10.18637/jss.v022.i02",
+   "title": "Analogue Methods in Palaeoecology: Using the analogue Package",
+   "year": 2007,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gavin L. Simpson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2030125991",
+   "doi": "10.1007/bf02294052",
+   "title": "Maximum Likelihood Estimation in Multidimensional Scaling",
+   "year": 1977,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. O. Ramsay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2029706109",
+   "doi": "10.1198/jasa.2009.0111",
+   "title": "Local Multidimensional Scaling for Nonlinear Dimension Reduction, Graph Drawing, and Proximity Analysis",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lisha Chen",
+    "Andreas Buja"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2547157941",
+   "doi": "10.1080/00273171.2016.1235966",
+   "title": "Goodness-of-Fit Assessment in Multidimensional Scaling and Unfolding",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patrick Mair",
+    "Ingwer Borg",
+    "Thomas W. Rusch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990733293",
+   "doi": "10.1016/j.csda.2013.11.006",
+   "title": "An ExPosition of multivariate analysis with the singular value decomposition in R",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Derek Beaton",
+    "Cherise Chin Fatt",
+    "Hervé Abdi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285288111",
+   "doi": "10.18637/jss.v102.i10",
+   "title": "More on Multidimensional Scaling and Unfolding in R: smacof Version 2",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Patrick Mair",
+    "Patrick J. F. Groenen",
+    "Jan de Leeuw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129795301",
+   "doi": "10.1016/j.neucom.2004.01.007",
+   "title": "Nonlinear projection with curvilinear distances: Isomap versus curvilinear distance analysis",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Aldo Lee",
+    "Amaury Lendasse",
+    "Michel Verleysen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2004473847",
+   "doi": "10.1111/j.2044-8317.1966.tb00367.x",
+   "title": "THE MULTIDIMENSIONAL ANALYSIS OF ‘ELASTIC’ DISTANCES",
+   "year": 1966,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Victor E. McGee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100002488",
+   "doi": "10.18637/jss.v025.i02",
+   "title": "MLDS: Maximum Likelihood Difference Scaling inR",
+   "year": 2008,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kenneth Knoblauch",
+    "Laurence T. Maloney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2053428064",
+   "doi": "10.1558/pomh.v6i1.150",
+   "title": "Extreme music for extreme people? Norwegian black metal and transcendent violence",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michelle Phillipov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2107415861",
+   "doi": "10.1002/casp.2197",
+   "title": "Eschewing Community: Black Metal",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vivek Venkatesh",
+    "Jeffrey Steven Podoshen",
+    "Kathryn Urbaniak",
+    "Jason James Wallin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3080491161",
+   "doi": "10.1007/s00357-020-09373-2",
+   "title": "Using Projection-Based Clustering to Find Distance- and Density-Based Clusters in High-Dimensional Data",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael Christoph Thrun",
+    "Alfred Ultsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016621403",
+   "doi": "10.1007/bf01202265",
+   "title": "The majorization approach to multidimensional scaling for Minkowski distances",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patrick J. F. Groenen",
+    "Rudolf Mathar",
+    "Willem J. Heiser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1965323816",
+   "doi": "10.1007/bf01896814",
+   "title": "A special Jackknife for Multidimensional Scaling",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jan de Leeuw",
+    "Jacqueline J. Meulman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2573078097",
+   "doi": "10.17713/ajs.v46i2.561",
+   "title": "The Choice of Initial Configurations in Multidimensional Scaling: Local Minima, Fit, and Interpretability",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ingwer Borg",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121353354",
+   "doi": "10.1080/10618600.2020.1869027",
+   "title": "Cluster Optimized Proximity Scaling",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thomas W. Rusch",
+    "Patrick Mair",
+    "Kurt Hornik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399587414",
+   "doi": "10.32614/cran.package.distatisr",
+   "title": "DistatisR: DiSTATIS Three Way Metric Multidimensional Scaling",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Derek Beaton",
+    "Ju‐Chi Yu",
+    "Vincent Guillemot",
+    "Hervé Abdi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399590583",
+   "doi": "10.32614/cran.package.proxy",
+   "title": "proxy: Distance and Similarity Measures",
+   "year": 2007,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Meyer",
+    "Christian Buchta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312199552",
+   "doi": "10.1007/s11222-022-10197-w",
+   "title": "Structure-based hyperparameter selection with Bayesian optimization in multidimensional scaling",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thomas W. Rusch",
+    "Patrick Mair",
+    "Kurt Hornik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967809075",
+   "doi": "10.1016/j.ausmj.2013.02.004",
+   "title": "Persuasibility and the Self – Investigating Heterogeneity among Consumers",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Monika Koller",
+    "Arne Floh",
+    "Alexander Zauner",
+    "Thomas W. Rusch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W97176798",
+   "doi": "10.1007/978-3-642-79999-0_17",
+   "title": "Least Squares Multidimensional Scaling with Transformed Distances",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patrick J. F. Groenen",
+    "Jan de Leeuw",
+    "Rudolf Mathar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2916523664",
+   "doi": "10.1080/10705511.2018.1561292",
+   "title": "SEMDS: An R Package for Structural Equation Multidimensional Scaling",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Fernando Vera",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366596242",
+   "doi": "10.3390/psych5020020",
+   "title": "COPS in Action: Exploring Structure in the Usage of the Youth Psychotherapy MATCH",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas W. Rusch",
+    "Katherine E. Venturo‐Conerly",
+    "Gioia Baja",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399573356",
+   "doi": "10.32614/cran.package.smacofx",
+   "title": "smacofx: Flexible Multidimensional Scaling and 'smacof' Extensions",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas W. Rusch",
+    "Jan de Leeuw",
+    "Lisha Chen",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1822134672",
+   "doi": "10.32614/cran.package.cops",
+   "title": "cops: Cluster Optimized Proximity Scaling",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas W. Rusch",
+    "Patrick Mair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399588194",
+   "doi": "10.32614/cran.package.asymmetry",
+   "title": "asymmetry: Multidimensional Scaling of Asymmetric Proximities",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Berrie Zielman"
+   ]
+  }
+ ]
+}

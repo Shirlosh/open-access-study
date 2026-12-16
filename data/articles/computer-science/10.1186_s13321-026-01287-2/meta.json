@@ -1,0 +1,2294 @@
+{
+ "doi": "10.1186/s13321-026-01287-2",
+ "key": "10.1186_s13321-026-01287-2",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "DockM8: an all-in-one open-source platform for consensus virtual screening in drug design",
+ "publication_date": "2026-09-18",
+ "authors": [
+  "Antoine Lacour",
+  "Hamza Agha",
+  "Anna K. H. Hirsch",
+  "Andrea Volkamer"
+ ],
+ "openalex_id": "https://openalex.org/W7213535262",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13613745",
+ "words": 13790,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Lionta E Spyrou G Vassilatis D Cournia Z Structure-based virtual screening for drug discovery: principles, applications and recent advances Curr Top Med Chem 2014 14 1923 1938 10.2174/1568026614666140929124445 25262799 PMC4443793 Lionta E, Spyrou G, Vassilatis D, Cournia Z (2014) Structure-based virtual screening for drug discovery: principles, applications and recent advances. Curr Top Med Chem 14:1923–1938 10.2174/1568026614666140929124445 PMC4443793 25262799",
+   "doi": "10.2174/1568026614666140929124445"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Danishuddin M Khan AU Structure based virtual screening to discover putative drug candidates: Necessary considerations and successful case studies Methods 2015 71 135 145 10.1016/j.ymeth.2014.10.019 25448480 Danishuddin M, Khan AU (2015) Structure based virtual screening to discover putative drug candidates: Necessary considerations and successful case studies. Methods 71:135–145 10.1016/j.ymeth.2014.10.019 25448480",
+   "doi": "10.1016/j.ymeth.2014.10.019"
+  },
+  {
+   "id": "CR3",
+   "text": "3. McNutt AT GNINA 1.0: molecular docking with deep learning J Cheminform 2021 13 1 20 10.1186/s13321-021-00522-2 PMC8191141 34108002 McNutt AT et al (2021) GNINA 1.0: molecular docking with deep learning. GNINA 10 J Cheminform 13:1–20. 10.1186/s13321-021-00522-2 PMC8191141 34108002",
+   "doi": "10.1186/s13321-021-00522-2"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Morris GM AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility J Comput Chem 2009 30 2785 2791 10.1002/jcc.21256 19399780 PMC2760638 Morris GM et al (2009) AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility. J Comput Chem 30:2785–2791 10.1002/jcc.21256 PMC2760638 19399780",
+   "doi": "10.1002/jcc.21256"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Trott O Olson AJ AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading J Comput Chem 2010 31 455 461 10.1002/jcc.21334 19499576 PMC3041641 Trott O, Olson AJ (2010) AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31:455–461. 10.1002/jcc.21334 PMC3041641 19499576",
+   "doi": "10.1002/jcc.21334"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Eberhardt J Santos-Martins D Tillack AF Forli S AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings J Chem Inf Model 2021 61 3891 3898 10.1021/acs.jcim.1c00203 34278794 PMC10683950 Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61:3891–3898. 10.1021/acs.jcim.1c00203 PMC10683950 34278794",
+   "doi": "10.1021/acs.jcim.1c00203"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Friesner RA Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy J Med Chem 2004 47 1739 1749 10.1021/jm0306430 15027865 Friesner RA et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47:1739–1749. 10.1021/jm0306430 15027865",
+   "doi": "10.1021/jm0306430"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Liu J Wang R Classification of current scoring functions J Chem Inf Model 2015 55 475 482 10.1021/ci500731a 25647463 Liu J, Wang R (2015) Classification of current scoring functions. J Chem Inf Model 55:475–482. 10.1021/ci500731a 25647463",
+   "doi": "10.1021/ci500731a"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Li J Fu A Zhang L An overview of scoring functions used for protein-ligand interactions in molecular docking Interdiscipl Sci Comput Life Sci 2019 11 320 328 10.1007/s12539-019-00327-w 30877639 Li J, Fu A, Zhang L (2019) An overview of scoring functions used for protein-ligand interactions in molecular docking. Interdiscipl Sci Comput Life Sci 11:320–328. 10.1007/s12539-019-00327-w 30877639",
+   "doi": "10.1007/s12539-019-00327-w"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Warren GL A critical assessment of docking programs and scoring functions J Med Chem 2006 49 5912 5931 10.1021/jm050362n 17004707 Warren GL et al (2006) A critical assessment of docking programs and scoring functions. J Med Chem 49:5912–5931. 10.1021/jm050362n 17004707",
+   "doi": "10.1021/jm050362n"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Shen C Boosting protein-ligand binding pose prediction and virtual screening based on residue-atom distance likelihood potential and graph transformer J Med Chem 2022 65 10691 10706 10.1021/acs.jmedchem.2c00991 35917397 Shen C et al (2022) Boosting protein-ligand binding pose prediction and virtual screening based on residue-atom distance likelihood potential and graph transformer. J Med Chem 65:10691–10706. 10.1021/acs.jmedchem.2c00991 35917397",
+   "doi": "10.1021/acs.jmedchem.2c00991"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Amaro RE Ensemble docking in drug discovery Biophys J 2018 114 2271 2278 10.1016/j.bpj.2018.02.038 29606412 PMC6129458 Amaro RE et al (2018) Ensemble docking in drug discovery. Biophys J 114:2271–2278 10.1016/j.bpj.2018.02.038 PMC6129458 29606412",
+   "doi": "10.1016/j.bpj.2018.02.038"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Baber JC Shirley WA Gao Y Feher M The use of consensus scoring in ligand-based virtual screening J Chem Inf Model 2006 46 277 288 10.1021/ci050296y 16426063 Baber JC, Shirley WA, Gao Y, Feher M (2006) The use of consensus scoring in ligand-based virtual screening. J Chem Inf Model 46:277–288 10.1021/ci050296y 16426063",
+   "doi": "10.1021/ci050296y"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Charifson PS Corkery JJ Murcko MA Walters WP Consensus scoring: a method for obtaining improved hit rates from docking databases of three-dimensional structures into proteins J Med Chem 1999 42 5100 5109 10.1021/jm990352k 10602695 Charifson PS, Corkery JJ, Murcko MA, Walters WP (1999) Consensus scoring: a method for obtaining improved hit rates from docking databases of three-dimensional structures into proteins. J Med Chem 42:5100–5109. 10.1021/jm990352k 10602695",
+   "doi": "10.1021/jm990352k"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Houston DR Walkinshaw MD Consensus docking: Improving the reliability of docking in a virtual screening context J Chem Inf Model 2013 53 384 390 10.1021/ci300399w 23351099 Houston DR, Walkinshaw MD (2013) Consensus docking: Improving the reliability of docking in a virtual screening context. J Chem Inf Model 53:384–390. 10.1021/ci300399w 23351099",
+   "doi": "10.1021/ci300399w"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Wang R Wang S How does consensus scoring work for virtual library screening? An idealized computer experiment J Chem Inf Comput Sci 2001 41 1422 1426 10.1021/ci010025x 11604043 Wang R, Wang S (2001) How does consensus scoring work for virtual library screening? An idealized computer experiment. J Chem Inf Comput Sci 41:1422–1426. 10.1021/ci010025x 11604043",
+   "doi": "10.1021/ci010025x"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Coleman RG Carchia M Sterling T Irwin JJ Shoichet BK Ligand pose and orientational sampling in molecular docking PLoS ONE 2013 8 e75992 10.1371/journal.pone.0075992 24098414 PMC3787967 Coleman RG, Carchia M, Sterling T, Irwin JJ, Shoichet BK (2013) Ligand pose and orientational sampling in molecular docking. PLoS ONE 8:e75992. 10.1371/journal.pone.0075992 PMC3787967 24098414",
+   "doi": "10.1371/journal.pone.0075992"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Preto J Gentile F Assessing and improving the performance of consensus docking strategies using the DockBox package J Comput Aided Mol Des 2019 33 817 829 10.1007/s10822-019-00227-7 31578656 Preto J, Gentile F (2019) Assessing and improving the performance of consensus docking strategies using the DockBox package. J Comput Aided Mol Des 33:817–829. 10.1007/s10822-019-00227-7 31578656",
+   "doi": "10.1007/s10822-019-00227-7"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Liu N Xu Z Using LeDock as a docking tool for computational drug design IOP Confer Ser Earth Environ Sci 2019 218 012143 10.1088/1755-1315/218/1/012143 Liu N, Xu Z (2019) Using LeDock as a docking tool for computational drug design. IOP Confer Ser Earth Environ Sci 218:012143. 10.1088/1755-1315/218/1/012143",
+   "doi": "10.1088/1755-1315/218/1/012143"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Ruiz-Carmona S rDock: a fast, versatile and open source program for docking ligands to proteins and nucleic acids PLoS Comput Biol 2014 10 e1003571 10.1371/journal.pcbi.1003571 24722481 PMC3983074 Ruiz-Carmona S et al (2014) rDock: a fast, versatile and open source program for docking ligands to proteins and nucleic acids. PLoS Comput Biol 10:e1003571. 10.1371/journal.pcbi.1003571 PMC3983074 24722481",
+   "doi": "10.1371/journal.pcbi.1003571"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Koes DR Baumgartner MP Camacho CJ Lessons Learned in Empirical Scoring with smina from the CSAR 2011 Benchmarking Exercise J Chem Inf Model 2013 53 1893 1904 10.1021/ci300604z 23379370 PMC3726561 Koes DR, Baumgartner MP, Camacho CJ (2013) Lessons Learned in Empirical Scoring with smina from the CSAR 2011 Benchmarking Exercise. J Chem Inf Model 53:1893–1904. 10.1021/ci300604z PMC3726561 23379370",
+   "doi": "10.1021/ci300604z"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Ochoa R Palacio-Rodriguez K Clemente CM Adler NS dockECR: Open consensus docking and ranking protocol for virtual screening of small molecules J Mol Graph Model 2021 109 108023 10.1016/j.jmgm.2021.108023 34555725 PMC8442548 Ochoa R, Palacio-Rodriguez K, Clemente CM, Adler NS (2021) dockECR: Open consensus docking and ranking protocol for virtual screening of small molecules. J Mol Graph Model 109:108023 10.1016/j.jmgm.2021.108023 PMC8442548 34555725",
+   "doi": "10.1016/j.jmgm.2021.108023"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Kamal IM Chakrabarti S MetaDOCK: a combinatorial molecular docking approach ACS Omega 2023 8 5850 5860 10.1021/acsomega.2c07619 36816658 PMC9933224 Kamal IM, Chakrabarti S (2023) MetaDOCK: a combinatorial molecular docking approach. ACS Omega 8:5850–5860. 10.1021/acsomega.2c07619 PMC9933224 36816658",
+   "doi": "10.1021/acsomega.2c07619"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Perez-Castillo Y CompScore: boosting structure-based virtual screening performance by incorporating docking scoring function components into consensus scoring J Chem Inf Model 2019 59 3655 3666 10.1021/acs.jcim.9b00343 31449403 Perez-Castillo Y et al (2019) CompScore: boosting structure-based virtual screening performance by incorporating docking scoring function components into consensus scoring. J Chem Inf Model 59:3655–3666. 10.1021/acs.jcim.9b00343 31449403",
+   "doi": "10.1021/acs.jcim.9b00343"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Nelen J et al (2023) ESSENCE-Dock: A Consensus-Based Approach to Enhance Virtual Screening Enrichment in Drug Discovery. https://chemrxiv.org/engage/chemrxiv/article-details/654e9bb46e0ec7777fb70293 10.1021/acs.jcim.3c01982 38416513",
+   "doi": "10.1021/acs.jcim.3c01982"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Rosignoli S Paiardini A DockingPie: a consensus docking plugin for PyMOL Bioinformatics 2022 38 4233 4234 10.1093/bioinformatics/btac452 35792827 Rosignoli S, Paiardini A (2022) DockingPie: a consensus docking plugin for PyMOL. Bioinformatics 38:4233–4234 10.1093/bioinformatics/btac452 35792827",
+   "doi": "10.1093/bioinformatics/btac452"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Schrödinger L (2015) The PyMOL Molecular Graphics System",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Plewczynski D Łażniewski M Grotthuss MV Rychlewski L Ginalski K VoteDock: Consensus docking method for prediction of protein-ligand interactions J Comput Chem 2011 32 568 581 10.1002/jcc.21642 20812324 PMC4510457 Plewczynski D, Łażniewski M, Grotthuss MV, Rychlewski L, Ginalski K (2011) VoteDock: Consensus docking method for prediction of protein-ligand interactions. J Comput Chem 32:568–581. 10.1002/jcc.21642 PMC4510457 20812324",
+   "doi": "10.1002/jcc.21642"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Guo J DockStream: a docking wrapper to enhance de novo molecular design J Cheminform 2021 13 89 10.1186/s13321-021-00563-7 34789335 PMC8596819 Guo J et al (2021) DockStream: a docking wrapper to enhance de novo molecular design. J Cheminform 13:89. 10.1186/s13321-021-00563-7 PMC8596819 34789335",
+   "doi": "10.1186/s13321-021-00563-7"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Graff DE, Coley CW (2022) pyscreener: A Python Wrapper for Computational Docking Software. Journal of Open Source Software 7 , 3950 (2022). ArXiv:2112.10575 [q-bio]",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Barreto Gomes DE ChemFlow-From 2D chemical libraries to protein-ligand binding free energies J Chem Inf Model 2023 63 407 411 10.1021/acs.jcim.2c00919 36603846 PMC9875305 Barreto Gomes DE et al (2023) ChemFlow-From 2D chemical libraries to protein-ligand binding free energies. J Chem Inf Model 63:407–411. 10.1021/acs.jcim.2c00919 PMC9875305 36603846",
+   "doi": "10.1021/acs.jcim.2c00919"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Minibaeva G Ivanova A Polishchuk P EasyDock: customizable and scalable docking tool J Cheminform 2023 15 102 10.1186/s13321-023-00772-2 37915072 PMC10619229 Minibaeva G, Ivanova A, Polishchuk P (2023) EasyDock: customizable and scalable docking tool. J Cheminform 15:102. 10.1186/s13321-023-00772-2 PMC10619229 37915072",
+   "doi": "10.1186/s13321-023-00772-2"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Du L Dockey: a modern integrated tool for large-scale molecular docking and virtual screening Brief Bioinform 2023 24 bbad047 10.1093/bib/bbad047 36764832 Du L et al (2023) Dockey: a modern integrated tool for large-scale molecular docking and virtual screening. Brief Bioinform 24:bbad047. 10.1093/bib/bbad047 36764832",
+   "doi": "10.1093/bib/bbad047"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Mysinger MM Carchia M Irwin JJ Shoichet BK Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking J Med Chem 2012 55 6582 6594 10.1021/jm300687e 22716043 PMC3405771 Mysinger MM, Carchia M, Irwin JJ, Shoichet BK (2012) Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking. J Med Chem 55:6582–6594. 10.1021/jm300687e PMC3405771 22716043",
+   "doi": "10.1021/jm300687e"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Bauer MR Ibrahim TM Vogel SM Boeckler FM Evaluation and optimization of virtual screening workflows with DEKOIS 2.0 – a public library of challenging docking benchmark sets J Chem Inf Model 2013 53 1447 1462 10.1021/ci400115b 23705874 Bauer MR, Ibrahim TM, Vogel SM, Boeckler FM (2013) Evaluation and optimization of virtual screening workflows with DEKOIS 2.0 – a public library of challenging docking benchmark sets. J Chem Inf Model 53:1447–1462. 10.1021/ci400115b 23705874",
+   "doi": "10.1021/ci400115b"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Tran-Nguyen VK Jacquemard C Rognan D LIT-PCBA: an unbiased data set for machine learning and virtual screening J Chem Inf Model 2020 60 4263 4273 10.1021/acs.jcim.0c00155 32282202 Tran-Nguyen VK, Jacquemard C, Rognan D (2020) LIT-PCBA: an unbiased data set for machine learning and virtual screening. J Chem Inf Model 60:4263–4273 10.1021/acs.jcim.0c00155 32282202",
+   "doi": "10.1021/acs.jcim.0c00155"
+  },
+  {
+   "id": "CR37",
+   "text": "37. Jiang D InteractionGraphNet: a novel and efficient deep graph representation learning framework for accurate protein-ligand interaction predictions J Med Chem 2021 64 18209 18232 10.1021/acs.jmedchem.1c01830 34878785 Jiang D et al (2021) InteractionGraphNet: a novel and efficient deep graph representation learning framework for accurate protein-ligand interaction predictions. J Med Chem 64:18209–18232. 10.1021/acs.jmedchem.1c01830 34878785",
+   "doi": "10.1021/acs.jmedchem.1c01830"
+  },
+  {
+   "id": "CR38",
+   "text": "38. Shen C A generalized protein-ligand scoring framework with balanced scoring, docking, ranking and screening powers Chem Sci 2023 14 8129 8146 10.1039/D3SC02044D 37538816 PMC10395315 Shen C et al (2023) A generalized protein-ligand scoring framework with balanced scoring, docking, ranking and screening powers. Chem Sci 14:8129–8146 10.1039/d3sc02044d PMC10395315 37538816",
+   "doi": "10.1039/d3sc02044d"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Wang D Improving the virtual screening ability of target-specific scoring functions using deep learning methods Front Pharmacol 2019 10 924 10.3389/fphar.2019.00924 31507420 PMC6713720 Wang D et al (2019) Improving the virtual screening ability of target-specific scoring functions using deep learning methods. Front Pharmacol 10:924 10.3389/fphar.2019.00924 PMC6713720 31507420",
+   "doi": "10.3389/fphar.2019.00924"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Yasuo N Sekijima M Improved method of structure-based virtual screening via interaction-energy-based learning J Chem Inf Model 2019 59 1050 1061 10.1021/acs.jcim.8b00673 30808172 Yasuo N, Sekijima M (2019) Improved method of structure-based virtual screening via interaction-energy-based learning. J Chem Inf Model 59:1050–1061. 10.1021/acs.jcim.8b00673 30808172",
+   "doi": "10.1021/acs.jcim.8b00673"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Yang Z Interaction-based inductive bias in graph neural networks: enhancing protein-ligand binding affinity predictions from 3D structures IEEE Trans Pattern Anal Mach Intell 2024 46 8191 8208 10.1109/TPAMI.2024.3400515 38739515 Yang Z et al (2024) Interaction-based inductive bias in graph neural networks: enhancing protein-ligand binding affinity predictions from 3D structures. IEEE Trans Pattern Anal Mach Intell 46:8191–8208 10.1109/TPAMI.2024.3400515 38739515",
+   "doi": "10.1109/tpami.2024.3400515"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Ibrahim H et al. MolDockLab: a data-driven workflow for balanced consensus docking in hit identification (2026). 10.26434/chemrxiv.15001617",
+   "doi": "10.26434/chemrxiv.15001617"
+  },
+  {
+   "id": "CR43",
+   "text": "43. Gu S Benchmarking AI-powered docking methods from the perspective of virtual screening Nat Mach Intell 2025 7 509 520 10.1038/s42256-025-00993-0 Gu S et al (2025) Benchmarking AI-powered docking methods from the perspective of virtual screening. Nat Mach Intell 7:509–520",
+   "doi": "10.1038/s42256-025-00993-0"
+  },
+  {
+   "id": "CR44",
+   "text": "44. Su M Comparative assessment of scoring functions: The CASF-2016 Update J Chem Inf Model 2019 59 895 913 10.1021/acs.jcim.8b00545 30481020 Su M et al (2019) Comparative assessment of scoring functions: The CASF-2016 Update. J Chem Inf Model 59:895–913. 10.1021/acs.jcim.8b00545 30481020",
+   "doi": "10.1021/acs.jcim.8b00545"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Tran-Nguyen V-K Bret G Rognan D True accuracy of fast scoring functions to predict high-throughput screening data from docking poses: the simpler the better J Chem Inf Model 2021 61 2788 2797 10.1021/acs.jcim.1c00292 34109796 Tran-Nguyen V-K, Bret G, Rognan D (2021) True accuracy of fast scoring functions to predict high-throughput screening data from docking poses: the simpler the better. J Chem Inf Model 61:2788–2797. 10.1021/acs.jcim.1c00292 34109796",
+   "doi": "10.1021/acs.jcim.1c00292"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Landrum GA Braun J Katzberger P Lehner MT Riniker S Lwreg: a lightweight system for chemical registration and data storage J Chem Inf Model 2024 10.1021/acs.jcim.4c01133 39114929 PMC11351014 Landrum GA, Braun J, Katzberger P, Lehner MT, Riniker S (2024) Lwreg: a lightweight system for chemical registration and data storage. J Chem Inf Model. 10.1021/acs.jcim.4c01133 PMC11351014 39114929",
+   "doi": "10.1021/acs.jcim.4c01133"
+  },
+  {
+   "id": "CR47",
+   "text": "47. Zhang X Efficient and accurate large library ligand docking with KarmaDock Nat Comput Sci 2023 3 789 804 10.1038/s43588-023-00511-5 38177786 Zhang X et al (2023) Efficient and accurate large library ligand docking with KarmaDock. Nat Comput Sci 3:789–804. 10.1038/s43588-023-00511-5 38177786",
+   "doi": "10.1038/s43588-023-00511-5"
+  },
+  {
+   "id": "CR48",
+   "text": "48. Bryant P Kelkar A Guljas A Clementi C Noé F Structure prediction of protein-ligand complexes from sequence information with Umol Nat Commun 2024 15 4536 10.1038/s41467-024-48837-6 38806453 PMC11133481 Bryant P, Kelkar A, Guljas A, Clementi C, Noé F (2024) Structure prediction of protein-ligand complexes from sequence information with Umol. Nat Commun 15:4536 10.1038/s41467-024-48837-6 PMC11133481 38806453",
+   "doi": "10.1038/s41467-024-48837-6"
+  },
+  {
+   "id": "CR49",
+   "text": "49. Sivula T Machine learning-boosted docking enables the efficient structure-based virtual screening of giga-scale enumerated chemical libraries J Chem Inf Model 2023 63 5773 5783 10.1021/acs.jcim.3c01239 37655823 PMC10523430 Sivula T et al (2023) Machine learning-boosted docking enables the efficient structure-based virtual screening of giga-scale enumerated chemical libraries. J Chem Inf Model 63:5773–5783. 10.1021/acs.jcim.3c01239 PMC10523430 37655823",
+   "doi": "10.1021/acs.jcim.3c01239"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Gentile F Deep docking: a deep learning platform for augmentation of structure based drug discovery ACS Cent Sci 2020 6 939 949 10.1021/acscentsci.0c00229 32607441 PMC7318080 Gentile F et al (2020) Deep docking: a deep learning platform for augmentation of structure based drug discovery. ACS Cent Sci 6:939–949. 10.1021/acscentsci.0c00229 PMC7318080 32607441",
+   "doi": "10.1021/acscentsci.0c00229"
+  },
+  {
+   "id": "CR51",
+   "text": "51. Bento AP An open source chemical structure curation pipeline using RDKit J Cheminform 2020 12 51 10.1186/s13321-020-00456-1 33431044 PMC7458899 Bento AP et al (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12:51. 10.1186/s13321-020-00456-1 PMC7458899 33431044",
+   "doi": "10.1186/s13321-020-00456-1"
+  },
+  {
+   "id": "CR52",
+   "text": "52. RDKit Developers. RDKit: Open-source cheminformatics (Q3 2023 Release). Zenodo (2023). https://zenodo.org/records/10099869",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Ropp PJ Gypsum-DL: an open-source program for preparing small-molecule libraries for structure-based virtual screening J Cheminform 2019 11 34 10.1186/s13321-019-0358-3 31127411 PMC6534830 Ropp PJ et al (2019) Gypsum-DL: an open-source program for preparing small-molecule libraries for structure-based virtual screening. J Cheminform 11:34. 10.1186/s13321-019-0358-3 PMC6534830 31127411",
+   "doi": "10.1186/s13321-019-0358-3"
+  },
+  {
+   "id": "CR54",
+   "text": "54. Berman HM The Protein Data Bank Nucleic Acids Res 2000 28 235 242 10.1093/nar/28.1.235 10592235 PMC102472 Berman HM et al (2000) The Protein Data Bank. Nucleic Acids Res 28:235–242. 10.1093/nar/28.1.235 PMC102472 10592235",
+   "doi": "10.1093/nar/28.1.235"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Jumper J Highly accurate protein structure prediction with AlphaFold Nature 2021 596 583 589 10.1038/s41586-021-03819-2 34265844 PMC8371605 Jumper J et al (2021) Highly accurate protein structure prediction with AlphaFold. Nature 596:583–589 10.1038/s41586-021-03819-2 PMC8371605 34265844",
+   "doi": "10.1038/s41586-021-03819-2"
+  },
+  {
+   "id": "CR56",
+   "text": "56. Eastman P OpenMM 7: Rapid development of high performance algorithms for molecular dynamics PLoS Comput Biol 2017 13 e1005659 10.1371/journal.pcbi.1005659 28746339 PMC5549999 Eastman P et al (2017) OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol 13:e1005659. 10.1371/journal.pcbi.1005659 PMC5549999 28746339",
+   "doi": "10.1371/journal.pcbi.1005659"
+  },
+  {
+   "id": "CR57",
+   "text": "57. Bietz S Urbaczek S Schulz B Rarey M Protoss: a holistic approach to predict tautomers and protonation states in protein-ligand complexes J Cheminform 2014 6 12 10.1186/1758-2946-6-12 24694216 PMC4019353 Bietz S, Urbaczek S, Schulz B, Rarey M (2014) Protoss: a holistic approach to predict tautomers and protonation states in protein-ligand complexes. J Cheminform 6:12. 10.1186/1758-2946-6-12 PMC4019353 24694216",
+   "doi": "10.1186/1758-2946-6-12"
+  },
+  {
+   "id": "CR58",
+   "text": "58. Feinstein WP Brylinski M Calculating an optimal box size for ligand docking and virtual screening against experimental and predicted binding pockets J Cheminform 2015 7 18 10.1186/s13321-015-0067-5 26082804 PMC4468813 Feinstein WP, Brylinski M (2015) Calculating an optimal box size for ligand docking and virtual screening against experimental and predicted binding pockets. J Cheminform 7:18. 10.1186/s13321-015-0067-5 PMC4468813 26082804",
+   "doi": "10.1186/s13321-015-0067-5"
+  },
+  {
+   "id": "CR59",
+   "text": "59. Volkamer A Kuhn D Rippmann F Rarey M DoGSiteScorer: a web server for automatic binding site prediction, analysis and druggability assessment Bioinformatics 2012 28 2074 2075 10.1093/bioinformatics/bts310 22628523 Volkamer A, Kuhn D, Rippmann F, Rarey M (2012) DoGSiteScorer: a web server for automatic binding site prediction, analysis and druggability assessment. Bioinformatics 28:2074–2075. 10.1093/bioinformatics/bts310 22628523",
+   "doi": "10.1093/bioinformatics/bts310"
+  },
+  {
+   "id": "CR60",
+   "text": "60. Fährrolfes R ProteinsPlus: a web portal for structure analysis of macromolecules Nucleic Acids Res 2017 45 W337 W343 10.1093/nar/gkx333 28472372 PMC5570178 Fährrolfes R et al (2017) ProteinsPlus: a web portal for structure analysis of macromolecules. Nucleic Acids Res 45:W337–W343. 10.1093/nar/gkx333 PMC5570178 28472372",
+   "doi": "10.1093/nar/gkx333"
+  },
+  {
+   "id": "CR61",
+   "text": "61. Hassan NM Alhossary AA Mu Y Kwoh C-K Protein-ligand blind docking using QuickVina-W with inter-process spatio-temporal integration Sci Rep 2017 7 15451 10.1038/s41598-017-15571-7 29133831 PMC5684369 Hassan NM, Alhossary AA, Mu Y, Kwoh C-K (2017) Protein-ligand blind docking using QuickVina-W with inter-process spatio-temporal integration. Sci Rep 7:15451 10.1038/s41598-017-15571-7 PMC5684369 29133831",
+   "doi": "10.1038/s41598-017-15571-7"
+  },
+  {
+   "id": "CR62",
+   "text": "62. Alhossary A Handoko SD Mu Y Kwoh C-K Fast, accurate, and reliable molecular docking with QuickVina 2 Bioinformatics 2015 31 2214 2216 10.1093/bioinformatics/btv082 25717194 Alhossary A, Handoko SD, Mu Y, Kwoh C-K (2015) Fast, accurate, and reliable molecular docking with QuickVina 2. Bioinformatics 31:2214–2216. 10.1093/bioinformatics/btv082 25717194",
+   "doi": "10.1093/bioinformatics/btv082"
+  },
+  {
+   "id": "CR63",
+   "text": "63. Korb O Stützle T Exner TE Empirical scoring functions for advanced protein-ligand docking with PLANTS J Chem Inf Model 2009 49 84 96 10.1021/ci800298z 19125657 Korb O, Stützle T, Exner TE (2009) Empirical scoring functions for advanced protein-ligand docking with PLANTS. J Chem Inf Model 49:84–96 10.1021/ci800298z 19125657",
+   "doi": "10.1021/ci800298z"
+  },
+  {
+   "id": "CR64",
+   "text": "64. Buttenschoen M, Morris G M, Deane CM (2023) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. http://arxiv.org/abs/2308.05777 . ArXiv:2308.05777 [physics, q-bio] 10.1039/d3sc04185a PMC10901501 38425520",
+   "doi": "10.1039/d3sc04185a"
+  },
+  {
+   "id": "CR65",
+   "text": "65. Yang C Zhang Y Lin_f9: A linear empirical scoring function for protein-ligand docking J Chem Inf Model 2021 61 4630 4644 10.1021/acs.jcim.1c00737 34469692 PMC8478859 Yang C, Zhang Y (2021) Lin_f9: A linear empirical scoring function for protein-ligand docking. J Chem Inf Model 61:4630–4644. 10.1021/acs.jcim.1c00737 PMC8478859 34469692",
+   "doi": "10.1021/acs.jcim.1c00737"
+  },
+  {
+   "id": "CR66",
+   "text": "66. Quiroga R Villarreal MA Vinardo: a scoring function based on autodock vina improves scoring, docking, and virtual screening PLoS ONE 2016 11 e0155183 10.1371/journal.pone.0155183 27171006 PMC4865195 Quiroga R, Villarreal MA (2016) Vinardo: a scoring function based on autodock vina improves scoring, docking, and virtual screening. PLoS ONE 11:e0155183. 10.1371/journal.pone.0155183 PMC4865195 27171006",
+   "doi": "10.1371/journal.pone.0155183"
+  },
+  {
+   "id": "CR67",
+   "text": "67. Kadukova M Machado KS Chacón P Grudinin S KORP-PL: a coarse-grained knowledge-based scoring function for protein-ligand interactions Bioinformatics 2021 37 943 950 10.1093/bioinformatics/btaa748 32840574 Kadukova M, Machado KS, Chacón P, Grudinin S (2021) KORP-PL: a coarse-grained knowledge-based scoring function for protein-ligand interactions. Bioinformatics 37:943–950 10.1093/bioinformatics/btaa748 32840574",
+   "doi": "10.1093/bioinformatics/btaa748"
+  },
+  {
+   "id": "CR68",
+   "text": "68. Kadukova M Grudinin S Convex-PL: a novel knowledge-based potential for protein-ligand interactions deduced from structural databases using convex optimization J Comput Aided Mol Des 2017 31 943 958 10.1007/s10822-017-0068-8 28921375 Kadukova M, Grudinin S (2017) Convex-PL: a novel knowledge-based potential for protein-ligand interactions deduced from structural databases using convex optimization. J Comput Aided Mol Des 31:943–958. 10.1007/s10822-017-0068-8 28921375",
+   "doi": "10.1007/s10822-017-0068-8"
+  },
+  {
+   "id": "CR69",
+   "text": "69. Kadukova M, Chupin V, Grudinin S (2021) Convex-PLR – Revisiting affinity predictions and virtual screening using physics-informed machine learning. https://www.biorxiv.org/content/10.1101/2021.09.13.460049v1 . Pages: 2021.09.13.460049 Section: New Results",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Wójcikowski M Ballester PJ Siedlecki P Performance of machine-learning scoring functions in structure-based virtual screening Sci Rep 2017 7 46710 10.1038/srep46710 28440302 PMC5404222 Wójcikowski M, Ballester PJ, Siedlecki P (2017) Performance of machine-learning scoring functions in structure-based virtual screening. Sci Rep 7:46710 10.1038/srep46710 PMC5404222 28440302",
+   "doi": "10.1038/srep46710"
+  },
+  {
+   "id": "CR71",
+   "text": "71. McGibbon M Money-Kyrle S Blay V Houston DR SCORCH: Improving structure-based virtual screening with machine learning classifiers, data augmentation, and uncertainty estimation J Adv Res 2023 46 135 147 10.1016/j.jare.2022.07.001 35901959 PMC10105235 McGibbon M, Money-Kyrle S, Blay V, Houston DR (2023) SCORCH: Improving structure-based virtual screening with machine learning classifiers, data augmentation, and uncertainty estimation. J Adv Res 46:135–147 10.1016/j.jare.2022.07.001 PMC10105235 35901959",
+   "doi": "10.1016/j.jare.2022.07.001"
+  },
+  {
+   "id": "CR72",
+   "text": "72. Durrant JD McCammon JA NNScore: a neural-network-based scoring function for the characterization of protein-ligand complexes J Chem Inf Model 2010 50 1865 1871 10.1021/ci100244v 20845954 PMC2964041 Durrant JD, McCammon JA (2010) NNScore: a neural-network-based scoring function for the characterization of protein-ligand complexes. J Chem Inf Model 50:1865–1871 10.1021/ci100244v PMC2964041 20845954",
+   "doi": "10.1021/ci100244v"
+  },
+  {
+   "id": "CR73",
+   "text": "73. Liu S Fu R Zhou L-H Chen S-P Application of consensus scoring and principal component analysis for virtual screening against β β -Secretase (BACE-1) PLoS ONE 2012 7 e38086 10.1371/journal.pone.0038086 22701601 PMC3372491 Liu S, Fu R, Zhou L-H, Chen S-P (2012) Application of consensus scoring and principal component analysis for virtual screening against -Secretase (BACE-1). PLoS ONE 7:e38086. 10.1371/journal.pone.0038086 PMC3372491 22701601",
+   "doi": "10.1371/journal.pone.0038086"
+  },
+  {
+   "id": "CR74",
+   "text": "74. Palacio-Rodríguez K Lans I Cavasotto CN Cossio P Exponential consensus ranking improves the outcome in docking and receptor ensemble docking Sci Rep 2019 9 1 5142 10.1038/s41598-019-41594-3 30914702 PMC6435795 Palacio-Rodríguez K, Lans I, Cavasotto CN, Cossio P (2019) Exponential consensus ranking improves the outcome in docking and receptor ensemble docking. Sci Rep 9:5142 10.1038/s41598-019-41594-3 PMC6435795 30914702",
+   "doi": "10.1038/s41598-019-41594-3"
+  },
+  {
+   "id": "CR75",
+   "text": "75. Imrie F Bradley AR Deane CM Generating property-matched decoy molecules using deep learning Bioinformatics 2021 37 2134 2141 10.1093/bioinformatics/btab080 33532838 PMC8352508 Imrie F, Bradley AR, Deane CM (2021) Generating property-matched decoy molecules using deep learning. Bioinformatics 37:2134–2141. 10.1093/bioinformatics/btab080 PMC8352508 33532838",
+   "doi": "10.1093/bioinformatics/btab080"
+  },
+  {
+   "id": "CR76",
+   "text": "76. Streamlit A faster way to build and share data apps (2021). https://streamlit.io/",
+   "doi": ""
+  },
+  {
+   "id": "CR77",
+   "text": "77. Truchon J-F Bayly CI Evaluating virtual screening methods:? Good and bad metrics for the “Early Recognition” problem J Chem Inf Model 2007 47 488 508 10.1021/ci600426e 17288412 Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods:? Good and bad metrics for the “Early Recognition’’ problem. J Chem Inf Model 47:488–508. 10.1021/ci600426e 17288412",
+   "doi": "10.1021/ci600426e"
+  },
+  {
+   "id": "CR78",
+   "text": "78. Meli R Biggin PC spyrmsd: symmetry-corrected RMSD calculations in Python J Cheminform 2020 12 49 10.1186/s13321-020-00455-2 33431033 PMC7457508 Meli R, Biggin PC (2020) spyrmsd: symmetry-corrected RMSD calculations in Python. J Cheminform 12:49. 10.1186/s13321-020-00455-2 PMC7457508 33431033",
+   "doi": "10.1186/s13321-020-00455-2"
+  },
+  {
+   "id": "CR79",
+   "text": "79. Buttenschoen M Morris GM Deane CM PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences Chem Sci 2024 15 3130 3139 10.1039/D3SC04185A 38425520 PMC10901501 Buttenschoen M, Morris GM, Deane CM (2024) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. Chem Sci 15:3130–3139 10.1039/d3sc04185a PMC10901501 38425520",
+   "doi": "10.1039/d3sc04185a"
+  },
+  {
+   "id": "CR80",
+   "text": "80. O’Boyle NM Open Babel: An open chemical toolbox J Cheminform 2011 3 33 10.1186/1758-2946-3-33 21982300 PMC3198950 O’Boyle NM et al (2011) Open Babel: An open chemical toolbox. J Cheminform 3:33 10.1186/1758-2946-3-33 PMC3198950 21982300",
+   "doi": "10.1186/1758-2946-3-33"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1287_CR1",
+   "doi": "10.2174/1568026614666140929124445",
+   "author": "E Lionta",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Lionta E, Spyrou G, Vassilatis D, Cournia Z (2014) Structure-based virtual screening for drug discovery: principles, applications and recent advances. Curr Top Med Chem 14:1923–1938"
+  },
+  {
+   "n": 2,
+   "key": "1287_CR2",
+   "doi": "10.1016/j.ymeth.2014.10.019",
+   "author": "M Danishuddin",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Danishuddin M, Khan AU (2015) Structure based virtual screening to discover putative drug candidates: Necessary considerations and successful case studies. Methods 71:135–145"
+  },
+  {
+   "n": 3,
+   "key": "1287_CR3",
+   "doi": "10.1186/s13321-021-00522-2",
+   "author": "AT McNutt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "McNutt AT et al (2021) GNINA 1.0: molecular docking with deep learning. GNINA 10 J Cheminform 13:1–20. https://doi.org/10.1186/s13321-021-00522-2"
+  },
+  {
+   "n": 4,
+   "key": "1287_CR4",
+   "doi": "10.1002/jcc.21256",
+   "author": "GM Morris",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Morris GM et al (2009) AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility. J Comput Chem 30:2785–2791"
+  },
+  {
+   "n": 5,
+   "key": "1287_CR5",
+   "doi": "10.1002/jcc.21334",
+   "author": "O Trott",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Trott O, Olson AJ (2010) AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31:455–461. https://doi.org/10.1002/jcc.21334"
+  },
+  {
+   "n": 6,
+   "key": "1287_CR6",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "author": "J Eberhardt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61:3891–3898. https://doi.org/10.1021/acs.jcim.1c00203"
+  },
+  {
+   "n": 7,
+   "key": "1287_CR7",
+   "doi": "10.1021/jm0306430",
+   "author": "RA Friesner",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Friesner RA et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47:1739–1749. https://doi.org/10.1021/jm0306430"
+  },
+  {
+   "n": 8,
+   "key": "1287_CR8",
+   "doi": "10.1021/ci500731a",
+   "author": "J Liu",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Liu J, Wang R (2015) Classification of current scoring functions. J Chem Inf Model 55:475–482. https://doi.org/10.1021/ci500731a"
+  },
+  {
+   "n": 9,
+   "key": "1287_CR9",
+   "doi": "10.1007/s12539-019-00327-w",
+   "author": "J Li",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Li J, Fu A, Zhang L (2019) An overview of scoring functions used for protein-ligand interactions in molecular docking. Interdiscipl Sci Comput Life Sci 11:320–328. https://doi.org/10.1007/s12539-019-00327-w"
+  },
+  {
+   "n": 10,
+   "key": "1287_CR10",
+   "doi": "10.1021/jm050362n",
+   "author": "GL Warren",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Warren GL et al (2006) A critical assessment of docking programs and scoring functions. J Med Chem 49:5912–5931. https://doi.org/10.1021/jm050362n"
+  },
+  {
+   "n": 11,
+   "key": "1287_CR11",
+   "doi": "10.1021/acs.jmedchem.2c00991",
+   "author": "C Shen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Shen C et al (2022) Boosting protein-ligand binding pose prediction and virtual screening based on residue-atom distance likelihood potential and graph transformer. J Med Chem 65:10691–10706. https://doi.org/10.1021/acs.jmedchem.2c00991"
+  },
+  {
+   "n": 12,
+   "key": "1287_CR12",
+   "doi": "10.1016/j.bpj.2018.02.038",
+   "author": "RE Amaro",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Amaro RE et al (2018) Ensemble docking in drug discovery. Biophys J 114:2271–2278"
+  },
+  {
+   "n": 13,
+   "key": "1287_CR13",
+   "doi": "10.1021/ci050296y",
+   "author": "JC Baber",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Baber JC, Shirley WA, Gao Y, Feher M (2006) The use of consensus scoring in ligand-based virtual screening. J Chem Inf Model 46:277–288"
+  },
+  {
+   "n": 14,
+   "key": "1287_CR14",
+   "doi": "10.1021/jm990352k",
+   "author": "PS Charifson",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Charifson PS, Corkery JJ, Murcko MA, Walters WP (1999) Consensus scoring: a method for obtaining improved hit rates from docking databases of three-dimensional structures into proteins. J Med Chem 42:5100–5109. https://doi.org/10.1021/jm990352k"
+  },
+  {
+   "n": 15,
+   "key": "1287_CR15",
+   "doi": "10.1021/ci300399w",
+   "author": "DR Houston",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Houston DR, Walkinshaw MD (2013) Consensus docking: Improving the reliability of docking in a virtual screening context. J Chem Inf Model 53:384–390. https://doi.org/10.1021/ci300399w"
+  },
+  {
+   "n": 16,
+   "key": "1287_CR16",
+   "doi": "10.1021/ci010025x",
+   "author": "R Wang",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Wang R, Wang S (2001) How does consensus scoring work for virtual library screening? An idealized computer experiment. J Chem Inf Comput Sci 41:1422–1426. https://doi.org/10.1021/ci010025x"
+  },
+  {
+   "n": 17,
+   "key": "1287_CR17",
+   "doi": "10.1371/journal.pone.0075992",
+   "author": "RG Coleman",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Coleman RG, Carchia M, Sterling T, Irwin JJ, Shoichet BK (2013) Ligand pose and orientational sampling in molecular docking. PLoS ONE 8:e75992. https://doi.org/10.1371/journal.pone.0075992"
+  },
+  {
+   "n": 18,
+   "key": "1287_CR18",
+   "doi": "10.1007/s10822-019-00227-7",
+   "author": "J Preto",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Preto J, Gentile F (2019) Assessing and improving the performance of consensus docking strategies using the DockBox package. J Comput Aided Mol Des 33:817–829. https://doi.org/10.1007/s10822-019-00227-7"
+  },
+  {
+   "n": 19,
+   "key": "1287_CR19",
+   "doi": "10.1088/1755-1315/218/1/012143",
+   "author": "N Liu",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Liu N, Xu Z (2019) Using LeDock as a docking tool for computational drug design. IOP Confer Ser Earth Environ Sci 218:012143. https://doi.org/10.1088/1755-1315/218/1/012143"
+  },
+  {
+   "n": 20,
+   "key": "1287_CR20",
+   "doi": "10.1371/journal.pcbi.1003571",
+   "author": "S Ruiz-Carmona",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Ruiz-Carmona S et al (2014) rDock: a fast, versatile and open source program for docking ligands to proteins and nucleic acids. PLoS Comput Biol 10:e1003571. https://doi.org/10.1371/journal.pcbi.1003571"
+  },
+  {
+   "n": 21,
+   "key": "1287_CR21",
+   "doi": "10.1021/ci300604z",
+   "author": "DR Koes",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Koes DR, Baumgartner MP, Camacho CJ (2013) Lessons Learned in Empirical Scoring with smina from the CSAR 2011 Benchmarking Exercise. J Chem Inf Model 53:1893–1904. https://doi.org/10.1021/ci300604z"
+  },
+  {
+   "n": 22,
+   "key": "1287_CR22",
+   "doi": "10.1016/j.jmgm.2021.108023",
+   "author": "R Ochoa",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Ochoa R, Palacio-Rodriguez K, Clemente CM, Adler NS (2021) dockECR: Open consensus docking and ranking protocol for virtual screening of small molecules. J Mol Graph Model 109:108023"
+  },
+  {
+   "n": 23,
+   "key": "1287_CR23",
+   "doi": "10.1021/acsomega.2c07619",
+   "author": "IM Kamal",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kamal IM, Chakrabarti S (2023) MetaDOCK: a combinatorial molecular docking approach. ACS Omega 8:5850–5860. https://doi.org/10.1021/acsomega.2c07619"
+  },
+  {
+   "n": 24,
+   "key": "1287_CR24",
+   "doi": "10.1021/acs.jcim.9b00343",
+   "author": "Y Perez-Castillo",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Perez-Castillo Y et al (2019) CompScore: boosting structure-based virtual screening performance by incorporating docking scoring function components into consensus scoring. J Chem Inf Model 59:3655–3666. https://doi.org/10.1021/acs.jcim.9b00343"
+  },
+  {
+   "n": 25,
+   "key": "1287_CR25",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nelen J et al (2023) ESSENCE-Dock: A Consensus-Based Approach to Enhance Virtual Screening Enrichment in Drug Discovery. https://chemrxiv.org/engage/chemrxiv/article-details/654e9bb46e0ec7777fb70293"
+  },
+  {
+   "n": 26,
+   "key": "1287_CR26",
+   "doi": "10.1093/bioinformatics/btac452",
+   "author": "S Rosignoli",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Rosignoli S, Paiardini A (2022) DockingPie: a consensus docking plugin for PyMOL. Bioinformatics 38:4233–4234"
+  },
+  {
+   "n": 27,
+   "key": "1287_CR27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Schrödinger L (2015) The PyMOL Molecular Graphics System"
+  },
+  {
+   "n": 28,
+   "key": "1287_CR28",
+   "doi": "10.1002/jcc.21642",
+   "author": "D Plewczynski",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Plewczynski D, Łażniewski M, Grotthuss MV, Rychlewski L, Ginalski K (2011) VoteDock: Consensus docking method for prediction of protein-ligand interactions. J Comput Chem 32:568–581. https://doi.org/10.1002/jcc.21642"
+  },
+  {
+   "n": 29,
+   "key": "1287_CR29",
+   "doi": "10.1186/s13321-021-00563-7",
+   "author": "J Guo",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Guo J et al (2021) DockStream: a docking wrapper to enhance de novo molecular design. J Cheminform 13:89. https://doi.org/10.1186/s13321-021-00563-7"
+  },
+  {
+   "n": 30,
+   "key": "1287_CR30",
+   "doi": "10.21105/joss.03950",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Graff DE, Coley CW (2022) pyscreener: A Python Wrapper for Computational Docking Software. Journal of Open Source Software7, 3950 (2022). ArXiv:2112.10575 [q-bio]"
+  },
+  {
+   "n": 31,
+   "key": "1287_CR31",
+   "doi": "10.1021/acs.jcim.2c00919",
+   "author": "DE Barreto Gomes",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Barreto Gomes DE et al (2023) ChemFlow-From 2D chemical libraries to protein-ligand binding free energies. J Chem Inf Model 63:407–411. https://doi.org/10.1021/acs.jcim.2c00919"
+  },
+  {
+   "n": 32,
+   "key": "1287_CR32",
+   "doi": "10.1186/s13321-023-00772-2",
+   "author": "G Minibaeva",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Minibaeva G, Ivanova A, Polishchuk P (2023) EasyDock: customizable and scalable docking tool. J Cheminform 15:102. https://doi.org/10.1186/s13321-023-00772-2"
+  },
+  {
+   "n": 33,
+   "key": "1287_CR33",
+   "doi": "10.1093/bib/bbad047",
+   "author": "L Du",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Du L et al (2023) Dockey: a modern integrated tool for large-scale molecular docking and virtual screening. Brief Bioinform 24:bbad047. https://doi.org/10.1093/bib/bbad047"
+  },
+  {
+   "n": 34,
+   "key": "1287_CR34",
+   "doi": "10.1021/jm300687e",
+   "author": "MM Mysinger",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Mysinger MM, Carchia M, Irwin JJ, Shoichet BK (2012) Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking. J Med Chem 55:6582–6594. https://doi.org/10.1021/jm300687e"
+  },
+  {
+   "n": 35,
+   "key": "1287_CR35",
+   "doi": "10.1021/ci400115b",
+   "author": "MR Bauer",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Bauer MR, Ibrahim TM, Vogel SM, Boeckler FM (2013) Evaluation and optimization of virtual screening workflows with DEKOIS 2.0 – a public library of challenging docking benchmark sets. J Chem Inf Model 53:1447–1462. https://doi.org/10.1021/ci400115b"
+  },
+  {
+   "n": 36,
+   "key": "1287_CR36",
+   "doi": "10.1021/acs.jcim.0c00155",
+   "author": "VK Tran-Nguyen",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Tran-Nguyen VK, Jacquemard C, Rognan D (2020) LIT-PCBA: an unbiased data set for machine learning and virtual screening. J Chem Inf Model 60:4263–4273"
+  },
+  {
+   "n": 37,
+   "key": "1287_CR37",
+   "doi": "10.1021/acs.jmedchem.1c01830",
+   "author": "D Jiang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jiang D et al (2021) InteractionGraphNet: a novel and efficient deep graph representation learning framework for accurate protein-ligand interaction predictions. J Med Chem 64:18209–18232. https://doi.org/10.1021/acs.jmedchem.1c01830"
+  },
+  {
+   "n": 38,
+   "key": "1287_CR38",
+   "doi": "10.1039/d3sc02044d",
+   "author": "C Shen",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shen C et al (2023) A generalized protein-ligand scoring framework with balanced scoring, docking, ranking and screening powers. Chem Sci 14:8129–8146"
+  },
+  {
+   "n": 39,
+   "key": "1287_CR39",
+   "doi": "10.3389/fphar.2019.00924",
+   "author": "D Wang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Wang D et al (2019) Improving the virtual screening ability of target-specific scoring functions using deep learning methods. Front Pharmacol 10:924"
+  },
+  {
+   "n": 40,
+   "key": "1287_CR40",
+   "doi": "10.1021/acs.jcim.8b00673",
+   "author": "N Yasuo",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Yasuo N, Sekijima M (2019) Improved method of structure-based virtual screening via interaction-energy-based learning. J Chem Inf Model 59:1050–1061. https://doi.org/10.1021/acs.jcim.8b00673"
+  },
+  {
+   "n": 41,
+   "key": "1287_CR41",
+   "doi": "10.1109/tpami.2024.3400515",
+   "author": "Z Yang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yang Z et al (2024) Interaction-based inductive bias in graph neural networks: enhancing protein-ligand binding affinity predictions from 3D structures. IEEE Trans Pattern Anal Mach Intell 46:8191–8208"
+  },
+  {
+   "n": 42,
+   "key": "1287_CR42",
+   "doi": "10.26434/chemrxiv.15001617",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ibrahim H et al. MolDockLab: a data-driven workflow for balanced consensus docking in hit identification (2026). https://doi.org/10.26434/chemrxiv.15001617"
+  },
+  {
+   "n": 43,
+   "key": "1287_CR43",
+   "doi": "10.1038/s42256-025-00993-0",
+   "author": "S Gu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Gu S et al (2025) Benchmarking AI-powered docking methods from the perspective of virtual screening. Nat Mach Intell 7:509–520"
+  },
+  {
+   "n": 44,
+   "key": "1287_CR44",
+   "doi": "10.1021/acs.jcim.8b00545",
+   "author": "M Su",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Su M et al (2019) Comparative assessment of scoring functions: The CASF-2016 Update. J Chem Inf Model 59:895–913. https://doi.org/10.1021/acs.jcim.8b00545"
+  },
+  {
+   "n": 45,
+   "key": "1287_CR45",
+   "doi": "10.1021/acs.jcim.1c00292",
+   "author": "V-K Tran-Nguyen",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Tran-Nguyen V-K, Bret G, Rognan D (2021) True accuracy of fast scoring functions to predict high-throughput screening data from docking poses: the simpler the better. J Chem Inf Model 61:2788–2797. https://doi.org/10.1021/acs.jcim.1c00292"
+  },
+  {
+   "n": 46,
+   "key": "1287_CR46",
+   "doi": "10.1021/acs.jcim.4c01133",
+   "author": "GA Landrum",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Landrum GA, Braun J, Katzberger P, Lehner MT, Riniker S (2024) Lwreg: a lightweight system for chemical registration and data storage. J Chem Inf Model. https://doi.org/10.1021/acs.jcim.4c01133"
+  },
+  {
+   "n": 47,
+   "key": "1287_CR47",
+   "doi": "10.1038/s43588-023-00511-5",
+   "author": "X Zhang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhang X et al (2023) Efficient and accurate large library ligand docking with KarmaDock. Nat Comput Sci 3:789–804."
+  },
+  {
+   "n": 48,
+   "key": "1287_CR48",
+   "doi": "10.1038/s41467-024-48837-6",
+   "author": "P Bryant",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Bryant P, Kelkar A, Guljas A, Clementi C, Noé F (2024) Structure prediction of protein-ligand complexes from sequence information with Umol. Nat Commun 15:4536"
+  },
+  {
+   "n": 49,
+   "key": "1287_CR49",
+   "doi": "10.1021/acs.jcim.3c01239",
+   "author": "T Sivula",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Sivula T et al (2023) Machine learning-boosted docking enables the efficient structure-based virtual screening of giga-scale enumerated chemical libraries. J Chem Inf Model 63:5773–5783. https://doi.org/10.1021/acs.jcim.3c01239"
+  },
+  {
+   "n": 50,
+   "key": "1287_CR50",
+   "doi": "10.1021/acscentsci.0c00229",
+   "author": "F Gentile",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Gentile F et al (2020) Deep docking: a deep learning platform for augmentation of structure based drug discovery. ACS Cent Sci 6:939–949. https://doi.org/10.1021/acscentsci.0c00229"
+  },
+  {
+   "n": 51,
+   "key": "1287_CR51",
+   "doi": "10.1186/s13321-020-00456-1",
+   "author": "AP Bento",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bento AP et al (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12:51. https://doi.org/10.1186/s13321-020-00456-1"
+  },
+  {
+   "n": 52,
+   "key": "1287_CR52",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "RDKit Developers. RDKit: Open-source cheminformatics (Q3 2023 Release). Zenodo (2023). https://zenodo.org/records/10099869"
+  },
+  {
+   "n": 53,
+   "key": "1287_CR53",
+   "doi": "10.1186/s13321-019-0358-3",
+   "author": "PJ Ropp",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Ropp PJ et al (2019) Gypsum-DL: an open-source program for preparing small-molecule libraries for structure-based virtual screening. J Cheminform 11:34. https://doi.org/10.1186/s13321-019-0358-3"
+  },
+  {
+   "n": 54,
+   "key": "1287_CR54",
+   "doi": "10.1093/nar/28.1.235",
+   "author": "HM Berman",
+   "year": "2000",
+   "title": "",
+   "unstructured": "Berman HM et al (2000) The Protein Data Bank. Nucleic Acids Res 28:235–242. https://doi.org/10.1093/nar/28.1.235"
+  },
+  {
+   "n": 55,
+   "key": "1287_CR55",
+   "doi": "10.1038/s41586-021-03819-2",
+   "author": "J Jumper",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jumper J et al (2021) Highly accurate protein structure prediction with AlphaFold. Nature 596:583–589"
+  },
+  {
+   "n": 56,
+   "key": "1287_CR56",
+   "doi": "10.1371/journal.pcbi.1005659",
+   "author": "P Eastman",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Eastman P et al (2017) OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol 13:e1005659. https://doi.org/10.1371/journal.pcbi.1005659"
+  },
+  {
+   "n": 57,
+   "key": "1287_CR57",
+   "doi": "10.1186/1758-2946-6-12",
+   "author": "S Bietz",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Bietz S, Urbaczek S, Schulz B, Rarey M (2014) Protoss: a holistic approach to predict tautomers and protonation states in protein-ligand complexes. J Cheminform 6:12. https://doi.org/10.1186/1758-2946-6-12"
+  },
+  {
+   "n": 58,
+   "key": "1287_CR58",
+   "doi": "10.1186/s13321-015-0067-5",
+   "author": "WP Feinstein",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Feinstein WP, Brylinski M (2015) Calculating an optimal box size for ligand docking and virtual screening against experimental and predicted binding pockets. J Cheminform 7:18. https://doi.org/10.1186/s13321-015-0067-5"
+  },
+  {
+   "n": 59,
+   "key": "1287_CR59",
+   "doi": "10.1093/bioinformatics/bts310",
+   "author": "A Volkamer",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Volkamer A, Kuhn D, Rippmann F, Rarey M (2012) DoGSiteScorer: a web server for automatic binding site prediction, analysis and druggability assessment. Bioinformatics 28:2074–2075. https://doi.org/10.1093/bioinformatics/bts310"
+  },
+  {
+   "n": 60,
+   "key": "1287_CR60",
+   "doi": "10.1093/nar/gkx333",
+   "author": "R Fährrolfes",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Fährrolfes R et al (2017) ProteinsPlus: a web portal for structure analysis of macromolecules. Nucleic Acids Res 45:W337–W343. https://doi.org/10.1093/nar/gkx333"
+  },
+  {
+   "n": 61,
+   "key": "1287_CR61",
+   "doi": "10.1038/s41598-017-15571-7",
+   "author": "NM Hassan",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Hassan NM, Alhossary AA, Mu Y, Kwoh C-K (2017) Protein-ligand blind docking using QuickVina-W with inter-process spatio-temporal integration. Sci Rep 7:15451"
+  },
+  {
+   "n": 62,
+   "key": "1287_CR62",
+   "doi": "10.1093/bioinformatics/btv082",
+   "author": "A Alhossary",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Alhossary A, Handoko SD, Mu Y, Kwoh C-K (2015) Fast, accurate, and reliable molecular docking with QuickVina 2. Bioinformatics 31:2214–2216. https://doi.org/10.1093/bioinformatics/btv082"
+  },
+  {
+   "n": 63,
+   "key": "1287_CR63",
+   "doi": "10.1021/ci800298z",
+   "author": "O Korb",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Korb O, Stützle T, Exner TE (2009) Empirical scoring functions for advanced protein-ligand docking with PLANTS. J Chem Inf Model 49:84–96"
+  },
+  {
+   "n": 64,
+   "key": "1287_CR64",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Buttenschoen M, Morris G M, Deane CM (2023) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. http://arxiv.org/abs/2308.05777. ArXiv:2308.05777 [physics, q-bio]"
+  },
+  {
+   "n": 65,
+   "key": "1287_CR65",
+   "doi": "10.1021/acs.jcim.1c00737",
+   "author": "C Yang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Yang C, Zhang Y (2021) Lin_f9: A linear empirical scoring function for protein-ligand docking. J Chem Inf Model 61:4630–4644. https://doi.org/10.1021/acs.jcim.1c00737"
+  },
+  {
+   "n": 66,
+   "key": "1287_CR66",
+   "doi": "10.1371/journal.pone.0155183",
+   "author": "R Quiroga",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Quiroga R, Villarreal MA (2016) Vinardo: a scoring function based on autodock vina improves scoring, docking, and virtual screening. PLoS ONE 11:e0155183. https://doi.org/10.1371/journal.pone.0155183"
+  },
+  {
+   "n": 67,
+   "key": "1287_CR67",
+   "doi": "10.1093/bioinformatics/btaa748",
+   "author": "M Kadukova",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kadukova M, Machado KS, Chacón P, Grudinin S (2021) KORP-PL: a coarse-grained knowledge-based scoring function for protein-ligand interactions. Bioinformatics 37:943–950"
+  },
+  {
+   "n": 68,
+   "key": "1287_CR68",
+   "doi": "10.1007/s10822-017-0068-8",
+   "author": "M Kadukova",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Kadukova M, Grudinin S (2017) Convex-PL: a novel knowledge-based potential for protein-ligand interactions deduced from structural databases using convex optimization. J Comput Aided Mol Des 31:943–958. https://doi.org/10.1007/s10822-017-0068-8"
+  },
+  {
+   "n": 69,
+   "key": "1287_CR69",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kadukova M, Chupin V, Grudinin S (2021) Convex-PLR – Revisiting affinity predictions and virtual screening using physics-informed machine learning. https://www.biorxiv.org/content/10.1101/2021.09.13.460049v1. Pages: 2021.09.13.460049 Section: New Results"
+  },
+  {
+   "n": 70,
+   "key": "1287_CR70",
+   "doi": "10.1038/srep46710",
+   "author": "M Wójcikowski",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Wójcikowski M, Ballester PJ, Siedlecki P (2017) Performance of machine-learning scoring functions in structure-based virtual screening. Sci Rep 7:46710"
+  },
+  {
+   "n": 71,
+   "key": "1287_CR71",
+   "doi": "10.1016/j.jare.2022.07.001",
+   "author": "M McGibbon",
+   "year": "2023",
+   "title": "",
+   "unstructured": "McGibbon M, Money-Kyrle S, Blay V, Houston DR (2023) SCORCH: Improving structure-based virtual screening with machine learning classifiers, data augmentation, and uncertainty estimation. J Adv Res 46:135–147"
+  },
+  {
+   "n": 72,
+   "key": "1287_CR72",
+   "doi": "10.1021/ci100244v",
+   "author": "JD Durrant",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Durrant JD, McCammon JA (2010) NNScore: a neural-network-based scoring function for the characterization of protein-ligand complexes. J Chem Inf Model 50:1865–1871"
+  },
+  {
+   "n": 73,
+   "key": "1287_CR73",
+   "doi": "10.1371/journal.pone.0038086",
+   "author": "S Liu",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Liu S, Fu R, Zhou L-H, Chen S-P (2012) Application of consensus scoring and principal component analysis for virtual screening against $$\\beta$$-Secretase (BACE-1). PLoS ONE 7:e38086. https://doi.org/10.1371/journal.pone.0038086"
+  },
+  {
+   "n": 74,
+   "key": "1287_CR74",
+   "doi": "10.1038/s41598-019-41594-3",
+   "author": "K Palacio-Rodríguez",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Palacio-Rodríguez K, Lans I, Cavasotto CN, Cossio P (2019) Exponential consensus ranking improves the outcome in docking and receptor ensemble docking. Sci Rep 9:5142"
+  },
+  {
+   "n": 75,
+   "key": "1287_CR75",
+   "doi": "10.1093/bioinformatics/btab080",
+   "author": "F Imrie",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Imrie F, Bradley AR, Deane CM (2021) Generating property-matched decoy molecules using deep learning. Bioinformatics 37:2134–2141. https://doi.org/10.1093/bioinformatics/btab080"
+  },
+  {
+   "n": 76,
+   "key": "1287_CR76",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Streamlit $$\\bullet$$ A faster way to build and share data apps (2021). https://streamlit.io/"
+  },
+  {
+   "n": 77,
+   "key": "1287_CR77",
+   "doi": "10.1021/ci600426e",
+   "author": "J-F Truchon",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods:? Good and bad metrics for the “Early Recognition’’ problem. J Chem Inf Model 47:488–508. https://doi.org/10.1021/ci600426e"
+  },
+  {
+   "n": 78,
+   "key": "1287_CR78",
+   "doi": "10.1186/s13321-020-00455-2",
+   "author": "R Meli",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Meli R, Biggin PC (2020) spyrmsd: symmetry-corrected RMSD calculations in Python. J Cheminform 12:49. https://doi.org/10.1186/s13321-020-00455-2"
+  },
+  {
+   "n": 79,
+   "key": "1287_CR79",
+   "doi": "10.1039/d3sc04185a",
+   "author": "M Buttenschoen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Buttenschoen M, Morris GM, Deane CM (2024) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. Chem Sci 15:3130–3139"
+  },
+  {
+   "n": 80,
+   "key": "1287_CR80",
+   "doi": "10.1186/1758-2946-3-33",
+   "author": "NM O’Boyle",
+   "year": "2011",
+   "title": "",
+   "unstructured": "O’Boyle NM et al (2011) Open Babel: An open chemical toolbox. J Cheminform 3:33"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2130479394",
+   "doi": "10.1093/nar/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helen Miriam Berman",
+    "J Westbrook",
+    "Z Feng",
+    "G Gilliland",
+    "Talapady N. Bhat",
+    "H Weissig",
+    "I N Shindyalov",
+    "P E Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134967712",
+   "doi": "10.1002/jcc.21334",
+   "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oleg Trott",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105668062",
+   "doi": "10.1002/jcc.21256",
+   "title": "AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Garrett M. Morris",
+    "Ruth Huey",
+    "William M. Lindstrom Jr.",
+    "Michel F. Sanner",
+    "Richard K. Belew",
+    "David S. Goodsell",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169678694",
+   "doi": "10.1186/1758-2946-3-33",
+   "title": "Open Babel: An open chemical toolbox",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Noel M. O’Boyle",
+    "Michael Banck",
+    "Craig A James",
+    "Chris Morley",
+    "Tim Vandermeersch",
+    "Geoffrey Hutchison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985588649",
+   "doi": "10.1021/jm0306430",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Jay L. Banks",
+    "Robert B. Murphy",
+    "Thomas A. Halgren",
+    "Jasna J. Klicic",
+    "Daniel T. Mainz",
+    "Matthew P. Repasky",
+    "Eric H. Knoll",
+    "Mee Y. Shelley",
+    "Jason K. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949223833",
+   "doi": "10.1371/journal.pcbi.1005659",
+   "title": "OpenMM 7: Rapid development of high performance algorithms for molecular dynamics",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peter K. Eastman",
+    "Jason Swails",
+    "John D. Chodera",
+    "Robert T. McGibbon",
+    "Yutong Zhao",
+    "Kyle A. Beauchamp",
+    "Lee‐Ping Wang",
+    "Andrew C. Simmonett",
+    "Matthew P. Harrigan",
+    "Chaya Stern"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968319881",
+   "doi": "10.1021/jm300687e",
+   "title": "Directory of Useful Decoys, Enhanced (DUD-E): Better Ligands and Decoys for Better Benchmarking",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael M. Mysinger",
+    "Michael Carchia",
+    "John J. Irwin",
+    "Brian K. Shoichet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121895929",
+   "doi": "10.1021/jm050362n",
+   "title": "A Critical Assessment of Docking Programs and Scoring Functions",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gregory L. Warren",
+    "C. Webster Andrews",
+    "Anna‐Maria Capelli",
+    "Brian Clarke",
+    "Judith M. LaLonde",
+    "Millard H. Lambert",
+    "Mika Lindvall",
+    "Neysa Nevins",
+    "Simon F. Semus",
+    "Stefan Senger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988437166",
+   "doi": "10.1021/ci800298z",
+   "title": "Empirical Scoring Functions for Advanced Protein−Ligand Docking with PLANTS",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oliver Korb",
+    "Thomas Stützle",
+    "Thomas E. Exner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031390939",
+   "doi": "10.2174/1568026614666140929124445",
+   "title": "Structure-Based Virtual Screening for Drug Discovery: Principles, Applications and Recent Advances",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Evanthia Lionta",
+    "George M. Spyrou",
+    "Demetrios K. Vassilatis",
+    "Zoe Cournia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028629022",
+   "doi": "10.1021/ci300604z",
+   "title": "Lessons Learned in Empirical Scoring with smina from the CSAR 2011 Benchmarking Exercise",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Ryan Koes",
+    "Matthew P. Baumgartner",
+    "Carlos Jaime Camacho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042110087",
+   "doi": "10.1021/ci600426e",
+   "title": "Evaluating Virtual Screening Methods: Good and Bad Metrics for the “Early Recognition” Problem",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean‐François Truchon",
+    "Christopher I. Bayly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3082081167",
+   "doi": "10.1186/s13321-020-00456-1",
+   "title": "An open source chemical structure curation pipeline using RDKit",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "A. Patrícia Bento",
+    "Anne Hersey",
+    "Eloy Félix",
+    "Gregory A. Landrum",
+    "Anna Gaulton",
+    "Francis L. Atkinson",
+    "Louisa J. Bellis",
+    "Marleen De Veij",
+    "Andrew R. Leach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902812092",
+   "doi": "10.1021/acs.jcim.8b00545",
+   "title": "Comparative Assessment of Scoring Functions: The CASF-2016 Update",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minyi Su",
+    "Qifan Yang",
+    "Yu Du",
+    "Guoqin Feng",
+    "Zhihai Liu",
+    "Yan Li",
+    "Renxiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071717945",
+   "doi": "10.1021/jm990352k",
+   "title": "Consensus Scoring: A Method for Obtaining Improved Hit Rates from Docking Databases of Three-Dimensional Structures into Proteins",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul S. Charifson",
+    "Joseph J. Corkery",
+    "Mark A. Murcko",
+    "W. Patrick Walters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044444984",
+   "doi": "10.1371/journal.pcbi.1003571",
+   "title": "rDock: A Fast, Versatile and Open Source Program for Docking Ligands to Proteins and Nucleic Acids",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sergio Ruiz Carmona",
+    "Daniel Álvarez-García",
+    "Nicolas Foloppe",
+    "A. Beatriz Garmendia-Doval",
+    "Szilveszter Juhos",
+    "Peter Schmidtke",
+    "Xavier Barril",
+    "Roderick E. Hubbard",
+    "Sam Morley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163816950",
+   "doi": "10.1093/bioinformatics/bts310",
+   "title": "DoGSiteScorer: a web server for automatic binding site prediction, analysis and druggability assessment",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrea Volkamer",
+    "Daniel Kühn",
+    "Friedrich Rippmann",
+    "Matthias Rarey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587598315",
+   "doi": "10.1021/acs.accounts.6b00491",
+   "title": "Forging the Basis for Developing Protein–Ligand Interaction Scoring Functions",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhihai Liu",
+    "Minyi Su",
+    "Li Han",
+    "Jie Liu",
+    "Qifan Yang",
+    "Yan Li",
+    "Renxiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794774007",
+   "doi": "10.1016/j.bpj.2018.02.038",
+   "title": "Ensemble Docking in Drug Discovery",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rommie Elizabeth Amaro",
+    "Jerome Y. Baudry",
+    "John D. Chodera",
+    "Özlem Demir",
+    "James Andrew McCammon",
+    "Yinglong Miao",
+    "Jeremy C. Smith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2921473648",
+   "doi": "10.1007/s12539-019-00327-w",
+   "title": "An Overview of Scoring Functions Used for Protein–Ligand Interactions in Molecular Docking",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jin Li",
+    "Ailing Fu",
+    "Le Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108389384",
+   "doi": "10.1093/bioinformatics/btv082",
+   "title": "Fast, accurate, and reliable molecular docking with QuickVina 2",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Amr Alhossary",
+    "Stephanus Daniel Handoko",
+    "Yuguang Mu",
+    "Chee Keong Kwoh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027975282",
+   "doi": "10.1021/acscentsci.0c00229",
+   "title": "Deep Docking: A Deep Learning Platform for Augmentation of Structure Based Drug Discovery",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Francesco Gentile",
+    "Vibudh Agrawal",
+    "Michael Hsing",
+    "Anh‐Tien Ton",
+    "Fuqiang Ban",
+    "Ulf Norinder",
+    "Martin Edwin Gleave",
+    "Artem R Cherkasov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2388080941",
+   "doi": "10.1371/journal.pone.0155183",
+   "title": "Vinardo: A Scoring Function Based on Autodock Vina Improves Scoring, Docking, and Virtual Screening",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rodrigo Quiroga",
+    "Marcos Ariel Villarreal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2608559058",
+   "doi": "10.1038/srep46710",
+   "title": "Performance of machine-learning scoring functions in structure-based virtual screening",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maciej Wójcikowski",
+    "Pedro J. Ballester",
+    "Pawel S. Siedlecki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768092025",
+   "doi": "10.1038/s41598-017-15571-7",
+   "title": "Protein-Ligand Blind Docking Using QuickVina-W With Inter-Process Spatio-Temporal Integration",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nafisa M. Hassan",
+    "Amr Alhossary",
+    "Yuguang Mu",
+    "Chee Keong Kwoh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015572666",
+   "doi": "10.1021/acs.jcim.0c00155",
+   "title": "LIT-PCBA: An Unbiased Data Set for Machine Learning and Virtual Screening",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Viet‐Khoa Tran‐Nguyen",
+    "Célien Jacquemard",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073021822",
+   "doi": "10.1021/ci500731a",
+   "title": "Classification of Current Scoring Functions",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Liu",
+    "Renxiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2052666656",
+   "doi": "10.1021/ci300399w",
+   "title": "Consensus Docking: Improving the Reliability of Docking in a Virtual Screening Context",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Douglas R. Houston",
+    "Malcolm D. Walkinshaw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2610550630",
+   "doi": "10.1093/nar/gkx333",
+   "title": "ProteinsPlus: a web portal for structure analysis of macromolecules",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rainer Fährrolfes",
+    "Stefan Bietz",
+    "Florian Flachsenberg",
+    "Agnes Meyder",
+    "Eva Nittinger",
+    "Thomas Otto",
+    "Andrea Volkamer",
+    "Matthias Rarey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1606947757",
+   "doi": "10.1186/s13321-015-0067-5",
+   "title": "Calculating an optimal box size for ligand docking and virtual screening against experimental and predicted binding pockets",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Pan Feinstein",
+    "Michał Bryliński"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2030686695",
+   "doi": "10.1021/ci010025x",
+   "title": "How Does Consensus Scoring Work for Virtual Library Screening? An Idealized Computer Experiment",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Renxiao Wang",
+    "Shaomeng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2030286884",
+   "doi": "10.1021/ci100244v",
+   "title": "NNScore: A Neural-Network-Based Scoring Function for the Characterization of Protein−Ligand Complexes",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jacob D. Durrant",
+    "James Andrew McCammon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079331631",
+   "doi": "10.1021/ci400115b",
+   "title": "Evaluation and Optimization of Virtual Screening Workflows with DEKOIS 2.0 – A Public Library of Challenging Docking Benchmark Sets",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Matthias R. Bauer",
+    "Tamer M. Ibrahim",
+    "Simon Vogel",
+    "Frank M. Boeckler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000350990",
+   "doi": "10.1371/journal.pone.0075992",
+   "title": "Ligand Pose and Orientational Sampling in Molecular Docking",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ryan G. Coleman",
+    "Michael Carchia",
+    "Teague Sterling",
+    "John J. Irwin",
+    "Brian K. Shoichet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100598991",
+   "doi": "10.1186/1758-2946-6-12",
+   "title": "Protoss: a holistic approach to predict tautomers and protonation states in protein-ligand complexes",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stefan Bietz",
+    "Sascha Urbaczek",
+    "Benjamin Schulz",
+    "Matthias Rarey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2925328267",
+   "doi": "10.1038/s41598-019-41594-3",
+   "title": "Exponential consensus ranking improves the outcome in docking and receptor ensemble docking",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Karen Palacio‐Rodríguez",
+    "Isaías Lans",
+    "Claudio N. Cavasotto",
+    "Pilar Cossio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3081528324",
+   "doi": "10.1186/s13321-020-00455-2",
+   "title": "spyrmsd: symmetry-corrected RMSD calculations in Python",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rocco Meli",
+    "Philip Charles Biggin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2916487223",
+   "doi": "10.1021/acs.jcim.8b00673",
+   "title": "Improved Method of Structure-Based Virtual Screening via Interaction-Energy-Based Learning",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nobuaki Yasuo",
+    "Masakazu Sekijima"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128405656",
+   "doi": "10.1093/bioinformatics/btab080",
+   "title": "Generating property-matched decoy molecules using deep learning",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fergus Imrie",
+    "Anthony R Bradley",
+    "Charlotte Mary Deane"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947285137",
+   "doi": "10.1186/s13321-019-0358-3",
+   "title": "Gypsum-DL: an open-source program for preparing small-molecule libraries for structure-based virtual screening",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick J. Ropp",
+    "Jacob O. Spiegel",
+    "Jennifer L. Walker",
+    "Harrison Green",
+    "Guillermo A. Morales",
+    "Katherine A. Milliken",
+    "John J. Ringe",
+    "Jacob D. Durrant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2915888820",
+   "doi": "10.1088/1755-1315/218/1/012143",
+   "title": "Using LeDock as a docking tool for computational drug design",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ni Liu",
+    "Zhibin Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075673943",
+   "doi": "10.1002/jcc.21642",
+   "title": "VoteDock: Consensus docking method for prediction of protein–ligand interactions",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dariusz M. Plewczynski",
+    "Michał Łaźniewski",
+    "Marcin von Grotthuss",
+    "Leszek Rychlewski",
+    "Krzysztof Ginalski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078819180",
+   "doi": "10.1021/ci050296y",
+   "title": "The Use of Consensus Scoring in Ligand-Based Virtual Screening",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Christian Baber",
+    "William A. Shirley",
+    "Yinghong Gao",
+    "Miklós Fehér"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2085817863",
+   "doi": "10.1016/j.ymeth.2014.10.019",
+   "title": "Structure based virtual screening to discover putative drug candidates: Necessary considerations and successful case studies",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohd Danishuddin",
+    "Asad Ullah Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963729354",
+   "doi": "10.3389/fphar.2019.00924",
+   "title": "Improving the Virtual Screening Ability of Target-Specific Scoring Functions Using Deep Learning Methods",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dingyan Wang",
+    "Chen Cui",
+    "Xiaoyu Ding",
+    "Zhaoping Xiong",
+    "Mingyue Zheng",
+    "Xiaomin Luo",
+    "Hualiang Jiang",
+    "Kaixian Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984981677",
+   "doi": "10.1371/journal.pone.0038086",
+   "title": "Application of Consensus Scoring and Principal Component Analysis for Virtual Screening against β-Secretase (BACE-1)",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shu Liu",
+    "Rao Fu",
+    "Lihua Zhou",
+    "Shengping Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3080969562",
+   "doi": "10.1093/bioinformatics/btaa748",
+   "title": "KORP-PL: a coarse-grained knowledge-based scoring function for protein–ligand interactions",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Maria Kadukova",
+    "Karina Machado",
+    "Pablo Chacón",
+    "Sergei Grudinin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2753976923",
+   "doi": "10.1007/s10822-017-0068-8",
+   "title": "Convex-PL: a novel knowledge-based potential for protein-ligand interactions deduced from structural databases using convex optimization",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maria Kadukova",
+    "Sergei Grudinin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970709106",
+   "doi": "10.1021/acs.jcim.9b00343",
+   "title": "CompScore: Boosting Structure-Based Virtual Screening Performance by Incorporating Docking Scoring Function Components into Consensus Scoring",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yunierkis Pérez‐Castillo",
+    "Stellamaris Sotomayor-Burneo",
+    "Karina Jimenes-Vargas",
+    "Mario González",
+    "Maykel Cruz‐Monteagudo",
+    "Vinicio Armijos‐Jaramillo",
+    "M. Natália D. S. Cordeiro",
+    "Fernanda Borges",
+    "Aminael Sánchez‐Rodríguez",
+    "Eduardo Tejera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2978652919",
+   "doi": "10.1007/s10822-019-00227-7",
+   "title": "Assessing and improving the performance of consensus docking strategies using the DockBox package",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jordane Preto",
+    "Francesco Gentile"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177828909",
+   "doi": "10.1038/s41586-021-03819-2",
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "John Jumper",
+    "Richard Evans",
+    "Alexander Pritzel",
+    "Tim Green",
+    "Michael Figurnov",
+    "Olaf Ronneberger",
+    "Kathryn Tunyasuvunakool",
+    "Russ Bates",
+    "Augustin Žídek",
+    "Anna Potapenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168436232",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jérôme Eberhardt",
+    "Diogo Santos‐Martins",
+    "Andreas F. Tillack",
+    "Stefano Forli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168430821",
+   "doi": "10.1186/s13321-021-00522-2",
+   "title": "GNINA 1.0: molecular docking with deep learning",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrew T. McNutt",
+    "Paul G. Francoeur",
+    "Rishal Aggarwal",
+    "Tomohide Masuda",
+    "Rocco Meli",
+    "Matthew Ragoza",
+    "Jocelyn Sunseri",
+    "David Ryan Koes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389696354",
+   "doi": "10.1039/d3sc04185a",
+   "title": "PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Buttenschoen",
+    "Garrett M. Morris",
+    "Charlotte Mary Deane"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200139236",
+   "doi": "10.1021/acs.jmedchem.1c01830",
+   "title": "InteractionGraphNet: A Novel and Efficient Deep Graph Representation Learning Framework for Accurate Protein–Ligand Interaction Predictions",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dejun Jiang",
+    "Chang‐Yu Hsieh",
+    "Zhenxing Wu",
+    "Yu Kang",
+    "Jike Wang",
+    "Ercheng Wang",
+    "Ben Liao",
+    "Chao Shen",
+    "Lei Xu",
+    "Jian Feng Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289518623",
+   "doi": "10.1021/acs.jmedchem.2c00991",
+   "title": "Boosting Protein–Ligand Binding Pose Prediction and Virtual Screening Based on Residue–Atom Distance Likelihood Potential and Graph Transformer",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chao Shen",
+    "Xujun Zhang",
+    "Yafeng Deng",
+    "Junbo Gao",
+    "Dong Wang",
+    "Lei Xu",
+    "Peichen Pan",
+    "Tingjun Hou",
+    "Yu Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386976834",
+   "doi": "10.1038/s43588-023-00511-5",
+   "title": "Efficient and accurate large library ligand docking with KarmaDock",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xujun Zhang",
+    "Odin Zhang",
+    "Chao Shen",
+    "Wanglin Qu",
+    "Shicheng Chen",
+    "Hanqun Cao",
+    "Yu Kang",
+    "Zhe Wang",
+    "Ercheng Wang",
+    "Jintu Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399070999",
+   "doi": "10.1038/s41467-024-48837-6",
+   "title": "Structure prediction of protein-ligand complexes from sequence information with Umol",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick Bryant",
+    "Atharva Kelkar",
+    "Andrea Guljas",
+    "Cecilia Clementi",
+    "Frank Noé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407549886",
+   "doi": "10.1038/s42256-025-00993-0",
+   "title": "Benchmarking AI-powered docking methods from the perspective of virtual screening",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shukai Gu",
+    "Chao Shen",
+    "Xujun Zhang",
+    "Huiyong Sun",
+    "Heng Cai",
+    "Hao Luo",
+    "Huifeng Zhao",
+    "Bo Liu",
+    "Hongyan Du",
+    "Yihao Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383099422",
+   "doi": "10.1039/d3sc02044d",
+   "title": "A generalized protein–ligand scoring framework with balanced scoring, docking, ranking and screening powers",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chao Shen",
+    "Xujun Zhang",
+    "Chang‐Yu Hsieh",
+    "Yafeng Deng",
+    "Dong Wang",
+    "Lei Xu",
+    "Jian Wu",
+    "Dan Li",
+    "Yu Kang",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283824315",
+   "doi": "10.1093/bioinformatics/btac452",
+   "title": "DockingPie: a consensus docking plugin for PyMOL",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Serena Rosignoli",
+    "Alessandro Paiardini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319915126",
+   "doi": "10.1093/bib/bbad047",
+   "title": "Dockey: a modern integrated tool for large-scale molecular docking and virtual screening",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lianming Du",
+    "Chaoyue Geng",
+    "Qianglin Zeng",
+    "Ting Lin Huang",
+    "Jie Tang",
+    "Yiwen Chu",
+    "Kelei Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396877733",
+   "doi": "10.1109/tpami.2024.3400515",
+   "title": "Interaction-Based Inductive Bias in Graph Neural Networks: Enhancing Protein-Ligand Binding Affinity Predictions From 3D Structures",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ziduo Yang",
+    "Weihe Zhong",
+    "Qiujie Lv",
+    "Tiejun Dong",
+    "Guanxing Chen",
+    "Calvin Yu‐Chian Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212543990",
+   "doi": "10.1186/s13321-021-00563-7",
+   "title": "DockStream: a docking wrapper to enhance de novo molecular design",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeff Guo",
+    "Jon Paul Janet",
+    "Matthias R. Bauer",
+    "Eva Nittinger",
+    "Kathryn A. Giblin",
+    "Kostas Papadopoulos",
+    "Alexey Voronov",
+    "Atanas Patronov",
+    "Ola Engkvist",
+    "Christian Margreitter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386346641",
+   "doi": "10.1021/acs.jcim.3c01239",
+   "title": "Machine Learning-Boosted Docking Enables the Efficient Structure-Based Virtual Screening of Giga-Scale Enumerated Chemical Libraries",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Toni Sivula",
+    "Laxman Yetukuri",
+    "Tuomo Kalliokoski",
+    "Heikki Käsnänen",
+    "Antti Poso",
+    "Ina Pöhner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318686650",
+   "doi": "10.1021/acsomega.2c07619",
+   "title": "MetaDOCK: A Combinatorial Molecular Docking Approach",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Izaz Monir Kamal",
+    "Saikat Chakrabarti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172303648",
+   "doi": "10.1021/acs.jcim.1c00292",
+   "title": "True Accuracy of Fast Scoring Functions to Predict High-Throughput Screening Data from Docking Poses: The Simpler the Better",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Viet‐Khoa Tran‐Nguyen",
+    "Guillaume Bret",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4287448187",
+   "doi": "10.1016/j.jare.2022.07.001",
+   "title": "SCORCH: Improving structure-based virtual screening with machine learning classifiers, data augmentation, and uncertainty estimation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miles McGibbon",
+    "Sam Money-Kyrle",
+    "Vincent Blay",
+    "Douglas R. Houston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388132002",
+   "doi": "10.1186/s13321-023-00772-2",
+   "title": "EasyDock: customizable and scalable docking tool",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guzel Minibaeva",
+    "Aleksandra Ivanová",
+    "Павел Геннадьевич Полищук"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197608823",
+   "doi": "10.1021/acs.jcim.1c00737",
+   "title": "Lin_F9: A Linear Empirical Scoring Function for Protein–Ligand Docking",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chao Yang",
+    "Yingkai Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392242468",
+   "doi": "10.1021/acs.jcim.3c01982",
+   "title": "ESSENCE-Dock: A Consensus-Based Approach to Enhance Virtual Screening Enrichment in Drug Discovery",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jochem Nelen",
+    "Miguel Carmena‐Bargueño",
+    "Carlos Martínez-Cortés",
+    "Alejandro Rodríguez Martínez",
+    "José Manuel Villalgordo-Soto",
+    "Horacio Pérez‐Sánchez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3200170115",
+   "doi": "10.1016/j.jmgm.2021.108023",
+   "title": "dockECR: Open consensus docking and ranking protocol for virtual screening of small molecules",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rodrigo Ochoa",
+    "Karen Palacio‐Rodríguez",
+    "Camila Mara Clemente",
+    "Natalia S. Adler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313552198",
+   "doi": "10.1021/acs.jcim.2c00919",
+   "title": "ChemFlow─From 2D Chemical Libraries to Protein–Ligand Binding Free Energies",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Diego E. B. Gomes",
+    "Katia Galentino",
+    "Marion Sisquellas",
+    "Luca Monari",
+    "Cédric Bouysset",
+    "Marco Cecchini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220909721",
+   "doi": "10.21105/joss.03950",
+   "title": "pyscreener: A Python Wrapper for Computational Docking Software",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "David Graff",
+    "Connor W. Coley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401428499",
+   "doi": "10.1021/acs.jcim.4c01133",
+   "title": "lwreg: A Lightweight System for Chemical Registration and Data Storage",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gregory A. Landrum",
+    "Jessica Braun",
+    "Paul Katzberger",
+    "Marc Thierry Lehner",
+    "Sereina Riniker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199082669",
+   "doi": "10.1101/2021.09.13.460049",
+   "title": "Convex-PL R – Revisiting affinity predictions and virtual screening using physics-informed machine learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maria Kadukova",
+    "Vladimir Chupin",
+    "Sergei Grudinin"
+   ]
+  }
+ ]
+}

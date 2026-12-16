@@ -1,0 +1,803 @@
+{
+ "doi": "10.1186/s41239-026-00632-7",
+ "key": "10.1186_s41239-026-00632-7",
+ "field": "education",
+ "journal": "International Journal of Educational Technology in Higher Education",
+ "title": "Effects of question-chain prompting on self-regulated learning, metacognition, and achievement in a generative AI environment",
+ "publication_date": "2026-10-23",
+ "authors": [
+  "Xiuyu Lin",
+  "Shan Li",
+  "Yijing Zhu",
+  "Hang Ju",
+  "Guozhu Ding"
+ ],
+ "openalex_id": "https://openalex.org/W7223216598",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://link.springer.com/content/pdf/10.1186/s41239-026-00632-7.pdf",
+ "words": 9075,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "632_CR1",
+   "doi": "10.1037/0022-0663.96.3.523",
+   "author": "R Azevedo",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Azevedo, R., & Cromley, J. G. (2004). Does training on self-regulated learning facilitate students’ learning with hypermedia? Journal of Educational Psychology, 96(3), 523."
+  },
+  {
+   "n": 2,
+   "key": "632_CR2",
+   "doi": "10.1007/s11251-011-9167-4",
+   "author": "M Bannert",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Bannert, M., & Reimann, P. (2012). Supporting self-regulated hypermedia learning through prompts. Instructional Science, 40(1), 193–211."
+  },
+  {
+   "n": 3,
+   "key": "632_CR3",
+   "doi": "10.1191/1478088706qp063oa",
+   "author": "V Braun",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101."
+  },
+  {
+   "n": 4,
+   "key": "632_CR4",
+   "doi": "",
+   "author": "CY Chang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chang, C. Y., Yang, C. L., Jen, H. J., Ogata, H., & Hwang, G. H. (2024). Facilitating nursing and health education by incorporating ChatGPT into learning designs. Educational Technology & Society, 27(1), 215–230."
+  },
+  {
+   "n": 5,
+   "key": "632_CR5",
+   "doi": "10.1080/00461520.2014.965823",
+   "author": "MTH Chi",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Chi, M. T. H., & Wylie, R. (2014). The ICAP framework: Linking cognitive engagement to active learning outcomes. Educational Psychologist, 49(4), 219–243."
+  },
+  {
+   "n": 6,
+   "key": "632_CR6",
+   "doi": "10.1080/03057260701828101",
+   "author": "C Chin",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Chin, C., & Osborne, J. (2008). Students’ questions: a potential resource for teaching and learning science. Studies in Science Education, 44(1), 1–39."
+  },
+  {
+   "n": 7,
+   "key": "632_CR7",
+   "doi": "10.1016/j.compedu.2023.104967",
+   "author": "A Darvishi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Darvishi, A., Khosravi, H., Sadiq, S., Gašević, D., & Siemens, G. (2024). Impact of AI assistance on student agency. Computers & Education, 210, 104967."
+  },
+  {
+   "n": 8,
+   "key": "632_CR8",
+   "doi": "10.1016/j.compedu.2024.105224",
+   "author": "R Deng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Deng, R., Jiang, M., Yu, X., Lu, Y., & Liu, S. (2025). Does ChatGPT enhance student learning? A systematic review and meta-analysis of experimental studies. Computers & Education, 227, 105224."
+  },
+  {
+   "n": 9,
+   "key": "632_CR9",
+   "doi": "10.1016/j.tate.2026.105585",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ding, G., Ou, Y., & Li, S. (2026). ChatGPT-generated feedback versus teacher feedback in pre-service teachers’ instructional design development: a quasi-experimental study. Teaching and Teacher Education, 1–9."
+  },
+  {
+   "n": 10,
+   "key": "632_CR10",
+   "doi": "10.1111/bjet.13544",
+   "author": "Y Fan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. British Journal of Educational Technology, 56(2), 489–530."
+  },
+  {
+   "n": 11,
+   "key": "632_CR11",
+   "doi": "10.1145/3785022.3785089",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gao, J., Li, S., Zhang, J., Li, S., & Wang, T. (2026). Investigating self-regulated learning sequences within a generative AI-based intelligent tutoring system. In LAK26: 16th International Learning Analytics and Knowledge Conference (LAK 2026) (pp. 905–911), Bergen, Norway. ACM, New York, NY, USA. https://doi.org/10.1145/3785022.3785089"
+  },
+  {
+   "n": 12,
+   "key": "632_CR12",
+   "doi": "10.3102/00028312031001104",
+   "author": "AC Graesser",
+   "year": "1994",
+   "title": "",
+   "unstructured": "Graesser, A. C., & Person, N. K. (1994). Question asking during tutoring. American Educational Research Journal, 31(1), 104–137."
+  },
+  {
+   "n": 13,
+   "key": "632_CR13",
+   "doi": "10.3102/003465430303953",
+   "author": "JA Greene",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Greene, J. A., & Azevedo, R. (2007). A theoretical review of Winne and Hadwin’s model of self-regulated learning: New perspectives and directions. Review of Educational Research, 77(3), 334–372."
+  },
+  {
+   "n": 14,
+   "key": "632_CR14",
+   "doi": "10.1007/s10639-025-13337-7",
+   "author": "H Güner",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Güner, H., & Er, E. (2025). AI in the classroom: Exploring students’ interaction with ChatGPT in programming learning. Education and Information Technologies, 30(9), 12681–12707."
+  },
+  {
+   "n": 15,
+   "key": "632_CR15",
+   "doi": "10.1016/j.lindif.2023.102274",
+   "author": "E Kasneci",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kasneci, E., Seßler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., Gasser, U., Groh, G., Günnemann, S., & Hüllermeier, E. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. Learning and Individual Differences, 103, 102274."
+  },
+  {
+   "n": 16,
+   "key": "632_CR16",
+   "doi": "10.3102/00028312031002338",
+   "author": "A King",
+   "year": "1994",
+   "title": "",
+   "unstructured": "King, A. (1994). Guiding knowledge construction in the classroom: Effects of teaching children how to question and how to explain. American Educational Research Journal, 31(2), 338–368."
+  },
+  {
+   "n": 17,
+   "key": "632_CR17",
+   "doi": "10.1007/s10212-021-00565-x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Li, S., & Lajoie, S. P. (2021). Cognitive engagement in self-regulated learning: an integrative model. European Journal of Psychology of Education, 1–20. https://doi.org/10.1007/s10212-021-00565-x"
+  },
+  {
+   "n": 18,
+   "key": "632_CR18",
+   "doi": "10.1016/j.lindif.2022.102144",
+   "author": "S Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Li, S., Zheng, J., Huang, X., & Xie, C. (2022). Self-regulated learning as a complex dynamical system: Examining students’ STEM learning in a simulation environment. Learning and Individual Differences, 95, 102144. https://doi.org/10.1016/j.lindif.2022.102144"
+  },
+  {
+   "n": 19,
+   "key": "632_CR19",
+   "doi": "10.1007/s10639-024-12981-9",
+   "author": "Y Li",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Li, Y., Sadiq, G., Qambar, G., & Zheng, P. (2025). The impact of students’ use of ChatGPT on their research skills: The mediating effects of autonomous motivation, engagement, and self-directed learning. Education and Information Technologies, 30(4), 4185–4216."
+  },
+  {
+   "n": 20,
+   "key": "632_CR20",
+   "doi": "",
+   "author": "Z Mou",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Mou, Z., Qin, M., & Zhu, F. (2025). Question-chain-driven personalized tutoring supported by large language models [In Chinese]. E-Education Research, 46(11), 92–99."
+  },
+  {
+   "n": 21,
+   "key": "632_CR21",
+   "doi": "10.1007/s10648-004-0006-x",
+   "author": "PR Pintrich",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Pintrich, P. R. (2004). A conceptual framework for assessing motivation and self-regulated learning in college students. Educational Psychology Review, 16(4), 385–407."
+  },
+  {
+   "n": 22,
+   "key": "632_CR22",
+   "doi": "10.1016/j.tics.2016.07.002",
+   "author": "EF Risko",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. Trends in Cognitive Sciences, 20(9), 676–688."
+  },
+  {
+   "n": 23,
+   "key": "632_CR23",
+   "doi": "10.3102/00346543066002181",
+   "author": "B Rosenshine",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Rosenshine, B., Meister, C., & Chapman, S. (1996). Teaching students to generate questions: A review of the intervention studies. Review of Educational Research, 66(2), 181–221."
+  },
+  {
+   "n": 24,
+   "key": "632_CR24",
+   "doi": "10.1006/ceps.1994.1033",
+   "author": "G Schraw",
+   "year": "1994",
+   "title": "",
+   "unstructured": "Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. Contemporary Educational Psychology, 19(4), 460–475."
+  },
+  {
+   "n": 25,
+   "key": "632_CR25",
+   "doi": "10.1186/s41239-024-00446-5",
+   "author": "D Sun",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Sun, D., Boudouaia, A., Zhu, C., & Li, Y. (2024). Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study. International Journal of Educational Technology in Higher Education, 21(1), 14."
+  },
+  {
+   "n": 26,
+   "key": "632_CR26",
+   "doi": "10.1186/s41239-026-00613-w",
+   "author": "X Tian",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Tian, X., Ayanwale, M. A., Molefi, R. R., Manchanda, P., Gençel, N., & Ogunjoun, B. O. (2026). Decoding symmetric and asymmetric pathways in generative AI learning adoption: a multi-method study. International Journal of Educational Technology in Higher Education, 23(1), 37."
+  },
+  {
+   "n": 27,
+   "key": "632_CR27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Vygotsky, L. S. (1978). Mind in society: the development of higher psychological processes, 86. Harvard University Press."
+  },
+  {
+   "n": 28,
+   "key": "632_CR28",
+   "doi": "",
+   "author": "H Wang",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Wang, H. (2010). Types and teaching functions of question chains: The case of chemistry teaching [In Chinese]. Educational Science Research, 5, 50–54."
+  },
+  {
+   "n": 29,
+   "key": "632_CR29",
+   "doi": "10.1016/j.compedu.2023.104924",
+   "author": "T Wang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Wang, T., Li, S., Tan, C., Zhang, J., & Lajoie, S. P. (2023). Cognitive load patterns affect temporal dynamics of self-regulated learning behaviors, metacognitive judgments, and learning achievements. Computers and Education. https://doi.org/10.1016/j.compedu.2023.104924"
+  },
+  {
+   "n": 30,
+   "key": "632_CR30",
+   "doi": "10.1016/j.chb.2007.09.009",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Winne, P. H., & Hadwin, A. F. (1998). Studying as self-regulated learning. In D. J. Hacker, J. Dunlosky, & A. C. Graesser (Eds.), Metacognition in educational theory and practice (pp. 277–304). Taylor & Francis. https://doi.org/10.1016/j.chb.2007.09.009"
+  },
+  {
+   "n": 31,
+   "key": "632_CR31",
+   "doi": "10.1111/j.1469-7610.1976.tb00381.x",
+   "author": "D Wood",
+   "year": "1976",
+   "title": "",
+   "unstructured": "Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100."
+  },
+  {
+   "n": 32,
+   "key": "632_CR32",
+   "doi": "10.1080/10494820.2025.2479162",
+   "author": "J Wu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wu, J., Wang, J., Lei, S., Wu, F., & Gao, X. (2025). The impact of metacognitive scaffolding on deep learning in a GenAI-supported learning environment. Interactive Learning Environments, 33(9), 5166–5183."
+  },
+  {
+   "n": 33,
+   "key": "632_CR33",
+   "doi": "10.1080/10494820.2025.2450659",
+   "author": "TC Yang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Yang, T. C., Hsu, Y. C., & Wu, J. Y. (2025). The effectiveness of ChatGPT in assisting high school students in programming learning: Evidence from a quasi-experimental research. Interactive Learning Environments, 33(6), 3726–3743."
+  },
+  {
+   "n": 34,
+   "key": "632_CR34",
+   "doi": "10.1186/s41239-026-00606-9",
+   "author": "PG Ye",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Ye, P. G., Mo, K., Long, Y., Liu, M., Sang, H., & Zheng, J. (2026). ARPG+: A simulation-based study of real-time coaching for educational LLM prompting. International Journal of Educational Technology in Higher Education, 23(1), 30."
+  },
+  {
+   "n": 35,
+   "key": "632_CR35",
+   "doi": "",
+   "author": "J Zhu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhu, J., Xu, L., & Ma, J. (2025). How generative artificial intelligence empowers student learning: An empirical study of college students’ self-regulated learning behaviors [In Chinese]. Research in Higher Education of Engineering, 2, 66–72."
+  },
+  {
+   "n": 36,
+   "key": "632_CR36",
+   "doi": "10.1207/s15326985ep2501_2",
+   "author": "BJ Zimmerman",
+   "year": "1990",
+   "title": "",
+   "unstructured": "Zimmerman, B. J. (1990). Self-regulated learning and academic achievement: An overview. Educational Psychologist, 25(1), 3–17."
+  },
+  {
+   "n": 37,
+   "key": "632_CR37",
+   "doi": "10.1207/s15430421tip4102_2",
+   "author": "BJ Zimmerman",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. Theory into Practice, 41(2), 64–70."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1979290264",
+   "doi": "10.1191/1478088706qp063oa",
+   "title": "Using thematic analysis in psychology",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Virginia Braun",
+    "Victoria Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323655724",
+   "doi": "10.1016/j.lindif.2023.102274",
+   "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Enkelejda Kasneci",
+    "Kathrin Seßler",
+    "Stefan Küchemann",
+    "Maria Bannert",
+    "Daryna Dementieva",
+    "Frank Fischer",
+    "Urs Gasser",
+    "Georg Groh",
+    "Stephan Günnemann",
+    "Eyke Hüllermeier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970209023",
+   "doi": "10.1111/j.1469-7610.1976.tb00381.x",
+   "title": "THE ROLE OF TUTORING IN PROBLEM SOLVING *",
+   "year": 1976,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David Wood",
+    "Jerome S. Bruner",
+    "Gail S. Ross"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117766479",
+   "doi": "10.1207/s15430421tip4102_2",
+   "title": "Becoming a Self-Regulated Learner: An Overview",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barry J. Zimmerman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064754950",
+   "doi": "10.1207/s15326985ep2501_2",
+   "title": "Self-Regulated Learning and Academic Achievement: An Overview",
+   "year": 1990,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barry J. Zimmerman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020143450",
+   "doi": "10.1006/ceps.1994.1033",
+   "title": "Assessing Metacognitive Awareness",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gregory J. Schraw",
+    "Rayne Sperling Dennison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098880898",
+   "doi": "10.1007/s10648-004-0006-x",
+   "title": "A Conceptual Framework for Assessing Motivation and Self-Regulated Learning in College Students",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paul R. Pintrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108617939",
+   "doi": "10.1080/00461520.2014.965823",
+   "title": "The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "T. H. Michelene",
+    "Ruth Wylie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4243906228",
+   "doi": "10.1016/j.tics.2016.07.002",
+   "title": "Cognitive Offloading",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Evan F. Risko",
+    "Sam J. Gilbert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405211386",
+   "doi": "10.1111/bjet.13544",
+   "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yizhou Fan",
+    "Luzhen Tang",
+    "Huixiao Le",
+    "Kejie Shen",
+    "Shufang Tan",
+    "Yueying Zhao",
+    "Yüan Shen",
+    "Xinyu Li",
+    "Dragan Gašević"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405318562",
+   "doi": "10.1016/j.compedu.2024.105224",
+   "title": "Does ChatGPT enhance student learning? A systematic review and meta-analysis of experimental studies",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ruiqi Deng",
+    "Jiang Maoli",
+    "Xinlu Yu",
+    "Yuyan Lu",
+    "Shasha Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098555131",
+   "doi": "10.3102/00028312031001104",
+   "title": "Question Asking During Tutoring",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arthur C. Graesser",
+    "Natalie K. Person"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1969598650",
+   "doi": "10.1080/03057260701828101",
+   "title": "Students' questions: a potential resource for teaching and learning science",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Christine Chin",
+    "Jonathan Francis Osborne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169231635",
+   "doi": "10.3102/00346543066002181",
+   "title": "Teaching Students to Generate Questions: A Review of the Intervention Studies",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barak Rosenshine",
+    "Carla Meister",
+    "Saul Chapman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996643300",
+   "doi": "10.1037/0022-0663.96.3.523",
+   "title": "Does Training on Self-Regulated Learning Facilitate Students' Learning With Hypermedia?",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roger Azevedo",
+    "Jennifer G. Cromley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389210056",
+   "doi": "10.1016/j.compedu.2023.104967",
+   "title": "Impact of AI assistance on student agency",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ali Darvishi",
+    "Hassan Khosravi",
+    "Shazia Wasim Sadiq",
+    "Dragan Gašević",
+    "George Siemens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131683772",
+   "doi": "10.3102/00028312031002338",
+   "title": "Guiding Knowledge Construction in the Classroom: Effects of Teaching Children How to Question and How to Explain",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alison King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171797548",
+   "doi": "10.3102/003465430303953",
+   "title": "A Theoretical Review of Winne and Hadwin’s Model of Self-Regulated Learning: New Perspectives and Directions",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jeffrey Alan Greene",
+    "Roger Azevedo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392774538",
+   "doi": "10.1186/s41239-024-00446-5",
+   "title": "Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dan Sun",
+    "Azzeddine Boudouaia",
+    "Chengcong Zhu",
+    "Yan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097012447",
+   "doi": "10.1007/s11251-011-9167-4",
+   "title": "Supporting self-regulated hypermedia learning through prompts",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maria Bannert",
+    "Peter Reimann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406402152",
+   "doi": "10.1007/s10639-025-13337-7",
+   "title": "AI in the classroom: Exploring students’ interaction with ChatGPT in programming learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hacer Güner",
+    "Erkan Er"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3173124342",
+   "doi": "10.1007/s10212-021-00565-x",
+   "title": "Cognitive engagement in self-regulated learning: an integrative model",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shan Li",
+    "Susanne P. Lajoie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406474705",
+   "doi": "10.1080/10494820.2025.2450659",
+   "title": "The effectiveness of ChatGPT in assisting high school students in programming learning: evidence from a quasi-experimental research",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tzu‐Chi Yang",
+    "Yi-Chuan Hsu",
+    "Jiun‐Yu Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401908053",
+   "doi": "10.1007/s10639-024-12981-9",
+   "title": "The impact of students’ use of ChatGPT on their research skills: The mediating effects of autonomous motivation, engagement, and self-directed learning",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yi Li",
+    "Ghulfam Sadiq",
+    "Ghulam Qambar",
+    "Pengyu Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408625519",
+   "doi": "10.1080/10494820.2025.2479162",
+   "title": "The impact of metacognitive scaffolding on deep learning in a GenAI-supported learning environment",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junqi Wu",
+    "Jiatong Wang",
+    "Shuang Lei",
+    "Feiyan Wu",
+    "Xingyu Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7167459981",
+   "doi": "10.1186/s41239-026-00613-w",
+   "title": "Decoding symmetric and asymmetric pathways in generative AI learning adoption: a multi-method study",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xin Tian",
+    "Musa Adekunle Ayanwale",
+    "Rethabile Rosemary Molefi",
+    "Preeti Manchanda",
+    "Nurgün Gençel",
+    "Barakat Olabisi OGUNJOUN"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160081355",
+   "doi": "10.1016/j.tate.2026.105585",
+   "title": "ChatGPT-generated feedback versus teacher feedback in pre-service teachers’ instructional design development: A quasi-experimental study",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guozhu Ding",
+    "Yiya Ou",
+    "Shan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164882947",
+   "doi": "10.1186/s41239-026-00606-9",
+   "title": "ARPG+: a simulation-based study of real-time coaching for educational LLM prompting",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Pei-Gen Ye",
+    "Kanghua Mo",
+    "Yucheng Long",
+    "Mengyun Liu",
+    "Haiwei Sang",
+    "Jun Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386565743",
+   "doi": "10.1016/j.compedu.2023.104924",
+   "title": "Cognitive load patterns affect temporal dynamics of self-regulated learning behaviors, metacognitive judgments, and learning achievements",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tingting Wang",
+    "Shan Li",
+    "Chengyi Tan",
+    "Jianhua Zhang",
+    "Susanne P. Lajoie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7155611693",
+   "doi": "10.1145/3785022.3785089",
+   "title": "Investigating Self-regulated Learning Sequences within a Generative AI-based Intelligent Tutoring System",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jie Gao",
+    "Shasha Li",
+    "J N Zhang",
+    "Shan Li",
+    "Tingting Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090035154",
+   "doi": "10.1016/j.chb.2007.09.009",
+   "title": "The learning kit project: Software tools for supporting and researching regulation of collaborative learning",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Philip H. Winne",
+    "Allyson Fiona Hadwin",
+    "Carmen L.Z. Gress"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220982379",
+   "doi": "10.1016/j.lindif.2022.102144",
+   "title": "Self-regulated learning as a complex dynamical system: Examining students' STEM learning in a simulation environment",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shan Li",
+    "Juan Zheng",
+    "Xudong Huang",
+    "Charles Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2553871655",
+   "doi": "",
+   "title": "“问题链”的类型及教学功能——以化学教学为例",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "王后雄"
+   ]
+  }
+ ]
+}

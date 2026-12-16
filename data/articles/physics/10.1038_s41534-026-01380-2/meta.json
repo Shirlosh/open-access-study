@@ -1,0 +1,925 @@
+{
+ "doi": "10.1038/s41534-026-01380-2",
+ "key": "10.1038_s41534-026-01380-2",
+ "field": "physics",
+ "journal": "npj Quantum Information",
+ "title": "Demonstration of subspace-search variational quantum eigensolver using photonic orbital angular momentum qudits",
+ "publication_date": "2026-10-07",
+ "authors": [
+  "HU Kang-min",
+  "Myung-Hyun Sohn",
+  "Yong-Su Kim",
+  "Kwang Jo Lee",
+  "Hyun Woo Kim",
+  "Hyang-Tag Lim"
+ ],
+ "openalex_id": "https://openalex.org/W7220867587",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.nature.com/articles/s41534-026-01380-2_reference.pdf",
+ "words": 5245,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: text/html: HTTP 200 (not the article)",
+  "OpenAlex OA PDF: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2781738013",
+   "doi": "10.22331/q-2018-08-06-79",
+   "title": "Quantum Computing in the NISQ era and beyond",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John P. Preskill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161685427",
+   "doi": "10.1038/ncomms5213",
+   "title": "A variational eigenvalue solver on a photonic quantum processor",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alberto Peruzzo",
+    "Jarrod R. McClean",
+    "Peter Shadbolt",
+    "Man‐Hong Yung",
+    "Xiaoqi Zhou",
+    "Peter J. Love",
+    "Alán Aspuru‐Guzik",
+    "Jeremy L. O’Brien"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2755255888",
+   "doi": "10.1038/nature23879",
+   "title": "Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Abhinav Kandala",
+    "Antonio Mezzacapo",
+    "Kristan Temme",
+    "Maika Takita",
+    "Markus Brink",
+    "Jerry M. Chow",
+    "Jay Gambetta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1663839511",
+   "doi": "10.1007/bf01331938",
+   "title": "Über das Paulische Äquivalenzverbot",
+   "year": 1928,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "P. Jordan",
+    "Eugene Paul Wigner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079751966",
+   "doi": "10.1007/bf01328601",
+   "title": "Zur Theorie des Ferromagnetismus",
+   "year": 1928,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Werner Karl Heisenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980197072",
+   "doi": "10.1021/ja039556n",
+   "title": "Failure of Time-Dependent Density Functional Theory for Long-Range Charge-Transfer Excited States: The Zincbacteriochlorin−Bacteriochlorin and Bacteriochlorophyll−Spheroidene Complexes",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andreas Dreuw",
+    "Martin Head‐Gordon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212169067",
+   "doi": "10.1016/j.physrep.2022.08.003",
+   "title": "The Variational Quantum Eigensolver: A review of methods and best practices",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jules Tilly",
+    "Hongxiang Chen",
+    "Shuxiang Cao",
+    "Dario Picozzi",
+    "Kanav Setia",
+    "Ying Li",
+    "Edward Grant",
+    "Leonard Wossnig",
+    "Ivan Rungger",
+    "George H. Booth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2320440260",
+   "doi": "10.1364/optica.3.001460",
+   "title": "Optimal design for universal multiport interferometers",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William R. Clements",
+    "Peter C. Humphreys",
+    "Benjamin J. Metcalf",
+    "W. Steven Kolthammer",
+    "Ian A. Walmsley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2305683658",
+   "doi": "10.1021/ar200135h",
+   "title": "Hydrogen Bonding in the Electronic Excited State",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guangjiu Zhao",
+    "Keli Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015289174",
+   "doi": "10.1126/science.abb9811",
+   "title": "Hartree-Fock on a superconducting qubit quantum computer",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Frank Arute",
+    "Kunal Arya",
+    "Ryan Babbush",
+    "Dave Bacon",
+    "Joseph C. Bardin",
+    "R. Barends",
+    "Sergio Boixo",
+    "Michael Broughton",
+    "Bob B. Buckley",
+    "David A. Buell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117980155",
+   "doi": "10.1038/nchem.483",
+   "title": "Towards quantum chemistry on a quantum computer",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "B. P. Lanyon",
+    "James Daniel Whitfield",
+    "Geoff Gillett",
+    "M. E. Goggin",
+    "Marcelo Pereira de Almeida",
+    "Ivan Kassal",
+    "Jacob Biamonte",
+    "Masoud Mohseni",
+    "Benjamin James Powell",
+    "Marco Barbieri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150407957",
+   "doi": "10.1146/annurev.physchem.57.032905.104612",
+   "title": "Isomerization Through Conical Intersections",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benjamin G. Levine",
+    "Todd J. Martínez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098748748",
+   "doi": "10.1126/science.1227193",
+   "title": "Quantum Entanglement of High Angular Momenta",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert Fickler",
+    "Radek Łapkiewicz",
+    "William N. Plick",
+    "Mario Krenn",
+    "Christoph Schaeff",
+    "Sven Ramelow",
+    "Anton Zeilinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766417943",
+   "doi": "10.1088/2058-9565/ab8ebc",
+   "title": "OpenFermion: the electronic structure package for quantum computers",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jarrod R. McClean",
+    "Nicholas C. Rubin",
+    "Kevin J. Sung",
+    "Ian Kivlichan",
+    "Xavier Bonet-Monroig",
+    "Yudong Cao",
+    "Chengyu Dai",
+    "Eliot Fried",
+    "Craig Gidney",
+    "Brendan Gimby"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2749109634",
+   "doi": "10.1038/lsa.2017.146",
+   "title": "Twisted photons: new quantum perspectives in high dimensions",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manuel Erhard",
+    "Robert Fickler",
+    "Mario Krenn",
+    "Anton Zeilinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794503138",
+   "doi": "10.1103/physrevx.8.031022",
+   "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cornelius Hempel",
+    "Christine Maier",
+    "Jonathan Romero",
+    "Jarrod McClean",
+    "Thomas Monz",
+    "Heng Shen",
+    "Petar Jurcevic",
+    "B. P. Lanyon",
+    "Peter J. Love",
+    "Ryan Babbush"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803208764",
+   "doi": "10.22331/q-2019-07-01-156",
+   "title": "Variational Quantum Computation of Excited States",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Oscar Higgott",
+    "Daochen Wang",
+    "Stephen D. Brierley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2297918601",
+   "doi": "10.1103/physreva.95.042308",
+   "title": "Hybrid quantum-classical hierarchy for mitigation of decoherence and determination of excited states",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jarrod R. McClean",
+    "Mollie E. Schwartz",
+    "Jonathan T. Carter",
+    "Wibe Albert de Jong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3201545989",
+   "doi": "10.1038/s41567-022-01658-0",
+   "title": "A universal qudit quantum processor with trapped ions",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Ringbauer",
+    "M. Meth",
+    "Lukas Postler",
+    "Roman Stricker",
+    "R. Blatt",
+    "Philipp Schindler",
+    "Thomas Monz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105532889",
+   "doi": "10.1103/physrevx.8.011021",
+   "title": "Computation of Molecular Spectra on a Quantum Processor with an Error-Resilient Algorithm",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James Colless",
+    "Vinay Ramasesh",
+    "Dar Dahlen",
+    "Machiel Blok",
+    "Mollie E. Schwartz",
+    "Jarrod R. McClean",
+    "Jonathan T. Carter",
+    "Wibe Albert de Jong",
+    "Irfan A. Siddiqi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884927300",
+   "doi": "10.1021/acs.chemrev.8b00244",
+   "title": "Multireference Approaches for Excited States of Molecules",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hans Lischka",
+    "Dana Nachtigallová",
+    "Adélia J. A. Aquino",
+    "Péter G. Szalay",
+    "Felix Plasser",
+    "Francisco B. C. Machado",
+    "Mario Barbatti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2326521177",
+   "doi": "10.1021/cr200166m",
+   "title": "Fluorescence and Phosphorescence from Higher Excited States of Organic Molecules",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Takaò Itoh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2906133437",
+   "doi": "10.1147/jrd.2018.2888987",
+   "title": "Potential of quantum computing for drug discovery",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yudong Cao",
+    "Jonathan Romero",
+    "Alán Aspuru‐Guzik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393200016",
+   "doi": "10.1038/s41566-024-01403-4",
+   "title": "A versatile single-photon-based quantum computing platform",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Maring",
+    "Andreas Fyrillas",
+    "Mathias Pont",
+    "Edouard Ivanov",
+    "Petr Stepanov",
+    "Nico Margaria",
+    "William Hease",
+    "Anton Pishchagin",
+    "Aristide Lemaître",
+    "Isabelle Sagnes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1972986977",
+   "doi": "10.1364/ol.38.003546",
+   "title": "Exact solution to simultaneous intensity and phase encryption with a single phase-only hologram",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eliot Bolduc",
+    "Nicolas Bent",
+    "Enrico Santamato",
+    "Ebrahim Karimi",
+    "Robert W. Boyd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980850353",
+   "doi": "10.1103/physrevlett.18.732",
+   "title": "Observation of Tunable Optical Parametric Fluorescence",
+   "year": 1967,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stephen E. Harris",
+    "M. Kenneth Oshman",
+    "Robert L. Byer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214944326",
+   "doi": "10.1038/s41467-022-28767-x",
+   "title": "A programmable qudit-based quantum processor",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yulin Chi",
+    "Jieshan Huang",
+    "Zhanchuan Zhang",
+    "Jun Mao",
+    "Zinan Zhou",
+    "Xiaojiong Chen",
+    "Chonghao Zhai",
+    "Jueming Bao",
+    "Tianxiang Dai",
+    "Huihong Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981943289",
+   "doi": "10.1073/pnas.1402365111",
+   "title": "Generation and confirmation of a (100 × 100)-dimensional entangled quantum system",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mario Krenn",
+    "Marcus Huber",
+    "Robert Fickler",
+    "Radek Łapkiewicz",
+    "Sven Ramelow",
+    "Anton Zeilinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2907827190",
+   "doi": "10.1103/physrevlett.122.230401",
+   "title": "Quantum Computation of Electronic Transitions Using a Variational Quantum Eigensolver",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert M. Parrish",
+    "Edward G. Hohenstein",
+    "Peter L. McMahon",
+    "Todd J. Martínez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468376182",
+   "doi": "10.1073/pnas.1616889113",
+   "title": "Quantum entanglement of angular momentum states with quantum numbers up to 10,010",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Robert Fickler",
+    "Geoff Campbell",
+    "B. C. Buchler",
+    "Ping Koy Lam",
+    "Anton Zeilinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810721533",
+   "doi": "10.1103/physreva.99.062304",
+   "title": "Variational quantum algorithms for discovering Hamiltonian spectra",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tyson Jones",
+    "Suguru Endo",
+    "Sam McArdle",
+    "Xiao Yuan",
+    "Simon C. Benjamin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2977366474",
+   "doi": "10.1126/sciadv.aaw8586",
+   "title": "High-efficiency single-photon generation via large-scale active time multiplexing",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fumihiro Kaneda",
+    "Paul G. Kwiat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015019218",
+   "doi": "10.1038/s41567-018-0203-z",
+   "title": "Measurements in two bases are sufficient for certifying high-dimensional entanglement",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jessica Bavaresco",
+    "Natalia Herrera Valencia",
+    "Claude Klöckl",
+    "Matej Pivoluska",
+    "Paul Erker",
+    "Nicolai Friis",
+    "Mehul Malik",
+    "Marcus Huber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982420674",
+   "doi": "10.1103/physrevresearch.2.043140",
+   "title": "Quantum equation of motion for computing molecular excitation energies on a noisy quantum processor",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pauline J. Ollitrault",
+    "Abhinav Kandala",
+    "Chun-Fu Chen",
+    "Panagiotis Kl. Barkoutsos",
+    "Antonio Mezzacapo",
+    "Marco Pistoia",
+    "Sarah A. Sheldon",
+    "Stefan Woerner",
+    "Jay Gambetta",
+    "Ivano Tavernelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2760696651",
+   "doi": "10.1126/sciadv.aap9646",
+   "title": "Witnessing eigenstates for quantum simulation of Hamiltonian spectra",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Raffaele Santagati",
+    "Jianwei Wang",
+    "Antonio A. Gentile",
+    "Stefano Paesani",
+    "Nathan Wiebe",
+    "Jarrod R. McClean",
+    "Sam Morley-Short",
+    "Peter Shadbolt",
+    "Damien Bonneau",
+    "Joshua W. Silverstone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044011486",
+   "doi": "10.1103/physrevlett.105.030407",
+   "title": "Remote Preparation of Single-Photon “Hybrid” Entangled and Vector-Polarization States",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Julio T. Barreiro",
+    "Tzu-Chieh Wei",
+    "Paul G. Kwiat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890940799",
+   "doi": "10.1103/physrevapplied.11.044092",
+   "title": "Gate-Efficient Simulation of Molecular Eigenstates on a Quantum Computer",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marc Ganzhorn",
+    "Daniel J. Egger",
+    "Panagiotis Kl. Barkoutsos",
+    "Pauline J. Ollitrault",
+    "Gian Salis",
+    "Nikolaj Moll",
+    "M. Roth",
+    "Andreas Fuhrer",
+    "P. Mueller",
+    "Stefan Woerner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2805669101",
+   "doi": "10.1021/acs.jctc.8b00943",
+   "title": "Constrained Variational Quantum Eigensolver: Quantum Computer Search Engine in the Fock Space",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ilya G. Ryabinkin",
+    "Scott N. Genin",
+    "Artur F. Izmaylov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2191267857",
+   "doi": "10.1103/physrevx.5.041006",
+   "title": "Experimental Realization of Quantum Tomography of Photonic Qudits via Symmetric Informationally Complete Positive Operator-Valued Measures",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Bent",
+    "Hammam Qassim",
+    "Asad A Tahir",
+    "Сыч Денис Васильевич",
+    "Gerd Leuchs",
+    "Luis Lorenzo Sánchez-Soto",
+    "Ebrahim Karimi",
+    "Robert W. Boyd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3178417555",
+   "doi": "10.1103/physrevlett.129.020502",
+   "title": "Generalized Quantum Subspace Expansion",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nobuyuki Yoshioka",
+    "Hideaki Hakoshima",
+    "Yuichiro Matsuzaki",
+    "Yuuki Tokunaga",
+    "Yasunari Suzuki",
+    "Suguru Endo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403664682",
+   "doi": "10.1126/sciadv.ado3472",
+   "title": "Qudit-based variational quantum eigensolver using photonic orbital angular momentum states",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Byungjoo Kim",
+    "HU Kang-min",
+    "Mirim Sohn",
+    "Yosep Kim",
+    "Yong‐Su Kim",
+    "Seung-Woo Lee",
+    "Hyang‐Tag Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403345656",
+   "doi": "10.1103/physrevresearch.7.023227",
+   "title": "Variational approach to photonic quantum circuits via the parameter shift rule",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesco Hoch",
+    "Giovanni Rodari",
+    "Taira Giordani",
+    "Paul Perret",
+    "Nicolò Spagnolo",
+    "Gonzalo Carvacho",
+    "Ciro Pentangelo",
+    "Simone Piacentini",
+    "Andrea Crespi",
+    "Francesco Ceccarelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411846139",
+   "doi": "10.1038/s41534-025-01061-6",
+   "title": "Four-qubit variational algorithms in silicon photonics with integrated entangled photon sources",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alessio Baldazzi",
+    "Matteo Sanna",
+    "Massimo Borghi",
+    "Stefano Azzini",
+    "Lorenzo Pavesi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097179419",
+   "doi": "10.1103/physrevresearch.3.013197",
+   "title": "Penalty methods for a variational quantum eigensolver",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kohdai Kuroiwa",
+    "Yuya O. Nakagawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317660909",
+   "doi": "10.1038/s41524-023-00965-1",
+   "title": "Excited state calculations using variational quantum eigensolver with spin-restricted ansätze and automatically-adjusted constraints",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shigeki Gocho",
+    "Hajime Nakamura",
+    "Shu Kanno",
+    "Qi Gao",
+    "Takao Kobayashi",
+    "Taichi Inagaki",
+    "Miho Hatanaka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118114748",
+   "doi": "10.1103/physreva.102.062425",
+   "title": "Computation of molecular excited states on IBM quantum computers using a discriminative variational quantum eigensolver",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jules Tilly",
+    "Glenn A Jones",
+    "Hongxiang Chen",
+    "Leonard Wossnig",
+    "Edward Grant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195404389",
+   "doi": "10.1038/s41467-021-25447-0",
+   "title": "Measuring dimensionality and purity of high-dimensional entangled states",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Isaac M. Nape",
+    "Valeria Rodríguez-Fajardo",
+    "Feng Zhu",
+    "Hsiao-Chih Huang",
+    "Jonathan Leach",
+    "Andrew Forbes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214869679",
+   "doi": "10.1088/2058-9565/ac3c19",
+   "title": "Experimental demonstration of efficient high-dimensional quantum gates with orbital angular momentum",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yunlong Wang",
+    "Shihao Ru",
+    "Feiran Wang",
+    "Pei Zhang",
+    "LI Fu-li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204075986",
+   "doi": "10.1364/optica.441163",
+   "title": "Error-mitigated photonic variational quantum eigensolver using a single-photon ququart",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Donghwa Lee",
+    "Jinil Lee",
+    "Seongjin Hong",
+    "Hyang‐Tag Lim",
+    "Young‐Wook Cho",
+    "Sang-Wook Han",
+    "Hyundong Shin",
+    "Junaid ur Rehman",
+    "Yong‐Su Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395482880",
+   "doi": "10.1088/2058-9565/ad6d87",
+   "title": "Photonic variational quantum eigensolver using entanglement measurements",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jinil Lee",
+    "Wooyeong Song",
+    "Donghwa Lee",
+    "Yosep Kim",
+    "Seung-Woo Lee",
+    "Hyang‐Tag Lim",
+    "Hojoong Jung",
+    "Sang-Wook Han",
+    "Yong‐Su Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128499975",
+   "doi": "10.1038/s41566-026-01846-x",
+   "title": "Heralded high-dimensional photon–photon quantum gate",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhifeng Liu",
+    "Zhi‐Cheng Ren",
+    "Pei Wan",
+    "Wen-Zheng Zhu",
+    "Zi-Mo Cheng",
+    "Jing Wang",
+    "Yu-Peng Shi",
+    "Han-Bing Xi",
+    "Marcus Huber",
+    "Nicolai Friis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7131872956",
+   "doi": "10.1146/annurev-physchem-082624-084635",
+   "title": "Quantum Computing Beyond Ground-State Electronic Structure: A Review of Progress Toward Quantum Chemistry Out of the Ground State",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alan Bidart",
+    "Prateek Vaish",
+    "Tilas Kabengele",
+    "Yaoqi Pang",
+    "Yuan Liu",
+    "Brenda Marilyn Rubenstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7118128282",
+   "doi": "10.1038/s41534-025-01163-1",
+   "title": "Distributed photonic variational quantum eigensolver with parameterized weak measurements",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Donghwa Lee",
+    "Bohdan Bilash",
+    "Jaehak Lee",
+    "Hyang‐Tag Lim",
+    "Yosep Kim",
+    "Seung-Woo Lee",
+    "Yong-Su Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130504694",
+   "doi": "10.1103/lkzr-2439",
+   "title": "Experimental demonstration of optimal measurement for unambiguously discriminating asymmetric qudit states",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kwang-Yu Hu",
+    "Min Namkung",
+    "Mirim Sohn",
+    "Hyang‐Tag Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7196973174",
+   "doi": "10.1103/9pj6-prlz",
+   "title": "Distributed variational quantum computing with deterministic entanglement tuning",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anonymous",
+    "Yong‐Su Kim",
+    "Kwang Jo Lee",
+    "Hyukjoon Kwon",
+    "Yosep Kim",
+    "Hyang‐Tag Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417498712",
+   "doi": "10.1186/s40580-025-00525-x",
+   "title": "Photonic variational quantum eigensolver for NISQ-compatible quantum technology",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "HU Kang-min",
+    "Min Namkung",
+    "Hyang‐Tag Lim"
+   ]
+  }
+ ]
+}

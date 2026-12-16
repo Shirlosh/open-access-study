@@ -1,0 +1,596 @@
+{
+ "doi": "10.53941/ijndi.2026.100027",
+ "key": "10.53941_ijndi.2026.100027",
+ "field": "computer-science",
+ "journal": "International Journal of Network Dynamics and Intelligence",
+ "title": "Improving Named Entity Recognition Using Multi-Domain Knowledge Transfer",
+ "publication_date": "2026-11-13",
+ "authors": [
+  "Ziyan Wang",
+  "Peng Fei Zhu",
+  "Yuanzhe Chen",
+  "Qinyuan Liu"
+ ],
+ "openalex_id": "https://openalex.org/W7225873873",
+ "publisher": "Scilight Press Pty Ltd",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225873873.pdf",
+ "words": 7574,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jacob Devlin",
+    "Ming-Wei Chang",
+    "Kenton Lee",
+    "Kristina Toutanova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2919115771",
+   "doi": "10.1038/nature14539",
+   "title": "Deep learning",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yann LeCun",
+    "Yoshua Bengio",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2187089797",
+   "doi": "",
+   "title": "Visualizing Data using t-SNE",
+   "year": 2008,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Laurens J. P. van der Maaten",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2250539671",
+   "doi": "10.3115/v1/d14-1162",
+   "title": "Glove: Global Vectors for Word Representation",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jeffrey Pennington",
+    "Richard Socher",
+    "Christopher D. Manning"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2153579005",
+   "doi": "10.48550/arxiv.1310.4546",
+   "title": "Distributed Representations of Words and Phrases and their Compositionality",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tomáš Mikolov",
+    "Ilya Sutskever",
+    "Kai Chen",
+    "Greg S. Corrado",
+    "Jeff Dean"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2165698076",
+   "doi": "10.1109/tkde.2009.191",
+   "title": "A Survey on Transfer Learning",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sinno Jialin Pan",
+    "Qiang Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147880316",
+   "doi": "",
+   "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John Lafferty",
+    "Andrew McCallum",
+    "Fernando C. N. Pereira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2593768305",
+   "doi": "10.1109/cvpr.2017.316",
+   "title": "Adversarial Discriminative Domain Adaptation",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric Tzeng",
+    "Judy Hoffman",
+    "Kate Saenko",
+    "Trevor Darrell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1940872118",
+   "doi": "10.48550/arxiv.1508.01991",
+   "title": "Bidirectional LSTM-CRF Models for Sequence Tagging",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhiheng Huang",
+    "Wei Xu",
+    "Yu, Kai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W304676660",
+   "doi": "10.1109/tnn.2010.2091281",
+   "title": "Domain Adaptation via Transfer Component Analysis",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sinno Jialin Pan",
+    "Ivor Wai-Hung Tsang",
+    "James Tin-Yau Kwok",
+    "Qiang Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2296283641",
+   "doi": "10.18653/v1/n16-1030",
+   "title": "Neural Architectures for Named Entity Recognition",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Guillaume Lample",
+    "Miguel Ballesteros",
+    "Sandeep Subramanian",
+    "Kazuya Kawakami",
+    "Chris Dyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1565327149",
+   "doi": "10.48550/arxiv.1412.3474",
+   "title": "Deep Domain Confusion: Maximizing for Domain Invariance",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eric Tzeng",
+    "Judy Hoffman",
+    "Ning Zhang",
+    "Kate Saenko",
+    "Trevor Darrell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794345050",
+   "doi": "10.1088/1741-2552/aab2f2",
+   "title": "A review of classification algorithms for EEG-based brain–computer interfaces: a 10 year update",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fabien Lotte",
+    "Laurent Bougrain",
+    "Andrzej S Cichocki",
+    "Maureen Clerc",
+    "Marco Congedo",
+    "Alain Rakotomamonjy",
+    "Florian Yger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2584009249",
+   "doi": "10.1109/cvpr.2017.18",
+   "title": "Unsupervised Pixel-Level Domain Adaptation with Generative Adversarial Networks",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Konstantinos Bousmalis",
+    "Nathan Silberman",
+    "David Dohan",
+    "Dumitru Erhan",
+    "Dilip Krishnan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2880875857",
+   "doi": "",
+   "title": "Contextual String Embeddings for Sequence Labeling",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alan Akbik",
+    "Duncan A. J. Blythe",
+    "Roland Vollgraf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104068492",
+   "doi": "10.1109/iccv.2013.368",
+   "title": "Unsupervised Visual Domain Adaptation Using Subspace Alignment",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Basura Fernando",
+    "Amaury Habrard",
+    "Marc Sebban",
+    "Tinne Tuytelaars"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2610748790",
+   "doi": "10.18653/v1/p17-1161",
+   "title": "Semi-supervised sequence tagging with bidirectional language models",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matthew E. Peters",
+    "Waleed Ammar",
+    "Chandra Bhagavatula",
+    "Russell Power"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411120260",
+   "doi": "10.18653/v1/2025.findings-naacl.239",
+   "title": "GPT-NER: Named Entity Recognition via Large Language Models",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shuhe Wang",
+    "Xiaofei Sun",
+    "Xiaoya Li",
+    "Rongbin Ouyang",
+    "Fei Qing Wu",
+    "Tianwei Zhang",
+    "Jiwei Li",
+    "Guoyin Wang",
+    "Guo Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605488490",
+   "doi": "10.1109/cvpr.2018.00887",
+   "title": "Generate to Adapt: Aligning Domains Using Generative Adversarial Networks",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Swami Sankaranarayanan",
+    "Yogesh Balaji",
+    "Carlos D. Castillo",
+    "Rama Chellappa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2779610669",
+   "doi": "10.1109/iccv.2017.88",
+   "title": "Open Set Domain Adaptation",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pau Panareda Busto",
+    "Jüergen Gall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2740462959",
+   "doi": "10.18653/v1/d17-1283",
+   "title": "Fast and Accurate Entity Recognition with Iterated Dilated Convolutions",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Emma Strubell",
+    "Patrick W. Verga",
+    "David Belanger",
+    "Andrew McCallum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964109570",
+   "doi": "10.1109/cvpr.2018.00288",
+   "title": "Partial Transfer Learning with Selective Adversarial Networks",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhangjie Cao",
+    "Mingsheng Long",
+    "Jianmin Wang",
+    "Michael I. Jordan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2312004824",
+   "doi": "10.1109/tpami.2018.2814042",
+   "title": "Beyond Sharing Weights for Deep Domain Adaptation",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Artem Rozantsev",
+    "Mathieu Salzmann",
+    "Pascal Fua"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2252066972",
+   "doi": "",
+   "title": "The Third International Chinese Language Processing Bakeoff: Word Segmentation and Named Entity Recognition",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gina‐Anne Levow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2250709962",
+   "doi": "10.18653/v1/d15-1064",
+   "title": "Named Entity Recognition for Chinese Social Media with Jointly Trained Embeddings",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nanyun Peng",
+    "Mark H. Dredze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963120918",
+   "doi": "10.1109/iccv.2017.220",
+   "title": "No More Discrimination: Cross City Adaptation of Road Scene Segmenters",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yi‐Hsin Chen",
+    "Wei‐Yu Chen",
+    "Yu-Ting Chen",
+    "Bo-Cheng Tsai",
+    "Yu-Chiang Frank Wang",
+    "Min Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2756381707",
+   "doi": "10.1609/aaai.v32i1.12006",
+   "title": "Empower Sequence Labeling with Task-Aware Neural Language Model",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Liyuan Liu",
+    "Jingbo Shang",
+    "Xiang Ren",
+    "Frank F. Xu",
+    "Huan Gui",
+    "Jian Peng",
+    "Jiawei Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321180172",
+   "doi": "10.1016/j.ijepes.2023.109024",
+   "title": "A multi-source transfer learning model based on LSTM and domain adaptation for building energy prediction",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huiming Lu",
+    "Jiazheng Wu",
+    "Yingjun Ruan",
+    "Fanyue Qian",
+    "Hua Meng",
+    "Yuan Gao",
+    "Tingting Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409220872",
+   "doi": "10.1016/j.neucom.2025.130168",
+   "title": "MCI-GRU: Stock prediction model based on multi-head cross-attention and improved GRU",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peng Fei Zhu",
+    "Yijie Li",
+    "Yifan Hu",
+    "Sheng Xiang",
+    "Qinyuan Liu",
+    "Dawei Cheng",
+    "Yuqi Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W70399244",
+   "doi": "",
+   "title": "Domain Adaptation of Rule-Based Annotators for Named-Entity Recognition Tasks",
+   "year": 2010,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Laura Chiticariu",
+    "Rajasekar Krishnamurthy",
+    "Yunyao Li",
+    "Frederick R. Reiss",
+    "Shivakumar Vaithyanathan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W232928816",
+   "doi": "10.1080/07350015.2015.1052458",
+   "title": "Incorporating Global Industrial Classification Standard Into Portfolio Allocation: A Simple Factor-Based Large Covariance Matrix Estimator With High-Frequency Data",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jianqing Fan",
+    "Alex Furger",
+    "Dacheng Xiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901389242",
+   "doi": "10.1109/tpami.2018.2880750",
+   "title": "Open Set Domain Adaptation for Image and Action Recognition",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pau Panareda Busto",
+    "Ahsan Iqbal",
+    "Jüergen Gall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214745526",
+   "doi": "10.1109/taslp.2022.3153261",
+   "title": "Improving Chinese Named Entity Recognition by Large-Scale Syntactic Dependency Graph",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peng Fei Zhu",
+    "Dawei Cheng",
+    "Fangzhou Yang",
+    "Yifeng Luo",
+    "Dingjiang Huang",
+    "Weining Qian",
+    "Aoying Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2808481912",
+   "doi": "10.24963/ijcai.2018/566",
+   "title": "Improving Low Resource Named Entity Recognition using Cross-lingual Knowledge Transfer",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiaocheng Feng",
+    "Xiachong Feng",
+    "Bing Qin",
+    "Zhangyin Feng",
+    "Ting Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2128313564",
+   "doi": "10.3115/1699648.1699699",
+   "title": "Domain adaptive bootstrapping for named entity recognition",
+   "year": 2009,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dan Wu",
+    "Wee Sun Lee",
+    "Nan Ye",
+    "Hai Leong Chieu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400237468",
+   "doi": "10.3390/app14135743",
+   "title": "Named Entity Recognition for Chinese Texts on Marine Coral Reef Ecosystems Based on the BERT-BiGRU-Att-CRF Model",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Danfeng Zhao",
+    "Sharleen Xiaolian Chen",
+    "Yan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388064861",
+   "doi": "10.1109/jas.2023.123342",
+   "title": "Knowledge Transfer Learning via Dual Density Sampling for Resource-Limited Domain Adaptation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zefeng Zheng",
+    "Luyao Teng",
+    "Wei Zhang",
+    "Naiqi Wu",
+    "Shaohua Teng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385571203",
+   "doi": "10.18653/v1/2023.clinicalnlp-1.53",
+   "title": "Transfer Learning for Low-Resource Clinical Named Entity Recognition",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nevasini Sasikumar",
+    "Krishna Sri Ipsit Mantri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773441186",
+   "doi": "10.1109/tkde.2017.2782697",
+   "title": "Diagnosing and Minimizing Semantic Drift in Iterative Bootstrapping Extraction",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhixu Li",
+    "Ying He",
+    "Binbin Gu",
+    "An Liu",
+    "Hongsong Li",
+    "Haixun Wang",
+    "Xiaofang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2887923316",
+   "doi": "10.1109/tpami.2018.2863282",
+   "title": "Unsupervised Generation of Free-Form and Parameterized Avatars",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adam Polyak",
+    "Yaniv Taigman",
+    "Lior Wolf"
+   ]
+  }
+ ]
+}

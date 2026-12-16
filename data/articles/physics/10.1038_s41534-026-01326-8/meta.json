@@ -1,0 +1,1660 @@
+{
+ "doi": "10.1038/s41534-026-01326-8",
+ "key": "10.1038_s41534-026-01326-8",
+ "field": "physics",
+ "journal": "npj Quantum Information",
+ "title": "Characterization of state complexity in adaptive quantum circuits",
+ "publication_date": "2026-08-07",
+ "authors": [
+  "Guoding Liu",
+  "Junjie Chen",
+  "Xiongfeng Ma"
+ ],
+ "openalex_id": "https://openalex.org/W7201869998",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.nature.com/articles/s41534-026-01326-8.pdf",
+ "words": 8459,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1326_CR1",
+   "doi": "10.1007/978-94-017-0849-4_10",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Greenberger, D. M., Horne, M. A. & Zeilinger, A. Going beyond Bell’s theorem. In Kafatos, M. (ed.) Bell’s Theorem, Quantum Theory and Conceptions of the Universe, 69–72 (Springer Netherlands, Dordrecht, 1989)."
+  },
+  {
+   "n": 2,
+   "key": "1326_CR2",
+   "doi": "10.1109/isit.2005.1523616",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chen, K. & Lo, H.-K. Conference key agreement and quantum sharing of classical secrets with noisy GHZ states. In Proceedings. International Symposium on Information Theory, 2005. ISIT 2005., 1607-1611 (2005)."
+  },
+  {
+   "n": 3,
+   "key": "1326_CR3",
+   "doi": "10.1038/nphoton.2007.22",
+   "author": "N Gisin",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Gisin, N. & Thew, R. Quantum communication. Nat. Photonics 1, 165–171 (2007)."
+  },
+  {
+   "n": 4,
+   "key": "1326_CR4",
+   "doi": "10.1038/s41567-024-02621-x",
+   "author": "J Yi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yi, J., Ye, W., Gottesman, D. & Liu, Z.-W. Complexity and order in approximate quantum error-correcting codes. Nat. Phys. 20, 1798–1803 (2024)."
+  },
+  {
+   "n": 5,
+   "key": "1326_CR5",
+   "doi": "10.1016/s0003-4916(02)00018-0",
+   "author": "A Kitaev",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Kitaev, A. Fault-tolerant quantum computation by anyons. Ann. Phys. 303, 2–30 (2003)."
+  },
+  {
+   "n": 6,
+   "key": "1326_CR6",
+   "doi": "10.1103/physrevb.82.155138",
+   "author": "X Chen",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Chen, X., Gu, Z.-C. & Wen, X.-G. Local unitary transformation, long-range quantum entanglement, wave function renormalization, and topological order. Phys. Rev. B 82, 155138 (2010)."
+  },
+  {
+   "n": 7,
+   "key": "1326_CR7",
+   "doi": "10.1007/jhep04(2017)121",
+   "author": "DA Roberts",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Roberts, D. A. & Yoshida, B. Chaos and complexity by design. J. High Energy Phys. 2017, 121 (2017)."
+  },
+  {
+   "n": 8,
+   "key": "1326_CR8",
+   "doi": "10.1007/jhep07(2018)041",
+   "author": "Z-W Liu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Liu, Z.-W., Lloyd, S., Zhu, E. & Zhu, H. Entanglement, quantum randomness, and complexity beyond scrambling. J. High Energy Phys. 2018, 41 (2018)."
+  },
+  {
+   "n": 9,
+   "key": "1326_CR9",
+   "doi": "10.1103/prxquantum.2.030316",
+   "author": "FG Brandão",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Brandão, F. G., Chemissany, W., Hunter-Jones, N., Kueng, R. & Preskill, J. Models of quantum complexity growth. PRX Quantum 2, 030316 (2021)."
+  },
+  {
+   "n": 10,
+   "key": "1326_CR10",
+   "doi": "10.1103/physrevlett.127.020501",
+   "author": "J Eisert",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Eisert, J. Entangling power and quantum circuit complexity. Phys. Rev. Lett. 127, 020501 (2021)."
+  },
+  {
+   "n": 11,
+   "key": "1326_CR11",
+   "doi": "10.1038/s41567-022-01539-6",
+   "author": "J Haferkamp",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Haferkamp, J., Faist, P., Kothakonda, N. B. T., Eisert, J. & Yunger Halpern, N. Linear growth of quantum circuit complexity. Nat. Phys. 18, 528–532 (2022)."
+  },
+  {
+   "n": 12,
+   "key": "1326_CR12",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Anshu, A. & Nirkhe, C. Circuit Lower Bounds for Low-Energy States of Quantum Code Hamiltonians. In Braverman, M. (ed.) 13th Innovations in Theoretical Computer Science Conference (ITCS 2022), vol. 215 of Leibniz International Proceedings in Informatics (LIPIcs), 6:1–6:22 (Schloss Dagstuhl – Leibniz-Zentrum für Informatik, Dagstuhl, Germany, 2022)."
+  },
+  {
+   "n": 13,
+   "key": "1326_CR13",
+   "doi": "10.1016/j.physrep.2025.11.001",
+   "author": "S Baiguera",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Baiguera, S. et al. Quantum complexity in gravity, quantum field theory, and quantum information science. Phys. Rep. 1159, 1–77 (2026)."
+  },
+  {
+   "n": 14,
+   "key": "1326_CR14",
+   "doi": "10.1103/physrevlett.127.220503",
+   "author": "L Piroli",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Piroli, L., Styliaris, G. & Cirac, J. I. Quantum circuits assisted by local operations and classical communication: Transformations and phases of matter. Phys. Rev. Lett. 127, 220503 (2021)."
+  },
+  {
+   "n": 15,
+   "key": "1326_CR15",
+   "doi": "10.48550/arxiv.2112.03061",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Verresen, R., Tantivasadakarn, N. & Vishwanath, A. Efficiently preparing schrödinger’s cat, fractons and non-abelian topological order in quantum devices. Preprint at https://doi.org/10.48550/arXiv.2112.03061 (2022)."
+  },
+  {
+   "n": 16,
+   "key": "1326_CR16",
+   "doi": "10.1103/physrevlett.134.170601",
+   "author": "Y Yan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Yan, Y., Ma, M., Zhou, Y. & Ma, X. Variational LOCC-assisted quantum circuits for long-range entangled states. Phys. Rev. Lett. 134, 170601 (2025)."
+  },
+  {
+   "n": 17,
+   "key": "1326_CR17",
+   "doi": "10.1103/physrevlett.132.040404",
+   "author": "D Malz",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Malz, D., Styliaris, G., Wei, Z.-Y. & Cirac, J. I. Preparation of matrix product states with log-depth quantum circuits. Phys. Rev. Lett. 132, 040404 (2024)."
+  },
+  {
+   "n": 18,
+   "key": "1326_CR18",
+   "doi": "10.1103/physrevlett.133.230401",
+   "author": "L Piroli",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Piroli, L., Styliaris, G. & Cirac, J. I. Approximating many-body quantum states with quantum circuits and measurements. Phys. Rev. Lett. 133, 230401 (2024)."
+  },
+  {
+   "n": 19,
+   "key": "1326_CR19",
+   "doi": "10.1109/tcad.2023.3244885",
+   "author": "X Sun",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Sun, X., Tian, G., Yang, S., Yuan, P. & Zhang, S. Asymptotically optimal circuit depth for quantum state preparation and general unitary synthesis. IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst. 42, 3301–3314 (2023)."
+  },
+  {
+   "n": 20,
+   "key": "1326_CR20",
+   "doi": "10.48550/arxiv.2503.16208",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zi, W., Nie, J. & Sun, X. Constant-depth quantum circuits for arbitrary quantum state preparation via measurement and feedback. Preprint at https://doi.org/10.48550/arXiv.2503.16208 (2025)."
+  },
+  {
+   "n": 21,
+   "key": "1326_CR21",
+   "doi": "10.1103/prxquantum.3.040337",
+   "author": "T-C Lu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Lu, T.-C., Lessa, L. A., Kim, I. H. & Hsieh, T. H. Measurement as a shortcut to long-range entangled quantum matter. PRX Quantum 3, 040337 (2022)."
+  },
+  {
+   "n": 22,
+   "key": "1326_CR22",
+   "doi": "10.1103/physrevlett.131.200201",
+   "author": "G-Y Zhu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhu, G.-Y., Tantivasadakarn, N., Vishwanath, A., Trebst, S. & Verresen, R. Nishimori’s cat: Stable long-range entanglement from finite-depth unitaries and weak measurements. Phys. Rev. Lett. 131, 200201 (2023)."
+  },
+  {
+   "n": 23,
+   "key": "1326_CR23",
+   "doi": "10.1103/prxquantum.4.020339",
+   "author": "N Tantivasadakarn",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Tantivasadakarn, N., Vishwanath, A. & Verresen, R. Hierarchy of topological order from finite-depth unitaries, measurement, and feedforward. PRX Quantum 4, 020339 (2023)."
+  },
+  {
+   "n": 24,
+   "key": "1326_CR24",
+   "doi": "10.1038/s42005-024-01698-3",
+   "author": "M Iqbal",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Iqbal, M. et al. Topological order from measurements and feed-forward on a trapped ion quantum computer. Commun. Phys. 7, 205 (2024)."
+  },
+  {
+   "n": 25,
+   "key": "1326_CR25",
+   "doi": "10.1103/physreva.52.r2493",
+   "author": "PW Shor",
+   "year": "1995",
+   "title": "",
+   "unstructured": "Shor, P. W. Scheme for reducing decoherence in quantum computer memory. Phys. Rev. A 52, R2493–R2496 (1995)."
+  },
+  {
+   "n": 26,
+   "key": "1326_CR26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gottesman, D.Stabilizer codes and quantum error correction (California Institute of Technology, 1997)."
+  },
+  {
+   "n": 27,
+   "key": "1326_CR27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nielsen, M. A. & Chuang, I. L.Quantum computation and quantum information (Cambridge university press, 2010)."
+  },
+  {
+   "n": 28,
+   "key": "1326_CR28",
+   "doi": "10.1103/physreva.68.022312",
+   "author": "R Raussendorf",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Raussendorf, R., Browne, D. E. & Briegel, H. J. Measurement-based quantum computation on cluster states. Phys. Rev. A 68, 022312 (2003)."
+  },
+  {
+   "n": 29,
+   "key": "1326_CR29",
+   "doi": "10.1038/nphys1157",
+   "author": "HJ Briegel",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Briegel, H. J., Browne, D. E., Dür, W., Raussendorf, R. & Van den Nest, M. Measurement-based quantum computation. Nat. Phys. 5, 19–26 (2009)."
+  },
+  {
+   "n": 30,
+   "key": "1326_CR30",
+   "doi": "10.1103/4b99-xmqn",
+   "author": "C Cao",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Cao, C. & Eisert, J. Measurement-driven quantum advantages in shallow circuits. Phys. Rev. Lett. 136, 080601 (2026)."
+  },
+  {
+   "n": 31,
+   "key": "1326_CR31",
+   "doi": "10.48550/arxiv.2206.09929",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Friedman, A. J., Yin, C., Hong, Y. & Lucas, A. Locality and error correction in quantum dynamics with measurement. Preprint at https://doi.org/10.48550/arXiv.2206.09929 (2023)."
+  },
+  {
+   "n": 32,
+   "key": "1326_CR32",
+   "doi": "10.1088/1367-2630/15/11/113022",
+   "author": "M Rossi",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Rossi, M., Huber, M., Bruß, D. & Macchiavello, C. Quantum hypergraph states. New J. Phys. 15, 113022 (2013)."
+  },
+  {
+   "n": 33,
+   "key": "1326_CR33",
+   "doi": "10.1103/physreva.87.022311",
+   "author": "R Qu",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Qu, R., Wang, J., Li, Z. -s & Bao, Y. -r Encoding hypergraphs into quantum states. Phys. Rev. A 87, 022311 (2013)."
+  },
+  {
+   "n": 34,
+   "key": "1326_CR34",
+   "doi": "10.22331/q-2024-05-21-1351",
+   "author": "J Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chen, J., Yan, Y. & Zhou, Y. Magic of quantum hypergraph states. Quantum 8, 1351 (2024)."
+  },
+  {
+   "n": 35,
+   "key": "1326_CR35",
+   "doi": "10.48550/arxiv.2302.04317",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Baspin, N., Fawzi, O. & Shayeghi, A. A lower bound on the overhead of quantum error correction in low dimensions. Preprint at https://doi.org/10.48550/arXiv.2302.04317 (2023)."
+  },
+  {
+   "n": 36,
+   "key": "1326_CR36",
+   "doi": "10.1103/physreva.3.786",
+   "author": "E Barouch",
+   "year": "1971",
+   "title": "",
+   "unstructured": "Barouch, E. & McCoy, B. M. Statistical mechanics of the xy model. ii. spin-correlation functions. Phys. Rev. A 3, 786–804 (1971)."
+  },
+  {
+   "n": 37,
+   "key": "1326_CR37",
+   "doi": "10.1007/bf02100280",
+   "author": "T Kennedy",
+   "year": "1991",
+   "title": "",
+   "unstructured": "Kennedy, T. Ornstein-zernike decay in the ground state of the quantum Ising model in a strong transverse field. Commun. Math. Phys. 137, 599–615 (1991)."
+  },
+  {
+   "n": 38,
+   "key": "1326_CR38",
+   "doi": "10.1016/0550-3213(95)00657-5",
+   "author": "S Sachdev",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Sachdev, S. Universal, finite-temperature, crossover functions of the quantum transition in the Ising chain in a transverse field. Nucl. Phys. B 464, 576–595 (1996)."
+  },
+  {
+   "n": 39,
+   "key": "1326_CR39",
+   "doi": "10.1007/s10955-008-9608-x",
+   "author": "L Chayes",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Chayes, L., Crawford, N., Ioffe, D. & Levit, A. The phase diagram of the quantum Curie-Weiss model. J. Stat. Phys. 133, 131–149 (2008)."
+  },
+  {
+   "n": 40,
+   "key": "1326_CR40",
+   "doi": "10.48550/arxiv.2303.08938",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yu, N. & Wei, T.-C. Learning marginals suffices! Preprint at https://doi.org/10.48550/arXiv.2303.08938 (2023)."
+  },
+  {
+   "n": 41,
+   "key": "1326_CR41",
+   "doi": "",
+   "author": "Z Ji",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Ji, Z., Chen, J., Wei, Z. & Ying, M. The LU-LC conjecture is false. Quantum Inf. Comput. 10, 97–108 (2010)."
+  },
+  {
+   "n": 42,
+   "key": "1326_CR42",
+   "doi": "10.1126/science.1097576",
+   "author": "D Leibfried",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Leibfried, D. et al. Toward Heisenberg-limited spectroscopy with multiparticle entangled states. Science 304, 1476–1478 (2004)."
+  },
+  {
+   "n": 43,
+   "key": "1326_CR43",
+   "doi": "10.1126/science.1208798",
+   "author": "B Lücke",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Lücke, B. et al. Twin matter waves for interferometry beyond the classical limit. Science 334, 773–776 (2011)."
+  },
+  {
+   "n": 44,
+   "key": "1326_CR44",
+   "doi": "10.1103/physreva.57.822",
+   "author": "S Bose",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Bose, S., Vedral, V. & Knight, P. L. Multiparticle generalization of entanglement swapping. Phys. Rev. A 57, 822–829 (1998)."
+  },
+  {
+   "n": 45,
+   "key": "1326_CR45",
+   "doi": "10.1103/physrevlett.83.648",
+   "author": "R Cleve",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Cleve, R., Gottesman, D. & Lo, H.-K. How to share a quantum secret. Phys. Rev. Lett. 83, 648–651 (1999)."
+  },
+  {
+   "n": 46,
+   "key": "1326_CR46",
+   "doi": "10.1103/physreva.90.062317",
+   "author": "Y Ouyang",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Ouyang, Y. Permutation-invariant quantum codes. Phys. Rev. A 90, 062317 (2014)."
+  },
+  {
+   "n": 47,
+   "key": "1326_CR47",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nielsen, M. A. The fermionic canonical commutation relations and the Jordan-Wigner transform. Technical note, School of Physical Sciences, The University of Queensland (2005)."
+  },
+  {
+   "n": 48,
+   "key": "1326_CR48",
+   "doi": "10.1103/physrevlett.70.3339",
+   "author": "S Sachdev",
+   "year": "1993",
+   "title": "",
+   "unstructured": "Sachdev, S. & Ye, J. Gapless spin-fluid ground state in a random quantum Heisenberg magnet. Phys. Rev. Lett. 70, 3339–3342 (1993)."
+  },
+  {
+   "n": 49,
+   "key": "1326_CR49",
+   "doi": "10.48550/arxiv.quant-ph/0108033",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Knill, E. Fermionic linear optics and matchgates. Preprint at https://doi.org/10.48550/arXiv.quant-ph/0108033 (2001)."
+  },
+  {
+   "n": 50,
+   "key": "1326_CR50",
+   "doi": "10.1103/physrev.80.268",
+   "author": "GC Wick",
+   "year": "1950",
+   "title": "",
+   "unstructured": "Wick, G. C. The evaluation of the collision matrix. Phys. Rev. 80, 268–272 (1950)."
+  },
+  {
+   "n": 51,
+   "key": "1326_CR51",
+   "doi": "10.1088/1367-2630/15/1/013015",
+   "author": "FD Melo",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Melo, F. D., Ćwikliński, P. & Terhal, B. M. The power of noisy fermionic quantum computation. New J. Phys. 15, 013015 (2013)."
+  },
+  {
+   "n": 52,
+   "key": "1326_CR52",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kac, M. Mathematical mechanisms of phase transitions. In Chretien, M., Gross, E. P. & Deser, S. (eds.) Statistical Physics: Phase Transitions and Superfluidity, vol. 1, 241–305 (Gordon and Breach, New York, 1968)."
+  },
+  {
+   "n": 53,
+   "key": "1326_CR53",
+   "doi": "10.1093/acprof:oso/9780198509417.001.0001",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nishimori, H.Statistical physics of spin glasses and information processing: an introduction (Clarendon Press, 2001)."
+  },
+  {
+   "n": 54,
+   "key": "1326_CR54",
+   "doi": "10.1088/0143-0807/34/6/1555",
+   "author": "M Kochmański",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Kochmański, M., Paszkiewicz, T. & Wolski, S. Curie–Weiss magnet—a simple model of phase transition. Eur. J. Phys. 34, 1555 (2013)."
+  },
+  {
+   "n": 55,
+   "key": "1326_CR55",
+   "doi": "10.1088/1742-5468/2012/08/p08021",
+   "author": "P Gaspard",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Gaspard, P. Fluctuation relations for equilibrium states with broken discrete symmetries. J. Stat. Mech. Theory Exp. 2012, P08021 (2012)."
+  },
+  {
+   "n": 56,
+   "key": "1326_CR56",
+   "doi": "10.1016/0029-5582(65)90862-x",
+   "author": "H Lipkin",
+   "year": "1965",
+   "title": "",
+   "unstructured": "Lipkin, H., Meshkov, N. & Glick, A. Validity of many-body approximation methods for a solvable model: (i). exact solutions and perturbation theory. Nucl. Phys. 62, 188–198 (1965)."
+  },
+  {
+   "n": 57,
+   "key": "1326_CR57",
+   "doi": "10.1002/qute.201900015",
+   "author": "D Cruz",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Cruz, D. et al. Efficient quantum algorithms for GHZ and w states, and implementation on the ibm quantum computer. Adv. Quantum Technol. 2, 1900015 (2019)."
+  },
+  {
+   "n": 58,
+   "key": "1326_CR58",
+   "doi": "10.22331/q-2024-12-09-1552",
+   "author": "H Buhrman",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Buhrman, H., Folkertsma, M., Loff, B. & Neumann, N. M. P. State preparation by shallow circuits using feed forward. Quantum 8, 1552 (2024)."
+  },
+  {
+   "n": 59,
+   "key": "1326_CR59",
+   "doi": "10.1109/qce53715.2022.00027",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bärtschi, A. & Eidenbenz, S. Short-depth circuits for Dicke state preparation. In 2022 IEEE International Conference on Quantum Computing and Engineering (QCE), 87–96 (2022)."
+  },
+  {
+   "n": 60,
+   "key": "1326_CR60",
+   "doi": "10.1038/s41467-024-50065-x",
+   "author": "B Claudon",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Claudon, B. et al. Polylogarithmic-depth controlled-not gates without ancilla qubits. Nat. Commun. 15, 5886 (2024)."
+  },
+  {
+   "n": 61,
+   "key": "1326_CR61",
+   "doi": "10.1007/s00037-016-0140-0",
+   "author": "Y Takahashi",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Takahashi, Y. & Tani, S. Collapse of the hierarchy of constant-depth exact quantum circuits. Comput. Complexity 25, 849–881 (2016)."
+  },
+  {
+   "n": 62,
+   "key": "1326_CR62",
+   "doi": "10.1007/978-3-030-25027-0_9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bärtschi, A. & Eidenbenz, S. Deterministic preparation of Dicke states. In Fundamentals of Computation Theory, 126–139 (Springer International Publishing, Cham, 2019)."
+  },
+  {
+   "n": 63,
+   "key": "1326_CR63",
+   "doi": "10.1103/physrevlett.97.050401",
+   "author": "S Bravyi",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Bravyi, S., Hastings, M. B. & Verstraete, F. Lieb-Robinson bounds and the generation of correlations and topological quantum order. Phys. Rev. Lett. 97, 050401 (2006)."
+  },
+  {
+   "n": 64,
+   "key": "1326_CR64",
+   "doi": "10.1145/3519935.3520017",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Panteleev, P. & Kalachev, G. Asymptotically good quantum and locally testable classical LDPC codes. In Proc. of the 54th Annual ACM SIGACT Symposium on Theory of Computing, STOC 2022, 375–388 (Association for Computing Machinery, New York, NY, USA, 2022)."
+  },
+  {
+   "n": 65,
+   "key": "1326_CR65",
+   "doi": "10.48550/arxiv.quant-ph/9807006",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gottesman, D. The Heisenberg representation of quantum computers. Preprint at https://doi.org/10.48550/arXiv.quant-ph/9807006 (1998)."
+  },
+  {
+   "n": 66,
+   "key": "1326_CR66",
+   "doi": "10.1103/physreva.70.052328",
+   "author": "S Aaronson",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Aaronson, S. & Gottesman, D. Improved simulation of stabilizer circuits. Phys. Rev. A 70, 052328 (2004)."
+  },
+  {
+   "n": 67,
+   "key": "1326_CR67",
+   "doi": "10.1103/physreva.55.900",
+   "author": "E Knill",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Knill, E. & Laflamme, R. Theory of quantum error-correcting codes. Phys. Rev. A 55, 900–911 (1997)."
+  },
+  {
+   "n": 68,
+   "key": "1326_CR68",
+   "doi": "10.1080/09500340701275774",
+   "author": "MB Plenio",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Plenio, M. B. Remarks on duality transformations and generalized stabilizer states. J. Mod. Opt. 54, 2193–2201 (2007)."
+  },
+  {
+   "n": 69,
+   "key": "1326_CR69",
+   "doi": "10.1103/physreva.103.052426",
+   "author": "Y Zhang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Zhang, Y., Tang, Y., Zhou, Y. & Ma, X. Efficient entanglement generation and detection of generalized stabilizer states. Phys. Rev. A 103, 052426 (2021)."
+  },
+  {
+   "n": 70,
+   "key": "1326_CR70",
+   "doi": "10.1038/s41467-024-51439-x",
+   "author": "C Rouzé",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Rouzé, C., Stilck França, D. & Onorati, E. Efficient learning of ground & thermal states within phases of matter. Nat. Commun 15, 7755 (2024)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2135273380",
+   "doi": "10.1016/s0003-4916(02)00018-0",
+   "title": "Fault-tolerant quantum computation by anyons",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexei Kitaev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999706070",
+   "doi": "10.1103/physreva.52.r2493",
+   "title": "Scheme for reducing decoherence in quantum computer memory",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter W. Shor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1839785972",
+   "doi": "10.48550/arxiv.quant-ph/9705052",
+   "title": "Stabilizer Codes and Quantum Error Correction",
+   "year": 1997,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Gottesman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2621027552",
+   "doi": "10.1038/nphoton.2007.22",
+   "title": "Quantum communication",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Gisin",
+    "Rob Thew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154434103",
+   "doi": "10.1007/978-94-017-0849-4_10",
+   "title": "Going Beyond Bell’s Theorem",
+   "year": 1989,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel M. Greenberger",
+    "Michael Horne",
+    "Anton Zeilinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2007833526",
+   "doi": "10.1103/physrevlett.70.3339",
+   "title": "Gapless spin-fluid ground state in a random quantum Heisenberg magnet",
+   "year": 1993,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Subir Sachdev",
+    "Jinwu Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2052146120",
+   "doi": "10.1103/physreva.70.052328",
+   "title": "Improved simulation of stabilizer circuits",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Aaronson",
+    "Daniel Gottesman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2763302490",
+   "doi": "10.1103/physreva.55.900",
+   "title": "Theory of quantum error-correcting codes",
+   "year": 1997,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Emanuel H. Knill",
+    "Raymond Laflamme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1923824182",
+   "doi": "10.48550/arxiv.quant-ph/9807006",
+   "title": "The Heisenberg Representation of Quantum Computers",
+   "year": 1998,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Gottesman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103368228",
+   "doi": "10.1103/physreva.68.022312",
+   "title": "Measurement-based quantum computation on cluster states",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert Raussendorf",
+    "Dan E. Browne",
+    "Hans J. Briegel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2247216366",
+   "doi": "10.1103/physrev.80.268",
+   "title": "The Evaluation of the Collision Matrix",
+   "year": 1950,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "G. C. Wick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1542475302",
+   "doi": "10.1016/0029-5582(65)90862-x",
+   "title": "Validity of many-body approximation methods for a solvable model",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Harry J. Lipkin",
+    "N. Meshkov",
+    "Arnold J. Glick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1527520754",
+   "doi": "10.1093/acprof:oso/9780198509417.001.0001",
+   "title": "Statistical Physics of Spin Glasses and Information Processing: An Introduction",
+   "year": 2001,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hidetoshi Nishimori"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083019346",
+   "doi": "10.1103/physrevlett.83.648",
+   "title": "How to Share a Quantum Secret",
+   "year": 1999,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard Cleve",
+    "Daniel Gottesman",
+    "Hoi‐Kwong Lo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045702468",
+   "doi": "10.1038/nphys1157",
+   "title": "Measurement-based quantum computation",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hans J. Briegel",
+    "Dan E. Browne",
+    "Wolfgang Dür",
+    "Robert Raussendorf",
+    "Maarten Van den Nest"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976341577",
+   "doi": "10.1103/physrevb.82.155138",
+   "title": "Local unitary transformation, long-range quantum entanglement, wave function renormalization, and topological order",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xie Chen",
+    "Zheng‐Cheng Gu",
+    "Xiao-Gang Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055253753",
+   "doi": "10.1103/physreva.3.786",
+   "title": "Statistical Mechanics of the XY Model. II. Spin-Correlation Functions",
+   "year": 1971,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eytan Barouch",
+    "Barry M. McCoy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977658351",
+   "doi": "10.1103/physrevlett.97.050401",
+   "title": "Lieb-Robinson Bounds and the Generation of Correlations and Topological Quantum Order",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sergey Bravyi",
+    "Matthew B. Hastings",
+    "Frank Verstraete"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995369574",
+   "doi": "10.1103/physreva.57.822",
+   "title": "Multiparticle generalization of entanglement swapping",
+   "year": 1998,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sougato Bose",
+    "V. Vedral",
+    "P. L. Knight"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078635972",
+   "doi": "10.1126/science.1097576",
+   "title": "Toward Heisenberg-Limited Spectroscopy with Multiparticle Entangled States",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. Leibfried",
+    "M. D. Barrett",
+    "Tobias Schaetz",
+    "J. Britton",
+    "John Chiaverini",
+    "Wayne M. Itano",
+    "John D. Jost",
+    "C. Langer",
+    "David J. Wineland"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2526518998",
+   "doi": "10.1088/2058-7058/12/4/23",
+   "title": "Quantum phase transitions",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Subir Sachdev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2537703961",
+   "doi": "10.1007/jhep04(2017)121",
+   "title": "Chaos and complexity by design",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Daniel A. Roberts",
+    "Beni Yoshida"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3213933684",
+   "doi": "10.1145/3519935.3520017",
+   "title": "Asymptotically good Quantum and locally testable classical LDPC codes",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pavel Panteleev",
+    "Gleb Vyacheslavovich Kalachev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072052349",
+   "doi": "10.1126/science.1208798",
+   "title": "Twin Matter Waves for Interferometry Beyond the Classical Limit",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "B. Lücke",
+    "M. Scherer",
+    "J. Kruse",
+    "Luca Pezzè",
+    "F. Deuretzbacher",
+    "Philipp Hyllus",
+    "O. Topic",
+    "J. Peise",
+    "Wolfgang A. Ertmer",
+    "J. Arlt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2476440251",
+   "doi": "10.48550/arxiv.1607.05256",
+   "title": "The Complexity of Quantum States and Transformations: From Quantum Money to Black Holes",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Aaronson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2937696121",
+   "doi": "10.1007/978-3-030-25027-0_9",
+   "title": "Deterministic Preparation of Dicke States",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Bärtschi",
+    "Stephan Eidenbenz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172713805",
+   "doi": "10.1038/s41567-022-01539-6",
+   "title": "Linear growth of quantum circuit complexity",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jonas Haferkamp",
+    "Philippe Faist",
+    "Naga Bhavya Teja Kothakonda",
+    "Jens Eisert",
+    "Nicole Yunger Halpern"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2996387336",
+   "doi": "10.1103/prxquantum.2.030316",
+   "title": "Models of Quantum Complexity Growth",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fernando G. S. L. Brandão",
+    "Wissam A Chemissany",
+    "Nicholas Hunter-Jones",
+    "Richard Kueng",
+    "John P. Preskill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131645664",
+   "doi": "10.22331/q-2021-05-04-453",
+   "title": "Quantum Chaos is Quantum",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lorenzo Leone",
+    "Salvatore F. E. Oliviero",
+    "You Zhou",
+    "Alioscia Hamma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1978938446",
+   "doi": "10.1088/1367-2630/15/11/113022",
+   "title": "Quantum hypergraph states",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matteo A. C. Rossi",
+    "Marcus Huber",
+    "Dagmar Bruß",
+    "Chiara Macchiavello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1524834675",
+   "doi": "10.48550/arxiv.quant-ph/0108033",
+   "title": "Fermionic Linear Optics and Matchgates",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Emanuel H. Knill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962826354",
+   "doi": "10.1002/qute.201900015",
+   "title": "Efficient Quantum Algorithms for GHZ and W States, and Implementation on the IBM Quantum Computer",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Diogo Cruz",
+    "Romain Fournier",
+    "Fabien Gremion",
+    "Alix Jeannerot",
+    "Kenichi N. Komagata",
+    "Tara N. Tošić",
+    "Jarla Thiesbrummel",
+    "Chun Lam Chan",
+    "Nicolas Macris",
+    "M.‐A. Dupertuis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982481617",
+   "doi": "10.1103/physreva.90.062317",
+   "title": "Permutation-invariant quantum codes",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yingkai Ouyang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057201330",
+   "doi": "10.1088/0143-0807/34/6/1555",
+   "title": "Curie–Weiss magnet—a simple model of phase transition",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin S. Kochman'ski",
+    "T Paszkiewicz",
+    "S. Wolski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3142194265",
+   "doi": "10.1103/physrevlett.127.020501",
+   "title": "Entangling Power and Quantum Circuit Complexity",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jens Eisert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1508926025",
+   "doi": "10.26421/qic10.1-2-8",
+   "title": "The LU-LC conjecture is false",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhengfeng Ji",
+    "J.-X. Chen",
+    "Zhaohui Wei",
+    "Mingsheng Ying"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166873253",
+   "doi": "10.1088/1367-2630/15/1/013015",
+   "title": "The power of noisy fermionic quantum computation",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fernando de Melo",
+    "Piotr Ćwikliński",
+    "Barbara M. Terhal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033070138",
+   "doi": "10.1103/physreva.87.022311",
+   "title": "Encoding hypergraphs into quantum states",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ri Qu",
+    "Juan Wang",
+    "Zong-shang Li",
+    "Yan-ru Bao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2798745388",
+   "doi": "10.1007/jhep07(2018)041",
+   "title": "Entanglement, quantum randomness, and complexity beyond scrambling",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zi-Wen Liu",
+    "Seth Lloyd",
+    "Elton Yechao Zhu",
+    "Huangjun Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2472883538",
+   "doi": "10.1007/s00037-016-0140-0",
+   "title": "Collapse of the Hierarchy of Constant-Depth Exact Quantum Circuits",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yasuhiro Takahashi",
+    "Seiichiro Tani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162281019",
+   "doi": "10.1016/0550-3213(95)00657-5",
+   "title": "Universal, finite-temperature, crossover functions of the quantum transition in the Ising chain in a transverse field",
+   "year": 1996,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Subir Sachdev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048784504",
+   "doi": "10.1088/1367-2630/16/1/013015",
+   "title": "Geometric entanglement in topologically ordered states",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Román Orús",
+    "Tzu-Chieh Wei",
+    "Oliver Buerschaper",
+    "Maarten Van den Nest"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047887758",
+   "doi": "",
+   "title": "MATHEMATICAL MECHANISMS OF PHASE TRANSITIONS.",
+   "year": 1969,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark Kac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2119732888",
+   "doi": "10.1007/s10955-008-9608-x",
+   "title": "The Phase Diagram of the Quantum Curie-Weiss Model",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "L. Chayes",
+    "Nicholas Crawford",
+    "Dmitry Ioffe",
+    "Anna Levit"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975117153",
+   "doi": "10.1088/1742-5468/2012/08/p08021",
+   "title": "Fluctuation relations for equilibrium states with broken discrete symmetries",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pierre Gaspard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075329688",
+   "doi": "10.1016/0743-7315(91)90115-p",
+   "title": "A fast algorithm for gaussian elimination over GF(2) and its implementation on the GAPP",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Çetin Kaya Koç",
+    "Sarath N. Arachchige"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078249837",
+   "doi": "10.1109/isit.2005.1523616",
+   "title": "Conference key agreement and quantum sharing of classical secrets with noisy GHZ states",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kai Chen",
+    "Hoi-Kwong Lo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999178207",
+   "doi": "10.1007/bf02100280",
+   "title": "Ornstein-Zernike decay in the ground state of the quantum Ising model in a strong transverse field",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tom Kennedy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110903596",
+   "doi": "10.1103/physreva.103.052426",
+   "title": "Efficient entanglement generation and detection of generalized stabilizer states",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yihong Zhang",
+    "Yifan Tang",
+    "You Zhou",
+    "Xiongfeng Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056118800",
+   "doi": "10.1080/09500340701275774",
+   "title": "Remarks on duality transformations and generalized stabilizer states",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Bodo Plenio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226180919",
+   "doi": "10.1109/focs54457.2022.00117",
+   "title": "Quantum Tanner codes",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier",
+    "Gilles Zémor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376639540",
+   "doi": "10.1145/3564246.3585101",
+   "title": "Good Quantum LDPC Codes with Linear Time Decoders",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Irit Dinur",
+    "Min-Hsiu Hsieh",
+    "Ting-Chun Lin",
+    "Thomas Vidick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320712916",
+   "doi": "10.1109/tcad.2023.3244885",
+   "title": "Asymptotically Optimal Circuit Depth for Quantum State Preparation and General Unitary Synthesis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaoming Sun",
+    "Guojing Tian",
+    "Shuai Yang",
+    "Pei Yuan",
+    "Shengyu Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379983585",
+   "doi": "10.1103/prxquantum.4.020339",
+   "title": "Hierarchy of Topological Order From Finite-Depth Unitaries, Measurement, and Feedforward",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nathanan Tantivasadakarn",
+    "Ashvin Vishwanath",
+    "Ruben Verresen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391163834",
+   "doi": "10.1103/physrevlett.132.040404",
+   "title": "Preparation of Matrix Product States with Log-Depth Quantum Circuits",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Daniel Malz",
+    "Georgios Styliaris",
+    "Zhi-Yuan Wei",
+    "J. I. Cirac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216393954",
+   "doi": "10.1103/physrevlett.127.220503",
+   "title": "Quantum Circuits Assisted by Local Operations and Classical Communication: Transformations and Phases of Matter",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lorenzo Piroli",
+    "Georgios Styliaris",
+    "J. I. Cirac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313418131",
+   "doi": "10.1103/prxquantum.3.040337",
+   "title": "Measurement as a Shortcut to Long-Range Entangled Quantum Matter",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tsung-Cheng Lu",
+    "Leonardo A. Lessa",
+    "Isaac H. Kim",
+    "Timothy H. Hsieh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399996589",
+   "doi": "10.1038/s42005-024-01698-3",
+   "title": "Topological order from measurements and feed-forward on a trapped ion quantum computer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohsin Iqbal",
+    "Nathanan Tantivasadakarn",
+    "Thomas M. Gatterman",
+    "Justin A. Gerber",
+    "Kevin Gilmore",
+    "Dan Gresh",
+    "Aaron M. Hankin",
+    "Nathan Hewitt",
+    "Chandler V. Horst",
+    "Mitchell Matheny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388696645",
+   "doi": "10.1103/physrevlett.131.200201",
+   "title": "Nishimori’s Cat: Stable Long-Range Entanglement from Finite-Depth Unitaries and Weak Measurements",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guoyi Zhu",
+    "Nathanan Tantivasadakarn",
+    "Ashvin Vishwanath",
+    "Simon Trebst",
+    "Ruben Verresen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416221185",
+   "doi": "10.1016/j.physrep.2025.11.001",
+   "title": "Quantum complexity in gravity, quantum field theory, and quantum information science",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stefano Baiguera",
+    "Vijay Balasubramanian",
+    "Paweł Caputa",
+    "Shira Chapman",
+    "Jonas Haferkamp",
+    "Michał P. Heller",
+    "Nicole Yunger Halpern"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405183329",
+   "doi": "10.22331/q-2024-12-09-1552",
+   "title": "State preparation by shallow circuits using feed forward",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Harry Buhrman",
+    "Marten Folkertsma",
+    "Bruno Loff",
+    "Niels M. P. Neumann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404961095",
+   "doi": "10.1103/physrevlett.133.230401",
+   "title": "Approximating Many-Body Quantum States with Quantum Circuits and Measurements",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lorenzo Piroli",
+    "Georgios Styliaris",
+    "J. I. Cirac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416095736",
+   "doi": "10.1103/4b99-xmqn",
+   "title": "Measurement-Driven Quantum Advantages in Shallow Circuits",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chenfeng Cao",
+    "Jens Eisert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310905232",
+   "doi": "10.48550/arxiv.2112.03061",
+   "title": "Efficiently preparing Schrödinger's cat, fractons and non-Abelian topological order in quantum devices",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ruben Verresen",
+    "Nathanan Tantivasadakarn",
+    "Ashvin Vishwanath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286588240",
+   "doi": "10.1109/qce53715.2022.00027",
+   "title": "Short-Depth Circuits for Dicke State Preparation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Bärtschi",
+    "Stephan Eidenbenz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402273090",
+   "doi": "10.1038/s41467-024-51439-x",
+   "title": "Efficient learning of ground and thermal states within phases of matter",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cambyse Rouzé",
+    "Daniel Stilck França",
+    "Emilio Onorati",
+    "James D. Watson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400608669",
+   "doi": "10.1038/s41467-024-50065-x",
+   "title": "Polylogarithmic-depth controlled-NOT gates without ancilla qubits",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Baptiste Claudon",
+    "Julien Zylberman",
+    "César Feniou",
+    "Fabrice Debbasch",
+    "Alberto Peruzzo",
+    "Jean‐Philip Piquemal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398174656",
+   "doi": "10.22331/q-2024-05-21-1351",
+   "title": "Magic of quantum hypergraph states",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junjie Chen",
+    "Yuxuan Yan",
+    "You Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402172131",
+   "doi": "10.1038/s41567-024-02621-x",
+   "title": "Complexity and order in approximate quantum error-correcting codes",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jinmin Yi",
+    "Weicheng Ye",
+    "Daniel Gottesman",
+    "Zi-Wen Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410805468",
+   "doi": "10.1103/physrevlett.134.210602",
+   "title": "How Much Entanglement Is Needed for Quantum Error Correction?",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sergey Bravyi",
+    "Dongjin Lee",
+    "Zhi Li",
+    "Beni Yoshida"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409994421",
+   "doi": "10.1103/physrevlett.134.170601",
+   "title": "Variational LOCC-Assisted Quantum Circuits for Long-Range Entangled States",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuxuan Yan",
+    "Muzhou Ma",
+    "You Zhou",
+    "Xiongfeng Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415288856",
+   "doi": "10.48550/arxiv.2503.16208",
+   "title": "Constant-Depth Quantum Circuits for Arbitrary Quantum State Preparation via Measurement and Feedback",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wei Zi",
+    "Junhong Nie",
+    "Xiaoming Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283320162",
+   "doi": "10.48550/arxiv.2206.09929",
+   "title": "Locality and error correction in quantum dynamics with measurement",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron J. Friedman",
+    "Chao Yin",
+    "Yifan Hong",
+    "Andrew Lucas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327810428",
+   "doi": "10.48550/arxiv.2303.08938",
+   "title": "Learning marginals suffices!",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nengkun Yu",
+    "Tzu-Chieh Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320342327",
+   "doi": "10.48550/arxiv.2302.04317",
+   "title": "A lower bound on the overhead of quantum error correction in low dimensions",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nouédyn Baspin",
+    "Omar Fawzi",
+    "Ala Shayeghi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402712134",
+   "doi": "10.48550/arxiv.2408.16602",
+   "title": "Spacetime Quantum Circuit Complexity via Measurements",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhenyu Du",
+    "Zi-Wen Liu",
+    "Xiongfeng Ma"
+   ]
+  }
+ ]
+}

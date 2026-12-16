@@ -1,0 +1,1627 @@
+{
+ "doi": "10.1186/s13321-026-01297-0",
+ "key": "10.1186_s13321-026-01297-0",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "G-screen: scalable protein-aware virtual screening through flexible ligand alignment",
+ "publication_date": "2026-09-16",
+ "authors": [
+  "Nuri Jung",
+  "Hahnbeom Park",
+  "Jinsol Yang",
+  "Chaok Seok"
+ ],
+ "openalex_id": "https://openalex.org/W7213312229",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13821900",
+ "words": 10660,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Bajorath J Integration of virtual and high-throughput screening Nat Rev Drug Discov 2002 1 11 882 894 10.1038/nrd941 12415248 Bajorath J (2002) Integration of virtual and high-throughput screening. Nat Rev Drug Discov 1(11):882–894. 10.1038/nrd941 12415248",
+   "doi": "10.1038/nrd941"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Braga RC Alves VM Silva AC Nascimento MN Silva FC Liao LM Andrade CH Virtual screening strategies in medicinal chemistry: the state of the art and current challenges Curr Top Med Chem 2014 14 16 1899 1912 10.2174/1568026614666140929120749 25262801 Braga RC, Alves VM, Silva AC, Nascimento MN, Silva FC, Liao LM, Andrade CH (2014) Virtual screening strategies in medicinal chemistry: the state of the art and current challenges. Curr Top Med Chem 14(16):1899–1912 10.2174/1568026614666140929120749 25262801",
+   "doi": "10.2174/1568026614666140929120749"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Sabe VT Ntombela T Jhamba LA Maguire GEM Govender T Naicker T Kruger HG Current trends in computer aided drug design and a highlight of drugs discovered via computational techniques: a review Eur J Med Chem 2021 224 113705 10.1016/j.ejmech.2021.113705 34303871 Sabe VT, Ntombela T, Jhamba LA, Maguire GEM, Govender T, Naicker T, Kruger HG (2021) Current trends in computer aided drug design and a highlight of drugs discovered via computational techniques: a review. Eur J Med Chem 224:113705. 10.1016/j.ejmech.2021.113705 34303871",
+   "doi": "10.1016/j.ejmech.2021.113705"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Willett P Similarity-based virtual screening using 2D fingerprints Drug Discov Today 2006 11 23 1046 1053 10.1016/j.drudis.2006.10.005 17129822 Willett P (2006) Similarity-based virtual screening using 2D fingerprints. Drug Discov Today 11(23):1046–1053. 10.1016/j.drudis.2006.10.005 17129822",
+   "doi": "10.1016/j.drudis.2006.10.005"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Wolber G Langer T LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters J Chem Inf Model 2005 45 1 160 169 10.1021/ci049885e 15667141 Wolber G, Langer T (2005) LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters. J Chem Inf Model 45(1):160–169. 10.1021/ci049885e 15667141",
+   "doi": "10.1021/ci049885e"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Kitchen DB Decornez H Furr JR Bajorath J Docking and scoring in virtual screening for drug discovery: methods and applications Nat Rev Drug Discov 2004 3 11 935 949 10.1038/nrd1549 15520816 Kitchen DB, Decornez H, Furr JR, Bajorath J (2004) Docking and scoring in virtual screening for drug discovery: methods and applications. Nat Rev Drug Discov 3(11):935–949. 10.1038/nrd1549 15520816",
+   "doi": "10.1038/nrd1549"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Shoichet BK Kobilka BK Structure-based drug screening for G-protein-coupled receptors Trends Pharmacol Sci 2012 33 5 268 272 10.1016/j.tips.2012.03.007 22503476 PMC3523194 Shoichet BK, Kobilka BK (2012) Structure-based drug screening for G-protein-coupled receptors. Trends Pharmacol Sci 33(5):268–272. 10.1016/j.tips.2012.03.007 PMC3523194 22503476",
+   "doi": "10.1016/j.tips.2012.03.007"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Congreve M Graaf C Swain NA Tate CG Impact of GPCR structures on drug discovery Cell 2020 181 1 81 91 10.1016/j.cell.2020.03.003 32243800 Congreve M, Graaf C, Swain NA, Tate CG (2020) Impact of GPCR structures on drug discovery. Cell 181(1):81–91. 10.1016/j.cell.2020.03.003 32243800",
+   "doi": "10.1016/j.cell.2020.03.003"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Sadybekov AA Sadybekov AV Liu Y Iliopoulos-Tsoutsouvas C Huang X-P Pickett J Houser B Patel N Tran NK Tong F Synthon-based ligand discovery in virtual libraries of over 11 billion compounds Nature 2022 601 7893 452 459 10.1038/s41586-021-04220-9 34912117 PMC9763054 Sadybekov AA, Sadybekov AV, Liu Y, Iliopoulos-Tsoutsouvas C, Huang X-P, Pickett J, Houser B, Patel N, Tran NK, Tong F et al (2022) Synthon-based ligand discovery in virtual libraries of over 11 billion compounds. Nature 601(7893):452–459. 10.1038/s41586-021-04220-9 PMC9763054 34912117",
+   "doi": "10.1038/s41586-021-04220-9"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Sousa SF Fernandes PA Ramos MJ Protein–ligand docking: current status and future challenges Proteins 2006 65 1 15 26 10.1002/prot.21082 16862531 Sousa SF, Fernandes PA, Ramos MJ (2006) Protein–ligand docking: current status and future challenges. Proteins 65(1):15–26. 10.1002/prot.21082 16862531",
+   "doi": "10.1002/prot.21082"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Buonfiglio R Recanatini M Masetti M Protein flexibility in drug discovery: from theory to computation ChemMedChem 2015 10 7 1141 1148 10.1002/cmdc.201500086 25891095 Buonfiglio R, Recanatini M, Masetti M (2015) Protein flexibility in drug discovery: from theory to computation. ChemMedChem 10(7):1141–1148. 10.1002/cmdc.201500086 25891095",
+   "doi": "10.1002/cmdc.201500086"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Kwon S Seok C CSAlign and CSAlign-Dock: structure alignment of ligands considering full flexibility and application to protein–ligand docking Comput Struct Biotechnol J 2023 21 1 10 10.1016/j.csbj.2022.11.047 36514334 PMC9719078 Kwon S, Seok C (2023) CSAlign and CSAlign-Dock: structure alignment of ligands considering full flexibility and application to protein–ligand docking. Comput Struct Biotechnol J 21:1–10. 10.1016/j.csbj.2022.11.047 PMC9719078 36514334",
+   "doi": "10.1016/j.csbj.2022.11.047"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Gorgulla C Boeszoermenyi A Wang Z-F Fischer PD Coote PW Padmanabha Das KM Malets YS Radchenko DS Moroz YS Scott DA An open-source drug discovery platform enables ultra-large virtual screens Nature 2020 580 7805 663 668 10.1038/s41586-020-2117-z 32152607 PMC8352709 Gorgulla C, Boeszoermenyi A, Wang Z-F, Fischer PD, Coote PW, Padmanabha Das KM, Malets YS, Radchenko DS, Moroz YS, Scott DA et al (2020) An open-source drug discovery platform enables ultra-large virtual screens. Nature 580(7805):663–668. 10.1038/s41586-020-2117-z PMC8352709 32152607",
+   "doi": "10.1038/s41586-020-2117-z"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Graff DE Shakhnovich EI Coley CW Accelerating high-throughput virtual screening through molecular pool-based active learning Chem Sci 2021 12 22 7866 7881 10.1039/D0SC06805E 34168840 PMC8188596 Graff DE, Shakhnovich EI, Coley CW (2021) Accelerating high-throughput virtual screening through molecular pool-based active learning. Chem Sci 12(22):7866–7881. 10.1039/D0SC06805E PMC8188596 34168840",
+   "doi": "10.1039/d0sc06805e"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Zhou G Rusnac D-V Park H Canzani D Nguyen HM Stewart L Bush MF Nguyen PT Wulff H Yarov-Yarovoy V An artificial intelligence accelerated virtual screening platform for drug discovery Nat Commun 2024 15 1 7761 10.1038/s41467-024-52061-7 39237523 PMC11377542 Zhou G, Rusnac D-V, Park H, Canzani D, Nguyen HM, Stewart L, Bush MF, Nguyen PT, Wulff H, Yarov-Yarovoy V et al (2024) An artificial intelligence accelerated virtual screening platform for drug discovery. Nat Commun 15(1):7761. 10.1038/s41467-024-52061-7 PMC11377542 39237523",
+   "doi": "10.1038/s41467-024-52061-7"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Corso G, Stärk H, Jing B, Barzilay R, Jaakkola T (2022) DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking. arXiv:2210.01776",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Lu W Zhang J Huang W Zhang Z Jia X Wang Z Shi L Li C Wolynes PG Zheng S DynamicBind: predicting ligand-specific protein-ligand complex structure with a deep equivariant generative model Nat Commun 2024 15 1 1071 10.1038/s41467-024-45461-2 38316797 PMC10844226 Lu W, Zhang J, Huang W, Zhang Z, Jia X, Wang Z, Shi L, Li C, Wolynes PG, Zheng S (2024) DynamicBind: predicting ligand-specific protein-ligand complex structure with a deep equivariant generative model. Nat Commun 15(1):1071. 10.1038/s41467-024-45461-2 PMC10844226 38316797",
+   "doi": "10.1038/s41467-024-45461-2"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Cao D Chen M Zhang R Wang Z Huang M Yu J Jiang X Fan Z Zhang W Zhou H SurfDock is a surface-informed diffusion generative model for reliable and accurate protein–ligand complex prediction Nat Methods 2025 22 2 310 322 10.1038/s41592-024-02516-y 39604569 Cao D, Chen M, Zhang R, Wang Z, Huang M, Yu J, Jiang X, Fan Z, Zhang W, Zhou H et al (2025) SurfDock is a surface-informed diffusion generative model for reliable and accurate protein–ligand complex prediction. Nat Methods 22(2):310–322. 10.1038/s41592-024-02516-y 39604569",
+   "doi": "10.1038/s41592-024-02516-y"
+  },
+  {
+   "id": "CR19",
+   "text": "19. McNutt AT Francoeur P Aggarwal R Masuda T Meli R Ragoza M Sunseri J Koes DR GNINA 1.0: molecular docking with deep learning J Cheminform 2021 13 1 43 10.1186/s13321-021-00522-2 34108002 PMC8191141 McNutt AT, Francoeur P, Aggarwal R, Masuda T, Meli R, Ragoza M, Sunseri J, Koes DR (2021) GNINA 1.0: molecular docking with deep learning. J Cheminform 13(1):43. 10.1186/s13321-021-00522-2 PMC8191141 34108002",
+   "doi": "10.1186/s13321-021-00522-2"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Abramson J Adler J Dunger J Evans R Green T Pritzel A Ronneberger O Willmore L Ballard AJ Bambrick J Accurate structure prediction of biomolecular interactions with AlphaFold 3 Nature 2024 630 8016 493 500 10.1038/s41586-024-07487-w 38718835 PMC11168924 Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, Ronneberger O, Willmore L, Ballard AJ, Bambrick J et al (2024) Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630(8016):493–500. 10.1038/s41586-024-07487-w PMC11168924 38718835",
+   "doi": "10.1038/s41586-024-07487-w"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Wohlwend J Corso G Passaro S Getz N Reveiz M Leidal K Swiderski W Atkinson L Portnoi T Chinn I Boltz-1 democratizing biomolecular interaction modeling bioRxiv 2025 10.1101/2024.11.19.624167 Wohlwend J, Corso G, Passaro S, Getz N, Reveiz M, Leidal K, Swiderski W, Atkinson L, Portnoi T, Chinn I et al (2025) Boltz-1 democratizing biomolecular interaction modeling. bioRxiv. 10.1101/2024.11.19.624167",
+   "doi": "10.1101/2024.11.19.624167"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Passaro S Corso G Wohlwend J Reveiz M Thaler S Somnath VR Getz N Portnoi T Roy J Stark H Boltz-2: towards accurate and efficient binding affinity prediction BioRxiv 2025 10.1101/2025.06.14.659707 Passaro S, Corso G, Wohlwend J, Reveiz M, Thaler S, Somnath VR, Getz N, Portnoi T, Roy J, Stark H et al (2025) Boltz-2: towards accurate and efficient binding affinity prediction. BioRxiv. 10.1101/2025.06.14.659707",
+   "doi": "10.1101/2025.06.14.659707"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Chai Discovery Boitreaud J Dent J McPartlon M Meier J Reis V Rogozhnikov A Wu K Chai-1: decoding the molecular interactions of life BioRxiv 2024 10.1101/2024.10.10.615955 Chai Discovery, Boitreaud J, Dent J, McPartlon M, Meier J, Reis V, Rogozhnikov A, Wu K (2024) Chai-1: decoding the molecular interactions of life. BioRxiv. 10.1101/2024.10.10.615955",
+   "doi": "10.1101/2024.10.10.615955"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Jia Y Gao B Tan J Zheng J Hong X Zhu W Tan H Xiao Y Tan L Cai H Deep contrastive learning enables genome-wide virtual screening Science 2026 391 6781 eads9530 10.1126/science.ads9530 41505557 Jia Y, Gao B, Tan J, Zheng J, Hong X, Zhu W, Tan H, Xiao Y, Tan L, Cai H et al (2026) Deep contrastive learning enables genome-wide virtual screening. Science 391(6781):eads9530. 10.1126/science.ads9530 41505557",
+   "doi": "10.1126/science.ads9530"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Gentile F Agrawal V Hsing M Ton A-T Ban F Norinder U Gleave ME Cherkasov A Deep docking: a deep learning platform for augmentation of structure based drug discovery ACS Cent Sci 2020 6 6 939 949 10.1021/acscentsci.0c00229 32607441 PMC7318080 Gentile F, Agrawal V, Hsing M, Ton A-T, Ban F, Norinder U, Gleave ME, Cherkasov A (2020) Deep docking: a deep learning platform for augmentation of structure based drug discovery. ACS Cent Sci 6(6):939–949. 10.1021/acscentsci.0c00229 PMC7318080 32607441",
+   "doi": "10.1021/acscentsci.0c00229"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Mysinger MM Carchia M Irwin JJ Shoichet BK Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking J Med Chem 2012 55 14 6582 6594 10.1021/jm300687e 22716043 PMC3405771 Mysinger MM, Carchia M, Irwin JJ, Shoichet BK (2012) Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking. J Med Chem 55(14):6582–6594. 10.1021/jm300687e PMC3405771 22716043",
+   "doi": "10.1021/jm300687e"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Tran-Nguyen V-K Jacquemard C Rognan D LIT-PCBA: an unbiased data set for machine learning and virtual screening J Chem Inf Model 2020 60 9 4263 4273 10.1021/acs.jcim.0c00155 32282202 Tran-Nguyen V-K, Jacquemard C, Rognan D (2020) LIT-PCBA: an unbiased data set for machine learning and virtual screening. J Chem Inf Model 60(9):4263–4273. 10.1021/acs.jcim.0c00155 32282202",
+   "doi": "10.1021/acs.jcim.0c00155"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Rohrer SG Baumann K Maximum unbiased validation (MUV) data sets for virtual screening based on PubChem bioactivity data J Chem Inf Model 2009 49 2 169 184 10.1021/ci8002649 19434821 Rohrer SG, Baumann K (2009) Maximum unbiased validation (MUV) data sets for virtual screening based on PubChem bioactivity data. J Chem Inf Model 49(2):169–184. 10.1021/ci8002649 19434821",
+   "doi": "10.1021/ci8002649"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Schneidman-Duhovny D Dror O Inbar Y Nussinov R Wolfson HJ PharmaGist: a webserver for ligand-based pharmacophore detection Nucleic Acids Res 2008 36 suppl_2 W223 W228 10.1093/nar/gkn187 18424800 PMC2447755 Schneidman-Duhovny D, Dror O, Inbar Y, Nussinov R, Wolfson HJ (2008) PharmaGist: a webserver for ligand-based pharmacophore detection. Nucleic Acids Res 36(suppl_2):W223–W228. 10.1093/nar/gkn187 PMC2447755 18424800",
+   "doi": "10.1093/nar/gkn187"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Trott O Olson AJ AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading J Comput Chem 2010 31 2 455 461 10.1002/jcc.21334 19499576 PMC3041641 Trott O, Olson AJ (2010) AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31(2):455–461. 10.1002/jcc.21334 PMC3041641 19499576",
+   "doi": "10.1002/jcc.21334"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Eberhardt J Santos-Martins D Tillack AF Forli S AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings J Chem Inf Model 2021 61 8 3891 3898 10.1021/acs.jcim.1c00203 34278794 PMC10683950 Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61(8):3891–3898. 10.1021/acs.jcim.1c00203 PMC10683950 34278794",
+   "doi": "10.1021/acs.jcim.1c00203"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Kim H Ryu S Jung N Yang J Seok C CSearch: chemical space search via virtual synthesis and global optimization J Cheminform 2024 16 1 137 10.1186/s13321-024-00936-8 39639340 PMC11622599 Kim H, Ryu S, Jung N, Yang J, Seok C (2024) CSearch: chemical space search via virtual synthesis and global optimization. J Cheminform 16(1):137. 10.1186/s13321-024-00936-8 PMC11622599 39639340",
+   "doi": "10.1186/s13321-024-00936-8"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Yang J Baek M Seok C GalaxyDock3: protein–ligand docking that considers the full ligand conformational flexibility J Comput Chem 2019 40 31 2739 2748 10.1002/jcc.26050 31423613 Yang J, Baek M, Seok C (2019) GalaxyDock3: protein–ligand docking that considers the full ligand conformational flexibility. J Comput Chem 40(31):2739–2748. 10.1002/jcc.26050 31423613",
+   "doi": "10.1002/jcc.26050"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Nelder JA Mead R A simplex method for function minimization Comput J 1965 7 4 308 313 10.1093/comjnl/7.4.308 Nelder JA, Mead R (1965) A simplex method for function minimization. Comput J 7(4):308–313. 10.1093/comjnl/7.4.308",
+   "doi": "10.1093/comjnl/7.4.308"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Hu J Liu Z Yu D-J Zhang Y LS-align: an atom-level, flexible ligand structural alignment algorithm for high-throughput virtual screening Bioinformatics 2018 34 13 2209 2218 10.1093/bioinformatics/bty081 29462237 PMC6022693 Hu J, Liu Z, Yu D-J, Zhang Y (2018) LS-align: an atom-level, flexible ligand structural alignment algorithm for high-throughput virtual screening. Bioinformatics 34(13):2209–2218. 10.1093/bioinformatics/bty081 PMC6022693 29462237",
+   "doi": "10.1093/bioinformatics/bty081"
+  },
+  {
+   "id": "CR36",
+   "text": "36. O'Boyle NM Banck M James CA Morley C Vandermeersch T Hutchison GR Open Babel: An open chemical toolbox J Cheminform 2011 3 1 33 10.1186/1758-2946-3-33 21982300 PMC3198950 O’Boyle NM, Banck M, James CA, Morley C, Vandermeersch T, Hutchison GR (2011) Open Babel: An open chemical toolbox. J Cheminform 3(1):33. 10.1186/1758-2946-3-33 PMC3198950 21982300",
+   "doi": "10.1186/1758-2946-3-33"
+  },
+  {
+   "id": "CR37",
+   "text": "37. Free Software Foundation. GNU time. https://www.gnu.org/software/time",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Mills JEJ Dean PM Three-dimensional hydrogen-bond geometry and probability information from a crystal survey J Comput-Aided Mol Des 1996 10 6 607 622 10.1007/BF00134183 9007693 Mills JEJ, Dean PM (1996) Three-dimensional hydrogen-bond geometry and probability information from a crystal survey. J Comput-Aided Mol Des 10(6):607–622. 10.1007/BF00134183 9007693",
+   "doi": "10.1007/bf00134183"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Pettersen EF Goddard TD Huang CC Couch GS Greenblatt DM Meng EC Ferrin TE UCSF Chimera—a visualization system for exploratory research and analysis J Comput Chem 2004 25 13 1605 1612 10.1002/jcc.20084 15264254 Pettersen EF, Goddard TD, Huang CC, Couch GS, Greenblatt DM, Meng EC, Ferrin TE (2004) UCSF Chimera—a visualization system for exploratory research and analysis. J Comput Chem 25(13):1605–1612. 10.1002/jcc.20084 15264254",
+   "doi": "10.1002/jcc.20084"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Greene J Kahn S Savoj H Sprague P Teig S Chemical function queries for 3D database search J Chem Inf Comput Sci 1994 34 6 1297 1308 10.1021/ci00022a012 Greene J, Kahn S, Savoj H, Sprague P, Teig S (1994) Chemical function queries for 3D database search. J Chem Inf Comput Sci 34(6):1297–1308. 10.1021/ci00022a012",
+   "doi": "10.1021/ci00022a012"
+  },
+  {
+   "id": "CR41",
+   "text": "41. McGaughey GB Gagné M Rappé AK π-Stacking Interactions: ALIVE AND WELL IN PROTEINS* J Biol Chem 1998 273 25 15458 15463 10.1074/jbc.273.25.15458 9624131 McGaughey GB, Gagné M, Rappé AK (1998) π-Stacking Interactions: ALIVE AND WELL IN PROTEINS*. J Biol Chem 273(25):15458–15463. 10.1074/jbc.273.25.15458 9624131",
+   "doi": "10.1074/jbc.273.25.15458"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Da Silva F Desaphy J Rognan D IChem: a versatile toolkit for detecting, comparing, and predicting protein-ligand interactions ChemMedChem 2018 13 6 507 510 10.1002/cmdc.201700505 29024463 PMC5901026 Da Silva F, Desaphy J, Rognan D (2018) IChem: a versatile toolkit for detecting, comparing, and predicting protein-ligand interactions. ChemMedChem 13(6):507–510. 10.1002/cmdc.201700505 PMC5901026 29024463",
+   "doi": "10.1002/cmdc.201700505"
+  },
+  {
+   "id": "CR43",
+   "text": "43. Tran-Nguyen V-K Da Silva F Bret G Rognan D All in one: cavity detection, druggability estimate, cavity-based pharmacophore perception, and virtual screening J Chem Inf Model 2019 59 1 573 585 10.1021/acs.jcim.8b00684 30563339 Tran-Nguyen V-K, Da Silva F, Bret G, Rognan D (2019) All in one: cavity detection, druggability estimate, cavity-based pharmacophore perception, and virtual screening. J Chem Inf Model 59(1):573–585. 10.1021/acs.jcim.8b00684 30563339",
+   "doi": "10.1021/acs.jcim.8b00684"
+  },
+  {
+   "id": "CR44",
+   "text": "44. Waskom ML Seaborn: statistical data visualization J Open Source Softw 2021 6 60 3021 10.21105/joss.03021 Waskom ML (2021) Seaborn: statistical data visualization. J Open Source Softw 6(60):3021. 10.21105/joss.03021",
+   "doi": "10.21105/joss.03021"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Hunter JD Matplotlib: a 2D graphics environment Comput Sci Eng 2007 9 3 90 95 10.1109/MCSE.2007.55 Hunter JD (2007) Matplotlib: a 2D graphics environment. Comput Sci Eng 9(3):90–95. 10.1109/MCSE.2007.55",
+   "doi": "10.1109/mcse.2007.55"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Harris CR Millman KJ van der Walt SJ Gommers R Virtanen P Cournapeau D Wieser E Taylor J Berg S Smith NJ Array programming with NumPy Nature 2020 585 7825 357 362 10.1038/s41586-020-2649-2 32939066 PMC7759461 Harris CR, Millman KJ, van der Walt SJ, Gommers R, Virtanen P, Cournapeau D, Wieser E, Taylor J, Berg S, Smith NJ et al (2020) Array programming with NumPy. Nature 585(7825):357–362. 10.1038/s41586-020-2649-2 PMC7759461 32939066",
+   "doi": "10.1038/s41586-020-2649-2"
+  },
+  {
+   "id": "CR47",
+   "text": "47. Virtanen P Gommers R Oliphant TE Haberland M Reddy T Cournapeau D Burovski E Peterson P Weckesser W Bright J SciPy 1.0: fundamental algorithms for scientific computing in Python Nat Methods 2020 17 261 272 10.1038/s41592-019-0686-2 32015543 PMC7056644 Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, Burovski E, Peterson P, Weckesser W, Bright J et al (2020) SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods 17:261–272. 10.1038/s41592-019-0686-2 PMC7056644 32015543",
+   "doi": "10.1038/s41592-019-0686-2"
+  },
+  {
+   "id": "CR48",
+   "text": "48. The pandas development team (2020) pandas-dev/pandas: Pandas. Zenodo. 10.5281/zenodo.3509134",
+   "doi": "10.5281/zenodo.3509134"
+  },
+  {
+   "id": "CR49",
+   "text": "49. McKinney W (2010) Data structures for statistical computing in python. van der Walt S, Millman J (eds). p 56–61. 10.25080/Majora-92bf1922-00a",
+   "doi": "10.25080/majora-92bf1922-00a"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Pedregosa F Varoquaux G Gramfort A Michel V Thirion B Grisel O Blondel M Prettenhofer P Weiss R Dubourg V Scikit-learn: machine learning in Python J Mach Learn Res 2011 12 2825 2830 Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, Blondel M, Prettenhofer P, Weiss R, Dubourg V et al (2011) Scikit-learn: machine learning in Python. J Mach Learn Res 12:2825–2830",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Granger BE Pérez F Jupyter: thinking and storytelling with code and data Comput Sci Eng 2021 23 2 7 14 10.1109/MCSE.2021.3059263 Granger BE, Pérez F (2021) Jupyter: thinking and storytelling with code and data. Comput Sci Eng 23(2):7–14. 10.1109/MCSE.2021.3059263",
+   "doi": "10.1109/mcse.2021.3059263"
+  },
+  {
+   "id": "CR52",
+   "text": "52. Hagberg AA, Schult DA, Swart PJ (2008) Exploring network structure, dynamics, and function using NetworkX. Varoquaux G, Vaught T, Millman J (eds); Pasadena, CA USA, p 11–15",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Shen C Zhang X Gu S Zhang O Wang Q Du G Zhao Y Jiang L Pan P Kang Y Unlocking the application potential of AlphaFold3-like approaches in virtual screening Chem Sci 2026 17 5 2858 2879 10.1039/D5SC06481C 41403459 PMC12704515 Shen C, Zhang X, Gu S, Zhang O, Wang Q, Du G, Zhao Y, Jiang L, Pan P, Kang Y et al (2026) Unlocking the application potential of AlphaFold3-like approaches in virtual screening. Chem Sci 17(5):2858–2879. 10.1039/D5SC06481C PMC12704515 41403459",
+   "doi": "10.1039/d5sc06481c"
+  },
+  {
+   "id": "CR54",
+   "text": "54. Bret G Sindt F Rognan D Assessing Boltz-2 performance for the binding classification of docking hits J Chem Inf Model 2026 66 3 1511 1521 10.1021/acs.jcim.5c02630 41592323 Bret G, Sindt F, Rognan D (2026) Assessing Boltz-2 performance for the binding classification of docking hits. J Chem Inf Model 66(3):1511–1521. 10.1021/acs.jcim.5c02630 41592323",
+   "doi": "10.1021/acs.jcim.5c02630"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Shamir Y Gabizon R Rogel A Lin DY-W Andreotti AH London N Discovery of covalent ligands with AlphaFold3 J Am Chem Soc 2026 148 12 13043 13054 10.1021/jacs.5c22222 41857796 PMC13047693 Shamir Y, Gabizon R, Rogel A, Lin DY-W, Andreotti AH, London N (2026) Discovery of covalent ligands with AlphaFold3. J Am Chem Soc 148(12):13043–13054. 10.1021/jacs.5c22222 PMC13047693 41857796",
+   "doi": "10.1021/jacs.5c22222"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1297_CR1",
+   "doi": "10.1038/nrd941",
+   "author": "J Bajorath",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Bajorath J (2002) Integration of virtual and high-throughput screening. Nat Rev Drug Discov 1(11):882–894. https://doi.org/10.1038/nrd941"
+  },
+  {
+   "n": 2,
+   "key": "1297_CR2",
+   "doi": "10.2174/1568026614666140929120749",
+   "author": "RC Braga",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Braga RC, Alves VM, Silva AC, Nascimento MN, Silva FC, Liao LM, Andrade CH (2014) Virtual screening strategies in medicinal chemistry: the state of the art and current challenges. Curr Top Med Chem 14(16):1899–1912"
+  },
+  {
+   "n": 3,
+   "key": "1297_CR3",
+   "doi": "10.1016/j.ejmech.2021.113705",
+   "author": "VT Sabe",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sabe VT, Ntombela T, Jhamba LA, Maguire GEM, Govender T, Naicker T, Kruger HG (2021) Current trends in computer aided drug design and a highlight of drugs discovered via computational techniques: a review. Eur J Med Chem 224:113705. https://doi.org/10.1016/j.ejmech.2021.113705"
+  },
+  {
+   "n": 4,
+   "key": "1297_CR4",
+   "doi": "10.1016/j.drudis.2006.10.005",
+   "author": "P Willett",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Willett P (2006) Similarity-based virtual screening using 2D fingerprints. Drug Discov Today 11(23):1046–1053. https://doi.org/10.1016/j.drudis.2006.10.005"
+  },
+  {
+   "n": 5,
+   "key": "1297_CR5",
+   "doi": "10.1021/ci049885e",
+   "author": "G Wolber",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Wolber G, Langer T (2005) LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters. J Chem Inf Model 45(1):160–169. https://doi.org/10.1021/ci049885e"
+  },
+  {
+   "n": 6,
+   "key": "1297_CR6",
+   "doi": "10.1038/nrd1549",
+   "author": "DB Kitchen",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Kitchen DB, Decornez H, Furr JR, Bajorath J (2004) Docking and scoring in virtual screening for drug discovery: methods and applications. Nat Rev Drug Discov 3(11):935–949. https://doi.org/10.1038/nrd1549"
+  },
+  {
+   "n": 7,
+   "key": "1297_CR7",
+   "doi": "10.1016/j.tips.2012.03.007",
+   "author": "BK Shoichet",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Shoichet BK, Kobilka BK (2012) Structure-based drug screening for G-protein-coupled receptors. Trends Pharmacol Sci 33(5):268–272. https://doi.org/10.1016/j.tips.2012.03.007"
+  },
+  {
+   "n": 8,
+   "key": "1297_CR8",
+   "doi": "10.1016/j.cell.2020.03.003",
+   "author": "M Congreve",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Congreve M, Graaf C, Swain NA, Tate CG (2020) Impact of GPCR structures on drug discovery. Cell 181(1):81–91. https://doi.org/10.1016/j.cell.2020.03.003"
+  },
+  {
+   "n": 9,
+   "key": "1297_CR9",
+   "doi": "10.1038/s41586-021-04220-9",
+   "author": "AA Sadybekov",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Sadybekov AA, Sadybekov AV, Liu Y, Iliopoulos-Tsoutsouvas C, Huang X-P, Pickett J, Houser B, Patel N, Tran NK, Tong F et al (2022) Synthon-based ligand discovery in virtual libraries of over 11 billion compounds. Nature 601(7893):452–459. https://doi.org/10.1038/s41586-021-04220-9"
+  },
+  {
+   "n": 10,
+   "key": "1297_CR10",
+   "doi": "10.1002/prot.21082",
+   "author": "SF Sousa",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Sousa SF, Fernandes PA, Ramos MJ (2006) Protein–ligand docking: current status and future challenges. Proteins 65(1):15–26. https://doi.org/10.1002/prot.21082"
+  },
+  {
+   "n": 11,
+   "key": "1297_CR11",
+   "doi": "10.1002/cmdc.201500086",
+   "author": "R Buonfiglio",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Buonfiglio R, Recanatini M, Masetti M (2015) Protein flexibility in drug discovery: from theory to computation. ChemMedChem 10(7):1141–1148. https://doi.org/10.1002/cmdc.201500086"
+  },
+  {
+   "n": 12,
+   "key": "1297_CR12",
+   "doi": "10.1016/j.csbj.2022.11.047",
+   "author": "S Kwon",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kwon S, Seok C (2023) CSAlign and CSAlign-Dock: structure alignment of ligands considering full flexibility and application to protein–ligand docking. Comput Struct Biotechnol J 21:1–10. https://doi.org/10.1016/j.csbj.2022.11.047"
+  },
+  {
+   "n": 13,
+   "key": "1297_CR13",
+   "doi": "10.1038/s41586-020-2117-z",
+   "author": "C Gorgulla",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Gorgulla C, Boeszoermenyi A, Wang Z-F, Fischer PD, Coote PW, Padmanabha Das KM, Malets YS, Radchenko DS, Moroz YS, Scott DA et al (2020) An open-source drug discovery platform enables ultra-large virtual screens. Nature 580(7805):663–668. https://doi.org/10.1038/s41586-020-2117-z"
+  },
+  {
+   "n": 14,
+   "key": "1297_CR14",
+   "doi": "10.1039/d0sc06805e",
+   "author": "DE Graff",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Graff DE, Shakhnovich EI, Coley CW (2021) Accelerating high-throughput virtual screening through molecular pool-based active learning. Chem Sci 12(22):7866–7881. https://doi.org/10.1039/D0SC06805E"
+  },
+  {
+   "n": 15,
+   "key": "1297_CR15",
+   "doi": "10.1038/s41467-024-52061-7",
+   "author": "G Zhou",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhou G, Rusnac D-V, Park H, Canzani D, Nguyen HM, Stewart L, Bush MF, Nguyen PT, Wulff H, Yarov-Yarovoy V et al (2024) An artificial intelligence accelerated virtual screening platform for drug discovery. Nat Commun 15(1):7761. https://doi.org/10.1038/s41467-024-52061-7"
+  },
+  {
+   "n": 16,
+   "key": "1297_CR16",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Corso G, Stärk H, Jing B, Barzilay R, Jaakkola T (2022) DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking. arXiv:2210.01776"
+  },
+  {
+   "n": 17,
+   "key": "1297_CR17",
+   "doi": "10.1038/s41467-024-45461-2",
+   "author": "W Lu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Lu W, Zhang J, Huang W, Zhang Z, Jia X, Wang Z, Shi L, Li C, Wolynes PG, Zheng S (2024) DynamicBind: predicting ligand-specific protein-ligand complex structure with a deep equivariant generative model. Nat Commun 15(1):1071. https://doi.org/10.1038/s41467-024-45461-2"
+  },
+  {
+   "n": 18,
+   "key": "1297_CR18",
+   "doi": "10.1038/s41592-024-02516-y",
+   "author": "D Cao",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Cao D, Chen M, Zhang R, Wang Z, Huang M, Yu J, Jiang X, Fan Z, Zhang W, Zhou H et al (2025) SurfDock is a surface-informed diffusion generative model for reliable and accurate protein–ligand complex prediction. Nat Methods 22(2):310–322. https://doi.org/10.1038/s41592-024-02516-y"
+  },
+  {
+   "n": 19,
+   "key": "1297_CR19",
+   "doi": "10.1186/s13321-021-00522-2",
+   "author": "AT McNutt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "McNutt AT, Francoeur P, Aggarwal R, Masuda T, Meli R, Ragoza M, Sunseri J, Koes DR (2021) GNINA 1.0: molecular docking with deep learning. J Cheminform 13(1):43. https://doi.org/10.1186/s13321-021-00522-2"
+  },
+  {
+   "n": 20,
+   "key": "1297_CR20",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "J Abramson",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, Ronneberger O, Willmore L, Ballard AJ, Bambrick J et al (2024) Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630(8016):493–500. https://doi.org/10.1038/s41586-024-07487-w"
+  },
+  {
+   "n": 21,
+   "key": "1297_CR21",
+   "doi": "10.1101/2024.11.19.624167",
+   "author": "J Wohlwend",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wohlwend J, Corso G, Passaro S, Getz N, Reveiz M, Leidal K, Swiderski W, Atkinson L, Portnoi T, Chinn I et al (2025) Boltz-1 democratizing biomolecular interaction modeling. bioRxiv. https://doi.org/10.1101/2024.11.19.624167"
+  },
+  {
+   "n": 22,
+   "key": "1297_CR22",
+   "doi": "10.1101/2025.06.14.659707",
+   "author": "S Passaro",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Passaro S, Corso G, Wohlwend J, Reveiz M, Thaler S, Somnath VR, Getz N, Portnoi T, Roy J, Stark H et al (2025) Boltz-2: towards accurate and efficient binding affinity prediction. BioRxiv. https://doi.org/10.1101/2025.06.14.659707"
+  },
+  {
+   "n": 23,
+   "key": "1297_CR23",
+   "doi": "10.1101/2024.10.10.615955",
+   "author": "Chai Discovery",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chai Discovery, Boitreaud J, Dent J, McPartlon M, Meier J, Reis V, Rogozhnikov A, Wu K (2024) Chai-1: decoding the molecular interactions of life. BioRxiv. https://doi.org/10.1101/2024.10.10.615955"
+  },
+  {
+   "n": 24,
+   "key": "1297_CR24",
+   "doi": "10.1126/science.ads9530",
+   "author": "Y Jia",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Jia Y, Gao B, Tan J, Zheng J, Hong X, Zhu W, Tan H, Xiao Y, Tan L, Cai H et al (2026) Deep contrastive learning enables genome-wide virtual screening. Science 391(6781):eads9530. https://doi.org/10.1126/science.ads9530"
+  },
+  {
+   "n": 25,
+   "key": "1297_CR25",
+   "doi": "10.1021/acscentsci.0c00229",
+   "author": "F Gentile",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Gentile F, Agrawal V, Hsing M, Ton A-T, Ban F, Norinder U, Gleave ME, Cherkasov A (2020) Deep docking: a deep learning platform for augmentation of structure based drug discovery. ACS Cent Sci 6(6):939–949. https://doi.org/10.1021/acscentsci.0c00229"
+  },
+  {
+   "n": 26,
+   "key": "1297_CR26",
+   "doi": "10.1021/jm300687e",
+   "author": "MM Mysinger",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Mysinger MM, Carchia M, Irwin JJ, Shoichet BK (2012) Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking. J Med Chem 55(14):6582–6594. https://doi.org/10.1021/jm300687e"
+  },
+  {
+   "n": 27,
+   "key": "1297_CR27",
+   "doi": "10.1021/acs.jcim.0c00155",
+   "author": "V-K Tran-Nguyen",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Tran-Nguyen V-K, Jacquemard C, Rognan D (2020) LIT-PCBA: an unbiased data set for machine learning and virtual screening. J Chem Inf Model 60(9):4263–4273. https://doi.org/10.1021/acs.jcim.0c00155"
+  },
+  {
+   "n": 28,
+   "key": "1297_CR28",
+   "doi": "10.1021/ci8002649",
+   "author": "SG Rohrer",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Rohrer SG, Baumann K (2009) Maximum unbiased validation (MUV) data sets for virtual screening based on PubChem bioactivity data. J Chem Inf Model 49(2):169–184. https://doi.org/10.1021/ci8002649"
+  },
+  {
+   "n": 29,
+   "key": "1297_CR29",
+   "doi": "10.1093/nar/gkn187",
+   "author": "D Schneidman-Duhovny",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Schneidman-Duhovny D, Dror O, Inbar Y, Nussinov R, Wolfson HJ (2008) PharmaGist: a webserver for ligand-based pharmacophore detection. Nucleic Acids Res 36(suppl_2):W223–W228. https://doi.org/10.1093/nar/gkn187"
+  },
+  {
+   "n": 30,
+   "key": "1297_CR30",
+   "doi": "10.1002/jcc.21334",
+   "author": "O Trott",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Trott O, Olson AJ (2010) AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31(2):455–461. https://doi.org/10.1002/jcc.21334"
+  },
+  {
+   "n": 31,
+   "key": "1297_CR31",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "author": "J Eberhardt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61(8):3891–3898. https://doi.org/10.1021/acs.jcim.1c00203"
+  },
+  {
+   "n": 32,
+   "key": "1297_CR32",
+   "doi": "10.1186/s13321-024-00936-8",
+   "author": "H Kim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Kim H, Ryu S, Jung N, Yang J, Seok C (2024) CSearch: chemical space search via virtual synthesis and global optimization. J Cheminform 16(1):137. https://doi.org/10.1186/s13321-024-00936-8"
+  },
+  {
+   "n": 33,
+   "key": "1297_CR33",
+   "doi": "10.1002/jcc.26050",
+   "author": "J Yang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Yang J, Baek M, Seok C (2019) GalaxyDock3: protein–ligand docking that considers the full ligand conformational flexibility. J Comput Chem 40(31):2739–2748. https://doi.org/10.1002/jcc.26050"
+  },
+  {
+   "n": 34,
+   "key": "1297_CR34",
+   "doi": "10.1093/comjnl/7.4.308",
+   "author": "JA Nelder",
+   "year": "1965",
+   "title": "",
+   "unstructured": "Nelder JA, Mead R (1965) A simplex method for function minimization. Comput J 7(4):308–313. https://doi.org/10.1093/comjnl/7.4.308"
+  },
+  {
+   "n": 35,
+   "key": "1297_CR35",
+   "doi": "10.1093/bioinformatics/bty081",
+   "author": "J Hu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Hu J, Liu Z, Yu D-J, Zhang Y (2018) LS-align: an atom-level, flexible ligand structural alignment algorithm for high-throughput virtual screening. Bioinformatics 34(13):2209–2218. https://doi.org/10.1093/bioinformatics/bty081"
+  },
+  {
+   "n": 36,
+   "key": "1297_CR36",
+   "doi": "10.1186/1758-2946-3-33",
+   "author": "NM O'Boyle",
+   "year": "2011",
+   "title": "",
+   "unstructured": "O’Boyle NM, Banck M, James CA, Morley C, Vandermeersch T, Hutchison GR (2011) Open Babel: An open chemical toolbox. J Cheminform 3(1):33. https://doi.org/10.1186/1758-2946-3-33"
+  },
+  {
+   "n": 37,
+   "key": "1297_CR37",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Free Software Foundation. GNU time. https://www.gnu.org/software/time"
+  },
+  {
+   "n": 38,
+   "key": "1297_CR38",
+   "doi": "10.1007/bf00134183",
+   "author": "JEJ Mills",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Mills JEJ, Dean PM (1996) Three-dimensional hydrogen-bond geometry and probability information from a crystal survey. J Comput-Aided Mol Des 10(6):607–622. https://doi.org/10.1007/BF00134183"
+  },
+  {
+   "n": 39,
+   "key": "1297_CR39",
+   "doi": "10.1002/jcc.20084",
+   "author": "EF Pettersen",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Pettersen EF, Goddard TD, Huang CC, Couch GS, Greenblatt DM, Meng EC, Ferrin TE (2004) UCSF Chimera—a visualization system for exploratory research and analysis. J Comput Chem 25(13):1605–1612. https://doi.org/10.1002/jcc.20084"
+  },
+  {
+   "n": 40,
+   "key": "1297_CR40",
+   "doi": "10.1021/ci00022a012",
+   "author": "J Greene",
+   "year": "1994",
+   "title": "",
+   "unstructured": "Greene J, Kahn S, Savoj H, Sprague P, Teig S (1994) Chemical function queries for 3D database search. J Chem Inf Comput Sci 34(6):1297–1308. https://doi.org/10.1021/ci00022a012"
+  },
+  {
+   "n": 41,
+   "key": "1297_CR41",
+   "doi": "10.1074/jbc.273.25.15458",
+   "author": "GB McGaughey",
+   "year": "1998",
+   "title": "",
+   "unstructured": "McGaughey GB, Gagné M, Rappé AK (1998) π-Stacking Interactions: ALIVE AND WELL IN PROTEINS*. J Biol Chem 273(25):15458–15463. https://doi.org/10.1074/jbc.273.25.15458"
+  },
+  {
+   "n": 42,
+   "key": "1297_CR42",
+   "doi": "10.1002/cmdc.201700505",
+   "author": "F Da Silva",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Da Silva F, Desaphy J, Rognan D (2018) IChem: a versatile toolkit for detecting, comparing, and predicting protein-ligand interactions. ChemMedChem 13(6):507–510. https://doi.org/10.1002/cmdc.201700505"
+  },
+  {
+   "n": 43,
+   "key": "1297_CR43",
+   "doi": "10.1021/acs.jcim.8b00684",
+   "author": "V-K Tran-Nguyen",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Tran-Nguyen V-K, Da Silva F, Bret G, Rognan D (2019) All in one: cavity detection, druggability estimate, cavity-based pharmacophore perception, and virtual screening. J Chem Inf Model 59(1):573–585. https://doi.org/10.1021/acs.jcim.8b00684"
+  },
+  {
+   "n": 44,
+   "key": "1297_CR44",
+   "doi": "10.21105/joss.03021",
+   "author": "ML Waskom",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Waskom ML (2021) Seaborn: statistical data visualization. J Open Source Softw 6(60):3021. https://doi.org/10.21105/joss.03021"
+  },
+  {
+   "n": 45,
+   "key": "1297_CR45",
+   "doi": "10.1109/mcse.2007.55",
+   "author": "JD Hunter",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Hunter JD (2007) Matplotlib: a 2D graphics environment. Comput Sci Eng 9(3):90–95. https://doi.org/10.1109/MCSE.2007.55"
+  },
+  {
+   "n": 46,
+   "key": "1297_CR46",
+   "doi": "10.1038/s41586-020-2649-2",
+   "author": "CR Harris",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Harris CR, Millman KJ, van der Walt SJ, Gommers R, Virtanen P, Cournapeau D, Wieser E, Taylor J, Berg S, Smith NJ et al (2020) Array programming with NumPy. Nature 585(7825):357–362. https://doi.org/10.1038/s41586-020-2649-2"
+  },
+  {
+   "n": 47,
+   "key": "1297_CR47",
+   "doi": "10.1038/s41592-019-0686-2",
+   "author": "P Virtanen",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, Burovski E, Peterson P, Weckesser W, Bright J et al (2020) SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods 17:261–272. https://doi.org/10.1038/s41592-019-0686-2"
+  },
+  {
+   "n": 48,
+   "key": "1297_CR48",
+   "doi": "10.5281/zenodo.3509134",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "The pandas development team (2020) pandas-dev/pandas: Pandas. Zenodo. https://doi.org/10.5281/zenodo.3509134"
+  },
+  {
+   "n": 49,
+   "key": "1297_CR49",
+   "doi": "10.25080/majora-92bf1922-00a",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "McKinney W (2010) Data structures for statistical computing in python. van der Walt S, Millman J (eds). p 56–61. https://doi.org/10.25080/Majora-92bf1922-00a"
+  },
+  {
+   "n": 50,
+   "key": "1297_CR50",
+   "doi": "",
+   "author": "F Pedregosa",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, Blondel M, Prettenhofer P, Weiss R, Dubourg V et al (2011) Scikit-learn: machine learning in Python. J Mach Learn Res 12:2825–2830"
+  },
+  {
+   "n": 51,
+   "key": "1297_CR51",
+   "doi": "10.1109/mcse.2021.3059263",
+   "author": "BE Granger",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Granger BE, Pérez F (2021) Jupyter: thinking and storytelling with code and data. Comput Sci Eng 23(2):7–14. https://doi.org/10.1109/MCSE.2021.3059263"
+  },
+  {
+   "n": 52,
+   "key": "1297_CR52",
+   "doi": "10.25080/tcwv9851",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hagberg AA, Schult DA, Swart PJ (2008) Exploring network structure, dynamics, and function using NetworkX. Varoquaux G, Vaught T, Millman J (eds); Pasadena, CA USA, p 11–15"
+  },
+  {
+   "n": 53,
+   "key": "1297_CR53",
+   "doi": "10.1039/d5sc06481c",
+   "author": "C Shen",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Shen C, Zhang X, Gu S, Zhang O, Wang Q, Du G, Zhao Y, Jiang L, Pan P, Kang Y et al (2026) Unlocking the application potential of AlphaFold3-like approaches in virtual screening. Chem Sci 17(5):2858–2879. https://doi.org/10.1039/D5SC06481C"
+  },
+  {
+   "n": 54,
+   "key": "1297_CR54",
+   "doi": "10.1021/acs.jcim.5c02630",
+   "author": "G Bret",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Bret G, Sindt F, Rognan D (2026) Assessing Boltz-2 performance for the binding classification of docking hits. J Chem Inf Model 66(3):1511–1521. https://doi.org/10.1021/acs.jcim.5c02630"
+  },
+  {
+   "n": 55,
+   "key": "1297_CR55",
+   "doi": "10.1021/jacs.5c22222",
+   "author": "Y Shamir",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Shamir Y, Gabizon R, Rogel A, Lin DY-W, Andreotti AH, London N (2026) Discovery of covalent ligands with AlphaFold3. J Am Chem Soc 148(12):13043–13054. https://doi.org/10.1021/jacs.5c22222"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2997591727",
+   "doi": "",
+   "title": "Scikit-learn: Machine Learning in Python",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "PedregosaFabian",
+    "VaroquauxGaël",
+    "GramfortAlexandre",
+    "MichelVincent",
+    "ThirionBertrand",
+    "GriselOlivier",
+    "BlondelMathieu",
+    "PrettenhoferPeter",
+    "WeissRon",
+    "DubourgVincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003257820",
+   "doi": "10.1038/s41592-019-0686-2",
+   "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pauli Virtanen",
+    "Ralf Gommers",
+    "Travis E. Oliphant",
+    "Matt Haberland",
+    "Tyler J. Reddy",
+    "David Cournapeau",
+    "Evgeni Burovski",
+    "Pearu Peterson",
+    "Warren Weckesser",
+    "Jonathan D. Bright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132629607",
+   "doi": "10.1002/jcc.20084",
+   "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric F. Pettersen",
+    "Thomas D. Goddard",
+    "Conrad C. Huang",
+    "Gregory S. Couch",
+    "Daniel M. Greenblatt",
+    "Elaine C. Meng",
+    "Thomas E. Ferrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011301426",
+   "doi": "10.1109/mcse.2007.55",
+   "title": "Matplotlib: A 2D Graphics Environment",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John D. Hunter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134967712",
+   "doi": "10.1002/jcc.21334",
+   "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oleg Trott",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035965352",
+   "doi": "10.1038/s41586-020-2649-2",
+   "title": "Array programming with NumPy",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Charles R. Harris",
+    "KJ Millman",
+    "Stefan Johann Van Walt",
+    "Ralf Gommers",
+    "Pauli Virtanen",
+    "David Cournapeau",
+    "Eric Wieser",
+    "J Taylor",
+    "Sebastian Berg",
+    "Nathaniel J. Smith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171074980",
+   "doi": "10.1093/comjnl/7.4.308",
+   "title": "A Simplex Method for Function Minimization",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Ashworth Nelder",
+    "R. Mead"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2342249984",
+   "doi": "10.25080/majora-92bf1922-00a",
+   "title": "Data Structures for Statistical Computing in Python",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Wes McKinney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169678694",
+   "doi": "10.1186/1758-2946-3-33",
+   "title": "Open Babel: An open chemical toolbox",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Noel M. O’Boyle",
+    "Michael Banck",
+    "Craig A James",
+    "Chris Morley",
+    "Tim Vandermeersch",
+    "Geoffrey Hutchison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132022337",
+   "doi": "10.25080/tcwv9851",
+   "title": "Exploring Network Structure, Dynamics, and Function using NetworkX",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aric A. Hagberg",
+    "Dan Schult",
+    "Pieter J. Swart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168436232",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jérôme Eberhardt",
+    "Diogo Santos‐Martins",
+    "Andreas F. Tillack",
+    "Stefano Forli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128261063",
+   "doi": "10.21105/joss.03021",
+   "title": "seaborn: statistical data visualization",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Michael Waskom"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1986240377",
+   "doi": "10.1038/nrd1549",
+   "title": "Docking and scoring in virtual screening for drug discovery: methods and applications",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Douglas B. Kitchen",
+    "Helene Y. Decornez",
+    "John R. Furr",
+    "Jürgen Bajorath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968319881",
+   "doi": "10.1021/jm300687e",
+   "title": "Directory of Useful Decoys, Enhanced (DUD-E): Better Ligands and Decoys for Better Benchmarking",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael M. Mysinger",
+    "Michael Carchia",
+    "John J. Irwin",
+    "Brian K. Shoichet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2208203352",
+   "doi": "10.1021/ci049885e",
+   "title": "LigandScout: 3-D Pharmacophores Derived from Protein-Bound Ligands and Their Use as Virtual Screening Filters",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gerhard Wolber",
+    "Thierry Langer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411463597",
+   "doi": "10.1101/2025.06.14.659707",
+   "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Saro Passaro",
+    "Gabriele Corso",
+    "Jeremy Wohlwend",
+    "Mateo Reveiz",
+    "Stephan Thaler",
+    "Vignesh Ram Somnath",
+    "Noah Getz",
+    "Tally Portnoi",
+    "Julien Roy",
+    "Hannes Stark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026395206",
+   "doi": "10.1074/jbc.273.25.15458",
+   "title": "π-Stacking Interactions",
+   "year": 1998,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Georgia B. McGaughey",
+    "Marc Gagné",
+    "Anthony K. Rappé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152964937",
+   "doi": "10.1002/prot.21082",
+   "title": "Protein–ligand docking: Current status and future challenges",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sérgio Filipe Sousa",
+    "Pedro Alexandrino Fernandes",
+    "Maria João Ramos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168430821",
+   "doi": "10.1186/s13321-021-00522-2",
+   "title": "GNINA 1.0: molecular docking with deep learning",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrew T. McNutt",
+    "Paul G. Francoeur",
+    "Rishal Aggarwal",
+    "Tomohide Masuda",
+    "Rocco Meli",
+    "Matthew Ragoza",
+    "Jocelyn Sunseri",
+    "David Ryan Koes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4302307901",
+   "doi": "10.48550/arxiv.2210.01776",
+   "title": "DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gabriele Corso",
+    "Hannes Stark",
+    "Bowen Jing",
+    "Regina Barzilay",
+    "Tommi Jaakkola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970651561",
+   "doi": "10.1038/nrd941",
+   "title": "Integration of virtual and high-throughput screening",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jürgen Bajorath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990451437",
+   "doi": "10.1016/j.drudis.2006.10.005",
+   "title": "Similarity-based virtual screening using 2D fingerprints",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peter Willett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404565424",
+   "doi": "10.1101/2024.11.19.624167",
+   "title": "Boltz-1 Democratizing Biomolecular Interaction Modeling",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeremy Wohlwend",
+    "Gabriele Corso",
+    "Saro Passaro",
+    "Noah Getz",
+    "Mateo Reveiz",
+    "Ken Leidal",
+    "Wojtek Swiderski",
+    "Liam Atkinson",
+    "Tally Portnoi",
+    "Itamar Chinn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403324307",
+   "doi": "10.1101/2024.10.10.615955",
+   "title": "Chai-1: Decoding the molecular interactions of life",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chai Discovery",
+    "Jacques Boitreaud",
+    "Jack Dent",
+    "Matt McPartlon",
+    "Joshua Meier",
+    "Vinicius Reis",
+    "Alex Rogozhnikov",
+    "Kevin Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010016408",
+   "doi": "10.1038/s41586-020-2117-z",
+   "title": "An open-source drug discovery platform enables ultra-large virtual screens",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christoph Gorgulla",
+    "Andras Boeszoermenyi",
+    "Zifu Wang",
+    "Patrick D. Fischer",
+    "Paul W. Coote",
+    "Krishna Mohan Das",
+    "Yehor S. Malets",
+    "Dmytro S. Radchenko",
+    "Yurii S. Moroz",
+    "David A. Scott"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3182055317",
+   "doi": "10.1016/j.ejmech.2021.113705",
+   "title": "Current trends in computer aided drug design and a highlight of drugs discovered via computational techniques: A review",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Victor T. Sabe",
+    "Thandokuhle Ntombela",
+    "Lindiwe A. Jhamba",
+    "Glenn E. M. Maguire",
+    "Thavendran Govender",
+    "Tricia Naicker",
+    "Hendrik G. Kruger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027975282",
+   "doi": "10.1021/acscentsci.0c00229",
+   "title": "Deep Docking: A Deep Learning Platform for Augmentation of Structure Based Drug Discovery",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Francesco Gentile",
+    "Vibudh Agrawal",
+    "Michael Hsing",
+    "Anh‐Tien Ton",
+    "Fuqiang Ban",
+    "Ulf Norinder",
+    "Martin Edwin Gleave",
+    "Artem R Cherkasov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964513093",
+   "doi": "10.1021/ci8002649",
+   "title": "Maximum Unbiased Validation (MUV) Data Sets for Virtual Screening Based on PubChem Bioactivity Data",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sebastian G. Rohrer",
+    "Knut Baumann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200233821",
+   "doi": "10.1038/s41586-021-04220-9",
+   "title": "Synthon-based ligand discovery in virtual libraries of over 11 billion compounds",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Arman A. Sadybekov",
+    "Anastasiia Sadybekov",
+    "Yongfeng Liu",
+    "Christos Iliopoulos‐Tsoutsouvas",
+    "Xi‐Ping Huang",
+    "Julie E. Pickett",
+    "Blake Houser",
+    "Nilkanth Patel",
+    "Ngan K. Tran",
+    "Fei Tong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014501695",
+   "doi": "10.1016/j.cell.2020.03.003",
+   "title": "Impact of GPCR Structures on Drug Discovery",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Miles Congreve",
+    "Chris de Graaf",
+    "Nigel A. Swain",
+    "Christopher G. Tate"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112474878",
+   "doi": "10.1039/d0sc06805e",
+   "title": "Accelerating high-throughput virtual screening through molecular pool-based active learning",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Graff",
+    "Eugene I. Shakhnovich",
+    "Connor W. Coley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129777601",
+   "doi": "10.1109/mcse.2021.3059263",
+   "title": "Jupyter: Thinking and Storytelling With Code and Data",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Brian Granger",
+    "Fernando Pérez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015572666",
+   "doi": "10.1021/acs.jcim.0c00155",
+   "title": "LIT-PCBA: An Unbiased Data Set for Machine Learning and Virtual Screening",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Viet‐Khoa Tran‐Nguyen",
+    "Célien Jacquemard",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402273478",
+   "doi": "10.1038/s41467-024-52061-7",
+   "title": "An artificial intelligence accelerated virtual screening platform for drug discovery",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guangfeng Zhou",
+    "Domnița-Valeria Rusnac",
+    "Hahnbeom Park",
+    "Daniele Canzani",
+    "Hai Minh Nguyen",
+    "Lance J. Stewart",
+    "Matthew F. Bush",
+    "Phuong T. Nguyen",
+    "Heike Wulff",
+    "Vladimir M. Yarov-Yarovoy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391542588",
+   "doi": "10.1038/s41467-024-45461-2",
+   "title": "DynamicBind: predicting ligand-specific protein-ligand complex structure with a deep equivariant generative model",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Lu",
+    "Jixian Zhang",
+    "Weifeng Huang",
+    "Ziqiao Zhang",
+    "Xiangyu Jia",
+    "Zhenyu Wang",
+    "Leilei Shi",
+    "Chengtao Li",
+    "Peter Guy Wolynes",
+    "Shuangjia Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2123563726",
+   "doi": "10.1016/j.tips.2012.03.007",
+   "title": "Structure-based drug screening for G-protein-coupled receptors",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brian K. Shoichet",
+    "Brian K. Kobilka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404764874",
+   "doi": "10.1038/s41592-024-02516-y",
+   "title": "SurfDock is a surface-informed diffusion generative model for reliable and accurate protein–ligand complex prediction",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Duanhua Cao",
+    "Mingan Chen",
+    "Runze Zhang",
+    "Zhaokun Wang",
+    "Manlin Huang",
+    "Jie Yu",
+    "Xinyu Jiang",
+    "Zhehuan Fan",
+    "Wei Zhang",
+    "Hao Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417213734",
+   "doi": "10.1039/d5sc06481c",
+   "title": "Unlocking the application potential of AlphaFold3-like approaches in virtual screening",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chao Shen",
+    "Xujun Zhang",
+    "Shukai Gu",
+    "Odin Zhang",
+    "Qinghan Wang",
+    "Gang Du",
+    "Yihao Zhao",
+    "Linlong Jiang",
+    "Peichen Pan",
+    "Yu Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114563838",
+   "doi": "10.1093/nar/gkn187",
+   "title": "PharmaGist: a webserver for ligand-based pharmacophore detection",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dina Schneidman‐Duhovny",
+    "Oranit Dror",
+    "Yuval Inbar",
+    "Ruth Nussinov",
+    "Haim J. Wolfson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048316372",
+   "doi": "10.1007/bf00134183",
+   "title": "Three-dimensional hydrogen-bond geometry and probability information from a crystal survey",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James E. J. Mills",
+    "P. M. Dean"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003861094",
+   "doi": "10.1021/ci00022a012",
+   "title": "Chemical Function Queries for 3D Database Search",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jonathan W. Greene",
+    "Scott D. Kahn",
+    "Hamid Savoj",
+    "Peter W. Sprague",
+    "Steven L. Teig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2763936395",
+   "doi": "10.1002/cmdc.201700505",
+   "title": "IChem: A Versatile Toolkit for Detecting, Comparing, and Predicting Protein–Ligand Interactions",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Franck Da Silva",
+    "Jérémy Desaphy",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789748145",
+   "doi": "10.1093/bioinformatics/bty081",
+   "title": "LS-align: an atom-level, flexible ligand structural alignment algorithm for high-throughput virtual screening",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jun Sheng Hu",
+    "Zi Liu",
+    "Dong‐Jun Yu",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121972740",
+   "doi": "10.2174/1568026614666140929120749",
+   "title": "Virtual Screening Strategies in Medicinal Chemistry: The State of the Art and Current Challenges",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rodolpho C. Braga",
+    "Vinícius M. Alves",
+    "Arthur C. Silva",
+    "Marília N. N. Lima",
+    "Flávia Moraes Silva",
+    "Luciano Morais Lião",
+    "Carolina Horta Andrade"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058181174",
+   "doi": "10.1002/cmdc.201500086",
+   "title": "Protein Flexibility in Drug Discovery: From Theory to Computation",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rosa Buonfiglio",
+    "Maurizio Recanatini",
+    "Matteo Masetti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2905356589",
+   "doi": "10.1021/acs.jcim.8b00684",
+   "title": "All in One: Cavity Detection, Druggability Estimate, Cavity-Based Pharmacophore Perception, and Virtual Screening",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Viet‐Khoa Tran‐Nguyen",
+    "Franck Da Silva",
+    "Guillaume Bret",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969544896",
+   "doi": "10.1002/jcc.26050",
+   "title": "GalaxyDock3: Protein–ligand docking that considers the full ligand conformational flexibility",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinsol Yang",
+    "Minkyung Baek",
+    "Chaok Seok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310018788",
+   "doi": "10.1016/j.csbj.2022.11.047",
+   "title": "CSAlign and CSAlign-Dock: Structure alignment of ligands considering full flexibility and application to protein–ligand docking",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sohee Kwon",
+    "Chaok Seok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405073997",
+   "doi": "10.1186/s13321-024-00936-8",
+   "title": "CSearch: chemical space search via virtual synthesis and global optimization",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hakjean Kim",
+    "Seongok Ryu",
+    "Nuri Jung",
+    "Jinsol Yang",
+    "Chaok Seok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W6969259846",
+   "doi": "10.5281/zenodo.3509134",
+   "title": "pandas-dev/pandas: Pandas",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeff Reback",
+    "McKinney, Wes",
+    "Bossche, Joris Van Den",
+    "jbrockmendel",
+    "Augspurger, Tom",
+    "Phillip Cloud",
+    "gfyoung",
+    "Sinhrks",
+    "Adam Klein",
+    "Jeff Tratner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119529911",
+   "doi": "10.1126/science.ads9530",
+   "title": "Deep contrastive learning enables genome-wide virtual screening",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yinjun Jia",
+    "Bowen Gao",
+    "Jiaxin Tan",
+    "Jiqing Zheng",
+    "Xin Hong",
+    "Wenyu Zhu",
+    "Haichuan Tan",
+    "Yuan Xiao",
+    "Liping Tan",
+    "Hongyi Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125822679",
+   "doi": "10.1021/acs.jcim.5c02630",
+   "title": "Assessing Boltz-2 Performance for the Binding Classification of Docking Hits",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guillaume Bret",
+    "François Sindt",
+    "Didier Rognan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7138892744",
+   "doi": "10.1021/jacs.5c22222",
+   "title": "Discovery of Covalent Ligands with AlphaFold3",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yoav Shamir",
+    "Ronen Gabizon",
+    "Adi Rogel",
+    "David Yin-wei Lin",
+    "Amy Hamilton Andreotti",
+    "Nir London"
+   ]
+  }
+ ]
+}

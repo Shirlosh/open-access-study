@@ -1,0 +1,979 @@
+{
+ "doi": "10.1016/j.aiia.2026.08.007",
+ "key": "10.1016_j.aiia.2026.08.007",
+ "field": "computer-science",
+ "journal": "Artificial Intelligence in Agriculture",
+ "title": "YOLO11-FFTDA: fusing frequency-domain enhancement and deformable attention for robust tomato pedicel segmentation",
+ "publication_date": "2026-08-20",
+ "authors": [
+  "Chengjin Qin",
+  "Yangtian Lin",
+  "Hanchen Zheng",
+  "Yizhou Yang",
+  "Shuo Zhang",
+  "Leye Cheng",
+  "Haodi Wang",
+  "Liang Gong",
+  "Chengliang Liu"
+ ],
+ "openalex_id": "https://openalex.org/W7203734914",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 13778,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.aiia.2026.08.007_bb0005",
+   "doi": "10.1002/rob.21525",
+   "author": "Bac",
+   "year": "2014",
+   "title": "Harvesting robots for high-value crops: state-of-the-art review and challenges ahead",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.aiia.2026.08.007_bb0010",
+   "doi": "10.1002/rob.21699",
+   "author": "Bargoti",
+   "year": "2017",
+   "title": "Image segmentation for fruit detection and yield estimation in apple orchards",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.aiia.2026.08.007_bb0015",
+   "doi": "",
+   "author": "Bolya",
+   "year": "2019",
+   "title": "Yolact: Real-time instance segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.aiia.2026.08.007_bb0020",
+   "doi": "",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Mobile-former: Bridging mobilenet and transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.aiia.2026.08.007_bb0025",
+   "doi": "",
+   "author": "Chen",
+   "year": "2023",
+   "title": "Run, don’t walk: chasing higher FLOPS for faster neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.aiia.2026.08.007_bb0030",
+   "doi": "",
+   "author": "Chen",
+   "year": "2025",
+   "title": "Frequency dynamic convolution for dense image prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.aiia.2026.08.007_bb0035",
+   "doi": "",
+   "author": "Deng",
+   "year": "2025",
+   "title": "FMNet: frequency-assisted mamba-like linear attention network for camouflaged object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.aiia.2026.08.007_bb0040",
+   "doi": "",
+   "author": "Dosovitskiy",
+   "year": "2020",
+   "title": "An image is worth 16x16 words: transformers for image recognition at scale",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.aiia.2026.08.007_bb0045",
+   "doi": "",
+   "author": "Duckett",
+   "year": "2018",
+   "title": "Agricultural robotics: the future of robotic agriculture",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.aiia.2026.08.007_bb0050",
+   "doi": "10.3390/w17111707",
+   "author": "Gacu",
+   "year": "2025",
+   "title": "Artificial intelligence (AI) in surface water management: a comprehensive review of methods, applications, and challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.aiia.2026.08.007_bb0055",
+   "doi": "",
+   "author": "Gong",
+   "year": "2021",
+   "title": "Effective fusion factor in FPN for tiny object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.aiia.2026.08.007_bb0060",
+   "doi": "10.1016/j.imavis.2022.104401",
+   "author": "Gu",
+   "year": "2022",
+   "title": "A review on 2D instance segmentation based on deep neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.aiia.2026.08.007_bb0065",
+   "doi": "",
+   "author": "Han",
+   "year": "2024",
+   "title": "ParameterNet: parameters are all you need for large-scale visual pretraining of mobile networks",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.aiia.2026.08.007_bb0070",
+   "doi": "",
+   "author": "He",
+   "year": "2017",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.aiia.2026.08.007_bb0075",
+   "doi": "",
+   "author": "Hou",
+   "year": "2021",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.aiia.2026.08.007_bb0080",
+   "doi": "",
+   "author": "Hou",
+   "year": "2021",
+   "title": "Coordinate attention for efficient mobile network design",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.aiia.2026.08.007_bb0085",
+   "doi": "",
+   "author": "Hu",
+   "year": "2018",
+   "title": "Squeeze-and-excitation networks",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.aiia.2026.08.007_bb0090",
+   "doi": "10.1016/j.compbiomed.2024.108784",
+   "author": "Huang",
+   "year": "2024",
+   "title": "Channel prior convolutional attention for medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.aiia.2026.08.007_bb0095",
+   "doi": "10.1007/s10661-023-11821-6",
+   "author": "Jiang",
+   "year": "2023",
+   "title": "Do adaptive policy adjustments deliver ecosystem-agriculture-economy co-benefits in land degradation neutrality efforts? Evidence from southeast coast of China",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.aiia.2026.08.007_bb0100",
+   "doi": "",
+   "author": "Jocher",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.aiia.2026.08.007_bb0105",
+   "doi": "10.1016/j.compag.2018.02.016",
+   "author": "Kamilaris",
+   "year": "2018",
+   "title": "Deep learning in agriculture: a survey",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.aiia.2026.08.007_bb0110",
+   "doi": "10.1016/j.compag.2020.105302",
+   "author": "Kang",
+   "year": "2020",
+   "title": "Fruit detection, segmentation and 3D visualisation of environments in apple orchards",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.aiia.2026.08.007_bb0115",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lei, M., Li, S., Wu, Y., Hu, H., Zhou, Y., Zheng, X., ... & Gao, Y. (2025). YOLOv13: real-time object detection with hypergraph-enhanced adaptive visual perception. arXiv preprint arXiv:2506.17733."
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.aiia.2026.08.007_bb0120",
+   "doi": "10.3390/s20072145",
+   "author": "Liu",
+   "year": "2020",
+   "title": "YOLO-tomato: a robust algorithm for tomato detection based on YOLOv3",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.aiia.2026.08.007_bb0125",
+   "doi": "10.3390/app14125002",
+   "author": "Lyu",
+   "year": "2024",
+   "title": "Improved YOLOv8-seg based on multiscale feature fusion and deformable convolution for weed precision segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.aiia.2026.08.007_bb0130",
+   "doi": "10.1016/j.ifacol.2018.08.183",
+   "author": "Malik",
+   "year": "2018",
+   "title": "Mature tomato fruit detection algorithm based on improved HSV and watershed algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.aiia.2026.08.007_bb0135",
+   "doi": "10.1016/j.compag.2024.109712",
+   "author": "Shen",
+   "year": "2025",
+   "title": "Multi-scale adaptive YOLO for instance segmentation of grape pedicels",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.aiia.2026.08.007_bb0140",
+   "doi": "",
+   "author": "Tan",
+   "year": "2020",
+   "title": "Efficientdet: scalable and efficient object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.aiia.2026.08.007_bb0145",
+   "doi": "10.3389/fpls.2020.00510",
+   "author": "Tang",
+   "year": "2020",
+   "title": "Recognition and localization methods for vision-based fruit picking robots: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.aiia.2026.08.007_bb0150",
+   "doi": "10.1016/j.engappai.2023.106442",
+   "author": "Wan",
+   "year": "2023",
+   "title": "Mixed local channel attention for object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.aiia.2026.08.007_bb0155",
+   "doi": "10.1016/j.biosystemseng.2021.08.015",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Channel pruned YOLO V5s-based deep learning approach for rapid and accurate apple fruitlet detection before fruit thinning",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.aiia.2026.08.007_bb0160",
+   "doi": "",
+   "author": "Wang",
+   "year": "2019",
+   "title": "Panet: Few-shot image semantic segmentation with prototype alignment",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.aiia.2026.08.007_bb0165",
+   "doi": "10.1016/j.compag.2022.106716",
+   "author": "Wang",
+   "year": "2022",
+   "title": "Geometry-aware fruit grasping estimation for robotic harvesting in apple orchards",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.aiia.2026.08.007_bb0170",
+   "doi": "",
+   "author": "Woo",
+   "year": "2018",
+   "title": "Cbam: Convolutional block attention module",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.aiia.2026.08.007_bb0175",
+   "doi": "10.1016/j.patcog.2024.110291",
+   "author": "Wu",
+   "year": "2024",
+   "title": "Dual residual attention network for image denoising",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.aiia.2026.08.007_bb0180",
+   "doi": "10.1016/j.compag.2025.110726",
+   "author": "Wu",
+   "year": "2025",
+   "title": "TinySeg: a deep learning model for small target segmentation of grape pedicels with multi-attention and multi-scale feature fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.aiia.2026.08.007_bb0185",
+   "doi": "",
+   "author": "Xia",
+   "year": "2022",
+   "title": "Vision transformer with deformable attention",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.aiia.2026.08.007_bb0190",
+   "doi": "10.1016/j.compag.2014.05.006",
+   "author": "Xiang",
+   "year": "2014",
+   "title": "Recognition of clustered tomatoes based on binocular stereo vision",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.aiia.2026.08.007_bb0195",
+   "doi": "",
+   "author": "Xu",
+   "year": "2020",
+   "title": "Learning in the frequency domain",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.aiia.2026.08.007_bb0200",
+   "doi": "",
+   "author": "Yang",
+   "year": "2021",
+   "title": "Simam: A simple, parameter-free attention module for convolutional neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.aiia.2026.08.007_bb0205",
+   "doi": "10.1109/access.2020.3003034",
+   "author": "Yu",
+   "year": "2020",
+   "title": "Real-time visual localization of the picking points for a ridge-planting strawberry harvesting robot",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.aiia.2026.08.007_bb0210",
+   "doi": "10.1109/tpami.2023.3329173",
+   "author": "Yu",
+   "year": "2023",
+   "title": "Metaformer baselines for vision",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.aiia.2026.08.007_bb0215",
+   "doi": "10.1007/s11119-022-09913-3",
+   "author": "Zhou",
+   "year": "2022",
+   "title": "Intelligent robots for fruit harvesting: recent developments and future challenges",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3094502228",
+   "doi": "10.48550/arxiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752782242",
+   "doi": "10.1109/cvpr.2018.00745",
+   "title": "Squeeze-and-Excitation Networks",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Hu",
+    "Li Shen",
+    "Gang Zheng Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963150697",
+   "doi": "10.1109/iccv.2017.322",
+   "title": "Mask R-CNN",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaiming He",
+    "Georgia Gkioxari",
+    "Piotr Dollár",
+    "Ross Girshick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884585870",
+   "doi": "10.1007/978-3-030-01234-2_1",
+   "title": "CBAM: Convolutional Block Attention Module",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sanghyun Woo",
+    "Jongchan Park",
+    "Joon‐Young Lee",
+    "In So Kweon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034971973",
+   "doi": "10.1109/cvpr42600.2020.01079",
+   "title": "EfficientDet: Scalable and Efficient Object Detection",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mingxing Tan",
+    "Ruoming Pang",
+    "Quoc Viet Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177052299",
+   "doi": "10.1109/cvpr46437.2021.01350",
+   "title": "Coordinate Attention for Efficient Mobile Network Design",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qibin Hou",
+    "Daquan Zhou",
+    "Jiashi Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2790979755",
+   "doi": "10.1016/j.compag.2018.02.016",
+   "title": "Deep learning in agriculture: A survey",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Kamilaris",
+    "Francesc Xavier Prenafeta-Boldú"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386047745",
+   "doi": "10.1109/cvpr52729.2023.01157",
+   "title": "Run, Don't Walk: Chasing Higher FLOPS for Faster Neural Networks",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jierun Chen",
+    "Shiu-hong Kao",
+    "Hao He",
+    "Weipeng Zhuo",
+    "Wen Song",
+    "Chul-Ho Lee",
+    "S.-H. Gary Chan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2928502868",
+   "doi": "10.1109/iccv.2019.00925",
+   "title": "YOLACT: Real-Time Instance Segmentation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Bolya",
+    "Chong Zhou",
+    "Fanyi Xiao",
+    "Yong Jae Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166716987",
+   "doi": "",
+   "title": "SimAM: A Simple, Parameter-Free Attention Module for Convolutional Neural Networks",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Lingxiao Yang",
+    "Ru‐Yuan Zhang",
+    "Lida Li",
+    "Xiaohua Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990230185",
+   "doi": "10.1109/iccv.2019.00929",
+   "title": "PANet: Few-Shot Image Semantic Segmentation With Prototype Alignment",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaixin Wang",
+    "Jun Hao Liew",
+    "Yingtian Zou",
+    "Daquan Zhou",
+    "Jiashi Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312960790",
+   "doi": "10.1109/cvpr52688.2022.00475",
+   "title": "Vision Transformer with Deformable Attention",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhuofan Xia",
+    "Xuran Pan",
+    "Shiji Song",
+    "Li Erran Li",
+    "Gao Ming Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3190492058",
+   "doi": "10.1109/cvpr52688.2022.00520",
+   "title": "Mobile-Former: Bridging MobileNet and Transformer",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yinpeng Chen",
+    "Xiyang Dai",
+    "Dongdong Chen",
+    "Mengchen Liu",
+    "Xiaoyi Dong",
+    "Lu Yuan",
+    "Zicheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1925668245",
+   "doi": "10.1002/rob.21525",
+   "title": "Harvesting Robots for High‐value Crops: State‐of‐the‐art Review and Challenges Ahead",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "C. Wouter Bac",
+    "Eldert J. Van Henten",
+    "Jochen Hemming",
+    "Yael Edan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3026254524",
+   "doi": "10.3389/fpls.2020.00510",
+   "title": "Recognition and Localization Methods for Vision-Based Fruit Picking Robots: A Review",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yunchao Tang",
+    "Mingyou Chen",
+    "Chenglin Wang",
+    "Lufeng Luo",
+    "Jinhui Li",
+    "Guoping Lian",
+    "Xiangjun Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2543665758",
+   "doi": "10.1002/rob.21699",
+   "title": "Image Segmentation for Fruit Detection and Yield Estimation in Apple Orchards",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Suchet Bargoti",
+    "James Underwood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388145401",
+   "doi": "10.1109/tpami.2023.3329173",
+   "title": "MetaFormer Baselines for Vision",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Weihao Yu",
+    "Chenyang Si",
+    "Pan Zhou",
+    "Mi Luo",
+    "Yichen Zhou",
+    "Jiashi Feng",
+    "Shuicheng Yan",
+    "Xinchao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377981744",
+   "doi": "10.1016/j.engappai.2023.106442",
+   "title": "Mixed local channel attention for object detection",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dahang Wan",
+    "Rongsheng Lu",
+    "Siyuan Shen",
+    "Ting Xu",
+    "Xianli Lang",
+    "Zhijie Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015736093",
+   "doi": "10.3390/s20072145",
+   "title": "YOLO-Tomato: A Robust Algorithm for Tomato Detection Based on YOLOv3",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guoxu Liu",
+    "Nouaze Joseph Christian",
+    "Philippe Lyonel Touko Mbouembe",
+    "Jae Ho Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400073289",
+   "doi": "10.1016/j.compbiomed.2024.108784",
+   "title": "Channel prior convolutional attention for medical image segmentation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hejun Huang",
+    "Zuguo Chen",
+    "Ying Yong Zou",
+    "Ming Lu",
+    "Chaoyang Chen",
+    "Youzhi Song",
+    "Hongqiang Zhang",
+    "Feng Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121020412",
+   "doi": "10.1109/wacv48630.2021.00120",
+   "title": "Effective Fusion Factor in FPN for Tiny Object Detection",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuqi Gong",
+    "Xuehui Yu",
+    "Yao Ding",
+    "Xiaoke Peng",
+    "Jian Zhao",
+    "Zhenjun Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4287848462",
+   "doi": "10.1007/s11119-022-09913-3",
+   "title": "Intelligent robots for fruit harvesting: recent developments and future challenges",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hongyu Zhou",
+    "Xing Wang",
+    "Wesley Au",
+    "Hanwen Kang",
+    "Chao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199427309",
+   "doi": "10.1016/j.biosystemseng.2021.08.015",
+   "title": "Channel pruned YOLO V5s-based deep learning approach for rapid and accurate apple fruitlet detection before fruit thinning",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dandan Wang",
+    "Dongjian He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212773528",
+   "doi": "10.1016/j.imavis.2022.104401",
+   "title": "A review on 2D instance segmentation based on deep neural networks",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenchao Gu",
+    "Shuang Bai",
+    "Lingxing Kong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011638763",
+   "doi": "10.1016/j.compag.2020.105302",
+   "title": "Fruit detection, segmentation and 3D visualisation of environments in apple orchards",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hanwen Kang",
+    "Chao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390990495",
+   "doi": "10.1016/j.patcog.2024.110291",
+   "title": "Dual residual attention network for image denoising",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wencong Wu",
+    "Shijie Liu",
+    "Yuelong Xia",
+    "Yungang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402704579",
+   "doi": "10.1109/cvpr52733.2024.01491",
+   "title": "ParameterNet: Parameters are All You Need for Large-Scale Visual Pretraining of Mobile Networks",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kai Han",
+    "Yunhe Wang",
+    "Jianyuan Guo",
+    "Enhua Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386757528",
+   "doi": "10.1007/s10661-023-11821-6",
+   "title": "Do adaptive policy adjustments deliver ecosystem-agriculture-economy co-benefits in land degradation neutrality efforts? Evidence from southeast coast of China",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chong Jiang",
+    "Yixin Wang",
+    "Zhiyuan Yang",
+    "Ying Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205569741",
+   "doi": "10.1016/j.compag.2022.106716",
+   "title": "Geometry-aware fruit grasping estimation for robotic harvesting in apple orchards",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xing Wang",
+    "Hanwen Kang",
+    "Hongyu Zhou",
+    "Wesley Au",
+    "Chao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411024016",
+   "doi": "10.3390/w17111707",
+   "title": "Artificial Intelligence (AI) in Surface Water Management: A Comprehensive Review of Methods, Applications, and Challenges",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jerome Gabutero Gacu",
+    "Cris Edward F. Monjardin",
+    "Ronald Gabriel T. Mangulabnan",
+    "Gerald Christian E. Pugat",
+    "Jerose G. Solmerin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195838862",
+   "doi": "10.48550/arxiv.1806.06762",
+   "title": "Agricultural Robotics: The Future of Robotic Agriculture",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tom Duckett",
+    "Simon Pearson",
+    "Simon Blackmore",
+    "Bruce Grieve",
+    "Wen‐Hua Chen",
+    "Grzegorz Cielniak",
+    "Jason Cleaversmith",
+    "Jian S. Dai",
+    "Steve Davis",
+    "Fox, Charles"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036135061",
+   "doi": "10.1109/access.2020.3003034",
+   "title": "Real-Time Visual Localization of the Picking Points for a Ridge-Planting Strawberry Harvesting Robot",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu Yang",
+    "Kailiang Zhang",
+    "Hui Liu",
+    "Yang Li",
+    "Dongxing Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890591987",
+   "doi": "10.1016/j.ifacol.2018.08.183",
+   "title": "Mature Tomato Fruit Detection Algorithm Based on improved HSV and Watershed Algorithm",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Hammad Malik",
+    "Ting Zhang",
+    "Han Li",
+    "Man Zhang",
+    "Sana Shabbir",
+    "Ahmed Saeed"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415708199",
+   "doi": "10.1109/icme59968.2025.11210228",
+   "title": "FMNet: Frequency-Assisted Mamba-Like Linear Attention Network for Camouflaged Object Detection",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ming Deng",
+    "Sijin Sun",
+    "Zihao Li",
+    "Xiaochuan Hu",
+    "Xing Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976847732",
+   "doi": "10.1016/j.compag.2014.05.006",
+   "title": "Recognition of clustered tomatoes based on binocular stereo vision",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rong Xiang",
+    "Huanyu Jiang",
+    "Yibin B. Ying"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404994258",
+   "doi": "10.1016/j.compag.2024.109712",
+   "title": "Multi-scale adaptive YOLO for instance segmentation of grape pedicels",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qian Shen",
+    "Xuyao Zhang",
+    "Mengcheng Shen",
+    "Dayu Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399428610",
+   "doi": "10.3390/app14125002",
+   "title": "Improved YOLOv8-Seg Based on Multiscale Feature Fusion and Deformable Convolution for Weed Precision Segmentation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhuxi Lyu",
+    "Anjiang Lu",
+    "Yinglong Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412105666",
+   "doi": "10.1016/j.compag.2025.110726",
+   "title": "TinySeg: A deep learning model for small target segmentation of grape pedicels with multi-attention and multi-scale feature fusion",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yue Wu",
+    "Xinjie Yu",
+    "Derong Zhang",
+    "Yong Yang",
+    "Yi Qiu",
+    "Limin Pang",
+    "Hangjian Wang"
+   ]
+  }
+ ]
+}

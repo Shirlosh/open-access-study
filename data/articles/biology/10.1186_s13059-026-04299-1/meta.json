@@ -1,0 +1,1967 @@
+{
+ "doi": "10.1186/s13059-026-04299-1",
+ "key": "10.1186_s13059-026-04299-1",
+ "field": "biology",
+ "journal": "GENOME BIOLOGY",
+ "title": "Identification of regulators of aryl hydrocarbon receptor signaling in human cells by genome-scale CRISPR screening",
+ "publication_date": "2026-10-09",
+ "authors": [
+  "Manasvi Verma",
+  "Madison L. Adamthwaite",
+  "Kushaal Desai",
+  "Yufang Ding",
+  "Wang Xing-ren",
+  "Minwoo Bae",
+  "Seth Rakoff-Nahoum",
+  "Emily P. Balskus",
+  "Michael Andrew Fischbach",
+  "Marco Jost"
+ ],
+ "openalex_id": "https://openalex.org/W7221142791",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC12458364",
+ "words": 14166,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "1. Avilla M. N. , Malecki K. M. C. , Hahn M. E. , Wilson R. H. & Bradfield C. A. The Ah Receptor: Adaptive Metabolism, Ligand Diversity, and the Xenokine Model . Chem. Res. Toxicol . 33 , 860 – 879 ( 2020 ). 32259433 10.1021/acs.chemrestox.9b00476 PMC7175458",
+   "doi": "10.1021/acs.chemrestox.9b00476"
+  },
+  {
+   "id": "R2",
+   "text": "2. Nebert D. W. Aryl hydrocarbon receptor (AHR): ‘pioneer member’ of the basic-helix/loop/helix per-Arnt-sim (bHLH/PAS) family of ‘sensors’ of foreign and endogenous signals . Prog Lipid Res 67 , 38 – 57 ( 2017 ). 28606467 10.1016/j.plipres.2017.06.001 PMC5568781",
+   "doi": "10.1016/j.plipres.2017.06.001"
+  },
+  {
+   "id": "R3",
+   "text": "3. Riddick D. S. ( 2023 ). Fifty Years of Aryl Hydrocarbon Receptor Research as Reflected in the Pages of Drug Metabolism and Disposition . Drug metabolism and disposition: the biological fate of chemicals , 51 ( 6 ), 657 – 671 . 10.1124/dmd.122.001009 36653119",
+   "doi": "10.1124/dmd.122.001009"
+  },
+  {
+   "id": "R4",
+   "text": "4. Schmidt J. V. , Su G. H. , Reddy J. K. , Simon M. C. , & Bradfield C. A. ( 1996 ). Characterization of a murine Ahr null allele: involvement of the Ah receptor in hepatic growth and development . Proceedings of the National Academy of Sciences of the United States of America , 93 ( 13 ), 6731 – 6736 . 10.1073/pnas.93.13.6731 8692887 PMC39095",
+   "doi": "10.1073/pnas.93.13.6731"
+  },
+  {
+   "id": "R5",
+   "text": "5. Fernandez-Salguero P. , Pineau T. , Hilbert D. M. , McPhail T. , Lee S. S. , Kimura S. , Nebert D. W. , Rudikoff S. , Ward J. M. , & Gonzalez F. J. ( 1995 ). Immune system impairment and hepatic fibrosis in mice lacking the dioxin-binding Ah receptor . Science (New York, N.Y.) , 268 ( 5211 ), 722 – 726 . 10.1126/science.7732381 7732381",
+   "doi": "10.1126/science.7732381"
+  },
+  {
+   "id": "R6",
+   "text": "6. Ramadoss P. , Marcus C. & Perdew G. H. Role of the aryl hydrocarbon receptor in drug metabolism . Expert Opinion on Drug Metabolism & Toxicology 1 , 9 – 21 ( 2005 ). 16922649 10.1517/17425255.1.1.9",
+   "doi": "10.1517/17425255.1.1.9"
+  },
+  {
+   "id": "R7",
+   "text": "7. Poland A. , Glover E. & Kende A. S. Stereospecific, high affinity binding of 2,3,7,8-tetrachlorodibenzo-pdioxin by hepatic cytosol. Evidence that the binding species is receptor for induction of aryl hydrocarbon hydroxylase . Journal of Biological Chemistry 251 , 4936 – 4946 ( 1976 ). 956169",
+   "doi": ""
+  },
+  {
+   "id": "R8",
+   "text": "8. Shimada T. Xenobiotic-Metabolizing Enzymes Involved in Activation and Detoxification of Carcinogenic Polycyclic Aromatic Hydrocarbons . Drug Metabolism and Pharmacokinetics 21 , 257 – 276 ( 2006 ). 16946553 10.2133/dmpk.21.257",
+   "doi": "10.2133/dmpk.21.257"
+  },
+  {
+   "id": "R9",
+   "text": "9. Veldhoen M. The aryl hydrocarbon receptor links TH17-cell-mediated autoimmunity to environmental toxins . Nature 453 , 106 – 109 ( 2008 ). 18362914 10.1038/nature06881",
+   "doi": "10.1038/nature06881"
+  },
+  {
+   "id": "R10",
+   "text": "10. Gutiérrez-Vázquez C. & Quintana F. J. Regulation of the Immune Response by the Aryl Hydrocarbon Receptor . Immunity 48 , 19 – 33 ( 2018 ). 29343438 10.1016/j.immuni.2017.12.012 PMC5777317",
+   "doi": "10.1016/j.immuni.2017.12.012"
+  },
+  {
+   "id": "R11",
+   "text": "11. Scott S. A. , Fu J. & Chang P. V. Microbial tryptophan metabolites regulate gut barrier function via the aryl hydrocarbon receptor . Proc Natl Acad Sci U S A 117 , 19376 – 19387 ( 2020 ). 32719140 10.1073/pnas.2000047117 PMC7431026",
+   "doi": "10.1073/pnas.2000047117"
+  },
+  {
+   "id": "R12",
+   "text": "12. Stockinger B. , Shah K. & Wincent E. AHR in the intestinal microenvironment: safeguarding barrier function . Nat Rev Gastroenterol Hepatol 18 , 559 – 570 ( 2021 ). 33742166 10.1038/s41575-021-00430-8 PMC7611426",
+   "doi": "10.1038/s41575-021-00430-8"
+  },
+  {
+   "id": "R13",
+   "text": "13. Opitz C. A. , Holfelder P. , Prentzell M. T. & Trump S. The complex biology of aryl hydrocarbon receptor activation in cancer and beyond . Biochem Pharmacol 216 , 115798 ( 2023 ). 37696456 10.1016/j.bcp.2023.115798 PMC10570930",
+   "doi": "10.1016/j.bcp.2023.115798"
+  },
+  {
+   "id": "R14",
+   "text": "14. Murray I. A. , Patterson A. D. & Perdew G. H. Aryl hydrocarbon receptor ligands in cancer: friend and foe . Nat Rev Cancer 14 , 801 – 814 ( 2014 ). 25568920 10.1038/nrc3846 PMC4401080",
+   "doi": "10.1038/nrc3846"
+  },
+  {
+   "id": "R15",
+   "text": "15. Opitz C. A. , Litzenburger U. M. , Sahm F. , Ott M. , Tritschler I. , Trump S. , Schumacher T. , Jestaedt L. , Schrenk D. , Weller M. , Jugold M. , Guillemin G. J. , Miller C. L. , Lutz C. , Radlwimmer B. , Lehmann I. , Von Deimling A. , Wick W. , & Platten M. ( 2011 ). An endogenous tumour-promoting ligand of the human aryl hydrocarbon receptor . Nature , 478 ( 7368 ), 197 – 203 . 10.1038/NATURE10491 21976023",
+   "doi": "10.1038/nature10491"
+  },
+  {
+   "id": "R16",
+   "text": "16. Cerezo M , Sollis E , Ji Y , Lewis E , Abid A , Bircan KO , Hall P , Hayhurst J , John S , Mosaku A , Ramachandran S , Foreman A , Ibrahim A , McLaughlin J , Pendlington Z , Stefancsik R , Lambert SA , McMahon A , Morales J , Keane T , Inouye M , Parkinson H , Harris LW . The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity . Nucleic Acids Research , Volume 53 , Issue D1 , 6 January 2025 . 10.1093/nar/gkae1070 PMC11701593 39530240",
+   "doi": "10.1093/nar/gkae1070"
+  },
+  {
+   "id": "R17",
+   "text": "17. Zhou Y. , Li S. , Huang L. , Yang Y. , Zhang L. , Yang M. , Liu W. , Ramasamy K. , Jiang Z. , Sundaresan P. , Zhu X. , & Yang Z. ( 2018 ). A splicing mutation in aryl hydrocarbon receptor associated with retinitis pigmentosa . Human molecular genetics , 27 ( 14 ), 2563 – 2572 . 10.1093/hmg/ddy165 29726989",
+   "doi": "10.1093/hmg/ddy165"
+  },
+  {
+   "id": "R18",
+   "text": "18. Mayer A. K. , Mahajnah M. , Thomas M. G. , Cohen Y. , Habib A. , Schulze M. , Maconachie G. D. E. , AlMoallem B. , De Baere E. , Lorenz B. , Traboulsi E. I. , Kohl S. , Azem A. , Bauer P. , Gottlob I. , Sharkia R. , & Wissinger B. ( 2019 ). Homozygous stop mutation in AHR causes autosomal recessive foveal hypoplasia and infantile nystagmus . Brain : a journal of neurology , 142 ( 6 ), 1528 – 1534 . 10.1093/brain/awz098 31009037 PMC6766433",
+   "doi": "10.1093/brain/awz098"
+  },
+  {
+   "id": "R19",
+   "text": "19. AlMoallem B. , & Alharthi E. ( 2022 ). Novel biallelic AHR splice site mutation cause isolated foveal hypoplasia in Saudi patient: a case report . Ophthalmic genetics , 43 ( 3 ), 425 – 429 . 10.1080/13816810.2022.2039718 35188035",
+   "doi": "10.1080/13816810.2022.2039718"
+  },
+  {
+   "id": "R20",
+   "text": "20. Sadik A. IL4I1 Is a Metabolic Immune Checkpoint that Activates the AHR and Promotes Tumor Progression . Cell 182 , 1252 – 1270.e34 ( 2020 ). 32818467 10.1016/j.cell.2020.07.038",
+   "doi": "10.1016/j.cell.2020.07.038"
+  },
+  {
+   "id": "R21",
+   "text": "21. Natividad J. M. Impaired Aryl Hydrocarbon Receptor Ligand Production by the Gut Microbiota Is a Key Factor in Metabolic Syndrome . Cell Metabolism 28 , 737 – 749.e4 ( 2018 ). 30057068 10.1016/j.cmet.2018.07.001",
+   "doi": "10.1016/j.cmet.2018.07.001"
+  },
+  {
+   "id": "R22",
+   "text": "22. Jaeger C. & Tischkau S. A. Role of Aryl Hydrocarbon Receptor in Circadian Clock Disruption and Metabolic Dysfunction . Environ Health Insights 10 , 133 – 141 ( 2016 ). 27559298 10.4137/EHI.S38343 PMC4990151",
+   "doi": "10.4137/ehi.s38343"
+  },
+  {
+   "id": "R23",
+   "text": "23. Cervantes-Barragan L. , Chai J. N. , Tianero M. D. , Di Luccia B. , Ahern P. P. , Merriman J. , Cortez V. S. , Caparon M. G. , Donia M. S. , Gilfillan S. , Cella M. , Gordon J. I. , Hsieh C. S. , & Colonna M. ( 2017 ). Lactobacillus reuteri induces gut intraepithelial CD4+CD8αα+ T cells . Science (New York, N.Y.) , 357 ( 6353 ), 806 – 810 . 10.1126/science.aah5825 28775213 PMC5687812",
+   "doi": "10.1126/science.aah5825"
+  },
+  {
+   "id": "R24",
+   "text": "24. Zelante T. , Iannitti R. G. , Cunha C. , DeLuca A. , Giovannini G. , Pieraccini G. , Zecchi R. , D’Angelo C. , Massi-Benedetti C. , Fallarino F. , Carvalho A. , Puccetti P. , & Romani L. ( 2013 ). Tryptophan catabolites from microbiota engage aryl hydrocarbon receptor and balance mucosal reactivity via interleukin-22 . Immunity , 39 ( 2 ), 372 – 385 . 10.1016/j.immuni.2013.08.003 23973224",
+   "doi": "10.1016/j.immuni.2013.08.003"
+  },
+  {
+   "id": "R25",
+   "text": "25. Iyer S. S. , Gensollen T. , Gandhi A. , Oh S. F. , Neves J. F. , Collin F. , Lavin R. , Serra C. , Glickman J. , de Silva P. , Sartor R. B. , Besra G. , Hauser R. , Maxwell A. , Llebaria A. , & Blumberg R. S. ( 2018 ). Dietary and Microbial Oxazoles Induce Intestinal Inflammation by Modulating Aryl Hydrocarbon Receptor Responses . Cell , 173 ( 5 ), 1123 – 1134.e11 . 10.1016/j.cell.2018.04.037 29775592 PMC6119676",
+   "doi": "10.1016/j.cell.2018.04.037"
+  },
+  {
+   "id": "R26",
+   "text": "26. Singh R. , Chandrashekharappa S. , Bodduluri S. R. , Baby B. v , Hegde B. , Kotla N. G. , Hiwale A. A. , Saiyed T. , Patel P. , Vijay-Kumar M. , Langille M. G. I. , Douglas G. M. , Cheng X. , Rouchka E. C. , Waigel S. J. , Dryden G. W. , Alatassi H. , Zhang H.-G. , Haribabu B. , … Jala V. R. ( 2019 ). Enhancement of the gut barrier integrity by a microbial metabolite through the Nrf2 pathway . Nature Communications . 10.1038/s41467-018-07859-7 PMC6327034 30626868",
+   "doi": "10.1038/s41467-018-07859-7"
+  },
+  {
+   "id": "R27",
+   "text": "27. Schmidt J. V. & Bradfield C. A. AH RECEPTOR SIGNALING PATHWAYS . Annual Review of Cell and Developmental Biology 12 , 55 – 89 ( 1996 ). 10.1146/annurev.cellbio.12.1.55 8970722",
+   "doi": "10.1146/annurev.cellbio.12.1.55"
+  },
+  {
+   "id": "R28",
+   "text": "28. Pongratz I. , Mason G. G. & Poellinger L. Dual roles of the 90-kDa heat shock protein hsp90 in modulating functional activities of the dioxin receptor. Evidence that the dioxin receptor functionally belongs to a subclass of nuclear receptors which require hsp90 both for ligand binding activity and repression of intrinsic DNA binding activity . Journal of Biological Chemistry 267 , 13728 – 13734 ( 1992 ). 1320028",
+   "doi": ""
+  },
+  {
+   "id": "R29",
+   "text": "29. Hoffman E. C. Cloning of a Factor Required for Activity of the Ah (Dioxin) Receptor . Science 252 , 954 – 958 ( 1991 ). 1852076 10.1126/science.1852076",
+   "doi": "10.1126/science.1852076"
+  },
+  {
+   "id": "R30",
+   "text": "30. Reyes H. , Reisz-Porszasz S. & Hankinson O. Identification of the Ah Receptor Nuclear Translocator Protein (Arnt) as a Component of the DNA Binding Form of the Ah Receptor . Science 256 , 1193 – 1195 ( 1992 ). 1317062 10.1126/science.256.5060.1193",
+   "doi": "10.1126/science.256.5060.1193"
+  },
+  {
+   "id": "R31",
+   "text": "31. Swanson H. I. , Chan W. K. & Bradfield C. A. DNA Binding Specificities and Pairing Rules of the Ah Receptor, ARNT, and SIM Proteins (∗) . Journal of Biological Chemistry 270 , 26292 – 26302 ( 1995 ). 7592839 10.1074/jbc.270.44.26292",
+   "doi": "10.1074/jbc.270.44.26292"
+  },
+  {
+   "id": "R32",
+   "text": "32. Schiering C. , Wincent E. , Metidji A. Feedback control of AHR signalling regulates intestinal immunity . Nature 542 , 242 – 245 ( 2017 ). 10.1038/nature21080 28146477 PMC5302159",
+   "doi": "10.1038/nature21080"
+  },
+  {
+   "id": "R33",
+   "text": "33. MacPherson L. , Tamblyn L. , Rajendra S. , Bralha F. , McPherson J. P. , & Matthews J. ( 2013 ). 2,3,7,8-Tetrachlorodibenzo-p-dioxin poly(ADP-ribose) polymerase (TiPARP, ARTD14) is a mono-ADP-ribosyltransferase and repressor of aryl hydrocarbon receptor transactivation . Nucleic acids research , 41 ( 3 ), 1604 – 1621 . 10.1093/nar/gks1337 23275542 PMC3562000",
+   "doi": "10.1093/nar/gks1337"
+  },
+  {
+   "id": "R34",
+   "text": "34. Gomez A. , Bindesbøll C. , Satheesh S. V. , Grimaldi G. , Hutin D. , MacPherson L. , Ahmed S. , Tamblyn L. , Cho T. , Nebb H. I. , Moen A. , Anonsen J. H. , Grant D. M. , & Matthews J. ( 2018 ). Characterization of TCDD-inducible poly-ADP-ribose polymerase (TIPARP/ARTD14) catalytic activity . The Biochemical journal , 475 ( 23 ), 3827 – 3846 . 10.1042/BCJ20180347 30373764 PMC6292455",
+   "doi": "10.1042/bcj20180347"
+  },
+  {
+   "id": "R35",
+   "text": "35. Mimura J. , Ema M. , Sogawa K. , & Fujii-Kuriyama Y. ( 1999 ). Identification of a novel mechanism of regulation of Ah (dioxin) receptor function . Genes & development , 13 ( 1 ), 20 – 25 . 10.1101/gad.13.1.20 9887096 PMC316371",
+   "doi": "10.1101/gad.13.1.20"
+  },
+  {
+   "id": "R36",
+   "text": "36. Hankinson O. Role of coactivators in transcriptional activation by the aryl hydrocarbon receptor . Archives of Biochemistry and Biophysics 433 , 379 – 386 ( 2005 ). 15581594 10.1016/j.abb.2004.09.031",
+   "doi": "10.1016/j.abb.2004.09.031"
+  },
+  {
+   "id": "R37",
+   "text": "37. Bock K. W. Aryl hydrocarbon receptor (AHR): From selected human target genes and crosstalk with transcription factors to multiple AHR functions . Biochemical Pharmacology 168 , 65 – 70 ( 2019 ). 31228464 10.1016/j.bcp.2019.06.015",
+   "doi": "10.1016/j.bcp.2019.06.015"
+  },
+  {
+   "id": "R38",
+   "text": "38. Hestermann E. V. & Brown M. Agonist and Chemopreventative Ligands Induce Differential Transcriptional Cofactor Recruitment by Aryl Hydrocarbon Receptor . Molecular and Cellular Biology 23 , 7920 – 7925 ( 2003 ). 14560034 10.1128/MCB.23.21.7920-7925.2003 PMC207605",
+   "doi": "10.1128/mcb.23.21.7920-7925.2003"
+  },
+  {
+   "id": "R39",
+   "text": "39. Jackson D. P. , Joshi A. D. & Elferink C. J. Ah receptor pathway intricacies; signaling through diverse protein partners and DNA-motifs . Toxicol. Res . 4 , 1143 – 1158 ( 2015 ). 10.1039/c4tx00236a PMC4714567 26783425",
+   "doi": "10.1039/c4tx00236a"
+  },
+  {
+   "id": "R40",
+   "text": "40. Joshi A. D. , Hossain E. , & Elferink C. J. ( 2017 ). Epigenetic Regulation by Agonist-Specific Aryl Hydrocarbon Receptor Recruitment of Metastasis-Associated Protein 2 Selectively Induces Stanniocalcin 2 Expression . Molecular pharmacology , 92 ( 3 ), 366 – 374 . 10.1124/mol.117.108878 28696214 PMC5553190",
+   "doi": "10.1124/mol.117.108878"
+  },
+  {
+   "id": "R41",
+   "text": "41. Patil N. Y. , Tang H. , Rus I. , Zhang K. , & Joshi A. D. ( 2022 ). Decoding Cinnabarinic Acid-Specific Stanniocalcin 2 Induction by Aryl Hydrocarbon Receptor . Molecular pharmacology , 101 ( 1 ), 45 – 55 . 10.1124/molpharm.121.000376 34764210 PMC8969126",
+   "doi": "10.1124/molpharm.121.000376"
+  },
+  {
+   "id": "R42",
+   "text": "42. Powis M. , Celius T. , & Matthews J. ( 2011 ). Differential ligand-dependent activation and a role for Y322 in aryl hydrocarbon receptor-mediated regulation of gene expression . Biochemical and biophysical research communications , 410 ( 4 ), 859 – 865 . 10.1016/j.bbrc.2011.06.079 21703235",
+   "doi": "10.1016/j.bbrc.2011.06.079"
+  },
+  {
+   "id": "R43",
+   "text": "43. Gargaro M. , Scalisi G. , Manni G. , Mondanelli G. , Grohmann U. , & Fallarino F. ( 2021 ). The Landscape of AhR Regulators and Coregulators to Fine-Tune AhR Functions . International journal of molecular sciences , 22 ( 2 ), 757 . 10.3390/ijms22020757 33451129 PMC7828596",
+   "doi": "10.3390/ijms22020757"
+  },
+  {
+   "id": "R44",
+   "text": "44. Adamson B. , Norman T. M. , Jost M. , Cho M. Y. , Nuñez J. K. , Chen Y. , Villalta J. E. , Gilbert L. A. , Horlbeck M. A. , Hein M. Y. , Pak R. A. , Gray A. N. , Gross C. A. , Dixit A. , Parnas O. , Regev A. , & Weissman J. S. ( 2016 ). A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response . Cell , 167 ( 7 ), 1867 – 1882.e21 . 10.1016/j.cell.2016.11.048 27984733 PMC5315571",
+   "doi": "10.1016/j.cell.2016.11.048"
+  },
+  {
+   "id": "R45",
+   "text": "45. Semesta K. M. , Tian R. , Kampmann M. , von Zastrow M. , & Tsvetanova N. G. ( 2020 ). A high-throughput CRISPR interference screen for dissecting functional regulators of GPCR/cAMP signaling . PLoS genetics , 16 ( 10 ), e1009103 . 10.1371/journal.pgen.1009103 33052901 PMC7588078",
+   "doi": "10.1371/journal.pgen.1009103"
+  },
+  {
+   "id": "R46",
+   "text": "46. Torres S. E. , Gallagher C. M. , Plate L. , Gupta M. , Liem C. R. , Guo X. , Tian R. , Stroud R. M. , Kampmann M. , Weissman J. S. , & Walter P. ( 2019 ). Ceapins block the unfolded protein response sensor ATF6α by inducing a neomorphic inter-organelle tether . eLife , 8 , e46595 . 10.7554/eLife.46595 31149896 PMC6588346",
+   "doi": "10.7554/elife.46595"
+  },
+  {
+   "id": "R47",
+   "text": "47. Nagy S. R. , Sanborn J. R. , Hammock B. D. , & Denison M. S. ( 2002 ). Development of a green fluorescent protein-based cell bioassay for the rapid and inexpensive detection and characterization of ah receptor agonists . Toxicological sciences: an official journal of the Society of Toxicology , 65 ( 2 ), 200 – 210 . 10.1093/toxsci/65.2.200 11812924",
+   "doi": "10.1093/toxsci/65.2.200"
+  },
+  {
+   "id": "R48",
+   "text": "48. Replogle J. M. , Bonnar J. L. , Pogson A. N. , Liem C. R. , Maier N. K. , Ding Y. , Russell B. J. , Wang X. , Leng K. , Guna A. , Norman T. M. , Pak R. A. , Ramos D. M. , Ward M. E. , Gilbert L. A. , Kampmann M. , Weissman J. S. , & Jost M. ( 2022 ). Maximizing CRISPRi efficacy and accessibility with dual-sgRNA libraries and optimal effectors . eLife , 11 , e81856 . 10.7554/eLife.81856 36576240 PMC9829409",
+   "doi": "10.7554/elife.81856"
+  },
+  {
+   "id": "R49",
+   "text": "49. Schroeder J. C. , DiNatale B. C. , Murray I. A. , Flaveny C. A. , Liu Q. , Laurenzana E. M. , Ming Lin J. , Strom S. C. , Omiecinski C. J. , Amin S. , & Perdew G. H. ( 2010 ). The Uremic Toxin 3-Indoxyl Sulfate Is a Potent Endogenous Agonist for the Human Aryl Hydrocarbon Receptor . Biochemistry , 49 ( 2 ), 393 – 400 . 10.1021/bi901786x 20000589 PMC2805781",
+   "doi": "10.1021/bi901786x"
+  },
+  {
+   "id": "R50",
+   "text": "50. Sládeková L. , Mani S. , & Dvořák Z. ( 2023 ). Ligands and agonists of the aryl hydrocarbon receptor AhR: Facts and myths . Biochemical Pharmacology , 213 , 115626 . 10.1016/j.bcp.2023.115626 37247746",
+   "doi": "10.1016/j.bcp.2023.115626"
+  },
+  {
+   "id": "R51",
+   "text": "51. Bittinger M. A. , Nguyen L. P. , & Bradfield C. A. ( 2003 ). Aspartate aminotransferase generates proagonists of the aryl hydrocarbon receptor . Molecular pharmacology , 64 ( 3 ), 550 – 556 . 10.1124/mol.64.3.550 12920190",
+   "doi": "10.1124/mol.64.3.550"
+  },
+  {
+   "id": "R52",
+   "text": "52. Chowdhury G. , Dostalek M. , Hsu E. L. , Nguyen L. P. , Stec D. F. , Bradfield C. A. , & Guengerich F. P. ( 2009 ). Structural Identification of Diindole Agonists of the Aryl Hydrocarbon Receptor Derived from Degradation of Indole-3-pyruvic Acid . Chemical Research in Toxicology , 22 ( 12 ), 1905 – 1912 . 10.1021/tx9000418 19860413 PMC2801742",
+   "doi": "10.1021/tx9000418"
+  },
+  {
+   "id": "R53",
+   "text": "53. Horlbeck M. A. , Gilbert L. A. , Villalta J. E. , Adamson B. , Pak R. A. , Chen Y. , Fields A. P. , Park C. Y. , Corn J. E. , Kampmann M. , & Weissman J. S. ( 2016 ). Compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation . eLife , 5 , e19760 . 10.7554/eLife.19760 27661255 PMC5094855",
+   "doi": "10.7554/elife.19760"
+  },
+  {
+   "id": "R54",
+   "text": "54. Safe S. , Jin U. H. , Park H. , Chapkin R. S. , & Jayaraman A. ( 2020 ). Aryl Hydrocarbon Receptor (AHR) Ligands as Selective AHR Modulators (SAhRMs) . International journal of molecular sciences , 21 ( 18 ), 6654 . 10.3390/ijms21186654 32932962 PMC7555580",
+   "doi": "10.3390/ijms21186654"
+  },
+  {
+   "id": "R55",
+   "text": "55. Vyhlídalová B. , Krasulová K. , Pečinková P. , Marcalíková A. , Vrzal R. , Zemánková L. , Vančo J. , Trávníček Z. , Vondráček J. , Karasová M. , Mani S. , & Dvořák Z. ( 2020 ). Gut Microbial Catabolites of Tryptophan Are Ligands and Agonists of the Aryl Hydrocarbon Receptor: A Detailed Characterization . International journal of molecular sciences , 21 ( 7 ), 2614 . 10.3390/ijms21072614 32283770 PMC7177849",
+   "doi": "10.3390/ijms21072614"
+  },
+  {
+   "id": "R56",
+   "text": "56. Goya-Jorge E. , Jorge Rodríguez M. E. , Veitía M. S. , & Giner R. M. ( 2021 ). Plant Occurring Flavonoids as Modulators of the Aryl Hydrocarbon Receptor . Molecules (Basel, Switzerland) , 26 ( 8 ), 2315 . 10.3390/molecules26082315 33923487 PMC8073824",
+   "doi": "10.3390/molecules26082315"
+  },
+  {
+   "id": "R57",
+   "text": "57. Lowe MM , Mold JE , Kanwar B , Huang Y , Louie A , Pollastri MP , Wang C , Patel G , Franks DG , Schlezinger J , Sherr DH , Silverstone AE , Hahn ME , McCune JM . Identification of cinnabarinic acid as a novel endogenous aryl hydrocarbon receptor ligand that drives IL-22 production . PLoS One . 2014 Feb 3 ; 9 ( 2 ): e87877 . doi: 10.1371/journal.pone.0087877 24498387 PMC3912126",
+   "doi": "10.1371/journal.pone.0087877"
+  },
+  {
+   "id": "R58",
+   "text": "58. Muku GE , Murray IA , Espín JC , Perdew GH . Urolithin A Is a Dietary Microbiota-Derived Human Aryl Hydrocarbon Receptor Antagonist . Metabolites . 2018 Nov 29 ; 8 ( 4 ): 86 . doi: 10.3390/metabo8040086 . 30501068 PMC6315438",
+   "doi": "10.3390/metabo8040086"
+  },
+  {
+   "id": "R59",
+   "text": "59. Seok S. H. , Ma Z. X. , Feltenberger J. B. , Chen H. , Chen H. , Scarlett C. , Lin Z. , Satyshur K. A. , Cortopassi M. , Jefcoate C. R. , Ge Y. , Tang W. , Bradfield C. A. , & Xing Y. ( 2018 ). Trace derivatives of kynurenine potently activate the aryl hydrocarbon receptor (AHR) . The Journal of biological chemistry , 293 ( 6 ), 1994 – 2005 . 10.1074/jbc.RA117.000631 29279331 PMC5808761",
+   "doi": "10.1074/jbc.ra117.000631"
+  },
+  {
+   "id": "R60",
+   "text": "60. Kamenickova A. , Anzenbacherova E. , Pavek P. , Soshilov A. A. , Denison M. S. , Anzenbacher P. , & Dvorak Z. ( 2013 ). Pelargonidin activates the AhR and induces CYP1A1 in primary human hepatocytes and human cancer cell lines HepG2 and LS174T . Toxicology letters , 218 ( 3 ), 253 – 259 . 10.1016/j.toxlet.2013.01.020 23419638 PMC3644221",
+   "doi": "10.1016/j.toxlet.2013.01.020"
+  },
+  {
+   "id": "R61",
+   "text": "61. Ma M. , Wang Y. , Fan S. , Huang Y. , Su X. , & Lu C. ( 2023 ). Urolithin A Alleviates Colitis in Mice by Improving Gut Microbiota Dysbiosis, Modulating Microbial Tryptophan Metabolism, and Triggering AhR Activation . Journal of agricultural and food chemistry , 71 ( 20 ), 7710 – 7722 . 10.1021/acs.jafc.3c00830 37167350",
+   "doi": "10.1021/acs.jafc.3c00830"
+  },
+  {
+   "id": "R62",
+   "text": "62. Yasuda T. , Takagi T. , Asaeda K. Urolithin A-mediated augmentation of intestinal barrier function through elevated secretory mucin synthesis . Sci Rep 14 , 15706 ( 2024 ). 10.1038/s41598-024-65791-x 38977770 PMC11231190",
+   "doi": "10.1038/s41598-024-65791-x"
+  },
+  {
+   "id": "R63",
+   "text": "63. Culp E. J. , Nelson N. T. , Verdegaal A. A. , & Goodman A. L. ( 2024 ). Microbial transformation of dietary xenobiotics shapes gut microbiome composition . Cell , 187 ( 22 ), 6327 – 6345.e20 . 10.1016/j.cell.2024.08.038 39321800 PMC11531382",
+   "doi": "10.1016/j.cell.2024.08.038"
+  },
+  {
+   "id": "R64",
+   "text": "64. Chiaro C. R. , Patel R. D. , Marcus C. B. , & Perdew G. H. ( 2007 ). Evidence for an aryl hydrocarbon receptor-mediated cytochrome p450 autoregulatory pathway . Molecular pharmacology , 72 ( 5 ), 1369 – 1379 . 10.1124/mol.107.038968 17720764",
+   "doi": "10.1124/mol.107.038968"
+  },
+  {
+   "id": "R65",
+   "text": "65. Wincent E , Bengtsson J , Mohammadi Bardbori A , Alsberg T , Luecke S , Rannug U , Rannug A : Inhibition of cytochrome P4501-dependent clearance of the endogenous agonist FICZ as a mechanism for activation of the aryl hydrocarbon receptor . Proc Natl Acad Sci USA 2012 ; 109 : 4479 – 4484 . 22392998 10.1073/pnas.1118467109 PMC3311358",
+   "doi": "10.1073/pnas.1118467109"
+  },
+  {
+   "id": "R66",
+   "text": "66. Adachi J. , Mori Y. , Matsui S. , & Matsuda T. ( 2004 ). Comparison of gene expression patterns between 2,3,7,8-tetrachlorodibenzo-p-dioxin and a natural arylhydrocarbon receptor ligand, indirubin . Toxicological sciences: an official journal of the Society of Toxicology , 80 ( 1 ), 161 – 169 . 10.1093/toxsci/kfh129 15056799",
+   "doi": "10.1093/toxsci/kfh129"
+  },
+  {
+   "id": "R67",
+   "text": "67. Spink B. C. , Hussain M. M. , Katz B. H. , Eisele L. , & Spink D. C. ( 2003 ). Transient induction of cytochromes P450 1A1 and 1B1 in MCF-7 human breast cancer cells by indirubin . Biochemical pharmacology , 66 ( 12 ), 2313 – 2321 . 10.1016/j.bcp.2003.08.019 14637189",
+   "doi": "10.1016/j.bcp.2003.08.019"
+  },
+  {
+   "id": "R68",
+   "text": "68. Shiizaki K. , Kawanishi M. & Yagi T. Modulation of benzo[a]pyrene–DNA adduct formation by CYP1 inducer and inhibitor . Genes and Environ 39 , 14 ( 2017 ). 10.1186/s41021-017-0076-x PMC5385587 28405246",
+   "doi": "10.1186/s41021-017-0076-x"
+  },
+  {
+   "id": "R69",
+   "text": "69. Rendic S. , & Guengerich F. P. ( 2012 ). Contributions of human enzymes in carcinogen metabolism . Chemical research in toxicology , 25 ( 7 ), 1316 – 1383 . 10.1021/tx300132k 22531028 PMC3398241",
+   "doi": "10.1021/tx300132k"
+  },
+  {
+   "id": "R70",
+   "text": "70. Meyer B. K. , & Perdew G. H. ( 1999 ). Characterization of the AhR-hsp90-XAP2 core complex and the role of the immunophilin-related protein XAP2 in AhR stabilization . Biochemistry , 38 ( 28 ), 8907 – 8917 . 10.1021/bi982223w 10413464",
+   "doi": "10.1021/bi982223w"
+  },
+  {
+   "id": "R71",
+   "text": "71. Yang D. , Cho H. , Tayyebi Z. CRISPR screening uncovers a central requirement for HHEX in pancreatic lineage commitment and plasticity restriction . Nat Cell Biol 24 , 1064 – 1076 ( 2022 ). 10.1038/s41556-022-00946-4 35787684 PMC9283336",
+   "doi": "10.1038/s41556-022-00946-4"
+  },
+  {
+   "id": "R72",
+   "text": "72. Guo Y. , Zhu Z. , Huang Z. CK2-induced cooperation of HHEX with the YAP-TEAD4 complex promotes colorectal tumorigenesis . Nat Commun 13 , 4995 ( 2022 ). 10.1038/s41467-022-32674-6 36008411 PMC9411202",
+   "doi": "10.1038/s41467-022-32674-6"
+  },
+  {
+   "id": "R73",
+   "text": "73. Stobbe-Maicherski N. , Wolff S. , Wolff C. , Abel J. , Sydlik U. , Frauenstein K. , & Haarmann-Stemmann T. ( 2013 ). The interleukin-6-type cytokine oncostatin M induces aryl hydrocarbon receptor expression in a STAT3-dependent manner in human HepG2 hepatoma cells . The FEBS journal , 280 ( 24 ), 6681 – 6690 . 10.1111/febs.12571 24127753",
+   "doi": "10.1111/febs.12571"
+  },
+  {
+   "id": "R74",
+   "text": "74. Huang T. , Song J. , Gao J. Adipocyte-derived kynurenine promotes obesity and insulin resistance by activating the AhR/STAT3/IL-6 signaling . Nat Commun 13 , 3489 ( 2022 ). 10.1038/s41467-022-31126-5 35715443 PMC9205899",
+   "doi": "10.1038/s41467-022-31126-5"
+  },
+  {
+   "id": "R75",
+   "text": "75. Wolff S. , Harper P. A. , Wong J. M. , Mostert V. , Wang Y. , & Abel J. ( 2001 ). Cell-specific regulation of human aryl hydrocarbon receptor expression by transforming growth factor-beta(1) . Molecular pharmacology , 59 ( 4 ), 716 – 724 . 10.1124/mol.59.4.716 11259615",
+   "doi": "10.1124/mol.59.4.716"
+  },
+  {
+   "id": "R76",
+   "text": "76. Lim T. X. , Ahamed M. , & Reutens D. C. ( 2022 ). The aryl hydrocarbon receptor: A diagnostic and therapeutic target in glioma . Drug discovery today , 27 ( 2 ), 422 – 435 . 10.1016/j.drudis.2021.09.021 34624509",
+   "doi": "10.1016/j.drudis.2021.09.021"
+  },
+  {
+   "id": "R77",
+   "text": "77. Mark KG , Kolla S , Aguirre JD , Garshott DM , Schmitt S , Haakonsen DL , Xu C , Kater L , Kempf G , Martínez-González B , Akopian D , See SK , Thomä NH , Rapé M . Orphan quality control shapes network dynamics and gene expression . Cell . 2023 Aug 3 ; 186 ( 16 ): 3460 – 3475.e23 . doi: 10.1016/j.cell.2023.06.015 . 37478862",
+   "doi": "10.1016/j.cell.2023.06.015"
+  },
+  {
+   "id": "R78",
+   "text": "78. Tsai J. M. , Aguirre J. D. , Li Y. D. , Brown J. , Focht V. , Kater L. , Kempf G. , Sandoval B. , Schmitt S. , Rutter J. C. , Galli P. , Sandate C. R. , Cutler J. A. , Zou C. , Donovan K. A. , Lumpkin R. J. , Cavadini S. , Park P. M. C. , Sievers Q. , Hatton C. , … Ebert B. L. ( 2023 ). UBR5 forms ligand-dependent complexes on chromatin to regulate nuclear hormone receptor stability . Molecular cell , 83 ( 15 ), 2753 – 2767.e10 . 10.1016/j.molcel.2023.06.028 37478846 PMC11134608",
+   "doi": "10.1016/j.molcel.2023.06.028"
+  },
+  {
+   "id": "R79",
+   "text": "79. Schukur L. , Zimmermann T. , Niewoehner O. Identification of the HECT E3 ligase UBR5 as a regulator of MYC degradation using a CRISPR/Cas9 screen . Sci Rep 10 , 20044 ( 2020 ). 10.1038/s41598-020-76960-z 33208877 PMC7676242",
+   "doi": "10.1038/s41598-020-76960-z"
+  },
+  {
+   "id": "R80",
+   "text": "80. Rijo M. P. , Diani-Moore S. , Yang C. , Zhou P. , & Rifkind A. B. ( 2021 ). Roles of the ubiquitin ligase CUL4B and ADP-ribosyltransferase TiPARP in TCDD-induced nuclear export and proteasomal degradation of the transcription factor AHR . The Journal of biological chemistry , 297 ( 2 ), 100886 . 10.1016/j.jbc.2021.100886 34146543 PMC8318916",
+   "doi": "10.1016/j.jbc.2021.100886"
+  },
+  {
+   "id": "R81",
+   "text": "81. Soucy T. , Smith P. , Milhollen M. An inhibitor of NEDD8-activating enzyme as a new approach to treat cancer . Nature 458 , 732 – 736 ( 2009 ). 10.1038/nature07884 19360080",
+   "doi": "10.1038/nature07884"
+  },
+  {
+   "id": "R82",
+   "text": "82. Gozgit J. M. , Vasbinder M. M. , Abo R. P. , Kunii K. , Kuplast-Barr K. G. , Gui B. , Lu A. Z. , Molina J. R. , Minissale E. , Swinger K. K. , Wigle T. J. , Blackwell D. J. , Majer C. R. , Ren Y. , Niepel M. , Varsamis Z. A. , Nayak S. P. , Bamberg E. , Mo J. R. , Church W. D. , … Keilhack H. ( 2021 ). PARP7 negatively regulates the type I interferon response in cancer cells and its inhibition triggers antitumor immunity . Cancer cell , 39 ( 9 ), 1214 – 1226.e10 . 10.1016/j.ccell.2021.06.018 34375612",
+   "doi": "10.1016/j.ccell.2021.06.018"
+  },
+  {
+   "id": "R83",
+   "text": "83. Morgan E. W. , Dong F. , Annalora A. J. , Murray I. A. , Wolfe T. , Erickson R. , Gowda K. , Amin S. G. , Petersen K. S. , Kris-Etherton P. M. , Marcus C. B. , Walk S. T. , Patterson A. D. , & Perdew G. H. ( 2023 ). Contribution of Circulating Host and Microbial Tryptophan Metabolites Toward Ah Receptor Activation . International Journal of Tryptophan Research , 16 , 11786469231182510 . 10.1177/11786469231182510 37441265 PMC10334013",
+   "doi": "10.1177/11786469231182510"
+  },
+  {
+   "id": "R84",
+   "text": "84. Chen Huadong , Diolaiti Morgan E. , O’Leary Patrick C. , Rojc Ajda , Krogan Nevan J. , Kim Minkyu , Ashworth Alan ; A Whole-Genome CRISPR Screen Identifies AHR Loss as a Mechanism of Resistance to a PARP7 Inhibitor . Mol Cancer Ther 1 July 2022 ; 21 ( 7 ): 1076 – 1089 . 10.1158/1535-7163.MCT-21-0841 35439318 PMC9769698",
+   "doi": "10.1158/1535-7163.mct-21-0841"
+  },
+  {
+   "id": "R85",
+   "text": "85. Gorelik A. , Paulo J. A. , Schroeter C. B. , Lad M. , Shurr A. , Mastrokalou C. , Siddiqi S. , Suyari O. , Brognard J. , Walter D. , Matthews J. , Palmer T. M. , Gygi S. P. , & Ahel I. ( 2025 ). CRISPR screens and quantitative proteomics reveal remodeling of the aryl hydrocarbon receptor–driven proteome through PARP7 activity . Proceedings of the National Academy of Sciences , 122 ( 24 ), e2424985122 . 10.1073/pnas.2424985122 PMC12184497 40493189",
+   "doi": "10.1073/pnas.2424985122"
+  },
+  {
+   "id": "R86",
+   "text": "86. Popova K. , Benedum J. , Engl M. , Lütgendorf-Caucig C. , Fossati P. , Widder J. , Podar K. , & Slade D. ( 2025 ). PARP7 as a new target for activating anti-tumor immunity in cancer . EMBO molecular medicine , 17 ( 5 ), 872 – 888 . 10.1038/s44321-025-00214-6 40128585 PMC12081928",
+   "doi": "10.1038/s44321-025-00214-6"
+  },
+  {
+   "id": "R87",
+   "text": "87. Gozgit JM , Vasbinder MM , Abo RP , PARP7 negatively regulates the type I interferon response in cancer cells and its inhibition triggers antitumor activity . Cancer Cell . 2021 ; 39 ( 9 ): 1214 – 1226.e10 . doi: 10.1016/j.ccell.2021.06.018 34375612",
+   "doi": "10.1016/j.ccell.2021.06.018"
+  },
+  {
+   "id": "R88",
+   "text": "88. Yap TA , Cervantes A , Falchook G , First-in-class first-in-human phase I trial of RBN-2397 in patients with advanced solid tumors validate PARP7 as a novel anticancer therapeutic target . Ann Oncol . 2023 ; 8 ( suppl_2 ): 100903 .",
+   "doi": ""
+  },
+  {
+   "id": "R89",
+   "text": "89. Russell B. J. , Verma M. , Maier N. K. , & Jost M. ( 2024 ). Dissecting host-microbe interactions with modern functional genomics . Current opinion in microbiology , 82 , 102554 . 10.1016/j.mib.2024.102554 39368241 PMC11609025",
+   "doi": "10.1016/j.mib.2024.102554"
+  },
+  {
+   "id": "R90",
+   "text": "90. Sharma S. , & Petsalaki E. ( 2018 ). Application of CRISPR-Cas9 Based Genome-Wide Screening Approaches to Study Cellular Signalling Mechanisms . International journal of molecular sciences , 19 ( 4 ), 933 . 10.3390/ijms19040933 29561791 PMC5979383",
+   "doi": "10.3390/ijms19040933"
+  },
+  {
+   "id": "R91",
+   "text": "91. Huang M. , Yao F. , Nie L. , Wang C. , Su D. , Zhang H. , Li S. , Tang M. , Feng X. , Yu B. , Chen Z. , Wang S. , Yin L. , Mou L. , Hart T. , & Chen J. ( 2023 ). FACS-based genome-wide CRISPR screens define key regulators of DNA damage signaling pathways . Molecular cell , 83 ( 15 ), 2810 – 2828.e6 . 10.1016/j.molcel.2023.07.004 37541219 PMC10421629",
+   "doi": "10.1016/j.molcel.2023.07.004"
+  },
+  {
+   "id": "R92",
+   "text": "92. Guo Y. , Bao C. , Ma D. , Cao Y. , Li Y. , Xie Z. , & Li S. ( 2019 ). Network-Based Combinatorial CRISPR-Cas9 Screens Identify Synergistic Modules in Human Cells . ACS synthetic biology , 8 ( 3 ), 482 – 490 . 10.1021/acssynbio.8b00237 30762338",
+   "doi": "10.1021/acssynbio.8b00237"
+  }
+ ],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2044216294",
+   "doi": "10.1016/j.immuni.2013.08.003",
+   "title": "Tryptophan Catabolites from Microbiota Engage Aryl Hydrocarbon Receptor and Balance Mucosal Reactivity via Interleukin-22",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Teresa Zelante",
+    "Rossana Giulietta Iannitti",
+    "Cristina Cunha",
+    "Antonella DE LUCA",
+    "Gloria Giovannini",
+    "Giuseppe Pieraccini",
+    "Riccardo Zecchi",
+    "Carmen D’Angelo",
+    "Cristina Massi-Benedetti",
+    "Francesca Fallarino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076194625",
+   "doi": "10.1038/nature07884",
+   "title": "An inhibitor of NEDD8-activating enzyme as a new approach to treat cancer",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Teresa A. Soucy",
+    "Peter G. Smith",
+    "Michael A. Milhollen",
+    "Allison Berger",
+    "James M. Gavin",
+    "Sharmila Adhikari",
+    "James E. Brownell",
+    "Kristine E. Burke",
+    "David P. Cardin",
+    "Stephen Critchley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1998142996",
+   "doi": "10.1038/nature10491",
+   "title": "An endogenous tumour-promoting ligand of the human aryl hydrocarbon receptor",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christiane A. Opitz",
+    "Ulrike M. Litzenburger",
+    "Felix Sahm",
+    "Martina Ott",
+    "Isabel Tritschler",
+    "Saskia Trump",
+    "Theresa Schumacher",
+    "Leonie Jestaedt",
+    "Dieter Schrenk",
+    "Michael Weller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993003564",
+   "doi": "10.1038/nature06881",
+   "title": "The aryl hydrocarbon receptor links TH17-cell-mediated autoimmunity to environmental toxins",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marc Veldhoen",
+    "Keiji Hirota",
+    "Astrid Maria Westendorf",
+    "Jan Buer",
+    "Laure Dumoutier",
+    "Jean‐Christophe Renauld",
+    "Brigitta Stockinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1577296862",
+   "doi": "10.1016/s0021-9258(17)33205-2",
+   "title": "Stereospecific, high affinity binding of 2,3,7,8-tetrachlorodibenzo-p-dioxin by hepatic cytosol. Evidence that the binding species is receptor for induction of aryl hydrocarbon hydroxylase.",
+   "year": 1976,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alan Poland",
+    "Edward A. Glover",
+    "Andrew S. Kende"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2562947047",
+   "doi": "10.1016/j.cell.2016.11.048",
+   "title": "A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Britt Adamson",
+    "Thomas M. Norman",
+    "Marco Jost",
+    "Min Y. Cho",
+    "James K. Nuñez",
+    "Yuwen Chen",
+    "Jacqueline E. Villalta",
+    "Luke A. Gilbert",
+    "Max A. Horlbeck",
+    "Marco Y. Hein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2091726431",
+   "doi": "10.1126/science.7732381",
+   "title": "Immune System Impairment and Hepatic Fibrosis in Mice Lacking the Dioxin-Binding Ah Receptor",
+   "year": 1995,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pedro M. Fernández‐Salguero",
+    "Thie Pineau",
+    "David M. Hilbert",
+    "Timothy McPhail",
+    "Susanna S.T. Lee",
+    "Shioko Kimura",
+    "Daniel W. Nebert",
+    "Stuart Rudikoff",
+    "Jerrold Michael Ward",
+    "Frank J. Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980214543",
+   "doi": "10.1126/science.1852076",
+   "title": "Cloning of a Factor Required for Activity of the Ah (Dioxin) Receptor",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Emily C. Hoffman",
+    "Herminio Reyes",
+    "Fong‐Fong Chu",
+    "Fred C. Sander",
+    "Linda H. Conley",
+    "B.A. Brooks",
+    "Oliver Hankinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2782774905",
+   "doi": "10.1016/j.immuni.2017.12.012",
+   "title": "Regulation of the Immune Response by the Aryl Hydrocarbon Receptor",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Cristina Gutiérrez‐Vázquez",
+    "Francisco Javier Quintana"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090939833",
+   "doi": "10.1073/pnas.93.13.6731",
+   "title": "Characterization of a murine Ahr null allele: involvement of the Ah receptor in hepatic growth and development.",
+   "year": 1996,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jennifer V. Schmidt",
+    "Gloria H. Su",
+    "Janardan K. Reddy",
+    "Marie Celeste Simon",
+    "Christopher A. Bradfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133972226",
+   "doi": "10.1146/annurev.cellbio.12.1.55",
+   "title": "AH RECEPTOR SIGNALING PATHWAYS",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jennifer V. Schmidt",
+    "Christopher A. Bradfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996613294",
+   "doi": "10.1038/nrc3846",
+   "title": "Aryl hydrocarbon receptor ligands in cancer: friend and foe",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Iain A. Murray",
+    "ANDREW DAVID Patterson",
+    "Gary H. Perdew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2743071411",
+   "doi": "10.1126/science.aah5825",
+   "title": "Lactobacillus reuteri induces gut intraepithelial CD4 + CD8αα + T cells",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Luisa Cervantes‐Barragán",
+    "Jiani N. Chai",
+    "Ma. Diarey B. Tianero",
+    "Blanda Di Luccia",
+    "Philip P. Ahern",
+    "Joseph A. Merriman",
+    "Victor S. Cortez",
+    "Michael G. Caparon",
+    "Mohamed S. Donia",
+    "Susan Gilfillan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2523099503",
+   "doi": "10.7554/elife.19760",
+   "title": "Compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Max A. Horlbeck",
+    "Luke A. Gilbert",
+    "Jacqueline E. Villalta",
+    "Britt Adamson",
+    "Ryan A. Pak",
+    "Yuwen Chen",
+    "Alexander P. Fields",
+    "Chong Yon Park",
+    "Jacob E. Corn",
+    "Martin Kampmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982265633",
+   "doi": "10.1126/science.256.5060.1193",
+   "title": "Identification of the Ah Receptor Nuclear Translocator Protein (Arnt) as a Component of the DNA Binding Form of the Ah Receptor",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Herminio Reyes",
+    "Suzanne Reisz‐Porszasz",
+    "Oliver Hankinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062467703",
+   "doi": "10.2133/dmpk.21.257",
+   "title": "Xenobiotic-Metabolizing Enzymes Involved in Activation and Detoxification of Carcinogenic Polycyclic Aromatic Hydrocarbons",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tsutomu Shimada"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2138913971",
+   "doi": "10.1101/gad.13.1.20",
+   "title": "Identification of a novel mechanism of regulation of Ah (dioxin) receptor function",
+   "year": 1999,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Junsei Mimura",
+    "Masatsugu Ema",
+    "Kazuhiro Sogawa",
+    "Yoshiaki Fujii‐Kuriyama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883853179",
+   "doi": "10.1016/j.cmet.2018.07.001",
+   "title": "Impaired Aryl Hydrocarbon Receptor Ligand Production by the Gut Microbiota Is a Key Factor in Metabolic Syndrome",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jane M. Natividad",
+    "Allison Agus",
+    "Julien Planchais",
+    "Bruno Lamas",
+    "Anne Jarry",
+    "Rebeca Martín",
+    "Marie‐Laure Michel",
+    "Caroline Chong-Nguyen",
+    "Ronan Roussel",
+    "Marjolène Straube"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2583483044",
+   "doi": "10.1038/nature21080",
+   "title": "Feedback control of AHR signalling regulates intestinal immunity",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chris Schiering",
+    "Emma Wincent",
+    "Amina Metidji",
+    "Andrea Iseppon",
+    "Ying Li",
+    "Alexandre J. Potocnik",
+    "Sara Omenetti",
+    "Colin J. Henderson",
+    "C. Roland Wolf",
+    "Daniel W. Nebert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971494855",
+   "doi": "10.1074/jbc.270.44.26292",
+   "title": "DNA Binding Specificities and Pairing Rules of the Ah Receptor, ARNT, and SIM Proteins",
+   "year": 1995,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hollie I. Swanson",
+    "William K. Chan",
+    "Christopher A. Bradfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106974808",
+   "doi": "10.1021/bi901786x",
+   "title": "The Uremic Toxin 3-Indoxyl Sulfate Is a Potent Endogenous Agonist for the Human Aryl Hydrocarbon Receptor",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jennifer C. Schroeder",
+    "Brett C. DiNatale",
+    "Iain A. Murray",
+    "Colin A. Flaveny",
+    "Qiang Liu",
+    "Elizabeth M. Laurenzana",
+    "Jyh-Ming Lin",
+    "Stephen C. Strom",
+    "Curtis J. Omiecinski",
+    "Shantu Amin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1998118464",
+   "doi": "10.1021/tx300132k",
+   "title": "Contributions of Human Enzymes in Carcinogen Metabolism",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Slobodan Petar Rendic",
+    "Frederick Peter Guengerich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2622998555",
+   "doi": "10.1016/j.plipres.2017.06.001",
+   "title": "Aryl hydrocarbon receptor (AHR): “pioneer member” of the basic-helix/loop/helix per - Arnt - sim (bHLH/PAS) family of “sensors” of foreign and endogenous signals",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel W. Nebert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2007601885",
+   "doi": "10.1016/j.abb.2004.09.031",
+   "title": "Role of coactivators in transcriptional activation by the aryl hydrocarbon receptor",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oliver Hankinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1675449053",
+   "doi": "10.1016/s0021-9258(18)42274-0",
+   "title": "Dual roles of the 90-kDa heat shock protein hsp90 in modulating functional activities of the dioxin receptor. Evidence that the dioxin receptor functionally belongs to a subclass of nuclear receptors which require hsp90 both for ligand binding activity and repression of intrinsic DNA binding activity.",
+   "year": 1992,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ingemar Pongratz",
+    "Grant G. F. MASON",
+    "Lorenz Poellinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2080395943",
+   "doi": "10.1021/bi982223w",
+   "title": "Characterization of the AhR−hsp90−XAP2 Core Complex and the Role of the Immunophilin-Related Protein XAP2 in AhR Stabilization",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brian K. Meyer",
+    "Gary H. Perdew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2120406860",
+   "doi": "10.1073/pnas.1118467109",
+   "title": "Inhibition of cytochrome P4501-dependent clearance of the endogenous agonist FICZ as a mechanism for activation of the aryl hydrocarbon receptor",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Emma Wincent",
+    "Johanna Bengtsson",
+    "Afshin Mohammadi‐Bardbori",
+    "Tomas E. Alsberg",
+    "Sandra Luecke-Johansson",
+    "Ulf Rannug",
+    "Agneta Rannug"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065603241",
+   "doi": "10.1093/nar/gks1337",
+   "title": "2,3,7,8-Tetrachlorodibenzo-p-dioxin poly(ADP-ribose) polymerase (TiPARP, ARTD14) is a mono-ADP-ribosyltransferase and repressor of aryl hydrocarbon receptor transactivation",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laura MacPherson",
+    "Laura Tamblyn",
+    "Sharanya Rajendra",
+    "Fernando N. Bralha",
+    "J. Peter McPherson",
+    "Jason B. Matthews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2779643604",
+   "doi": "10.1074/jbc.ra117.000631",
+   "title": "Trace derivatives of kynurenine potently activate the aryl hydrocarbon receptor (AHR)",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Seung‐Hyeon Seok",
+    "Zhi‐Xiong Ma",
+    "John B. Feltenberger",
+    "Hongbo Chen",
+    "Hui Chen",
+    "Cameron O. Scarlett",
+    "Ziqing Lin",
+    "Kenneth A. Satyshur",
+    "Marissa D. Cortopassi",
+    "Colin R. E. Jefcoate"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2590501123",
+   "doi": "10.1186/s41021-017-0076-x",
+   "title": "Modulation of benzo[a]pyrene–DNA adduct formation by CYP1 inducer and inhibitor",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kazuhiro Shiizaki",
+    "Masanobu Kawanishi",
+    "Takashi Yagi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065118613",
+   "doi": "10.1371/journal.pone.0087877",
+   "title": "Identification of Cinnabarinic Acid as a Novel Endogenous Aryl Hydrocarbon Receptor Ligand That Drives IL-22 Production",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Margaret M. Lowe",
+    "Jeff Eron Mold",
+    "Bittoo Kanwar",
+    "Yong Huang",
+    "Alexander Louie",
+    "Michael P. Pollastri",
+    "Cuihua Wang",
+    "Gautam Patel",
+    "Diana G. Franks",
+    "Jennifer J. Schlezinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988229163",
+   "doi": "10.1517/17425255.1.1.9",
+   "title": "Role of the aryl hydrocarbon receptor in drug metabolism",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Preeti Ramadoss",
+    "Craig B. Marcus",
+    "Gary H. Perdew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2804725241",
+   "doi": "10.1016/j.cell.2018.04.037",
+   "title": "Dietary and Microbial Oxazoles Induce Intestinal Inflammation by Modulating Aryl Hydrocarbon Receptor Responses",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shankar S. Iyer",
+    "Thomas Gensollen",
+    "Amit K. Gandhi",
+    "Sungwhan F. Oh",
+    "Joana F. Neves",
+    "Frédéric Collin",
+    "Richard C. Lavin",
+    "Carmen Serra",
+    "Jonathan N. Glickman",
+    "Punyanganie S. de Silva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171382468",
+   "doi": "10.1128/mcb.23.21.7920-7925.2003",
+   "title": "Agonist and Chemopreventative Ligands Induce Differential Transcriptional Cofactor Recruitment by Aryl Hydrocarbon Receptor",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eli V. Hestermann",
+    "Myles A Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2099381688",
+   "doi": "10.1124/mol.64.3.550",
+   "title": "Aspartate Aminotransferase Generates Proagonists of the Aryl Hydrocarbon Receptor",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark A. Bittinger",
+    "Linh P. Nguyen",
+    "Christopher A. Bradfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148132810",
+   "doi": "10.1093/toxsci/65.2.200",
+   "title": "Development of a Green Fluorescent Protein-Based Cell Bioassay for the Rapid and Inexpensive Detection and Characterization of Ah Receptor Agonists",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Scott R. Nagy",
+    "James R. Sanborn",
+    "Bruce D. Hammock",
+    "Michael S Denison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2116367493",
+   "doi": "10.1124/mol.107.038968",
+   "title": "Evidence for an Aryl Hydrocarbon Receptor-Mediated Cytochrome P450 Autoregulatory Pathway",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher R. Chiaro",
+    "Rushang D. Patel",
+    "Craig B. Marcus",
+    "Gary H. Perdew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2509737849",
+   "doi": "10.4137/ehi.s38343",
+   "title": "Role of Aryl Hydrocarbon Receptor in Circadian Clock Disruption and Metabolic Dysfunction",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cassie Jaeger",
+    "Shelley A. Tischkau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899180178",
+   "doi": "10.1042/bcj20180347",
+   "title": "Characterization of TCDD-inducible poly-ADP-ribose polymerase (TIPARP/ARTD14) catalytic activity",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alvin V. Gomez",
+    "Christian Bindesbøll",
+    "Somisetty Venkata Satheesh",
+    "Giulia Grimaldi",
+    "David Hutin",
+    "Laura MacPherson",
+    "Shaimaa Ahmed",
+    "Laura Tamblyn",
+    "Tiffany Cho",
+    "Hilde Irene Nebb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075900369",
+   "doi": "10.1039/c4tx00236a",
+   "title": "Ah receptor pathway intricacies; signaling through diverse protein partners and DNA-motifs",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "D. P. Jackson",
+    "Aditya Joshi",
+    "Cornelis J. Elferink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2793983663",
+   "doi": "10.3390/ijms19040933",
+   "title": "Application of CRISPR-Cas9 Based Genome-Wide Screening Approaches to Study Cellular Signalling Mechanisms",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sumana Sharma",
+    "Evangelia Petsalaki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971772902",
+   "doi": "10.1016/j.bcp.2003.08.019",
+   "title": "Transient induction of cytochromes P450 1A1 and 1B1 in MCF-7 human breast cancer cells by indirubin",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barbara C. Spink",
+    "Mirza Muzammil Hussain",
+    "Barbara H. Katz",
+    "Leslie E. Eisele",
+    "David C. Spink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098180946",
+   "doi": "10.1016/s0026-895x(24)09239-3",
+   "title": "Cell-Specific Regulation of Human Aryl Hydrocarbon Receptor Expression by Transforming Growth Factor-β1",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sandra Wolff",
+    "Patricia A. Harper",
+    "Judy M.Y. Wong",
+    "Volker Mostert",
+    "Yanping Wang",
+    "Josef Abel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2157643672",
+   "doi": "10.1016/j.toxlet.2013.01.020",
+   "title": "Pelargonidin activates the AhR and induces CYP1A1 in primary human hepatocytes and human cancer cell lines HepG2 and LS174T",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alzbeta Kamenickova",
+    "Eva Anzenbacherová",
+    "Petr Pávek",
+    "Anatoly A. Soshilov",
+    "Michael S. Denison",
+    "Pavel Anzenbacher",
+    "Zdeněk Dvořák"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2038193477",
+   "doi": "10.1093/toxsci/kfh129",
+   "title": "Comparison of Gene Expression Patterns between 2,3,7,8-Tetrachlorodibenzo-p-dioxin and a Natural Arylhydrocarbon Receptor Ligand, Indirubin",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jun Adachi",
+    "Yoshitomo Mori",
+    "Saburo Matsui",
+    "Tomonari Matsuda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033891124",
+   "doi": "10.1111/febs.12571",
+   "title": "The interleukin-6-type cytokine oncostatin M induces aryl hydrocarbon receptor expression in a STAT3-dependent manner in human HepG2 hepatoma cells",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Natalie Stobbe-Maicherski",
+    "Sandra Wolff",
+    "Christian Wolff",
+    "Josef Abel",
+    "Ulrich Sydlik",
+    "Katrin Frauenstein",
+    "Thomas Haarmann‐Stemmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2801810482",
+   "doi": "10.1093/hmg/ddy165",
+   "title": "A splicing mutation in aryl hydrocarbon receptor associated with retinitis pigmentosa",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yu Zhou",
+    "Shujin Li",
+    "Lulin Huang",
+    "Yeming Yang",
+    "Lin Zhang",
+    "Mu Yang",
+    "Wenjing Liu",
+    "Kim Ramasamy",
+    "Zhilin Jiang",
+    "Periasamy Sundaresan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976519243",
+   "doi": "10.1021/tx9000418",
+   "title": "Structural Identification of Diindole Agonists of the Aryl Hydrocarbon Receptor Derived from Degradation of Indole-3-pyruvic Acid",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Goutam Chowdhury",
+    "Miroslav Dostálek",
+    "Erin L. Hsu",
+    "Linh P. Nguyen",
+    "Donald F. Stec",
+    "Christopher A. Bradfield",
+    "Frederick Peter Guengerich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735842847",
+   "doi": "10.1124/mol.117.108878",
+   "title": "Epigenetic Regulation by Agonist-Specific Aryl Hydrocarbon Receptor Recruitment of Metastasis-Associated Protein 2 Selectively Induces Stanniocalcin 2 Expression",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aditya Joshi",
+    "Ekram Hossain",
+    "Cornelis J. Elferink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2085426763",
+   "doi": "10.1016/j.bbrc.2011.06.079",
+   "title": "Differential ligand-dependent activation and a role for Y322 in aryl hydrocarbon receptor-mediated regulation of gene expression",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Melanie Lynn Powis",
+    "Trine Celius",
+    "Jason B. Matthews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3045898304",
+   "doi": "10.1073/pnas.2000047117",
+   "title": "Microbial tryptophan metabolites regulate gut barrier function via the aryl hydrocarbon receptor",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Samantha A. Scott",
+    "Jingjing Fu",
+    "Pamela V. Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2910159017",
+   "doi": "10.1038/s41467-018-07859-7",
+   "title": "Enhancement of the gut barrier integrity by a microbial metabolite through the Nrf2 pathway",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rajbir Singh",
+    "Sandeep Chandrashekharappa",
+    "Sobha Rani Bodduluri",
+    "Becca V. Baby",
+    "Bindu Hegde",
+    "Niranjan Goud Kotla",
+    "Ankita A. Hiwale",
+    "Taslimarif Saiyed",
+    "Paresh Patel",
+    "Matam Vijay–Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3049896770",
+   "doi": "10.1016/j.cell.2020.07.038",
+   "title": "IL4I1 Is a Metabolic Immune Checkpoint that Activates the AHR and Promotes Tumor Progression",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ahmed Sadik",
+    "Luis F. Somarribas Patterson",
+    "Selcen Öztürk",
+    "Soumya R. Mohapatra",
+    "Verena Panitz",
+    "Philipp F. Secker",
+    "Pauline Pfänder",
+    "Stefanie Loth",
+    "Heba Salem",
+    "Mirja Tamara Prentzell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404283194",
+   "doi": "10.1093/nar/gkae1070",
+   "title": "The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "María Cerezo",
+    "Elliot Sollis",
+    "Yue Ji",
+    "Elizabeth Lewis",
+    "Ala Abid",
+    "Karatuğ Ozan Bircan",
+    "Peggy Hall",
+    "James D. Hayhurst",
+    "Sajo John",
+    "Abayomi Mosaku"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137177918",
+   "doi": "10.1038/s41575-021-00430-8",
+   "title": "AHR in the intestinal microenvironment: safeguarding barrier function",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brigitta Stockinger",
+    "Kathleen Shah",
+    "Emma Wincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283029938",
+   "doi": "10.1038/s41467-022-31126-5",
+   "title": "Adipocyte-derived kynurenine promotes obesity and insulin resistance by activating the AhR/STAT3/IL-6 signaling",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Teng Huang",
+    "Jia Ge Song",
+    "Jia Li Gao",
+    "Jia Rong Cheng",
+    "Hao Xie",
+    "Lu Zhang",
+    "Yuhan Wang",
+    "Zhichao Gao",
+    "Yi Wang",
+    "Xiaohui Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3186610389",
+   "doi": "10.1016/j.ccell.2021.06.018",
+   "title": "PARP7 negatively regulates the type I interferon response in cancer cells and its inhibition triggers antitumor immunity",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Joseph M. Gozgit",
+    "Melissa M. Vasbinder",
+    "Ryan Abo",
+    "Kaiko Kunii",
+    "Kristy G. Kuplast-Barr",
+    "Bin Gui",
+    "Alvin Ziying Lu",
+    "Jennifer R. Molina",
+    "Elena Minissale",
+    "Kerren K. Swinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313232103",
+   "doi": "10.7554/elife.81856",
+   "title": "Maximizing CRISPRi efficacy and accessibility with dual-sgRNA libraries and optimal effectors",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joseph M. Replogle",
+    "Jessica L. Bonnar",
+    "Angela N. Pogson",
+    "Christina R. Liem",
+    "Nolan K. Maier",
+    "Yufang Ding",
+    "Baylee J. Russell",
+    "Xingren Wang",
+    "Kun Leng",
+    "Alina Guna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386568161",
+   "doi": "10.1016/j.bcp.2023.115798",
+   "title": "The complex biology of aryl hydrocarbon receptor activation in cancer and beyond",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christiane A. Opitz",
+    "Pauline Pfänder",
+    "Mirja Tamara Prentzell",
+    "Saskia Trump"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402761270",
+   "doi": "10.1016/j.cell.2024.08.038",
+   "title": "Microbial transformation of dietary xenobiotics shapes gut microbiome composition",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth J. Culp",
+    "Nora T Nelson",
+    "Andrew A Verdegaal",
+    "Andrew L. Goodman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015365786",
+   "doi": "10.3390/ijms21072614",
+   "title": "Gut Microbial Catabolites of Tryptophan Are Ligands and Agonists of the Aryl Hydrocarbon Receptor: A Detailed Characterization",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barbora Vyhlídalová",
+    "Kristýna Krasulová",
+    "Petra Pečinková",
+    "Adéla Marcalíková",
+    "Radim Vrzal",
+    "Lenka Zemánková",
+    "Ján Vančo",
+    "Zdeněk Trávníček",
+    "Jan Vondráček",
+    "Martina Karasová"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014990012",
+   "doi": "10.1021/acs.chemrestox.9b00476",
+   "title": "The Ah Receptor: Adaptive Metabolism, Ligand Diversity, and the Xenokine Model",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mele N. Avilla",
+    "Kristen M. C. Malecki",
+    "Mark E. Hahn",
+    "Rachel H. Wilson",
+    "Christopher A. Bradfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3086418814",
+   "doi": "10.3390/ijms21186654",
+   "title": "Aryl Hydrocarbon Receptor (AHR) Ligands as Selective AHR Modulators (SAhRMs)",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephen H Safe",
+    "Un-Ho Jin",
+    "Hyejin Park",
+    "Robert S. Chapkin",
+    "Arul Jayaraman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950004361",
+   "doi": "10.1016/j.bcp.2019.06.015",
+   "title": "Aryl hydrocarbon receptor (AHR): From selected human target genes and crosstalk with transcription factors to multiple AHR functions",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Karl Walter Bock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378528872",
+   "doi": "10.1016/j.bcp.2023.115626",
+   "title": "Ligands and agonists of the aryl hydrocarbon receptor AhR: Facts and myths",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lucia Sládeková",
+    "Sridhar Mani",
+    "Zdeněk Dvořák"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384926988",
+   "doi": "10.1016/j.molcel.2023.06.028",
+   "title": "UBR5 forms ligand-dependent complexes on chromatin to regulate nuclear hormone receptor stability",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jonathan M. Tsai",
+    "Jacob D. Aguirre",
+    "Yen-Der Li",
+    "Jared Brown",
+    "Vivian Focht",
+    "Lukas Kater",
+    "Georg Kempf",
+    "Brittany Sandoval",
+    "Stefan Schmitt",
+    "Justine C. Rutter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384938961",
+   "doi": "10.1016/j.cell.2023.06.015",
+   "title": "Orphan quality control shapes network dynamics and gene expression",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kevin G. Mark",
+    "SriDurgaDevi Kolla",
+    "Jacob D. Aguirre",
+    "Danielle M. Garshott",
+    "Stefan Schmitt",
+    "Diane L. Haakonsen",
+    "Christina Xu",
+    "Lukas Kater",
+    "Georg Kempf",
+    "Brenda Martínez-González"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408777620",
+   "doi": "10.1038/s44321-025-00214-6",
+   "title": "PARP7 as a new target for activating anti-tumor immunity in cancer",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katerina Popova",
+    "Johannes Benedum",
+    "Magdalena Engl",
+    "Carola Lütgendorf‐Caucig",
+    "Piero Fossati",
+    "Joachim Widder",
+    "Klaus Podar",
+    "Dea Slade"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899392076",
+   "doi": "10.3390/metabo8040086",
+   "title": "Urolithin A Is a Dietary Microbiota-Derived Human Aryl Hydrocarbon Receptor Antagonist",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gulsum E. Muku",
+    "Iain A. Murray",
+    "Juan Carlos Espín",
+    "Gary H. Perdew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152962648",
+   "doi": "10.3390/molecules26082315",
+   "title": "Plant Occurring Flavonoids as Modulators of the Aryl Hydrocarbon Receptor",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth Goya‐Jorge",
+    "María Elisa Jorge Rodríguez",
+    "Maité Sylla‐Iyarreta Veitía",
+    "Rosa María Giner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119300936",
+   "doi": "10.3390/ijms22020757",
+   "title": "The Landscape of AhR Regulators and Coregulators to Fine-Tune AhR Functions",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marco Gargaro",
+    "Giulia Scalisi",
+    "Giorgia Manni",
+    "Giada Mondanelli",
+    "Ursula Grohmann",
+    "Francesca Fallarino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376129023",
+   "doi": "10.1021/acs.jafc.3c00830",
+   "title": "Urolithin A Alleviates Colitis in Mice by Improving Gut Microbiota Dysbiosis, Modulating Microbial Tryptophan Metabolism, and Triggering AhR Activation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mingxia Ma",
+    "Yanxin Wang",
+    "Siqing Fan",
+    "Yumeng Huang",
+    "Xiurong Su",
+    "Chenyang Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400416735",
+   "doi": "10.1038/s41598-024-65791-x",
+   "title": "Urolithin A-mediated augmentation of intestinal barrier function through elevated secretory mucin synthesis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Takeshi Yasuda",
+    "Tomohisa Takagi",
+    "Kohei Asaeda",
+    "Hikaru Hashimoto",
+    "Mariko Kajiwara",
+    "Yuka Azuma",
+    "Hiroaki Kitae",
+    "Yasuko Hirai",
+    "Katsura Mizushima",
+    "Toshifumi Doi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911482348",
+   "doi": "10.1021/acssynbio.8b00237",
+   "title": "Network-Based Combinatorial CRISPR-Cas9 Screens Identify Synergistic Modules in Human Cells",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yucheng Guo",
+    "Chen Bao",
+    "Dacheng Ma",
+    "Yubing Cao",
+    "Yanda Li",
+    "Zhen Xie",
+    "Shao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947250947",
+   "doi": "10.7554/elife.46595",
+   "title": "Ceapins block the unfolded protein response sensor ATF6α by inducing a neomorphic inter-organelle tether",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sandra Elizabeth Torres",
+    "Ciara M Gallagher",
+    "Lars Plate",
+    "Meghna Gupta",
+    "Christina R. Liem",
+    "Xiaoyan Guo",
+    "Ruilin Tian",
+    "Robert Michael Stroud",
+    "Martin Kampmann",
+    "Jonathan S. Weissman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293102106",
+   "doi": "10.1038/s41467-022-32674-6",
+   "title": "CK2-induced cooperation of HHEX with the YAP-TEAD4 complex promotes colorectal tumorigenesis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuegui Guo",
+    "Zhehui Zhu",
+    "Zhenyu Huang",
+    "Long Cui",
+    "Wei Yu",
+    "Wanjin Hong",
+    "Zhaocai Zhou",
+    "Peng Du",
+    "Chen‐Ying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383567480",
+   "doi": "10.1177/11786469231182510",
+   "title": "Contribution of Circulating Host and Microbial Tryptophan Metabolites Toward Ah Receptor Activation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ethan W. Morgan",
+    "Fangcong Dong",
+    "Andrew J. Annalora",
+    "Iain A. Murray",
+    "Trenton M. Wolfe",
+    "Reece Erickson",
+    "Krishne Gowda",
+    "Shantu Amin",
+    "Kristina S. Petersen",
+    "Penny M. Kris‐Etherton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385555169",
+   "doi": "10.1016/j.molcel.2023.07.004",
+   "title": "FACS-based genome-wide CRISPR screens define key regulators of DNA damage signaling pathways",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Min Huang",
+    "Fuwen Yao",
+    "Litong Nie",
+    "Chao Wang",
+    "Dan Su",
+    "Huimin Zhang",
+    "Siting Li",
+    "Mengfan Tang",
+    "Xu Feng",
+    "Bin Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3171558333",
+   "doi": "10.1016/j.jbc.2021.100886",
+   "title": "Roles of the ubiquitin ligase CUL4B and ADP-ribosyltransferase TiPARP in TCDD-induced nuclear export and proteasomal degradation of the transcription factor AHR",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mercedes Paz",
+    "Silvia Diani-Moore",
+    "Chenyi Yang",
+    "Pengbo Zhou",
+    "Arleen B. Rifkind"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283797057",
+   "doi": "10.1038/s41556-022-00946-4",
+   "title": "CRISPR screening uncovers a central requirement for HHEX in pancreatic lineage commitment and plasticity restriction",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dapeng Yang",
+    "Hyunwoo Cho",
+    "Zakieh Tayyebi",
+    "Abhijit Shukla",
+    "Renhe Luo",
+    "Gary Dixon",
+    "Valeria Ursu",
+    "Stephanie Stransky",
+    "Daniel M. Tremmel",
+    "Sara Dutton Sackett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411178697",
+   "doi": "10.1073/pnas.2424985122",
+   "title": "CRISPR screens and quantitative proteomics reveal remodeling of the aryl hydrocarbon receptor–driven proteome through PARP7 activity",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrii Gorelik",
+    "João A. Paulo",
+    "Christina B. Schroeter",
+    "Melanie Lad",
+    "Abigail Y. L. Shurr",
+    "Chara Mastrokalou",
+    "Samrah Siddiqi",
+    "Osamu Suyari",
+    "John Brognard",
+    "David Walter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2941898133",
+   "doi": "10.1093/brain/awz098",
+   "title": "Homozygous stop mutation in AHR causes autosomal recessive foveal hypoplasia and infantile nystagmus",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anja K. Mayer",
+    "Muhammad Mahmoud Mahajnah",
+    "Mervyn George Thomas",
+    "Yuval Cohen",
+    "Adib Habib",
+    "Martin Schulze",
+    "Gail D. E. Maconachie",
+    "Basamat Almoallem",
+    "Elfride De Baere",
+    "Birgit Lorenz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224222237",
+   "doi": "10.1158/1535-7163.mct-21-0841",
+   "title": "A Whole-Genome CRISPR Screen Identifies AHR Loss as a Mechanism of Resistance to a PARP7 Inhibitor",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Huadong Chen",
+    "Morgan E. Diolaiti",
+    "Patrick C. O’Leary",
+    "Ajda Rojc",
+    "Nevan J. Krogan",
+    "Minkyu Kim",
+    "Alan Ashworth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3099011243",
+   "doi": "10.1038/s41598-020-76960-z",
+   "title": "Identification of the HECT E3 ligase UBR5 as a regulator of MYC degradation using a CRISPR/Cas9 screen",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lina Schukur",
+    "Tamara Zimmermann",
+    "Ole Niewoehner",
+    "Gráinne Kerr",
+    "Scott Gleim",
+    "Beatrice Bauer-Probst",
+    "Britta Knapp",
+    "Giorgio Giacomo Galli",
+    "Xiaoyou Liang",
+    "Angelica Mendiola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317478097",
+   "doi": "10.1124/dmd.122.001009",
+   "title": "Fifty Years of Aryl Hydrocarbon Receptor Research as Reflected in the Pages of Drug Metabolism and Disposition",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David S. Riddick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3092853001",
+   "doi": "10.1371/journal.pgen.1009103",
+   "title": "A high-throughput CRISPR interference screen for dissecting functional regulators of GPCR/cAMP signaling",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Khairunnisa Mentari Semesta",
+    "Ruilin Tian",
+    "Martin Kampmann",
+    "Mark von Zastrow",
+    "Nikoleta G. Tsvetanova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202649167",
+   "doi": "10.1016/j.drudis.2021.09.021",
+   "title": "The aryl hydrocarbon receptor: A diagnostic and therapeutic target in glioma",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ting Xiang Lim",
+    "Muneer Ahamed",
+    "David C. Reutens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323569981",
+   "doi": "10.1016/j.esmoop.2023.100993",
+   "title": "27O First-in-class first-in-human phase I trial of RBN-2397 in patients with advanced solid tumors validates PARP7 as a novel anticancer therapeutic target",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "T.A. Yap",
+    "Andrès M.R. Cervantes",
+    "G. Falchook",
+    "M. Patel",
+    "Dejan Juric",
+    "Saiama Naheed Waqar",
+    "E. Schenk",
+    "Geoffrey Ira Shapiro",
+    "V. Boni",
+    "C.A. Perez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403115859",
+   "doi": "10.1016/j.mib.2024.102554",
+   "title": "Dissecting host–microbe interactions with modern functional genomics",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Baylee J. Russell",
+    "Manasvi Verma",
+    "Nolan K. Maier",
+    "Marco Jost"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3213849526",
+   "doi": "10.1124/molpharm.121.000376",
+   "title": "Decoding Cinnabarinic Acid–Specific Stanniocalcin 2 Induction by Aryl Hydrocarbon Receptor",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nikhil Y. Patil",
+    "Hui Tang",
+    "Iulia Rus",
+    "Kangling Zhang",
+    "Aditya Joshi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213067991",
+   "doi": "10.1080/13816810.2022.2039718",
+   "title": "Novel biallelic AHR splice site mutation cause isolated foveal hypoplasia in Saudi patient: a case report",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Basamat Almoallem",
+    "Essam Al-Harthi"
+   ]
+  }
+ ]
+}

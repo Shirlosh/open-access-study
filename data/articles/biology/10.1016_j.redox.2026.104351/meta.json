@@ -1,0 +1,2436 @@
+{
+ "doi": "10.1016/j.redox.2026.104351",
+ "key": "10.1016_j.redox.2026.104351",
+ "field": "biology",
+ "journal": "Redox Biology",
+ "title": "Inhibition of mitochondrial complex III causes selective dopaminergic neurotoxicity by redox stress in Caenorhabditis elegans",
+ "publication_date": "2026-08-13",
+ "authors": [
+  "Javier Huayta",
+  "Aliyah Webster",
+  "Jay Jhaver",
+  "Joel N. Meyer"
+ ],
+ "openalex_id": "https://openalex.org/W7202368966",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13520081",
+ "words": 10368,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Li M. Ye X. Huang Z. Ye L. Chen C. Global burden of Parkinson's disease from 1990 to 2021: a population-based study BMJ Open 15 2025 e095610 10.1136/BMJOPEN-2024-095610 PMC12035419 40288800",
+   "doi": "10.1136/bmjopen-2024-095610"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Su D. Cui Y. He C. Yin P. Bai R. Zhu J. Lam J.S.T. Zhang J. Yan R. Zheng X. Wu J. Zhao D. Wang A. Zhou M. Feng T. Projections for prevalence of Parkinson's disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021 BMJ 388 2025 10.1136/BMJ-2024-080952 PMC11881235 40044233",
+   "doi": "10.1136/bmj-2024-080952"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Ray Dorsey E. Bloem B.R. Parkinson's disease is predominantly an environmental disease, J Parkinsons Dis. 14 2024 451 10.3233/JPD-230357 PMC11091623 38217613",
+   "doi": "10.3233/jpd-230357"
+  },
+  {
+   "id": "bib4",
+   "text": "4 Chen H. Ritz B. The search for environmental causes of parkinson's disease: moving forward J. Parkinsons Dis. 8 2018 S9 S17 10.3233/JPD-181493 30584168 PMC6311360",
+   "doi": "10.3233/jpd-181493"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Klingelhoefer L. Reichmann H. Pathogenesis of Parkinson disease--the gut-brain axis and environmental factors Nat. Rev. Neurol. 11 2015 625 636 10.1038/nrneurol.2015.197 26503923",
+   "doi": "10.1038/nrneurol.2015.197"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Schapira A.H. Mitochondria in the aetiology and pathogenesis of Parkinson's disease Lancet Neurol. 7 2008 97 109 10.1016/S1474-4422(07)70327-7 18093566",
+   "doi": "10.1016/s1474-4422(07)70327-7"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Helley M.P. Pinnell J. Sportelli C. Tieu K. Mitochondria: a common target for genetic mutations and environmental toxicants in parkinson's disease Front. Genet. 8 2017 177 10.3389/fgene.2017.00177 29204154 PMC5698285",
+   "doi": "10.3389/fgene.2017.00177"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Te Lin Y. Lin K.H. Huang C.J. Wei A.C. MitoTox: a comprehensive mitochondrial toxicity database BMC Bioinf. 22 2021 369 10.1186/S12859-021-04285-3 PMC8283953 34266386",
+   "doi": "10.1186/s12859-021-04285-3"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Johri A. Beal M.F. Mitochondrial dysfunction in neurodegenerative diseases J. Pharmacol. Exp. Therapeut. 342 2012 619 630 10.1124/JPET.112.192138 PMC3422529 22700435",
+   "doi": "10.1124/jpet.112.192138"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Pessoa J. Duarte A.I. Overcoming mitochondrial dysfunction in neurodegenerative diseases Neural Regen. Res. 18 2022 1486 10.4103/1673-5374.360279 PMC10075101 36571346",
+   "doi": "10.4103/1673-5374.360279"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Norat P. Soldozy S. Sokolowski J.D. Gorick C.M. Kumar J.S. Chae Y. Yağmurlu K. Prada F. Walker M. Levitt M.R. Price R.J. Tvrdik P. Kalani M.Y.S. Mitochondrial dysfunction in neurological disorders: exploring mitochondrial transplantation npj Regen. Med. 5 2020 22 10.1038/s41536-020-00107-x 33298971 PMC7683736",
+   "doi": "10.1038/s41536-020-00107-x"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Morton K.S. George A.J. Meyer J.N. Complex I superoxide anion production is necessary and sufficient for complex I inhibitor-induced dopaminergic neurodegeneration in Caenorhabditis elegans Redox Biol. 81 2025 103538 10.1016/j.redox.2025.103538 PMC11875150 39952197",
+   "doi": "10.1016/j.redox.2025.103538"
+  },
+  {
+   "id": "bib13",
+   "text": "13 González-Rodríguez P. Zampese E. Stout K.A. Guzman J.N. Ilijic E. Yang B. Tkatch T. Stavarache M.A. Wokosin D.L. Gao L. Kaplitt M.G. López-Barneo J. Schumacker P.T. Surmeier D.J. Disruption of mitochondrial complex I induces progressive parkinsonism Nature 599 2021 650 656 10.1038/s41586-021-04059-0 34732887 PMC9189968",
+   "doi": "10.1038/s41586-021-04059-0"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Markovich Z.R. Hartman J.H. Ryde I.T. Hershberger K.A. Joyce A.S. Ferguson P.L. Meyer J.N. Mild pentachlorophenol-mediated uncoupling of mitochondria depletes ATP but does not cause an oxidized redox state or dopaminergic neurodegeneration in Caenorhabditis elegans Curr. Res. Toxicol. 3 2022 100084 10.1016/j.crtox.2022.100084 PMC9361317 35957653",
+   "doi": "10.1016/j.crtox.2022.100084"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Delp J. Cediel-Ulloa A. Suciu I. Kranaster P. van Vugt-Lussenburg B.M. Munic Kos V. van der Stel W. Carta G. Bennekou S.H. Jennings P. van de Water B. Forsby A. Leist M. Neurotoxicity and underlying cellular changes of 21 mitochondrial respiratory chain inhibitors Arch. Toxicol. 95 2021 591 615 10.1007/s00204-020-02970-5 33512557 PMC7870626",
+   "doi": "10.1007/s00204-020-02970-5"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Meyer J.N. Leuthner T.C. Luz A.L. Mitochondrial fusion, fission, and mitochondrial toxicity Toxicology 391 2017 42 53 10.1016/j.tox.2017.07.019 28789970 PMC5681418",
+   "doi": "10.1016/j.tox.2017.07.019"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Meyer D. Williams P.L. Toxicity testing of neurotoxic pesticides in Caenorhabditis elegans J. Toxicol. Environ. Health B Crit. Rev. 17 2014 284 306 10.1080/10937404.2014.933722 25205216",
+   "doi": "10.1080/10937404.2014.933722"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Sherer T.B. Betarbet R. Testa C.M. Seo B.B. Richardson J.R. Kim J.H. Miller G.W. Yagi T. Matsuno-Yagi A. Greenamyre J.T. Mechanism of toxicity in rotenone models of parkinson's disease J. Neurosci. 23 2003 10756 10764 10.1523/jneurosci.23-34-10756.2003 14645467 PMC6740985",
+   "doi": "10.1523/jneurosci.23-34-10756.2003"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Avila D. Helmcke K. Aschner M. The Caenorhabiditis elegans model as a reliable tool in neurotoxicology Hum. Exp. Toxicol. 31 2012 236 243 10.1177/0960327110392084 21148196 PMC4917367",
+   "doi": "10.1177/0960327110392084"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Mello D.F. Bergemann C.M. Fisher K. Chitrakar R. Bijwadia S.R. Wang Y. Caldwell A. Baugh L.R. Meyer J.N. Rotenone modulates Caenorhabditis elegans immunometabolism and pathogen susceptibility Front. Immunol. 13 2022 840272 10.3389/fimmu.2022.840272 PMC8902048 35273616",
+   "doi": "10.3389/fimmu.2022.840272"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Huayta J. Seay S. Laster J. Rivera N.A. Joyce A.S. Ferguson P.L. Hsu-Kim H. Meyer J.N. Assessment of developmental neurotoxicology-associated alterations in neuronal architecture and function using Caenorhabditis elegans ALTEX 42 2025 591 609 10.14573/altex.2501151 40302409 PMC12319415",
+   "doi": "10.14573/altex.2501151"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Ma X. Jin M. Cai Y. Xia H. Long K. Liu J. Yu Q. Yuan J. Mitochondrial electron transport chain complex III is required for antimycin A to inhibit autophagy Chem. Biol. 18 2011 1474 1481 10.1016/j.chembiol.2011.08.009 22118681 PMC3225892",
+   "doi": "10.1016/j.chembiol.2011.08.009"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Luz A.L. Kassotis C.D. Stapleton H.M. Meyer J.N. The high-production volume fungicide pyraclostrobin induces triglyceride accumulation associated with mitochondrial dysfunction, and promotes adipocyte differentiation independent of PPARγ activation, in 3T3-L1 cells Toxicology 393 2018 150 159 10.1016/j.tox.2017.11.010 29127035 PMC5726929",
+   "doi": "10.1016/j.tox.2017.11.010"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Inc. AAT Bioquest EC50 Calculator 2025",
+   "doi": ""
+  },
+  {
+   "id": "bib25",
+   "text": "25 Maurer L.L. Philbert M.A. The mechanisms of neurotoxicity and the selective vulnerability of nervous system sites Handb. Clin. Neurol. 131 2015 61 70 10.1016/B978-0-444-62627-1.00005-6 26563783",
+   "doi": "10.1016/b978-0-444-62627-1.00005-6"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Bijwadia S.R. Morton K. Meyer J.N. Quantifying levels of dopaminergic neuron morphological alteration and degeneration in Caenorhabditis elegans J. Vis. Exp. 2021 10.3791/62894 PMC8815112 34866619",
+   "doi": "10.3791/62894"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Sawin E.R. Ranganathan R. Horvitz H.R. C. elegans locomotory rate is modulated by the environment through a dopaminergic pathway and by experience through a serotonergic pathway Neuron 26 2000 619 631 10.1016/s0896-6273(00)81199-x 10896158",
+   "doi": "10.1016/s0896-6273(00)81199-x"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Clark A.S. Huayta J. Morton K.S. Meyer J.N. San-Miguel A. Morphological hallmarks of dopaminergic neurodegeneration are associated with altered neuron function in Caenorhabditis elegans Neurotoxicology 100 2024 100 106 10.1016/j.neuro.2023.12.005 38070655 PMC10872346",
+   "doi": "10.1016/j.neuro.2023.12.005"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Chalfie M. Sulston J. Developmental genetics of the mechanosensory neurons of Caenorhabditis elegans Dev. Biol. 82 1981 358 370 10.1016/0012-1606(81)90459-0 7227647",
+   "doi": "10.1016/0012-1606(81)90459-0"
+  },
+  {
+   "id": "bib30",
+   "text": "30 Mahoney T.R. Luo S. Nonet M.L. Analysis of synaptic transmission in Caenorhabditis elegans using an aldicarb-sensitivity assay Nat. Protoc. 1 2006 1772 1777 10.1038/nprot.2006.281 17487159",
+   "doi": "10.1038/nprot.2006.281"
+  },
+  {
+   "id": "bib31",
+   "text": "31 Mullin S. Schapira A.H.V. Pathogenic mechanisms of neurodegeneration in parkinson disease Neurol. Clin. 33 2015 1 17 10.1016/j.ncl.2014.09.010 25432720",
+   "doi": "10.1016/j.ncl.2014.09.010"
+  },
+  {
+   "id": "bib32",
+   "text": "32 Rocha E.M. De Miranda B. Sanders L.H. Alpha-synuclein: pathology, mitochondrial dysfunction and neuroinflammation in Parkinson's disease Neurobiol. Dis. 109 2018 249 257 10.1016/j.nbd.2017.04.004 28400134",
+   "doi": "10.1016/j.nbd.2017.04.004"
+  },
+  {
+   "id": "bib33",
+   "text": "33 Vozdek R. Pramstaller P.P. Hicks A.A. Functional screening of parkinson's disease susceptibility genes to identify novel modulators of α-Synuclein neurotoxicity in Caenorhabditis elegans Front. Aging Neurosci. 14 2022 806000 10.3389/fnagi.2022.806000 PMC9093606 35572147",
+   "doi": "10.3389/fnagi.2022.806000"
+  },
+  {
+   "id": "bib34",
+   "text": "34 Bornhorst J. Chakraborty S. Meyer S. Lohren H. Brinkhaus S.G. Knight A.L. Caldwell K.A. Caldwell G.A. Karst U. Schwerdtle T. Bowman A. Aschner M. The effects of pdr1, djr1.1 and pink1 loss in manganese-induced toxicity and the role of α-synuclein in C. elegans Metallomics 6 2014 476 490 10.1039/c3mt00325f 24452053 PMC3954834",
+   "doi": "10.1039/c3mt00325f"
+  },
+  {
+   "id": "bib35",
+   "text": "35 Mello D.F. Perez L. Bergemann C.M. Morton K.S. Ryde I.T. Meyer J.N. Comprehensive characterization of mitochondrial bioenergetics at different larval stages reveals novel insights about the developmental metabolism of Caenorhabditis elegans PLoS One 19 2024 e0306849 10.1371/journal.pone.0306849 PMC11593755 39591391",
+   "doi": "10.1371/journal.pone.0306849"
+  },
+  {
+   "id": "bib36",
+   "text": "36 Nass R. Hall D.H. Miller D.M. Blakely R.D. Neurotoxin-induced degeneration of dopamine neurons in Caenorhabditis elegans Proc. Natl. Acad. Sci. U. S. A 99 2002 3264 3269 10.1073/pnas.042497999 11867711 PMC122507",
+   "doi": "10.1073/pnas.042497999"
+  },
+  {
+   "id": "bib37",
+   "text": "37 Brand M.D. The sites and topology of mitochondrial superoxide production Exp. Gerontol. 45 2010 466 472 10.1016/j.exger.2010.01.003 20064600 PMC2879443",
+   "doi": "10.1016/j.exger.2010.01.003"
+  },
+  {
+   "id": "bib38",
+   "text": "38 Dröse S. Brandt U. Molecular mechanisms of superoxide production by the mitochondrial respiratory chain Adv. Exp. Med. Biol. 748 2012 145 169 10.1007/978-1-4614-3573-0_6 22729857",
+   "doi": "10.1007/978-1-4614-3573-0_6"
+  },
+  {
+   "id": "bib39",
+   "text": "39 Hanson G.T. Aggeler R. Oglesbee D. Cannon M. Capaldi R.A. Tsien R.Y. Remington S.J. Investigating mitochondrial redox potential with redox-sensitive green fluorescent protein indicators J. Biol. Chem. 279 2004 13044 13053 10.1074/jbc.M312846200 14722062",
+   "doi": "10.1074/jbc.m312846200"
+  },
+  {
+   "id": "bib40",
+   "text": "40 Morton K.S. Hartman J.H. Heffernan N. Ryde I.T. Kenny-Ganzert I.W. Meng L. Sherwood D.R. Meyer J.N. Chronic high-sugar diet in adulthood protects Caenorhabditis elegans from 6-OHDA-induced dopaminergic neurodegeneration BMC Biol. 21 2023 10.1186/S12915-023-01733-9 PMC10636816 37950228",
+   "doi": "10.1186/s12915-023-01733-9"
+  },
+  {
+   "id": "bib41",
+   "text": "41 Tantama M. Martínez-François J.R. Mongeon R. Yellen G. Imaging energy status in live cells with a fluorescent biosensor of the intracellular ATP-to-ADP ratio Nat. Commun. 4 2013 2550 10.1038/ncomms3550 24096541 PMC3852917",
+   "doi": "10.1038/ncomms3550"
+  },
+  {
+   "id": "bib42",
+   "text": "42 An J.H. Vranas K. Lucke M. Inoue H. Hisamoto N. Matsumoto K. Blackwell T.K. Regulation of the Caenorhabditis elegans oxidative stress defense protein SKN-1 by glycogen synthase kinase-3 Proc. Natl. Acad. Sci. U. S. A 102 2005 16275 10.1073/PNAS.0508105102 PMC1283458 16251270",
+   "doi": "10.1073/pnas.0508105102"
+  },
+  {
+   "id": "bib43",
+   "text": "43 Miranda-Vizuete A. Veal E.A. Caenorhabditis elegans as a model for understanding ROS function in physiology and disease Redox Biol. 11 2016 708 10.1016/J.REDOX.2016.12.020 28193593 PMC5304259",
+   "doi": "10.1016/j.redox.2016.12.020"
+  },
+  {
+   "id": "bib44",
+   "text": "44 Gonzalez-Hunt C.P. Luz A.L. Ryde I.T. Turner E.A. Ilkayeva O.R. Bhatt D.P. Hirschey M.D. Meyer J.N. Multiple metabolic changes mediate the response of Caenorhabditis elegans to the complex I inhibitor rotenone Toxicology 447 2021 152630 10.1016/j.tox.2020.152630 PMC7750303 33188857",
+   "doi": "10.1016/j.tox.2020.152630"
+  },
+  {
+   "id": "bib45",
+   "text": "45 Zuryn S. Kuang J. Tuck A. Ebert P.R. Mitochondrial dysfunction in Caenorhabditis elegans causes metabolic restructuring, but this is not linked to longevity Mech. Ageing Dev. 131 2010 554 561 10.1016/j.mad.2010.07.004 20688098",
+   "doi": "10.1016/j.mad.2010.07.004"
+  },
+  {
+   "id": "bib46",
+   "text": "46 Falk M.J. The pursuit of precision mitochondrial medicine: harnessing preclinical cellular and animal models to optimize mitochondrial disease therapeutic discovery J. Inherit. Metab. Dis. 44 2021 312 324 10.1002/JIMD.12319 33006762 PMC7994194",
+   "doi": "10.1002/jimd.12319"
+  },
+  {
+   "id": "bib47",
+   "text": "47 Polyak E. Ostrovsky J. Peng M. Dingley S.D. Tsukikawa M. Kwon Y.J. McCormack S.E. Bennett M. Xiao R. Seiler C. Zhang Z. Falk M.J. N-acetylcysteine and vitamin E rescue animal longevity and cellular oxidative stress in pre-clinical models of mitochondrial complex I disease Mol. Genet. Metabol. 123 2018 449 462 10.1016/J.YMGME.2018.02.013 PMC5891356 29526616",
+   "doi": "10.1016/j.ymgme.2018.02.013"
+  },
+  {
+   "id": "bib48",
+   "text": "48 Guha S. Mathew N.D. Konkwo C. Ostrovsky J. Kwon Y.J. Polyak E. Seiler C. Bennett M. Xiao R. Zhang Z. Nakamaru-Ogiso E. Falk M.J. Combinatorial glucose, nicotinic acid and N-Acetylcysteine therapy has synergistic effect in preclinical C. elegans and zebrafish models of mitochondrial complex i disease Hum. Mol. Genet. 30 2021 536 551 10.1093/hmg/ddab059 33640978 PMC8120136",
+   "doi": "10.1093/hmg/ddab059"
+  },
+  {
+   "id": "bib49",
+   "text": "49 Orr A.L. Vargas L. Turk C.N. Baaten J.E. Matzen J.T. Dardov V.J. Attle S.J. Li J. Quackenbush D.C. Goncalves R.L.S. V Perevoshchikova I. Petrassi H.M. Meeusen S.L. Ainscow E.K. Brand M.D. Suppressors of superoxide production from mitochondrial complex III Nat. Chem. Biol. 11 2015 834 836 10.1038/nchembio.1910 26368590 PMC4618194",
+   "doi": "10.1038/nchembio.1910"
+  },
+  {
+   "id": "bib50",
+   "text": "50 Wong H.-S. Dighe P.A. Mezera V. Monternier P.-A. Brand M.D. Production of superoxide and hydrogen peroxide from specific mitochondrial sites under different bioenergetic conditions J. Biol. Chem. 292 2017 16804 16809 10.1074/jbc.R117.789271 28842493 PMC5641882",
+   "doi": "10.1074/jbc.r117.789271"
+  },
+  {
+   "id": "bib51",
+   "text": "51 Sun Y. Li T. Xie C. Zhang Y. Zhou K. Wang X. Blomgren K. Zhu C. Dichloroacetate treatment improves mitochondrial metabolism and reduces brain injury in neonatal mice Oncotarget 7 2016 31708 31722 10.18632/ONCOTARGET.9150 27153546 PMC5077971",
+   "doi": "10.18632/oncotarget.9150"
+  },
+  {
+   "id": "bib52",
+   "text": "52 Lavorato M. Nakamaru-Ogiso E. Mathew N.D. Herman E. Shah N. Haroon S. Xiao R. Seiler C. Falk M.J. Dichloroacetate improves mitochondrial function, physiology, and morphology in FBXL4 disease models JCI Insight 7 2022 10.1172/jci.insight.156346 PMC9462489 35881484",
+   "doi": "10.1172/jci.insight.156346"
+  },
+  {
+   "id": "bib53",
+   "text": "53 Broxton C.N. Kaur P. Lavorato M. Ganesh S. Xiao R. Mathew N.D. Nakamaru-Ogiso E. Anderson V.E. Falk M.J. Dichloroacetate and thiamine improve survival and mitochondrial stress in a C. elegans model of dihydrolipoamide dehydrogenase deficiency JCI Insight 7 2022 10.1172/jci.insight.156222 PMC9714793 36278487",
+   "doi": "10.1172/jci.insight.156222"
+  },
+  {
+   "id": "bib54",
+   "text": "54 Yoshina S. Izuhara L. Kamatani N. Mitani S. Regulation of aging by balancing mitochondrial function and antioxidant levels J. Physiol. Sci. 72 2022 28 10.1186/s12576-022-00853-1 36380272 PMC10717039",
+   "doi": "10.1186/s12576-022-00853-1"
+  },
+  {
+   "id": "bib55",
+   "text": "55 Vanden Hoek T.L. Becker L.B. Shao Z. Li C. Schumacker P.T. Reactive oxygen species released from mitochondria during brief hypoxia induce preconditioning in cardiomyocytes J. Biol. Chem. 273 1998 18092 18098 10.1074/jbc.273.29.18092 9660766",
+   "doi": "10.1074/jbc.273.29.18092"
+  },
+  {
+   "id": "bib56",
+   "text": "56 Young T.A. Cunningham C.C. Bailey S.M. Reactive oxygen species production by the mitochondrial respiratory chain in isolated rat hepatocytes and liver mitochondria: studies using myxothiazol Arch. Biochem. Biophys. 405 2002 65 72 10.1016/S0003-9861(02)00338-7 12176058",
+   "doi": "10.1016/s0003-9861(02)00338-7"
+  },
+  {
+   "id": "bib57",
+   "text": "57 Tahara E.B. Navarete F.D.T. Kowaltowski A.J. Tissue-, substrate-, and site-specific characteristics of mitochondrial reactive oxygen species generation Free Radic. Biol. Med. 46 2009 1283 1297 10.1016/j.freeradbiomed.2009.02.008 19245829",
+   "doi": "10.1016/j.freeradbiomed.2009.02.008"
+  },
+  {
+   "id": "bib58",
+   "text": "58 Doonan R. McElwee J.J. Matthijssens F. Walker G.A. Houthoofd K. Back P. Matscheski A. Vanfleteren J.R. Gems D. Against the oxidative damage theory of aging: superoxide dismutases protect against oxidative stress but have little or no effect on life span in Caenorhabditis elegans Genes Dev. 22 2008 3236 3241 10.1101/gad.504808 19056880 PMC2600764",
+   "doi": "10.1101/gad.504808"
+  },
+  {
+   "id": "bib59",
+   "text": "59 Hunter T. Bannister W.H. Hunter G.J. Cloning, expression, and characterization of two manganese superoxide dismutases from Caenorhabditis elegans J. Biol. Chem. 272 1997 28652 28659 10.1074/jbc.272.45.28652 9353332",
+   "doi": "10.1074/jbc.272.45.28652"
+  },
+  {
+   "id": "bib60",
+   "text": "60 Cabreiro F. Ackerman D. Doonan R. Araiz C. Back P. Papp D. Braeckman B.P. Gems D. Increased life span from overexpression of superoxide dismutase in Caenorhabditis elegans is not caused by decreased oxidative damage Free Radic. Biol. Med. 51 2011 1575 1582 10.1016/j.freeradbiomed.2011.07.020 21839827 PMC3202636",
+   "doi": "10.1016/j.freeradbiomed.2011.07.020"
+  },
+  {
+   "id": "bib61",
+   "text": "61 Keaney M. Matthijssens F. Sharpe M. Vanfleteren J. Gems D. Superoxide dismutase mimetics elevate superoxide dismutase activity in vivo but do not retard aging in the nematode Caenorhabditis elegans Free Radic. Biol. Med. 37 2004 239 250 10.1016/j.freeradbiomed.2004.04.005 15203195",
+   "doi": "10.1016/j.freeradbiomed.2004.04.005"
+  },
+  {
+   "id": "bib62",
+   "text": "62 Sampayo J.N. Olsen A. Lithgow G.J. Oxidative stress in Caenorhabditis elegans: protective effects of superoxide dismutase/catalase mimetics Aging Cell 2 2003 319 326 10.1046/j.1474-9728.2003.00063.x 14677634",
+   "doi": "10.1046/j.1474-9728.2003.00063.x"
+  },
+  {
+   "id": "bib63",
+   "text": "63 Onukwufor J.O. Farooqi M.A. Vodičková A. Koren S.A. Baldzizhar A. Berry B.J. Beutner G. Porter G.A. Belousov V. Grossfield A. Wojtovich A.P. A reversible mitochondrial complex I thiol switch mediates hypoxic avoidance behavior in C. elegans Nat. Commun. 13 2022 2403 10.1038/s41467-022-30169-y 35504873 PMC9064984",
+   "doi": "10.1038/s41467-022-30169-y"
+  },
+  {
+   "id": "bib64",
+   "text": "64 Nomura H. Athauda S.B.P. Wada H. Maruyama Y. Takahashi K. Inoue H. Identification and reverse genetic analysis of mitochondrial processing peptidase and the core protein of the cytochrome bc1 complex of Caenorhabditis elegans, a model parasitic nematode J. Biochem. 139 2006 967 979 10.1093/JB/MVJ114 16788047",
+   "doi": "10.1093/jb/mvj114"
+  },
+  {
+   "id": "bib65",
+   "text": "65 Wojtovich A.P. Foster T.H. Optogenetic control of ROS production Redox Biol. 2 2014 368 376 10.1016/J.REDOX.2014.01.019 24563855 PMC3926119",
+   "doi": "10.1016/j.redox.2014.01.019"
+  },
+  {
+   "id": "bib66",
+   "text": "66 Reilly T.J. Smalling K.L. Orlando J.L. Kuivila K.M. Occurrence of boscalid and other selected fungicides in surface water and groundwater in three targeted use areas in the United States Chemosphere 89 2012 228 234 10.1016/j.chemosphere.2012.04.023 22564453",
+   "doi": "10.1016/j.chemosphere.2012.04.023"
+  },
+  {
+   "id": "bib67",
+   "text": "67 Belden J. McMurry S. Smith L. Reilley P. Acute toxicity of fungicide formulations to amphibians at environmentally relevant concentrations Environ. Toxicol. Chem. 29 2010 2477 2480 10.1002/ETC.297 20836054",
+   "doi": "10.1002/etc.297"
+  },
+  {
+   "id": "bib68",
+   "text": "68 Xiong H. Pears C. Woollard A. An enhanced C. elegans based platform for toxicity assessment Sci. Rep. 7 2017 10.1038/S41598-017-10454-3 PMC5575006 28852193",
+   "doi": "10.1038/s41598-017-10454-3"
+  },
+  {
+   "id": "bib69",
+   "text": "69 Kamp F. Exner N. Lutz A.K. Wender N. Hegermann J. Brunner B. Nuscher B. Bartels T. Giese A. Beyer K. Eimer S. Winklhofer K.F. Haass C. Inhibition of mitochondrial fusion by α-synuclein is rescued by PINK1, Parkin and DJ-1 EMBO J. 29 2010 3571 10.1038/EMBOJ.2010.223 20842103 PMC2964170",
+   "doi": "10.1038/emboj.2010.223"
+  },
+  {
+   "id": "bib70",
+   "text": "70 Hartman J.H. Gonzalez-Hunt C. Hall S.M. Ryde I.T. Caldwell K.A. Caldwell G.A. Meyer J.N. Genetic defects in mitochondrial dynamics in caenorhabditis elegans impact ultraviolet c radiation- and 6-hydroxydopamine-induced neurodegeneration Int. J. Mol. Sci. 20 2019 3202 10.3390/ijms20133202 31261893 PMC6651461",
+   "doi": "10.3390/ijms20133202"
+  },
+  {
+   "id": "bib71",
+   "text": "71 Rehman K. Fatima F. Waheed I. Akash M.S.H. Prevalence of exposure of heavy metals and their impact on health consequences J. Cell. Biochem. 119 2018 157 184 10.1002/jcb.26234 28643849",
+   "doi": "10.1002/jcb.26234"
+  },
+  {
+   "id": "bib72",
+   "text": "72 Shan L. Heusinkveld H.J. Paul K.C. Hughes S. Darweesh S.K.L. Bloem B.R. Homberg J.R. Towards improved screening of toxins for Parkinson's risk npj Parkinson's Dis. 9 1 9 2023 1 10 10.1038/s41531-023-00615-9 2023 38114496 PMC10730534",
+   "doi": "10.1038/s41531-023-00615-9"
+  },
+  {
+   "id": "bib73",
+   "text": "73 Esser L. Xia D. Mitochondrial cytochrome bc1 complex as validated drug target: a structural perspective Trop. Med. Infect. Dis. 9 2024 10.3390/TROPICALMED9020039 PMC10892539 38393128",
+   "doi": "10.3390/tropicalmed9020039"
+  },
+  {
+   "id": "bib74",
+   "text": "74 Chew Y.L. Fan X. Götz J. Nicholas H.R. Aging in the nervous system of Caenorhabditis elegans Commun. Integr. Biol. 6 2013 e25288 10.4161/CIB.25288 PMC3829903 24255742",
+   "doi": "10.4161/cib.25288"
+  },
+  {
+   "id": "bib75",
+   "text": "75 Peng C.-Y. Chen C.-H. Hsu J.-M. Pan C.-L. C. elegans model of neuronal aging Commun. Integr. Biol. 4 2011 696 10.4161/CIB.17138 22446530 PMC3306334",
+   "doi": "10.4161/cib.17138"
+  },
+  {
+   "id": "bib76",
+   "text": "76 Boyd W.A. V Smith M. Freedman J.H. Caenorhabditis elegans as a model in developmental toxicology Methods Mol. Biol. 889 2012 15 24 10.1007/978-1-61779-867-2_3 22669657 PMC3513774",
+   "doi": "10.1007/978-1-61779-867-2_3"
+  },
+  {
+   "id": "bib77",
+   "text": "77 Stiernagle T. Maintenance of C. elegans 2006 WormBook 1 11 10.1895/wormbook.1.101.1 PMC4781397 18050451",
+   "doi": "10.1895/wormbook.1.101.1"
+  },
+  {
+   "id": "bib78",
+   "text": "78 Avery L. Shtonda B.B. Food transport in the C. elegans pharynx J. Exp. Biol. 206 2003 2441 2457 10.1242/jeb.00433 12796460 PMC3951750",
+   "doi": "10.1242/jeb.00433"
+  },
+  {
+   "id": "bib79",
+   "text": "79 Moore B.T. Jordan J.M. Baugh L.R. WormSizer: high-throughput analysis of nematode size and shape PLoS One 8 2013 e57142 10.1371/journal.pone.0057142 PMC3579787 23451165",
+   "doi": "10.1371/journal.pone.0057142"
+  },
+  {
+   "id": "bib80",
+   "text": "80 Cothren S.D. Meyer J.N. Hartman J.H. Blinded visual scoring of images using the freely-available software blinder Bio. Protoc. 8 2018 10.21769/BioProtoc.3103 PMC6370323 30761327",
+   "doi": "10.21769/bioprotoc.3103"
+  },
+  {
+   "id": "bib81",
+   "text": "81 Morton K.S. Wahl A.K. Meyer J.N. The effect of common paralytic agents used for fluorescence imaging on redox tone and ATP levels in Caenorhabditis elegans PLoS One 19 2024 10.1371/JOURNAL.PONE.0292415 PMC11051652 38669260",
+   "doi": "10.1371/journal.pone.0292415"
+  },
+  {
+   "id": "bib82",
+   "text": "82 Han S.K. Lee D. Lee H. Kim D. Son H.G. Yang J.-S. V Lee S.-J. Kim S. Oasis 2: online application for survival analysis 2 with features for the analysis of maximal lifespan and healthspan in aging research Oncotarget 7 2016 56147 56152 27528229 10.18632/oncotarget.11269 PMC5302902",
+   "doi": "10.18632/oncotarget.11269"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.redox.2026.104351_bib1",
+   "doi": "",
+   "author": "Li",
+   "year": "2025",
+   "title": "Global burden of Parkinson's disease from 1990 to 2021: a population-based study",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.redox.2026.104351_bib2",
+   "doi": "10.1136/bmj-2024-080952",
+   "author": "Su",
+   "year": "2025",
+   "title": "Projections for prevalence of Parkinson's disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.redox.2026.104351_bib3",
+   "doi": "",
+   "author": "Ray Dorsey",
+   "year": "2024",
+   "title": "Parkinson's disease is predominantly an environmental disease, J",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.redox.2026.104351_bib4",
+   "doi": "10.3233/jpd-181493",
+   "author": "Chen",
+   "year": "2018",
+   "title": "The search for environmental causes of parkinson's disease: moving forward",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.redox.2026.104351_bib5",
+   "doi": "10.1038/nrneurol.2015.197",
+   "author": "Klingelhoefer",
+   "year": "2015",
+   "title": "Pathogenesis of Parkinson disease--the gut-brain axis and environmental factors",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.redox.2026.104351_bib6",
+   "doi": "10.1016/s1474-4422(07)70327-7",
+   "author": "Schapira",
+   "year": "2008",
+   "title": "Mitochondria in the aetiology and pathogenesis of Parkinson's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.redox.2026.104351_bib7",
+   "doi": "10.3389/fgene.2017.00177",
+   "author": "Helley",
+   "year": "2017",
+   "title": "Mitochondria: a common target for genetic mutations and environmental toxicants in parkinson's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.redox.2026.104351_bib8",
+   "doi": "10.1186/s12859-021-04285-3",
+   "author": "Te Lin",
+   "year": "2021",
+   "title": "MitoTox: a comprehensive mitochondrial toxicity database",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.redox.2026.104351_bib9",
+   "doi": "10.1124/jpet.112.192138",
+   "author": "Johri",
+   "year": "2012",
+   "title": "Mitochondrial dysfunction in neurodegenerative diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.redox.2026.104351_bib10",
+   "doi": "10.4103/1673-5374.360279",
+   "author": "Pessoa",
+   "year": "2022",
+   "title": "Overcoming mitochondrial dysfunction in neurodegenerative diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.redox.2026.104351_bib11",
+   "doi": "10.1038/s41536-020-00107-x",
+   "author": "Norat",
+   "year": "2020",
+   "title": "Mitochondrial dysfunction in neurological disorders: exploring mitochondrial transplantation",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.redox.2026.104351_bib12",
+   "doi": "10.1016/j.redox.2025.103538",
+   "author": "Morton",
+   "year": "2025",
+   "title": "Complex I superoxide anion production is necessary and sufficient for complex I inhibitor-induced dopaminergic neurodegeneration in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.redox.2026.104351_bib13",
+   "doi": "10.1038/s41586-021-04059-0",
+   "author": "González-Rodríguez",
+   "year": "2021",
+   "title": "Disruption of mitochondrial complex I induces progressive parkinsonism",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.redox.2026.104351_bib14",
+   "doi": "10.1016/j.crtox.2022.100084",
+   "author": "Markovich",
+   "year": "2022",
+   "title": "Mild pentachlorophenol-mediated uncoupling of mitochondria depletes ATP but does not cause an oxidized redox state or dopaminergic neurodegeneration in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.redox.2026.104351_bib15",
+   "doi": "10.1007/s00204-020-02970-5",
+   "author": "Delp",
+   "year": "2021",
+   "title": "Neurotoxicity and underlying cellular changes of 21 mitochondrial respiratory chain inhibitors",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.redox.2026.104351_bib16",
+   "doi": "10.1016/j.tox.2017.07.019",
+   "author": "Meyer",
+   "year": "2017",
+   "title": "Mitochondrial fusion, fission, and mitochondrial toxicity",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.redox.2026.104351_bib17",
+   "doi": "10.1080/10937404.2014.933722",
+   "author": "Meyer",
+   "year": "2014",
+   "title": "Toxicity testing of neurotoxic pesticides in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.redox.2026.104351_bib18",
+   "doi": "10.1523/jneurosci.23-34-10756.2003",
+   "author": "Sherer",
+   "year": "2003",
+   "title": "Mechanism of toxicity in rotenone models of parkinson's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.redox.2026.104351_bib19",
+   "doi": "10.1177/0960327110392084",
+   "author": "Avila",
+   "year": "2012",
+   "title": "The Caenorhabiditis elegans model as a reliable tool in neurotoxicology",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.redox.2026.104351_bib20",
+   "doi": "10.3389/fimmu.2022.840272",
+   "author": "Mello",
+   "year": "2022",
+   "title": "Rotenone modulates Caenorhabditis elegans immunometabolism and pathogen susceptibility",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.redox.2026.104351_bib21",
+   "doi": "",
+   "author": "Huayta",
+   "year": "2025",
+   "title": "Assessment of developmental neurotoxicology-associated alterations in neuronal architecture and function using Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.redox.2026.104351_bib22",
+   "doi": "10.1016/j.chembiol.2011.08.009",
+   "author": "Ma",
+   "year": "2011",
+   "title": "Mitochondrial electron transport chain complex III is required for antimycin A to inhibit autophagy",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.redox.2026.104351_bib23",
+   "doi": "10.1016/j.tox.2017.11.010",
+   "author": "Luz",
+   "year": "2018",
+   "title": "The high-production volume fungicide pyraclostrobin induces triglyceride accumulation associated with mitochondrial dysfunction, and promotes adipocyte differentiation independent of PPARγ activation, in 3T3-L1 cells",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.redox.2026.104351_bib24",
+   "doi": "",
+   "author": "",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.redox.2026.104351_bib25",
+   "doi": "10.1016/b978-0-444-62627-1.00005-6",
+   "author": "Maurer",
+   "year": "2015",
+   "title": "The mechanisms of neurotoxicity and the selective vulnerability of nervous system sites",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.redox.2026.104351_bib26",
+   "doi": "10.3791/62894",
+   "author": "Bijwadia",
+   "year": "2021",
+   "title": "Quantifying levels of dopaminergic neuron morphological alteration and degeneration in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.redox.2026.104351_bib27",
+   "doi": "10.1016/s0896-6273(00)81199-x",
+   "author": "Sawin",
+   "year": "2000",
+   "title": "C. elegans locomotory rate is modulated by the environment through a dopaminergic pathway and by experience through a serotonergic pathway",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.redox.2026.104351_bib28",
+   "doi": "10.1016/j.neuro.2023.12.005",
+   "author": "Clark",
+   "year": "2024",
+   "title": "Morphological hallmarks of dopaminergic neurodegeneration are associated with altered neuron function in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.redox.2026.104351_bib29",
+   "doi": "10.1016/0012-1606(81)90459-0",
+   "author": "Chalfie",
+   "year": "1981",
+   "title": "Developmental genetics of the mechanosensory neurons of Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.redox.2026.104351_bib30",
+   "doi": "10.1038/nprot.2006.281",
+   "author": "Mahoney",
+   "year": "2006",
+   "title": "Analysis of synaptic transmission in Caenorhabditis elegans using an aldicarb-sensitivity assay",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.redox.2026.104351_bib31",
+   "doi": "10.1016/j.ncl.2014.09.010",
+   "author": "Mullin",
+   "year": "2015",
+   "title": "Pathogenic mechanisms of neurodegeneration in parkinson disease",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.redox.2026.104351_bib32",
+   "doi": "10.1016/j.nbd.2017.04.004",
+   "author": "Rocha",
+   "year": "2018",
+   "title": "Alpha-synuclein: pathology, mitochondrial dysfunction and neuroinflammation in Parkinson's disease",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.redox.2026.104351_bib33",
+   "doi": "10.3389/fnagi.2022.806000",
+   "author": "Vozdek",
+   "year": "2022",
+   "title": "Functional screening of parkinson's disease susceptibility genes to identify novel modulators of α-Synuclein neurotoxicity in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.redox.2026.104351_bib34",
+   "doi": "10.1039/c3mt00325f",
+   "author": "Bornhorst",
+   "year": "2014",
+   "title": "The effects of pdr1, djr1.1 and pink1 loss in manganese-induced toxicity and the role of α-synuclein in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.redox.2026.104351_bib35",
+   "doi": "10.1371/journal.pone.0306849",
+   "author": "Mello",
+   "year": "2024",
+   "title": "Comprehensive characterization of mitochondrial bioenergetics at different larval stages reveals novel insights about the developmental metabolism of Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.redox.2026.104351_bib36",
+   "doi": "10.1073/pnas.042497999",
+   "author": "Nass",
+   "year": "2002",
+   "title": "Neurotoxin-induced degeneration of dopamine neurons in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.redox.2026.104351_bib37",
+   "doi": "10.1016/j.exger.2010.01.003",
+   "author": "Brand",
+   "year": "2010",
+   "title": "The sites and topology of mitochondrial superoxide production",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.redox.2026.104351_bib38",
+   "doi": "10.1007/978-1-4614-3573-0_6",
+   "author": "Dröse",
+   "year": "2012",
+   "title": "Molecular mechanisms of superoxide production by the mitochondrial respiratory chain",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.redox.2026.104351_bib39",
+   "doi": "10.1074/jbc.m312846200",
+   "author": "Hanson",
+   "year": "2004",
+   "title": "Investigating mitochondrial redox potential with redox-sensitive green fluorescent protein indicators",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.redox.2026.104351_bib40",
+   "doi": "10.1186/s12915-023-01733-9",
+   "author": "Morton",
+   "year": "2023",
+   "title": "Chronic high-sugar diet in adulthood protects Caenorhabditis elegans from 6-OHDA-induced dopaminergic neurodegeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.redox.2026.104351_bib41",
+   "doi": "10.1038/ncomms3550",
+   "author": "Tantama",
+   "year": "2013",
+   "title": "Imaging energy status in live cells with a fluorescent biosensor of the intracellular ATP-to-ADP ratio",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.redox.2026.104351_bib42",
+   "doi": "10.1073/pnas.0508105102",
+   "author": "An",
+   "year": "2005",
+   "title": "Regulation of the Caenorhabditis elegans oxidative stress defense protein SKN-1 by glycogen synthase kinase-3",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.redox.2026.104351_bib43",
+   "doi": "10.1016/j.redox.2016.12.020",
+   "author": "Miranda-Vizuete",
+   "year": "2016",
+   "title": "Caenorhabditis elegans as a model for understanding ROS function in physiology and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.redox.2026.104351_bib44",
+   "doi": "10.1016/j.tox.2020.152630",
+   "author": "Gonzalez-Hunt",
+   "year": "2021",
+   "title": "Multiple metabolic changes mediate the response of Caenorhabditis elegans to the complex I inhibitor rotenone",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.redox.2026.104351_bib45",
+   "doi": "10.1016/j.mad.2010.07.004",
+   "author": "Zuryn",
+   "year": "2010",
+   "title": "Mitochondrial dysfunction in Caenorhabditis elegans causes metabolic restructuring, but this is not linked to longevity",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.redox.2026.104351_bib46",
+   "doi": "10.1002/jimd.12319",
+   "author": "Falk",
+   "year": "2021",
+   "title": "The pursuit of precision mitochondrial medicine: harnessing preclinical cellular and animal models to optimize mitochondrial disease therapeutic discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.redox.2026.104351_bib47",
+   "doi": "10.1016/j.ymgme.2018.02.013",
+   "author": "Polyak",
+   "year": "2018",
+   "title": "N-acetylcysteine and vitamin E rescue animal longevity and cellular oxidative stress in pre-clinical models of mitochondrial complex I disease",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.redox.2026.104351_bib48",
+   "doi": "10.1093/hmg/ddab059",
+   "author": "Guha",
+   "year": "2021",
+   "title": "Combinatorial glucose, nicotinic acid and N-Acetylcysteine therapy has synergistic effect in preclinical C. elegans and zebrafish models of mitochondrial complex i disease",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.redox.2026.104351_bib49",
+   "doi": "10.1038/nchembio.1910",
+   "author": "Orr",
+   "year": "2015",
+   "title": "Suppressors of superoxide production from mitochondrial complex III",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.redox.2026.104351_bib50",
+   "doi": "10.1074/jbc.r117.789271",
+   "author": "Wong",
+   "year": "2017",
+   "title": "Production of superoxide and hydrogen peroxide from specific mitochondrial sites under different bioenergetic conditions",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.redox.2026.104351_bib51",
+   "doi": "10.18632/oncotarget.9150",
+   "author": "Sun",
+   "year": "2016",
+   "title": "Dichloroacetate treatment improves mitochondrial metabolism and reduces brain injury in neonatal mice",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.redox.2026.104351_bib52",
+   "doi": "10.1172/jci.insight.156346",
+   "author": "Lavorato",
+   "year": "2022",
+   "title": "Dichloroacetate improves mitochondrial function, physiology, and morphology in FBXL4 disease models",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.redox.2026.104351_bib53",
+   "doi": "10.1172/jci.insight.156222",
+   "author": "Broxton",
+   "year": "2022",
+   "title": "Dichloroacetate and thiamine improve survival and mitochondrial stress in a C. elegans model of dihydrolipoamide dehydrogenase deficiency",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.redox.2026.104351_bib54",
+   "doi": "10.1186/s12576-022-00853-1",
+   "author": "Yoshina",
+   "year": "2022",
+   "title": "Regulation of aging by balancing mitochondrial function and antioxidant levels",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.redox.2026.104351_bib55",
+   "doi": "10.1074/jbc.273.29.18092",
+   "author": "Vanden Hoek",
+   "year": "1998",
+   "title": "Reactive oxygen species released from mitochondria during brief hypoxia induce preconditioning in cardiomyocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.redox.2026.104351_bib56",
+   "doi": "10.1016/s0003-9861(02)00338-7",
+   "author": "Young",
+   "year": "2002",
+   "title": "Reactive oxygen species production by the mitochondrial respiratory chain in isolated rat hepatocytes and liver mitochondria: studies using myxothiazol",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.redox.2026.104351_bib57",
+   "doi": "10.1016/j.freeradbiomed.2009.02.008",
+   "author": "Tahara",
+   "year": "2009",
+   "title": "Tissue-, substrate-, and site-specific characteristics of mitochondrial reactive oxygen species generation",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.redox.2026.104351_bib58",
+   "doi": "10.1101/gad.504808",
+   "author": "Doonan",
+   "year": "2008",
+   "title": "Against the oxidative damage theory of aging: superoxide dismutases protect against oxidative stress but have little or no effect on life span in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.redox.2026.104351_bib59",
+   "doi": "10.1074/jbc.272.45.28652",
+   "author": "Hunter",
+   "year": "1997",
+   "title": "Cloning, expression, and characterization of two manganese superoxide dismutases from Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.redox.2026.104351_bib60",
+   "doi": "10.1016/j.freeradbiomed.2011.07.020",
+   "author": "Cabreiro",
+   "year": "2011",
+   "title": "Increased life span from overexpression of superoxide dismutase in Caenorhabditis elegans is not caused by decreased oxidative damage",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.redox.2026.104351_bib61",
+   "doi": "10.1016/j.freeradbiomed.2004.04.005",
+   "author": "Keaney",
+   "year": "2004",
+   "title": "Superoxide dismutase mimetics elevate superoxide dismutase activity in vivo but do not retard aging in the nematode Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.redox.2026.104351_bib62",
+   "doi": "10.1046/j.1474-9728.2003.00063.x",
+   "author": "Sampayo",
+   "year": "2003",
+   "title": "Oxidative stress in Caenorhabditis elegans: protective effects of superoxide dismutase/catalase mimetics",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.redox.2026.104351_bib63",
+   "doi": "10.1038/s41467-022-30169-y",
+   "author": "Onukwufor",
+   "year": "2022",
+   "title": "A reversible mitochondrial complex I thiol switch mediates hypoxic avoidance behavior in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.redox.2026.104351_bib64",
+   "doi": "10.1093/jb/mvj114",
+   "author": "Nomura",
+   "year": "2006",
+   "title": "Identification and reverse genetic analysis of mitochondrial processing peptidase and the core protein of the cytochrome bc1 complex of Caenorhabditis elegans, a model parasitic nematode",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.redox.2026.104351_bib65",
+   "doi": "10.1016/j.redox.2014.01.019",
+   "author": "Wojtovich",
+   "year": "2014",
+   "title": "Optogenetic control of ROS production",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.redox.2026.104351_bib66",
+   "doi": "10.1016/j.chemosphere.2012.04.023",
+   "author": "Reilly",
+   "year": "2012",
+   "title": "Occurrence of boscalid and other selected fungicides in surface water and groundwater in three targeted use areas in the United States",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.redox.2026.104351_bib67",
+   "doi": "10.1002/etc.297",
+   "author": "Belden",
+   "year": "2010",
+   "title": "Acute toxicity of fungicide formulations to amphibians at environmentally relevant concentrations",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.redox.2026.104351_bib68",
+   "doi": "10.1038/s41598-017-10454-3",
+   "author": "Xiong",
+   "year": "2017",
+   "title": "An enhanced C. elegans based platform for toxicity assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.redox.2026.104351_bib69",
+   "doi": "10.1038/emboj.2010.223",
+   "author": "Kamp",
+   "year": "2010",
+   "title": "Inhibition of mitochondrial fusion by α-synuclein is rescued by PINK1, Parkin and DJ-1",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.redox.2026.104351_bib70",
+   "doi": "10.3390/ijms20133202",
+   "author": "Hartman",
+   "year": "2019",
+   "title": "Genetic defects in mitochondrial dynamics in caenorhabditis elegans impact ultraviolet c radiation- and 6-hydroxydopamine-induced neurodegeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.redox.2026.104351_bib71",
+   "doi": "10.1002/jcb.26234",
+   "author": "Rehman",
+   "year": "2018",
+   "title": "Prevalence of exposure of heavy metals and their impact on health consequences",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.redox.2026.104351_bib72",
+   "doi": "",
+   "author": "Shan",
+   "year": "2023",
+   "title": "Towards improved screening of toxins for Parkinson's risk",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "10.1016/j.redox.2026.104351_bib73",
+   "doi": "10.3390/tropicalmed9020039",
+   "author": "Esser",
+   "year": "2024",
+   "title": "Mitochondrial cytochrome bc1 complex as validated drug target: a structural perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "10.1016/j.redox.2026.104351_bib74",
+   "doi": "",
+   "author": "Chew",
+   "year": "2013",
+   "title": "Aging in the nervous system of Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "10.1016/j.redox.2026.104351_bib75",
+   "doi": "10.4161/cib.17138",
+   "author": "Peng",
+   "year": "2011",
+   "title": "C. elegans model of neuronal aging",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "10.1016/j.redox.2026.104351_bib76",
+   "doi": "10.1007/978-1-61779-867-2_3",
+   "author": "Boyd",
+   "year": "2012",
+   "title": "Caenorhabditis elegans as a model in developmental toxicology",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "10.1016/j.redox.2026.104351_bib77",
+   "doi": "",
+   "author": "Stiernagle",
+   "year": "2006",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "10.1016/j.redox.2026.104351_bib78",
+   "doi": "10.1242/jeb.00433",
+   "author": "Avery",
+   "year": "2003",
+   "title": "Food transport in the C. elegans pharynx",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "10.1016/j.redox.2026.104351_bib79",
+   "doi": "10.1371/journal.pone.0057142",
+   "author": "Moore",
+   "year": "2013",
+   "title": "WormSizer: high-throughput analysis of nematode size and shape",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "10.1016/j.redox.2026.104351_bib80",
+   "doi": "10.21769/bioprotoc.3103",
+   "author": "Cothren",
+   "year": "2018",
+   "title": "Blinded visual scoring of images using the freely-available software blinder",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "10.1016/j.redox.2026.104351_bib81",
+   "doi": "10.1371/journal.pone.0292415",
+   "author": "Morton",
+   "year": "2024",
+   "title": "The effect of common paralytic agents used for fluorescence imaging on redox tone and ATP levels in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "10.1016/j.redox.2026.104351_bib82",
+   "doi": "10.18632/oncotarget.11269",
+   "author": "Han",
+   "year": "2016",
+   "title": "Oasis 2: online application for survival analysis 2 with features for the analysis of maximal lifespan and healthspan in aging research",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2100365580",
+   "doi": "10.1895/wormbook.1.101.1",
+   "title": "Maintenance of C. elegans",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Theresa Stiernagle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2696164464",
+   "doi": "10.1002/jcb.26234",
+   "title": "Prevalence of exposure of heavy metals and their impact on health consequences",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kanwal Rehman",
+    "Fiza Fatima",
+    "Iqra Waheed",
+    "Muhammad Sajid Hamid Akash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056015556",
+   "doi": "10.1016/j.exger.2010.01.003",
+   "title": "The sites and topology of mitochondrial superoxide production",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin D. Brand"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1954514489",
+   "doi": "10.1523/jneurosci.23-34-10756.2003",
+   "title": "Mechanism of Toxicity in Rotenone Models of Parkinson's Disease",
+   "year": 2003,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Todd Sherer",
+    "Ranjita S. Betarbet",
+    "Claudia M. Testa",
+    "Byoung Boo Seo",
+    "Jason R. Richardson",
+    "Jin Ho Kim",
+    "Gary W. Miller",
+    "Takao Yagi",
+    "Akemi Matsuno‐Yagi",
+    "J. Timothy Greenamyre"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108024591",
+   "doi": "10.1016/s0896-6273(00)81199-x",
+   "title": "C. elegans Locomotory Rate Is Modulated by the Environment through a Dopaminergic Pathway and by Experience through a Serotonergic Pathway",
+   "year": 2000,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth R. Sawin",
+    "Rajesh Ranganathan",
+    "Howard Robert Horvitz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069271483",
+   "doi": "10.1074/jbc.m312846200",
+   "title": "Investigating Mitochondrial Redox Potential with Redox-sensitive Green Fluorescent Protein Indicators",
+   "year": 2004,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "George T. Hanson",
+    "Robert J. Aggeler",
+    "Devin Oglesbee",
+    "Mark B. Cannon",
+    "Roderick Capaldi",
+    "Roger Y. Tsien",
+    "S. James Remington"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139233019",
+   "doi": "10.1016/s1474-4422(07)70327-7",
+   "title": "Mitochondria in the aetiology and pathogenesis of Parkinson's disease",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anthony H.V. Schapira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605252223",
+   "doi": "10.1016/j.nbd.2017.04.004",
+   "title": "Alpha-synuclein: Pathology, mitochondrial dysfunction and neuroinflammation in Parkinson’s disease",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Emily M. Rocha",
+    "Briana De Miranda",
+    "Laurie H. Sanders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118479885",
+   "doi": "10.1124/jpet.112.192138",
+   "title": "Mitochondrial Dysfunction in Neurodegenerative Diseases",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ashu Johri",
+    "M. Flint Beal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008290466",
+   "doi": "10.1016/0012-1606(81)90459-0",
+   "title": "Developmental genetics of the mechanosensory neurons of Caenorhabditis elegans",
+   "year": 1981,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Martin Chalfie",
+    "John Sulston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145047965",
+   "doi": "10.1074/jbc.273.29.18092",
+   "title": "Reactive Oxygen Species Released from Mitochondria during Brief Hypoxia Induce Preconditioning in Cardiomyocytes",
+   "year": 1998,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Terry L. Vanden Hoek",
+    "Lance B. Becker",
+    "Zuo‐Hui Shao",
+    "Changqing Li",
+    "Paul T. Schumacker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2207696950",
+   "doi": "10.1038/nrneurol.2015.197",
+   "title": "Pathogenesis of Parkinson disease—the gut–brain axis and environmental factors",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lisa Klingelhoefer",
+    "Heinz Reichmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103562463",
+   "doi": "10.1093/toxsci/kft102",
+   "title": "Mitochondria as a Target of Environmental Toxicants",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joel N. Meyer",
+    "Maxwell C. K. Leung",
+    "John P. Rooney",
+    "Ataman Sendoel",
+    "Michael Otmar Hengartner",
+    "Glen E. Kisby",
+    "Amanda S. Bess"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2119159602",
+   "doi": "10.1007/978-1-4614-3573-0_6",
+   "title": "Molecular Mechanisms of Superoxide Production by the Mitochondrial Respiratory Chain",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stefan Dröse",
+    "Ulrich Brandt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160572200",
+   "doi": "10.1038/emboj.2010.223",
+   "title": "Inhibition of mitochondrial fusion by α‐synuclein is rescued by PINK1, Parkin and DJ‐1",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Frits Kamp",
+    "Nicole Exner",
+    "A. Kathrin Lutz",
+    "Nora Wender",
+    "Jan Hegermann",
+    "Bettina Brunner",
+    "Brigitte Nuscher",
+    "Tim Bartels",
+    "Armin Giese",
+    "Klaus Beyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064005757",
+   "doi": "10.1038/ncomms3550",
+   "title": "Imaging energy status in live cells with a fluorescent biosensor of the intracellular ATP-to-ADP ratio",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mathew Tantama",
+    "Juan Ramón Martínez‐François",
+    "Rebecca Mongeon",
+    "Gary Yellen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2747213856",
+   "doi": "10.1074/jbc.r117.789271",
+   "title": "Production of superoxide and hydrogen peroxide from specific mitochondrial sites under different bioenergetic conditions",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hoi Shan Wong",
+    "Pratiksha A. Dighe",
+    "Vojtěch Mezera",
+    "Pierre‐Axel Monternier",
+    "Martin D. Brand"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2742558281",
+   "doi": "10.1016/j.tox.2017.07.019",
+   "title": "Mitochondrial fusion, fission, and mitochondrial toxicity",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joel N. Meyer",
+    "Tess C. Leuthner",
+    "Anthony L. Luz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079100436",
+   "doi": "10.1016/j.freeradbiomed.2009.02.008",
+   "title": "Tissue-, substrate-, and site-specific characteristics of mitochondrial reactive oxygen species generation",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Erich Birelli Tahara",
+    "Felipe Navarete",
+    "Alicia Juliana Kowaltowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2515386838",
+   "doi": "10.18632/oncotarget.11269",
+   "title": "OASIS 2: online application for survival analysis 2 with features for the analysis of maximal lifespan and healthspan in aging research",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Seong Kyu Han",
+    "Dong-Yeop Lee",
+    "Heetak Lee",
+    "Donghyo Kim",
+    "Heehwa G. Son",
+    "Jae‐Seong Yang",
+    "Seung‐Jae Lee",
+    "Sanguk Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2023018514",
+   "doi": "10.1073/pnas.042497999",
+   "title": "Neurotoxin-induced degeneration of dopamine neurons in Caenorhabditis elegans",
+   "year": 2002,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard Nass",
+    "David H. Hall",
+    "David M. Miller",
+    "Randy Blakely"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068203855",
+   "doi": "10.1242/jeb.00433",
+   "title": "Food transport in the C. elegans pharynx",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Leon Avery",
+    "Boris B. Shtonda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041532203",
+   "doi": "10.1038/nprot.2006.281",
+   "title": "Analysis of synaptic transmission in Caenorhabditis elegans using an aldicarb-sensitivity assay",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Timothy R. Mahoney",
+    "Shuo Luo",
+    "Michael L. Nonet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150830118",
+   "doi": "10.1073/pnas.0508105102",
+   "title": "Regulation of the Caenorhabditis elegans oxidative stress defense protein SKN-1 by glycogen synthase kinase-3",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jae Hyung An",
+    "Kelly C. Vranas",
+    "Michael Lucke",
+    "Hideki Inoue",
+    "Naoki Hisamoto",
+    "Kunihiro Matsumoto",
+    "T. Keith Blackwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011755582",
+   "doi": "10.1016/j.chemosphere.2012.04.023",
+   "title": "Occurrence of boscalid and other selected fungicides in surface water and groundwater in three targeted use areas in the United States",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Timothy J. Reilly",
+    "Kelly L. Smalling",
+    "James L. Orlando",
+    "Kathryn M. Kuivila"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1881064736",
+   "doi": "10.1038/nchembio.1910",
+   "title": "Suppressors of superoxide production from mitochondrial complex III",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Adam L. Orr",
+    "Leonardo Vargas",
+    "Carolina N. Turk",
+    "Janine Baaten",
+    "Jason Matzen",
+    "Victoria J. Dardov",
+    "Stephen J Attle",
+    "Jing Li",
+    "Doug Quackenbush",
+    "Renata L.S. Goncalves"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2036851802",
+   "doi": "10.1242/jcs.03443",
+   "title": "A cell biological perspective on mitochondrial dysfunction in Parkinson disease and other neurodegenerative diseases",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wim J. Mandemakers",
+    "Vanessa A. Morais",
+    "Bart De Strooper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980445860",
+   "doi": "10.1289/ehp.1408642",
+   "title": "Profiling of the Tox21 Chemical Collection for Mitochondrial Function to Identify Compounds that Acutely Decrease Mitochondrial Membrane Potential",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matias Sebastian Attene‐Ramos",
+    "Ruili Huang",
+    "Sam Michael",
+    "Kristine L. Witt",
+    "Ann M. Richard",
+    "Raymond R. Tice",
+    "Anton M. Simeonov",
+    "Christopher P. Austin",
+    "Menghang Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058104452",
+   "doi": "10.1016/j.freeradbiomed.2011.07.020",
+   "title": "Increased life span from overexpression of superoxide dismutase in Caenorhabditis elegans is not caused by decreased oxidative damage",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Filipe Cabreiro",
+    "Daniel Ackerman",
+    "Ryan Doonan",
+    "Caroline Araiz",
+    "Patricia Back",
+    "Diána Papp",
+    "Bart P. Braeckman",
+    "David Gems"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011995125",
+   "doi": "10.1016/j.redox.2014.01.019",
+   "title": "Optogenetic control of ROS production",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrew P. Wojtovich",
+    "Thomas H. Foster"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1539869680",
+   "doi": "10.1007/978-1-61779-867-2_3",
+   "title": "Caenorhabditis elegans as a Model in Developmental Toxicology",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Windy A. Boyd",
+    "Marjolein V. Smith",
+    "Jonathan H. Freedman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057882511",
+   "doi": "10.1371/journal.pone.0057142",
+   "title": "WormSizer: High-throughput Analysis of Nematode Size and Shape",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brad T. Moore",
+    "James M. Jordan",
+    "L. Ryan Baugh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2561932019",
+   "doi": "10.1016/j.redox.2016.12.020",
+   "title": "Caenorhabditis elegans as a model for understanding ROS function in physiology and disease",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Miranda‐Vizuete",
+    "Elizabeth A. Veal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005455280",
+   "doi": "10.1016/j.freeradbiomed.2004.04.005",
+   "title": "Superoxide dismutase mimetics elevate superoxide dismutase activity in vivo but do not retard aging in the nematode Caenorhabditis elegans",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michelle Keaney",
+    "Filip Matthijssens",
+    "Martyn A. Sharpe",
+    "Jacques R. Vanfleteren",
+    "David Gems"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068939472",
+   "doi": "10.1074/jbc.272.45.28652",
+   "title": "Cloning, Expression, and Characterization of Two Manganese Superoxide Dismutases from Caenorhabditis elegans",
+   "year": 1997,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thérèse Hunter",
+    "William H. BANNISTER",
+    "Gary James Hunter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152926585",
+   "doi": "10.1002/etc.297",
+   "title": "Acute toxicity of fungicide formulations to amphibians at environmentally relevant concentrations",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jason B. Belden",
+    "Scott T. McMurry",
+    "Loren M. Smith",
+    "Paris Reilley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049399026",
+   "doi": "10.1016/j.chembiol.2011.08.009",
+   "title": "Mitochondrial Electron Transport Chain Complex III Is Required for Antimycin A to Inhibit Autophagy",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiuquan Ma",
+    "Mingzhi Jin",
+    "Yu Chen Cai",
+    "Hongguang Xia",
+    "Kai Long",
+    "Junli Liu",
+    "Qiang Yu",
+    "Junying Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018001786",
+   "doi": "10.1016/j.ncl.2014.09.010",
+   "title": "Pathogenic Mechanisms of Neurodegeneration in Parkinson Disease",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stephen Mullin",
+    "Anthony H.V. Schapira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158474392",
+   "doi": "10.1039/c3mt00325f",
+   "title": "The effects of pdr1, djr1.1 and pink1 loss in manganese-induced toxicity and the role of α-synuclein in C. elegans",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Julia Bornhorst",
+    "Sudipta Chakraborty",
+    "Sören Meyer",
+    "Hanna Lohren",
+    "Sigrid Richter-Brockmann",
+    "Adam L. Knight",
+    "Kim A. Caldwell",
+    "Guy A. Caldwell",
+    "Uwe Kärst",
+    "Tanja Schwerdtle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979731389",
+   "doi": "10.1016/s0003-9861(02)00338-7",
+   "title": "Reactive oxygen species production by the mitochondrial respiratory chain in isolated rat hepatocytes and liver mitochondria: studies using myxothiazol",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tracey A Young",
+    "Carol C. Cunningham",
+    "Shannon M. Bailey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1486574277",
+   "doi": "10.1046/j.1474-9728.2003.00063.x",
+   "title": "Oxidative stress in Caenorhabditis elegans: protective effects of superoxide dismutase/catalase mimetics",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "James N. Sampayo",
+    "Anders Olsen",
+    "Gordon J. Lithgow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983139050",
+   "doi": "10.1177/0960327110392084",
+   "title": "The Caenorhabiditis elegans model as a reliable tool in neurotoxicology",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daiana Silva Ávila",
+    "Kirsten J. Helmcke",
+    "Michael Aschner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055914251",
+   "doi": "10.1080/10937404.2014.933722",
+   "title": "Toxicity Testing of Neurotoxic Pesticides in Caenorhabditis elegans",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dean Meyer",
+    "Phillip L. Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2345990376",
+   "doi": "10.18632/oncotarget.9150",
+   "title": "Dichloroacetate treatment improves mitochondrial metabolism and reduces brain injury in neonatal mice",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanyan Sun",
+    "Tao Li",
+    "Cuicui Xie",
+    "Yaodong Zhang",
+    "Kai Zhou",
+    "Xiaoyang Wang",
+    "Klas Blomgren",
+    "Changlian Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147420977",
+   "doi": "10.1093/toxsci/kfv085",
+   "title": "Assessment of ToxCast Phase II for Mitochondrial Liabilities Using a High-Throughput Respirometric Assay",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lauren P. Wills",
+    "Gyda C. Beeson",
+    "Douglas B. Hoover",
+    "Rick G. Schnellmann",
+    "Craig Beeson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2013168115",
+   "doi": "10.1016/j.mad.2010.07.004",
+   "title": "Mitochondrial dysfunction in Caenorhabditis elegans causes metabolic restructuring, but this is not linked to longevity",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Steven Zuryn",
+    "Jujiao Kuang",
+    "Andrew G. Tuck",
+    "Paul R. Ebert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075859223",
+   "doi": "10.4161/cib.25288",
+   "title": "Aging in the nervous system of Caenorhabditis elegans",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yee Lian Chew",
+    "Xiaochen Fan",
+    "Jürgen Götz",
+    "Hannah Nicholas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468495397",
+   "doi": "10.1016/b978-0-444-62627-1.00005-6",
+   "title": "The mechanisms of neurotoxicity and the selective vulnerability of nervous system sites",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laura L. Maurer",
+    "Martin A. Philbert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062381729",
+   "doi": "10.4161/cib.17138",
+   "title": "C. elegans model of neuronal aging",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chiu-Ying Peng",
+    "Chun‐Hao Chen",
+    "Jiun-Min Hsu",
+    "Chun‐Liang Pan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2010198405",
+   "doi": "10.1093/jb/mvj114",
+   "title": "Identification and Reverse Genetic Analysis of Mitochondrial Processing Peptidase and the Core Protein of the Cytochrome bc1 Complex of Caenorhabditis elegans, a Model Parasitic Nematode",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hiroyuki Nomura",
+    "Senarath B. P. Athauda",
+    "Hidenori Wada",
+    "Yumiko Maruyama",
+    "Kenji Takahashi",
+    "Hideshi Inoue"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408208852",
+   "doi": "10.1136/bmj-2024-080952",
+   "title": "Projections for prevalence of Parkinson’s disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dongning Su",
+    "Yusha Cui",
+    "Chengzhang He",
+    "Peng Yin",
+    "Ruhai Bai",
+    "Jinqiao Zhu",
+    "Joyce S. T. Lam",
+    "Junjiao Zhang",
+    "Rui Yan",
+    "Xiaoqing Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210849595",
+   "doi": "10.1038/s41586-021-04059-0",
+   "title": "Disruption of mitochondrial complex I induces progressive parkinsonism",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patricia González‐Rodríguez",
+    "Enrico Zampese",
+    "Kristen A. Stout",
+    "Jaime N. Guzmán",
+    "Ema Ilijić",
+    "Ben Yang",
+    "Tatiana Tkatch",
+    "Mihaela A. Stavarache",
+    "David L. Wokosin",
+    "Lin Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108796188",
+   "doi": "10.1038/s41536-020-00107-x",
+   "title": "Mitochondrial dysfunction in neurological disorders: Exploring mitochondrial transplantation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pedro Norat",
+    "Sauson Soldozy",
+    "Jennifer D. Sokolowski",
+    "Catherine M. Gorick",
+    "Jeyan Sathia Kumar",
+    "Youngrok Chae",
+    "Kaan Yağmurlu",
+    "Francesco Ugo Prada",
+    "Melanie Walker",
+    "Michael R. Levitt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409849437",
+   "doi": "10.1136/bmjopen-2024-095610",
+   "title": "Global burden of Parkinson’s disease from 1990 to 2021: a population-based study",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mimi Li",
+    "Xiaofang Ye",
+    "Zhengping Huang",
+    "Lichao Ye",
+    "Chunnuan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390827838",
+   "doi": "10.3233/jpd-230357",
+   "title": "Parkinson’s Disease Is Predominantly an Environmental Disease",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Earl Ray Dorsey",
+    "Bastiaan R. Bloem"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2747605511",
+   "doi": "10.1038/s41598-017-10454-3",
+   "title": "An enhanced C. elegans based platform for toxicity assessment",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huajiang Xiong",
+    "Catherine J. Pears",
+    "Alison C.S. Woollard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904498227",
+   "doi": "10.3233/jpd-181493",
+   "title": "The Search for Environmental Causes of Parkinson’s Disease: Moving Forward",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Honglei Chen",
+    "Beate R. Ritz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2769172998",
+   "doi": "10.3389/fgene.2017.00177",
+   "title": "Mitochondria: A Common Target for Genetic Mutations and Environmental Toxicants in Parkinson’s Disease",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Helley",
+    "Jennifer R. Pinnell",
+    "Carolina Sportelli",
+    "Kim Tieu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768055554",
+   "doi": "10.1016/j.tox.2017.11.010",
+   "title": "The high-production volume fungicide pyraclostrobin induces triglyceride accumulation associated with mitochondrial dysfunction, and promotes adipocyte differentiation independent of PPARγ activation, in 3T3-L1 cells",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anthony L. Luz",
+    "Christopher Dennis Kassotis",
+    "Heather M. Stapleton",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2792077782",
+   "doi": "10.1016/j.ymgme.2018.02.013",
+   "title": "N-acetylcysteine and vitamin E rescue animal longevity and cellular oxidative stress in pre-clinical models of mitochondrial complex I disease",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Erzsébet Polyák",
+    "Julian Ostrovsky",
+    "Min Peng",
+    "Stephen D. Dingley",
+    "Mai Tsukikawa",
+    "Young Joon Kwon",
+    "Shana Erin McCormack",
+    "Michael J. Bennett",
+    "Rui Xiao",
+    "Christoph Seiler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3179932775",
+   "doi": "10.1186/s12859-021-04285-3",
+   "title": "MitoTox: a comprehensive mitochondrial toxicity database",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu-Te Lin",
+    "Ko‐Hong Lin",
+    "Chi‐Jung Huang",
+    "An‐Chi Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3123047942",
+   "doi": "10.1007/s00204-020-02970-5",
+   "title": "Neurotoxicity and underlying cellular changes of 21 mitochondrial respiratory chain inhibitors",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Johannes Delp",
+    "Andrea Cediel-Ulloa",
+    "Ilinca Suciu",
+    "Petra Kranaster",
+    "Barbara M. A. van Vugt‐Lussenburg",
+    "Vesna Munić Kos",
+    "Wanda van der Stel",
+    "Giada Carta",
+    "Susanne Hougaard Bennekou",
+    "Paul Jennings"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409890025",
+   "doi": "10.14573/altex.2501151",
+   "title": "Assessment of developmental neurotoxicology-associated alterations in neuronal architecture and function using Caenorhabditis elegans",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Javier Huayta",
+    "Sarah A. Seay",
+    "Joseph Laster",
+    "Nelson A. Rivera Jr.",
+    "Abigail S. Joyce",
+    "P. Lee Ferguson",
+    "Heileen Hsu‐Kim",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407269934",
+   "doi": "10.1016/j.redox.2025.103538",
+   "title": "Complex I superoxide anion production is necessary and sufficient for complex I inhibitor-induced dopaminergic neurodegeneration in Caenorhabditis elegans",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katherine S. Morton",
+    "Alex J. George",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225388873",
+   "doi": "10.1038/s41467-022-30169-y",
+   "title": "A reversible mitochondrial complex I thiol switch mediates hypoxic avoidance behavior in C. elegans",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John O. Onukwufor",
+    "M. Arsalan Farooqi",
+    "Anežka Vodičková",
+    "Shon A. Koren",
+    "Aksana Baldzizhar",
+    "Brandon J. Berry",
+    "Gisela Beutner",
+    "George A. Porter",
+    "Vsevolod Vadimovich Belousov",
+    "Alan M. Grossfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389943389",
+   "doi": "10.1038/s41531-023-00615-9",
+   "title": "Towards improved screening of toxins for Parkinson’s risk",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ling Shan",
+    "Harm J. Heusinkveld",
+    "Kimberly C. Paul",
+    "Samantha Hughes",
+    "Sirwan K.L. Darweesh",
+    "Bastiaan R. Bloem",
+    "Judith Regina Homberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216304202",
+   "doi": "10.3791/62894",
+   "title": "Quantifying Levels of Dopaminergic Neuron Morphological Alteration and Degeneration in Caenorhabditis elegans",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shefali R. Bijwadia",
+    "Katherine S. Morton",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307106020",
+   "doi": "10.1172/jci.insight.156222",
+   "title": "Dichloroacetate and thiamine improve survival and mitochondrial stress in a C. elegans model of dihydrolipoamide dehydrogenase deficiency",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chynna N. Broxton",
+    "Prabhjot Kaur",
+    "Manuela Lavorato",
+    "Smruthi Ganesh",
+    "Rui Xiao",
+    "Neal D. Mathew",
+    "Eiko Nakamaru‐Ogiso",
+    "Vernon E. Anderson",
+    "Marni J. Falk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391430925",
+   "doi": "10.3390/tropicalmed9020039",
+   "title": "Mitochondrial Cytochrome bc1 Complex as Validated Drug Target: A Structural Perspective",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lothar Esser",
+    "Di Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3100348980",
+   "doi": "10.1016/j.tox.2020.152630",
+   "title": "Multiple metabolic changes mediate the response of Caenorhabditis elegans to the complex I inhibitor rotenone",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Claudia P. González-Hunt",
+    "Anthony L. Luz",
+    "Ian T. Ryde",
+    "Elena A. Turner",
+    "Olga Ilkayeva",
+    "Dhaval P. Bhatt",
+    "Matthew D. Hirschey",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3091061565",
+   "doi": "10.1002/jimd.12319",
+   "title": "The pursuit of precision mitochondrial medicine: Harnessing preclinical cellular and animal models to optimize mitochondrial disease therapeutic discovery",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marni J. Falk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134385253",
+   "doi": "10.1093/hmg/ddab059",
+   "title": "Combinatorial glucose, nicotinic acid and N-acetylcysteine therapy has synergistic effect in preclinical C. elegans and zebrafish models of mitochondrial complex I disease",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sujay Guha",
+    "Neal D. Mathew",
+    "Chigoziri Konkwo",
+    "Julian Ostrovsky",
+    "Young Joon Kwon",
+    "Erzsébet Polyák",
+    "Christoph Seiler",
+    "Michael J. Bennett",
+    "Rui Xiao",
+    "Zhe Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213258126",
+   "doi": "10.3389/fimmu.2022.840272",
+   "title": "Rotenone Modulates Caenorhabditis elegans Immunometabolism and Pathogen Susceptibility",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Danielle Ferraz Mello",
+    "Christina M. Bergemann",
+    "Kinsey Fisher",
+    "Rojin Chitrakar",
+    "Shefali R. Bijwadia",
+    "Yang Wang",
+    "Alexis Caldwell",
+    "L. Ryan Baugh",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395661757",
+   "doi": "10.1371/journal.pone.0292415",
+   "title": "The effect of common paralytic agents used for fluorescence imaging on redox tone and ATP levels in Caenorhabditis elegans",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katherine S. Morton",
+    "Ashlyn K. Wahl",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902213336",
+   "doi": "10.21769/bioprotoc.3103",
+   "title": "Blinded Visual Scoring of Images Using the Freely-available Software Blinder",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Steven D. Cothren",
+    "Joel N. Meyer",
+    "Jessica H. Hartman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2954494198",
+   "doi": "10.3390/ijms20133202",
+   "title": "Genetic Defects in Mitochondrial Dynamics in Caenorhabditis elegans Impact Ultraviolet C Radiation- and 6-hydroxydopamine-Induced Neurodegeneration",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jessica H. Hartman",
+    "Claudia P. González-Hunt",
+    "Samantha M. Hall",
+    "Ian T. Ryde",
+    "Kim A. Caldwell",
+    "Guy A. Caldwell",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388568948",
+   "doi": "10.1186/s12915-023-01733-9",
+   "title": "Chronic high-sugar diet in adulthood protects Caenorhabditis elegans from 6-OHDA-induced dopaminergic neurodegeneration",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katherine S. Morton",
+    "Jessica H. Hartman",
+    "Nathan Heffernan",
+    "Ian T. Ryde",
+    "Isabel W. Kenny-Ganzert",
+    "Lingfeng Meng",
+    "David R. Sherwood",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389463319",
+   "doi": "10.1016/j.neuro.2023.12.005",
+   "title": "Morphological hallmarks of dopaminergic neurodegeneration are associated with altered neuron function in Caenorhabditis elegans",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrew S. Clark",
+    "Javier Huayta",
+    "Katherine S. Morton",
+    "Joel N. Meyer",
+    "Adriana San‐Miguel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404739681",
+   "doi": "10.1371/journal.pone.0306849",
+   "title": "Comprehensive characterization of mitochondrial bioenergetics at different larval stages reveals novel insights about the developmental metabolism of Caenorhabditis elegans",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Danielle Ferraz Mello",
+    "Luiza Perez",
+    "Christina M. Bergemann",
+    "Katherine S. Morton",
+    "Ian T. Ryde",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224936496",
+   "doi": "10.3389/fnagi.2022.806000",
+   "title": "Functional Screening of Parkinson’s Disease Susceptibility Genes to Identify Novel Modulators of α-Synuclein Neurotoxicity in Caenorhabditis elegans",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roman Vozdek",
+    "Peter Paul Pramstaller",
+    "Andrew A. Hicks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312195562",
+   "doi": "10.4103/1673-5374.360279",
+   "title": "Overcoming mitochondrial dysfunction in neurodegenerative diseases",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "João Pessoa",
+    "Ana Isabel Duarte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288037389",
+   "doi": "10.1172/jci.insight.156346",
+   "title": "Dichloroacetate improves mitochondrial function, physiology, and morphology in FBXL4 disease models",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manuela Lavorato",
+    "Eiko Nakamaru‐Ogiso",
+    "Neal D. Mathew",
+    "Elizabeth T. Herman",
+    "Nina Shah",
+    "Suraiya Haroon",
+    "Rui Xiao",
+    "Christoph Seiler",
+    "Marni J. Falk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289525626",
+   "doi": "10.1016/j.crtox.2022.100084",
+   "title": "Mild pentachlorophenol-mediated uncoupling of mitochondria depletes ATP but does not cause an oxidized redox state or dopaminergic neurodegeneration in Caenorhabditis elegans",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zachary Markovich",
+    "Jessica H. Hartman",
+    "Ian T. Ryde",
+    "Kathleen A. Hershberger",
+    "Abigail S. Joyce",
+    "P. Lee Ferguson",
+    "Joel N. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309087652",
+   "doi": "10.1186/s12576-022-00853-1",
+   "title": "Regulation of aging by balancing mitochondrial function and antioxidant levels",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sawako Yoshina",
+    "Luna Izuhara",
+    "Naoyuki Kamatani",
+    "Shohei Mitani"
+   ]
+  }
+ ]
+}

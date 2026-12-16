@@ -1,0 +1,3033 @@
+{
+ "doi": "10.1371/journal.pbio.3003931",
+ "key": "10.1371_journal.pbio.3003931",
+ "field": "biology",
+ "journal": "PLOS BIOLOGY",
+ "title": "A single-cell transcriptomic atlas reveals the emergence of medusa-specific cell states in the scyphozoan Aurelia coerulea",
+ "publication_date": "2026-08-14",
+ "authors": [
+  "Oliver Link",
+  "Stefan M. Jahnel",
+  "Kristin Janicek",
+  "Daniel Guerguerian",
+  "Johanna E. M. Kraus",
+  "Juan D. Montenegro",
+  "Bob Zimmermann",
+  "Brittney D Wick",
+  "Konstantin Khalturin",
+  "Alison G. Cole",
+  "Ulrich Technau"
+ ],
+ "openalex_id": "https://openalex.org/W7203456711",
+ "publisher": "Public Library of Science (PLoS)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13485128",
+ "words": 12524,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "pbio.3003931.ref001",
+   "text": "1. Pisco AO, Tojo B, McGeever A. Single-cell analysis for whole-organism datasets. Annu Rev Biomed Data Sci. 2021;4(1):1–23. doi: 10.1146/annurev-biodatasci-092820-031008",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref002",
+   "text": "2. Bump P, Lubeck L. Marine invertebrates one cell at a time: insights from single-cell analysis. Integr Comp Biol. 2023. doi: 10.1093/icb/icad034",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref003",
+   "text": "3. Ryan JF, Burton PM, Mazza ME, Kwong GK, Mullikin JC, Finnerty JR. The cnidarian-bilaterian ancestor possessed at least 56 homeoboxes: evidence from the starlet sea anemone, Nematostella vectensis . Genome Biol. 2006;7(7):R64. doi: 10.1186/gb-2006-7-7-R64",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref004",
+   "text": "4. Hejnol A, Obst M, Stamatakis A, Ott M, Rouse GW, Edgecombe GD, et al. Assessing the root of bilaterian animals with scalable phylogenomic methods. Proc Biol Sci. 2009;276(1677):4261–70. doi: 10.1098/rspb.2009.0896",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref005",
+   "text": "5. Philippe H, Brinkmann H, Copley RR, Moroz LL, Nakano H, Poustka AJ, et al. Acoelomorph flatworms are deuterostomes related to Xenoturbella. Nature. 2011;470(7333):255–8. doi: 10.1038/nature09676",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref006",
+   "text": "6. Collins AG, Schuchert P, Marques AC, Jankowski T, Medina M, Schierwater B. Medusozoan phylogeny and character evolution clarified by new large and small subunit rDNA data and an assessment of the utility of phylogenetic mixture models. Syst Biol. 2006;55(1):97–115. doi: 10.1080/10635150500433615",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref007",
+   "text": "7. Helm RR. Evolution and development of scyphozoan jellyfish. Biol Rev Camb Philos Soc. 2018;93(2):1228–50. doi: 10.1111/brv.12393",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref008",
+   "text": "8. Kraus JEM, Fredman D, Wang W, Khalturin K, Technau U. Adoption of conserved developmental genes in development and origin of the medusa body plan. Evodevo. 2015;6:23. doi: 10.1186/s13227-015-0017-3",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref009",
+   "text": "9. Brooks WK. The life history of the hydromedusae: a discussion of the origin of the medusae, and of the significance of metagenesis. vol. 3. Boston: Boston Society of Natural History; 1886.",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref010",
+   "text": "10. Marques AC, Collins AG. Cladistic analysis of Medusozoa and cnidarian evolution. Invertebr Biol. 2004;123(1):23–42. doi: 10.1111/j.1744-7410.2004.tb00139.x",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref011",
+   "text": "11. Steger J, Cole AG, Denner A, Lebedeva T, Genikhovich G, Ries A, et al. Single-cell transcriptomics identifies conserved regulators of neuroglandular lineages. Cell Rep. 2022;40(12):111370. doi: 10.1016/j.celrep.2022.111370",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref012",
+   "text": "12. Cole AG, Steger J, Hagauer J, Denner A, Ferrer Murguia P, Knabl P, et al. Updated single cell reference atlas for the starlet anemone Nematostella vectensis . Front Zool. 2024;21(1):8. doi: 10.1186/s12983-024-00529-z",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref013",
+   "text": "13. Sebé-Pedrós A, Saudemont B, Chomsky E, Plessier F, Mailhé M-P, Renno J, et al. Cnidarian cell type diversity and regulation revealed by whole-organism single-cell RNA-Seq. Cell. 2018;173(6):1520-1534.e20. doi: 10.1016/j.cell.2018.05.019",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref014",
+   "text": "14. Salvini‑Plawen LV. On the origin and evolution of the lower Metazoa. J Zool Syst Evol Res. 1978;16(1):40–87. doi: 10.1111/j.1439-0469.1978.tb00919.x",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref015",
+   "text": "15. Siebert S, Farrell JA, Cazet JF, Abeykoon Y, Primack AS, Schnitzler CE. Stem cell differentiation trajectories in Hydra resolved at single-cell resolution. Science. 2019;365(6451):eaav9314. doi: 10.1126/science.aav9314",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref016",
+   "text": "16. Chari T, Weissbourd B, Gehring J, Ferraioli A, Leclère L, Herl M. Whole-animal multiplexed single-cell RNA-seq reveals transcriptional shifts across Clytia medusa cell types. Sci Adv. 2021;7(48):eabh1683. doi: 10.1126/sciadv.abh1683",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref017",
+   "text": "17. Dong Z, Wang F, Liu Y, Li Y, Yu H, Peng S, et al. Genomic and single-cell analyses reveal genetic signatures of swimming pattern and diapause strategy in jellyfish. Nat Commun. 2024;15(1):5936. doi: 10.1038/s41467-024-49848-z",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref018",
+   "text": "18. Gold DA, Katsuki T, Li Y, Yan X, Regulski M, Ibberson D, et al. The genome of the jellyfish Aurelia and the evolution of animal complexity. Nat Ecol Evol. 2019;3(1):96–104. doi: 10.1038/s41559-018-0719-8",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref019",
+   "text": "19. Fuchs B, Wang W, Graspeuntner S, Li Y, Insua S, Herbst E-M, et al. Regulation of polyp-to-jellyfish transition in Aurelia aurita . Curr Biol. 2014;24(3):263–73. doi: 10.1016/j.cub.2013.12.003",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref020",
+   "text": "20. Brekhman V, Malik A, Haas B, Sher N, Lotan T. Transcriptome profiling of the dynamic life cycle of the scypohozoan jellyfish Aurelia aurita . BMC Genomics. 2015;16(1):74. doi: 10.1186/s12864-015-1320-z",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref021",
+   "text": "21. Kakinuma Y. An experimental study of the life cycle and organ differentiation of Aurelia aurita . Bull Mar Biol Stn Asamushi. 1975;15:3–6.",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref022",
+   "text": "22. Nakanishi N, Hartenstein V, Jacobs DK. Development of the rhopalial nervous system in Aurelia sp.1 (Cnidaria, Scyphozoa). Dev Genes Evol. 2009;219(6):301–17. doi: 10.1007/s00427-009-0291-y",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref023",
+   "text": "23. Satterlie RA. Do jellyfish have central nervous systems? J Exp Biol. 2011;214(Pt 8):1215–23. doi: 10.1242/jeb.043687",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref024",
+   "text": "24. Chia FS, Amerongen HM, Peteya DJ. Ultrastructure of the neuromuscular system of the polyp of Aurelia aurita L., 1758 (Cnidaria, scyphozoa). J Morphol. 1984;180(1):1–17. doi: 10.1002/jmor.1051800108",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref025",
+   "text": "25. Matsuno A, Hisamatsu T. Electron microscopy on striated muscles in the ephyra of Aurelia aurita . Mem Fac Sci Shimane Univ. 1982;16:16–22.",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref026",
+   "text": "26. Zimmerman KL, Jamshidi AD, Buckenberger A, Satterlie RA. Organization of the subumbrellar musculature in the ephyra, juvenile, and adult stages of Aurelia aurita medusae. Invertebr Biol. 2019;138(3):215–28. doi: 10.1111/ivb.12260",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref027",
+   "text": "27. Anderson PA, Schwab WE. Action potential in neurons of motor nerve net of Cyanea (Coelenterata). J Neurophysiol. 1983;50(3):671–83. doi: 10.1152/jn.1983.50.3.671",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref028",
+   "text": "28. Pallasdies F, Goedeke S, Braun W, Memmesheimer RM. From single neurons to behavior in the jellyfish Aurelia aurita . eLife. 2019;8:e50084. doi: 10.7554/eLife.50084",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref029",
+   "text": "29. Nakanishi N, Yuan D, Hartenstein V, Jacobs DK. Evolutionary origin of rhopalia: insights from cellular-level analyses of Otx and POU expression patterns in the developing rhopalial nervous system. Evol Dev. 2010;12(4):404–15. doi: 10.1111/j.1525-142X.2010.00427.x",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref030",
+   "text": "30. Li Y, Peng S, Liu Y, Sun K, Wu L, Yu Z, et al. Molecular and cellular basis of life cycle transition provides new insights into ecological adaptation in jellyfish. Trends Integr GeoSci. 2024;2(2):100063. doi: 10.59717/j.xinn-geo.2024.100063",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref031",
+   "text": "31. Passano LM. Pacemakers and activity patterns in medusae: homage to Romanes. Am Zool. 1965;5(3):465–81. doi: 10.1093/icb/5.3.465",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref032",
+   "text": "32. Horridge GA, Chapman DM, Mackay B. Naked axons and symmetrical synapses in an elementary nervous system. Nature. 1962;193:899–900. doi: 10.1038/193899a0",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref033",
+   "text": "33. Horridge GA. The nerves and muscles of medusae. J Exp Biol. 1955;32(4):636–41. doi: 10.1242/jeb.32.4.636",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref034",
+   "text": "34. Romanes GJ. Jelly‑fish, star‑fish, and sea urchins: being a research on primitive nervous systems. K. Paul, Trench & Co.; 1885. doi: 10.5962/bhl.title.116074",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref035",
+   "text": "35. Sakagucki M, Imai Y, Nomoto S. The presence and distribution of RFamide-like immunoreactive nerve fibers in scyphistomae of Aurelia aurita . Comp Biochem Physiol A Mol Integr Physiol. 1999;122(2):261–6. doi: 10.1016/S1095-6433(99)00009-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref036",
+   "text": "36. Steinmetz PRH, Aman A, Kraus JEM, Technau U. Gut-like ectodermal tissue in a sea anemone challenges germ layer homology. Nat Ecol Evol. 2017;1(10):1535–42. doi: 10.1038/s41559-017-0285-5",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref037",
+   "text": "37. Killi N, Bonello G, Mariottini GL, Pardini P, Pozzolini M, Cengiz S. Nematocyst types and venom effects of Aurelia aurita and Velella velella from the Mediterranean Sea. Toxicon. 2020;175:57–63. doi: 10.1016/j.toxicon.2019.12.155",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref038",
+   "text": "38. Kuniyoshi H, Okumura I, Kuroda R, Tsujita N, Arakawa K, Shoji J. Indomethacin induction of metamorphosis from the asexual stage to sexual stage in the moon jellyfish, Aurelia aurita . Biosci Biotechnol Biochem. 2012;76(7):1287–93. doi: 10.1271/bbb.120076",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref039",
+   "text": "39. Bergheim BG, Cole AG, Rettel M, Stein F, Redl S, Hess MW. Molecular dynamics of the matrisome across sea anemone life history. eLife. 2025;14:RP105319. doi: 10.7554/eLife.105319.3",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref040",
+   "text": "40. Beckmann A, Özbek S. The nematocyst: a molecular map of the cnidarian stinging organelle. Int J Dev Biol. 2012;56(6–8):577–82. doi: 10.1387/ijdb.113472ab",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref041",
+   "text": "41. Richards GS, Rentzsch F. Regulation of Nematostella neural progenitors by SoxB, Notch and bHLH genes. Development. 2015;142(19):3332–42. doi: 10.1242/dev.123745",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref042",
+   "text": "42. Deryckere A, Styfhals R, Elagoz AM, Maes GE, Seuntjens E. Identification of neural progenitor cells and their progeny reveals long distance migration in the developing octopus brain. eLife. 2021. doi: 10.7554/eLife.69161",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref043",
+   "text": "43. Lin H-C, He Z, Ebert S, Schörnig M, Santel M, Nikolova MT, et al. NGN2 induces diverse neuron types from human pluripotency. Stem Cell Rep. 2021;16(9):2118–27. doi: 10.1016/j.stemcr.2021.07.006",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref044",
+   "text": "44. Sur A, Renfro A, Bergmann PJ, Meyer NP. Investigating cellular and molecular mechanisms of neurogenesis in Capitella teleta sheds light on the ancestor of Annelida. BMC Evol Biol. 2020;20(1):84. doi: 10.1186/s12862-020-01636-1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref045",
+   "text": "45. Altenhoff AM, Train C-M, Gilbert KJ, Mediratta I, Mendes de Farias T, Moi D, et al. OMA orthology in 2021: website overhaul, conserved isoforms, ancestral gene order and more. Nucleic Acids Res. 2021;49(D1):D373–9. doi: 10.1093/nar/gkaa1007",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref046",
+   "text": "46. Korsunsky I, Millard N, Fan J, Slowikowski K, Zhang F, Wei K, et al. Fast, sensitive and accurate integration of single-cell data with Harmony. Nat Methods. 2019;16(12):1289–96. doi: 10.1038/s41592-019-0619-0",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref047",
+   "text": "47. Sierra NC, Gold DA. The evolution of cnidarian stinging cells supports a Precambrian radiation of animal predators. Evol Dev. 2024;26(2):e12469. doi: 10.1111/ede.12469",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref048",
+   "text": "48. Tournière O, Gahan JM, Busengdal H, Bartsch N, Rentzsch F. Insm1 -expressing neurons and secretory cells develop from a common pool of progenitors in the sea anemone Nematostella vectensis . Sci Adv. 2022;8(16):eabi7109. doi: 10.1126/sciadv.abi7109",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref049",
+   "text": "49. Horridge A. The nervous system of the ephyra larva of Aurelia aurita . J Cell Sci. 1956;3(97):59–74. doi: 10.1242/jcs.s3-97.37.59",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref050",
+   "text": "50. Cole AG, Jahnel SM, Kaul S, Steger J, Hagauer J, Denner A. Muscle cell-type diversification is driven by bHLH transcription factor expansion and extensive effector gene duplications. Nat Commun. 2023;14(1):1630. doi: 10.1038/s41467-023-37220-6",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref051",
+   "text": "51. Steinmetz PRH, Kraus JEM, Larroux C, Hammel JU, Amon-Hassenzahl A, Houliston E, et al. Independent evolution of striated muscles in cnidarians and bilaterians. Nature. 2012;487(7406):231–4. doi: 10.1038/nature11180",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref052",
+   "text": "52. Brunet T, Fischer AH, Steinmetz PR, Lauri A, Bertucci P, Arendt D. The evolutionary origin of bilaterian smooth and striated myocytes. eLife. 2016. doi: 10.7554/eLife.19607",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref053",
+   "text": "53. Renfer E, Amon-Hassenzahl A, Steinmetz PRH, Technau U. A muscle-specific transgenic reporter line of the sea anemone, Nematostella vectensis . Proc Natl Acad Sci USA. 2010;107(1):104–8. doi: 10.1073/pnas.0909148107",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref054",
+   "text": "54. Ottmann D, Leyva L, Reglero P, Prieto L, Alvarez I. Ephyrae and metaephyrae of Pelagia noctiluca : stage determination, morphometry and shrinkage. J Plankton Res. 2021;43(5):725–31. doi: 10.1093/plankt/fbab060",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref055",
+   "text": "55. Tanaka H, Ishimaru S, Nagatsuka Y, Ohashi K. Smooth muscle-like Ca2+ -regulation of actin–myosin interaction in adult jellyfish striated muscle. Sci Rep. 2018;8(1):8044. doi: 10.1038/s41598-018-24817-x",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref056",
+   "text": "56. Li X, Ma X, Chen X, Wang T, Liu Q, Wang Y, et al. The medusa of Aurelia coerulea is similar to its polyp in molecular composition and different from the medusa of Stomolophus meleagris in toxicity. Toxicon. 2022;210:89–99. doi: 10.1016/j.toxicon.2022.02.006",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref057",
+   "text": "57. Helm RR, Tiozzo S, Lilley MKS, Lombard F, Dunn CW. Comparative muscle development of scyphozoan jellyfish with simple and complex life cycles. Evodevo. 2015;6:11. doi: 10.1186/s13227-015-0005-7",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref058",
+   "text": "58. Morris Little H, Primack AS, Tsverov J, Nunneley MP, Mühlbauer S, Cox BD, et al. A molecular, spatial and regulatory atlas of the Hydra vulgaris nervous system. Development. 2025;152(20):dev204983. doi: 10.1242/dev.204983",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref059",
+   "text": "59. Bateman A, Martin MJ, Orchard S, Magrane M, Ahmad S, UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2023. Nucleic Acids Res. 2023;51(D1):D563–9. doi: 10.1093/nar/gkac1052",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref060",
+   "text": "60. Bertrand N, Castro DS, Guillemot F. Proneural genes and the specification of neural cell types. Nat Rev Neurosci. 2002;3(7):517–30. doi: 10.1038/nrn874",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref061",
+   "text": "61. Masoudi N, Tavazoie S, Glenwinkel L, Ryu L, Kim K, Hobert O. Unconventional function of an Achaete-Scute homolog as a terminal selector of nociceptive neuron identity. PLoS Biol. 2018;16(4):e2004979. doi: 10.1371/journal.pbio.2004979",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref062",
+   "text": "62. Layden MJ, Boekhout M, Martindale MQ. Nematostella vectensis achaete-scute homolog NvashA regulates embryonic ectodermal neurogenesis and represents an ancient component of the metazoan neural specification pathway. Development. 2012;139(5):1013–22. doi: 10.1242/dev.073221",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref063",
+   "text": "63. Babonis LS, Enjolras C, Ryan JF, Martindale MQ. A novel regulatory gene promotes novel cell fate by suppressing ancestral fate in the sea anemone Nematostella vectensis . Proc Natl Acad Sci USA. 2022;119(19):e2113701119. doi: 10.1073/pnas.2113701119",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref064",
+   "text": "64. Babonis LS, Enjolras C, Reft AJ, Foster BM, Hugosson F, Ryan JF, et al. Single-cell atavism reveals an ancient mechanism of cell type diversification in a sea anemone. Nat Commun. 2023;14(1):885. doi: 10.1038/s41467-023-36615-9",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref065",
+   "text": "65. Nakanishi N, Renfer E, Technau U, Rentzsch F. Nervous systems of the sea anemone Nematostella vectensis are generated by ectoderm and endoderm and shaped by distinct mechanisms. Development. 2012;139(2):347–57. doi: 10.1242/dev.071902",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref066",
+   "text": "66. Cazet JF, Siebert S, Little HM, Bertemes P, Primack AS, Ladurner P, et al. A chromosome-scale epigenetic map of the Hydra genome reveals conserved regulators of cell state. Genome Res. 2023;33(2):283–98. doi: 10.1101/gr.277040.122",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref067",
+   "text": "67. Zimmermann B, Montenegro JD, Robb SMC, Fropf WJ, Weilguny L, He S, et al. Topological structures and syntenic conservation in sea anemone genomes. Nat Commun. 2023;14(1):8270. doi: 10.1038/s41467-023-44080-7",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref068",
+   "text": "68. Chapman JA, Kirkness EF, Simakov O, Hampson SE, Mitros T, Weinmaier T, et al. The dynamic genome of Hydra. Nature. 2010;464(7288):592–6. doi: 10.1038/nature08830",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref069",
+   "text": "69. Hartl M, Glasauer S, Gufler S, Raffeiner A, Puglisi K, Breuker K, et al. Differential regulation of myc homologs by Wnt/β-Catenin signaling in the early metazoan Hydra . FEBS J. 2019;286(12):2295–310. doi: 10.1111/febs.14812",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref070",
+   "text": "70. Hartl M, Glasauer S, Valovka T, Breuker K, Hobmayer B, Bister K. Hydra myc2 , a unique pre-bilaterian member of the myc gene family, is activated in cell proliferation and gametogenesis. Biol Open. 2014;3(5):397–407. doi: 10.1242/bio.20147005",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref071",
+   "text": "71. Hartl M, Mitterstiller AM, Valovka T, Breuker K, Hobmayer B, Bister K. Stem cell-specific activation of an ancestral myc protooncogene with conserved basic functions in the early metazoan Hydra . Proc Natl Acad Sci USA. 2010;107(9):405–10. doi: 10.1073/pnas.0911060107",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref072",
+   "text": "72. Pascual-Torner M, Carrero D, Pérez-Silva JG, Álvarez-Puente D, Roiz-Valle D, Bretones G. Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation. Proc Natl Acad Sci USA. 2022;119(36):e2118763119. doi: 10.1073/pnas.2118763119",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref073",
+   "text": "73. Oakley TH, Plachetzki DC, Rivera AS. Furcation, field-splitting, and the evolutionary origins of novelty in arthropod photoreceptors. Arthropod Struct Dev. 2007;36(4):386–400. doi: 10.1016/j.asd.2007.08.002",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref074",
+   "text": "74. Arendt D, Musser JM, Baker CVH, Bergman A, Cepko C, Erwin DH, et al. The origin and evolution of cell types. Nat Rev Genet. 2016;17(12):744–57. doi: 10.1038/nrg.2016.127",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref075",
+   "text": "75. Kin K, Chen Z-H, Forbes G, Schaap P. Evolution of a novel cell type in Dictyostelia required gene duplication of a cudA -like transcription factor. Curr Biol. 2022;32(2):428-437.e4. doi: 10.1016/j.cub.2021.11.047",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref076",
+   "text": "76. Utsumi N, Saiga H. Comparison of the Structure and Expression of otx Genes between Ciona intestinalis and Halocynthia roretzi . In: Sawada H, Yokosawa H, Lambert CC, editors. The biology of ascidians. Springer Japan; 2001. p. 215–8. doi: 10.1007/978-4-431-66982-1_34",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref077",
+   "text": "77. Sawada H, Yokosawa H, Lambert CC. The biology of ascidians. Tokyo: Springer Japan; 2001.",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref078",
+   "text": "78. Wang CL. Caldesmon and smooth-muscle regulation. Cell Biochem Biophys. 2001;35(3):275–88. doi: 10.1385/cbb:35:3:275",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref079",
+   "text": "79. Webb RC. Smooth muscle contraction and relaxation. Adv Physiol Educ. 2003;27(1–4):201–6. doi: 10.1152/advan.00025.2003",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref080",
+   "text": "80. Schiaffino S, Rossi AC, Smerdu V, Leinwand LA, Reggiani C. Developmental myosins: expression patterns and functional significance. Skelet Muscle. 2015;5:22. doi: 10.1186/s13395-015-0046-6",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref081",
+   "text": "81. Almenar-Queralt A, Gregorio CC, Fowler VM. Tropomodulin assembles early in myofibrillogenesis in chick skeletal muscle: evidence that thin filaments rearrange to form striated myofibrils. J Cell Sci. 1999;112(8):1111–23. doi: 10.1242/jcs.112.8.1111",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref082",
+   "text": "82. Khalturin K, Shinzato C, Khalturina M, Hamada M, Fujie M, Koyanagi R. Medusozoan genomes inform the evolution of the jellyfish body plan. Nat Ecol Evol. 2019;3(5):595–603. doi: 10.1038/s41559-019-0853-y",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref083",
+   "text": "83. Levin M, Anavy L, Cole AG, Winter E, Mostov N, Khair S, et al. The mid-developmental transition and the evolution of animal body plans. Nature. 2016;531(7596):637–41. doi: 10.1038/nature16994",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref084",
+   "text": "84. Scorrano S, Aglieri G, Boero F, Dawson MN, Piraino S. Unmasking Aurelia species in the Mediterranean Sea: an integrative morphometric and molecular approach. Zool J Linn Soc. 2016;180(2):300–16. doi: 10.1111/zoj.12494",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref085",
+   "text": "85. Paganos P, Voronov D, Musser JM, Arendt D, Arnone MI. Single-cell RNA sequencing of the Strongylocentrotus purpuratus larva reveals the blueprint of major cell types and nervous system of a non-chordate deuterostome. eLife. 2021;10:e70416. doi: 10.7554/eLife.70416",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref086",
+   "text": "86. Stanke M, Diekhans M, Baertsch R, Haussler D. Using native and syntenically mapped cDNA alignments to improve de novo gene finding. Bioinformatics. 2008;24(5):637–44. doi: 10.1093/bioinformatics/btn013",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref087",
+   "text": "87. Zhang H-M, Chen H, Liu W, Liu H, Gong J, Wang H, et al. AnimalTFDB: a comprehensive animal transcription factor database. Nucleic Acids Res. 2012;40(Database issue):D144-9. doi: 10.1093/nar/gkr965",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref088",
+   "text": "88. Zhang HM, Liu T, Liu CJ, Song S, Zhang X, Liu W. AnimalTFDB 2.0: a resource for expression, prediction and functional study of animal transcription factors. Nucleic Acids Res. 2015;43(D1):D76–81. doi: 10.1093/nar/gku887",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref089",
+   "text": "89. Hu H, Miao YR, Jia LH, Yu QY, Zhang Q, Guo AY. AnimalTFDB 3.0: a comprehensive resource for annotation and prediction of animal transcription factors. Nucleic Acids Res. 2019;47(D1):D33–8. doi: 10.1093/nar/gky822",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref090",
+   "text": "90. Shen WK, Chen SY, Gan ZQ, Zhang YZ, Yue T, Chen MM, et al. AnimalTFDB 4.0: a comprehensive animal transcription factor database updated with variation and expression annotations. Nucleic Acids Res. 2023;51(D1):D39–45. doi: 10.1093/nar/gkac907",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref091",
+   "text": "91. Stuart T, Butler A, Hoffman P, Hafemeister C, Papalexi E, Mauck WM 3rd, et al. Comprehensive Integration of Single-Cell Data. Cell. 2019;177(7):1888-1902.e21. doi: 10.1016/j.cell.2019.05.031",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref092",
+   "text": "92. Hao Y, Hao S, Andersen-Nissen E, Mauck WM 3rd, Zheng S, Butler A, et al. Integrated analysis of multimodal single-cell data. Cell. 2021;184(13):3573-3587.e29. doi: 10.1016/j.cell.2021.04.048",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref093",
+   "text": "93. Butler A, Hoffman P, Smibert P, Papalexi E, Satija R. Integrating single-cell transcriptomic data across different conditions, technologies, and species. Nat Biotechnol. 2018;36(5):411–20. doi: 10.1038/nbt.4096",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref094",
+   "text": "94. Emms DM, Kelly S. OrthoFinder: phylogenetic orthology inference for comparative genomics. Genome Biol. 2019;20(1):238. doi: 10.1186/s13059-019-1832-y",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003931.ref095",
+   "text": "95. Sinigaglia C, Thiel D, Hejnol A, Houliston E, Leclère L. A safer, urea-based in situ hybridization method improves detection of gene expression in diverse animal species. Dev Biol. 2018;434(1):15–23. doi: 10.1016/j.ydbio.2017.11.015",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "pbio.3003931.ref001",
+   "doi": "10.1146/annurev-biodatasci-092820-031008",
+   "author": "AO Pisco",
+   "year": "2021",
+   "title": "Single-cell analysis for whole-organism datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "pbio.3003931.ref002",
+   "doi": "",
+   "author": "P Bump",
+   "year": "2023",
+   "title": "Marine invertebrates one cell at a time: insights from single-cell analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "pbio.3003931.ref003",
+   "doi": "",
+   "author": "JF Ryan",
+   "year": "2006",
+   "title": "The cnidarian-bilaterian ancestor possessed at least 56 homeoboxes: evidence from the starlet sea anemone, Nematostella vectensis",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "pbio.3003931.ref004",
+   "doi": "",
+   "author": "A Hejnol",
+   "year": "2009",
+   "title": "Assessing the root of bilaterian animals with scalable phylogenomic methods",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "pbio.3003931.ref005",
+   "doi": "10.1038/nature09676",
+   "author": "H Philippe",
+   "year": "2011",
+   "title": "Acoelomorph flatworms are deuterostomes related to Xenoturbella",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "pbio.3003931.ref006",
+   "doi": "10.1080/10635150500433615",
+   "author": "AG Collins",
+   "year": "2006",
+   "title": "Medusozoan phylogeny and character evolution clarified by new large and small subunit rDNA data and an assessment of the utility of phylogenetic mixture models",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "pbio.3003931.ref007",
+   "doi": "10.1111/brv.12393",
+   "author": "RR Helm",
+   "year": "2018",
+   "title": "Evolution and development of scyphozoan jellyfish",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "pbio.3003931.ref008",
+   "doi": "10.1186/s13227-015-0017-3",
+   "author": "JEM Kraus",
+   "year": "2015",
+   "title": "Adoption of conserved developmental genes in development and origin of the medusa body plan",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "pbio.3003931.ref009",
+   "doi": "",
+   "author": "WK Brooks",
+   "year": "1886",
+   "title": "The life history of the hydromedusae: a discussion of the origin of the medusae, and of the significance of metagenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "pbio.3003931.ref010",
+   "doi": "10.1111/j.1744-7410.2004.tb00139.x",
+   "author": "AC Marques",
+   "year": "2004",
+   "title": "Cladistic analysis of Medusozoa and cnidarian evolution",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "pbio.3003931.ref011",
+   "doi": "10.1016/j.celrep.2022.111370",
+   "author": "J Steger",
+   "year": "2022",
+   "title": "Single-cell transcriptomics identifies conserved regulators of neuroglandular lineages",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "pbio.3003931.ref012",
+   "doi": "10.1186/s12983-024-00529-z",
+   "author": "AG Cole",
+   "year": "2024",
+   "title": "Updated single cell reference atlas for the starlet anemone Nematostella vectensis",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "pbio.3003931.ref013",
+   "doi": "10.1016/j.cell.2018.05.019",
+   "author": "A Sebé-Pedrós",
+   "year": "2018",
+   "title": "Cnidarian cell type diversity and regulation revealed by whole-organism single-cell RNA-Seq",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "pbio.3003931.ref014",
+   "doi": "10.1111/j.1439-0469.1978.tb00919.x",
+   "author": "LV Salvini‑Plawen",
+   "year": "1978",
+   "title": "On the origin and evolution of the lower Metazoa",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "pbio.3003931.ref015",
+   "doi": "10.1126/science.aav9314",
+   "author": "S Siebert",
+   "year": "2019",
+   "title": "Stem cell differentiation trajectories in Hydra resolved at single-cell resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "pbio.3003931.ref016",
+   "doi": "10.1126/sciadv.abh1683",
+   "author": "T Chari",
+   "year": "2021",
+   "title": "Whole-animal multiplexed single-cell RNA-seq reveals transcriptional shifts across Clytia medusa cell types",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "pbio.3003931.ref017",
+   "doi": "10.1038/s41467-024-49848-z",
+   "author": "Z Dong",
+   "year": "2024",
+   "title": "Genomic and single-cell analyses reveal genetic signatures of swimming pattern and diapause strategy in jellyfish",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "pbio.3003931.ref018",
+   "doi": "10.1038/s41559-018-0719-8",
+   "author": "DA Gold",
+   "year": "2019",
+   "title": "The genome of the jellyfish Aurelia and the evolution of animal complexity",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "pbio.3003931.ref019",
+   "doi": "10.1016/j.cub.2013.12.003",
+   "author": "B Fuchs",
+   "year": "2014",
+   "title": "Regulation of polyp-to-jellyfish transition in Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "pbio.3003931.ref020",
+   "doi": "10.1186/s12864-015-1320-z",
+   "author": "V Brekhman",
+   "year": "2015",
+   "title": "Transcriptome profiling of the dynamic life cycle of the scypohozoan jellyfish Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "pbio.3003931.ref021",
+   "doi": "",
+   "author": "Y Kakinuma",
+   "year": "1975",
+   "title": "An experimental study of the life cycle and organ differentiation of Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "pbio.3003931.ref022",
+   "doi": "10.1007/s00427-009-0291-y",
+   "author": "N Nakanishi",
+   "year": "2009",
+   "title": "Development of the rhopalial nervous system in Aurelia sp.1 (Cnidaria, Scyphozoa)",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "pbio.3003931.ref023",
+   "doi": "10.1242/jeb.043687",
+   "author": "RA Satterlie",
+   "year": "2011",
+   "title": "Do jellyfish have central nervous systems?",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "pbio.3003931.ref024",
+   "doi": "",
+   "author": "FS Chia",
+   "year": "1984",
+   "title": "Ultrastructure of the neuromuscular system of the polyp of Aurelia aurita L., 1758 (Cnidaria, scyphozoa)",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "pbio.3003931.ref025",
+   "doi": "",
+   "author": "A Matsuno",
+   "year": "1982",
+   "title": "Electron microscopy on striated muscles in the ephyra of Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "pbio.3003931.ref026",
+   "doi": "10.1111/ivb.12260",
+   "author": "KL Zimmerman",
+   "year": "2019",
+   "title": "Organization of the subumbrellar musculature in the ephyra, juvenile, and adult stages of Aurelia aurita medusae",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "pbio.3003931.ref027",
+   "doi": "10.1152/jn.1983.50.3.671",
+   "author": "PA Anderson",
+   "year": "1983",
+   "title": "Action potential in neurons of motor nerve net of Cyanea (Coelenterata)",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "pbio.3003931.ref028",
+   "doi": "10.7554/elife.50084",
+   "author": "F Pallasdies",
+   "year": "2019",
+   "title": "From single neurons to behavior in the jellyfish Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "pbio.3003931.ref029",
+   "doi": "10.1111/j.1525-142x.2010.00427.x",
+   "author": "N Nakanishi",
+   "year": "2010",
+   "title": "Evolutionary origin of rhopalia: insights from cellular-level analyses of Otx and POU expression patterns in the developing rhopalial nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "pbio.3003931.ref030",
+   "doi": "",
+   "author": "Y Li",
+   "year": "2024",
+   "title": "Molecular and cellular basis of life cycle transition provides new insights into ecological adaptation in jellyfish",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "pbio.3003931.ref031",
+   "doi": "10.1093/icb/5.3.465",
+   "author": "LM Passano",
+   "year": "1965",
+   "title": "Pacemakers and activity patterns in medusae: homage to Romanes",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "pbio.3003931.ref032",
+   "doi": "10.1038/193899a0",
+   "author": "GA Horridge",
+   "year": "1962",
+   "title": "Naked axons and symmetrical synapses in an elementary nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "pbio.3003931.ref033",
+   "doi": "10.1242/jeb.32.4.636",
+   "author": "GA Horridge",
+   "year": "1955",
+   "title": "The nerves and muscles of medusae",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "pbio.3003931.ref034",
+   "doi": "",
+   "author": "GJ Romanes",
+   "year": "1885",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "pbio.3003931.ref035",
+   "doi": "10.1016/s1095-6433(99)00009-4",
+   "author": "M Sakagucki",
+   "year": "1999",
+   "title": "The presence and distribution of RFamide-like immunoreactive nerve fibers in scyphistomae of Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "pbio.3003931.ref036",
+   "doi": "10.1038/s41559-017-0285-5",
+   "author": "PRH Steinmetz",
+   "year": "2017",
+   "title": "Gut-like ectodermal tissue in a sea anemone challenges germ layer homology",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "pbio.3003931.ref037",
+   "doi": "10.1016/j.toxicon.2019.12.155",
+   "author": "N Killi",
+   "year": "2020",
+   "title": "Nematocyst types and venom effects of Aurelia aurita and Velella velella from the Mediterranean Sea",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "pbio.3003931.ref038",
+   "doi": "10.1271/bbb.120076",
+   "author": "H Kuniyoshi",
+   "year": "2012",
+   "title": "Indomethacin induction of metamorphosis from the asexual stage to sexual stage in the moon jellyfish, Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "pbio.3003931.ref039",
+   "doi": "10.7554/elife.105319.3",
+   "author": "BG Bergheim",
+   "year": "2025",
+   "title": "Molecular dynamics of the matrisome across sea anemone life history",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "pbio.3003931.ref040",
+   "doi": "10.1387/ijdb.113472ab",
+   "author": "A Beckmann",
+   "year": "2012",
+   "title": "The nematocyst: a molecular map of the cnidarian stinging organelle",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "pbio.3003931.ref041",
+   "doi": "10.1242/dev.123745",
+   "author": "GS Richards",
+   "year": "2015",
+   "title": "Regulation of Nematostella neural progenitors by SoxB, Notch and bHLH genes",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "pbio.3003931.ref042",
+   "doi": "",
+   "author": "A Deryckere",
+   "year": "2021",
+   "title": "Identification of neural progenitor cells and their progeny reveals long distance migration in the developing octopus brain",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "pbio.3003931.ref043",
+   "doi": "10.1016/j.stemcr.2021.07.006",
+   "author": "H-C Lin",
+   "year": "2021",
+   "title": "NGN2 induces diverse neuron types from human pluripotency",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "pbio.3003931.ref044",
+   "doi": "10.1186/s12862-020-01636-1",
+   "author": "A Sur",
+   "year": "2020",
+   "title": "Investigating cellular and molecular mechanisms of neurogenesis in Capitella teleta sheds light on the ancestor of Annelida",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "pbio.3003931.ref045",
+   "doi": "10.1093/nar/gkaa1007",
+   "author": "AM Altenhoff",
+   "year": "2021",
+   "title": "OMA orthology in 2021: website overhaul, conserved isoforms, ancestral gene order and more",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "pbio.3003931.ref046",
+   "doi": "10.1038/s41592-019-0619-0",
+   "author": "I Korsunsky",
+   "year": "2019",
+   "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "pbio.3003931.ref047",
+   "doi": "10.1111/ede.12469",
+   "author": "NC Sierra",
+   "year": "2024",
+   "title": "The evolution of cnidarian stinging cells supports a Precambrian radiation of animal predators",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "pbio.3003931.ref048",
+   "doi": "10.1126/sciadv.abi7109",
+   "author": "O Tournière",
+   "year": "2022",
+   "title": "Insm1 -expressing neurons and secretory cells develop from a common pool of progenitors in the sea anemone Nematostella vectensis",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "pbio.3003931.ref049",
+   "doi": "10.1242/jcs.s3-97.37.59",
+   "author": "A Horridge",
+   "year": "1956",
+   "title": "The nervous system of the ephyra larva of Aurelia aurita",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "pbio.3003931.ref050",
+   "doi": "",
+   "author": "AG Cole",
+   "year": "2023",
+   "title": "Muscle cell-type diversification is driven by bHLH transcription factor expansion and extensive effector gene duplications",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "pbio.3003931.ref051",
+   "doi": "10.1038/nature11180",
+   "author": "PRH Steinmetz",
+   "year": "2012",
+   "title": "Independent evolution of striated muscles in cnidarians and bilaterians",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "pbio.3003931.ref052",
+   "doi": "",
+   "author": "T Brunet",
+   "year": "2016",
+   "title": "The evolutionary origin of bilaterian smooth and striated myocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "pbio.3003931.ref053",
+   "doi": "10.1073/pnas.0909148107",
+   "author": "E Renfer",
+   "year": "2010",
+   "title": "A muscle-specific transgenic reporter line of the sea anemone, Nematostella vectensis",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "pbio.3003931.ref054",
+   "doi": "10.1093/plankt/fbab060",
+   "author": "D Ottmann",
+   "year": "2021",
+   "title": "Ephyrae and metaephyrae of Pelagia noctiluca: stage determination, morphometry and shrinkage",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "pbio.3003931.ref055",
+   "doi": "10.1038/s41598-018-24817-x",
+   "author": "H Tanaka",
+   "year": "2018",
+   "title": "Smooth muscle-like Ca2+ -regulation of actin–myosin interaction in adult jellyfish striated muscle",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "pbio.3003931.ref056",
+   "doi": "10.1016/j.toxicon.2022.02.006",
+   "author": "X Li",
+   "year": "2022",
+   "title": "The medusa of Aurelia coerulea is similar to its polyp in molecular composition and different from the medusa of Stomolophus meleagris in toxicity",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "pbio.3003931.ref057",
+   "doi": "10.1186/s13227-015-0005-7",
+   "author": "RR Helm",
+   "year": "2015",
+   "title": "Comparative muscle development of scyphozoan jellyfish with simple and complex life cycles",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "pbio.3003931.ref058",
+   "doi": "10.1242/dev.204983",
+   "author": "H Morris Little",
+   "year": "2025",
+   "title": "A molecular, spatial and regulatory atlas of the Hydra vulgaris nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "pbio.3003931.ref059",
+   "doi": "",
+   "author": "A Bateman",
+   "year": "2023",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "pbio.3003931.ref060",
+   "doi": "10.1038/nrn874",
+   "author": "N Bertrand",
+   "year": "2002",
+   "title": "Proneural genes and the specification of neural cell types",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "pbio.3003931.ref061",
+   "doi": "10.1371/journal.pbio.2004979",
+   "author": "N Masoudi",
+   "year": "2018",
+   "title": "Unconventional function of an Achaete-Scute homolog as a terminal selector of nociceptive neuron identity",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "pbio.3003931.ref062",
+   "doi": "10.1242/dev.073221",
+   "author": "MJ Layden",
+   "year": "2012",
+   "title": "Nematostella vectensis achaete-scute homolog NvashA regulates embryonic ectodermal neurogenesis and represents an ancient component of the metazoan neural specification pathway",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "pbio.3003931.ref063",
+   "doi": "10.1073/pnas.2113701119",
+   "author": "LS Babonis",
+   "year": "2022",
+   "title": "A novel regulatory gene promotes novel cell fate by suppressing ancestral fate in the sea anemone Nematostella vectensis",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "pbio.3003931.ref064",
+   "doi": "10.1038/s41467-023-36615-9",
+   "author": "LS Babonis",
+   "year": "2023",
+   "title": "Single-cell atavism reveals an ancient mechanism of cell type diversification in a sea anemone",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "pbio.3003931.ref065",
+   "doi": "10.1242/dev.071902",
+   "author": "N Nakanishi",
+   "year": "2012",
+   "title": "Nervous systems of the sea anemone Nematostella vectensis are generated by ectoderm and endoderm and shaped by distinct mechanisms",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "pbio.3003931.ref066",
+   "doi": "10.1101/gr.277040.122",
+   "author": "JF Cazet",
+   "year": "2023",
+   "title": "A chromosome-scale epigenetic map of the Hydra genome reveals conserved regulators of cell state",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "pbio.3003931.ref067",
+   "doi": "10.1038/s41467-023-44080-7",
+   "author": "B Zimmermann",
+   "year": "2023",
+   "title": "Topological structures and syntenic conservation in sea anemone genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "pbio.3003931.ref068",
+   "doi": "10.1038/nature08830",
+   "author": "JA Chapman",
+   "year": "2010",
+   "title": "The dynamic genome of Hydra",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "pbio.3003931.ref069",
+   "doi": "10.1111/febs.14812",
+   "author": "M Hartl",
+   "year": "2019",
+   "title": "Differential regulation of myc homologs by Wnt/β-Catenin signaling in the early metazoan Hydra",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "pbio.3003931.ref070",
+   "doi": "10.1242/bio.20147005",
+   "author": "M Hartl",
+   "year": "2014",
+   "title": "Hydra myc2, a unique pre-bilaterian member of the myc gene family, is activated in cell proliferation and gametogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "pbio.3003931.ref071",
+   "doi": "10.1073/pnas.0911060107",
+   "author": "M Hartl",
+   "year": "2010",
+   "title": "Stem cell-specific activation of an ancestral myc protooncogene with conserved basic functions in the early metazoan Hydra",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "pbio.3003931.ref072",
+   "doi": "10.1073/pnas.2118763119",
+   "author": "M Pascual-Torner",
+   "year": "2022",
+   "title": "Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation.",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "pbio.3003931.ref073",
+   "doi": "10.1016/j.asd.2007.08.002",
+   "author": "TH Oakley",
+   "year": "2007",
+   "title": "Furcation, field-splitting, and the evolutionary origins of novelty in arthropod photoreceptors",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "pbio.3003931.ref074",
+   "doi": "10.1038/nrg.2016.127",
+   "author": "D Arendt",
+   "year": "2016",
+   "title": "The origin and evolution of cell types",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "pbio.3003931.ref075",
+   "doi": "",
+   "author": "K Kin",
+   "year": "2022",
+   "title": "Evolution of a novel cell type in Dictyostelia required gene duplication of a cudA-like transcription factor",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "pbio.3003931.ref076",
+   "doi": "10.1007/978-4-431-66982-1_34",
+   "author": "N Utsumi",
+   "year": "2001",
+   "title": "Comparison of the Structure and Expression of otx Genes between Ciona intestinalis and Halocynthia roretzi.",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "pbio.3003931.ref077",
+   "doi": "10.1007/978-4-431-66982-1",
+   "author": "H Sawada",
+   "year": "2001",
+   "title": "The biology of ascidians",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "pbio.3003931.ref078",
+   "doi": "10.1385/cbb:35:3:275",
+   "author": "CL Wang",
+   "year": "2001",
+   "title": "Caldesmon and smooth-muscle regulation",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "pbio.3003931.ref079",
+   "doi": "10.1152/advances.2003.27.4.201",
+   "author": "RC Webb",
+   "year": "2003",
+   "title": "Smooth muscle contraction and relaxation",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "pbio.3003931.ref080",
+   "doi": "10.1186/s13395-015-0046-6",
+   "author": "S Schiaffino",
+   "year": "2015",
+   "title": "Developmental myosins: expression patterns and functional significance",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "pbio.3003931.ref081",
+   "doi": "10.1242/jcs.112.8.1111",
+   "author": "A Almenar-Queralt",
+   "year": "1999",
+   "title": "Tropomodulin assembles early in myofibrillogenesis in chick skeletal muscle: evidence that thin filaments rearrange to form striated myofibrils",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "pbio.3003931.ref082",
+   "doi": "10.1038/s41559-019-0853-y",
+   "author": "K Khalturin",
+   "year": "2019",
+   "title": "Medusozoan genomes inform the evolution of the jellyfish body plan",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "pbio.3003931.ref083",
+   "doi": "10.1038/nature16994",
+   "author": "M Levin",
+   "year": "2016",
+   "title": "The mid-developmental transition and the evolution of animal body plans",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "pbio.3003931.ref084",
+   "doi": "",
+   "author": "S Scorrano",
+   "year": "2016",
+   "title": "Unmasking Aurelia species in the Mediterranean Sea: an integrative morphometric and molecular approach",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "pbio.3003931.ref085",
+   "doi": "10.7554/elife.70416",
+   "author": "P Paganos",
+   "year": "2021",
+   "title": "Single-cell RNA sequencing of the Strongylocentrotus purpuratus larva reveals the blueprint of major cell types and nervous system of a non-chordate deuterostome",
+   "unstructured": ""
+  },
+  {
+   "n": 86,
+   "key": "pbio.3003931.ref086",
+   "doi": "10.1093/bioinformatics/btn013",
+   "author": "M Stanke",
+   "year": "2008",
+   "title": "Using native and syntenically mapped cDNA alignments to improve de novo gene finding",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "pbio.3003931.ref087",
+   "doi": "",
+   "author": "H-M Zhang",
+   "year": "2012",
+   "title": "AnimalTFDB: a comprehensive animal transcription factor database",
+   "unstructured": ""
+  },
+  {
+   "n": 88,
+   "key": "pbio.3003931.ref088",
+   "doi": "10.1093/nar/gku887",
+   "author": "HM Zhang",
+   "year": "2015",
+   "title": "AnimalTFDB 2.0: a resource for expression, prediction and functional study of animal transcription factors",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "pbio.3003931.ref089",
+   "doi": "",
+   "author": "H Hu",
+   "year": "2019",
+   "title": "AnimalTFDB 3.0: a comprehensive resource for annotation and prediction of animal transcription factors",
+   "unstructured": ""
+  },
+  {
+   "n": 90,
+   "key": "pbio.3003931.ref090",
+   "doi": "",
+   "author": "WK Shen",
+   "year": "2023",
+   "title": "AnimalTFDB 4.0: a comprehensive animal transcription factor database updated with variation and expression annotations",
+   "unstructured": ""
+  },
+  {
+   "n": 91,
+   "key": "pbio.3003931.ref091",
+   "doi": "10.1016/j.cell.2019.05.031",
+   "author": "T Stuart",
+   "year": "2019",
+   "title": "Comprehensive Integration of Single-Cell Data",
+   "unstructured": ""
+  },
+  {
+   "n": 92,
+   "key": "pbio.3003931.ref092",
+   "doi": "",
+   "author": "Y Hao",
+   "year": "2021",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "unstructured": ""
+  },
+  {
+   "n": 93,
+   "key": "pbio.3003931.ref093",
+   "doi": "10.1038/nbt.4096",
+   "author": "A Butler",
+   "year": "2018",
+   "title": "Integrating single-cell transcriptomic data across different conditions, technologies, and species",
+   "unstructured": ""
+  },
+  {
+   "n": 94,
+   "key": "pbio.3003931.ref094",
+   "doi": "10.1186/s13059-019-1832-y",
+   "author": "DM Emms",
+   "year": "2019",
+   "title": "OrthoFinder: phylogenetic orthology inference for comparative genomics",
+   "unstructured": ""
+  },
+  {
+   "n": 95,
+   "key": "pbio.3003931.ref095",
+   "doi": "10.1016/j.ydbio.2017.11.015",
+   "author": "C Sinigaglia",
+   "year": "2018",
+   "title": "A safer, urea-based in situ hybridization method improves detection of gene expression in diverse animal species",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2051025382",
+   "doi": "10.1038/nature11125",
+   "title": "The mutational landscape of lethal castration-resistant prostate cancer",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Catherine S. Grasso",
+    "Yi-Mi Wu",
+    "Dan R. Robinson",
+    "Xuhong Cao",
+    "Saravana Mohan Dhanasekaran",
+    "Amjad P. Khan",
+    "Michael J. Quist",
+    "Xiaojun Jing",
+    "Robert J. Lonigro",
+    "John Chad Brenner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098937968",
+   "doi": "10.1093/bioinformatics/btn013",
+   "title": "Using native and syntenically mapped cDNA alignments to improve de novo gene finding",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mario Stanke",
+    "Mark Diekhans",
+    "Robert Baertsch",
+    "David H. Haussler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043655216",
+   "doi": "10.1038/nrn874",
+   "title": "Proneural genes and the specification of neural cell types",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nicolas Bertrand",
+    "Diogo S. Castro",
+    "François Guillemot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1916919897",
+   "doi": "10.1186/1471-2164-16-1",
+   "title": "Uncovering the novel characteristics of Asian honey bee, Apis cerana, by whole genome sequencing",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Doori Park",
+    "Je Won Jung",
+    "Beom‐Soon Choi",
+    "Murukarthick Jayakodi",
+    "Jeong‐Soo Lee",
+    "Jong-Sung Lim",
+    "Yeisoo Yu",
+    "Yong‐Soo Choi",
+    "Myeong-Lyeol Lee",
+    "Yoonseong Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2126984992",
+   "doi": "10.1152/advances.2003.27.4.201",
+   "title": "SMOOTH MUSCLE CONTRACTION AND RELAXATION",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert Clinton Webb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031493923",
+   "doi": "10.1038/nature08830",
+   "title": "The dynamic genome of Hydra",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jarrod Chapman",
+    "Ewen F. Kirkness",
+    "Oleg Simakov",
+    "Steven E. Hampson",
+    "Therese Mitros",
+    "Thomas Weinmaier",
+    "Thomas Rattei",
+    "Prakash G. Balasubramanian",
+    "Jon Borman",
+    "Dana Busam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150097277",
+   "doi": "10.1098/rspb.2009.0896",
+   "title": "Assessing the root of bilaterian animals with scalable phylogenomic methods",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Hejnol",
+    "Matthias Obst",
+    "Alexandros Stamatakis",
+    "Michael Ott",
+    "Greg W. Rouse",
+    "Gregory D. Edgecombe",
+    "Pedro Martínez",
+    "Jaume Baguñà",
+    "Xavier Bailly",
+    "Ulf Jondelius"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1573544812",
+   "doi": "10.1186/s13395-015-0046-6",
+   "title": "Developmental myosins: expression patterns and functional significance",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stefano Schiaffino",
+    "Alberto C. Rossi",
+    "Vika Smerdu",
+    "Leslie Anne Leinwand",
+    "Carlo Reggiani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016053029",
+   "doi": "10.1038/nature09676",
+   "title": "Acoelomorph flatworms are deuterostomes related to Xenoturbella",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hervé Philippe",
+    "Henner Brinkmann",
+    "Richard R. Copley",
+    "Leonid L. Moroz",
+    "Hiroaki Nakano",
+    "Albert J. Poustka",
+    "Andreas Wållberg",
+    "Kevin J. Peterson",
+    "Maximilian J. Telford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143245607",
+   "doi": "10.1080/10635150500433615",
+   "title": "Medusozoan Phylogeny and Character Evolution Clarified by New Large and Small Subunit rDNA Data and an Assessment of the Utility of Phylogenetic Mixture Models",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Allen Gilbert Collins",
+    "Peter Schuchert",
+    "António Carlos Marques",
+    "Thomas Jankowski",
+    "Mónica Medina",
+    "Bernd Schierwater"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075406901",
+   "doi": "10.1093/nar/gkr965",
+   "title": "AnimalTFDB: a comprehensive animal transcription factor database",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongmei Zhang",
+    "Hu Chen",
+    "Wei Liu",
+    "Hui Liu",
+    "Jing Gong",
+    "Hui Wang",
+    "A.-Y. Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2283570988",
+   "doi": "10.1038/nature16994",
+   "title": "The mid-developmental transition and the evolution of animal body plans",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michal Levin",
+    "Leon Anavy",
+    "Alison G. Cole",
+    "Eitan E. Winter",
+    "Natalia Mostov",
+    "Sally Khair",
+    "Naftalie Senderovich",
+    "Ekaterina Kovalev",
+    "David H. Silver",
+    "Martin Feder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135553161",
+   "doi": "10.1093/nar/gku887",
+   "title": "AnimalTFDB 2.0: a resource for expression, prediction and functional study of animal transcription factors",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongmei Zhang",
+    "Teng Liu",
+    "Chunjie Liu",
+    "Shuangyang Song",
+    "Xiantong Zhang",
+    "Wei Liu",
+    "Haibo Jia",
+    "Yu Xue",
+    "An‐Yuan Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1781393380",
+   "doi": "10.5962/bhl.title.116074",
+   "title": "Jelly-fish, star-fish, and sea urchins : being a research on primitive nervous systems",
+   "year": 1885,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "George John Romanes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042125299",
+   "doi": "10.1111/j.1744-7410.2004.tb00139.x",
+   "title": "Cladistic analysis of Medusozoa and cnidarian evolution",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "António Carlos Marques",
+    "Allen Gilbert Collins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005570641",
+   "doi": "10.1038/nature11180",
+   "title": "Independent evolution of striated muscles in cnidarians and bilaterians",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patrick R. H. Steinmetz",
+    "Johanna E. M. Kraus",
+    "Claire Larroux",
+    "Jörg U. Hammel",
+    "Annette Amon-Hassenzahl",
+    "Evelyn Houliston",
+    "Gert Wörheide",
+    "Michael Nickel",
+    "Bernard M. Degnan",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121064423",
+   "doi": "10.1139/z02-135",
+   "title": "The behavioral and developmental physiology of nematocysts",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gabriele Kass‐Simon",
+    "A. A. Scappaticci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1987798665",
+   "doi": "10.1016/j.cub.2013.12.003",
+   "title": "Regulation of Polyp-to-Jellyfish Transition in Aurelia aurita",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Björn Fuchs",
+    "Wei Wang",
+    "Simon Graspeuntner",
+    "Yizhu Li",
+    "Santiago Insua",
+    "Eva Herbst",
+    "Philipp Dirksen",
+    "Anna-Marei Böhm",
+    "Georg Hemmrich",
+    "Felix Sommer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020771624",
+   "doi": "10.1111/j.1439-0469.1978.tb00919.x",
+   "title": "On the origin and evolution of the lower Metazoa",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Luitfried v. Salvini-Plawen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160125070",
+   "doi": "10.1186/gb-2006-7-7-r64",
+   "title": "The cnidarian-bilaterian ancestor possessed at least 56 homeoboxes: evidence from the starlet sea anemone, Nematostella vectensis",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joseph F. Ryan",
+    "Patrick M. Burton",
+    "Maureen E. Mazza",
+    "Grace K Kwong",
+    "James C. Mullikin",
+    "John R. Finnerty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096081781",
+   "doi": "10.1242/dev.071902",
+   "title": "Nervous systems of the sea anemone Nematostella vectensis are generated by ectoderm and endoderm and shaped by distinct mechanisms",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nagayasu Nakanishi",
+    "Eduard Renfer",
+    "Ulrich Technau",
+    "Fabian Rentzsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081565890",
+   "doi": "10.1073/pnas.0909148107",
+   "title": "A muscle-specific transgenic reporter line of the sea anemone, Nematostella vectensis",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eduard Renfer",
+    "Annette Amon-Hassenzahl",
+    "Patrick R. H. Steinmetz",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139360357",
+   "doi": "10.1186/2041-9139-6-1",
+   "title": "The phylogenetic position of ctenophores and the origin(s) of nervous systems",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gáspár Jékely",
+    "Jordi Paps",
+    "Claus Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973364966",
+   "doi": "10.1387/ijdb.113472ab",
+   "title": "The Nematocyst: a molecular map of the Cnidarian stinging organelle",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anna Beckmann",
+    "Suat Özbek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2013277361",
+   "doi": "10.1242/jeb.043687",
+   "title": "Do jellyfish have central nervous systems?",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Satterlie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2034949556",
+   "doi": "10.1073/pnas.0911060107",
+   "title": "Stem cell-specific activation of an ancestral myc protooncogene with conserved basic functions in the early metazoan Hydra",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Markus Hartl",
+    "Anna‐Maria Mitterstiller",
+    "Taras Valovka",
+    "Kathrin Breuker",
+    "Bert Hobmayer",
+    "Klaus Bister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121150700",
+   "doi": "10.1186/s12864-015-1320-z",
+   "title": "Transcriptome profiling of the dynamic life cycle of the scypohozoan jellyfish Aurelia aurita",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vera Brekhman",
+    "Assaf Malik",
+    "Brian J. Haas",
+    "Noa Sher",
+    "Tamar Lotan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087106852",
+   "doi": "10.1242/dev.073221",
+   "title": "Nematostella vectensis achaete-scute homolog NvashA regulates embryonic ectodermal neurogenesis and represents an ancient component of the metazoan neural specification pathway",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael J. Layden",
+    "Michiel Boekhout",
+    "Mark Q. Martindale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048824688",
+   "doi": "10.1093/icb/5.3.465",
+   "title": "PACEMAKERS AND ACTIVITY PATTERNS IN MEDUSAE: HOMAGE TO ROMANES",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "L. M. Passano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2177494588",
+   "doi": "10.1242/dev.123745",
+   "title": "Regulation of Nematostella neural progenitors by SoxB, Notch and bHLH genes",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gemma S. Richards",
+    "Fabian Rentzsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140695914",
+   "doi": "10.1242/jeb.33.2.366",
+   "title": "The Nerves and Muscles of Medusae",
+   "year": 1956,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George Adrian Horridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130265627",
+   "doi": "10.1038/193899a0",
+   "title": "Naked Axons and Symmetrical Synapses in an Elementary Nervous System",
+   "year": 1962,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George Adrian Horridge",
+    "David M. F. Chapman",
+    "B. Mackay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161665021",
+   "doi": "10.1242/jcs.s3-97.37.59",
+   "title": "The Nervous System of the Ephyra Larva of Aurellia aurita",
+   "year": 1956,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George Adrian Horridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139771463",
+   "doi": "10.1007/s00427-009-0291-y",
+   "title": "Development of the rhopalial nervous system in Aurelia sp.1 (Cnidaria, Scyphozoa)",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nagayasu Nakanishi",
+    "Volker Hartenstein",
+    "David K. Jacobs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1603019649",
+   "doi": "10.1186/s13227-015-0017-3",
+   "title": "Adoption of conserved developmental genes in development and origin of the medusa body plan",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johanna E. M. Kraus",
+    "David Fredman",
+    "Wei Wang",
+    "Konstantin Khalturin",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141832377",
+   "doi": "10.1385/cbb:35:3:275",
+   "title": "Caldesmon and Smooth-Muscle Regulation",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "C.-L. Albert Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163040050",
+   "doi": "10.1002/jmor.1051800108",
+   "title": "Ultrastructure of the neuromuscular system of the polyp of Aurelia aurita L., 1758 (Cnidaria, scyphozoa)",
+   "year": 1984,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fu‐Shiang Chia",
+    "Helen M. Amerongen",
+    "Daniel J. Peteya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160613817",
+   "doi": "10.1242/jcs.112.8.1111",
+   "title": "Tropomodulin assembles early in myofibrillogenesis in chick skeletal muscle: evidence that thin filaments rearrange to form striated myofibrils",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Angels Almenar‐Queralt",
+    "Carol C. Gregorio",
+    "Velia M. Fowler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170015456",
+   "doi": "10.1111/j.1525-142x.2010.00427.x",
+   "title": "Evolutionary origin of rhopalia: insights from cellular‐level analyses of Otx and POU expression patterns in the developing rhopalial nervous system",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nagayasu Nakanishi",
+    "David Yuan",
+    "Volker Hartenstein",
+    "David K. Jacobs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2327358053",
+   "doi": "10.1152/jn.1983.50.3.671",
+   "title": "Action potential in neurons of motor nerve net of Cyanea (Coelenterata)",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter A. V. Anderson",
+    "W. E. Schwab"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999566421",
+   "doi": "10.1271/bbb.120076",
+   "title": "Indomethacin Induction of Metamorphosis from the Asexual Stage to Sexual Stage in the Moon Jellyfish,Aurelia aurita",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hisato Kuniyoshi",
+    "Izumi OKUMURA",
+    "Rie Kuroda",
+    "Natsumi Tsujita",
+    "Kenji Arakawa",
+    "Jun Shoji",
+    "Tamio Saito",
+    "Hiroyuki Osada"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135906307",
+   "doi": "10.1186/s13227-015-0005-7",
+   "title": "Comparative muscle development of scyphozoan jellyfish with simple and complex life cycles",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rebecca R. Helm",
+    "Stefano Tiozzo",
+    "Martin K. S. Lilley",
+    "Fabien Lombard",
+    "Casey W. Dunn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2415394399",
+   "doi": "10.1086/bblv226n1p29",
+   "title": "Organization of the Ectodermal Nervous Structures in Jellyfish: Scyphomedusae",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Satterlie",
+    "Justin M. Eichinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2157906707",
+   "doi": "10.1242/bio.20147005",
+   "title": "Hydra myc2, a unique pre-bilaterian member of the myc gene family, is activated in cell proliferation and gametogenesis",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Markus Hartl",
+    "Stella M.K. Glasauer",
+    "Taras Valovka",
+    "Kathrin Breuker",
+    "Bert Hobmayer",
+    "Klaus Bister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2077068888",
+   "doi": "10.1016/j.asd.2007.08.002",
+   "title": "Furcation, field-splitting, and the evolutionary origins of novelty in arthropod photoreceptors",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Todd H. Oakley",
+    "David C. Plachetzki",
+    "Ajna S. Rivera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100422551",
+   "doi": "10.1242/jeb.32.4.636",
+   "title": "The Nerves and Muscles of Medusae",
+   "year": 1955,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George Adrian Horridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2479134878",
+   "doi": "10.1007/978-4-431-66982-1",
+   "title": "The Biology of Ascidians",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hitoshi Sawada",
+    "Hideyoshi Yokosawa",
+    "Charles C. Lambert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001859419",
+   "doi": "10.1016/s1095-6433(99)00009-4",
+   "title": "The presence and distribution of RFamide-like immunoreactive nerve fibers in scyphistomae of Aurelia aurita",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Masahiko Sakaguchi",
+    "Yuki Imai",
+    "Satoshi Nomoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W226329202",
+   "doi": "",
+   "title": "Electron microscopy on striated muscles in the ephyra of Aurelia aurita.",
+   "year": 1982,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "松野",
+    "哲朗 久松"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167624863",
+   "doi": "10.1007/978-4-431-66982-1_34",
+   "title": "Comparison of the Structure and Expression of otx Genes between Ciona intestinalis and Halocynthia roretzi",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nanami Utsumi",
+    "Hidetoshi Saiga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164692211",
+   "doi": "10.1016/j.cell.2021.04.048",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Stephanie Hao",
+    "Erica Andersen‐Nissen",
+    "William M. Mauck",
+    "Shiwei Zheng",
+    "Andrew Butler",
+    "Madeline J. Lee",
+    "Aaron J. Wilk",
+    "Charlotte A. Darby",
+    "Michael A. Zager"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949177718",
+   "doi": "10.1016/j.cell.2019.05.031",
+   "title": "Comprehensive Integration of Single-Cell Data",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tim Stuart",
+    "Andrew Butler",
+    "Paul Hoffman",
+    "Christoph Hafemeister",
+    "Efthymia Papalexi",
+    "William M. Mauck",
+    "Yuhan Hao",
+    "Marlon Stoeckius",
+    "Peter Smibert",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794480084",
+   "doi": "10.1038/nbt.4096",
+   "title": "Integrating single-cell transcriptomic data across different conditions, technologies, and species",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew Butler",
+    "Paul Hoffman",
+    "Peter Smibert",
+    "Efthymia Papalexi",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984472267",
+   "doi": "10.1038/s41592-019-0619-0",
+   "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ilya Korsunsky",
+    "Nghia Millard",
+    "Jean Fan",
+    "Kamil Slowikowski",
+    "Fan Zhang",
+    "Kevin Wei",
+    "Yuriy Baglaenko",
+    "Michael B. Brenner",
+    "Po‐Ru Loh",
+    "Soumya Raychaudhuri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309506674",
+   "doi": "10.1093/nar/gkac1052",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alex G. Bateman",
+    "Maria Jesus Martin",
+    "Sandra E. Orchard",
+    "Michele Magrane",
+    "Shadab Ahmad",
+    "Emanuele Alpi",
+    "Emily Bowler-Barnett",
+    "Ramona Britto",
+    "Hema Bye‐A‐Jee",
+    "Austra Cukura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2988396470",
+   "doi": "10.1186/s13059-019-1832-y",
+   "title": "OrthoFinder: phylogenetic orthology inference for comparative genomics",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Emms",
+    "Steven L. Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2795091386",
+   "doi": "10.1038/s41598-018-23276-8",
+   "title": "Three-dimensional Epigenome Statistical Model: Genome-wide Chromatin Looping Prediction",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ziad Al Bkhetan",
+    "Dariusz M. Plewczynski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2553676377",
+   "doi": "10.1038/nrg.2016.127",
+   "title": "The origin and evolution of cell types",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Detlev Arendt",
+    "Jacob M. Musser",
+    "Clare V. H. Baker",
+    "Aviv Bergman",
+    "Constance L. Cepko",
+    "Douglas H. Erwin",
+    "Mihaela Pavličev",
+    "Gerhard Schlosser",
+    "Stefanie Widder",
+    "Manfred D. Laubichler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2891678790",
+   "doi": "10.1093/nar/gky822",
+   "title": "AnimalTFDB 3.0: a comprehensive resource for annotation and prediction of animal transcription factors",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hui Hu",
+    "Ya‐Ru Miao",
+    "Long-Hao Jia",
+    "Qing-Yang Yu",
+    "Qiong Zhang",
+    "An‐Yuan Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4316511358",
+   "doi": "10.1038/s41467-022-35677-5",
+   "title": "Quantifying the local adaptive landscape of a nascent bacterial community",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joao A Ascensao",
+    "Kelly M. Wetmore",
+    "Benjamin H. Good",
+    "Adam P. Arkin",
+    "Oskar Hallatschek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963806890",
+   "doi": "10.1126/science.aav9314",
+   "title": "Stem cell differentiation trajectories in Hydra resolved at single-cell resolution",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stefan Siebert",
+    "Jeffrey A. Farrell",
+    "Jack F. Cazet",
+    "Yashodara Abeykoon",
+    "Abby S. Primack",
+    "Christine E. Schnitzler",
+    "Celina E. Juliano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307034884",
+   "doi": "10.1093/nar/gkac907",
+   "title": "AnimalTFDB 4.0: a comprehensive animal transcription factor database updated with variation and expression annotations",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wen‐Kang Shen",
+    "Si‐Yi Chen",
+    "Zi-Quan Gan",
+    "Yuzhu Zhang",
+    "Tao Yue",
+    "Miaomiao Chen",
+    "Yu Xue",
+    "Hui Hu",
+    "An‐Yuan Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2807587036",
+   "doi": "10.1016/j.cell.2018.05.019",
+   "title": "Cnidarian Cell Type Diversity and Regulation Revealed by Whole-Organism Single-Cell RNA-Seq",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arnau Sebé-Pedrós",
+    "Baptiste Saudemont",
+    "Elad Chomsky",
+    "Flora Plessier",
+    "Marie-Pierre Mailhé",
+    "Justine Renno",
+    "Yann Loe-Mie",
+    "Aviezer Lifshitz",
+    "Zohar Mukamel",
+    "Sandrine Schmutz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105512395",
+   "doi": "10.1093/nar/gkaa1007",
+   "title": "OMA orthology in 2021: website overhaul, conserved isoforms, ancestral gene order and more",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adrian Altenhoff",
+    "Clément Marie Train",
+    "Kimberly J. Gilbert",
+    "Ishita Mediratta",
+    "Tarcisio Mendes de Farias",
+    "David Moi",
+    "Yannis Nevers",
+    "Hale-Seda Radoykova",
+    "Victor Rossier",
+    "Alex Warwick Vesztrocy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389676068",
+   "doi": "10.1038/s41467-023-44080-7",
+   "title": "Topological structures and syntenic conservation in sea anemone genomes",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bob Zimmermann",
+    "Juan D. Montenegro",
+    "Sofia M. C. Robb",
+    "Robin Fropf",
+    "Lukas Weilguny",
+    "Shuonan He",
+    "Shiyuan Chen",
+    "Jessica Lovegrove‐Walsh",
+    "Eric M. Hill",
+    "Cheng‐Yi Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3192244932",
+   "doi": "10.1016/j.stemcr.2021.07.006",
+   "title": "NGN2 induces diverse neuron types from human pluripotency",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hsiu‐Chuan Lin",
+    "Zhisong He",
+    "Sebastian Ebert",
+    "Maria Schörnig",
+    "Małgorzata Santel",
+    "Marina Nikolova",
+    "Anne Weigert",
+    "Wulf Hevers",
+    "Nael Nadif Kasri",
+    "Elena Taverna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2755410496",
+   "doi": "10.1038/s41559-017-0285-5",
+   "title": "Gut-like ectodermal tissue in a sea anemone challenges germ layer homology",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patrick R. H. Steinmetz",
+    "Andy J. Aman",
+    "Johanna E. M. Kraus",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2940358008",
+   "doi": "10.1038/s41559-019-0853-y",
+   "title": "Medusozoan genomes inform the evolution of the jellyfish body plan",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Konstantin Khalturin",
+    "Chuya Shinzato",
+    "Maria Khalturina",
+    "Mayuko Hamada",
+    "Manabu Fujie",
+    "Ryo Koyanagi",
+    "Miyuki Kanda",
+    "Hiroki Goto",
+    "Friederike Anton‐Erxleben",
+    "Masaya Toyokawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902940861",
+   "doi": "10.1038/s41559-018-0719-8",
+   "title": "The genome of the jellyfish Aurelia and the evolution of animal complexity",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David A. Gold",
+    "Takeo Katsuki",
+    "Yang Li",
+    "Xifeng Yan",
+    "Michael Regulski",
+    "David Ibberson",
+    "Thomas W. Holstein",
+    "Robert E. Steele",
+    "David K. Jacobs",
+    "Ralph J. Greenspan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3215588768",
+   "doi": "10.1126/sciadv.abh1683",
+   "title": "Whole-animal multiplexed single-cell RNA-seq reveals transcriptional shifts across Clytia medusa cell types",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tara Chari",
+    "Brandon Weissbourd",
+    "Jase Gehring",
+    "Anna Ferraioli",
+    "Lucas Leclère",
+    "Makenna Herl",
+    "Fan Gao",
+    "Sandra Chevalier",
+    "Richard R. Copley",
+    "Evelyn Houliston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296801443",
+   "doi": "10.1016/j.celrep.2022.111370",
+   "title": "Single-cell transcriptomics identifies conserved regulators of neuroglandular lineages",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julia Steger",
+    "Alison G. Cole",
+    "Andreas Denner",
+    "Tatiana S. Lebedeva",
+    "Grigory Genikhovich",
+    "Alexander Ries",
+    "Robert Reischl",
+    "Elisabeth Taudes",
+    "Mark Lassnig",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4316036485",
+   "doi": "10.1101/gr.277040.122",
+   "title": "A chromosome-scale epigenetic map of the Hydra genome reveals conserved regulators of cell state",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jack F. Cazet",
+    "Stefan Siebert",
+    "Hannah Morris Little",
+    "Philip Bertemes",
+    "Abby S. Primack",
+    "Peter Ladurner",
+    "Matthias Achrainer",
+    "Mark T. Fredriksen",
+    "R. Travis Moreland",
+    "Sumeeta Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2802087462",
+   "doi": "10.1111/brv.12393",
+   "title": "Evolution and development of scyphozoan jellyfish",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rebecca R. Helm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2481000200",
+   "doi": "10.7554/elife.19607",
+   "title": "The evolutionary origin of bilaterian smooth and striated myocytes",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thibaut Brunet",
+    "Antje Fischer",
+    "Patrick R. H. Steinmetz",
+    "Antonella Lauri",
+    "Paola Bertucci",
+    "Detlev Arendt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216306105",
+   "doi": "10.7554/elife.70416",
+   "title": "Single-cell RNA sequencing of the Strongylocentrotus purpuratus larva reveals the blueprint of major cell types and nervous system of a non-chordate deuterostome",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Periklis Paganos",
+    "Danila Voronov",
+    "Jacob M. Musser",
+    "Detlev Arendt",
+    "Maria Ina Arnone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293484733",
+   "doi": "10.1073/pnas.2118763119",
+   "title": "Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Maria Pascual-Torner",
+    "Dido Carrero",
+    "José G Pérez-Silva",
+    "Diana Álvarez-Puente",
+    "David Roiz‐Valle",
+    "Gabriel Bretones",
+    "David Rodríguez",
+    "Daniel Maeso",
+    "Elena Mateo-González",
+    "Yaiza Español"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225819672",
+   "doi": "10.1126/sciadv.abm8804",
+   "title": "Structural basis for C-type inactivation in a Shaker family voltage-gated K + channel",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ravikumar Reddi",
+    "Kimberly I. Matulef",
+    "Erika A. Riederer",
+    "Matthew R. Whorton",
+    "Francis I. Valiyaveetil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949499461",
+   "doi": "10.1016/j.ydbio.2017.11.015",
+   "title": "A safer, urea-based in situ hybridization method improves detection of gene expression in diverse animal species",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Chiara Sinigaglia",
+    "Daniel J. Thiel",
+    "Andreas Hejnol",
+    "Evelyn Houliston",
+    "Lucas Leclère"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2536837901",
+   "doi": "10.1111/zoj.12494",
+   "title": "Unmasking Aurelia species in the Mediterranean Sea: an integrative morphometric and molecular approach",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Simonetta Scorrano",
+    "Giorgio Aglieri",
+    "Ferdinando Boero",
+    "Michael N Dawson",
+    "Stefano Piraino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014772166",
+   "doi": "10.1016/j.celrep.2020.03.031",
+   "title": "NvPOU4/Brain3 Functions as a Terminal Selector Gene in the Nervous System of the Cnidarian Nematostella vectensis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Océane Tournière",
+    "David Dolan",
+    "Gemma S. Richards",
+    "Kartik Sunagar",
+    "Yaara Y. Columbus-Shenkar",
+    "Yehu Moran",
+    "Fabian Rentzsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321083602",
+   "doi": "10.1038/s41467-023-36615-9",
+   "title": "Single-cell atavism reveals an ancient mechanism of cell type diversification in a sea anemone",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Leslie S. Babonis",
+    "Camille Enjolras",
+    "Abigail Reft",
+    "Brent M. Foster",
+    "Fredrik Hugosson",
+    "Joseph F. Ryan",
+    "Marymegan Daly",
+    "Mark Q. Martindale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2960802073",
+   "doi": "10.7554/elife.50084",
+   "title": "From single neurons to behavior in the jellyfish Aurelia aurita",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fabian Pallasdies",
+    "Sven Goedeke",
+    "Wilhelm Braun",
+    "Raoul-Martin Memmesheimer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195341518",
+   "doi": "10.7554/elife.69161",
+   "title": "Identification of neural progenitor cells and their progeny reveals long distance migration in the developing octopus brain",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Astrid Deryckere",
+    "Ruth Styfhals",
+    "Ali M. Elagoz",
+    "Gregory E. Maes",
+    "Eve Seuntjens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225270856",
+   "doi": "10.1073/pnas.2113701119",
+   "title": "A novel regulatory gene promotes novel cell fate by suppressing ancestral fate in the sea anemone Nematostella vectensis",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Leslie S. Babonis",
+    "Camille Enjolras",
+    "Joseph F. Ryan",
+    "Mark Q. Martindale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4361285760",
+   "doi": "10.1038/s41467-023-37220-6",
+   "title": "Muscle cell-type diversification is driven by bHLH transcription factor expansion and extensive effector gene duplications",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alison G. Cole",
+    "Stefan M. Jahnel",
+    "Sabrina Kaul",
+    "Julia Steger",
+    "Julia Hagauer",
+    "Andreas Denner",
+    "Patricio Ferrer Murguia",
+    "Elisabeth Taudes",
+    "Bob Zimmermann",
+    "Robert Reischl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3092063858",
+   "doi": "10.1186/s12862-020-01701-9",
+   "title": "Mitochondrial DNAs provide insight into trypanosome phylogeny and molecular evolution",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chris Kay",
+    "Tom A. Williams",
+    "Wendy C Gibson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226191879",
+   "doi": "10.1126/sciadv.abi7109",
+   "title": "Insm1 -expressing neurons and secretory cells develop from a common pool of progenitors in the sea anemone Nematostella vectensis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Océane Tournière",
+    "James M. Gahan",
+    "Henriette Busengdal",
+    "Natascha Bartsch",
+    "Fabian Rentzsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799941240",
+   "doi": "10.1371/journal.pbio.2004979",
+   "title": "Unconventional function of an Achaete-Scute homolog as a terminal selector of nociceptive neuron identity",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Neda Masoudi",
+    "Saeed Tavazoie",
+    "Lori Glenwinkel",
+    "Leesun Ryu",
+    "Kyuhyung Kim",
+    "Oliver Hobert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120371845",
+   "doi": "10.1098/rspb.2020.2494",
+   "title": "The most efficient metazoan swimmer creates a ‘virtual wall’ to enhance performance",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brad J. Gemmell",
+    "Kevin T. Du Clos",
+    "Sean P. Colin",
+    "Kelly Rakow Sutherland",
+    "John H. Costello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376601517",
+   "doi": "10.1093/icb/icad034",
+   "title": "Marine Invertebrates One Cell at A Time: Insights from Single-Cell Analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paul A. Bump",
+    "Lauren Lubeck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922160423",
+   "doi": "10.1111/febs.14812",
+   "title": "Differential regulation of myc homologs by Wnt/β‐Catenin signaling in the early metazoan Hydra",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Markus Hartl",
+    "Stella M.K. Glasauer",
+    "Sabine Gufler",
+    "Andrea Raffeiner",
+    "Kane Puglisi",
+    "Kathrin Breuker",
+    "Klaus Bister",
+    "Bert Hobmayer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949314926",
+   "doi": "10.1371/journal.pbio.2002580",
+   "title": "Degenerate time-dependent network dynamics anticipate seizures in human epileptic brain",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adrià Tauste Campo",
+    "Alessandro Príncipe",
+    "Miguel Ley",
+    "Rodrigo Rocamora",
+    "Gustavo Deco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803942438",
+   "doi": "10.1038/s41598-018-24817-x",
+   "title": "Smooth muscle-like Ca2+-regulation of actin–myosin interaction in adult jellyfish striated muscle",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hiroyuki Tanaka",
+    "Shiori Ishimaru",
+    "Yasuhiro Nagatsuka",
+    "Keisuke Ohashi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998428710",
+   "doi": "10.1016/j.toxicon.2019.12.155",
+   "title": "Nematocyst types and venom effects of Aurelia aurita and Velella velella from the Mediterranean Sea",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nurçin Killi",
+    "Guido Bonello",
+    "Gian Luigi Mariottini",
+    "Patrizia Pardini",
+    "Marina Pozzolini",
+    "Sibel Cengiz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213223147",
+   "doi": "10.1016/j.toxicon.2022.02.006",
+   "title": "The medusa of Aurelia coerulea is similar to its polyp in molecular composition and different from the medusa of Stomolophus meleagris in toxicity",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaoya Li",
+    "Xueqi Ma",
+    "Xintong Chen",
+    "Tingfang Wang",
+    "Qing Liu",
+    "Yongfang Wang",
+    "Zhezhe Li",
+    "Juan Höfer",
+    "Fangbing Li",
+    "Liang Xiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3042940930",
+   "doi": "10.1186/s12862-020-01636-1",
+   "title": "Investigating cellular and molecular mechanisms of neurogenesis in Capitella teleta sheds light on the ancestor of Annelida",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Abhinav Sur",
+    "Ashley Renfro",
+    "Philip J. Bergmann",
+    "Néva P. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3161509288",
+   "doi": "10.1146/annurev-biodatasci-092820-031008",
+   "title": "Single-Cell Analysis for Whole-Organism Datasets",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Angela Oliveira Pisco",
+    "Bruno M. Tojo",
+    "Aaron McGeever"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200429334",
+   "doi": "10.1016/j.cub.2021.11.047",
+   "title": "Evolution of a novel cell type in Dictyostelia required gene duplication of a cudA-like transcription factor",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Koryu Kin",
+    "Zhi-Hui Chen",
+    "Gillian Forbes",
+    "Pauline Schaap"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969621325",
+   "doi": "10.1111/ivb.12260",
+   "title": "Organization of the subumbrellar musculature in the ephyra, juvenile, and adult stages of Aurelia aurita Medusae",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Keeley L. Zimmerman",
+    "Armin D. Jamshidi",
+    "Andreana Buckenberger",
+    "Richard A. Satterlie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196697137",
+   "doi": "10.1093/plankt/fbab060",
+   "title": "Ephyrae and metaephyrae of Pelagia noctiluca: stage determination, morphometry and shrinkage",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel Ottmann",
+    "Laura Leyva",
+    "Patricia Reglero",
+    "Laura Prieto",
+    "Itziar Álvarez-Ellacuria"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392925790",
+   "doi": "10.1186/s12983-024-00529-z",
+   "title": "Updated single cell reference atlas for the starlet anemone Nematostella vectensis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alison G. Cole",
+    "Julia Steger",
+    "Julia Hagauer",
+    "Andreas Denner",
+    "Patricio Ferrer Murguia",
+    "Paul Knabl",
+    "Sanjay Narayanaswamy",
+    "Brittney D Wick",
+    "Juan D. Montenegro",
+    "Ulrich Technau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415033353",
+   "doi": "10.1242/dev.204983",
+   "title": "A molecular, spatial and regulatory atlas of the Hydra vulgaris nervous system",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hannah Morris Little",
+    "Abby S. Primack",
+    "Jennifer Tsverov",
+    "Michael P. Nunneley",
+    "Susanne Mühlbauer",
+    "Ben D. Cox",
+    "Christina Busse",
+    "Sandra Schneid",
+    "Amber Louwagie",
+    "Jack F. Cazet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7146709084",
+   "doi": "",
+   "title": "AN EXPERIMENTAL STUDY OF THE LIFE CYCLE AND ORGAN DIFFERENTIATION OF AURELIA AURITA LAMARCK",
+   "year": 1975,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yoshiko Kakinuma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415478465",
+   "doi": "10.7554/elife.105319.3",
+   "title": "Molecular dynamics of the matrisome across sea anemone life history",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bruno Gideon Bergheim",
+    "Alison G. Cole",
+    "Mandy Rettel",
+    "Frank Stein",
+    "Stefan Redl",
+    "Michael W. Hess",
+    "Aissam Ikmi",
+    "Suat Özbek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400656876",
+   "doi": "10.1038/s41467-024-49848-z",
+   "title": "Genomic and single-cell analyses reveal genetic signatures of swimming pattern and diapause strategy in jellyfish",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhijun Dong",
+    "Fanghan Wang",
+    "Yali Liu",
+    "Yongxue Li",
+    "Haiyan Yu",
+    "Saijun Peng",
+    "Tingting Sun",
+    "Meng Qu",
+    "Ke Wei Sun",
+    "Lei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390985377",
+   "doi": "10.1111/ede.12469",
+   "title": "The evolution of cnidarian stinging cells supports a Precambrian radiation of animal predators",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Noémie C. Sierra",
+    "David A. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392779680",
+   "doi": "10.59717/j.xinn-geo.2024.100063",
+   "title": "Molecular and cellular basis of life cycle transition provides new insights into ecological adaptation in jellyfish",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongxue Li",
+    "Saijun Peng",
+    "Yali Liu",
+    "Ke Wei Sun",
+    "Longjun Wu",
+    "Zhangyi Yu",
+    "Kai He",
+    "Yuanqing Ma",
+    "Fanghan Wang",
+    "Pengzhen Xu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2394 @@
+{
+ "doi": "10.1371/journal.pbio.3003976",
+ "key": "10.1371_journal.pbio.3003976",
+ "field": "biology",
+ "journal": "PLOS BIOLOGY",
+ "title": "The distribution of fitness effects of nonsynonymous mutations varies phylogenetically across animals",
+ "publication_date": "2026-09-08",
+ "authors": [
+  "Meixi Lin",
+  "Sneha Chakraborty",
+  "Carlos Eduardo G. Amorim",
+  "Sergio F. Nigenda‐Morales",
+  "Annabel C. Beichman",
+  "Paulina G. Nuñez-Valencia",
+  "Jonathan C. Mah",
+  "Jacqueline A. Robinson",
+  "Christopher C. Kyriazis",
+  "Christian D. Huber",
+  "Andrew E. Webb",
+  "Sarah D. Kocher",
+  "Frederick I. Archer",
+  "Andrés Moreno‐Estrada",
+  "Robert K. Wayne",
+  "Kirk E. Lohmueller"
+ ],
+ "openalex_id": "https://openalex.org/W7211937203",
+ "publisher": "Public Library of Science (PLoS)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13592725",
+ "words": 13159,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "pbio.3003976.ref001",
+   "text": "1 Eyre-Walker A , Keightley PD . The distribution of fitness effects of new mutations . Nat Rev Genet . 2007 ; 8 ( 8 ): 610 – 8 . doi: 10.1038/nrg2146 17637733",
+   "doi": "10.1038/nrg2146"
+  },
+  {
+   "id": "pbio.3003976.ref002",
+   "text": "2 Eyre-Walker A . Genetic architecture of a complex trait and its implications for fitness and genome-wide association studies . Proc Natl Acad Sci USA . 2010 ; 107 (suppl_1): 1752 – 6 . doi: 10.1073/pnas.0906182107 PMC2868283 20133822",
+   "doi": "10.1073/pnas.0906182107"
+  },
+  {
+   "id": "pbio.3003976.ref003",
+   "text": "3 Chen J , Bataillon T , Glémin S , Lascoux M . What does the distribution of fitness effects of new mutations reflect? Insights from plants . New Phytol . 2022 ; 233 ( 4 ): 1613 – 9 . doi: 10.1111/nph.17826 34704271",
+   "doi": "10.1111/nph.17826"
+  },
+  {
+   "id": "pbio.3003976.ref004",
+   "text": "4 Johri P , Charlesworth B , Jensen JD . Toward an evolutionarily appropriate null model: jointly inferring demography and purifying selection . Genetics . 2020 ; 215 ( 1 ): 173 – 92 . doi: 10.1534/genetics.119.303002 32152045 PMC7198275",
+   "doi": "10.1534/genetics.119.303002"
+  },
+  {
+   "id": "pbio.3003976.ref005",
+   "text": "5 Robinson J , Kyriazis CC , Yuan SC , Lohmueller KE . Deleterious variation in natural populations and implications for conservation genetics . Annu Rev Anim Biosci . 2023 ; 11 : 93 – 114 . doi: 10.1146/annurev-animal-080522-093311 36332644 PMC9933137",
+   "doi": "10.1146/annurev-animal-080522-093311"
+  },
+  {
+   "id": "pbio.3003976.ref006",
+   "text": "6 Kyriazis CC , Robinson JA , Lohmueller KE . Using computational simulations to model deleterious variation and genetic load in natural populations . Am Nat . 2023 ; 202 ( 6 ): 737 – 52 . doi: 10.1086/726736 38033186 PMC10897732",
+   "doi": "10.1086/726736"
+  },
+  {
+   "id": "pbio.3003976.ref007",
+   "text": "7 Huber CD , Kim BY , Marsden CD , Lohmueller KE . Determining the factors driving selective effects of new nonsynonymous mutations . Proc Natl Acad Sci USA . 2017 ; 114 ( 17 ): 4465 – 70 . doi: 10.1073/pnas.1619508114 28400513 PMC5410820",
+   "doi": "10.1073/pnas.1619508114"
+  },
+  {
+   "id": "pbio.3003976.ref008",
+   "text": "8 Goldstein RA . Population size dependence of fitness effect distribution and substitution rate probed by biophysical model of protein thermostability . Genome Biol Evol . 2013 ; 5 ( 9 ): 1584 – 93 . doi: 10.1093/gbe/evt110 23884461 PMC3787666",
+   "doi": "10.1093/gbe/evt110"
+  },
+  {
+   "id": "pbio.3003976.ref009",
+   "text": "9 Siegal ML , Leu JY . On the nature and evolutionary impact of phenotypic robustness mechanisms . Annu Rev Ecol Evol Syst . 2014 ; 45 ( 1 ): 495 – 517 . doi: 10.1146/annurev-ecolsys-120213-091705 PMC4448758 26034410",
+   "doi": "10.1146/annurev-ecolsys-120213-091705"
+  },
+  {
+   "id": "pbio.3003976.ref010",
+   "text": "10 Lourenço J , Galtier N , Glémin S . Complexity, pleiotropy, and the fitness effect of mutations . Evolution . 2011 ; 65 ( 6 ): 1559 – 71 . doi: 10.1111/j.1558-5646.2011.01237.x 21644948",
+   "doi": "10.1111/j.1558-5646.2011.01237.x"
+  },
+  {
+   "id": "pbio.3003976.ref011",
+   "text": "11 Adami C . What is complexity? . Bioessays . 2002 ; 24 ( 12 ): 1085 – 94 . doi: 10.1002/bies.10192 12447974",
+   "doi": "10.1002/bies.10192"
+  },
+  {
+   "id": "pbio.3003976.ref012",
+   "text": "12 Lynch M . The frailty of adaptive hypotheses for the origins of organismal complexity . Proc Natl Acad Sci U S A . 2007 ;104 Suppl 1(Suppl 1): 8597 – 604 . doi: 10.1073/pnas.0702207104 17494740 PMC1876435",
+   "doi": "10.1073/pnas.0702207104"
+  },
+  {
+   "id": "pbio.3003976.ref013",
+   "text": "13 Tenaillon O , Silander OK , Uzan J-P , Chao L . Quantifying organismal complexity using a population genetic approach . PLoS One . 2007 ; 2 ( 2 ):e217. doi: 10.1371/journal.pone.0000217 17299597 PMC1790863",
+   "doi": "10.1371/journal.pone.0000217"
+  },
+  {
+   "id": "pbio.3003976.ref014",
+   "text": "14 Tenaillon O . The utility of Fisher’s geometric model in evolutionary genetics . Annu Rev Ecol Evol Syst . 2014 ; 45 ( 1 ): 179 – 201 . doi: 10.1146/annurev-ecolsys-120213-091846 PMC4699269 26740803",
+   "doi": "10.1146/annurev-ecolsys-120213-091846"
+  },
+  {
+   "id": "pbio.3003976.ref015",
+   "text": "15 Kimura M . Model of effectively neutral mutations in which selective constraint is incorporated . Proc Natl Acad Sci USA . 1979 ; 76 ( 7 ): 3440 – 4 . doi: 10.1073/pnas.76.7.3440 16592684 PMC383841",
+   "doi": "10.1073/pnas.76.7.3440"
+  },
+  {
+   "id": "pbio.3003976.ref016",
+   "text": "16 Martin G , Lenormand T . A general multivariate extension of Fisher’s geometrical model and the distribution of mutation fitness effects across species . Evolution . 2006 ; 60 ( 5 ): 893 – 907 . doi: 10.1111/j.0014-3820.2006.tb01169.x 16817531",
+   "doi": "10.1111/j.0014-3820.2006.tb01169.x"
+  },
+  {
+   "id": "pbio.3003976.ref017",
+   "text": "17 Silander OK , Tenaillon O , Chao L . Understanding the evolutionary fate of finite populations: the dynamics of mutational effects . PLoS Biol . 2007 ; 5 ( 4 ):e94. doi: 10.1371/journal.pbio.0050094 17407380 PMC1845161",
+   "doi": "10.1371/journal.pbio.0050094"
+  },
+  {
+   "id": "pbio.3003976.ref018",
+   "text": "18 Keightley PD , Eyre-Walker A . Joint inference of the distribution of fitness effects of deleterious mutations and population demography based on nucleotide polymorphism frequencies . Genetics . 2007 ; 177 ( 4 ): 2251 – 61 . doi: 10.1534/genetics.107.080663 18073430 PMC2219502",
+   "doi": "10.1534/genetics.107.080663"
+  },
+  {
+   "id": "pbio.3003976.ref019",
+   "text": "19 Boyko AR , Williamson SH , Indap AR , Degenhardt JD , Hernandez RD , Lohmueller KE , et al . Assessing the evolutionary impact of amino acid mutations in the human genome . PLoS Genet . 2008 ; 4 ( 5 ):e1000083. doi: 10.1371/journal.pgen.1000083 18516229 PMC2377339",
+   "doi": "10.1371/journal.pgen.1000083"
+  },
+  {
+   "id": "pbio.3003976.ref020",
+   "text": "20 Kim BY , Huber CD , Lohmueller KE . Inference of the distribution of selection coefficients for new nonsynonymous mutations using large samples . Genetics . 2017 ; 206 ( 1 ): 345 – 61 . doi: 10.1534/genetics.116.197145 28249985 PMC5419480",
+   "doi": "10.1534/genetics.116.197145"
+  },
+  {
+   "id": "pbio.3003976.ref021",
+   "text": "21 Eyre-Walker A , Keightley PD . Estimating the rate of adaptive molecular evolution in the presence of slightly deleterious mutations and population size change . Mol Biol Evol . 2009 ; 26 ( 9 ): 2097 – 108 . doi: 10.1093/molbev/msp119 19535738",
+   "doi": "10.1093/molbev/msp119"
+  },
+  {
+   "id": "pbio.3003976.ref022",
+   "text": "22 Zhen Y , Huber CD , Davies RW , Lohmueller KE . Greater strength of selection and higher proportion of beneficial amino acid changing mutations in humans compared with mice and Drosophila melanogaster . Genome Res . 2021 ; 31 ( 1 ): 110 – 20 . doi: 10.1101/gr.256636.119 33208456 PMC7849390",
+   "doi": "10.1101/gr.256636.119"
+  },
+  {
+   "id": "pbio.3003976.ref023",
+   "text": "23 Gilbert KJ , Zdraljevic S , Cook DE , Cutter AD , Andersen EC , Baer CF . The distribution of mutational effects on fitness in Caenorhabditis elegans inferred from standing genetic variation . Genetics . 2022 ; 220 ( 1 ):iyab166. doi: 10.1093/genetics/iyab166 PMC8733438 34791202",
+   "doi": "10.1093/genetics/iyab166"
+  },
+  {
+   "id": "pbio.3003976.ref024",
+   "text": "24 Bolívar P , Mugal CF , Rossi M , Nater A , Wang M , Dutoit L , et al . Biased inference of selection due to GC-biased gene conversion and the rate of protein evolution in flycatchers when accounting for it . Mol Biol Evol . 2018 ; 35 ( 10 ): 2475 – 86 . doi: 10.1093/molbev/msy149 30085180 PMC6188562",
+   "doi": "10.1093/molbev/msy149"
+  },
+  {
+   "id": "pbio.3003976.ref025",
+   "text": "25 Castellano D , Macià MC , Tataru P , Bataillon T , Munch K . Comparison of the full distribution of fitness effects of new amino acid mutations across great apes . Genetics . 2019 ; 213 ( 3 ): 953 – 66 . doi: 10.1534/genetics.119.302494 31488516 PMC6827385",
+   "doi": "10.1534/genetics.119.302494"
+  },
+  {
+   "id": "pbio.3003976.ref026",
+   "text": "26 Liu S , Zhang L , Sang Y , Lai Q , Zhang X , Jia C , et al . Demographic history and natural selection shape patterns of deleterious mutation load and barriers to introgression across populus genome . Mol Biol Evol . 2022 ; 39 ( 2 ):msac008. doi: 10.1093/molbev/msac008 35022759 PMC8826634",
+   "doi": "10.1093/molbev/msac008"
+  },
+  {
+   "id": "pbio.3003976.ref027",
+   "text": "27 Gaughran SJ . Patterns of adaptive and purifying selection in the genomes of phocid seals [Ph.D. Thesis]. Yale University; 2021 . Available from: https://www.proquest.com/docview/2557237113/abstract/646EE9058CAC4484PQ/1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003976.ref028",
+   "text": "28 Robinson JA , Kyriazis CC , Nigenda-Morales SF , Beichman AC , Rojas-Bracho L , Robertson KM , et al . The critically endangered vaquita is not doomed to extinction by inbreeding depression . Science . 2022 ; 376 ( 6593 ): 635 – 9 . doi: 10.1126/science.abm1742 35511971 PMC9881057",
+   "doi": "10.1126/science.abm1742"
+  },
+  {
+   "id": "pbio.3003976.ref029",
+   "text": "29 Chen J , Glémin S , Lascoux M . Genetic diversity and the efficacy of purifying selection across plant and animal species . Mol Biol Evol . 2017 ; 34 ( 6 ): 1417 – 28 . doi: 10.1093/molbev/msx088 28333215",
+   "doi": "10.1093/molbev/msx088"
+  },
+  {
+   "id": "pbio.3003976.ref030",
+   "text": "30 Leigh DM , van Rees CB , Millette KL , Breed MF , Schmidt C , Bertola LD , et al . Opportunities and challenges of macrogenetic studies . Nat Rev Genet . 2021 ; 22 ( 12 ): 791 – 807 . doi: 10.1038/s41576-021-00394-0 34408318",
+   "doi": "10.1038/s41576-021-00394-0"
+  },
+  {
+   "id": "pbio.3003976.ref031",
+   "text": "31 Tataru P , Mollion M , Glémin S , Bataillon T . Inference of distribution of fitness effects and proportion of adaptive substitutions from polymorphism data . Genetics . 2017 ; 207 ( 3 ): 1103 – 19 . doi: 10.1534/genetics.117.300323 28951530 PMC5676230",
+   "doi": "10.1534/genetics.117.300323"
+  },
+  {
+   "id": "pbio.3003976.ref032",
+   "text": "32 Tataru P , Bataillon T . polyDFEv2.0: testing for invariance of the distribution of fitness effects within and across species . Bioinformatics . 2019 ; 35 ( 16 ): 2868 – 9 . doi: 10.1093/bioinformatics/bty1060 30615114",
+   "doi": "10.1093/bioinformatics/bty1060"
+  },
+  {
+   "id": "pbio.3003976.ref033",
+   "text": "33 The Anopheles gambiae 1000 Genomes Consortium . Genetic diversity of the African malaria vector Anopheles gambiae . Nature . 2017 ; 552 ( 7683 ): 96 – 100 . doi: 10.1038/nature24995 PMC6026373 29186111",
+   "doi": "10.1038/nature24995"
+  },
+  {
+   "id": "pbio.3003976.ref034",
+   "text": "34 Kocher SD , Li C , Yang W , Tan H , Yi SV , Yang X , et al . The draft genome of a socially polymorphic halictid bee, Lasioglossum albipes . Genome Biology . 2013 ; 14 ( 12 ):R142. doi: 10.1186/gb-2013-14-12-r142 PMC4062844 24359881",
+   "doi": "10.1186/gb-2013-14-12-r142"
+  },
+  {
+   "id": "pbio.3003976.ref035",
+   "text": "35 Chase MA , Ellegren H , Mugal CF . Positive selection plays a major role in shaping signatures of differentiation across the genomic landscape of two independent Ficedula flycatcher species pairs . Evolution . 2021 ; 75 ( 9 ): 2179 – 96 . doi: 10.1111/evo.14234 33851440",
+   "doi": "10.1111/evo.14234"
+  },
+  {
+   "id": "pbio.3003976.ref036",
+   "text": "36 Robinson JA , Räikkönen J , Vucetich LM , Vucetich JA , Peterson RO , Lohmueller KE , et al . Genomic signatures of extensive inbreeding in Isle Royale wolves, a population on the threshold of extinction . Sci Adv . 2019 ; 5 ( 5 ):eaau0757. doi: 10.1126/sciadv.aau0757 31149628 PMC6541468",
+   "doi": "10.1126/sciadv.aau0757"
+  },
+  {
+   "id": "pbio.3003976.ref037",
+   "text": "37 Phung TN , Wayne RK , Wilson MA , Lohmueller KE . Complex patterns of sex-biased demography in canines . Proc Biol Sci . 2019 ; 286 ( 1903 ): 20181976 . doi: 10.1098/rspb.2018.1976 31113325 PMC6545087",
+   "doi": "10.1098/rspb.2018.1976"
+  },
+  {
+   "id": "pbio.3003976.ref038",
+   "text": "38 Smeds L , Aspi J , Berglund J , Kojola I , Tirronen K , Ellegren H . Whole-genome analyses provide no evidence for dog introgression in Fennoscandian wolf populations . Evol Appl . 2020 ; 14 ( 3 ): 721 – 34 . doi: 10.1111/eva.13151 33767747 PMC7980305",
+   "doi": "10.1111/eva.13151"
+  },
+  {
+   "id": "pbio.3003976.ref039",
+   "text": "39 Nigenda-Morales SF , Lin M , Nuñez-Valencia PG , Kyriazis CC , Beichman AC , Robinson JA , et al . The genomic footprint of whaling and isolation in fin whale populations . Nat Commun . 2023 ; 14 ( 1 ): 5465 . doi: 10.1038/s41467-023-40052-z 37699896 PMC10497599",
+   "doi": "10.1038/s41467-023-40052-z"
+  },
+  {
+   "id": "pbio.3003976.ref040",
+   "text": "40 Gutenkunst RN , Hernandez RD , Williamson SH , Bustamante CD . Inferring the joint demographic history of multiple populations from multidimensional SNP frequency data . PLoS Genet . 2009 ; 5 ( 10 ):e1000695. doi: 10.1371/journal.pgen.1000695 19851460 PMC2760211",
+   "doi": "10.1371/journal.pgen.1000695"
+  },
+  {
+   "id": "pbio.3003976.ref041",
+   "text": "41 Smeds L , Kojola I , Ellegren H . The evolutionary history of grey wolf Y chromosomes . Mol Ecol . 2019 ; 28 ( 9 ): 2173 – 91 . doi: 10.1111/mec.15054 30788868 PMC6850511",
+   "doi": "10.1111/mec.15054"
+  },
+  {
+   "id": "pbio.3003976.ref042",
+   "text": "42 Wade EE , Kyriazis CC , Cavassim MIA , Lohmueller KE . Quantifying the fraction of new mutations that are recessive lethal . Evolution . 2023 ; 77 ( 7 ): 1539 – 49 . doi: 10.1093/evolut/qpad061 37074880 PMC10309970",
+   "doi": "10.1093/evolut/qpad061"
+  },
+  {
+   "id": "pbio.3003976.ref043",
+   "text": "43 Pagel M . Inferring the historical patterns of biological evolution . Nature . 1999 ; 401 ( 6756 ): 877 – 84 . doi: 10.1038/44766 10553904",
+   "doi": "10.1038/44766"
+  },
+  {
+   "id": "pbio.3003976.ref044",
+   "text": "44 Revell LJ . Phylogenetic signal and linear regression on species data . Methods Ecol Evol . 2010 ; 1 ( 4 ): 319 – 29 . doi: 10.1111/j.2041-210X.2010.00044.x",
+   "doi": "10.1111/j.2041-210x.2010.00044.x"
+  },
+  {
+   "id": "pbio.3003976.ref045",
+   "text": "45 Rice DP , Good BH , Desai MM . The evolutionarily stable distribution of fitness effects . Genetics . 2015 ; 200 ( 1 ): 321 – 9 . doi: 10.1534/genetics.114.173815 PMC4423373 25762525",
+   "doi": "10.1534/genetics.114.173815"
+  },
+  {
+   "id": "pbio.3003976.ref046",
+   "text": "46 Amorim G , Di C , Lin M , Marsden C , Del Carpio CA , Mah JC , et al . Evolutionary consequences of domestication on the selective effects of new amino acid changing mutations in canids [preprint]. bioRxiv; 2024 . Available from: https://www.biorxiv.org/content/10.1101/2024.11.13.623529v1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003976.ref047",
+   "text": "47 Nielsen R , Yang Z . Estimating the distribution of selection coefficients from phylogenetic data with applications to mitochondrial and viral DNA . Mol Biol Evol . 2003 ; 20 ( 8 ): 1231 – 9 . doi: 10.1093/molbev/msg147 12777508",
+   "doi": "10.1093/molbev/msg147"
+  },
+  {
+   "id": "pbio.3003976.ref048",
+   "text": "48 Huber CD , Durvasula A , Hancock AM , Lohmueller KE . Gene expression drives the evolution of dominance . Nat Commun . 2018 ; 9 ( 1 ): 2750 . doi: 10.1038/s41467-018-05281-7 30013096 PMC6048131",
+   "doi": "10.1038/s41467-018-05281-7"
+  },
+  {
+   "id": "pbio.3003976.ref049",
+   "text": "49 Kyriazis CC , Lohmueller KE . Constraining models of dominance for nonsynonymous mutations in the human genome . PLoS Genet . 2024 ; 20 ( 9 ):e1011198. doi: 10.1371/journal.pgen.1011198 39302992 PMC11446423",
+   "doi": "10.1371/journal.pgen.1011198"
+  },
+  {
+   "id": "pbio.3003976.ref050",
+   "text": "50 Huang X , Fortier AL , Coffman AJ , Struck TJ , Irby MN , James JE . Inferring genome-wide correlations of mutation fitness effects between populations . Mol Biol Evol . 2021 ; 38 ( 10 ): 4588 – 602 . doi: 10.1093/molbev/msab162 PMC8476148 34043790",
+   "doi": "10.1093/molbev/msab162"
+  },
+  {
+   "id": "pbio.3003976.ref051",
+   "text": "51 Brandis G , Hughes D . The selective advantage of synonymous codon usage bias in Salmonella . PLoS Genet . 2016 ; 12 ( 3 ):e1005926. doi: 10.1371/journal.pgen.1005926 26963725 PMC4786093",
+   "doi": "10.1371/journal.pgen.1005926"
+  },
+  {
+   "id": "pbio.3003976.ref052",
+   "text": "52 Savisaar R , Hurst LD . Exonic splice regulation imposes strong selection at synonymous sites . Genome Res . 2018 ; 28 ( 10 ): 1442 – 54 . doi: 10.1101/gr.233999.117 30143596 PMC6169883",
+   "doi": "10.1101/gr.233999.117"
+  },
+  {
+   "id": "pbio.3003976.ref053",
+   "text": "53 Martinez I Zurita A , Kyriazis CC , Lohmueller KE . The impact of non-neutral synonymous mutations when inferring selection on nonsynonymous mutations . Genetics . 2025 ; 231 ( 4 ):iyaf200. doi: 10.1093/genetics/iyaf200 41014119 PMC12693584",
+   "doi": "10.1093/genetics/iyaf200"
+  },
+  {
+   "id": "pbio.3003976.ref054",
+   "text": "54 Rands CM , Meader S , Ponting CP , Lunter G . 8.2% of the Human genome is constrained: variation in rates of turnover across functional element classes in the human lineage . PLoS Genet . 2014 ; 10 ( 7 ):e1004525. doi: 10.1371/journal.pgen.1004525 25057982 PMC4109858",
+   "doi": "10.1371/journal.pgen.1004525"
+  },
+  {
+   "id": "pbio.3003976.ref055",
+   "text": "55 Christmas MJ , Kaplow IM , Genereux DP , Dong MX , Hughes GM , Li X , et al . Evolutionary constraint and innovation across hundreds of placental mammals . Science . 2023 ; 380 ( 6643 ):eabn3943. doi: 10.1126/science.abn3943 37104599 PMC10250106",
+   "doi": "10.1126/science.abn3943"
+  },
+  {
+   "id": "pbio.3003976.ref056",
+   "text": "56 Di C, Ramesh S, Ernst J , Lohmueller KE . The landscape of fitness effects of putatively functional noncoding mutations in humans [preprint]. bioRxiv; 2025 . Available from: https://www.biorxiv.org/content/10.1101/2025.05.14.654124v1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003976.ref057",
+   "text": "57 Daigle A , Marsh J , Kay A , Johri P . The distribution of fitness effects of new mutations in regulatory regions of the D. melanogaster genome [preprint]; 2026 . Available from: http://biorxiv.org/lookup/doi/10.64898/2026.03.01.708907",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003976.ref058",
+   "text": "58 McInerney JO . Genomic perplexity and the evolution of context-dependent function . Mol Biol Evol . 2026 ; 43 ( 3 ):msag041. doi: 10.1093/molbev/msag041 41739546 PMC12951670",
+   "doi": "10.1093/molbev/msag041"
+  },
+  {
+   "id": "pbio.3003976.ref059",
+   "text": "59 Couce A , Limdi A , Magnan M , Owen SV , Herren CM , Lenski RE , et al . Changing fitness effects of mutations through long-term bacterial evolution . Science . 2024 ; 383 ( 6681 ):eadd1417. doi: 10.1126/science.add1417 38271521 PMC13327790",
+   "doi": "10.1126/science.add1417"
+  },
+  {
+   "id": "pbio.3003976.ref060",
+   "text": "60 Galtier N , Rousselle M . How much does Ne vary among species? . Genetics . 2020 ; 216 ( 2 ): 559 – 72 . doi: 10.1534/genetics.120.303622 PMC7536855 32839240",
+   "doi": "10.1534/genetics.120.303622"
+  },
+  {
+   "id": "pbio.3003976.ref061",
+   "text": "61 Charmouh AP , Bocedi G , Hartfield M . Inferring the distributions of fitness effects and proportions of strongly deleterious mutations . G3 (Bethesda) . 2023 ; 13 ( 9 ):jkad140. doi: 10.1093/g3journal/jkad140 37337692 PMC10468728",
+   "doi": "10.1093/g3journal/jkad140"
+  },
+  {
+   "id": "pbio.3003976.ref062",
+   "text": "62 James J , Kastally C , Budde KB , González-Martínez SC , Milesi P , Pyhäjärvi T , et al . Between but not within-species variation in the distribution of fitness effects . Mol Biol Evol . 2023 ; 40 ( 11 ):msad228. doi: 10.1093/molbev/msad228 37832225 PMC10630145",
+   "doi": "10.1093/molbev/msad228"
+  },
+  {
+   "id": "pbio.3003976.ref063",
+   "text": "63 Sendrowski J , Pedersen BM , Bergman J , Pankratov V , Bataillon T . Comparison of the distribution of fitness effects across primates [preprint]. bioRxiv; 2026 . Available from: https://www.biorxiv.org/content/10.64898/2026.03.25.714151v1 10.1093/genetics/iyag252 42765634",
+   "doi": "10.1093/genetics/iyag252"
+  },
+  {
+   "id": "pbio.3003976.ref064",
+   "text": "64 Bergeron LA , Besenbacher S , Zheng J , Li P , Bertelsen MF , Quintard B , et al . Evolution of the germline mutation rate across vertebrates . Nature . 2023 ; 615 ( 7951 ): 285 – 91 . doi: 10.1038/s41586-023-05752-y 36859541 PMC9995274",
+   "doi": "10.1038/s41586-023-05752-y"
+  },
+  {
+   "id": "pbio.3003976.ref065",
+   "text": "65 Beichman AC , Robinson J , Lin M , Moreno-Estrada A , Nigenda-Morales S , Harris K . Evolution of the mutation spectrum across a mammalian phylogeny . Mol Biol Evol . 2023 ; 40 ( 10 ):msad213. doi: 10.1093/molbev/msad213 37770035 PMC10566577",
+   "doi": "10.1093/molbev/msad213"
+  },
+  {
+   "id": "pbio.3003976.ref066",
+   "text": "66 Gitschlag BL , Cano AV , Payne JL , McCandlish DM , Stoltzfus A . Mutation and selection induce correlations between selection coefficients and mutation rates . Am Nat . 2023 ; 202 ( 4 ): 534 – 57 . doi: 10.1086/726014 37792926",
+   "doi": "10.1086/726014"
+  },
+  {
+   "id": "pbio.3003976.ref067",
+   "text": "67 Roberts MD , Josephs EB . k-mer-based diversity scales with population size proxies more than nucleotide diversity in a meta-analysis of 98 plant species . Evol Lett . 2025 ; 9 ( 4 ): 434 – 45 . doi: 10.1093/evlett/qraf011 40980711 PMC12448231",
+   "doi": "10.1093/evlett/qraf011"
+  },
+  {
+   "id": "pbio.3003976.ref068",
+   "text": "68 Johnson MS , Reddy G , Desai MM . Epistasis and evolution: recent advances and an outlook for prediction . BMC Biol . 2023 ; 21 ( 1 ): 120 . doi: 10.1186/s12915-023-01585-3 37226182 PMC10206586",
+   "doi": "10.1186/s12915-023-01585-3"
+  },
+  {
+   "id": "pbio.3003976.ref069",
+   "text": "69 Diaz-Colunga J , Skwara A , Gowda K , Diaz-Uriarte R , Tikhonov M , Bajic D , et al . Global epistasis on fitness landscapes . Philos Trans R Soc B Biol Sci . 2023 ; 378 (1877):20220053. doi: 10.1098/rstb.2022.0053 PMC10067270 37004717",
+   "doi": "10.1098/rstb.2022.0053"
+  },
+  {
+   "id": "pbio.3003976.ref070",
+   "text": "70 Cherry JL . Should we expect substitution rate to depend on population size? . Genetics . 1998 ; 150 ( 2 ): 911 – 9 . doi: 10.1093/genetics/150.2.911 PMC1460373 9755219",
+   "doi": "10.1093/genetics/150.2.911"
+  },
+  {
+   "id": "pbio.3003976.ref071",
+   "text": "71 Khan AI , Dinh DM , Schneider D , Lenski RE , Cooper TF . Negative epistasis between beneficial mutations in an evolving bacterial population . Science . 2011 ; 332 ( 6034 ): 1193 – 6 . doi: 10.1126/science.1203801 21636772",
+   "doi": "10.1126/science.1203801"
+  },
+  {
+   "id": "pbio.3003976.ref072",
+   "text": "72 Arbiza L , Gronau I , Aksoy BA , Hubisz MJ , Gulko B , Keinan A , et al . Genome-wide inference of natural selection on human transcription factor binding sites . Nat Genet . 2013 ; 45 ( 7 ): 723 – 9 . doi: 10.1038/ng.2658 23749186 PMC3932982",
+   "doi": "10.1038/ng.2658"
+  },
+  {
+   "id": "pbio.3003976.ref073",
+   "text": "73 Kyriazis CC , Wayne RK , Lohmueller KE . Strongly deleterious mutations are a primary determinant of extinction risk due to inbreeding depression . Evol Lett . 2020 ; 5 ( 1 ): 33 – 47 . doi: 10.1002/evl3.209 33552534 PMC7857301",
+   "doi": "10.1002/evl3.209"
+  },
+  {
+   "id": "pbio.3003976.ref074",
+   "text": "74 Beichman AC , Kalhori P , Kyriazis CC , DeVries AA , Nigenda-Morales S , Heckel G , et al . Genomic analyses reveal range-wide devastation of sea otter populations . Mol Ecol . 2023 ; 32 ( 2 ): 281 – 98 . doi: 10.1111/mec.16334 34967471 PMC9875727",
+   "doi": "10.1111/mec.16334"
+  },
+  {
+   "id": "pbio.3003976.ref075",
+   "text": "75 Cingolani P , Platts A , Wang LL , Coon M , Nguyen T , Wang L , et al . A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff . Fly . 2012 ; 6 ( 2 ): 80 – 92 . doi: 10.4161/fly.19695 PMC3679285 22728672",
+   "doi": "10.4161/fly.19695"
+  },
+  {
+   "id": "pbio.3003976.ref076",
+   "text": "76 R Core Team . R: a language and environment for statistical computing. Vienna, Austria; 2024 . Available from: https://www.R-project.org/",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3003976.ref077",
+   "text": "77 Revell LJ . phytools: an R package for phylogenetic comparative biology (and other things) . Methods Ecol Evol . 2011 ; 3 ( 2 ): 217 – 23 . doi: 10.1111/j.2041-210x.2011.00169.x",
+   "doi": "10.1111/j.2041-210x.2011.00169.x"
+  },
+  {
+   "id": "pbio.3003976.ref078",
+   "text": "78 Adrion JR , Cole CB , Dukler N , Galloway JG , Gladstein AL , Gower G , et al . A community-maintained standard library of population genetic models . Elife . 2020 ; 9 :e54967. doi: 10.7554/eLife.54967 32573438 PMC7438115",
+   "doi": "10.7554/elife.54967"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "pbio.3003976.ref001",
+   "doi": "10.1038/nrg2146",
+   "author": "A Eyre-Walker",
+   "year": "2007",
+   "title": "The distribution of fitness effects of new mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "pbio.3003976.ref002",
+   "doi": "10.1073/pnas.0906182107",
+   "author": "A Eyre-Walker",
+   "year": "2010",
+   "title": "Genetic architecture of a complex trait and its implications for fitness and genome-wide association studies",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "pbio.3003976.ref003",
+   "doi": "10.1111/nph.17826",
+   "author": "J Chen",
+   "year": "2022",
+   "title": "What does the distribution of fitness effects of new mutations reflect? Insights from plants",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "pbio.3003976.ref004",
+   "doi": "10.1534/genetics.119.303002",
+   "author": "P Johri",
+   "year": "2020",
+   "title": "Toward an evolutionarily appropriate null model: jointly inferring demography and purifying selection",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "pbio.3003976.ref005",
+   "doi": "10.1146/annurev-animal-080522-093311",
+   "author": "J Robinson",
+   "year": "2023",
+   "title": "Deleterious variation in natural populations and implications for conservation genetics",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "pbio.3003976.ref006",
+   "doi": "10.1086/726736",
+   "author": "CC Kyriazis",
+   "year": "2023",
+   "title": "Using computational simulations to model deleterious variation and genetic load in natural populations",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "pbio.3003976.ref007",
+   "doi": "10.1073/pnas.1619508114",
+   "author": "CD Huber",
+   "year": "2017",
+   "title": "Determining the factors driving selective effects of new nonsynonymous mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "pbio.3003976.ref008",
+   "doi": "10.1093/gbe/evt110",
+   "author": "RA Goldstein",
+   "year": "2013",
+   "title": "Population size dependence of fitness effect distribution and substitution rate probed by biophysical model of protein thermostability",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "pbio.3003976.ref009",
+   "doi": "10.1146/annurev-ecolsys-120213-091705",
+   "author": "ML Siegal",
+   "year": "2014",
+   "title": "On the nature and evolutionary impact of phenotypic robustness mechanisms",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "pbio.3003976.ref010",
+   "doi": "10.1111/j.1558-5646.2011.01237.x",
+   "author": "J Lourenço",
+   "year": "2011",
+   "title": "Complexity, pleiotropy, and the fitness effect of mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "pbio.3003976.ref011",
+   "doi": "10.1002/bies.10192",
+   "author": "C Adami",
+   "year": "2002",
+   "title": "What is complexity?",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "pbio.3003976.ref012",
+   "doi": "10.1073/pnas.0702207104",
+   "author": "M Lynch",
+   "year": "2007",
+   "title": "The frailty of adaptive hypotheses for the origins of organismal complexity",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "pbio.3003976.ref013",
+   "doi": "10.1371/journal.pone.0000217",
+   "author": "O Tenaillon",
+   "year": "2007",
+   "title": "Quantifying organismal complexity using a population genetic approach",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "pbio.3003976.ref014",
+   "doi": "10.1146/annurev-ecolsys-120213-091846",
+   "author": "O Tenaillon",
+   "year": "2014",
+   "title": "The utility of Fisher’s geometric model in evolutionary genetics",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "pbio.3003976.ref015",
+   "doi": "10.1073/pnas.76.7.3440",
+   "author": "M Kimura",
+   "year": "1979",
+   "title": "Model of effectively neutral mutations in which selective constraint is incorporated",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "pbio.3003976.ref016",
+   "doi": "10.1111/j.0014-3820.2006.tb01169.x",
+   "author": "G Martin",
+   "year": "2006",
+   "title": "A general multivariate extension of Fisher’s geometrical model and the distribution of mutation fitness effects across species",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "pbio.3003976.ref017",
+   "doi": "10.1371/journal.pbio.0050094",
+   "author": "OK Silander",
+   "year": "2007",
+   "title": "Understanding the evolutionary fate of finite populations: the dynamics of mutational effects",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "pbio.3003976.ref018",
+   "doi": "10.1534/genetics.107.080663",
+   "author": "PD Keightley",
+   "year": "2007",
+   "title": "Joint inference of the distribution of fitness effects of deleterious mutations and population demography based on nucleotide polymorphism frequencies",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "pbio.3003976.ref019",
+   "doi": "10.1371/journal.pgen.1000083",
+   "author": "AR Boyko",
+   "year": "2008",
+   "title": "Assessing the evolutionary impact of amino acid mutations in the human genome",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "pbio.3003976.ref020",
+   "doi": "10.1534/genetics.116.197145",
+   "author": "BY Kim",
+   "year": "2017",
+   "title": "Inference of the distribution of selection coefficients for new nonsynonymous mutations using large samples",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "pbio.3003976.ref021",
+   "doi": "10.1093/molbev/msp119",
+   "author": "A Eyre-Walker",
+   "year": "2009",
+   "title": "Estimating the rate of adaptive molecular evolution in the presence of slightly deleterious mutations and population size change",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "pbio.3003976.ref022",
+   "doi": "10.1101/gr.256636.119",
+   "author": "Y Zhen",
+   "year": "2021",
+   "title": "Greater strength of selection and higher proportion of beneficial amino acid changing mutations in humans compared with mice and Drosophila melanogaster",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "pbio.3003976.ref023",
+   "doi": "10.1093/genetics/iyab166",
+   "author": "KJ Gilbert",
+   "year": "2022",
+   "title": "The distribution of mutational effects on fitness in Caenorhabditis elegans inferred from standing genetic variation",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "pbio.3003976.ref024",
+   "doi": "10.1093/molbev/msy149",
+   "author": "P Bolívar",
+   "year": "2018",
+   "title": "Biased inference of selection due to GC-biased gene conversion and the rate of protein evolution in flycatchers when accounting for it",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "pbio.3003976.ref025",
+   "doi": "10.1534/genetics.119.302494",
+   "author": "D Castellano",
+   "year": "2019",
+   "title": "Comparison of the full distribution of fitness effects of new amino acid mutations across great apes",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "pbio.3003976.ref026",
+   "doi": "",
+   "author": "S Liu",
+   "year": "2022",
+   "title": "Demographic history and natural selection shape patterns of deleterious mutation load and barriers to introgression across populus genome",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "pbio.3003976.ref027",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gaughran SJ. Patterns of adaptive and purifying selection in the genomes of phocid seals [Ph.D. Thesis]. Yale University; 2021. Available from: https://www.proquest.com/docview/2557237113/abstract/646EE9058CAC4484PQ/1"
+  },
+  {
+   "n": 28,
+   "key": "pbio.3003976.ref028",
+   "doi": "10.1126/science.abm1742",
+   "author": "JA Robinson",
+   "year": "2022",
+   "title": "The critically endangered vaquita is not doomed to extinction by inbreeding depression",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "pbio.3003976.ref029",
+   "doi": "10.1093/molbev/msx088",
+   "author": "J Chen",
+   "year": "2017",
+   "title": "Genetic diversity and the efficacy of purifying selection across plant and animal species",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "pbio.3003976.ref030",
+   "doi": "10.1038/s41576-021-00394-0",
+   "author": "DM Leigh",
+   "year": "2021",
+   "title": "Opportunities and challenges of macrogenetic studies",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "pbio.3003976.ref031",
+   "doi": "10.1534/genetics.117.300323",
+   "author": "P Tataru",
+   "year": "2017",
+   "title": "Inference of distribution of fitness effects and proportion of adaptive substitutions from polymorphism data",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "pbio.3003976.ref032",
+   "doi": "10.1093/bioinformatics/bty1060",
+   "author": "P Tataru",
+   "year": "2019",
+   "title": "polyDFEv2.0: testing for invariance of the distribution of fitness effects within and across species",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "pbio.3003976.ref033",
+   "doi": "10.1038/nature24995",
+   "author": "The Anopheles gambiae 1000 Genomes Consortium",
+   "year": "2017",
+   "title": "Genetic diversity of the African malaria vector Anopheles gambiae",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "pbio.3003976.ref034",
+   "doi": "10.1186/gb-2013-14-12-r142",
+   "author": "SD Kocher",
+   "year": "2013",
+   "title": "The draft genome of a socially polymorphic halictid bee, Lasioglossum albipes",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "pbio.3003976.ref035",
+   "doi": "10.1111/evo.14234",
+   "author": "MA Chase",
+   "year": "2021",
+   "title": "Positive selection plays a major role in shaping signatures of differentiation across the genomic landscape of two independent Ficedula flycatcher species pairs",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "pbio.3003976.ref036",
+   "doi": "10.1126/sciadv.aau0757",
+   "author": "JA Robinson",
+   "year": "2019",
+   "title": "Genomic signatures of extensive inbreeding in Isle Royale wolves, a population on the threshold of extinction",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "pbio.3003976.ref037",
+   "doi": "",
+   "author": "TN Phung",
+   "year": "2019",
+   "title": "Complex patterns of sex-biased demography in canines",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "pbio.3003976.ref038",
+   "doi": "10.1111/eva.13151",
+   "author": "L Smeds",
+   "year": "2020",
+   "title": "Whole-genome analyses provide no evidence for dog introgression in Fennoscandian wolf populations",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "pbio.3003976.ref039",
+   "doi": "10.1038/s41467-023-40052-z",
+   "author": "SF Nigenda-Morales",
+   "year": "2023",
+   "title": "The genomic footprint of whaling and isolation in fin whale populations",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "pbio.3003976.ref040",
+   "doi": "10.1371/journal.pgen.1000695",
+   "author": "RN Gutenkunst",
+   "year": "2009",
+   "title": "Inferring the joint demographic history of multiple populations from multidimensional SNP frequency data",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "pbio.3003976.ref041",
+   "doi": "10.1111/mec.15054",
+   "author": "L Smeds",
+   "year": "2019",
+   "title": "The evolutionary history of grey wolf Y chromosomes",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "pbio.3003976.ref042",
+   "doi": "10.1093/evolut/qpad061",
+   "author": "EE Wade",
+   "year": "2023",
+   "title": "Quantifying the fraction of new mutations that are recessive lethal",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "pbio.3003976.ref043",
+   "doi": "10.1038/44766",
+   "author": "M Pagel",
+   "year": "1999",
+   "title": "Inferring the historical patterns of biological evolution",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "pbio.3003976.ref044",
+   "doi": "10.1111/j.2041-210x.2010.00044.x",
+   "author": "LJ Revell",
+   "year": "2010",
+   "title": "Phylogenetic signal and linear regression on species data",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "pbio.3003976.ref045",
+   "doi": "10.1534/genetics.114.173815",
+   "author": "DP Rice",
+   "year": "2015",
+   "title": "The evolutionarily stable distribution of fitness effects",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "pbio.3003976.ref046",
+   "doi": "10.1101/2024.11.13.623529",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Amorim G, Di C, Lin M, Marsden C, Del Carpio CA, Mah JC, et al. Evolutionary consequences of domestication on the selective effects of new amino acid changing mutations in canids [preprint]. bioRxiv; 2024. Available from: https://www.biorxiv.org/content/10.1101/2024.11.13.623529v1"
+  },
+  {
+   "n": 47,
+   "key": "pbio.3003976.ref047",
+   "doi": "10.1093/molbev/msg147",
+   "author": "R Nielsen",
+   "year": "2003",
+   "title": "Estimating the distribution of selection coefficients from phylogenetic data with applications to mitochondrial and viral DNA",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "pbio.3003976.ref048",
+   "doi": "10.1038/s41467-018-05281-7",
+   "author": "CD Huber",
+   "year": "2018",
+   "title": "Gene expression drives the evolution of dominance",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "pbio.3003976.ref049",
+   "doi": "10.1371/journal.pgen.1011198",
+   "author": "CC Kyriazis",
+   "year": "2024",
+   "title": "Constraining models of dominance for nonsynonymous mutations in the human genome",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "pbio.3003976.ref050",
+   "doi": "10.1093/molbev/msab162",
+   "author": "X Huang",
+   "year": "2021",
+   "title": "Inferring genome-wide correlations of mutation fitness effects between populations",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "pbio.3003976.ref051",
+   "doi": "10.1371/journal.pgen.1005926",
+   "author": "G Brandis",
+   "year": "2016",
+   "title": "The selective advantage of synonymous codon usage bias in Salmonella",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "pbio.3003976.ref052",
+   "doi": "10.1101/gr.233999.117",
+   "author": "R Savisaar",
+   "year": "2018",
+   "title": "Exonic splice regulation imposes strong selection at synonymous sites",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "pbio.3003976.ref053",
+   "doi": "10.1093/genetics/iyaf200",
+   "author": "A Martinez I Zurita",
+   "year": "2025",
+   "title": "The impact of non-neutral synonymous mutations when inferring selection on nonsynonymous mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "pbio.3003976.ref054",
+   "doi": "10.1371/journal.pgen.1004525",
+   "author": "CM Rands",
+   "year": "2014",
+   "title": "8.2% of the Human genome is constrained: variation in rates of turnover across functional element classes in the human lineage",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "pbio.3003976.ref055",
+   "doi": "10.1126/science.abn3943",
+   "author": "MJ Christmas",
+   "year": "2023",
+   "title": "Evolutionary constraint and innovation across hundreds of placental mammals",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "pbio.3003976.ref056",
+   "doi": "10.1101/2025.05.14.654124",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Di C, Ramesh S, Ernst J, Lohmueller KE. The landscape of fitness effects of putatively functional noncoding mutations in humans [preprint]. bioRxiv; 2025. Available from: https://www.biorxiv.org/content/10.1101/2025.05.14.654124v1"
+  },
+  {
+   "n": 57,
+   "key": "pbio.3003976.ref057",
+   "doi": "10.64898/2026.03.01.708907",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Daigle A, Marsh J, Kay A, Johri P. The distribution of fitness effects of new mutations in regulatory regions of the D. melanogaster genome [preprint]; 2026. Available from: http://biorxiv.org/lookup/doi/10.64898/2026.03.01.708907"
+  },
+  {
+   "n": 58,
+   "key": "pbio.3003976.ref058",
+   "doi": "10.1093/molbev/msag041",
+   "author": "JO McInerney",
+   "year": "2026",
+   "title": "Genomic perplexity and the evolution of context-dependent function",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "pbio.3003976.ref059",
+   "doi": "10.1126/science.add1417",
+   "author": "A Couce",
+   "year": "2024",
+   "title": "Changing fitness effects of mutations through long-term bacterial evolution",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "pbio.3003976.ref060",
+   "doi": "10.1534/genetics.120.303622",
+   "author": "N Galtier",
+   "year": "2020",
+   "title": "How much does Ne vary among species?",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "pbio.3003976.ref061",
+   "doi": "10.1093/g3journal/jkad140",
+   "author": "AP Charmouh",
+   "year": "2023",
+   "title": "Inferring the distributions of fitness effects and proportions of strongly deleterious mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "pbio.3003976.ref062",
+   "doi": "10.1093/molbev/msad228",
+   "author": "J James",
+   "year": "2023",
+   "title": "Between but not within-species variation in the distribution of fitness effects",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "pbio.3003976.ref063",
+   "doi": "10.64898/2026.03.25.714151",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sendrowski J, Pedersen BM, Bergman J, Pankratov V, Bataillon T. Comparison of the distribution of fitness effects across primates [preprint]. bioRxiv; 2026. Available from: https://www.biorxiv.org/content/10.64898/2026.03.25.714151v1"
+  },
+  {
+   "n": 64,
+   "key": "pbio.3003976.ref064",
+   "doi": "10.1038/s41586-023-05752-y",
+   "author": "LA Bergeron",
+   "year": "2023",
+   "title": "Evolution of the germline mutation rate across vertebrates",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "pbio.3003976.ref065",
+   "doi": "10.1093/molbev/msad213",
+   "author": "AC Beichman",
+   "year": "2023",
+   "title": "Evolution of the mutation spectrum across a mammalian phylogeny",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "pbio.3003976.ref066",
+   "doi": "10.1086/726014",
+   "author": "BL Gitschlag",
+   "year": "2023",
+   "title": "Mutation and selection induce correlations between selection coefficients and mutation rates",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "pbio.3003976.ref067",
+   "doi": "10.1093/evlett/qraf011",
+   "author": "MD Roberts",
+   "year": "2025",
+   "title": "k-mer-based diversity scales with population size proxies more than nucleotide diversity in a meta-analysis of 98 plant species",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "pbio.3003976.ref068",
+   "doi": "10.1186/s12915-023-01585-3",
+   "author": "MS Johnson",
+   "year": "2023",
+   "title": "Epistasis and evolution: recent advances and an outlook for prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "pbio.3003976.ref069",
+   "doi": "10.1098/rstb.2022.0053",
+   "author": "J Diaz-Colunga",
+   "year": "2023",
+   "title": "Global epistasis on fitness landscapes",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "pbio.3003976.ref070",
+   "doi": "10.1093/genetics/150.2.911",
+   "author": "JL Cherry",
+   "year": "1998",
+   "title": "Should we expect substitution rate to depend on population size?",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "pbio.3003976.ref071",
+   "doi": "10.1126/science.1203801",
+   "author": "AI Khan",
+   "year": "2011",
+   "title": "Negative epistasis between beneficial mutations in an evolving bacterial population",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "pbio.3003976.ref072",
+   "doi": "10.1038/ng.2658",
+   "author": "L Arbiza",
+   "year": "2013",
+   "title": "Genome-wide inference of natural selection on human transcription factor binding sites",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "pbio.3003976.ref073",
+   "doi": "10.1002/evl3.209",
+   "author": "CC Kyriazis",
+   "year": "2020",
+   "title": "Strongly deleterious mutations are a primary determinant of extinction risk due to inbreeding depression",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "pbio.3003976.ref074",
+   "doi": "10.1111/mec.16334",
+   "author": "AC Beichman",
+   "year": "2023",
+   "title": "Genomic analyses reveal range-wide devastation of sea otter populations",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "pbio.3003976.ref075",
+   "doi": "10.4161/fly.19695",
+   "author": "P Cingolani",
+   "year": "2012",
+   "title": "A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "pbio.3003976.ref076",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R Core Team. R: a language and environment for statistical computing. Vienna, Austria; 2024. Available from: https://www.R-project.org/"
+  },
+  {
+   "n": 77,
+   "key": "pbio.3003976.ref077",
+   "doi": "10.1111/j.2041-210x.2011.00169.x",
+   "author": "LJ Revell",
+   "year": "2011",
+   "title": "phytools: an R package for phylogenetic comparative biology (and other things)",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "pbio.3003976.ref078",
+   "doi": "10.7554/elife.54967",
+   "author": "JR Adrion",
+   "year": "2020",
+   "title": "A community-maintained standard library of population genetic models",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2106578986",
+   "doi": "10.4161/fly.19695",
+   "title": "A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pablo Cingolani",
+    "Adrian E. Platts",
+    "Le Lily Wang",
+    "Melissa Coon",
+    "Tung Thanh Nguyen",
+    "Luan Wang",
+    "Susan J. Land",
+    "Xiangyi Lu",
+    "Douglas Mark Ruden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1605984840",
+   "doi": "10.1111/j.2041-210x.2011.00169.x",
+   "title": "phytools: an R package for phylogenetic comparative biology (and other things)",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Liam J. Revell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114525641",
+   "doi": "10.1038/44766",
+   "title": "Inferring the historical patterns of biological evolution",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark D. Pagel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125300654",
+   "doi": "10.1371/journal.pgen.1000695",
+   "title": "Inferring the Joint Demographic History of Multiple Populations from Multidimensional SNP Frequency Data",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ryan N. Gutenkunst",
+    "Ryan D. Hernandez",
+    "Scott Williamson",
+    "Carlos D. Bustamante"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988714210",
+   "doi": "10.1126/science.1089370",
+   "title": "The Origins of Genome Complexity",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael Lynch",
+    "John S. Conery"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062210712",
+   "doi": "10.1038/nrg2146",
+   "title": "The distribution of fitness effects of new mutations",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adam Eyre‐Walker",
+    "Peter D. Keightley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055595349",
+   "doi": "10.1016/j.tig.2010.05.003",
+   "title": "Evolution of the mutation rate",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael Lynch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1523391828",
+   "doi": "10.1111/j.2041-210x.2010.00044.x",
+   "title": "Phylogenetic signal and linear regression on species data",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Liam J. Revell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171501215",
+   "doi": "10.1073/pnas.0702207104",
+   "title": "The frailty of adaptive hypotheses for the origins of organismal complexity",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael Lynch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009132217",
+   "doi": "10.1371/journal.pgen.1000083",
+   "title": "Assessing the Evolutionary Impact of Amino Acid Mutations in the Human Genome",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adam R. Boyko",
+    "Scott Williamson",
+    "Amit R. Indap",
+    "Jeremiah D. Degenhardt",
+    "Ryan D. Hernandez",
+    "Kirk E. Lohmueller",
+    "Mark D. Adams",
+    "Steffen Schmidt",
+    "John J. Sninsky",
+    "Shamil R. Sunyaev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967902778",
+   "doi": "10.1126/science.1203801",
+   "title": "Negative Epistasis Between Beneficial Mutations in an Evolving Bacterial Population",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Aisha Khan",
+    "Duy M. Dinh",
+    "Dominique Schneider",
+    "Richard E. Lenski",
+    "Tim F. Cooper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000690799",
+   "doi": "10.1002/bies.10192",
+   "title": "What is complexity?",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Christoph Adami"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2101341991",
+   "doi": "10.1093/molbev/msp119",
+   "title": "Estimating the Rate of Adaptive Molecular Evolution in the Presence of Slightly Deleterious Mutations and Population Size Change",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Adam Eyre‐Walker",
+    "Peter D. Keightley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142504849",
+   "doi": "10.1534/genetics.107.080663",
+   "title": "Joint Inference of the Distribution of Fitness Effects of Deleterious Mutations and Population Demography Based on Nucleotide Polymorphism Frequencies",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peter D. Keightley",
+    "Adam Eyre‐Walker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2770432019",
+   "doi": "10.1038/nature24995",
+   "title": "Genetic diversity of the African malaria vector Anopheles gambiae",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alistair Miles",
+    "Chris S. Clarkson",
+    "Krzysztof M. Kozak",
+    "Richard D. Pearson",
+    "Martin J. Donnelly",
+    "Mara Lawniczak",
+    "Dominic P. Kwiatkowski",
+    "Jim Stalker",
+    "Eleanor Drury",
+    "Daniel G. Mead"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2896682631",
+   "doi": "10.1126/sciadv.aau0757",
+   "title": "Genomic signatures of extensive inbreeding in Isle Royale wolves, a population on the threshold of extinction",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jacqueline A. Robinson",
+    "Jannikke Räikkönen",
+    "Leah M. Vucetich",
+    "John A. Vucetich",
+    "Rolf O. Peterson",
+    "Kirk E. Lohmueller",
+    "Robert K. Wayne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074998721",
+   "doi": "10.1371/journal.pgen.1004525",
+   "title": "8.2% of the Human Genome Is Constrained: Variation in Rates of Turnover across Functional Element Classes in the Human Lineage",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chris M. Rands",
+    "Stephen Meader",
+    "Chris P. Ponting",
+    "Gerton A. Lunter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097955805",
+   "doi": "10.1146/annurev-ecolsys-120213-091846",
+   "title": "The Utility of Fisher's Geometric Model in Evolutionary Genetics",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Olivier Tenaillon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079052324",
+   "doi": "10.1038/nrg2473",
+   "title": "Neutralism and selectionism: a network-based reconciliation",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Wagner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055346334",
+   "doi": "10.1073/pnas.76.7.3440",
+   "title": "Model of effectively neutral mutations in which selective constraint is incorporated",
+   "year": 1979,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Motoo Kimura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169947310",
+   "doi": "10.1111/j.0014-3820.2006.tb01169.x",
+   "title": "A GENERAL MULTIVARIATE EXTENSION OF FISHER'S GEOMETRICAL MODEL AND THE DISTRIBUTION OF MUTATION FITNESS EFFECTS ACROSS SPECIES",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guillaume Martin",
+    "Thomas Lenormand"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2038522196",
+   "doi": "10.1073/pnas.0906182107",
+   "title": "Genetic architecture of a complex trait and its implications for fitness and genome-wide association studies",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Adam Eyre‐Walker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2046739185",
+   "doi": "10.1186/gb-2011-12-12-r120",
+   "title": "The relationship between proteome size, structural disorder and organism complexity",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Éva Schád",
+    "Péter Tompa",
+    "Hédi Hegyi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980722139",
+   "doi": "10.1534/genetics.110.124560",
+   "title": "Inferences About the Distribution of Dominance Drawn From Yeast Gene Knockout Data",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aneil F. Agrawal",
+    "Michael C. Whitlock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949399278",
+   "doi": "10.1534/genetics.116.197145",
+   "title": "Inference of the Distribution of Selection Coefficients for New Nonsynonymous Mutations Using Large Samples",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bernard Y. Kim",
+    "Christian D. Huber",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081938446",
+   "doi": "10.1371/journal.pbio.0050094",
+   "title": "Understanding the Evolutionary Fate of Finite Populations: The Dynamics of Mutational Effects",
+   "year": 2007,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Olin Silander",
+    "Olivier Tenaillon",
+    "Lin Chao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095150428",
+   "doi": "10.1038/nature13668",
+   "title": "Comparative analysis of regulatory information and circuits across distant species",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alan P. Boyle",
+    "Carlos L. Araya",
+    "Cathleen M. Brdlik",
+    "Philip D Cayting",
+    "Chao Cheng",
+    "Yong Cheng",
+    "Kathryn E. Gardner",
+    "LaDeana Hillier",
+    "Judith Janette",
+    "Lixia Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2589738632",
+   "doi": "10.1093/molbev/msx088",
+   "title": "Genetic Diversity and the Efficacy of Purifying Selection across Plant and Animal Species",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jun Chen",
+    "Sylvain Glémin",
+    "Martin Lascoux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950358760",
+   "doi": "10.1073/pnas.1619508114",
+   "title": "Determining the factors driving selective effects of new nonsynonymous mutations",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian D. Huber",
+    "Bernard Y. Kim",
+    "Clare D. Marsden",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950400764",
+   "doi": "10.1534/genetics.117.300323",
+   "title": "Inference of Distribution of Fitness Effects and Proportion of Adaptive Substitutions from Polymorphism Data",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Paula Tataru",
+    "Maéva Mollion",
+    "Sylvain Glémin",
+    "Thomas M Bataillon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2006838271",
+   "doi": "10.1038/ng.2658",
+   "title": "Genome-wide inference of natural selection on human transcription factor binding sites",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leonardo Arbiza",
+    "Ilan Gronau",
+    "Bülent Arman Aksoy",
+    "Melissa J. Hubisz",
+    "Brad Gulko",
+    "Alon Keinan",
+    "Adam C. Siepel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953080562",
+   "doi": "10.1038/s41588-019-0383-1",
+   "title": "Measuring intolerance to mutation in human genetics",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zachary L. Fuller",
+    "Jeremy J. Berg",
+    "Hakhamanesh Mostafavi",
+    "Guy Sella",
+    "Molly Przeworski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949375633",
+   "doi": "10.1038/s41467-018-05281-7",
+   "title": "Gene expression drives the evolution of dominance",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christian D. Huber",
+    "Arun Durvasula",
+    "Angela M. Hancock",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2168135370",
+   "doi": "10.1093/molbev/msg147",
+   "title": "Estimating the Distribution of Selection Coefficients from Phylogenetic Data with Applications to Mitochondrial and Viral DNA",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rasmus Nielsen",
+    "Ziheng Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140374809",
+   "doi": "10.1146/annurev-ecolsys-120213-091705",
+   "title": "On the Nature and Evolutionary Impact of Phenotypic Robustness Mechanisms",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mark L. Siegal",
+    "Jun‐Yi Leu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149591029",
+   "doi": "10.1186/gb-2013-14-12-r142",
+   "title": "The draft genome of a socially polymorphic halictid bee, Lasioglossum albipes",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sarah D. Kocher",
+    "Cai Li",
+    "Wei Cheng Yang",
+    "Hao Tan",
+    "Soojin V. Yi",
+    "Xingyu Yang",
+    "Hopi E. Hoekstra",
+    "Guojie Zhang",
+    "Naomi E. Pierce",
+    "Douglas W. Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2295737414",
+   "doi": "10.1371/journal.pgen.1005926",
+   "title": "The Selective Advantage of Synonymous Codon Usage Bias in Salmonella",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gerrit Brandis",
+    "Diarmaid Hughes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071777774",
+   "doi": "10.1371/journal.pone.0000217",
+   "title": "Quantifying Organismal Complexity using a Population Genetic Approach",
+   "year": 2007,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Olivier Tenaillon",
+    "Olin Silander",
+    "Jean–Philippe Uzan",
+    "Lin Chao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135123830",
+   "doi": "10.1111/j.1558-5646.2011.01237.x",
+   "title": "COMPLEXITY, PLEIOTROPY, AND THE FITNESS EFFECT OF MUTATIONS",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "João Lourenço",
+    "Nicolas Galtier",
+    "Sylvain Glémin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972081826",
+   "doi": "10.1534/genetics.119.302494",
+   "title": "Comparison of the Full Distribution of Fitness Effects of New Amino Acid Mutations Across Great Apes",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Castellano",
+    "Moisès Coll Macià",
+    "Paula Tataru",
+    "Thomas M Bataillon",
+    "Kasper Munch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142942973",
+   "doi": "10.1093/gbe/evt110",
+   "title": "Population Size Dependence of Fitness Effect Distribution and Substitution Rate Probed by Biophysical Model of Protein Thermostability",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Richard A. Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888062132",
+   "doi": "10.1101/gr.233999.117",
+   "title": "Exonic splice regulation imposes strong selection at synonymous sites",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rosina Savisaar",
+    "Laurence D. Hurst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952306480",
+   "doi": "10.1093/bioinformatics/bty1060",
+   "title": "polyDFEv2.0: testing for invariance of the distribution of fitness effects within and across species",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paula Tataru",
+    "Thomas M Bataillon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152573681",
+   "doi": "10.1534/genetics.114.173815",
+   "title": "The Evolutionarily Stable Distribution of Fitness Effects",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel P. Rice",
+    "Benjamin H. Good",
+    "Michael M. Desai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146842354",
+   "doi": "10.1093/molbev/msq299",
+   "title": "Positive and Negative Selection on Noncoding DNA Close to Protein-Coding Genes in Wild House Mice",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Athanasios Kousathanas",
+    "Fiona Oliver",
+    "Daniel L. Halligan",
+    "Peter D. Keightley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2886748060",
+   "doi": "10.1093/molbev/msy149",
+   "title": "Biased Inference of Selection Due to GC-Biased Gene Conversion and the Rate of Protein Evolution in Flycatchers When Accounting for It",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Paulina Bolívar",
+    "Carina F. Mugal",
+    "Matteo Rossi",
+    "Alexander Nater",
+    "Wang Mi",
+    "Ludovic Dutoit",
+    "Hans Ellegren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2796296472",
+   "doi": "10.1093/molbev/msy054",
+   "title": "New Methods for Inferring the Distribution of Fitness Effects for INDELs and SNPs",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Henry J Barton",
+    "Kai Zeng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2917615565",
+   "doi": "10.1111/mec.15054",
+   "title": "The evolutionary history of grey wolf Y chromosomes",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Linnéa Smeds",
+    "Ilpo Kojola",
+    "Hans Ellegren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1851602452",
+   "doi": "10.1093/genetics/150.2.911",
+   "title": "Should We Expect Substitution Rate to Depend on Population Size?",
+   "year": 1998,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua L. Cherry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809877112",
+   "doi": "10.1098/rspb.2018.1976",
+   "title": "Complex patterns of sex-biased demography in canines",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tanya N. Phung",
+    "Robert K. Wayne",
+    "Melissa A. Wilson",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4322739504",
+   "doi": "10.1038/s41586-023-05752-y",
+   "title": "Evolution of the germline mutation rate across vertebrates",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lucie A. Bergeron",
+    "Søren Besenbacher",
+    "Jiao Zheng",
+    "Panyi Li",
+    "Mads F. Bertelsen",
+    "Benoît Quintard",
+    "Joseph Ivan Hoffman",
+    "Zhipeng Li",
+    "Judy St. Leger",
+    "Changwei Shao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367173653",
+   "doi": "10.1126/science.abn3943",
+   "title": "Evolutionary constraint and innovation across hundreds of placental mammals",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew J. Christmas",
+    "Irene M. Kaplow",
+    "Diane P. Genereux",
+    "Michael X. Dong",
+    "Graham M. Hughes",
+    "Xue Li",
+    "Patrick F. Sullivan",
+    "Allyson G. Hindle",
+    "Gregory R. Andrews",
+    "Joel C. Armstrong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3113917743",
+   "doi": "10.1002/evl3.209",
+   "title": "Strongly deleterious mutations are a primary determinant of extinction risk due to inbreeding depression",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christopher C. Kyriazis",
+    "Robert K. Wayne",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037441421",
+   "doi": "10.7554/elife.54967",
+   "title": "A community-maintained standard library of population genetic models",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeffrey R. Adrion",
+    "Christopher B Cole",
+    "Noah Dukler",
+    "Jared Galloway",
+    "Ariella L. Gladstein",
+    "Graham Gower",
+    "Christopher C. Kyriazis",
+    "Aaron P. Ragsdale",
+    "Georgia Tsambos",
+    "Franz Baumdicker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308174537",
+   "doi": "10.1146/annurev-animal-080522-093311",
+   "title": "Deleterious Variation in Natural Populations and Implications for Conservation Genetics",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jacqueline A. Robinson",
+    "Christopher C. Kyriazis",
+    "Stella Yuan",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229020253",
+   "doi": "10.1126/science.abm1742",
+   "title": "The critically endangered vaquita is not doomed to extinction by inbreeding depression",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacqueline A. Robinson",
+    "Christopher C. Kyriazis",
+    "Sergio F. Nigenda‐Morales",
+    "Annabel C. Beichman",
+    "Lorenzo Rojas‐Bracho",
+    "Kelly M. Robertson",
+    "Michaël C. Fontaine",
+    "Robert K. Wayne",
+    "Kirk E. Lohmueller",
+    "Barbara L. Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378173494",
+   "doi": "10.1186/s12915-023-01585-3",
+   "title": "Epistasis and evolution: recent advances and an outlook for prediction",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Milo S. Johnson",
+    "Gautam Reddy",
+    "Michael M. Desai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391215112",
+   "doi": "10.1126/science.add1417",
+   "title": "Changing fitness effects of mutations through long-term bacterial evolution",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alejandro Couce",
+    "Anurag Limdi",
+    "Mélanie Magnan",
+    "Siân V. Owen",
+    "Cristina M. Herren",
+    "Richard E. Lenski",
+    "Olivier Tenaillon",
+    "Michael Baym"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011565822",
+   "doi": "10.1534/genetics.119.303002",
+   "title": "Toward an Evolutionarily Appropriate Null Model: Jointly Inferring Demography and Purifying Selection",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Parul Johri",
+    "Brian Charlesworth",
+    "Jeffrey D. Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195879427",
+   "doi": "10.1038/s41576-021-00394-0",
+   "title": "Opportunities and challenges of macrogenetic studies",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Deborah M. Leigh",
+    "Charles B. van Rees",
+    "Katie L. Millette",
+    "Martin F. Breed",
+    "Chloé Schmidt",
+    "Laura D. Bertola",
+    "Brian K. Hand",
+    "Margaret E. Hunter",
+    "Evelyn L. Jensen",
+    "Francine Kershaw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362511427",
+   "doi": "10.1098/rstb.2022.0053",
+   "title": "Global epistasis on fitness landscapes",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Juan Díaz‐Colunga",
+    "Abigail Skwara",
+    "Karna Gowda",
+    "Ramón Díaz‐Uriarte",
+    "Mikhail Tikhonov",
+    "Djordje Bajić",
+    "Álvaro Sánchez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384498209",
+   "doi": "10.1086/726736",
+   "title": "Using Computational Simulations to Model Deleterious Variation and Genetic Load in Natural Populations",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christopher C. Kyriazis",
+    "Jacqueline A. Robinson",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7131390923",
+   "doi": "10.1093/molbev/msag041",
+   "title": "Genomic perplexity and the evolution of context-dependent function",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James O. McInerney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205202594",
+   "doi": "10.1093/molbev/msac008",
+   "title": "Demographic History and Natural Selection Shape Patterns of Deleterious Mutation Load and Barriers to Introgression across Populus Genome",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuyu Liu",
+    "Lei Zhang",
+    "Yupeng Sang",
+    "Qiang Lai",
+    "Xinxin Zhang",
+    "Changfu Jia",
+    "Zhiqin Long",
+    "Jiali Wu",
+    "Tao Ma",
+    "Kangshan Mao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140839050",
+   "doi": "10.1093/genetics/iyag252",
+   "title": "Comparison of the distribution of fitness effects across primates",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Janek Sendrowski",
+    "Bjarke Meyer Pedersen",
+    "Juraj Bergman",
+    "Vasili Pankratov",
+    "Thomas M Bataillon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386636498",
+   "doi": "10.1038/s41467-023-40052-z",
+   "title": "The genomic footprint of whaling and isolation in fin whale populations",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sergio F. Nigenda‐Morales",
+    "Meixi Lin",
+    "Paulina G. Nuñez-Valencia",
+    "Christopher C. Kyriazis",
+    "Annabel C. Beichman",
+    "Jacqueline A. Robinson",
+    "Aaron P. Ragsdale",
+    "Jorge Urbán R.",
+    "Frederick I. Archer",
+    "Lorena Viloria Gómora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133358702",
+   "doi": "10.64898/2026.03.01.708907",
+   "title": "The distribution of fitness effects of new mutations in regulatory regions of the D. melanogaster genome",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Austin Daigle",
+    "Jacob Marsh",
+    "Andrew Kay",
+    "Parul Johri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093854504",
+   "doi": "10.1111/eva.13151",
+   "title": "Whole‐genome analyses provide no evidence for dog introgression in Fennoscandian wolf populations",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Linnéa Smeds",
+    "Jouni O. Aspi",
+    "Jonas Berglund",
+    "Ilpo Kojola",
+    "Константин Феликсович Тирронен",
+    "Hans Ellegren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387151527",
+   "doi": "10.1093/molbev/msad213",
+   "title": "Evolution of the Mutation Spectrum Across a Mammalian Phylogeny",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Annabel C. Beichman",
+    "Jacqueline A. Robinson",
+    "Meixi Lin",
+    "Andrés Moreno‐Estrada",
+    "Sergio F. Nigenda‐Morales",
+    "Kelley Harris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410382267",
+   "doi": "10.1101/2025.05.14.654124",
+   "title": "The landscape of fitness effects of putatively functional noncoding mutations in humans",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chenlu Di",
+    "Swetha Ramesh",
+    "Jason Ernst",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3153233473",
+   "doi": "10.1111/evo.14234",
+   "title": "Positive selection plays a major role in shaping signatures of differentiation across the genomic landscape of two independent Ficedula flycatcher species pairs*",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Madeline A. Chase",
+    "Hans Ellegren",
+    "Carina F. Mugal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164304231",
+   "doi": "10.1093/molbev/msab162",
+   "title": "Inferring Genome-Wide Correlations of Mutation Fitness Effects between Populations",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xin Huang",
+    "Alyssa Lyn Fortier",
+    "Alec J. Coffman",
+    "Travis J. Struck",
+    "Megan N. Irby",
+    "Jennifer James",
+    "José E. León-Burguete",
+    "Aaron P. Ragsdale",
+    "Ryan N. Gutenkunst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3081011466",
+   "doi": "10.1534/genetics.120.303622",
+   "title": "How Much Does Ne Vary Among Species?",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Galtier",
+    "Marjolaine Marie C. Rousselle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283361209",
+   "doi": "10.1093/genetics/iyac097",
+   "title": "Local fitness and epistatic effects lead to distinct patterns of linkage disequilibrium in protein-coding genes",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aaron P. Ragsdale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402673147",
+   "doi": "10.1371/journal.pgen.1011198",
+   "title": "Constraining models of dominance for nonsynonymous mutations in the human genome",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christopher C. Kyriazis",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414570896",
+   "doi": "10.1093/genetics/iyaf200",
+   "title": "The impact of non-neutral synonymous mutations when inferring selection on nonsynonymous mutations",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aina Zurita Martinez",
+    "Christopher C. Kyriazis",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200123446",
+   "doi": "10.1111/mec.16334",
+   "title": "Genomic analyses reveal range‐wide devastation of sea otter populations",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Annabel C. Beichman",
+    "Pooneh Kalhori",
+    "Christopher C. Kyriazis",
+    "Amber A DeVries",
+    "Sergio F. Nigenda‐Morales",
+    "Gisela Heckel",
+    "Yolanda Schramm",
+    "Andrés Moreno‐Estrada",
+    "Douglas J. Kennett",
+    "Mark G. Hylkema"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387600543",
+   "doi": "10.1093/molbev/msad228",
+   "title": "Between but Not Within-Species Variation in the Distribution of Fitness Effects",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jennifer James",
+    "Chedly Kastally",
+    "Katharina B. Budde",
+    "Santiago C. González‐Martínez",
+    "Pascal Milesi",
+    "Tanja Pyhäjärvi",
+    "Martin Lascoux",
+    "Paraskevi G. Alizoti",
+    "Ricardo Alía",
+    "Olivier Ambrosio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411226066",
+   "doi": "10.1093/evlett/qraf011",
+   "title": "k-mer-based diversity scales with population size proxies more than nucleotide diversity in a meta-analysis of 98 plant species",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miles Roberts",
+    "Emily B. Josephs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3100417366",
+   "doi": "10.1101/gr.256636.119",
+   "title": "Greater strength of selection and higher proportion of beneficial amino acid changing mutations in humans compared with mice and Drosophila melanogaster",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ying Zhen",
+    "Christian D. Huber",
+    "Robert W. Davies",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366351216",
+   "doi": "10.1093/evolut/qpad061",
+   "title": "Quantifying the fraction of new mutations that are recessive lethal",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Emma E. Wade",
+    "Christopher C. Kyriazis",
+    "Maria Izabel A. Cavassim",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3209766313",
+   "doi": "10.1111/nph.17826",
+   "title": "What does the distribution of fitness effects of new mutations reflect? Insights from plants",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jun Chen",
+    "Thomas M Bataillon",
+    "Sylvain Glémin",
+    "Martin Lascoux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3201662708",
+   "doi": "10.1093/genetics/iyab166",
+   "title": "The distribution of mutational effects on fitness in Caenorhabditis elegans inferred from standing genetic variation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kimberly J. Gilbert",
+    "Stefan Zdraljevic",
+    "Daniel E. Cook",
+    "Asher D. Cutter",
+    "Erik C. Andersen",
+    "Charles F. Baer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377013190",
+   "doi": "10.1086/726014",
+   "title": "Mutation and Selection Induce Correlations between Selection Coefficients and Mutation Rates",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bryan L. Gitschlag",
+    "Alejandro V. Cano",
+    "Joshua L. Payne",
+    "David M. McCandlish",
+    "Arlin Stoltzfus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381309083",
+   "doi": "10.1093/g3journal/jkad140",
+   "title": "Inferring the distributions of fitness effects and proportions of strongly deleterious mutations",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anders Poulsen Charmouh",
+    "Greta Bocedi",
+    "Matthew Hartfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404423817",
+   "doi": "10.1101/2024.11.13.623529",
+   "title": "Evolutionary consequences of domestication on the selective effects of new amino acid changing mutations in canids",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carlos Eduardo G. Amorim",
+    "Chenlu Di",
+    "Meixi Lin",
+    "Clare D. Marsden",
+    "Christina A. Del Carpio",
+    "Jonathan C. Mah",
+    "Jacqueline A. Robinson",
+    "Bernard Y. Kim",
+    "Jazlyn A. Mooney",
+    "Omar E. Cornejo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4365483678",
+   "doi": "10.1101/gr.276386.121",
+   "title": "Inferring the mode and strength of ongoing selection",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gustavo Valadares Barroso",
+    "Kirk E. Lohmueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3213277963",
+   "doi": "",
+   "title": "Patterns of adaptive and purifying selection in the genomes of phocid seals",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stephen J. Gaughran"
+   ]
+  }
+ ]
+}

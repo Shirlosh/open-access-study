@@ -17,9 +17,12 @@ If no full text can be downloaded, meta.json says so ("fulltext": "missing"): pu
 in the folder as source.pdf and run again.
 
 Full-text sources tried, in order:
-  1. Europe PMC JATS XML (if the article is in PubMed Central)
-  2. PDF links known to OpenAlex (open-access copies)
+  1. a file saved by hand in the folder
+  2. the routes in fetch_fulltext.py (Europe PMC, OpenAlex cached PDF, publisher APIs, OA links)
   3. the publisher's web page (HTML)
+
+--all prepares every article in selected.xlsx (skipping ones already done) and writes
+<articles-dir>/manual/manual-downloads.csv with the articles still missing full text.
 """
 import argparse
 import json
@@ -86,7 +89,7 @@ def get(url, params=None):
                 time.sleep(3 * (i + 1))
                 continue
             return Resp(e.code, b"", {}, url)
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, OSError):  # OSError covers socket.timeout on Python 3.9
             if i == 2:
                 return None
             time.sleep(3)
@@ -123,7 +126,10 @@ def try_pdf(urls):
 def try_html(url):
     r = get(url)
     if r is not None and r.ok and "html" in r.headers.get("content-type", ""):
-        doc = lhtml.fromstring(r.content)
+        try:
+            doc = lhtml.fromstring(r.content)
+        except Exception:  # empty or broken page
+            return None
         text = " ".join(doc.xpath("//p//text()"))
         if len(text.split()) > 1500:  # a real article page, not a cookie wall or abstract-only page
             return "html", r.content, r.url
@@ -234,7 +240,21 @@ def elsevier_to_md(xml):
 def pdf_to_md(data, path):
     from pypdf import PdfReader
     reader = PdfReader(str(path))
-    pages = [p.extract_text() or "" for p in reader.pages]
+    pages = []
+    for p in reader.pages:
+        try:
+            pages.append(p.extract_text() or "")
+        except Exception:  # pypdf gives up on some pages (odd fonts, huge content streams)
+            pages.append(None)
+    if None in pages:  # second reader for the pages pypdf could not read
+        try:
+            from pdfminer.high_level import extract_text
+            for i, t in enumerate(pages):
+                if t is None:
+                    pages[i] = extract_text(str(path), page_numbers=[i]) or ""
+        except Exception:
+            pass
+        pages = [t if t is not None else "[page text could not be extracted]" for t in pages]
     return "\n\n".join(f"<!-- page {i + 1} -->\n{t}" for i, t in enumerate(pages))
 
 
@@ -299,12 +319,22 @@ def prepare(doi, sel, articles_dir, force):
     folder = Path(articles_dir) / row["field"] / article_key(doi)
     folder.mkdir(parents=True, exist_ok=True)
     meta_path = folder / "meta.json"
-    if meta_path.exists() and not force and json.loads(meta_path.read_text(encoding="utf-8")).get("fulltext") != "missing":
+    old = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    if old and not force and old.get("fulltext") != "missing":
+        if not old.get("references_openalex"):  # may have been lost to a timeout or API limit: try once more
+            w = oa(f"works/{row['openalex_id'].rsplit('/', 1)[-1]}", select="referenced_works") or {}
+            refs = openalex_refs(w.get("referenced_works") or [])
+            if refs:
+                old["references_openalex"] = refs
+                old["references_crossref"] = old.get("references_crossref") or crossref_refs(doi)
+                meta_path.write_text(json.dumps(old, indent=1, ensure_ascii=False), encoding="utf-8")
+                print(f"== {doi}: already prepared; reference list added ({len(refs)})")
+                return folder
         print(f"== {doi}: already prepared")
         return folder
 
     w = oa(f"works/{row['openalex_id'].rsplit('/', 1)[-1]}",
-           select="id,doi,title,publication_date,ids,authorships,open_access,best_oa_location,locations,referenced_works,primary_location") or {}
+           select="id,doi,title,publication_date,ids,authorships,open_access,best_oa_location,locations,referenced_works,primary_location,has_content") or {}
     meta = {"doi": doi, "key": article_key(doi), "field": row["field"], "journal": row["journal"],
             "title": w.get("title") or row.get("title"), "publication_date": w.get("publication_date"),
             "authors": [((a.get("author") or {}).get("display_name") or "") for a in (w.get("authorships") or [])],
@@ -344,7 +374,7 @@ def prepare(doi, sel, articles_dir, force):
             text = pdf_to_md(data, folder / "source.pdf")
         else:
             text = html_to_md(data)
-        (folder / "text.md").write_text(text, encoding="utf-8")
+        (folder / "text.md").write_text(text, encoding="utf-8", errors="replace")
         meta.update(fulltext=kind, fulltext_source=src, words=len(text.split()))
     else:
         meta.update(fulltext="missing", fulltext_source="",
@@ -367,15 +397,44 @@ def prepare(doi, sel, articles_dir, force):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("dois", nargs="+")
+    ap.add_argument("dois", nargs="*")
+    ap.add_argument("--all", action="store_true", help="every article in selected.xlsx; writes manual-downloads.csv")
     ap.add_argument("--selected", default="data/articles/selected/selected.xlsx")
     ap.add_argument("--articles-dir", default="data/articles")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     load_env()
     sel = read_selected(a.selected)
-    for d in a.dois:
-        prepare(d, sel, a.articles_dir, a.force)
+    dois = list(sel) if a.all else a.dois
+    for i, d in enumerate(dois, 1):
+        if a.all:
+            print(f"[{i}/{len(dois)}] ", end="")
+        try:
+            prepare(d, sel, a.articles_dir, a.force)
+        except Exception as e:  # one bad article must not stop a long run
+            print(f"!! {d}: error {e!r}")
+    if a.all:
+        write_manual_list(sel, a.articles_dir)
+
+
+def write_manual_list(sel, articles_dir):
+    """List the articles still without full text, with a link to download each by hand."""
+    import csv
+    missing = []
+    for doi, row in sel.items():
+        folder = Path(articles_dir) / row["field"] / article_key(doi)
+        m = folder / "meta.json"
+        meta = json.loads(m.read_text(encoding="utf-8")) if m.exists() else {"fulltext": "missing"}
+        if meta.get("fulltext") == "missing":
+            missing.append([row["field"], row["journal"], meta.get("publisher", ""), doi, "https://doi.org/" + doi,
+                            str(folder), " | ".join(meta.get("fulltext_tried") or []), ""])
+    out = Path(articles_dir) / "manual" / "manual-downloads.csv"
+    out.parent.mkdir(exist_ok=True)
+    with open(out, "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["field", "journal", "publisher", "doi", "link", "save PDF into this folder", "routes tried", "done"])
+        w.writerows(sorted(missing))
+    print(f"\n{len(sel) - len(missing)} of {len(sel)} have full text; {len(missing)} to download by hand -> {out}")
 
 
 if __name__ == "__main__":

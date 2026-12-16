@@ -1,0 +1,943 @@
+{
+ "doi": "10.1038/s41392-026-02875-2",
+ "key": "10.1038_s41392-026-02875-2",
+ "field": "biology",
+ "journal": "Signal Transduction and Targeted Therapy",
+ "title": "Transketolase-like 1 potentiates PD-1 blockade in hepatocellular carcinoma by glycolysis to prime dendritic cell lactylation",
+ "publication_date": "2026-09-28",
+ "authors": [
+  "Hengsong Cao",
+  "Tian Huang",
+  "Yue Chai",
+  "Zhengqing Lu",
+  "Shipeng Dai",
+  "Danyang Xu",
+  "Yanshu He",
+  "Na Yu",
+  "Yuliang Wang",
+  "Ziyuan Liu",
+  "Yidong Xia",
+  "Jie Zhao",
+  "Hongyu Wang",
+  "Dawei Rong",
+  "Yuchen Xie",
+  "Chongyu Wang",
+  "Pengyu Chen",
+  "Juyue Zhou",
+  "Li Liu",
+  "Zhuozheng Li",
+  "Hanyuan Liu",
+  "Xiao Li",
+  "Xuehao Wang",
+  "Weiwei Tang",
+  "夏永祥"
+ ],
+ "openalex_id": "https://openalex.org/W7214522414",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13616917",
+ "words": 11327,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Sung, H. et al. Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 71 , 209–249 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Kudo, M. et al. Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial. Lancet 391 , 1163–1173 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Finn, R. S. et al. Atezolizumab plus bevacizumab in unresectable hepatocellular carcinoma. N. Engl. J. Med. 382 , 1894–1905 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Xia, Y. et al. Efficacy and safety of camrelizumab plus apatinib during the perioperative period in resectable hepatocellular carcinoma: a single-arm, open label, phase II clinical trial. J. Immunother Cancer 10 , e004656 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Shi, X. et al. Mechanism insights and therapeutic intervention of tumor metastasis: latest developments and perspectives. Signal Transduct. Target Ther. 9 , 192 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Sharma, P. et al. Primary, adaptive, and acquired resistance to cancer immunotherapy. Cell 168 , 707–723 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Kim, T. K. et al. Adaptive immune resistance at the tumour site: mechanisms and therapeutic opportunities. Nat. Rev. Drug Discov. 21 , 529–540 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Reck, M. et al. Updated analysis of KEYNOTE-024: pembrolizumab versus platinum-based chemotherapy for advanced non-small-cell lung cancer with PD-L1 tumor proportion score of 50% or greater. J. Clin. Oncol. 37 , 537–546 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Muller, K. et al. What’s new in breast pathology 2022: WHO 5th edition and biomarker updates. J. Pathol. Transl. Med. 56 , 170–171 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Leone, A. G. et al. Efficacy and activity of PD-1 blockade in patients with advanced esophageal squamous cell carcinoma: a systematic review and meta-analysis with focus on the value of PD-L1 combined positive score. ESMO Open 7 , 100380 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Pinson, A. et al. Human TKTL1 implies greater neurogenesis in frontal neocortex of modern humans than Neanderthals. Science 377 , eabl6422 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Hao, S. et al. The role of transketolase in human cancer progression and therapy. Biomed. Pharmacother. 154 , 113607 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Guo, D. et al. Aerobic glycolysis promotes tumor immune evasion by hexokinase2-mediated phosphorylation of IκBα. Cell Metab. 34 , 1312–1324.e1316 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Chen, J. et al. Lactate and lactylation in cancer. Signal Transduct. Target Ther. 10 , 38 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Ma, X. et al. TRIM28 promotes the escape of gastric cancer cells from immune surveillance by increasing PD-L1 abundance. Signal Transduct. Target Ther. 8 , 246 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Gaffney, D. O. et al. Non-enzymatic lysine lactylation of glycolytic enzymes. Cell Chem. Biol. 27 , 206–213.e206 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Mellman, I. et al. The cancer-immunity cycle: indication, genotype, and immunotype. Immunity 56 , 2188–2205 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Doroshow, D. B. et al. PD-L1 as a biomarker of response to immune-checkpoint inhibitors. Nat. Rev. Clin. Oncol. 18 , 345–362 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Yamaguchi, H. et al. Mechanisms regulating PD-L1 expression in cancers and associated opportunities for novel small-molecule therapeutics. Nat. Rev. Clin. Oncol. 19 , 287–305 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Li, Q. et al. PRDM1/BLIMP1 induces cancer immune evasion by modulating the USP22-SPI1-PD-L1 axis in hepatocellular carcinoma cells. Nat. Commun. 13 , 7677 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Zhu, Y. et al. TKTL1 participated in malignant progression of cervical cancer cells via regulating AKT signal mediated PFKFB3 and thus regulating glycolysis. Cancer Cell Int. 21 , 678 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Sun, W. et al. TKTL1 is activated by promoter hypomethylation and contributes to head and neck squamous cell carcinoma carcinogenesis through increased aerobic glycolysis and HIF1alpha stabilization. Clin. Cancer Res. 16 , 857–866 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Chen, Y. et al. Mechanisms governing target search and binding dynamics of hypoxia-inducible factors. Elife 11 , e75064 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Bouthelier, A. et al. Differential contribution of N- and C-terminal regions of HIF1α and HIF2α to their target gene selectivity. Int. J. Mol. Sci. 21 , 9401 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Huang, Z. W. et al. STAT5 promotes PD-L1 expression by facilitating histone lactylation to drive immunosuppression in acute myeloid leukemia. Signal Transduct. Target Ther. 8 , 391 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Hammerl, D. et al. Spatial immunophenotypes predict response to anti-PD1 treatment and capture distinct paths of T cell evasion in triple negative breast cancer. Nat. Commun. 12 , 5668 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Mayoux, M. et al. Dendritic cells dictate responses to PD-L1 blockade cancer immunotherapy. Sci. Transl. Med. 12 , eaav7431 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Gao, F. et al. Intra/extracellular lactic acid exhaustion for synergistic metabolic therapy and immunotherapy of tumors. Adv. Mater. 31 , e1904639 (2019).",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2875_CR1",
+   "doi": "",
+   "author": "H Sung",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sung, H. et al. Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 71, 209–249 (2021)."
+  },
+  {
+   "n": 2,
+   "key": "2875_CR2",
+   "doi": "10.1016/s0140-6736(18)30207-1",
+   "author": "M Kudo",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Kudo, M. et al. Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial. Lancet 391, 1163–1173 (2018)."
+  },
+  {
+   "n": 3,
+   "key": "2875_CR3",
+   "doi": "10.1056/nejmoa1915745",
+   "author": "RS Finn",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Finn, R. S. et al. Atezolizumab plus bevacizumab in unresectable hepatocellular carcinoma. N. Engl. J. Med. 382, 1894–1905 (2020)."
+  },
+  {
+   "n": 4,
+   "key": "2875_CR4",
+   "doi": "10.1136/jitc-2022-004656",
+   "author": "Y Xia",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Xia, Y. et al. Efficacy and safety of camrelizumab plus apatinib during the perioperative period in resectable hepatocellular carcinoma: a single-arm, open label, phase II clinical trial. J. Immunother Cancer 10, e004656 (2022)."
+  },
+  {
+   "n": 5,
+   "key": "2875_CR5",
+   "doi": "10.1038/s41392-024-01885-2",
+   "author": "X Shi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Shi, X. et al. Mechanism insights and therapeutic intervention of tumor metastasis: latest developments and perspectives. Signal Transduct. Target Ther. 9, 192 (2024)."
+  },
+  {
+   "n": 6,
+   "key": "2875_CR6",
+   "doi": "10.1016/j.cell.2017.01.017",
+   "author": "P Sharma",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Sharma, P. et al. Primary, adaptive, and acquired resistance to cancer immunotherapy. Cell 168, 707–723 (2017)."
+  },
+  {
+   "n": 7,
+   "key": "2875_CR7",
+   "doi": "10.1038/s41573-022-00493-5",
+   "author": "TK Kim",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Kim, T. K. et al. Adaptive immune resistance at the tumour site: mechanisms and therapeutic opportunities. Nat. Rev. Drug Discov. 21, 529–540 (2022)."
+  },
+  {
+   "n": 8,
+   "key": "2875_CR8",
+   "doi": "10.1200/jco.18.00149",
+   "author": "M Reck",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Reck, M. et al. Updated analysis of KEYNOTE-024: pembrolizumab versus platinum-based chemotherapy for advanced non-small-cell lung cancer with PD-L1 tumor proportion score of 50% or greater. J. Clin. Oncol. 37, 537–546 (2019)."
+  },
+  {
+   "n": 9,
+   "key": "2875_CR9",
+   "doi": "10.4132/jptm.2022.04.25",
+   "author": "K Muller",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Muller, K. et al. What’s new in breast pathology 2022: WHO 5th edition and biomarker updates. J. Pathol. Transl. Med. 56, 170–171 (2022)."
+  },
+  {
+   "n": 10,
+   "key": "2875_CR10",
+   "doi": "10.1016/j.esmoop.2021.100380",
+   "author": "AG Leone",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Leone, A. G. et al. Efficacy and activity of PD-1 blockade in patients with advanced esophageal squamous cell carcinoma: a systematic review and meta-analysis with focus on the value of PD-L1 combined positive score. ESMO Open 7, 100380 (2022)."
+  },
+  {
+   "n": 11,
+   "key": "2875_CR11",
+   "doi": "10.1126/science.abl6422",
+   "author": "A Pinson",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Pinson, A. et al. Human TKTL1 implies greater neurogenesis in frontal neocortex of modern humans than Neanderthals. Science 377, eabl6422 (2022)."
+  },
+  {
+   "n": 12,
+   "key": "2875_CR12",
+   "doi": "10.1016/j.biopha.2022.113607",
+   "author": "S Hao",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Hao, S. et al. The role of transketolase in human cancer progression and therapy. Biomed. Pharmacother. 154, 113607 (2022)."
+  },
+  {
+   "n": 13,
+   "key": "2875_CR13",
+   "doi": "10.1016/j.cmet.2022.08.002",
+   "author": "D Guo",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Guo, D. et al. Aerobic glycolysis promotes tumor immune evasion by hexokinase2-mediated phosphorylation of IκBα. Cell Metab. 34, 1312–1324.e1316 (2022)."
+  },
+  {
+   "n": 14,
+   "key": "2875_CR14",
+   "doi": "10.1038/s41392-024-02082-x",
+   "author": "J Chen",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Chen, J. et al. Lactate and lactylation in cancer. Signal Transduct. Target Ther. 10, 38 (2025)."
+  },
+  {
+   "n": 15,
+   "key": "2875_CR15",
+   "doi": "10.1038/s41392-023-01450-3",
+   "author": "X Ma",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ma, X. et al. TRIM28 promotes the escape of gastric cancer cells from immune surveillance by increasing PD-L1 abundance. Signal Transduct. Target Ther. 8, 246 (2023)."
+  },
+  {
+   "n": 16,
+   "key": "2875_CR16",
+   "doi": "10.1016/j.chembiol.2019.11.005",
+   "author": "DO Gaffney",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Gaffney, D. O. et al. Non-enzymatic lysine lactylation of glycolytic enzymes. Cell Chem. Biol. 27, 206–213.e206 (2020)."
+  },
+  {
+   "n": 17,
+   "key": "2875_CR17",
+   "doi": "10.1016/j.immuni.2023.09.011",
+   "author": "I Mellman",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Mellman, I. et al. The cancer-immunity cycle: indication, genotype, and immunotype. Immunity 56, 2188–2205 (2023)."
+  },
+  {
+   "n": 18,
+   "key": "2875_CR18",
+   "doi": "10.1038/s41571-021-00473-5",
+   "author": "DB Doroshow",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Doroshow, D. B. et al. PD-L1 as a biomarker of response to immune-checkpoint inhibitors. Nat. Rev. Clin. Oncol. 18, 345–362 (2021)."
+  },
+  {
+   "n": 19,
+   "key": "2875_CR19",
+   "doi": "10.1038/s41571-022-00601-9",
+   "author": "H Yamaguchi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Yamaguchi, H. et al. Mechanisms regulating PD-L1 expression in cancers and associated opportunities for novel small-molecule therapeutics. Nat. Rev. Clin. Oncol. 19, 287–305 (2022)."
+  },
+  {
+   "n": 20,
+   "key": "2875_CR20",
+   "doi": "10.1038/s41467-022-35469-x",
+   "author": "Q Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Li, Q. et al. PRDM1/BLIMP1 induces cancer immune evasion by modulating the USP22-SPI1-PD-L1 axis in hepatocellular carcinoma cells. Nat. Commun. 13, 7677 (2022)."
+  },
+  {
+   "n": 21,
+   "key": "2875_CR21",
+   "doi": "10.1186/s12935-021-02383-z",
+   "author": "Y Zhu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Zhu, Y. et al. TKTL1 participated in malignant progression of cervical cancer cells via regulating AKT signal mediated PFKFB3 and thus regulating glycolysis. Cancer Cell Int. 21, 678 (2021)."
+  },
+  {
+   "n": 22,
+   "key": "2875_CR22",
+   "doi": "10.1158/1078-0432.ccr-09-2604",
+   "author": "W Sun",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Sun, W. et al. TKTL1 is activated by promoter hypomethylation and contributes to head and neck squamous cell carcinoma carcinogenesis through increased aerobic glycolysis and HIF1alpha stabilization. Clin. Cancer Res. 16, 857–866 (2010)."
+  },
+  {
+   "n": 23,
+   "key": "2875_CR23",
+   "doi": "10.7554/elife.75064",
+   "author": "Y Chen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Chen, Y. et al. Mechanisms governing target search and binding dynamics of hypoxia-inducible factors. Elife 11, e75064 (2022)."
+  },
+  {
+   "n": 24,
+   "key": "2875_CR24",
+   "doi": "10.3390/ijms21249401",
+   "author": "A Bouthelier",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bouthelier, A. et al. Differential contribution of N- and C-terminal regions of HIF1α and HIF2α to their target gene selectivity. Int. J. Mol. Sci. 21, 9401 (2020)."
+  },
+  {
+   "n": 25,
+   "key": "2875_CR25",
+   "doi": "10.1038/s41392-023-01605-2",
+   "author": "ZW Huang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Huang, Z. W. et al. STAT5 promotes PD-L1 expression by facilitating histone lactylation to drive immunosuppression in acute myeloid leukemia. Signal Transduct. Target Ther. 8, 391 (2023)."
+  },
+  {
+   "n": 26,
+   "key": "2875_CR26",
+   "doi": "10.1038/s41467-021-25962-0",
+   "author": "D Hammerl",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Hammerl, D. et al. Spatial immunophenotypes predict response to anti-PD1 treatment and capture distinct paths of T cell evasion in triple negative breast cancer. Nat. Commun. 12, 5668 (2021)."
+  },
+  {
+   "n": 27,
+   "key": "2875_CR27",
+   "doi": "10.1126/scitranslmed.aav7431",
+   "author": "M Mayoux",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Mayoux, M. et al. Dendritic cells dictate responses to PD-L1 blockade cancer immunotherapy. Sci. Transl. Med. 12, eaav7431 (2020)."
+  },
+  {
+   "n": 28,
+   "key": "2875_CR28",
+   "doi": "10.1002/adma.201904639",
+   "author": "F Gao",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Gao, F. et al. Intra/extracellular lactic acid exhaustion for synergistic metabolic therapy and immunotherapy of tumors. Adv. Mater. 31, e1904639 (2019)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3128646645",
+   "doi": "10.3322/caac.70090",
+   "title": "Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hyuna Sung",
+    "Adalberto Miranda‐Filho",
+    "Mathieu Laversanne",
+    "Jacques Ferlay",
+    "Rebecca L. Siegel",
+    "Isabelle Soerjomataram",
+    "Ahmedin Jemal",
+    "Freddie Bray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3025022288",
+   "doi": "10.1056/nejmoa1915745",
+   "title": "Atezolizumab plus Bevacizumab in Unresectable Hepatocellular Carcinoma",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Richard S. Finn",
+    "Shukui Qin",
+    "Masafumi Ikeda",
+    "Peter R. Galle",
+    "Michel Pierre Ducreux",
+    "Tae‐You Kim",
+    "Masatoshi Kudo",
+    "Valeriy Vladimirovich Breder",
+    "Philippe Merle",
+    "Ahmed Omar Kaseb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587048937",
+   "doi": "10.1016/j.cell.2017.01.017",
+   "title": "Primary, Adaptive, and Acquired Resistance to Cancer Immunotherapy",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Padmanee Sharma",
+    "Siwen Hu‐Lieskovan",
+    "Jennifer Ann Wargo",
+    "Antoni Ribas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2787358630",
+   "doi": "10.1016/s0140-6736(18)30207-1",
+   "title": "Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Masatoshi Kudo",
+    "Richard S. Finn",
+    "Shukui Qin",
+    "Kwang‐Hyub Han",
+    "Kenji Ikeda",
+    "Fabio Piscaglia",
+    "Ari David Baron",
+    "Joong‐Won Park",
+    "Guohong Han",
+    "Jacek Jassem"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2910245285",
+   "doi": "10.1200/jco.18.00149",
+   "title": "Updated Analysis of KEYNOTE-024: Pembrolizumab Versus Platinum-Based Chemotherapy for Advanced Non–Small-Cell Lung Cancer With PD-L1 Tumor Proportion Score of 50% or Greater",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Martin Reck",
+    "Delvys Rodríguez‐Abreu",
+    "Andrew George Robinson",
+    "Rina Hui",
+    "Tibor Csőszi",
+    "Andrea Fülöp",
+    "Maya Gottfried",
+    "Nir Peled",
+    "Ali Tafreshi",
+    "Sinead D. Cuffe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128131226",
+   "doi": "10.1038/s41571-021-00473-5",
+   "title": "PD-L1 as a biomarker of response to immune-checkpoint inhibitors",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Deborah B. Doroshow",
+    "Sheena Bhalla",
+    "Mary Beth Beasley",
+    "Lynette Marie Sholl",
+    "Keith M. Kerr",
+    "Sacha Gnjatic",
+    "Ignacio Ivan Wistuba",
+    "David L. Rimm",
+    "Ming‐Sound Tsao",
+    "Fred R. Hirsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387494986",
+   "doi": "10.1016/j.immuni.2023.09.011",
+   "title": "The cancer-immunity cycle: Indication, genotype, and immunotype",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ira Mellman",
+    "Daniel S. Chen",
+    "Thomas B. Powles",
+    "Shannon J. Turley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407356924",
+   "doi": "10.1038/s41392-024-02082-x",
+   "title": "Lactate and lactylation in cancer",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jie Chen",
+    "Ziyue Huang",
+    "Ya Chen",
+    "Hao Tian",
+    "Peiwei Chai",
+    "Yongning Shen",
+    "Yiran Yao",
+    "Shiqiong Xu",
+    "Shengfang Ge",
+    "Renbing Jia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210541679",
+   "doi": "10.1038/s41571-022-00601-9",
+   "title": "Mechanisms regulating PD-L1 expression in cancers and associated opportunities for novel small-molecule therapeutics",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hirohito Yamaguchi",
+    "Jung-Mao Hsu",
+    "Wenhao Yang",
+    "Mien‐Chie Hung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990296073",
+   "doi": "10.1016/j.chembiol.2019.11.005",
+   "title": "Non-enzymatic Lysine Lactoylation of Glycolytic Enzymes",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dominique O. Gaffney",
+    "Erin Q. Jennings",
+    "Colin C. Anderson",
+    "John Marentette",
+    "Taoda Shi",
+    "Anne-Mette Schou Oxvig",
+    "Matthew D. Streeter",
+    "Mogens Johannsen",
+    "David A. Spiegel",
+    "Eli Chapman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292951314",
+   "doi": "10.1016/j.cmet.2022.08.002",
+   "title": "Aerobic glycolysis promotes tumor immune evasion by hexokinase2-mediated phosphorylation of IκBα",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dong Sheng Guo",
+    "Yingying Tong",
+    "Xiaoming Jiang",
+    "Ying Meng",
+    "Hongfei Jiang",
+    "Linyong Du",
+    "Qingang Wu",
+    "Shan Li",
+    "Shudi Luo",
+    "Min Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011497962",
+   "doi": "10.1126/scitranslmed.aav7431",
+   "title": "Dendritic cells dictate responses to PD-L1 blockade cancer immunotherapy",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maud Mayoux",
+    "Andreas Roller",
+    "Vesna Pulko",
+    "Stefano Sammicheli",
+    "Stanford Chen",
+    "Eva Sum",
+    "Christian Jöst",
+    "Marieke F. Fransen",
+    "Regula B. Buser",
+    "Marcin Kowanetz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4282935115",
+   "doi": "10.1038/s41573-022-00493-5",
+   "title": "Adaptive immune resistance at the tumour site: mechanisms and therapeutic opportunities",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tae Kon Kim",
+    "Esten N. Vandsemb",
+    "Roy S. Herbst",
+    "Lieping Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401280276",
+   "doi": "10.1038/s41392-024-01885-2",
+   "title": "Mechanism insights and therapeutic intervention of tumor metastasis: latest developments and perspectives",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoli Shi",
+    "Xinyi Wang",
+    "Wentao Yao",
+    "Dongmin Shi",
+    "Xihuan Shao",
+    "Zhengqing Lu",
+    "Yue Chai",
+    "Jinhua Song",
+    "Weiwei Tang",
+    "Xuehao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2986793362",
+   "doi": "10.1002/adma.201904639",
+   "title": "Intra/Extracellular Lactic Acid Exhaustion for Synergistic Metabolic Therapy and Immunotherapy of Tumors",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fan Gao",
+    "Ying Tang",
+    "Wenlong Liu",
+    "Mei‐Zhen Zou",
+    "Cui Fen Huang",
+    "Chuan‐Jun Liu",
+    "Xian‐Zheng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202723367",
+   "doi": "10.1038/s41467-021-25962-0",
+   "title": "Spatial immunophenotypes predict response to anti-PD1 treatment and capture distinct paths of T cell evasion in triple negative breast cancer",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dora Hammerl",
+    "John W.M. Martens",
+    "Mieke A. M. Timmermans",
+    "Marcel Smid",
+    "Anita Trapman-Jansen",
+    "Renée Foekens",
+    "Olga I. Isaeva",
+    "Leonie Voorwerk",
+    "Hayri Emrah Balcioglu",
+    "Rebecca Wijers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387219439",
+   "doi": "10.1038/s41392-023-01605-2",
+   "title": "STAT5 promotes PD-L1 expression by facilitating histone lactylation to drive immunosuppression in acute myeloid leukemia",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ze‐Wei Huang",
+    "Xuening Zhang",
+    "Ling Zhang",
+    "Lingling Liu",
+    "Jingwen Zhang",
+    "Yuxiang Sun",
+    "Jue‐Qiong Xu",
+    "Quentin Liu",
+    "Zi‐Jie Long"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224325284",
+   "doi": "10.1136/jitc-2022-004656",
+   "title": "Efficacy and safety of camrelizumab plus apatinib during the perioperative period in resectable hepatocellular carcinoma: a single-arm, open label, phase II clinical trial",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongxiang Xia",
+    "Weiwei Tang",
+    "Xiaofeng Qian",
+    "Xiangcheng Li",
+    "Feng Cheng",
+    "Ke Wang",
+    "Feng Zhang",
+    "Chuanyong Zhang",
+    "Donghua Li",
+    "Jinhua Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295086866",
+   "doi": "10.1126/science.abl6422",
+   "title": "Human TKTL1 implies greater neurogenesis in frontal neocortex of modern humans than Neanderthals",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anneline Pinson",
+    "Lei Xing",
+    "Takashi Namba",
+    "Nereo Kalebic",
+    "Jula Peters",
+    "Christina Eugster Oegema",
+    "Sofia Traikov",
+    "Katrin Reppe",
+    "Stephan Riesenberg",
+    "Tomislav Maričić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381987691",
+   "doi": "10.1038/s41392-023-01450-3",
+   "title": "TRIM28 promotes the escape of gastric cancer cells from immune surveillance by increasing PD-L1 abundance",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoxiao Ma",
+    "Shuqin Jia",
+    "Gangjian Wang",
+    "Min Liang",
+    "Ting Guo",
+    "Hong Du",
+    "Sisi Li",
+    "Xiaomei Li",
+    "Longtao Huangfu",
+    "Jianping Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311824088",
+   "doi": "10.1038/s41467-022-35469-x",
+   "title": "PRDM1/BLIMP1 induces cancer immune evasion by modulating the USP22-SPI1-PD-L1 axis in hepatocellular carcinoma cells",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qing Li",
+    "Liren Zhang",
+    "Wenhua You",
+    "Jiali Xu",
+    "Jingjing Dai",
+    "Dongxu Hua",
+    "Ruizhi Zhang",
+    "Feifan Yao",
+    "Suiqing Zhou",
+    "Wei Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160351951",
+   "doi": "10.1158/1078-0432.ccr-09-2604",
+   "title": "TKTL1 Is Activated by Promoter Hypomethylation and Contributes to Head and Neck Squamous Cell Carcinoma Carcinogenesis through Increased Aerobic Glycolysis and HIF1α Stabilization",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wenyue Sun",
+    "Yan Liu",
+    "Chad A. Glazer",
+    "Chunbo Shao",
+    "Sheetal Bhan",
+    "Semra Demokan",
+    "Ming Zhao",
+    "Michelle A. Rudek",
+    "Patrick K. Ha",
+    "Joseph A. Califano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293097088",
+   "doi": "10.1016/j.biopha.2022.113607",
+   "title": "The role of transketolase in human cancer progression and therapy",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shiming Hao",
+    "Qingfei Meng",
+    "Huihui Sun",
+    "Yunkuo Li",
+    "Yao Li",
+    "Liting Gu",
+    "Bin Liu",
+    "Yanghe Zhang",
+    "Honglan Zhou",
+    "Zhixiang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307935850",
+   "doi": "10.7554/elife.75064",
+   "title": "Mechanisms governing target search and binding dynamics of hypoxia-inducible factors",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu Chen",
+    "Claudia Cattoglio",
+    "Gina M. Dailey",
+    "Qiulin Zhu",
+    "Robert Tjian",
+    "Xavier Darzacq"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210283079",
+   "doi": "10.1016/j.esmoop.2021.100380",
+   "title": "Efficacy and activity of PD-1 blockade in patients with advanced esophageal squamous cell carcinoma: a systematic review and meta-analysis with focus on the value of PD-L1 combined positive score",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alberto Giovanni Leone",
+    "Fausto Petrelli",
+    "Antonio Ghidini",
+    "Alessandra Raimondi",
+    "Elizabeth Catherine Smyth",
+    "Filippo Pietrantonio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280623297",
+   "doi": "10.4132/jptm.2022.04.25",
+   "title": "What’s new in breast pathology 2022: WHO 5th edition and biomarker updates",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kristen E. Muller",
+    "Julie M. Jorns",
+    "Gary H. Tozbikian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200374003",
+   "doi": "10.1186/s12935-021-02383-z",
+   "title": "TKTL1 participated in malignant progression of cervical cancer cells via regulating AKT signal mediated PFKFB3 and thus regulating glycolysis",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingping Zhu",
+    "Yu Qiu",
+    "Xueqin Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112375742",
+   "doi": "10.3390/ijms21249401",
+   "title": "Differential Contribution of N- and C-Terminal Regions of HIF1α and HIF2α to Their Target Gene Selectivity",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Bouthelier",
+    "Florinda Meléndez‐Rodríguez",
+    "Andrés A. Urrutia",
+    "Julián Aragonés"
+   ]
+  }
+ ]
+}

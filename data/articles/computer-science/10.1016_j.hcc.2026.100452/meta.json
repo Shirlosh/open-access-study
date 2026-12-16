@@ -1,0 +1,3581 @@
+{
+ "doi": "10.1016/j.hcc.2026.100452",
+ "key": "10.1016_j.hcc.2026.100452",
+ "field": "computer-science",
+ "journal": "High-Confidence Computing",
+ "title": "Vision-and-language navigation: A capability-centric survey",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Anlei Jiao",
+  "Junyi Wang",
+  "Jiarui Fan",
+  "Yanwei Zheng",
+  "Chuanlin Lan",
+  "Dongchen Sui",
+  "Pengfei Li",
+  "HongFei Ji",
+  "Dongxiao Yu"
+ ],
+ "openalex_id": "https://openalex.org/W7225400275",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225400275.pdf",
+ "words": 17370,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.hcc.2026.100452_b1",
+   "doi": "10.1109/cvpr.2018.00387",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Anderson, Q. Wu, D. Teney, J. Bruce, M. Johnson, N. Sunderhauf, I. Reid, S. Gould, A. Van Den Hengel, Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2018, pp. 3674–3683."
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.hcc.2026.100452_b2",
+   "doi": "",
+   "author": "Gu",
+   "year": "2022",
+   "title": "Vision-and-language navigation: A survey of tasks, methods, and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.hcc.2026.100452_b3",
+   "doi": "10.1007/s10462-022-10174-9",
+   "author": "Park",
+   "year": "2023",
+   "title": "Visual language navigation: A survey and open challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.hcc.2026.100452_b4",
+   "doi": "10.1007/s10791-026-09977-z",
+   "author": "Khan",
+   "year": "2026",
+   "title": "A comprehensive review of recent advancements in vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.hcc.2026.100452_b5",
+   "doi": "10.1007/s00521-023-09217-1",
+   "author": "Wu",
+   "year": "2024",
+   "title": "Vision-language navigation: A survey and taxonomy",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.hcc.2026.100452_b6",
+   "doi": "10.3390/s26072022",
+   "author": "Li",
+   "year": "2026",
+   "title": "Large-scale model-enhanced vision-language navigation: Recent advances, practical applications, and future challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.hcc.2026.100452_b7",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "Vision-and-language navigation today and tomorrow: A survey in the era of foundation models",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.hcc.2026.100452_b8",
+   "doi": "",
+   "author": "Chi",
+   "year": "2020",
+   "title": "Just ask: An interactive learning framework for vision and language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.hcc.2026.100452_b9",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. MacMahon, B. Stankiewicz, B. Kuipers, Walk the Talk: Connecting Language, Knowledge, and Action in Route Instructions, in: Proceedings of the AAAI Conference on Artificial Intelligence, 2006, pp. 1475–1482."
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.hcc.2026.100452_b10",
+   "doi": "10.1109/hri.2010.5453189",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Matuszek, D. Fox, K. Koscher, Following Directions Using Statistical Machine Translation, in: Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction, HRI, 2010, pp. 251–258."
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.hcc.2026.100452_b11",
+   "doi": "",
+   "author": "Banerjee",
+   "year": "2021",
+   "title": "The RobotSlang benchmark: Dialog-guided robot localization and navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.hcc.2026.100452_b12",
+   "doi": "10.1109/icpr56361.2022.9956561",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M.Z. Irshad, N. Chowdhury Mithun, Z. Seymour, H.-P. Chiu, S. Samarasekera, R. Kumar, Semantically-aware Spatio-temporal Reasoning Agent for Vision-and-Language Navigation in Continuous Environments, in: Proceedings of the International Conference on Pattern Recognition, ICPR, 2022, pp. 4065–4071."
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.hcc.2026.100452_b13",
+   "doi": "10.1109/iccv48922.2021.01488",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Krantz, A. Gokaslan, D. Batra, S. Lee, O. Maksymets, Waypoint Models for Instruction-guided Navigation in Continuous Environments, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2021, pp. 15142–15151."
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.hcc.2026.100452_b14",
+   "doi": "",
+   "author": "Liu",
+   "year": "2021",
+   "title": "Vision-language navigation with random environmental mixup",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.hcc.2026.100452_b15",
+   "doi": "10.1109/lra.2024.3387171",
+   "author": "Yue",
+   "year": "2024",
+   "title": "Safe-VLN: Collision avoidance for vision-and-language navigation of autonomous robots operating in continuous environments",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.hcc.2026.100452_b16",
+   "doi": "10.1109/lra.2022.3193254",
+   "author": "Gao",
+   "year": "2022",
+   "title": "DialFRED: Dialogue-enabled agents for embodied instruction following",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.hcc.2026.100452_b17",
+   "doi": "10.1109/iccv51701.2025.00797",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. Han, H. Min, G. Hwangbo, J. Choi, P.H. Seo, DialNav: Multi-Turn Dialog Navigation with a Remote Guide, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2025, pp. 8514–8523."
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.hcc.2026.100452_b18",
+   "doi": "10.18653/v1/d19-1063",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Nguyen, H. Daumé Iii, Help, Anna! Visual Navigation with Natural Multimodal Assistance via Retrospective Curiosity-Encouraging Imitation Learning, in: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, EMNLP-IJCNLP, 2019, pp. 684–695."
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.hcc.2026.100452_b19",
+   "doi": "",
+   "author": "Padmakumar",
+   "year": "2022",
+   "title": "TEACh: Task-driven embodied agents that chat",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.hcc.2026.100452_b20",
+   "doi": "10.1109/cvpr42600.2020.01000",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qi, Q. Wu, P. Anderson, X. Wang, W.Y. Wang, C. Shen, A. Van Den Hengel, REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2020, pp. 9979–9988."
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.hcc.2026.100452_b21",
+   "doi": "10.1109/cvpr46437.2021.01250",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "F. Zhu, X. Liang, Y. Zhu, Q. Yu, X. Chang, X. Liang, SOON: Scenario Oriented Object Navigation with Graph-based Exploration, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2021, pp. 12684–12694."
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.hcc.2026.100452_b22",
+   "doi": "",
+   "author": "Thomason",
+   "year": "2020",
+   "title": "Vision-and-dialog navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.hcc.2026.100452_b23",
+   "doi": "10.1109/cvpr.2019.01282",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Chen, A. Suhr, D. Misra, N. Snavely, Y. Artzi, TOUCHDOWN: Natural Language Navigation and Spatial Reasoning in Visual Street Environments, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2019, pp. 12530–12539."
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.hcc.2026.100452_b24",
+   "doi": "10.1145/3654777.3676333",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Jain, B. Hindi, Z. Zhang, K. Srinivasula, M. Xie, M. Ghasemi, D. Weiner, S.A. Paris, X.Y.T. Xu, M. Malcolm, M.K. Turkcan, J. Ghaderi, Z. Kostic, G. Zussman, B.A. Smith, StreetNav: Leveraging Street Cameras to Support Precise Outdoor Navigation for Blind Pedestrians, in: Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology, 2024, pp. 1–21."
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.hcc.2026.100452_b25",
+   "doi": "10.1109/iccv51070.2023.01411",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Liu, H. Zhang, Y. Qi, P. Wang, Y. Zhang, Q. Wu, AerialVLN: Vision-and-Language Navigation for UAVs, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 15338–15348."
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.hcc.2026.100452_b26",
+   "doi": "",
+   "author": "Liu",
+   "year": "2026",
+   "title": "IndoorUAV: Benchmarking vision-language UAV navigation in continuous indoor environments",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.hcc.2026.100452_b27",
+   "doi": "10.18653/v1/p19-1181",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. Jain, G. Magalhaes, A. Ku, A. Vaswani, E. Ie, J. Baldridge, Stay on the Path: Instruction Fidelity in Vision-and-Language Navigation, in: Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 2019, pp. 1862–1872."
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.hcc.2026.100452_b28",
+   "doi": "10.18653/v1/2020.emnlp-main.356",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Ku, P. Anderson, R. Patel, E. Ie, J. Baldridge, Room-Across-Room: Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding, in: Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, EMNLP, 2020, pp. 4392–4412."
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.hcc.2026.100452_b29",
+   "doi": "10.1007/978-3-030-58604-1_7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Krantz, E. Wijmans, A. Majumdar, D. Batra, S. Lee, Beyond the Nav-Graph: Vision-and-Language Navigation in Continuous Environments, in: Computer Vision - ECCV, vol. 12373, 2020, pp. 104–120."
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.hcc.2026.100452_b30",
+   "doi": "10.1109/cvpr42600.2020.01075",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Shridhar, J. Thomason, D. Gordon, Y. Bisk, W. Han, R. Mottaghi, L. Zettlemoyer, D. Fox, ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2020, pp. 10737–10746."
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.hcc.2026.100452_b31",
+   "doi": "",
+   "author": "Chang",
+   "year": "2017",
+   "title": "Matterport3D: Learning from RGB-D data in indoor environments",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.hcc.2026.100452_b32",
+   "doi": "10.1109/cvpr.2018.00945",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "F. Xia, A.R. Zamir, Z. He, A. Sax, J. Malik, S. Savarese, Gibson Env: Real-World Perception for Embodied Agents, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2018, pp. 9068–9079."
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.hcc.2026.100452_b33",
+   "doi": "10.1109/cvpr52729.2023.00477",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Yadav, R. Ramrakhya, S.K. Ramakrishnan, T. Gervet, J. Turner, A. Gokaslan, N. Maestre, A.X. Chang, D. Batra, M. Savva, A.W. Clegg, D.S. Chaplot, Habitat-Matterport 3D Semantics Dataset, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 4927–4936."
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.hcc.2026.100452_b34",
+   "doi": "10.1109/cvpr42600.2020.00323",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Deitke, W. Han, A. Herrasti, A. Kembhavi, E. Kolve, R. Mottaghi, J. Salvador, D. Schwenk, E. VanderBilt, M. Wallingford, L. Weihs, M. Yatskar, A. Farhadi, RoboTHOR: An Open Simulation-to-Real Embodied AI Platform, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2020, pp. 3161–3171."
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.hcc.2026.100452_b35",
+   "doi": "",
+   "author": "Deitke",
+   "year": "2022",
+   "title": "ProcTHOR: Large-scale embodied AI using procedural generation",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.hcc.2026.100452_b36",
+   "doi": "",
+   "author": "Kolve",
+   "year": "2017",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.hcc.2026.100452_b37",
+   "doi": "10.1109/iccv.2019.00943",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Savva, A. Kadian, O. Maksymets, Y. Zhao, E. Wijmans, B. Jain, J. Straub, J. Liu, V. Koltun, J. Malik, D. Parikh, D. Batra, Habitat: A Platform for Embodied AI Research, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2019, pp. 9338–9346."
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.hcc.2026.100452_b38",
+   "doi": "10.1109/icra48891.2023.10160969",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Huang, O. Mees, A. Zeng, W. Burgard, Visual Language Maps for Robot Navigation, in: Proceedings of the IEEE International Conference on Robotics and Automation, ICRA, 2023, pp. 10608–10615."
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.hcc.2026.100452_b39",
+   "doi": "",
+   "author": "Shah",
+   "year": "2023",
+   "title": "GNM: A general navigation model to drive any robot",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.hcc.2026.100452_b40",
+   "doi": "",
+   "author": "Dey",
+   "year": "2025",
+   "title": "ReVLA: Reverting visual domain limitation of robotic foundation models",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.hcc.2026.100452_b41",
+   "doi": "10.1007/978-3-031-19842-7_34",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Krantz, S. Lee, Sim-2-Sim Transfer for Vision-and-Language Navigation in Continuous Environments, in: Computer Vision - ECCV, 2022, pp. 588–603."
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.hcc.2026.100452_b42",
+   "doi": "",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Sim-to-real transfer via 3D feature fields for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.hcc.2026.100452_b43",
+   "doi": "",
+   "author": "Anderson",
+   "year": "2018",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.hcc.2026.100452_b44",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Ilharco, V. Jain, A. Ku, E. Ie, J. Baldridge, General Evaluation for Instruction Conditioned Navigation using Dynamic Time Warping, in: Proceedings of the NeurIPS Workshop on Visually Grounded Interaction and Language, ViGIL, 2019."
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.hcc.2026.100452_b45",
+   "doi": "10.18653/v1/2021.eacl-main.111",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Zhao, P. Anderson, V. Jain, S. Wang, A. Ku, J. Baldridge, E. Ie, On the Evaluation of Vision-and-Language Navigation Instructions, in: Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume, 2021, pp. 1302–1316."
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.hcc.2026.100452_b46",
+   "doi": "10.18653/v1/2024.findings-emnlp.269",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Wang, M. Wu, Y. Cao, Y. Ma, M. Chen, T. Tuytelaars, Navigating the Nuances: A Fine-grained Evaluation of Vision-Language Navigation, in: Findings of the Association for Computational Linguistics: EMNLP 2024, 2024, pp. 4681–4704."
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.hcc.2026.100452_b47",
+   "doi": "10.1109/cvpr52729.2023.00253",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Yang, A. Majumdar, S. Lee, Behavioral Analysis of Vision-and-Language Navigation Agents, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 2574–2582."
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.hcc.2026.100452_b48",
+   "doi": "10.18653/v1/2022.naacl-main.438",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "W. Zhu, Y. Qi, P. Narayana, K. Sone, S. Basu, X. Wang, Q. Wu, M. Eckstein, W.Y. Wang, Diagnosing Vision-and-Language Navigation: What Really Matters, in: Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, 2022, pp. 5981–5993."
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.hcc.2026.100452_b49",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2020",
+   "title": "Diagnosing the environment bias in vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.hcc.2026.100452_b50",
+   "doi": "",
+   "author": "Gao",
+   "year": "2024",
+   "title": "Fast-slow test-time adaptation for online vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.hcc.2026.100452_b51",
+   "doi": "10.1109/cvprw50498.2020.00468",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "F. Yu, Z. Deng, K. Narasimhan, O. Russakovsky, Take the Scenic Route: Improving Generalization in Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2020, pp. 4000–4004."
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.hcc.2026.100452_b52",
+   "doi": "10.1145/3581783.3611736",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Zhao, Y. Qi, Q. Wu, Mind the Gap: Improving Success Rate of Vision-and-Language Navigation by Revisiting Oracle Success Routes, in: Proceedings of the 31st ACM International Conference on Multimedia, 2023, pp. 4349–4358."
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.hcc.2026.100452_b53",
+   "doi": "10.1109/iccv48922.2021.00166",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P.-L. Guhur, M. Tapaswi, S. Chen, I. Laptev, C. Schmid, Airbert: In-domain Pretraining for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2021, pp. 1614–1623."
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.hcc.2026.100452_b54",
+   "doi": "10.18653/v1/2022.findings-naacl.48",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Li, H. Tan, M. Bansal, CLEAR: Improving Vision-Language Navigation with Cross-Lingual, Environment-Agnostic Representations, in: Findings of the Association for Computational Linguistics: NAACL 2022, 2022, pp. 633–649."
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.hcc.2026.100452_b55",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "VLN-Trans: Translator for the vision and language navigation agent",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.hcc.2026.100452_b56",
+   "doi": "10.1109/cvpr52729.2023.01826",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Wang, W. Wang, J. Shao, Y. Yang, LANA: A Language-Capable Navigator for Instruction Following and Generation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 19048–19058."
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.hcc.2026.100452_b57",
+   "doi": "10.1109/tpami.2023.3341828",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Learning to follow and generate instructions for language-capable navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.hcc.2026.100452_b58",
+   "doi": "10.1007/978-3-031-73397-0_3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Kong, J. Chen, W. Wang, H. Su, X. Hu, Y. Yang, S. Liu, Controllable Navigation Instruction Generation with Chain of Thought Prompting, in: Computer Vision – ECCV 2024, vol. 15087, 2024, pp. 37–54."
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.hcc.2026.100452_b59",
+   "doi": "10.1109/iccv51070.2023.01106",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Cui, L. Xie, Y. Zhang, M. Zhang, Y. Yan, E. Yin, Grounded Entity-Landmark Adaptive Pre-training for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 12009–12019."
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.hcc.2026.100452_b60",
+   "doi": "",
+   "author": "Qi",
+   "year": "2020",
+   "title": "Object-and-action aware model for visual language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.hcc.2026.100452_b61",
+   "doi": "",
+   "author": "Lin",
+   "year": "2023",
+   "title": "Actional atomic-concept learning for demystifying vision-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.hcc.2026.100452_b62",
+   "doi": "10.1109/tpami.2024.3407759",
+   "author": "Lin",
+   "year": "2024",
+   "title": "Correctable landmark discovery via large models for vision-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.hcc.2026.100452_b63",
+   "doi": "10.1109/cvpr52688.2022.01499",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Wang, C. Montgomery, J. Orbay, V. Birodkar, A. Faust, I. Gur, N. Jaques, A. Waters, J. Baldridge, P. Anderson, Less Is More: Generating Grounded Navigation Instructions from Landmarks, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2022, pp. 15407–15417."
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.hcc.2026.100452_b64",
+   "doi": "10.1109/iccv51070.2023.01444",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qiao, Y. Qi, Z. Yu, J. Liu, Q. Wu, March in Chat: Interactive Prompting for Remote Embodied Referring Expression, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 15712–15721."
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.hcc.2026.100452_b65",
+   "doi": "10.18653/v1/2025.findings-acl.442",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Wang, Y. Zhu, G.H. Lee, Y. Fan, NavRAG: Generating User Demand Instructions for Embodied Navigation through Retrieval-Augmented LLM, in: Findings of the Association for Computational Linguistics: ACL 2025, 2025, pp. 8430–8440."
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.hcc.2026.100452_b66",
+   "doi": "10.1007/978-3-031-72670-5_21",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Fan, R. Liu, W. Wang, Y. Yang, Navigation Instruction Generation with BEV Perception and Large Language Models, in: Computer Vision – ECCV 2024, vol. 15080, 2024, pp. 368–387."
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.hcc.2026.100452_b67",
+   "doi": "10.1109/cvpr52734.2025.00647",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Fan, R. Liu, W. Wang, Y. Yang, Scene Map-based Prompt Tuning for Navigation Instruction Generation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2025, pp. 6898–6908."
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.hcc.2026.100452_b68",
+   "doi": "10.1109/cvprw63382.2024.00212",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N. Rawal, R. Bigazzi, L. Baraldi, R. Cucchiara, AIGeN: An Adversarial Approach for Instruction Generation in VLN, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, CVPRW, 2024, pp. 2070–2080."
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.hcc.2026.100452_b69",
+   "doi": "10.1016/j.engappai.2023.107487",
+   "author": "Wang",
+   "year": "2024",
+   "title": "PASTS: Progress-aware spatio-temporal transformer speaker for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.hcc.2026.100452_b70",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Zhang, P. Kordjamshidi, LOViS: Learning Orientation and Visual Signals for Vision and Language Navigation, in: Proceedings of the 29th International Conference on Computational Linguistics, 2022, pp. 5745–5754."
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.hcc.2026.100452_b71",
+   "doi": "10.1109/iccv51070.2023.00284",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Hong, Y. Zhou, R. Zhang, F. Dernoncourt, T. Bui, S. Gould, H. Tan, Learning Navigational Visual Representations with Semantic Map Supervision, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 3032–3044."
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.hcc.2026.100452_b72",
+   "doi": "10.1109/cvpr52729.2023.01040",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Li, M. Bansal, Improving Vision-and-Language Navigation by Generating Future-View Image Semantics, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 10803–10812."
+  },
+  {
+   "n": 73,
+   "key": "10.1016/j.hcc.2026.100452_b73",
+   "doi": "10.1109/cvpr52688.2022.01497",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Li, H. Tan, M. Bansal, Envedit: Environment Editing for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2022, pp. 15386–15396."
+  },
+  {
+   "n": 74,
+   "key": "10.1016/j.hcc.2026.100452_b74",
+   "doi": "10.1609/aaai.v40i12.37974",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Wang, Y. Wang, Z. Fan, Y. Wang, M. Chen, K. Wang, Z. Su, W. Li, X. Cai, Y. Jin, D. Li, MonoDream: Monocular Vision-Language Navigation with Panoramic Dreaming, in: Proceedings of the AAAI Conference on Artificial Intelligence, 2026, pp. 10074–10082."
+  },
+  {
+   "n": 75,
+   "key": "10.1016/j.hcc.2026.100452_b75",
+   "doi": "",
+   "author": "Moudgil",
+   "year": "2021",
+   "title": "SOAT: A scene- and object-aware transformer for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "10.1016/j.hcc.2026.100452_b76",
+   "doi": "10.1109/iccv48922.2021.00168",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qi, Z. Pan, Y. Hong, M.-H. Yang, A. Van Den Hengel, Q. Wu, The Road to Know-Where: An Object-and-Room Informed Sequential BERT for Indoor Vision-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2021, pp. 1635–1644."
+  },
+  {
+   "n": 77,
+   "key": "10.1016/j.hcc.2026.100452_b77",
+   "doi": "10.1109/cvpr52729.2023.02223",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Huo, Q. Sun, B. Jiang, H. Lin, Y. Fu, GeoVLN: Learning Geometry-Enhanced Visual Representation with Slot Attention for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 23212–23221."
+  },
+  {
+   "n": 78,
+   "key": "10.1016/j.hcc.2026.100452_b78",
+   "doi": "10.1109/cvpr52729.2023.00646",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hwang, J. Jeong, M. Kim, Y. Oh, S. Oh, Meta-Explore: Exploratory Hierarchical Vision-and-Language Navigation Using Scene Object Spectrum Grounding, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 6683–6693."
+  },
+  {
+   "n": 79,
+   "key": "10.1016/j.hcc.2026.100452_b79",
+   "doi": "",
+   "author": "Dorbala",
+   "year": "2022",
+   "title": "CLIP-NAV: Using clip for zero-shot vision- and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "10.1016/j.hcc.2026.100452_b80",
+   "doi": "10.1109/cvpr52733.2024.01542",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Zhao, G. Li, W. Chen, Y. Yu, OVER-NAV: Elevating Iterative Vision-and-Language Navigation with Open-Vocabulary Detection and StructurEd Representation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2024, pp. 16296–16306."
+  },
+  {
+   "n": 81,
+   "key": "10.1016/j.hcc.2026.100452_b81",
+   "doi": "10.18653/v1/2024.findings-naacl.60",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Pan, R. Panda, S. Jin, R. Feris, A. Oliva, P. Isola, Y. Kim, LangNav: Language as a Perceptual Representation for Navigation, in: Findings of the Association for Computational Linguistics: NAACL 2024, 2024, pp. 950–974."
+  },
+  {
+   "n": 82,
+   "key": "10.1016/j.hcc.2026.100452_b82",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "10.1016/j.hcc.2026.100452_b83",
+   "doi": "10.1109/icra55743.2025.11128264",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Elnoor, K. Weerakoon, G. Seneviratne, R. Xian, T. Guan, M.K. M Jaffar, V. Rajagopal, D. Manocha, VLM-GroNav: Robot Navigation Using Physically Grounded Vision-Language Models in Outdoor Environments, in: Proceedings of the IEEE International Conference on Robotics and Automation, ICRA, 2025, pp. 2391–2398."
+  },
+  {
+   "n": 84,
+   "key": "10.1016/j.hcc.2026.100452_b84",
+   "doi": "",
+   "author": "Chen",
+   "year": "2021",
+   "title": "History aware multimodal transformer for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "10.1016/j.hcc.2026.100452_b85",
+   "doi": "10.1109/iccv48922.2021.01564",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Pashevich, C. Schmid, C. Sun, Episodic Transformer for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2021, pp. 15922–15932."
+  },
+  {
+   "n": 86,
+   "key": "10.1016/j.hcc.2026.100452_b86",
+   "doi": "",
+   "author": "Lin",
+   "year": "2022",
+   "title": "Multimodal transformer with variable-length memory for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "10.1016/j.hcc.2026.100452_b87",
+   "doi": "10.1109/cvpr52688.2022.01498",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qiao, Y. Qi, Y. Hong, Z. Yu, P. Wang, Q. Wu, HOP: History-and-Order Aware Pretraining for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2022, pp. 15397–15406."
+  },
+  {
+   "n": 88,
+   "key": "10.1016/j.hcc.2026.100452_b88",
+   "doi": "",
+   "author": "Qiao",
+   "year": "2023",
+   "title": "HOP+: History-enhanced and order-aware pre-training for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "10.1016/j.hcc.2026.100452_b89",
+   "doi": "",
+   "author": "Liang",
+   "year": "2022",
+   "title": "Visual-language navigation pretraining via prompt-based environmental self-exploration",
+   "unstructured": ""
+  },
+  {
+   "n": 90,
+   "key": "10.1016/j.hcc.2026.100452_b90",
+   "doi": "10.1007/s11263-024-02159-8",
+   "author": "Zheng",
+   "year": "2025",
+   "title": "ESceme: Vision-and-language navigation with episodic scene memory",
+   "unstructured": ""
+  },
+  {
+   "n": 91,
+   "key": "10.1016/j.hcc.2026.100452_b91",
+   "doi": "10.1109/cvpr52688.2022.01604",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Chen, P.-L. Guhur, M. Tapaswi, C. Schmid, I. Laptev, Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2022, pp. 16516–16526."
+  },
+  {
+   "n": 92,
+   "key": "10.1016/j.hcc.2026.100452_b92",
+   "doi": "10.1109/cvpr52688.2022.01502",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Georgakis, K. Schmeckpeper, K. Wanchoo, S. Dan, E. Miltsakaki, D. Roth, K. Daniilidis, Cross-Modal Map Learning for Vision and Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2022, pp. 15439–15449."
+  },
+  {
+   "n": 93,
+   "key": "10.1016/j.hcc.2026.100452_b93",
+   "doi": "",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Weakly-supervised multi-granularity map learning for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 94,
+   "key": "10.1016/j.hcc.2026.100452_b94",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. An, Y. Qi, Y. Li, Y. Huang, L. Wang, T. Tan, J. Shao, BEVBert: Multimodal Map Pre-training for Language-guided Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 2737–2748."
+  },
+  {
+   "n": 95,
+   "key": "10.1016/j.hcc.2026.100452_b95",
+   "doi": "10.1109/iccv51070.2023.01432",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Wang, X. Li, J. Yang, Y. Liu, S. Jiang, GridMM: Grid Memory Map for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 15579–15590."
+  },
+  {
+   "n": 96,
+   "key": "10.1016/j.hcc.2026.100452_b96",
+   "doi": "",
+   "author": "Liu",
+   "year": "2023",
+   "title": "Bird’s-eye-view scene graph for vision-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 97,
+   "key": "10.1016/j.hcc.2026.100452_b97",
+   "doi": "10.1109/cvpr52733.2024.01544",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Liu, W. Wang, Y. Yang, Volumetric Environment Representation for Vision-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2024, pp. 16317–16328."
+  },
+  {
+   "n": 98,
+   "key": "10.1016/j.hcc.2026.100452_b98",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "MapNav: A novel memory representation via annotated semantic maps for VLM-based vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 99,
+   "key": "10.1016/j.hcc.2026.100452_b99",
+   "doi": "",
+   "author": "Zhan",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 100,
+   "key": "10.1016/j.hcc.2026.100452_b100",
+   "doi": "",
+   "author": "Chen",
+   "year": "2024",
+   "title": "MapGPT: Map-guided prompting with adaptive path planning for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 101,
+   "key": "10.1016/j.hcc.2026.100452_b101",
+   "doi": "10.1109/iccv48922.2021.01447",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.Y. Koh, H. Lee, Y. Yang, J. Baldridge, P. Anderson, Pathdreamer: A World Model for Indoor Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2021, pp. 14718–14728."
+  },
+  {
+   "n": 102,
+   "key": "10.1016/j.hcc.2026.100452_b102",
+   "doi": "10.1109/iccv51070.2023.00998",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Wang, W. Liang, L.V. Gool, W. Wang, Dreamwalker: Mental Planning for Continuous Vision-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 10839–10849."
+  },
+  {
+   "n": 103,
+   "key": "10.1016/j.hcc.2026.100452_b103",
+   "doi": "10.24963/ijcai.2023/204",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "F. Zhu, V.C. Lee, X. Chang, X. Liang, Vision Language Navigation with Knowledge-driven Environmental Dreamer, in: Proceedings of the International Joint Conference on Artificial Intelligence, IJCAI, 2023, pp. 1840–1848."
+  },
+  {
+   "n": 104,
+   "key": "10.1016/j.hcc.2026.100452_b104",
+   "doi": "10.1109/cvpr52733.2024.01305",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Wang, X. Li, J. Yang, Y. Liu, J. Hu, M. Jiang, S. Jiang, Lookahead Exploration with Neural Radiance Representation for Continuous Vision-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2024, pp. 13753–13762."
+  },
+  {
+   "n": 105,
+   "key": "10.1016/j.hcc.2026.100452_b105",
+   "doi": "10.1109/iccv51701.2025.00525",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Yao, J. Gao, C. Xu, NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments, in: IEEE/CVF International Conference on Computer Vision, ICCV, 2025, pp. 5536–5546."
+  },
+  {
+   "n": 106,
+   "key": "10.1016/j.hcc.2026.100452_b106",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Zeng, D. Qi, X. Chang, F. Xiong, X. Shichao, X. Wu, S. Liang, M. Xu, X. Wei, JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation, in: Proceedings of the International Conference on Learning Representations, ICLR, 2026."
+  },
+  {
+   "n": 107,
+   "key": "10.1016/j.hcc.2026.100452_b107",
+   "doi": "",
+   "author": "Fried",
+   "year": "2018",
+   "title": "Speaker-follower models for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 108,
+   "key": "10.1016/j.hcc.2026.100452_b108",
+   "doi": "10.1109/cvpr46437.2021.01112",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Chen, J.K. Chen, J. Chuang, M. Vazquez, S. Savarese, Topological Planning with Transformers for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2021, pp. 11271–11281."
+  },
+  {
+   "n": 109,
+   "key": "10.1016/j.hcc.2026.100452_b109",
+   "doi": "",
+   "author": "Deng",
+   "year": "2020",
+   "title": "Evolving graphical planner: Contextual global planning for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 110,
+   "key": "10.1016/j.hcc.2026.100452_b110",
+   "doi": "10.1109/cvpr52729.2023.01432",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Gao, X. Peng, M. Yan, H. Wang, L. Yang, H. Ren, H. Li, S. Liu, Adaptive Zone-aware Hierarchical Planner for Vision-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 14911–14920."
+  },
+  {
+   "n": 111,
+   "key": "10.1016/j.hcc.2026.100452_b111",
+   "doi": "10.1145/3503161.3548281",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Zhao, J. Chen, C. Gao, W. Wang, L. Yang, H. Ren, H. Xia, S. Liu, Target-Driven Structured Transformer Planner for Vision-Language Navigation, in: Proceedings of the 30th ACM International Conference on Multimedia, 2022, pp. 4194–4203."
+  },
+  {
+   "n": 112,
+   "key": "10.1016/j.hcc.2026.100452_b112",
+   "doi": "10.1109/tpami.2024.3386695",
+   "author": "An",
+   "year": "2025",
+   "title": "ETPNav: Evolving topological planning for vision-language navigation in continuous environments",
+   "unstructured": ""
+  },
+  {
+   "n": 113,
+   "key": "10.1016/j.hcc.2026.100452_b113",
+   "doi": "10.1109/tpami.2025.3594204",
+   "author": "Chen",
+   "year": "2025",
+   "title": "Constraint-aware zero-shot vision-language navigation in continuous environments",
+   "unstructured": ""
+  },
+  {
+   "n": 114,
+   "key": "10.1016/j.hcc.2026.100452_b114",
+   "doi": "",
+   "author": "Chen",
+   "year": "2025",
+   "title": "Affordances-oriented planning using foundation models for continuous vision-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 115,
+   "key": "10.1016/j.hcc.2026.100452_b115",
+   "doi": "",
+   "author": "Rajvanshi",
+   "year": "2024",
+   "title": "SayNav: Grounding large language models for dynamic planning to navigation in new environments",
+   "unstructured": ""
+  },
+  {
+   "n": 116,
+   "key": "10.1016/j.hcc.2026.100452_b116",
+   "doi": "",
+   "author": "Zhou",
+   "year": "2024",
+   "title": "NavGPT: Explicit reasoning in vision-and-language navigation with large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 117,
+   "key": "10.1016/j.hcc.2026.100452_b117",
+   "doi": "",
+   "author": "Zhou",
+   "year": "2024",
+   "title": "NavGPT-2: Unleashing navigational reasoning capability for large vision-language models",
+   "unstructured": ""
+  },
+  {
+   "n": 118,
+   "key": "10.1016/j.hcc.2026.100452_b118",
+   "doi": "10.1109/icra55743.2025.11127584",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qiao, W. Lyu, H. Wang, Z. Wang, Z. Li, Y. Zhang, M. Tan, Q. Wu, Open-Nav: Exploring Zero-Shot Vision-and-Language Navigation in Continuous Environment with Open-Source LLMs, in: Proceedings of the IEEE International Conference on Robotics and Automation, ICRA, 2025, pp. 6710–6717."
+  },
+  {
+   "n": 119,
+   "key": "10.1016/j.hcc.2026.100452_b119",
+   "doi": "10.1109/cvpr.2019.00679",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Wang, Q. Huang, A. Celikyilmaz, J. Gao, D. Shen, Y.-F. Wang, W.Y. Wang, L. Zhang, Reinforced Cross-Modal Matching and Self-Supervised Imitation Learning for Vision-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2019, pp. 6622–6631."
+  },
+  {
+   "n": 120,
+   "key": "10.1016/j.hcc.2026.100452_b120",
+   "doi": "10.1109/cvpr46437.2021.00169",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Hong, Q. Wu, Y. Qi, C. Rodriguez-Opazo, S. Gould, VLN↻BERT: A Recurrent Vision-and-Language BERT for Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2021, pp. 1643–1653."
+  },
+  {
+   "n": 121,
+   "key": "10.1016/j.hcc.2026.100452_b121",
+   "doi": "",
+   "author": "Dou",
+   "year": "2023",
+   "title": "Masked path modeling for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 122,
+   "key": "10.1016/j.hcc.2026.100452_b122",
+   "doi": "10.18653/v1/2021.emnlp-main.328",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Raychaudhuri, S. Wani, S. Patel, U. Jain, A. Chang, Language-Aligned Waypoint (LAW) Supervision for Vision-and-Language Navigation in Continuous Environments, in: Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, 2021, pp. 4018–4028."
+  },
+  {
+   "n": 123,
+   "key": "10.1016/j.hcc.2026.100452_b123",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "NaVid: Video-based VLM plans the next step for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 124,
+   "key": "10.1016/j.hcc.2026.100452_b124",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C.-Y. Ma, J. Lu, Z. Wu, G. AlRegib, Z. Kira, R. Socher, C. Xiong, Self-Monitoring Navigation Agent via Auxiliary Progress Estimation, in: Proceedings of the International Conference on Learning Representations, ICLR, 2019."
+  },
+  {
+   "n": 125,
+   "key": "10.1016/j.hcc.2026.100452_b125",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C.-Y. Ma, Z. Wu, G. AlRegib, C. Xiong, Z. Kira, The Regretful Agent: Heuristic-Aided Navigation Through Progress Estimation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2019, pp. 6732–6740."
+  },
+  {
+   "n": 126,
+   "key": "10.1016/j.hcc.2026.100452_b126",
+   "doi": "10.18653/v1/2024.findings-eacl.7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Zhang, Q. Guo, P. Kordjamshidi, NavHint: Vision and Language Navigation Agent with a Hint Generator, in: Findings of the Association for Computational Linguistics: EACL 2024, 2024, pp. 92–103."
+  },
+  {
+   "n": 127,
+   "key": "10.1016/j.hcc.2026.100452_b127",
+   "doi": "10.1109/cvpr52729.2023.00254",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Li, Z. Wang, J. Yang, Y. Wang, S. Jiang, KERM: Knowledge Enhanced Reasoning for Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 2583–2592."
+  },
+  {
+   "n": 128,
+   "key": "10.1016/j.hcc.2026.100452_b128",
+   "doi": "10.1109/tpami.2025.3554559",
+   "author": "Lin",
+   "year": "2025",
+   "title": "NavCoT: Boosting LLM-based vision-and-language navigation via learning disentangled reasoning",
+   "unstructured": ""
+  },
+  {
+   "n": 129,
+   "key": "10.1016/j.hcc.2026.100452_b129",
+   "doi": "",
+   "author": "Chen",
+   "year": "2023",
+   "title": "Boosting vision-and-language navigation with direction guiding and backtracing",
+   "unstructured": ""
+  },
+  {
+   "n": 130,
+   "key": "10.1016/j.hcc.2026.100452_b130",
+   "doi": "10.1609/aaai.v40i22.38942",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Yu, Y. Long, Z. Yang, C. Zeng, H. Fan, J. Zhang, H. Dong, CorrectNav: Self-Correction Flywheel Empowers Vision-Language-Action Navigation Model, in: Proceedings of the AAAI Conference on Artificial Intelligence, 2026, pp. 18737–18745."
+  },
+  {
+   "n": 131,
+   "key": "10.1016/j.hcc.2026.100452_b131",
+   "doi": "10.1007/978-3-031-72652-1_27",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Qiao, Q. Liu, J. Liu, J. Liu, Q. Wu, LLM as Copilot for Coarse-Grained Vision-and-Language Navigation, in: Computer Vision – ECCV 2024, vol. 15063, 2024, pp. 459–476."
+  },
+  {
+   "n": 132,
+   "key": "10.1016/j.hcc.2026.100452_b132",
+   "doi": "10.1109/icra57147.2024.10611565",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Long, X. Li, W. Cai, H. Dong, Discuss Before Moving: Visual Language Navigation via Multi-expert Discussions, in: Proceedings of the IEEE International Conference on Robotics and Automation, ICRA, 2024, pp. 17380–17387."
+  },
+  {
+   "n": 133,
+   "key": "10.1016/j.hcc.2026.100452_b133",
+   "doi": "",
+   "author": "Schumann",
+   "year": "2024",
+   "title": "VELMA: Verbalization embodiment of LLM agents for vision and language navigation in street view",
+   "unstructured": ""
+  },
+  {
+   "n": 134,
+   "key": "10.1016/j.hcc.2026.100452_b134",
+   "doi": "10.1109/cvpr52729.2023.01041",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Kamath, P. Anderson, S. Wang, J.Y. Koh, A. Ku, A. Waters, Y. Yang, J. Baldridge, Z. Parekh, A New Path: Scaling Vision-and-Language Navigation with Synthetic Instructions and Imitation Learning, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR, 2023, pp. 10813–10823."
+  },
+  {
+   "n": 135,
+   "key": "10.1016/j.hcc.2026.100452_b135",
+   "doi": "10.1109/iccv51070.2023.00764",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Lin, P. Chen, D. Huang, T.H. Li, M. Tan, C. Gan, Learning Vision-and-Language Navigation from YouTube Videos, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 8283–8292."
+  },
+  {
+   "n": 136,
+   "key": "10.1016/j.hcc.2026.100452_b136",
+   "doi": "10.1109/iccv51070.2023.01103",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Wang, J. Li, Y. Hong, Y. Wang, Q. Wu, M. Bansal, S. Gould, H. Tan, Y. Qiao, Scaling Data Generation in Vision-and-Language Navigation, in: Proceedings of the IEEE/CVF International Conference on Computer Vision, ICCV, 2023, pp. 11975–11986."
+  },
+  {
+   "n": 137,
+   "key": "10.1016/j.hcc.2026.100452_b137",
+   "doi": "",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Learning from unlabeled 3D environments for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 138,
+   "key": "10.1016/j.hcc.2026.100452_b138",
+   "doi": "",
+   "author": "He",
+   "year": "2023",
+   "title": "Frequency-enhanced data augmentation for vision-and-language navigation",
+   "unstructured": ""
+  },
+  {
+   "n": 139,
+   "key": "10.1016/j.hcc.2026.100452_b139",
+   "doi": "10.1007/978-3-031-20059-5_39",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Zhou, X.E. Wang, FedVLN: Privacy-Preserving Federated Vision-and-Language Navigation, in: Computer Vision - ECCV, 2022, pp. 682–699."
+  },
+  {
+   "n": 140,
+   "key": "10.1016/j.hcc.2026.100452_b140",
+   "doi": "10.1109/icra57147.2024.10610665",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Sridhar, D. Shah, C. Glossop, S. Levine, NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration, in: Proceedings of the IEEE International Conference on Robotics and Automation, ICRA, 2024, pp. 63–70."
+  },
+  {
+   "n": 141,
+   "key": "10.1016/j.hcc.2026.100452_b141",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Zhou, K. Zheng, C. Pryor, Y. Shen, H. Jin, L. Getoor, X.E. Wang, ESC: Exploration with Soft Commonsense Constraints for Zero-shot Object Navigation, in: Proceedings of the International Conference on Machine Learning, ICML, 2023, pp. 42829–42842."
+  },
+  {
+   "n": 142,
+   "key": "10.1016/j.hcc.2026.100452_b142",
+   "doi": "",
+   "author": "Hu",
+   "year": "2023",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 143,
+   "key": "10.1016/j.hcc.2026.100452_b143",
+   "doi": "",
+   "author": "Xu",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 144,
+   "key": "10.1016/j.hcc.2026.100452_b144",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Choi, Y. Yoon, H. Ong, J. Kim, M. Jang, LoTa-Bench: Benchmarking Language-oriented Task Planners for Embodied Agents, in: Proceedings of the International Conference on Learning Representations, ICLR, 2024."
+  },
+  {
+   "n": 145,
+   "key": "10.1016/j.hcc.2026.100452_b145",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "Embodied agent interface: Benchmarking LLMs for embodied decision making",
+   "unstructured": ""
+  },
+  {
+   "n": 146,
+   "key": "10.1016/j.hcc.2026.100452_b146",
+   "doi": "",
+   "author": "Valmeekam",
+   "year": "2023",
+   "title": "PlanBench: An extensible benchmark for evaluating large language models on planning and reasoning about change",
+   "unstructured": ""
+  },
+  {
+   "n": 147,
+   "key": "10.1016/j.hcc.2026.100452_b147",
+   "doi": "",
+   "author": "Yang",
+   "year": "2025",
+   "title": "EmbodiedBench: Comprehensive benchmarking multi-modal large language models for vision-driven embodied agents",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2964339842",
+   "doi": "10.1109/3dv.2017.00081",
+   "title": "Matterport3D: Learning from RGB-D Data in Indoor Environments",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Angel Chang",
+    "Angela Dai",
+    "Thomas A. Funkhouser",
+    "Maciej Halber",
+    "Matthias NieBner",
+    "Manolis Savva",
+    "Shuran Song",
+    "Andy Zeng",
+    "Yinda Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2929928372",
+   "doi": "10.1109/iccv.2019.00943",
+   "title": "Habitat: A Platform for Embodied AI Research",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Manolis Savva",
+    "Abhishek Kadian",
+    "Oleksandr Maksymets",
+    "Yili Zhao",
+    "Erik Wijmans",
+    "Bhavana Jain",
+    "Julian Straub",
+    "Jia Liu",
+    "Vladlen Koltun",
+    "Jitendra Malik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2770387316",
+   "doi": "10.1109/cvpr.2018.00387",
+   "title": "Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peter Anderson",
+    "Qi Wu",
+    "Damien Teney",
+    "Jake Bruce",
+    "Mark Johnson",
+    "Niko Sünderhauf",
+    "Ian D. Reid",
+    "Stephen Jay Gould",
+    "Anton van den Hengel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2776202271",
+   "doi": "10.48550/arxiv.1712.05474",
+   "title": "AI2-THOR: An Interactive 3D Environment for Visual AI",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eric Kolve",
+    "Roozbeh Mottaghi",
+    "Winson Han",
+    "Eli VanderBilt",
+    "Luca Weihs",
+    "Alvaro Herrasti",
+    "Matt Deitke",
+    "Kiana Ehsani",
+    "Daniel Gordon",
+    "Yuke Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2993086250",
+   "doi": "10.1109/cvpr42600.2020.01075",
+   "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohit Shridhar",
+    "Jesse Thomason",
+    "Daniel Gordon",
+    "Yonatan Bisk",
+    "Winson Han",
+    "Roozbeh Mottaghi",
+    "Luke Zettlemoyer",
+    "Dieter Fox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884565639",
+   "doi": "10.48550/arxiv.1807.06757",
+   "title": "On Evaluation of Embodied Navigation Agents",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peter Anderson",
+    "Angel Chang",
+    "Devendra Singh Chaplot",
+    "Alexey Dosovitskiy",
+    "Saurabh Gupta",
+    "Vladlen Koltun",
+    "Jana Košecká",
+    "Jitendra Malik",
+    "Roozbeh Mottaghi",
+    "Manolis Savva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953127211",
+   "doi": "10.1109/cvpr.2018.00945",
+   "title": "Gibson Env: Real-World Perception for Embodied Agents",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fei Xia",
+    "Amir Zamir",
+    "Zhiyang He",
+    "Alexander Sax (Sasha)",
+    "Jitendra Malik",
+    "Silvio Savarese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014266552",
+   "doi": "10.1007/978-3-030-58604-1_7",
+   "title": "Beyond the Nav-Graph: Vision-and-Language Navigation in Continuous Environments",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacob Krantz",
+    "Erik Wijmans",
+    "Arjun Majumdar",
+    "Dhruv Batra",
+    "Stefan Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3100923070",
+   "doi": "10.18653/v1/2020.emnlp-main.356",
+   "title": "Room-Across-Room: Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alexander Ku",
+    "Peter Anderson",
+    "Roma Patel",
+    "Eugene Ie",
+    "Jason Baldridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964935470",
+   "doi": "10.1109/cvpr.2019.00679",
+   "title": "Reinforced Cross-Modal Matching and Self-Supervised Imitation Learning for Vision-Language Navigation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xin Eric Wang",
+    "Qiuyuan Huang",
+    "Aslı Çelikyılmaz",
+    "Jianfeng Gao",
+    "Dinghan Shen",
+    "Yuan-Fang Wang",
+    "William Yang Wang",
+    "Lei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963726321",
+   "doi": "10.48550/arxiv.1806.02724",
+   "title": "Speaker-Follower Models for Vision-and-Language Navigation",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Daniel Fried",
+    "Ronghang Hu",
+    "Volkan Cirik",
+    "Anna Rohrbach",
+    "Jacob Andreas",
+    "Louis‐Philippe Morency",
+    "Taylor Berg-Kirkpatrick",
+    "Kate Saenko",
+    "Dan Klein",
+    "Trevor Darrell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034578524",
+   "doi": "10.1109/cvpr42600.2020.01000",
+   "title": "REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuankai Qi",
+    "Qi Wu",
+    "Peter Anderson",
+    "Xin Wang",
+    "William Yang Wang",
+    "Chunhua Shen",
+    "Anton van den Hengel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172675210",
+   "doi": "10.1109/cvpr46437.2021.00169",
+   "title": "VLN↻BERT: A Recurrent Vision-and-Language BERT for Navigation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yicong Hong",
+    "Qi Wu",
+    "Yuankai Qi",
+    "Cristian Rodríguez-Opazo",
+    "Stephen Jay Gould"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2903172725",
+   "doi": "10.1109/cvpr.2019.01282",
+   "title": "TOUCHDOWN: Natural Language Navigation and Spatial Reasoning in Visual Street Environments",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Howard Chen",
+    "Alane Suhr",
+    "Dipendra Kumar Misra",
+    "Noah Snavely",
+    "Yoav Artzi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3208883793",
+   "doi": "10.48550/arxiv.2110.13309",
+   "title": "History Aware Multimodal Transformer for Vision-and-Language Navigation",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shizhe Chen",
+    "Pierre-Louis Guhur",
+    "Cordelia Schmid",
+    "Ivan Laptev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226052928",
+   "doi": "10.1109/cvpr52688.2022.01604",
+   "title": "Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shizhe Chen",
+    "Pierre-Louis Guhur",
+    "Makarand Tapaswi",
+    "Cordelia Schmid",
+    "Ivan Laptev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017177456",
+   "doi": "10.1109/cvpr42600.2020.00323",
+   "title": "RoboTHOR: An Open Simulation-to-Real Embodied AI Platform",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matt Deitke",
+    "Winson Han",
+    "Alvaro Herrasti",
+    "Aniruddha Kembhavi",
+    "Eric Kolve",
+    "Roozbeh Mottaghi",
+    "Jordi Salvador",
+    "Dustin Schwenk",
+    "Eli VanderBilt",
+    "Matthew Wallingford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2909303996",
+   "doi": "10.48550/arxiv.1901.03035",
+   "title": "Self-Monitoring Navigation Agent via Auxiliary Progress Estimation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chih‐Yao Ma",
+    "Jiasen Lu",
+    "Zuxuan Wu",
+    "Ghassan AlRegib",
+    "Zsolt Kira",
+    "Richard Socher",
+    "Caiming Xiong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203663566",
+   "doi": "10.1609/aaai.v36i2.20097",
+   "title": "TEACh: Task-Driven Embodied Agents That Chat",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aishwarya Padmakumar",
+    "Jesse Thomason",
+    "Ayush Shrivastava",
+    "Patrick L. Lange",
+    "Anjali Narayan-Chen",
+    "Spandana Gella",
+    "Robinson Piramuthu",
+    "Gökhan Tür",
+    "Dilek Zeynep Hakkani-Tür"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3029418112",
+   "doi": "",
+   "title": "Vision-and-Dialog Navigation",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jesse Thomason",
+    "Michael H. Murray",
+    "Maya Çakmak",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947178363",
+   "doi": "10.18653/v1/p19-1181",
+   "title": "Stay on the Path: Instruction Fidelity in Vision-and-Language Navigation",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Vihan Jain",
+    "Gabriel Magalhaes",
+    "Alexander Ku",
+    "Ashish Vaswani",
+    "Eugene Ie",
+    "Jason Baldridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3163303190",
+   "doi": "10.1109/iccv48922.2021.01564",
+   "title": "Episodic Transformer for Vision-and-Language Navigation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexander Pashevich",
+    "Cordelia Schmid",
+    "Chen Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195026654",
+   "doi": "10.1109/iccv48922.2021.00166",
+   "title": "Airbert: In-domain Pretraining for Vision-and-Language Navigation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pierre-Louis Guhur",
+    "Makarand Tapaswi",
+    "Shizhe Chen",
+    "Ivan Laptev",
+    "Cordelia Schmid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202077362",
+   "doi": "10.1109/iccv48922.2021.01488",
+   "title": "Waypoint Models for Instruction-guided Navigation in Continuous Environments",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacob Krantz",
+    "Aaron Gokaslan",
+    "Dhruv Batra",
+    "Stefan Lee",
+    "Oleksandr Maksymets"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3176974620",
+   "doi": "10.1109/cvpr46437.2021.01112",
+   "title": "Topological Planning with Transformers for Vision-and-Language Navigation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kevin Chen",
+    "Junshen K. Chen",
+    "Jo Chuang",
+    "Marynel Vázquez",
+    "Silvio Savarese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3192009892",
+   "doi": "10.1109/cvpr46437.2021.01250",
+   "title": "SOON: Scenario Oriented Object Navigation with Graph-based Exploration",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fengda Zhu",
+    "Xiwen Liang",
+    "Yi Zhu",
+    "Qizhi Yu",
+    "Xiaojun Chang",
+    "Xiaodan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962744691",
+   "doi": "10.1109/cvpr.2019.00689",
+   "title": "The Regretful Agent: Heuristic-Aided Navigation Through Progress Estimation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chih‐Yao Ma",
+    "Zuxuan Wu",
+    "Ghassan AlRegib",
+    "Caiming Xiong",
+    "Zsolt Kira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2991416037",
+   "doi": "10.48550/arxiv.1907.05446",
+   "title": "General Evaluation for Instruction Conditioned Navigation using Dynamic Time Warping",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gabriel Ilharco",
+    "Vihan Jain",
+    "Alexander Ku",
+    "Eugene Ie",
+    "Jason Baldridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221144910",
+   "doi": "10.1109/cvpr52688.2022.01502",
+   "title": "Cross-modal Map Learning for Vision and Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Georgios Georgakis",
+    "Karl Schmeckpeper",
+    "Karan Wanchoo",
+    "Soham Dan",
+    "Eleni Miltsakaki",
+    "Dan Roth",
+    "Kostas Daniilidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3162235419",
+   "doi": "10.1109/iccv48922.2021.01447",
+   "title": "Pathdreamer: A World Model for Indoor Navigation",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jing Yu Koh",
+    "Honglak Lee",
+    "Yinfei Yang",
+    "Jason Baldridge",
+    "Peter Anderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225675121",
+   "doi": "10.1109/lra.2022.3193254",
+   "title": "DialFRED: Dialogue-Enabled Agents for Embodied Instruction Following",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaofeng Gao",
+    "Qiaozi Gao",
+    "Ran Gong",
+    "Kaixiang Lin",
+    "Govind Thattai",
+    "Gaurav S. Sukhatme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1602500555",
+   "doi": "",
+   "title": "Walk the talk: connecting language, knowledge, and action in route instructions",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M. MacMahon",
+    "Brian J. Stankiewicz",
+    "Benjamin J. Kuipers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203338521",
+   "doi": "10.18653/v1/2021.emnlp-main.328",
+   "title": "Language-Aligned Waypoint (LAW) Supervision for Vision-and-Language Navigation in Continuous Environments",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sonia Raychaudhuri",
+    "Saim Wani",
+    "Shivansh Patel",
+    "Unnat Jain",
+    "Angel Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107069568",
+   "doi": "10.1007/978-3-030-58607-2_18",
+   "title": "Object-and-Action Aware Model for Visual Language Navigation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuankai Qi",
+    "Zizheng Pan",
+    "Shengping Zhang",
+    "Anton van den Hengel",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970340522",
+   "doi": "10.18653/v1/d19-1063",
+   "title": "Help, Anna! Visual Navigation with Natural Multimodal Assistance via Retrospective Curiosity-Encouraging Imitation Learning",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Khanh Nguyen",
+    "Hal Daumé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3165915253",
+   "doi": "10.1109/iccv48922.2021.00167",
+   "title": "Vision-Language Navigation with Random Environmental Mixup",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chong Liu",
+    "Fengda Zhu",
+    "Xiaojun Chang",
+    "Xiaodan Liang",
+    "Zongyuan Ge",
+    "Yi-Dong Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3205276578",
+   "doi": "10.1109/iccv48922.2021.00168",
+   "title": "The Road to Know-Where: An Object-and-Room Informed Sequential BERT for Indoor Vision-Language Navigation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuankai Qi",
+    "Zizheng Pan",
+    "Yicong Hong",
+    "Ming–Hsuan Yang",
+    "Anton van den Hengel",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3040922163",
+   "doi": "10.48550/arxiv.2007.05655",
+   "title": "Evolving Graphical Planner: Contextual Global Planning for Vision-and-Language Navigation",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Deng, Zhiwei",
+    "Karthik Narasimhan",
+    "Olga Russakovsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3208220903",
+   "doi": "10.48550/arxiv.2110.14143",
+   "title": "SOAT: A Scene- and Object-Aware Transformer for Vision-and-Language Navigation",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Abhinav Moudgil",
+    "Arjun Majumdar",
+    "Harsh Agrawal",
+    "Stefan Lee",
+    "Dhruv Batra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998008599",
+   "doi": "10.1609/aaai.v34i03.5627",
+   "title": "Just Ask: An Interactive Learning Framework for Vision and Language Navigation",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ta-Chung Chi",
+    "Minmin Shen",
+    "Mihail Eric",
+    "Seokhwan Kim",
+    "Dilek Z. Hakkani-Tur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220736817",
+   "doi": "10.1007/s10462-022-10174-9",
+   "title": "Visual language navigation: a survey and open challenges",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sang‐Min Park",
+    "Young‐Gab Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3156559819",
+   "doi": "10.18653/v1/2021.eacl-main.111",
+   "title": "On the Evaluation of Vision-and-Language Navigation Instructions",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ming Zhao",
+    "Peter Anderson",
+    "Vihan Jain",
+    "Su Wang",
+    "Alexander Ku",
+    "Jason Baldridge",
+    "Eugene Ie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3148352994",
+   "doi": "10.1109/hri.2010.5453189",
+   "title": "Following directions using statistical machine translation",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cynthia Matuszek",
+    "Dieter Fox",
+    "Karl Koscher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034984114",
+   "doi": "10.24963/ijcai.2020/124",
+   "title": "Diagnosing the Environment Bias in Vision-and-Language Navigation",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yubo Zhang",
+    "Hao Xuan Tan",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152079230",
+   "doi": "10.18653/v1/2022.naacl-main.438",
+   "title": "Diagnosing Vision-and-Language Navigation: What Really Matters",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wanrong Zhu",
+    "Yuankai Qi",
+    "Pradyumna Narayana",
+    "Kazoo Sone",
+    "Sugato Basu",
+    "Xin Wang",
+    "Qi Wu",
+    "Miguel Patricio Eckstein",
+    "William Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221167472",
+   "doi": "10.18653/v1/2022.acl-long.332",
+   "title": "Visual-Language Navigation Pretraining via Prompt-based Environmental Self-exploration",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xiwen Liang",
+    "Fengda Zhu",
+    "Li Lingling",
+    "Hang Xu",
+    "Xiaodan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093582851",
+   "doi": "10.48550/arxiv.2010.12639",
+   "title": "The RobotSlang Benchmark: Dialog-guided Robot Localization and Navigation",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shurjo Banerjee",
+    "Jesse Thomason",
+    "Jason J. Corso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4284666406",
+   "doi": "10.18653/v1/2022.findings-naacl.48",
+   "title": "CLEAR: Improving Vision-Language Navigation with Cross-Lingual, Environment-Agnostic Representations",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jialu Li",
+    "Hao Tan",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220843948",
+   "doi": "10.1145/3526024",
+   "title": "Boosting Vision-and-Language Navigation with Direction Guiding and Backtracing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jingwen Chen",
+    "Jianjie Luo",
+    "Yingwei Pan",
+    "Yehao Li",
+    "Ting Yao",
+    "Hongyang Chao",
+    "Tao Mei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035691840",
+   "doi": "10.1109/cvprw50498.2020.00468",
+   "title": "Take the Scenic Route: Improving Generalization in Vision-and-Language Navigation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Felix Yu",
+    "Zhiwei Deng",
+    "Karthik Narasimhan",
+    "Olga Russakovsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383108296",
+   "doi": "10.1109/icra48891.2023.10160969",
+   "title": "Visual Language Maps for Robot Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chenguang Huang",
+    "Oier Mees",
+    "Andy Zeng",
+    "Wolfram Burgard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393154152",
+   "doi": "10.1609/aaai.v38i7.28597",
+   "title": "NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gengze Zhou",
+    "Yicong Hong",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394627367",
+   "doi": "10.1109/tpami.2024.3386695",
+   "title": "ETPNav: Evolving Topological Planning for Vision-Language Navigation in Continuous Environments",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dong Un An",
+    "Hanqing Wang",
+    "Wenguan Wang",
+    "Zun Wang",
+    "Yan Huang",
+    "Keji He",
+    "Liang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383108302",
+   "doi": "10.1109/icra48891.2023.10161227",
+   "title": "GNM: A General Navigation Model to Drive Any Robot",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dhruv Shah",
+    "Ajay Sridhar",
+    "Arjun Bhorkar",
+    "Noriaki Hirose",
+    "Sergey Levine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318719538",
+   "doi": "10.48550/arxiv.2301.13166",
+   "title": "ESC: Exploration with Soft Commonsense Constraints for Zero-shot Object Navigation",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kaiwen Zhou",
+    "Kaizhi Zheng",
+    "Connor Pryor",
+    "Yilin Shen",
+    "Hongxia Jin",
+    "Lise C. Getoor",
+    "Xin Eric Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872901",
+   "doi": "10.1109/iccv51070.2023.01411",
+   "title": "AerialVLN: Vision-and-Language Navigation for UAVs",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shubo Liu",
+    "Hongsheng Zhang",
+    "Yuankai Qi",
+    "Peng Wang",
+    "Yanning Zhang",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390871755",
+   "doi": "10.1109/iccv51070.2023.01432",
+   "title": "GridMM: Grid Memory Map for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zihan Wang",
+    "Xiangyang Li",
+    "Jiahao Yang",
+    "Yeqi Liu",
+    "Shuqiang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386075729",
+   "doi": "10.1109/cvpr52729.2023.00477",
+   "title": "Habitat-Matterport 3D Semantics Dataset",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Karmesh Yadav",
+    "Ram Ramrakhya",
+    "Santhosh Kumar Ramakrishnan",
+    "Théophile Gervet",
+    "John Turner",
+    "Aaron Gokaslan",
+    "Noah Maestre",
+    "Angel Xuan Chang",
+    "Dhruv Batra",
+    "Manolis Savva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390873167",
+   "doi": "10.1109/iccv51070.2023.01103",
+   "title": "Scaling Data Generation in Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zun Wang",
+    "Jialu Li",
+    "Yicong Hong",
+    "Yi Wang",
+    "Qi Wu",
+    "Mohit Bansal",
+    "Stephen Jay Gould",
+    "Hao Xuan Tan",
+    "Yu Qiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389820524",
+   "doi": "10.48550/arxiv.2312.08782",
+   "title": "Toward General-Purpose Robots via Foundation Models: A Survey and Meta-Analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yafei Hu",
+    "Quanting Xie",
+    "Vidhi Jain",
+    "Jonathan Francis",
+    "Jay Patrikar",
+    "Nikhil Keetha",
+    "Seungchan Kim",
+    "Yaqi Xie",
+    "Zhang, Tianyi",
+    "Hao-Shu Fang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312434279",
+   "doi": "10.1109/cvpr52688.2022.01497",
+   "title": "Envedit: Environment Editing for Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jialu Li",
+    "Hao Xuan Tan",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399177289",
+   "doi": "10.1609/icaps.v34i1.31506",
+   "title": "SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Abhinav Rajvanshi",
+    "Karan Sikka",
+    "Xiao Lin",
+    "Bhoram Lee",
+    "Han-Pang Chiu",
+    "Alvaro Velasquez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390871940",
+   "doi": "10.1109/iccv51070.2023.00998",
+   "title": "Dreamwalker: Mental Planning for Continuous Vision-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hanqing Wang",
+    "Wei Ge Liang",
+    "Luc Van Gool",
+    "Wenguan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393160097",
+   "doi": "10.1609/aaai.v38i17.29858",
+   "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Raphael Schumann",
+    "Wanrong Zhu",
+    "Weixi Feng",
+    "Tsu-Jui Fu",
+    "Stefan Riezler",
+    "William Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390874160",
+   "doi": "10.1109/iccv51070.2023.01007",
+   "title": "Bird’s-Eye-View Scene Graph for Vision-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rui Liu",
+    "Xiaohan Wang",
+    "Wenguan Wang",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312996039",
+   "doi": "10.1007/978-3-031-19842-7_34",
+   "title": "Sim-2-Sim Transfer for Vision-and-Language Navigation in Continuous Environments",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacob Krantz",
+    "Stefan Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312938887",
+   "doi": "10.1109/cvpr52688.2022.01498",
+   "title": "HOP: History-and-Order Aware Pretraining for Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yanyuan Qiao",
+    "Yuankai Qi",
+    "Yicong Hong",
+    "Yu Zheng",
+    "Peng Wang",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391590994",
+   "doi": "10.48550/arxiv.2402.02385",
+   "title": "A Survey on Robotics with Foundation Models: toward Embodied AI",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhiyuan Xu",
+    "Kun Wu",
+    "Junjie Wen",
+    "Jinming Li",
+    "Ning Liu",
+    "Zhengping Che",
+    "Jian Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389053170",
+   "doi": "10.1007/s00521-023-09217-1",
+   "title": "Vision-language navigation: a survey and taxonomy",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wansen Wu",
+    "Tao Chang",
+    "Xinmeng Li",
+    "Quanjun Yin",
+    "Yue Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391833363",
+   "doi": "10.48550/arxiv.2402.08178",
+   "title": "LoTa-Bench: Benchmarking Language-oriented Task Planners for Embodied Agents",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jae-Woo Choi",
+    "Youngwoo Yoon",
+    "Hyobin Ong",
+    "Jaehong Kim",
+    "Minsu Jang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310557634",
+   "doi": "10.48550/arxiv.2211.16649",
+   "title": "CLIP-Nav: Using CLIP for Zero-Shot Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vishnu Sashank Dorbala",
+    "Gunnar A. Sigurdsson",
+    "Robinson Piramuthu",
+    "Jesse Thomason",
+    "Gaurav S. Sukhatme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386065508",
+   "doi": "10.1109/cvpr52729.2023.00254",
+   "title": "KERM: Knowledge Enhanced Reasoning for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiangyang Li",
+    "Zihan Wang",
+    "Jiahao Yang",
+    "Yaowei Wang",
+    "Shuqiang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872665",
+   "doi": "10.1109/iccv51070.2023.00284",
+   "title": "Learning Navigational Visual Representations with Semantic Map Supervision",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yicong Hong",
+    "Yang Zhou",
+    "Ruiyi Zhang",
+    "Franck Dernoncourt",
+    "Trung Bui",
+    "Stephen Jay Gould",
+    "Hao Xuan Tan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313591672",
+   "doi": "10.1109/tpami.2023.3234243",
+   "title": "HOP+: History-Enhanced and Order-Aware Pre-Training for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yanyuan Qiao",
+    "Yuankai Qi",
+    "Yicong Hong",
+    "Zheng Yu",
+    "Peng Wang",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312501707",
+   "doi": "10.1109/cvpr52688.2022.01499",
+   "title": "Less is More: Generating Grounded Navigation Instructions from Landmarks",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Su Wang",
+    "Ceslee Montgomery",
+    "Jordi Orbay",
+    "Vighnesh Birodkar",
+    "Aleksandra Faust",
+    "İzzeddin Gür",
+    "Natasha Jaques",
+    "Austin Waters",
+    "Jason Baldridge",
+    "Peter Anderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4304097971",
+   "doi": "10.1145/3503161.3548281",
+   "title": "Target-Driven Structured Transformer Planner for Vision-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yusheng Zhao",
+    "Jinyu Chen",
+    "Chen Gao",
+    "Wenguan Wang",
+    "Lirong Yang",
+    "Haibing Ren",
+    "Huaxia Xia",
+    "Si Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386076252",
+   "doi": "10.1109/cvpr52729.2023.01041",
+   "title": "A New Path: Scaling Vision-and-Language Navigation with Synthetic Instructions and Imitation Learning",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aishwarya Kamath",
+    "Peter Anderson",
+    "Su Wang",
+    "Jing Yu Koh",
+    "Alexander Ku",
+    "Austin Waters",
+    "Yinfei Yang",
+    "Jason Baldridge",
+    "Zarana Parekh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312729859",
+   "doi": "10.1109/icpr56361.2022.9956561",
+   "title": "Semantically-aware Spatio-temporal Reasoning Agent for Vision-and-Language Navigation in Continuous Environments",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Zubair Irshad",
+    "Niluthpol Chowdhury Mithun",
+    "Zachary Seymour",
+    "Han-Pang Chiu",
+    "Supun Samarasekera",
+    "Rakesh Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386075539",
+   "doi": "10.1109/cvpr52729.2023.01826",
+   "title": "LANA: A Language-Capable Navigator for Instruction Following and Generation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaohan Wang",
+    "Wenguan Wang",
+    "Jiayi Shao",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872429",
+   "doi": "10.1109/iccv51070.2023.01444",
+   "title": "March in Chat: Interactive Prompting for Remote Embodied Referring Expression",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yanyuan Qiao",
+    "Yuankai Qi",
+    "Yu Zheng",
+    "Jing Liu",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293329554",
+   "doi": "10.1007/978-3-031-19842-7_37",
+   "title": "Learning from Unlabeled 3D Environments for Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shizhe Chen",
+    "Pierre-Louis Guhur",
+    "Makarand Tapaswi",
+    "Cordelia Schmid",
+    "Ivan Laptev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386072289",
+   "doi": "10.1109/cvpr52729.2023.01432",
+   "title": "Adaptive Zone-aware Hierarchical Planner for Vision-Language Navigation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chen Gao",
+    "Xingyu Peng",
+    "Mi Yan",
+    "He Wang",
+    "Lirong Yang",
+    "Haibing Ren",
+    "Hongsheng Li",
+    "Si Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390871884",
+   "doi": "10.1109/iccv51070.2023.00764",
+   "title": "Learning Vision-and-Language Navigation from YouTube Videos",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kunyang Lin",
+    "Peihao Chen",
+    "Di-Wei Huang",
+    "Thomas H. Li",
+    "Mingkui Tan",
+    "Chuang Gan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386065870",
+   "doi": "10.1109/cvpr52729.2023.01040",
+   "title": "Improving Vision-and-Language Navigation by Generating Future-View Image Semantics",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jialu Li",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394698889",
+   "doi": "10.1109/lra.2024.3387171",
+   "title": "Safe-VLN: Collision Avoidance for Vision-and-Language Navigation of Autonomous Robots Operating in Continuous Environments",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lu Yue",
+    "Dongliang Zhou",
+    "Liang Xie",
+    "Feitian Zhang",
+    "Ye Yan",
+    "Erwei Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386066594",
+   "doi": "10.1109/cvpr52729.2023.02223",
+   "title": "GeoVLN: Learning Geometry-Enhanced Visual Representation with Slot Attention for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jingyang Huo",
+    "Qiang Sun",
+    "Boyan Jiang",
+    "Haitao Lin",
+    "Yanwei Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390874349",
+   "doi": "10.1109/iccv51070.2023.01106",
+   "title": "Grounded Entity-Landmark Adaptive Pre-training for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yibo Cui",
+    "Liang Xie",
+    "Yakun Zhang",
+    "Meishan Zhang",
+    "Ye Yan",
+    "Erwei Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398157060",
+   "doi": "10.48550/arxiv.2405.10620",
+   "title": "MC-GPT: Empowering Vision-and-Language Navigation with Memory Map and Reasoning Chains",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhaohuan Zhan",
+    "Lisha Yu",
+    "Sijie Yu",
+    "Guang Tan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393147080",
+   "doi": "10.1609/aaai.v38i17.29813",
+   "title": "VLN-Video: Utilizing Driving Videos for Outdoor Vision-and-Language Navigation",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jialu Li",
+    "Aishwarya Padmakumar",
+    "Gaurav S. Sukhatme",
+    "Mohit Bansal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312295286",
+   "doi": "10.1007/978-3-031-20059-5_22",
+   "title": "Multimodal Transformer with Variable-Length Memory for Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chuang Lin",
+    "Yi Jiang",
+    "Jianfei Cai",
+    "Lizhen Qu",
+    "Gholamreza Haffari",
+    "Zehuan Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386065347",
+   "doi": "10.1109/cvpr52729.2023.00646",
+   "title": "Meta-Explore: Exploratory Hierarchical Vision-and-Language Navigation Using Scene Object Spectrum Grounding",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Minyoung Hwang",
+    "Jaeyeon Jeong",
+    "Minsoo Kim",
+    "Yoonseon Oh",
+    "Songhwai Oh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385570443",
+   "doi": "10.18653/v1/2023.acl-long.737",
+   "title": "VLN-Trans: Translator for the Vision and Language Navigation Agent",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yue Zhang",
+    "Parisa Kordjamshidi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387968661",
+   "doi": "10.1145/3581783.3611736",
+   "title": "Mind the Gap: Improving Success Rate of Vision-and-Language Navigation by Revisiting Oracle Success Routes",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Chongyang Kate Zhao",
+    "Yuankai Qi",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389256125",
+   "doi": "10.1016/j.engappai.2023.107487",
+   "title": "PASTS: Progress-aware spatio-temporal transformer speaker for vision-and-language navigation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liuyi Wang",
+    "Chengju Liu",
+    "Zongtao He",
+    "Shu Li",
+    "Qingqing Yan",
+    "Huiyi Chen",
+    "Qijun Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389665189",
+   "doi": "10.1109/tpami.2023.3341828",
+   "title": "Learning to Follow and Generate Instructions for Language-Capable Navigation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaohan Wang",
+    "Wenguan Wang",
+    "Jiayi Shao",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386065755",
+   "doi": "10.1109/cvpr52729.2023.00253",
+   "title": "Behavioral Analysis of Vision-and-Language Navigation Agents",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zijiao Yang",
+    "Arjun Majumdar",
+    "Stefan Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312976156",
+   "doi": "10.1007/978-3-031-20059-5_39",
+   "title": "FedVLN: Privacy-Preserving Federated Vision-and-Language Navigation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaiwen Zhou",
+    "Xin Eric Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382466814",
+   "doi": "10.1609/aaai.v37i2.25243",
+   "title": "Actional Atomic-Concept Learning for Demystifying Vision-Language Navigation",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Bingqian Lin",
+    "Yi Zhu",
+    "Xiaodan Liang",
+    "Liang Lin",
+    "Jianzhuang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385768159",
+   "doi": "10.24963/ijcai.2023/204",
+   "title": "Vision Language Navigation with Knowledge-driven Environmental Dreamer",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fengda Zhu",
+    "Vincent C. S. Lee",
+    "Xiaojun Chang",
+    "Xiaodan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389524290",
+   "doi": "10.18653/v1/2023.findings-emnlp.1019",
+   "title": "Masked Path Modeling for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zi-Yi Dou",
+    "Feng Gao",
+    "Nanyun Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133237354",
+   "doi": "10.52202/075280-1693",
+   "title": "PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Karthik Valmeekam",
+    "Matthew Marquez",
+    "Alberto Olmo",
+    "Sarath Sreedharan",
+    "Subbarao Kambhampati"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133197571",
+   "doi": "10.52202/068431-0433",
+   "title": "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matt Deitke",
+    "Eli VanderBilt",
+    "Alvaro Herrasti",
+    "Luca Weihs",
+    "Kiana Ehsani",
+    "Jordi Salvador",
+    "Winson Han",
+    "Eric Kolve",
+    "Aniruddha Kembhavi",
+    "Roozbeh Mottaghi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401417422",
+   "doi": "10.1109/icra57147.2024.10610665",
+   "title": "NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ajay Sridhar",
+    "Dhruv Shah",
+    "Catherine Glossop",
+    "Sergey Levine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402353981",
+   "doi": "10.15607/rss.2024.xx.079",
+   "title": "NaVid: Video-based VLM Plans the Next Step for Vision-and-Language Navigation",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jiazhao Zhang",
+    "Kunyu Wang",
+    "Rongtao Xu",
+    "Gengze Zhou",
+    "Yicong Hong",
+    "Xiaomeng Fang",
+    "Qi Wu",
+    "Zhizheng Zhang",
+    "He Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407590542",
+   "doi": "10.48550/arxiv.2502.09560",
+   "title": "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yang, Rui",
+    "Hanyang Chen",
+    "Junyu Zhang",
+    "Zhao, Mark",
+    "Qian, Cheng",
+    "Kangrui Wang",
+    "Qineng Wang",
+    "Teja Venkat Koripella",
+    "Movahedi, Marziyeh",
+    "Manling Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415796190",
+   "doi": "10.52202/079017-3188",
+   "title": "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Feifei Li",
+    "Shiyu Zhao",
+    "Qineng Wang",
+    "Kangrui Wang",
+    "Yu Zhou",
+    "Sanjana Srivastava",
+    "Cem Gökmen",
+    "Tony Szu‐Hsien Lee",
+    "Li Li",
+    "Ruohan Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402684154",
+   "doi": "10.18653/v1/2024.acl-long.529",
+   "title": "MapGPT: Map-Guided Prompting with Adaptive Path Planning for Vision-and-Language Navigation",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jiaqi Chen",
+    "Bingqian Lin",
+    "Ran Xu",
+    "Zhenhua Chai",
+    "Xiaodan Liang",
+    "Kwan-Yee K. Wong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402944034",
+   "doi": "10.1007/978-3-031-72667-5_15",
+   "title": "NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gengze Zhou",
+    "Yicong Hong",
+    "Zun Wang",
+    "Xin Eric Wang",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401417232",
+   "doi": "10.1109/icra57147.2024.10611565",
+   "title": "Discuss Before Moving: Visual Language Navigation via Multi-expert Discussions",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuxing Long",
+    "Xiaoqi Li",
+    "Wenzhe Cai",
+    "Hao Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408841099",
+   "doi": "10.1109/tpami.2025.3554559",
+   "title": "NavCoT: Boosting LLM-Based Vision-and-Language Navigation via Learning Disentangled Reasoning",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bingqian Lin",
+    "Yunshuang Nie",
+    "Ziming Wei",
+    "Jiaqi Chen",
+    "Shikui Ma",
+    "Jianhua Han",
+    "Hang Xu",
+    "Xiaojun Chang",
+    "Xiaodan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133235210",
+   "doi": "10.52202/068431-2764",
+   "title": "Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Peihao Chen",
+    "Dongyu Ji",
+    "Kunyang Lin",
+    "Runhao Zeng",
+    "Thomas H. Li",
+    "Mingkui Tan",
+    "Chuang Gan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402773335",
+   "doi": "10.1109/cvpr52733.2024.01305",
+   "title": "Lookahead Exploration with Neural Radiance Representation for Continuous Vision-Language Navigation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zihan Wang",
+    "L. Xiangyang",
+    "Jiahao Yang",
+    "Yeqi Liu",
+    "Junjie Hu",
+    "Ming Jiang",
+    "Shuqiang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402754062",
+   "doi": "10.1109/cvpr52733.2024.01544",
+   "title": "Volumetric Environment Representation for Vision-Language Navigation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rui Liu",
+    "Wenguan Wang",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409348060",
+   "doi": "10.1609/aaai.v39i22.34526",
+   "title": "Affordances-Oriented Planning Using Foundation Models for Continuous Vision-Language Navigation",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jiaqi Chen",
+    "Bingqian Lin",
+    "Xinmin Liu",
+    "Lin Ma",
+    "Xiaodan Liang",
+    "Kwan-Yee K. Wong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413925269",
+   "doi": "10.1109/icra55743.2025.11127584",
+   "title": "Open-Nav: Exploring Zero-Shot Vision-and-Language Navigation in Continuous Environment with Open-Source LLMs",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yanyuan Qiao",
+    "Wenqi Lyu",
+    "Hui Zhu Wang",
+    "Zixu Wang",
+    "Zerui Li",
+    "Yuan Zhang",
+    "Mingkui Tan",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412795922",
+   "doi": "10.1109/tpami.2025.3594204",
+   "title": "Constraint-Aware Zero-Shot Vision-Language Navigation in Continuous Environments",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kehan Chen",
+    "Dong Un An",
+    "Yan Huang",
+    "Rongtao Xu",
+    "Yifei Su",
+    "Yonggen Ling",
+    "Ian D. Reid",
+    "Liang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417438377",
+   "doi": "10.1109/iccv51701.2025.00525",
+   "title": "NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xuan Yao",
+    "Junyu Gao",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399759187",
+   "doi": "10.48550/arxiv.2406.09798",
+   "title": "Sim-to-Real Transfer via 3D Feature Fields for Vision-and-Language Navigation",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zihan Wang",
+    "Xiangyang Li",
+    "Jiahao Yang",
+    "Yeqi",
+    "Shuqiang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407764269",
+   "doi": "10.22541/au.175131560.00300188/v1",
+   "title": "MapNav: A Novel Memory Representation via Annotated Semantic Maps for VLM-based Vision-and-Language Navigation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lingfeng Zhang",
+    "Xiaoshuai Hao",
+    "Qinwen Xu",
+    "Qiang Zhang",
+    "Xinyao Zhang",
+    "Pengwei Wang",
+    "Jing Zhang",
+    "Zhongyuan Wang",
+    "Shanghang Zhang",
+    "Renjing Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7137961083",
+   "doi": "10.1609/aaai.v40i22.38942",
+   "title": "CorrectNav: Self-Correction Flywheel Empowers Vision-Language-Action Navigation Model",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhuoyuan Yu",
+    "Yuxing Long",
+    "Zihan Yang",
+    "Chengyan Zeng",
+    "Hongwei Fan",
+    "Jiyao Zhang",
+    "Hao Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413917771",
+   "doi": "10.1109/icra55743.2025.11128264",
+   "title": "VLM-GroNav: Robot Navigation Using Physically Grounded Vision-Language Models in Outdoor Environments",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohamed Elnoor",
+    "Kasun Weerakoon",
+    "Gershom Seneviratne",
+    "Ruiqi Xian",
+    "Tianrui Guan",
+    "Mohamed Khalid M Jaffar",
+    "Vignesh Rajagopal",
+    "Dinesh Manocha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413917209",
+   "doi": "10.1109/icra55743.2025.11128823",
+   "title": "ReVLA: Reverting Visual Domain Limitation of Robotic Foundation Models",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sombit Dey",
+    "Jan-Nico Zaech",
+    "Nikolay Nikolov",
+    "Luc Van Gool",
+    "Danda Pani Paudel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7138448999",
+   "doi": "10.1609/aaai.v40i28.39562",
+   "title": "IndoorUAV: Benchmarking Vision-Language UAV Navigation in Continuous Indoor Environments",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xu Liu",
+    "Yu Liu",
+    "Hanshuo Qiu",
+    "Yang QiRong",
+    "Zhouhui Lian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7138168647",
+   "doi": "10.1609/aaai.v40i12.37974",
+   "title": "MonoDream: Monocular Vision-Language Navigation with Panoramic Dreaming",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shuo Wang",
+    "Yongcai Wang",
+    "Zhaoxin Fan",
+    "Yucheng Wang",
+    "Maiyue Chen",
+    "Kaihui Wang",
+    "Zhizhong Su",
+    "Wanting Li",
+    "Xudong Cai",
+    "Yeying Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140307821",
+   "doi": "10.3390/s26072022",
+   "title": "Large-Scale Model-Enhanced Vision-Language Navigation: Recent Advances, Practical Applications, and Future Challenges",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zecheng Li",
+    "Xiaolin Meng",
+    "Xu He",
+    "Youdong Zhang",
+    "Wenxuan Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401042755",
+   "doi": "10.18653/v1/2024.findings-naacl.60",
+   "title": "LangNav: Language as a Perceptual Representation for Navigation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bowen Pan",
+    "Rameswar Panda",
+    "SouYoung Jin",
+    "Rogério Feris",
+    "Aude Oliva",
+    "Phillip Isola",
+    "Yoon Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399198074",
+   "doi": "10.1109/tpami.2024.3407759",
+   "title": "Correctable Landmark Discovery via Large Models for Vision-Language Navigation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bingqian Lin",
+    "Yunshuang Nie",
+    "Ziming Wei",
+    "Yi Zhu",
+    "Hang Xu",
+    "Shikui Ma",
+    "Jianzhuang Liu",
+    "Xiaodan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412888464",
+   "doi": "10.18653/v1/2025.findings-acl.442",
+   "title": "NavRAG: Generating User Demand Instructions for Embodied Navigation through Retrieval-Augmented LLM",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zihan Wang",
+    "Yaohui Zhu",
+    "Gim Hee Lee",
+    "Yachun Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139990939",
+   "doi": "10.1007/s10791-026-09977-z",
+   "title": "A comprehensive review of recent advancements in vision-and-language navigation",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jahanzeb Tariq Khan",
+    "Nayyer Aafaq",
+    "Qasim Ali",
+    "Mujahid Mohsin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133214964",
+   "doi": "10.52202/075280-0193",
+   "title": "Frequency-Enhanced Data Augmentation for Vision-and-Language Navigation",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Keji He",
+    "Chenyang Si",
+    "Zhihe Lu",
+    "Yan Huang",
+    "Liang Wang",
+    "Xinchao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402961670",
+   "doi": "10.1007/978-3-031-72670-5_21",
+   "title": "Navigation Instruction Generation with BEV Perception and Large Language Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sheng Fan",
+    "Rui Liu",
+    "Wenguan Wang",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401057329",
+   "doi": "10.1007/s11263-024-02159-8",
+   "title": "ESceme: Vision-and-Language Navigation with Episodic Scene Memory",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Qi Zheng",
+    "Daqing Liu",
+    "Chaoyue Wang",
+    "Jing Zhang",
+    "Dadong Wang",
+    "Dacheng Tao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402727055",
+   "doi": "10.1109/cvpr52733.2024.01542",
+   "title": "OVER-NAV: Elevating Iterative Vision-and-Language Navigation with Open-Vocabulary Detection and StructurEd Representation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ganlong Zhao",
+    "Guanbin Li",
+    "Weikai Chen",
+    "Yizhou Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403878248",
+   "doi": "10.1007/978-3-031-72652-1_27",
+   "title": "LLM as Copilot for Coarse-Grained Vision-and-Language Navigation",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yanyuan Qiao",
+    "Qianyi Liu",
+    "Jiajun Liu",
+    "Jing Liu",
+    "Qi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404002549",
+   "doi": "10.1007/978-3-031-73397-0_3",
+   "title": "Controllable Navigation Instruction Generation with Chain of Thought Prompting",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xianghao Kong",
+    "Jinyu Chen",
+    "Wenguan Wang",
+    "Hang Su",
+    "Xiaolin Hu",
+    "Yi Yang",
+    "Si Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413147097",
+   "doi": "10.1109/cvpr52734.2025.00647",
+   "title": "Scene Map-based Prompt Tuning for Navigation Instruction Generation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sheng Fan",
+    "Rui Liu",
+    "Wenguan Wang",
+    "Yi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403333987",
+   "doi": "10.1145/3654777.3676333",
+   "title": "StreetNav: Leveraging Street Cameras to Support Precise Outdoor Navigation for Blind Pedestrians",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gaurav Jain",
+    "Basel Hindi",
+    "Zihao Zhang",
+    "Koushik Srinivasula",
+    "Mingyu Xie",
+    "Mahshid Ghasemi",
+    "Daniel Weiner",
+    "Sophie Ana Paris",
+    "Xin Yi Therese Xu",
+    "Michael Malcolm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415317215",
+   "doi": "10.1109/iccv51701.2025.00797",
+   "title": "DialNav: Multi-Turn Dialog Navigation with a Remote Guide",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leekyeung Han",
+    "Hyunji Min",
+    "Gyeom Hwangbo",
+    "Jonghyun Choi",
+    "Paul Hongsuck Seo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7126381157",
+   "doi": "10.18653/v1/2024.findings-eacl.7",
+   "title": "NavHint: Vision and Language Navigation Agent with a Hint Generator",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yue Zhang",
+    "Quan Guo",
+    "Parisa Kordjamshidi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404781819",
+   "doi": "10.18653/v1/2024.findings-emnlp.269",
+   "title": "Navigating the Nuances: A Fine-grained Evaluation of Vision-Language Navigation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zehao Wang",
+    "Minye Wu",
+    "Yixin Cao",
+    "Yubo Ma",
+    "Meiqi Chen",
+    "Tinne Tuytelaars"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402904106",
+   "doi": "10.1109/cvprw63382.2024.00212",
+   "title": "AIGeN: An Adversarial Approach for Instruction Generation in VLN",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Niyati Rawal",
+    "Roberto Bigazzi",
+    "Lorenzo Baraldi",
+    "Rita Cucchiara"
+   ]
+  }
+ ]
+}

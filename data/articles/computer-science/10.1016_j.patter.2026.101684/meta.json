@@ -1,0 +1,1011 @@
+{
+ "doi": "10.1016/j.patter.2026.101684",
+ "key": "10.1016_j.patter.2026.101684",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "CytoVerse: Single-cell AI foundation models in the browser",
+ "publication_date": "2026-10-01",
+ "authors": [
+  "Robert Currie",
+  "Jesus Gonzalez-Ferrer",
+  "Mohammed A. Mostajo-Radji",
+  "David H. Haussler"
+ ],
+ "openalex_id": "https://openalex.org/W7223236934",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC12873903",
+ "words": 3773,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "[1] Gonzalez-Ferrer J., Mostajo-Radji M.A.: Toward automated and explainable high-throughput perturbation analysis in single cells. Patterns 6(4) (2025)",
+   "doi": ""
+  },
+  {
+   "id": "R2",
+   "text": "[2] Lotfollahi M., Hao Y., Theis F.J., Satija R.: The future of rapid and automated single-cell data analysis using reference mapping. Cell 187(10), 2343–2358 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R3",
+   "text": "[3] Hao Y., Stuart T., Kowalski M.H., Choudhary S., Hoffman P., Hartman A., Srivastava A., Molla G., Madad S., Fernandez-Granda C., et al. : Dictionary learning for integrative, multimodal and scalable single-cell analysis. Nature biotechnology 42(2), 293–304 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R4",
+   "text": "[4] Gonzalez-Ferrer J., Lehrer J., O’Farrell A., Paten B., Teodorescu M., Haussler D., Jonsson V.D., Mostajo-Radji M.A.: Sims: A deep-learning label transfer tool for single-cell rna sequencing analysis. Cell Genomics 4(6) (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R5",
+   "text": "[5] Zabetian Z., Gonzalez-Ferrer J., Lehrer J., Jonsson V.D., Teodorescu M., Haussler D., Mostajo-Radji M.A.: Protocol for deep-learning-driven cell type label transfer in single-cell rna sequencing data. STAR protocols 6(2), 103768 (2025)",
+   "doi": ""
+  },
+  {
+   "id": "R6",
+   "text": "[6] Yao Z., Van Velthoven C.T., Kunst M., Zhang M., McMillen D., Lee C., Jung W., Goldy J., Abdelhak A., Aitken M., et al. : A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain. Nature 624(7991), 317–332 (2023)",
+   "doi": ""
+  },
+  {
+   "id": "R7",
+   "text": "[7] Lotfollahi M., Bright C., Skorobogat R., Dehkordi M., George X., Richter S., Shitov V., Melcher H., Nussbaumer N., Fomm A., et al. : Archmap: A web-based platform for reference-based analysis of single-cell datasets. bioRxiv, 2024–09 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R8",
+   "text": "[8] Zhang J., Ubas A.A., Borja R., Svensson V., Thomas N., Thakar N., Lai I., Winters A., Khan U., Jones M.G., et al. : Tahoe-100m: A giga-scale single-cell perturbation atlas for context-dependent gene function and cellular modeling. BioRxiv, 2025–02 (2025)",
+   "doi": ""
+  },
+  {
+   "id": "R9",
+   "text": "[9] Dixit A., Parnas O., Li B., Chen J., Fulco C.P., Jerby-Arnon L., Marjanovic N.D., Dionne D., Burks T., Raychowdhury R., et al. : Perturb-seq: dissecting molecular circuits with scalable single-cell rna profiling of pooled genetic screens. cell 167(7), 1853–1866 (2016)",
+   "doi": ""
+  },
+  {
+   "id": "R10",
+   "text": "[10] Lun A., Kancherla J.: Powering single-cell analyses in the browser with webassembly. bioRxiv, 2022–03 (2022)",
+   "doi": ""
+  },
+  {
+   "id": "R11",
+   "text": "[11] Kenwright B.: Introduction to the webgpu api. In: Acm Siggraph 2022 Courses, pp. 1–184 (2022)",
+   "doi": ""
+  },
+  {
+   "id": "R12",
+   "text": "[12] Cui H., Wang C., Maan H., Pang K., Luo F., Duan N., Wang B.: scgpt: toward building a foundation model for single-cell multi-omics using generative ai. Nature methods 21(8), 1470–1480 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R13",
+   "text": "[13] Rosen Y., Brbić M., Roohani Y., Swanson K., Li Z., Leskovec J.: Toward universal cell embeddings: integrating single-cell rna-seq datasets across species with saturn. Nature Methods 21(8), 1492–1500 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R14",
+   "text": "[14] Heimberg G., Kuo T., DePianto D., Heigl T., Diamant N., Salem O., Scalia G., Biancalani T., Turley S., Rock J., et al. : Scalable querying of human cell atlases via a foundational model reveals commonalities across fibrosis-associated macrophages. BioRxiv, 2023–07 (2023)",
+   "doi": ""
+  },
+  {
+   "id": "R15",
+   "text": "[15] Jégou H., Douze M., Schmid C.: Product quantization for nearest neighbor search. IEEE Transactions on Pattern Analysis and Machine Intelligence 33(1), 117–128 (2011) 10.1109/TPAMI.2010.57. This paper introduces Product Quantization (PQ) and its highly effective combination with an Inverted File (IVF), now commonly referred to as IVFPQ or IVF-PQ",
+   "doi": ""
+  },
+  {
+   "id": "R16",
+   "text": "[16] Sainburg T., McInnes L., Gentner T.Q.: Parametric umap embeddings for representation and semisupervised learning. Neural Computation 33(11), 2881–2907 (2021)",
+   "doi": ""
+  },
+  {
+   "id": "R17",
+   "text": "[17] Meyes R., Lu M., Puiseau C.W., Meisen T.: Ablation studies in artificial neural networks. CoRR abs/1901.08644 (2019) 1901.08644",
+   "doi": ""
+  },
+  {
+   "id": "R18",
+   "text": "[18] Schwarz N., Seiffert S., Pendziwiat M., Rademacher A.V., Brünger T., Hedrich U.B., Augustijn P.B., Baier H., Bayat A., Bisulli F., et al. : Spectrum of phenotypic, genetic, and functional characteristics in patients with epilepsy with kcnc2 pathogenic variants. Neurology 98(20), 2046–2059 (2022)",
+   "doi": ""
+  },
+  {
+   "id": "R19",
+   "text": "[19] Blockus H., Rolotti S.V., Szoboszlay M., Peze-Heidsieck E., Ming T., Schroeder A., Apostolo N., Vennekens K.M., Katsamba P.S., Bahna F., et al. : Synaptogenic activity of the axon guidance molecule robo2 underlies hippocampal circuit function. Cell reports 37(3) (2021)",
+   "doi": ""
+  },
+  {
+   "id": "R20",
+   "text": "[20] Garma L.D., Harder L., Barba-Reyes J.M., Marco Salas S., Díez-Salguero M., Nilsson M., Serrano-Pozo A., Hyman B.T., Muñoz-Manchado A.B.: Interneuron diversity in the human dorsal striatum. Nature Communications 15(1), 6164 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R21",
+   "text": "[21] Herb B.R., Glover H.J., Bhaduri A., Colantuoni C., Bale T.L., Siletti K., Hodge R., Lein E., Kriegstein A.R., Doege C.A., et al. : Single-cell genomics reveals region-specific developmental trajectories underlying neuronal diversity in the human hypothalamus. Science Advances 9(45), 6251 (2023)",
+   "doi": ""
+  },
+  {
+   "id": "R22",
+   "text": "[22] Li Z., Wang D., Liao H., Zhang S., Guo W., Chen L., Lu L., Huang T., Cai Y.-D.: Exploring the genomic patterns in human and mouse cerebellums via single-cell sequencing and machine learning method. Frontiers in Genetics 13, 857851 (2022)",
+   "doi": ""
+  },
+  {
+   "id": "R23",
+   "text": "[23] Nano P.R., Fazzari E., Azizad D., Martija A., Nguyen C.V., Wang S., Giang V., Kan R.L., Yoo J., Wick B., et al. : Integrated analysis of molecular atlases unveils modules driving developmental cell subtype specification in the human cortex. Nature Neuroscience, 1–15 (2025)",
+   "doi": ""
+  },
+  {
+   "id": "R24",
+   "text": "[24] National Institute of Mental Health (NIMH): Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes: Assay and Data Generation Centers (RM1 Clinical Trial Not Allowed). https://grants.nih.gov/grants/guide/rfa-files/RFA-MH-22-111.html . Funding Opportunity Announcement RFA-MH-22–111; Establishes the SSPsyGene Consortium as an NIH-funded collaborative network for characterizing neurodevelopmental and psychiatric disorder risk genes (2022)",
+   "doi": ""
+  },
+  {
+   "id": "R25",
+   "text": "[25] Garcia M.F., Retallick-Townsley K., Pruitt A., Davidson E., Balafkan N., Warrell J., Huang T.-C., Kibowen A., Chu Z., Dai Y., et al. : Dynamic convergence of neurodevelopmental disorder risk genes across neurodevelopment. bioRxiv, 2024–08 (2025)",
+   "doi": ""
+  },
+  {
+   "id": "R26",
+   "text": "[26] Liu S.J., Nowakowski T.J., Pollen A.A., Lui J.H., Horlbeck M.A., Attenello F.J., He D., Weissman J.S., Kriegstein A.R., Diaz A.A., et al. : Single-cell analysis of long non-coding rnas in the developing human neocortex. Genome biology 17(1), 67 (2016)",
+   "doi": ""
+  },
+  {
+   "id": "R27",
+   "text": "[27] Virshup I., Rybakov S., Theis F.J., Angerer P., Wolf F.A.: anndata: Access and store annotated data matrices. Journal of Open Source Software 9(101), 4371 (2024)",
+   "doi": ""
+  },
+  {
+   "id": "R28",
+   "text": "[28] developers O.R.: ONNX Runtime. https://onnxruntime.ai/ . Version: x.y.z (2021)",
+   "doi": ""
+  },
+  {
+   "id": "R29",
+   "text": "[29] Bakken T.E., Jorstad N.L., Hu Q., Lake B.B., Tian W., Kalmbach B.E., Crow M., Hodge R.D., Krienen F.M., Sorensen S.A., et al. : Comparative cellular analysis of motor cortex in human, marmoset and mouse. Nature 598(7879), 111–119 (2021)",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101684_bib1",
+   "doi": "10.1016/j.patter.2025.101228",
+   "author": "Gonzalez-Ferrer",
+   "year": "2025",
+   "title": "Toward automated and explainable high-throughput perturbation analysis in single cells",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101684_bib2",
+   "doi": "10.1016/j.cell.2024.03.009",
+   "author": "Lotfollahi",
+   "year": "2024",
+   "title": "The future of rapid and automated single-cell data analysis using reference mapping",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101684_bib3",
+   "doi": "10.1038/s41587-023-01767-y",
+   "author": "Hao",
+   "year": "2024",
+   "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101684_bib4",
+   "doi": "",
+   "author": "Gonzalez-Ferrer",
+   "year": "2024",
+   "title": "SIMS: A deep-learning label transfer tool for single-cell RNA sequencing analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101684_bib5",
+   "doi": "10.1016/j.xpro.2025.103768",
+   "author": "Zabetian",
+   "year": "2025",
+   "title": "Protocol for deep-learning-driven cell type label transfer in single-cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101684_bib6",
+   "doi": "10.1038/s41586-023-06812-z",
+   "author": "Yao",
+   "year": "2023",
+   "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101684_bib7",
+   "doi": "10.1038/s41588-026-02756-y",
+   "author": "Lotfollahi",
+   "year": "2026",
+   "title": "ArchMap is a web-based platform for reference-based analysis of single-cell datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101684_bib8",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "Tahoe-100M: A giga-scale single-cell perturbation atlas for context-dependent gene function and cellular modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101684_bib9",
+   "doi": "10.1016/j.cell.2016.11.038",
+   "author": "Dixit",
+   "year": "2016",
+   "title": "Perturb-seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101684_bib10",
+   "doi": "10.21105/joss.05603",
+   "author": "Lun",
+   "year": "2023",
+   "title": "Powering single-cell analyses in the browser with WebAssembly",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101684_bib11",
+   "doi": "",
+   "author": "Kenwright",
+   "year": "2022",
+   "title": "Introduction to the WebGPU API",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101684_bib12",
+   "doi": "10.1038/s41592-024-02201-0",
+   "author": "Cui",
+   "year": "2024",
+   "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative ai",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101684_bib13",
+   "doi": "10.1038/s41592-024-02191-z",
+   "author": "Rosen",
+   "year": "2024",
+   "title": "Toward universal cell embeddings: integrating single-cell RNA-seq datasets across species with SATURN",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101684_bib14",
+   "doi": "10.1038/s41592-026-03120-y",
+   "author": "DenAdel",
+   "year": "2026",
+   "title": "Evaluating the role of pretraining dataset size and diversity on single-cell foundation model performance",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101684_bib15",
+   "doi": "10.1038/s41586-024-08411-y",
+   "author": "Heimberg",
+   "year": "2025",
+   "title": "A cell atlas foundation model for scalable search of similar human cells",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101684_bib16",
+   "doi": "10.1109/tpami.2010.57",
+   "author": "Jégou",
+   "year": "2011",
+   "title": "Product quantization for nearest neighbor search",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101684_bib17",
+   "doi": "",
+   "author": "Sainburg",
+   "year": "2021",
+   "title": "Parametric UMAP embeddings for representation and semisupervised learning",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101684_bib18",
+   "doi": "10.1038/s41593-025-01933-2",
+   "author": "Nano",
+   "year": "2025",
+   "title": "Integrated analysis of molecular atlases unveils modules driving developmental cell subtype specification in the human cortex",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101684_bib19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "National Institute of Mental Health (NIMH) (2022). Scalable and systematic neurobiology of psychiatric and neurodevelopmental disorder risk genes: Assay and data generation centers (RM1 clinical trial not allowed). https://grants.nih.gov/grants/guide/rfa-files/RFA-MH-25-145.html."
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101684_bib20",
+   "doi": "10.1038/s41593-026-02247-7",
+   "author": "Fernandez Garcia",
+   "year": "2026",
+   "title": "Transcriptomic and phenotypic convergence of neurodevelopmental disorder risk genes in vitro and in vivo",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101684_bib21",
+   "doi": "10.1186/s13059-016-0932-1",
+   "author": "Liu",
+   "year": "2016",
+   "title": "Single-cell analysis of long non-coding RNAs in the developing human neocortex",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101684_bib22",
+   "doi": "",
+   "author": "Meyes",
+   "year": "2019",
+   "title": "Ablation studies in artificial neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101684_bib23",
+   "doi": "10.1038/s41587-026-03112-5",
+   "author": "Gold",
+   "year": "2026",
+   "title": "Scoring gene importance by interpreting single-cell foundation models",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101684_bib24",
+   "doi": "10.1212/wnl.0000000000200660",
+   "author": "Schwarz",
+   "year": "2022",
+   "title": "Spectrum of phenotypic, genetic, and functional characteristics in patients with epilepsy with KCNC2 pathogenic variants",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101684_bib25",
+   "doi": "10.1016/j.celrep.2021.109828",
+   "author": "Blockus",
+   "year": "2021",
+   "title": "Synaptogenic activity of the axon guidance molecule Robo2 underlies hippocampal circuit function",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101684_bib26",
+   "doi": "10.1038/s41467-024-50414-w",
+   "author": "Garma",
+   "year": "2024",
+   "title": "Interneuron diversity in the human dorsal striatum",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101684_bib27",
+   "doi": "10.1126/sciadv.adf6251",
+   "author": "Herb",
+   "year": "2023",
+   "title": "Single-cell genomics reveals region-specific developmental trajectories underlying neuronal diversity in the human hypothalamus",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101684_bib28",
+   "doi": "",
+   "author": "Li",
+   "year": "2022",
+   "title": "Exploring the genomic patterns in human and mouse cerebellums via single-cell sequencing and machine learning method",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101684_bib29",
+   "doi": "10.1038/s41586-021-03465-8",
+   "author": "Bakken",
+   "year": "2021",
+   "title": "Comparative cellular analysis of motor cortex in human, marmoset and mouse",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101684_bib31",
+   "doi": "10.1126/sciadv.aba1983",
+   "author": "Adams",
+   "year": "2020",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101684_bib30",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Currie, R., Gonzalez-Ferrer, J., Mostajo-Radji, M.A., and Haussler, D. (2026). braingeneers/cytoverse: v0.1.0. Zenodo https://doi.org/10.5281/zenodo.21326961."
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101684_bib32",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "ONNX Runtime developers (2021). ONNX runtime. https://onnxruntime.ai/."
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101684_bib33",
+   "doi": "10.21105/joss.04371",
+   "author": "Virshup",
+   "year": "2024",
+   "title": "anndata: Access and store annotated data matrices",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4378212544",
+   "doi": "10.1038/s41587-023-01767-y",
+   "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Tim Stuart",
+    "Madeline H. Kowalski",
+    "Saket Choudhary",
+    "Paul Hoffman",
+    "Austin Hartman",
+    "Avi Srivastava",
+    "Gesmira Molla",
+    "Shaista Madad",
+    "Carlos Fernandez‐Granda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2124509324",
+   "doi": "10.1109/tpami.2010.57",
+   "title": "Product Quantization for Nearest Neighbor Search",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "H. Jegou",
+    "Matthijs Douze",
+    "Cordelia Schmid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392168151",
+   "doi": "10.1038/s41592-024-02201-0",
+   "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haotian Cui",
+    "Chloe Wang",
+    "Hassaan Maan",
+    "Kuan Pang",
+    "Fengning Luo",
+    "Nan Duan",
+    "Bo Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2561754210",
+   "doi": "10.1016/j.cell.2016.11.038",
+   "title": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Atray C. Dixit",
+    "Oren Parnas",
+    "Biyu Li",
+    "Jenny Chen",
+    "Charles P. Fulco",
+    "Livnat Jerby‐Arnon",
+    "Nemanja Despot Marjanovic",
+    "Danielle Ashley Dionne",
+    "Tyler Burks",
+    "Raktima Raychowdhury"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041062936",
+   "doi": "10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Taylor Sterling Adams",
+    "Jonas C. Schupp",
+    "Sergio Poli",
+    "Ehab A. Ayaub",
+    "Nir Neumark",
+    "Farida Ahangari",
+    "Sarah G. Chu",
+    "Benjamin A. Raby",
+    "Giuseppe DeIuliis",
+    "Michael Januszyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389670555",
+   "doi": "10.1038/s41586-023-06812-z",
+   "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zizhen Yao",
+    "Cindy T. J. van Velthoven",
+    "Michael Kunst",
+    "Meng Zhang",
+    "Delissa McMillen",
+    "Changkyu Lee",
+    "Won Jung",
+    "Jeff Goldy",
+    "Aliya Abdelhak",
+    "Matthew Aitken"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204443805",
+   "doi": "10.1038/s41586-021-03465-8",
+   "title": "Comparative cellular analysis of motor cortex in human, marmoset and mouse",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Trygve E. Bakken",
+    "Nikolas L. Jorstad",
+    "Qiwen Hu",
+    "Blue B. Lake",
+    "Wei Tian",
+    "Brian E. Kalmbach",
+    "Megan Crow",
+    "Rebecca D. Hodge",
+    "Fenna M. Krienen",
+    "Staci A. Sorensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402902773",
+   "doi": "10.21105/joss.04371",
+   "title": "anndata: Access and store annotated data matrices",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Isaac Virshup",
+    "Sergei Rybakov",
+    "Fabian Joachim Theis",
+    "Philipp Angerer",
+    "F. Alexander Wolf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913860539",
+   "doi": "10.48550/arxiv.1901.08644",
+   "title": "Ablation Studies in Artificial Neural Networks",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard Meyes",
+    "Melanie Lu",
+    "Constantin Waubert de Puiseau",
+    "Tobias Meisen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3150406472",
+   "doi": "10.1162/neco_a_01434",
+   "title": "Parametric UMAP Embeddings for Representation and Semisupervised Learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tim Sainburg",
+    "Leland McInnes",
+    "Timothy Q. Gentner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2339414115",
+   "doi": "10.1186/s13059-016-0932-1",
+   "title": "Single-cell analysis of long non-coding RNAs in the developing human neocortex",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Siyuan John Liu",
+    "Tomasz Jan Nowakowski",
+    "Alex A. Pollen",
+    "Jan H. Lui",
+    "Max A. Horlbeck",
+    "Frank Joseph Attenello",
+    "Daniel Xianfei He",
+    "Jonathan S. Weissman",
+    "Arnold R. Kriegstein",
+    "Aarón Díaz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404566628",
+   "doi": "10.1038/s41586-024-08411-y",
+   "title": "A cell atlas foundation model for scalable search of similar human cells",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Graham Heimberg",
+    "Tony Chien-Yen Kuo",
+    "Daryle J. DePianto",
+    "Omar Salem",
+    "Tobias Heigl",
+    "Nathaniel Diamant",
+    "Gabriele Scalia",
+    "Tommaso Biancalani",
+    "Shannon J. Turley",
+    "Jason R. Rock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7213451809",
+   "doi": "10.1016/j.cell.2026.08.035",
+   "title": "Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jesse M. Zhang",
+    "Airol A. Ubas",
+    "Valentine Svensson",
+    "Nicole Thomas",
+    "Vishvak Subramanyam",
+    "Christopher Carpenter",
+    "Aidan F. Winters",
+    "Richard de Borja",
+    "Noam Teyssier",
+    "Neha Thakar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391884153",
+   "doi": "10.1038/s41592-024-02191-z",
+   "title": "Toward universal cell embeddings: integrating single-cell RNA-seq datasets across species with SATURN",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yanay Rosen",
+    "Maria Brbić",
+    "Yusuf Roohani",
+    "Kyle Swanson",
+    "Ziang Li",
+    "Jure Leskovec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396780660",
+   "doi": "10.1016/j.cell.2024.03.009",
+   "title": "The future of rapid and automated single-cell data analysis using reference mapping",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Lotfollahi",
+    "Yuhan Hao",
+    "Fabian Joachim Theis",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405966441",
+   "doi": "10.1038/s41592-026-03120-y",
+   "title": "Evaluating the role of pretraining dataset size and diversity on single-cell foundation model performance",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alan DenAdel",
+    "Madeline Hughes",
+    "Akshaya Thoutam",
+    "Anay Gupta",
+    "Andrew W. Navia",
+    "Nicolò Fusi",
+    "Srivatsan Raghavan",
+    "Peter S. Winter",
+    "Ava P. Amini",
+    "Lorin A. Crawford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409621985",
+   "doi": "10.1038/s41593-025-01933-2",
+   "title": "Integrated analysis of molecular atlases unveils modules driving developmental cell subtype specification in the human cortex",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Patricia R. Nano",
+    "Elisa Fazzari",
+    "Daria J. Azizad",
+    "Antoni Andreu Martija",
+    "Claudia V. Nguyen",
+    "Sean Wang",
+    "Vanna Giang",
+    "Ryan L. Kan",
+    "Juyoun Yoo",
+    "Brittney D Wick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7155539368",
+   "doi": "10.1038/s41593-026-02247-7",
+   "title": "Transcriptomic and phenotypic convergence of neurodevelopmental disorder risk genes in vitro and in vivo",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Meilín Fernández García",
+    "Kayla G. Townsley",
+    "April Pruitt",
+    "Elizabeth Davidson",
+    "Novin Balafkan",
+    "Jonathan Warrell",
+    "Tzu-Chieh Huang",
+    "Alfred Kibowen",
+    "Zhiyuan Chu",
+    "Yi Dai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7162549326",
+   "doi": "10.1038/s41587-026-03112-5",
+   "title": "Scoring gene importance by interpreting single-cell foundation models",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Maxwell P. Gold",
+    "Miguel Reyes",
+    "Nathaniel Diamant",
+    "Tony Chien-Yen Kuo",
+    "Ehsan Hajiramezanali",
+    "Jane W. Newburger",
+    "Mary Beth F. Son",
+    "Pui Y. Lee",
+    "Gabriele Scalia",
+    "Aïcha BenTaieb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400886574",
+   "doi": "10.1038/s41467-024-50414-w",
+   "title": "Interneuron diversity in the human dorsal striatum",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Leonardo D. Garma",
+    "Lisbeth Harder",
+    "Juan M. Barba-Reyes",
+    "Sergio Marco Salas",
+    "Mónica Díez-Salguero",
+    "Mats F. Nilsson",
+    "Alberto Serrano‐Pozo",
+    "Bradley T. Hyman",
+    "Ana B. Muñoz‐Manchado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388507692",
+   "doi": "10.1126/sciadv.adf6251",
+   "title": "Single-cell genomics reveals region-specific developmental trajectories underlying neuronal diversity in the human hypothalamus",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brian R. Herb",
+    "Hannah J. Glover",
+    "Aparna Bhaduri",
+    "Carlo Colantuoni",
+    "Tracy L. Bale",
+    "Kimberly Siletti",
+    "Rebecca D. Hodge",
+    "Ed S. Lein",
+    "Arnold R. Kriegstein",
+    "Claudia A. Doege"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7214974809",
+   "doi": "10.1038/s41588-026-02756-y",
+   "title": "ArchMap is a web-based platform for reference-based analysis of single-cell datasets",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Lotfollahi",
+    "Chelsea A. Bright",
+    "Ronald Skorobogat",
+    "Mohammad Moghareh Dehkordi",
+    "Xavier George",
+    "Simon Richter",
+    "Vladimir A. Shitov",
+    "Alexandra Topalova",
+    "Helena Melcher",
+    "Noah Nussbaumer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3205613395",
+   "doi": "10.1016/j.celrep.2021.109828",
+   "title": "Synaptogenic activity of the axon guidance molecule Robo2 underlies hippocampal circuit function",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Heike Blockus",
+    "Sebi V. Rolotti",
+    "Miklos Szoboszlay",
+    "Eugénie Pezé-Heidsieck",
+    "Tiffany Ming",
+    "Anna Schroeder",
+    "Nuno Apóstolo",
+    "Kristel M. Vennekens",
+    "Phinikoula S. Katsamba",
+    "Fabiana A. Bahna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399213267",
+   "doi": "10.1016/j.xgen.2024.100581",
+   "title": "SIMS: A deep-learning label transfer tool for single-cell RNA sequencing analysis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jesus Gonzalez-Ferrer",
+    "Julian Lehrer",
+    "Ash O’Farrell",
+    "Benedict Paten",
+    "Mircea Teodorescu",
+    "David H. Haussler",
+    "Vanessa D. Jönsson",
+    "Mohammed A. Mostajo-Radji"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7168097967",
+   "doi": "10.5281/zenodo.21326960",
+   "title": "braingeneers/cytoverse: v0.1.0",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert Currie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225510820",
+   "doi": "10.1212/wnl.0000000000200660",
+   "title": "Spectrum of Phenotypic, Genetic, and Functional Characteristics in Patients With Epilepsy With KCNC2 Pathogenic Variants",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Niklas Schwarz",
+    "Simone Seiffert",
+    "Manuela Pendziwiat",
+    "Annika Rademacher",
+    "Tobias Brünger",
+    "Ulrike B. S. Hedrich",
+    "Paul B. Augustijn",
+    "Hartmut Baier",
+    "Allan Bayat",
+    "Francesca Bisulli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386458761",
+   "doi": "10.21105/joss.05603",
+   "title": "Powering single-cell analyses in the browser with WebAssembly",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aaron T. L. Lun",
+    "Jayaram Kancherla"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289518026",
+   "doi": "10.1145/3532720.3535625",
+   "title": "Introduction to the WebGPU API",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benjamin Kenwright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214933257",
+   "doi": "10.3389/fgene.2022.857851",
+   "title": "Exploring the Genomic Patterns in Human and Mouse Cerebellums Via Single-Cell Sequencing and Machine Learning Method",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhandong Li",
+    "Deling Wang",
+    "HuiPing Liao",
+    "Shiqi Zhang",
+    "Wei Guo",
+    "Lei Chen",
+    "Lin Lü",
+    "Tao Huang",
+    "Yu‐Dong Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409348663",
+   "doi": "10.1016/j.patter.2025.101228",
+   "title": "Toward automated and explainable high-throughput perturbation analysis in single cells",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jesus Gonzalez-Ferrer",
+    "Mohammed A. Mostajo-Radji"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409412661",
+   "doi": "10.1016/j.xpro.2025.103768",
+   "title": "Protocol for deep-learning-driven cell type label transfer in single-cell RNA sequencing data",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zoe Zabetian",
+    "Jesus Gonzalez-Ferrer",
+    "Julian Lehrer",
+    "Vanessa D. Jönsson",
+    "Mircea Teodorescu",
+    "David H. Haussler",
+    "Mohammed A. Mostajo-Radji"
+   ]
+  }
+ ]
+}

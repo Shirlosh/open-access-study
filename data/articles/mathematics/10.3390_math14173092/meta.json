@@ -1,0 +1,886 @@
+{
+ "doi": "10.3390/math14173092",
+ "key": "10.3390_math14173092",
+ "field": "mathematics",
+ "journal": "Mathematics",
+ "title": "Real-Time Task Offloading with Replication Under Node Churn in Volunteer Edge Computing",
+ "publication_date": "2026-08-28",
+ "authors": [
+  "Jihyun Lee",
+  "Gahyeon Kwon",
+  "Hyokyung Bahn"
+ ],
+ "openalex_id": "https://openalex.org/W7204527522",
+ "publisher": "MDPI AG",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.mdpi.com/2227-7390/14/17/3092/pdf",
+ "words": 9822,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref_1",
+   "doi": "10.1109/jiot.2021.3065429",
+   "author": "Song",
+   "year": "2021",
+   "title": "Reward-Oriented Task Offloading under Limited Edge Server Power for Multiaccess Edge Computing",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref_2",
+   "doi": "",
+   "author": "Wang",
+   "year": "2016",
+   "title": "Mobile-Edge Computing: Partial Computation Offloading Using Dynamic Voltage Scaling",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref_3",
+   "doi": "10.1109/jiot.2020.3024223",
+   "author": "Bi",
+   "year": "2021",
+   "title": "Energy-Optimized Partial Computation Offloading in Mobile-Edge Computing with Genetic Simulated-Annealing-Based Particle Swarm Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref_4",
+   "doi": "10.1109/jiot.2022.3153399",
+   "author": "Panda",
+   "year": "2023",
+   "title": "Energy Efficient Computation Offloading with DVFS Using Deep Reinforcement Learning for Time-Critical IoT Applications in Edge Computing",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref_5",
+   "doi": "10.1109/jiot.2018.2869226",
+   "author": "Cui",
+   "year": "2019",
+   "title": "Joint Optimization of Energy Consumption and Latency in Mobile Edge Computing for Internet of Things",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref_6",
+   "doi": "10.1109/aeeca65693.2025.00048",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kwon, G., and Bahn, H. (2025). Energy Efficiency Analysis of Real-Time IoT Systems under DVFS, Offloading, and Task Load Variations. Proceedings of the International Conference on Advances in Electrical Engineering and Computer Applications (AEECA), Dalian, China, 22–24 August 2025, IEEE."
+  },
+  {
+   "n": 7,
+   "key": "ref_7",
+   "doi": "10.1109/jiot.2025.3542428",
+   "author": "Li",
+   "year": "2025",
+   "title": "Cloud-Edge Collaboration for Industrial Internet of Things: Scalable Neurocomputing and Rolling-Horizon Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref_8",
+   "doi": "10.1109/tce.2023.3320673",
+   "author": "Kumar",
+   "year": "2024",
+   "title": "AI-Based Sustainable and Intelligent Offloading Framework for IIoT in Collaborative Cloud-Fog Environments",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref_9",
+   "doi": "10.1109/access.2022.3173157",
+   "author": "Khan",
+   "year": "2022",
+   "title": "A Criticality-Aware Dynamic Task Scheduling Mechanism for Efficient Resource Load Balancing in Constrained Smart Manufacturing Environment",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref_10",
+   "doi": "10.1145/3604567",
+   "author": "Barletta",
+   "year": "2024",
+   "title": "Criticality-Aware Monitoring and Orchestration for Containerized Industry 4.0 Environments",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref_11",
+   "doi": "10.1016/j.jcss.2003.08.002",
+   "author": "Anderson",
+   "year": "2004",
+   "title": "Mixed Pfair/ERfair Scheduling of Asynchronous Periodic Tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref_12",
+   "doi": "10.3390/math13111842",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kwon, G., Shim, Y., Cho, K., and Bahn, H. (2025). Real-Time Task Scheduling and Resource Planning for IIoT-Based Flexible Manufacturing with Human–Machine Interaction. Mathematics, 13."
+  },
+  {
+   "n": 13,
+   "key": "ref_13",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Goldberg, D. (1989). Genetic Algorithms in Search, Optimization, and Machine Learning, Addison-Wesley."
+  },
+  {
+   "n": 14,
+   "key": "ref_14",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Amazon Web Services (2026, July 02). Amazon EC2 Pricing. Available online: https://aws.amazon.com/ec2/pricing/."
+  },
+  {
+   "n": 15,
+   "key": "ref_15",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "NVIDIA (2026, July 02). NVIDIA Jetson AGX Orin Technical Brief. Available online: https://www.nvidia.com/content/dam/en-zz/Solutions/gtcf21/jetson-orin/nvidia-jetson-agx-orin-technical-brief.pdf."
+  },
+  {
+   "n": 16,
+   "key": "ref_16",
+   "doi": "10.1016/j.dcan.2025.04.012",
+   "author": "Kumari",
+   "year": "2026",
+   "title": "A latency sensitive and agile IIoT architecture with optimized edge node selection and task scheduling",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref_17",
+   "doi": "10.1109/jiot.2022.3233830",
+   "author": "Ki",
+   "year": "2023",
+   "title": "Co-Optimizing CPU Voltage, Memory Placement, and Task Offloading for Energy-Efficient Mobile Systems",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref_18",
+   "doi": "10.1109/tsc.2024.3376240",
+   "author": "Chen",
+   "year": "2024",
+   "title": "Dynamic Task Offloading and Resource Allocation for NOMA-Aided Mobile Edge Computing: An Energy Efficient Design",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref_19",
+   "doi": "10.1109/jiot.2023.3238329",
+   "author": "Bolourian",
+   "year": "2023",
+   "title": "Energy-Efficient Task Offloading for Three-Tier Wireless-Powered Mobile-Edge Computing",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref_20",
+   "doi": "10.1016/j.comnet.2024.110791",
+   "author": "Dong",
+   "year": "2024",
+   "title": "Task offloading strategies for mobile edge computing: A survey",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref_21",
+   "doi": "10.1109/tits.2024.3410896",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "A survey of computation offloading with task types",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref_22",
+   "doi": "10.1109/icdcs57875.2023.00073",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Liu, Y., Mao, Y., Shang, X., Liu, Z., and Yang, Y. (2023). Energy-aware online task offloading and resource allocation for mobile edge computing. Proceedings of the 43rd IEEE International Conference on Distributed Computing Systems (ICDCS), Hong Kong, China, 18–21 July 2023, IEEE."
+  },
+  {
+   "n": 23,
+   "key": "ref_23",
+   "doi": "10.1016/j.jnca.2023.103766",
+   "author": "Nandi",
+   "year": "2024",
+   "title": "Task offloading to edge cloud balancing utility and cost for energy harvesting internet of things",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref_24",
+   "doi": "10.1109/tcad.2025.3642711",
+   "author": "Hou",
+   "year": "2025",
+   "title": "Latency and Reliability-Aware Dynamic Task Offloading and Scheduling for Energy-Harvesting Systems in Mobile Edge Computing",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref_25",
+   "doi": "10.1016/j.iot.2023.100868",
+   "author": "Maray",
+   "year": "2023",
+   "title": "Dependent task offloading with deadline-aware scheduling in mobile edge networks",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref_26",
+   "doi": "10.1109/aeeca65693.2025.00091",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Shim, Y., Cho, K., and Bahn, H. (2025). Dynamic Adaptation of Resource Scheduling for Real-time Tasks in Flexible Manufacturing Systems. Proceedings of the International Conference on Advances in Electrical Engineering and Computer Applications (AEECA), Dalian, China, 22–24 August 2025, IEEE."
+  },
+  {
+   "n": 27,
+   "key": "ref_27",
+   "doi": "10.1007/s00607-024-01327-5",
+   "author": "Chen",
+   "year": "2024",
+   "title": "Priority-based DAG task offloading and secondary resource allocation in IoT edge computing environments",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref_28",
+   "doi": "10.1016/j.future.2024.04.021",
+   "author": "Rajapackiyam",
+   "year": "2024",
+   "title": "An efficient computation offloading in edge environment using genetic algorithm with directed search techniques for IoT applications",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref_29",
+   "doi": "10.1109/jiot.2024.3514108",
+   "author": "Jiang",
+   "year": "2025",
+   "title": "Deep-Reinforcement-Learning-Based Task Offloading and Resource Allocation in Mobile Edge Computing Network With Heterogeneous Tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref_30",
+   "doi": "10.3390/electronics13122387",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wang, T., Ouyang, X., Sun, D., Chen, Y., and Li, H. (2024). Offloading strategy based on graph neural reinforcement learning in mobile edge computing. Electronics, 13."
+  },
+  {
+   "n": 31,
+   "key": "ref_31",
+   "doi": "10.1109/access.2020.2975741",
+   "author": "Hussein",
+   "year": "2020",
+   "title": "Efficient Task Offloading for IoT-Based Applications in Fog Computing Using Ant Colony Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref_32",
+   "doi": "10.1109/twc.2025.3564356",
+   "author": "Hao",
+   "year": "2025",
+   "title": "Task-Driven Priority-Aware Computation Offloading Using Deep Reinforcement Learning",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref_33",
+   "doi": "10.1109/jiot.2026.3658867",
+   "author": "Do",
+   "year": "2026",
+   "title": "Secure and Energy-Efficient Resource Optimization Framework for Real-Time Task Execution in Industrial IoT",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref_34",
+   "doi": "10.1109/tsc.2025.3552338",
+   "author": "Zhou",
+   "year": "2025",
+   "title": "Quality of Experience and Reliability-Aware Task Offloading and Scheduling for Multi-User Mobile-Edge Computing Systems",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref_35",
+   "doi": "10.1016/j.adhoc.2025.103887",
+   "author": "Yang",
+   "year": "2025",
+   "title": "ESFMTO: A Reliable Task Offloading Strategy Based on Edge Server Failure Model in IIoT",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref_36",
+   "doi": "",
+   "author": "Cheng",
+   "year": "2024",
+   "title": "Volunteer vehicle assisted dependent task offloading based on ant colony optimization algorithm in vehicular edge computing",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref_37",
+   "doi": "10.3390/electronics13204124",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Alsenani, Y. (2024). VonEdgeSim: A Framework for Simulating IoT Application in Volunteer Edge Computing. Electronics, 13."
+  },
+  {
+   "n": 38,
+   "key": "ref_38",
+   "doi": "10.1007/s00607-025-01479-y",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Voluntary Resource Sharing at the Network Edge to Provide Cloud Services: A Systematic Survey",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3011460294",
+   "doi": "",
+   "title": "Genetic Algorithms in Search, Optimization & Machine Learning",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. E. Goldberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2516316490",
+   "doi": "10.1109/tcomm.2016.2599530",
+   "title": "Mobile-Edge Computing: Partial Computation Offloading Using Dynamic Voltage Scaling",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yanting Wang",
+    "Min Sheng",
+    "Xijun Wang",
+    "Liang Wang",
+    "Jiandong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3130425349",
+   "doi": "10.1109/jiot.2020.3024223",
+   "title": "Energy-Optimized Partial Computation Offloading in Mobile-Edge Computing With Genetic Simulated-Annealing-Based Particle Swarm Optimization",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jing Bi",
+    "Haitao Yuan",
+    "Shuaifei Duanmu",
+    "MengChu Zhou",
+    "Abdullah M. Abusorrah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3008403241",
+   "doi": "10.1109/access.2020.2975741",
+   "title": "Efficient Task Offloading for IoT-Based Applications in Fog Computing Using Ant Colony Optimization",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohamed K. Hussein",
+    "Mohamed H. Mousa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402490841",
+   "doi": "10.1016/j.comnet.2024.110791",
+   "title": "Task offloading strategies for mobile edge computing: A survey",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shi Dong",
+    "Junxiao Tang",
+    "Khushnood Abbas",
+    "Ruizhe Hou",
+    "Joarder Kamruzzaman",
+    "Leszek Rutkowski",
+    "Rajkumar Buyya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400487977",
+   "doi": "10.1109/tits.2024.3410896",
+   "title": "A Survey of Computation Offloading With Task Types",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Siqi Zhang",
+    "Na Yi",
+    "Yi Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407638870",
+   "doi": "10.1109/jiot.2025.3542428",
+   "title": "Cloud–Edge Collaboration for Industrial Internet of Things: Scalable Neurocomputing and Rolling-Horizon Optimization",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qiyue Li",
+    "Lijuan Li",
+    "Zhi Liu",
+    "Wei Sun",
+    "Weitao Li",
+    "Jie Li",
+    "Wei Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410152950",
+   "doi": "10.1109/twc.2025.3564356",
+   "title": "Task-Driven Priority-Aware Computation Offloading Using Deep Reinforcement Learning",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hao Hao",
+    "Changqiao Xu",
+    "Wei Zhang",
+    "Shujie Yang",
+    "Gabriel‐Miro Muntean"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408564664",
+   "doi": "10.1109/tsc.2025.3552338",
+   "title": "Quality of Experience and Reliability-Aware Task Offloading and Scheduling for Multi-User Mobile-Edge Computing Systems",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junlong Zhou",
+    "Xiangpeng Hou",
+    "Yue Wu Zeng",
+    "Peijin Cong",
+    "Weiming Jiang",
+    "Song Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2889735101",
+   "doi": "10.1109/jiot.2018.2869226",
+   "title": "Joint Optimization of Energy Consumption and Latency in Mobile Edge Computing for Internet of Things",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laizhong Cui",
+    "Chong Xu",
+    "Shu Yang",
+    "Joshua Zhexue Huang",
+    "Jianqiang Li",
+    "Xizhao Wang",
+    "Zhong Ming",
+    "Nan Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387196938",
+   "doi": "10.1109/tce.2023.3320673",
+   "title": "AI-Based Sustainable and Intelligent Offloading Framework for IIoT in Collaborative Cloud-Fog Environments",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohit Kumar",
+    "Guneet Kaur Walia",
+    "Haresh Shingare",
+    "Samayveer Singh",
+    "Sukhpal Singh Gill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213454978",
+   "doi": "10.1109/jiot.2022.3153399",
+   "title": "Energy-Efficient Computation Offloading With DVFS Using Deep Reinforcement Learning for Time-Critical IoT Applications in Edge Computing",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saroj Kumar Panda",
+    "Man Lin",
+    "Ti Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392719571",
+   "doi": "10.1109/tsc.2024.3376240",
+   "title": "Dynamic Task Offloading and Resource Allocation for NOMA-Aided Mobile Edge Computing: An Energy Efficient Design",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ying Chen",
+    "Jiajie Xu",
+    "Yuan Wu",
+    "Jie Gao",
+    "Lian Yu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383218823",
+   "doi": "10.1016/j.iot.2023.100868",
+   "title": "Dependent task offloading with deadline-aware scheduling in mobile edge networks",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohammed Maray",
+    "Ehzaz Mustafa",
+    "Junaid Shuja",
+    "Muhammad Bilal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405179720",
+   "doi": "10.1109/jiot.2024.3514108",
+   "title": "Deep-Reinforcement-Learning-Based Task Offloading and Resource Allocation in Mobile Edge Computing Network With Heterogeneous Tasks",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Jiang",
+    "Zhaoping Chen",
+    "Zilong Zhao",
+    "Mingjie Feng",
+    "Jiaxi Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320004478",
+   "doi": "10.1109/jiot.2023.3238329",
+   "title": "Energy-Efficient Task Offloading for Three-Tier Wireless-Powered Mobile-Edge Computing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mehdi Bolourian",
+    "Hamed Shah‐Mansouri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381123848",
+   "doi": "10.1145/3604567",
+   "title": "Criticality-aware Monitoring and Orchestration for Containerized Industry 4.0 Environments",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marco Barletta",
+    "Marcello Cinque",
+    "Luigi De Simone",
+    "Raffaele Della Corte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125981889",
+   "doi": "10.1109/jiot.2026.3658867",
+   "title": "Secure and Energy-Efficient Resource Optimization Framework for Real-Time Task Execution in Industrial IoT",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yeonsu Do",
+    "Kyungwoon Cho",
+    "Yeonsu Park",
+    "Hyokyung Bahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015495501",
+   "doi": "10.1016/j.jcss.2003.08.002",
+   "title": "Mixed Pfair/ERfair scheduling of asynchronous periodic tasks",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "James H. Anderson",
+    "Anand Srinivasan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387501693",
+   "doi": "10.1016/j.jnca.2023.103766",
+   "title": "Task offloading to edge cloud balancing utility and cost for energy harvesting Internet of Things",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pranjal Kumar Nandi",
+    "Md. Rejaul Islam Reaj",
+    "Sujan Chandra Sarker",
+    "Md. Abdur Razzaque",
+    "Md. Mamun-Or-Rashid",
+    "Palash Roy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410966725",
+   "doi": "10.3390/math13111842",
+   "title": "Real-Time Task Scheduling and Resource Planning for IIoT-Based Flexible Manufacturing with Human–Machine Interaction",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gahyeon Kwon",
+    "Yeongeun Shim",
+    "Kyungwoon Cho",
+    "Hyokyung Bahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410197514",
+   "doi": "10.1016/j.dcan.2025.04.012",
+   "title": "A latency sensitive and agile IIoT architecture with optimized edge node selection and task scheduling",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mona Kumari",
+    "Maheshwari Prasad Singh",
+    "Amit Kumar Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313591563",
+   "doi": "10.1109/jiot.2022.3233830",
+   "title": "Co-Optimizing CPU Voltage, Memory Placement, and Task Offloading for Energy-Efficient Mobile Systems",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Soomin Ki",
+    "Gyuri Byun",
+    "Kyungwoon Cho",
+    "Hyokyung Bahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3139051647",
+   "doi": "10.1109/jiot.2021.3065429",
+   "title": "Reward-Oriented Task Offloading Under Limited Edge Server Power for Multiaccess Edge Computing",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minseok Song",
+    "Yeongju Lee",
+    "Kyungmin Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394988818",
+   "doi": "10.1016/j.future.2024.04.021",
+   "title": "An efficient computation offloading in edge environment using genetic algorithm with directed search techniques for IoT applications",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R. Ezhilarasie",
+    "Anousouya Devi",
+    "Mandi Sushmanth Reddy",
+    "Arumugam Umamakeswari",
+    "V. Subramaniyaswamy",
+    "Vairavasundaram Indragandhi",
+    "Vishnu Suresh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399810517",
+   "doi": "10.3390/electronics13122387",
+   "title": "Offloading Strategy Based on Graph Neural Reinforcement Learning in Mobile Edge Computing",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tao Wang",
+    "Xue Ouyang",
+    "Dingmi Sun",
+    "Yimin Chen",
+    "H. Q. Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409517414",
+   "doi": "10.1007/s00607-025-01479-y",
+   "title": "Voluntary resource sharing at the network edge to provide cloud services: a systematic survey",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hao Wang",
+    "Mahdi Mir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7114780993",
+   "doi": "10.1109/tcad.2025.3642711",
+   "title": "Latency and Reliability-Aware Dynamic Task Offloading and Scheduling for Energy-Harvesting Systems in Mobile Edge Computing",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiangpeng Hou",
+    "Junlong Zhou",
+    "Liying Li",
+    "Peijin Cong",
+    "Zebin Wu",
+    "Mingsong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401065027",
+   "doi": "10.1007/s00607-024-01327-5",
+   "title": "Priority-based DAG task offloading and secondary resource allocation in IoT edge computing environments",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yishan Chen",
+    "Xiansong Luo",
+    "Peng Liang",
+    "Junxiao Han",
+    "Zhonghui Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403986991",
+   "doi": "10.1016/j.vehcom.2024.100849",
+   "title": "Volunteer vehicle assisted dependent task offloading based on ant colony optimization algorithm in vehicular edge computing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chen Cheng",
+    "Linbo Zhai",
+    "Yujuan Jia",
+    "Xiumin Zhu",
+    "Yumei Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410062489",
+   "doi": "10.1016/j.adhoc.2025.103887",
+   "title": "ESFMTO: A reliable task offloading strategy based on edge server failure model in IIoT",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yu-Bin Yang",
+    "Yan Chen",
+    "Ningjiang Chen",
+    "Juan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124950177",
+   "doi": "10.1109/aeeca65693.2025.00048",
+   "title": "Energy Efficiency Analysis of Real-Time IoT Systems under DVFS, Offloading, and Task Load Variations",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gahyeon Kwon",
+    "Hyokyung Bahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285298311",
+   "doi": "10.1109/access.2022.3173157",
+   "title": "A Criticality-Aware Dynamic Task Scheduling Mechanism for Efficient Resource Load Balancing in Constrained Smart Manufacturing Environment",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anam Nawaz Khan",
+    "Naeem Iqbal",
+    "Atif Rizwan",
+    "Sehrish Malik",
+    "Rashid Ahmad",
+    "Do Hyeun Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387544297",
+   "doi": "10.1109/icdcs57875.2023.00073",
+   "title": "Energy-Aware Online Task Offloading and Resource Allocation for Mobile Edge Computing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yu Liu",
+    "Yingling Mao",
+    "Xiaojun Shang",
+    "Zhenhua Liu",
+    "Yuanyuan Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403602015",
+   "doi": "10.3390/electronics13204124",
+   "title": "VonEdgeSim: A Framework for Simulating IoT Application in Volunteer Edge Computing",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yousef S. Alsenani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124888657",
+   "doi": "10.1109/aeeca65693.2025.00091",
+   "title": "Dynamic Adaptation of Resource Scheduling for Real-time Tasks in Flexible Manufacturing Systems",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yeongeun Shim",
+    "Kyungwoon Cho",
+    "Hyokyung Bahn"
+   ]
+  }
+ ]
+}

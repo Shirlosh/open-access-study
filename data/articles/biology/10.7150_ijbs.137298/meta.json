@@ -1,0 +1,1370 @@
+{
+ "doi": "10.7150/ijbs.137298",
+ "key": "10.7150_ijbs.137298",
+ "field": "biology",
+ "journal": "International Journal of Biological Sciences",
+ "title": "piRNA-46403 Promotes Sertoli Cell Ferroptosis via Disrupting m5C-dependent USP18 mRNA Stabilization in Varicocele-mediated Infertility",
+ "publication_date": "2026-08-12",
+ "authors": [
+  "Xiao Fang",
+  "Li Song",
+  "Dong Liu",
+  "Zhixiang Xin",
+  "Wenjuan Pang",
+  "Qiang Tong",
+  "Jing Huang",
+  "Anbang Wang",
+  "Lei Yin",
+  "Hejing Huang",
+  "Aimin Jiang",
+  "Shancheng Ren"
+ ],
+ "openalex_id": "https://openalex.org/W7204205320",
+ "publisher": "Ivyspring International Publisher",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13540690",
+ "words": 10000,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "B1",
+   "text": "1 Albano Nogueira GAK Maciel Junior VL Minas A Antoniassi MP Characterization of varicocele-induced animal models: Potential role of inflammasome complex in the varicocele pathophysiology Journal of reproductive immunology 2022 149 103442 34773809 10.1016/j.jri.2021.103442",
+   "doi": "10.1016/j.jri.2021.103442"
+  },
+  {
+   "id": "B2",
+   "text": "2 Will MA Swain J Fode M Sonksen J Christman GM Ohl D The great debate: varicocele treatment and impact on fertility Fertility and sterility 2011 95 841 52 21272869 10.1016/j.fertnstert.2011.01.002 PMC3046876",
+   "doi": "10.1016/j.fertnstert.2011.01.002"
+  },
+  {
+   "id": "B3",
+   "text": "3 Mehta A Goldstein M Microsurgical varicocelectomy: a review Asian journal of andrology 2013 15 56 60 23147467 10.1038/aja.2012.98 PMC3739135",
+   "doi": "10.1038/aja.2012.98"
+  },
+  {
+   "id": "B4",
+   "text": "4 Sajadi H Hosseini J Farrahi F Dadkhah F Sepidarkish M Sabbaghian M Varicocelectomy May Improve Results for Sperm Retrieval and Pregnancy Rate in Non-Obstructive Azoospermic Men International journal of fertility & sterility 2019 12 303 5 30291690 10.22074/ijfs.2019.5344 PMC6186284",
+   "doi": "10.22074/ijfs.2019.5344"
+  },
+  {
+   "id": "B5",
+   "text": "5 Silay MS Hoen L Quadackaers J Undre S Bogaert G Dogan HS Treatment of Varicocele in Children and Adolescents: A Systematic Review and Meta-analysis from the European Association of Urology/European Society for Paediatric Urology Guidelines Panel European urology 2019 75 448 61 30316583 10.1016/j.eururo.2018.09.042",
+   "doi": "10.1016/j.eururo.2018.09.042"
+  },
+  {
+   "id": "B6",
+   "text": "6 Su Y Liu Z Xie K Ren Y Li C Chen W Ferroptosis: A Novel Type of Cell Death in Male Reproduction Genes 2022 14 10.3390/genes14010043 PMC9858973 36672785",
+   "doi": "10.3390/genes14010043"
+  },
+  {
+   "id": "B7",
+   "text": "7 Hao X Wang H Cui F Yang Z Ye L Huang R Reduction of SLC7A11 and GPX4 Contributing to Ferroptosis in Sperm from Asthenozoospermia Individuals Reproductive sciences 2023 30 247 57 35729458 10.1007/s43032-022-01004-y",
+   "doi": "10.1007/s43032-022-01004-y"
+  },
+  {
+   "id": "B8",
+   "text": "8 Han P Wang X Zhou T Cheng J Wang C Sun F Inhibition of ferroptosis attenuates oligospermia in male Nrf2 knockout mice Free radical biology & medicine 2022 193 421 9 36309297 10.1016/j.freeradbiomed.2022.10.314",
+   "doi": "10.1016/j.freeradbiomed.2022.10.314"
+  },
+  {
+   "id": "B9",
+   "text": "9 Zhao X Zhang K Lei X Yang F Li H Li Y Salidroside mitigates Oligoasthenospermia by attenuating ferroptosis via NF-kappaB pathway inhibition Phytomedicine: international journal of phytotherapy and phytopharmacology 2026 150 157633 41351983 10.1016/j.phymed.2025.157633",
+   "doi": "10.1016/j.phymed.2025.157633"
+  },
+  {
+   "id": "B10",
+   "text": "10 Zhao Y Zhang H Cui JG Wang JX Chen MS Wang HR Ferroptosis is critical for phthalates driving the blood-testis barrier dysfunction via targeting transferrin receptor Redox biology 2023 59 102584 36580806 10.1016/j.redox.2022.102584 PMC9813583",
+   "doi": "10.1016/j.redox.2022.102584"
+  },
+  {
+   "id": "B11",
+   "text": "11 Gou LT Dai P Liu MF Small noncoding RNAs and male infertility Wiley interdisciplinary reviews RNA 2014 5 733 45 25044449 10.1002/wrna.1252",
+   "doi": "10.1002/wrna.1252"
+  },
+  {
+   "id": "B12",
+   "text": "12 Joshi M Sethi S Mehta P Kumari A Rajender S Small RNAs, spermatogenesis, and male infertility: a decade of retrospect Reproductive biology and endocrinology: RB&E 2023 21 106 37924131 10.1186/s12958-023-01155-w PMC10625245",
+   "doi": "10.1186/s12958-023-01155-w"
+  },
+  {
+   "id": "B13",
+   "text": "13 Fu H Zhou F Yuan Q Zhang W Qiu Q Yu X miRNA-31-5p Mediates the Proliferation and Apoptosis of Human Spermatogonial Stem Cells via Targeting JAZF1 and Cyclin A2 Molecular therapy Nucleic acids 2019 14 90 100 30583099 10.1016/j.omtn.2018.11.004 PMC6305686",
+   "doi": "10.1016/j.omtn.2018.11.004"
+  },
+  {
+   "id": "B14",
+   "text": "14 Gao H Wen H Cao C Dong D Yang C Xie S Overexpression of MicroRNA-10a in Germ Cells Causes Male Infertility by Targeting Rad51 in Mouse and Human Frontiers in physiology 2019 10 765 31275170 10.3389/fphys.2019.00765 PMC6591449",
+   "doi": "10.3389/fphys.2019.00765"
+  },
+  {
+   "id": "B15",
+   "text": "15 Zhang Q Liu Z Han X Li Y Xia T Zhu Y Circulatory exosomal tRF-Glu-CTC-005 and tRF-Gly-GCC-002 serve as predictive factors of successful microdissection testicular sperm extraction in patients with nonobstructive azoospermia Fertility and sterility 2022 117 512 21 34955241 10.1016/j.fertnstert.2021.11.010",
+   "doi": "10.1016/j.fertnstert.2021.11.010"
+  },
+  {
+   "id": "B16",
+   "text": "16 Masone MC piRNA pathway disruption in human infertility Nature reviews Urology 2024 21 577 10.1038/s41585-024-00946-z 39271802",
+   "doi": "10.1038/s41585-024-00946-z"
+  },
+  {
+   "id": "B17",
+   "text": "17 Hong Z Huang S Li L Gao Y Ma B Fan Q Cracking the code: how piRNA pathway shapes spermatogenesis and combats male infertility Frontiers in cell and developmental biology 2025 13 1657744 41059337 10.3389/fcell.2025.1657744 PMC12497819",
+   "doi": "10.3389/fcell.2025.1657744"
+  },
+  {
+   "id": "B18",
+   "text": "18 Wang X Du Q Li W Zou Z Wang C Zhou Y Functional Investigation of a Novel PIWIL4 Mutation in Nonobstructive Azoospermia During the First Wave of Spermatogenesis Biomolecules 2025 15 10.3390/biom15020297 PMC11852923 40001600",
+   "doi": "10.3390/biom15020297"
+  },
+  {
+   "id": "B19",
+   "text": "19 Ghieh F Barbotin AL Swierkowski-Blanchard N Leroy C Fortemps J Gerault C Whole-exome sequencing in patients with maturation arrest: a potential additional diagnostic tool for prevention of recurrent negative testicular sperm extraction outcomes Human reproduction 2022 37 1334 50 35413094 10.1093/humrep/deac057 PMC9156845",
+   "doi": "10.1093/humrep/deac057"
+  },
+  {
+   "id": "B20",
+   "text": "20 Babakhanzadeh E Khodadadian A Rostami S Alipourfard I Aghaei M Nazari M Testicular expression of TDRD1, TDRD5, TDRD9 and TDRD12 in azoospermia BMC medical genetics 2020 21 33 32059713 10.1186/s12881-020-0970-0 PMC7023801",
+   "doi": "10.1186/s12881-020-0970-0"
+  },
+  {
+   "id": "B21",
+   "text": "21 Wu S Yan M Ge R Cheng CY Crosstalk between Sertoli and Germ Cells in Male Fertility Trends in molecular medicine 2020 26 215 31 31727542 10.1016/j.molmed.2019.09.006",
+   "doi": "10.1016/j.molmed.2019.09.006"
+  },
+  {
+   "id": "B22",
+   "text": "22 Munoz-Lopez C Wong A Lewis K Bole R Vij SC Lundy SD The Evolving Landscape of Male Varicocele Pathophysiology in the Era of Multi-Omics: A Narrative Review of the Current Literature Biology 2024 13 10.3390/biology13020080 PMC10886418 38392299",
+   "doi": "10.3390/biology13020080"
+  },
+  {
+   "id": "B23",
+   "text": "23 Fang Y Su Y Xu J Hu Z Zhao K Liu C Varicocele-Mediated Male Infertility: From the Perspective of Testicular Immunity and Inflammation Frontiers in immunology 2021 12 729539 34531872 10.3389/fimmu.2021.729539 PMC8438154",
+   "doi": "10.3389/fimmu.2021.729539"
+  },
+  {
+   "id": "B24",
+   "text": "24 Turner TT The study of varicocele through the use of animal models Human reproduction update 2001 7 78 84 11212079 10.1093/humupd/7.1.78",
+   "doi": "10.1093/humupd/7.1.78"
+  },
+  {
+   "id": "B25",
+   "text": "25 Kilkenny C Browne WJ Cuthill IC Emerson M Altman DG Improving bioscience research reporting: The ARRIVE guidelines for reporting animal research Journal of pharmacology & pharmacotherapeutics 2010 1 94 9 21350617 10.4103/0976-500X.72351 PMC3043335",
+   "doi": "10.4103/0976-500x.72351"
+  },
+  {
+   "id": "B26",
+   "text": "26 Zhao L Qi Y Xu L Tao X Han X Yin L MicroRNA-140-5p aggravates doxorubicin-induced cardiotoxicity by promoting myocardial oxidative stress via targeting Nrf2 and Sirt2 Redox biology 2018 15 284 96 29304479 10.1016/j.redox.2017.12.013 PMC5975069",
+   "doi": "10.1016/j.redox.2017.12.013"
+  },
+  {
+   "id": "B27",
+   "text": "27 Du L Chen W Zhang D Cui Y He Z The functions and mechanisms of piRNAs in mediating mammalian spermatogenesis and their applications in reproductive medicine Cellular and molecular life sciences: CMLS 2024 81 379 39222270 10.1007/s00018-024-05399-6 PMC11369131",
+   "doi": "10.1007/s00018-024-05399-6"
+  },
+  {
+   "id": "B28",
+   "text": "28 Wang C Lin H Roles of piRNAs in transposon and pseudogene regulation of germline mRNAs and lncRNAs Genome biology 2021 22 27 33419460 10.1186/s13059-020-02221-x PMC7792047",
+   "doi": "10.1186/s13059-020-02221-x"
+  },
+  {
+   "id": "B29",
+   "text": "29 Chowdhury T Boyle S Zoch A Xiang X Mirandela MD Fieler H A nowhere-to-hide mechanism ensures complete piRNA-directed DNA methylation Nature 2026 10.1038/s41586-025-09940-w PMC7618654 41535457",
+   "doi": "10.1038/s41586-025-09940-w"
+  },
+  {
+   "id": "B30",
+   "text": "30 Rayford KJ Cooley A Rumph JT Arun A Rachakonda G Villalta F piRNAs as Modulators of Disease Pathogenesis International journal of molecular sciences 2021 22 10.3390/ijms22052373 PMC7956838 33673453",
+   "doi": "10.3390/ijms22052373"
+  },
+  {
+   "id": "B31",
+   "text": "31 Wang Y Yan D Liu J Tang D Chen X Protein modification and degradation in ferroptosis Redox biology 2024 75 103259 38955112 10.1016/j.redox.2024.103259 PMC11267077",
+   "doi": "10.1016/j.redox.2024.103259"
+  },
+  {
+   "id": "B32",
+   "text": "32 Wang Y Hu J Wu S Fleishman JS Li Y Xu Y Targeting epigenetic and posttranslational modifications regulating ferroptosis for the treatment of diseases Signal transduction and targeted therapy 2023 8 449 38072908 10.1038/s41392-023-01720-0 PMC10711040",
+   "doi": "10.1038/s41392-023-01720-0"
+  },
+  {
+   "id": "B33",
+   "text": "33 Zhou Q Yu H Chen Y Ren J Lu Y Sun Y The CRL3(KCTD10) ubiquitin ligase-USP18 axis coordinately regulates cystine uptake and ferroptosis by modulating SLC7A11 Proceedings of the National Academy of Sciences of the United States of America 2024 121 e2320655121 38959043 10.1073/pnas.2320655121 PMC11252818",
+   "doi": "10.1073/pnas.2320655121"
+  },
+  {
+   "id": "B34",
+   "text": "34 Chen SJ Zhang J Zhou T Rao SS Li Q Xiao LY Epigenetically upregulated NSUN2 confers ferroptosis resistance in endometrial cancer via m(5)C modification of SLC7A11 mRNA Redox biology 2024 69 102975 38042059 10.1016/j.redox.2023.102975 PMC10711489",
+   "doi": "10.1016/j.redox.2023.102975"
+  },
+  {
+   "id": "B35",
+   "text": "35 Wang J Deng X Jian T Yin S Chen L Vergnes L DNA methyltransferase 1 modulates mitochondrial function through bridging m(5)C RNA methylation Molecular cell 2025 85 1999 2016 e11 40328247 10.1016/j.molcel.2025.04.019",
+   "doi": "10.1016/j.molcel.2025.04.019"
+  },
+  {
+   "id": "B36",
+   "text": "36 Baigorri BF Dixon RG Varicocele: A Review Seminars in interventional radiology 2016 33 170 6 27582603 10.1055/s-0036-1586147 PMC5005088",
+   "doi": "10.1055/s-0036-1586147"
+  },
+  {
+   "id": "B37",
+   "text": "37 Owen RC McCormick BJ Figler BD Coward RM A review of varicocele repair for pain Translational andrology and urology 2017 6 S20 S9 28725614 10.21037/tau.2017.03.36 PMC5503918",
+   "doi": "10.21037/tau.2017.03.36"
+  },
+  {
+   "id": "B38",
+   "text": "38 Eisenberg ML Lipshultz LI Varicocele-induced infertility: Newer insights into its pathophysiology Indian journal of urology: IJU: journal of the Urological Society of India 2011 27 58 64 21716891 10.4103/0970-1591.78428 PMC3114589",
+   "doi": "10.4103/0970-1591.78428"
+  },
+  {
+   "id": "B39",
+   "text": "39 Ma D Wang A Chang H Zhao Y Zhou W Liu S Testicular microenvironment disruption in varicocele: mechanisms and implications for spermatogenesis Frontiers in endocrinology 2026 17 1751903 42064776 10.3389/fendo.2026.1751903 PMC13124569",
+   "doi": "10.3389/fendo.2026.1751903"
+  },
+  {
+   "id": "B40",
+   "text": "40 Wang LH Zheng L Jiang H Jiang T Research advances in inflammation and oxidative stress in varicocele-induced male infertility: a narrative review Asian journal of andrology 2025 27 177 84 39422624 10.4103/aja202488 PMC11949455",
+   "doi": "10.4103/aja202488"
+  },
+  {
+   "id": "B41",
+   "text": "41 Turna O Aybar MD Testicular stiffness in varicocele: evaluation with shear wave elastography Ultrasonography 2020 39 350 5 32326674 10.14366/usg.19087 PMC7515660",
+   "doi": "10.14366/usg.19087"
+  },
+  {
+   "id": "B42",
+   "text": "42 Burgos CF Cikutovic R Alarcon M MicroRNA expression in male infertility Reproduction, fertility, and development 2022 34 805 18 35760398 10.1071/RD21131",
+   "doi": "10.1071/rd21131"
+  },
+  {
+   "id": "B43",
+   "text": "43 Wang H Zhu B Jing T Yu L Zhang K Liu Y Lycopene inhibits apoptosis of mouse spermatocytes in varicocele via miR-23a/b-induced downregulation of PROK2 Reproduction, fertility, and development 2024 36 10.1071/RD23136 38301353",
+   "doi": "10.1071/rd23136"
+  },
+  {
+   "id": "B44",
+   "text": "44 Ma Y Zhou Y Xiao Q Zou SS Zhu YC Ping P Seminal exosomal miR-210-3p as a potential marker of Sertoli cell damage in Varicocele Andrology 2021 9 451 9 33000559 10.1111/andr.12913",
+   "doi": "10.1111/andr.12913"
+  },
+  {
+   "id": "B45",
+   "text": "45 Xu YW Ou NJ Song YX Wang XH Kang JQ Yang YJ Seminal plasma miR-210-3p induces spermatogenic cell apoptosis by activating caspase-3 in patients with varicocele Asian journal of andrology 2020 22 513 8 31670279 10.4103/aja.aja_114_19 PMC7523610",
+   "doi": "10.4103/aja.aja_114_19"
+  },
+  {
+   "id": "B46",
+   "text": "46 Lee JD Jeng SY Lee TH Increased expression of hypoxia-inducible factor-1alpha in the internal spermatic vein of patients with varicocele The Journal of urology 2006 175 1045 8 discussion 8 16469614 10.1016/S0022-5347(05)00417-9",
+   "doi": "10.1016/s0022-5347(05)00417-9"
+  },
+  {
+   "id": "B47",
+   "text": "47 Babaei A Moradi S Hoseinkhani Z Rezazadeh D Dokaneheifard S Asadpour R Expression of Hypoxia-Inducible Factor1-alpha in Varicocele Disease: a Comprehensive Systematic Review Reproductive sciences 2022 29 2731 43 34313997 10.1007/s43032-021-00696-y",
+   "doi": "10.1007/s43032-021-00696-y"
+  },
+  {
+   "id": "B48",
+   "text": "48 Dengler VL Galbraith M Espinosa JM Transcriptional regulation by hypoxia inducible factors Critical reviews in biochemistry and molecular biology 2014 49 1 15 24099156 10.3109/10409238.2013.838205 PMC4342852",
+   "doi": "10.3109/10409238.2013.838205"
+  },
+  {
+   "id": "B49",
+   "text": "49 Peng X Gao H Xu R Wang H Mei J Liu C The interplay between HIF-1alpha and noncoding RNAs in cancer Journal of experimental & clinical cancer research: CR 2020 39 27 32014012 10.1186/s13046-020-1535-y PMC6998277",
+   "doi": "10.1186/s13046-020-1535-y"
+  },
+  {
+   "id": "B50",
+   "text": "50 Pillai RS Chuma S piRNAs and their involvement in male germline development in mice Development, growth & differentiation 2012 54 78 92 10.1111/j.1440-169X.2011.01320.x 22221002",
+   "doi": "10.1111/j.1440-169x.2011.01320.x"
+  },
+  {
+   "id": "B51",
+   "text": "51 Aravin AA Hannon GJ Brennecke J The Piwi-piRNA pathway provides an adaptive defense in the transposon arms race Science 2007 318 761 4 17975059 10.1126/science.1146484",
+   "doi": "10.1126/science.1146484"
+  },
+  {
+   "id": "B52",
+   "text": "52 Ozata DM Gainetdinov I Zoch A O'Carroll D Zamore PD PIWI-interacting RNAs: small RNAs with big functions Nature reviews Genetics 2019 20 89 108 10.1038/s41576-018-0073-3 30446728",
+   "doi": "10.1038/s41576-018-0073-3"
+  },
+  {
+   "id": "B53",
+   "text": "53 Wu Y Imai R Kosako H Nakahara T Solberg T Siomi H The Piwi-piRNA complex initiates transposon silencing via transcription termination factors PNUTS and Senataxin Molecular cell 2025 85 3999 4015 e8 41167190 10.1016/j.molcel.2025.10.006",
+   "doi": "10.1016/j.molcel.2025.10.006"
+  },
+  {
+   "id": "B54",
+   "text": "54 Li S Su S Xian G Li S Zhong G Wen L Cardiac Myofibroblast-Derived Small Extracellular Vesicles Moderate Fibrotic Responses via piRNA-62788/PIWIL2-Mediated SRF Silencing Journal of extracellular vesicles 2025 14 e70204 41311252 10.1002/jev2.70204 PMC12661122",
+   "doi": "10.1002/jev2.70204"
+  },
+  {
+   "id": "B55",
+   "text": "55 Zhang C Yang K Zhao Z Feng M Song L Xu Z piRNA: Molecular Mechanisms from Germline Silencing to Somatic Regulation and Roles in Disease International journal of molecular sciences 2026 27 10.3390/ijms27062685 PMC13026993 41898544",
+   "doi": "10.3390/ijms27062685"
+  },
+  {
+   "id": "B56",
+   "text": "56 Xia J Fei S Luo W Zhou M Kong Y Huang Y piR-bmo-796514 facilitates the proliferation of exogenous DNA virus (baculovirus) by targeting the host E3 ubiquitin ligase RNF181 PLoS pathogens 2026 22 e1013848 41494040 10.1371/journal.ppat.1013848 PMC12799189",
+   "doi": "10.1371/journal.ppat.1013848"
+  },
+  {
+   "id": "B57",
+   "text": "57 Lv L Yuan K Li J Lu J Zhao Q Wang H PiRNA CFAPIR inhibits cardiac fibrosis by regulating the muscleblind-like protein MBNL2 Biochimica et biophysica acta Molecular basis of disease 2024 1870 167456 39122223 10.1016/j.bbadis.2024.167456",
+   "doi": "10.1016/j.bbadis.2024.167456"
+  },
+  {
+   "id": "B58",
+   "text": "58 Cai Z Niu Y Li H RNA N6-methyladenosine modification, spermatogenesis, and human male infertility Molecular human reproduction 2021 27 10.1093/molehr/gaab020 33749751",
+   "doi": "10.1093/molehr/gaab020"
+  },
+  {
+   "id": "B59",
+   "text": "59 Wu Y Li J Li C Lu S Wei X Li Y Fat mass and obesity-associated factor (FTO)-mediated N6-methyladenosine regulates spermatogenesis in an age-dependent manner The Journal of biological chemistry 2023 299 104783 37146971 10.1016/j.jbc.2023.104783 PMC10248873",
+   "doi": "10.1016/j.jbc.2023.104783"
+  },
+  {
+   "id": "B60",
+   "text": "60 Chen YS Yang WL Zhao YL Yang YG Dynamic transcriptomic m(5) C and its regulatory role in RNA processing Wiley interdisciplinary reviews RNA 2021 12 e1639 33438329 10.1002/wrna.1639",
+   "doi": "10.1002/wrna.1639"
+  },
+  {
+   "id": "B61",
+   "text": "61 Lyabin DN Eliseeva IA Ovchinnikov LP YB-1 protein: functions and regulation Wiley interdisciplinary reviews RNA 2014 5 95 110 24217978 10.1002/wrna.1200",
+   "doi": "10.1002/wrna.1200"
+  },
+  {
+   "id": "B62",
+   "text": "62 Liu J Liu C Xiao H Cao P Zhou S DNMT1 stabilizes MAPK10 via m5C RNA methylation to ameliorate hepatic steatosis and mitochondrial dysfunction in non-alcoholic fatty liver disease Integrative biology: quantitative biosciences from nano to macro 2026 18 10.1093/intbio/zyag006 41806388",
+   "doi": "10.1093/intbio/zyag006"
+  },
+  {
+   "id": "B63",
+   "text": "63 Zhao X Mao S Fang Y Chen J Bi L Li J Landscape analysis of m5C modification regulators unveils DNMT1-mediated dysregulated pyrimidine metabolism in hepatocellular carcinoma Clinical epigenetics 2025 17 144 40847321 10.1186/s13148-025-01956-3 PMC12372286",
+   "doi": "10.1186/s13148-025-01956-3"
+  }
+ ],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2046318418",
+   "doi": "10.1126/science.1146484",
+   "title": "The Piwi-piRNA Pathway Provides an Adaptive Defense in the Transposon Arms Race",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexei A. Aravin",
+    "Gregory James Hannon",
+    "Julius Brennecke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901318957",
+   "doi": "10.1038/s41576-018-0073-3",
+   "title": "PIWI-interacting RNAs: small RNAs with big functions",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Deniz Mahmut Özata",
+    "Ildar V. Gainetdinov",
+    "Ansgar Zoch",
+    "Dónal O’Carroll",
+    "Phillip D. Zamore"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049069390",
+   "doi": "10.4103/0976-500x.72351",
+   "title": "Improving bioscience research reporting: The ARRIVE guidelines for reporting animal research",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Carol Kilkenny",
+    "William J. Browne",
+    "Innes C. Cuthill",
+    "Michael Emerson",
+    "Douglas G. Altman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071361463",
+   "doi": "10.3109/10409238.2013.838205",
+   "title": "Transcriptional regulation by hypoxia inducible factors",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Veronica L. Dengler",
+    "Matthew D. Galbraith",
+    "Joaquin Maximiliano Espinosa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1895463703",
+   "doi": "10.1002/wrna.1200",
+   "title": "YB ‐1 protein: functions and regulation",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dmitry N. Lyabin",
+    "Irina A. Eliseeva",
+    "Lev P. Ovchinnikov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2778620777",
+   "doi": "10.1016/j.redox.2017.12.013",
+   "title": "MicroRNA-140-5p aggravates doxorubicin-induced cardiotoxicity by promoting myocardial oxidative stress via targeting Nrf2 and Sirt2",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lisha Zhao",
+    "Yan Qi",
+    "Lina Xu",
+    "Xufeng Tao",
+    "Xu Han",
+    "Lianhong Yin",
+    "Jinyong Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120908027",
+   "doi": "10.1002/wrna.1639",
+   "title": "Dynamic transcriptomic m 5 C and its regulatory role in RNA processing",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yusheng Chen",
+    "Wenlan Yang",
+    "Yongliang Zhao",
+    "Yun‐Gui Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389516284",
+   "doi": "10.1038/s41392-023-01720-0",
+   "title": "Targeting epigenetic and posttranslational modifications regulating ferroptosis for the treatment of diseases",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yumin Wang",
+    "Jing Hu",
+    "Shuang Wu",
+    "Joshua S. Fleishman",
+    "Yulin Li",
+    "Yin-Shi Xu",
+    "Wailong Zou",
+    "Jinhua Wang",
+    "Yukuan Feng",
+    "Jichao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313252178",
+   "doi": "10.1016/j.redox.2022.102584",
+   "title": "Ferroptosis is critical for phthalates driving the blood-testis barrier dysfunction via targeting transferrin receptor",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yi Peng Zhao",
+    "Hao Zhang",
+    "Jia-Gen Cui",
+    "Jia-Xin Wang",
+    "Ming‐Shan Chen",
+    "Hao-Ran Wang",
+    "Xue‐Nan Li",
+    "Jin‐Long Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196378402",
+   "doi": "10.3389/fimmu.2021.729539",
+   "title": "Varicocele-Mediated Male Infertility: From the Perspective of Testicular Immunity and Inflammation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yiwei Fang",
+    "Yufang Su",
+    "Jia Meng Xu",
+    "Zhiyong Hu",
+    "Kai Zhao",
+    "Chunyan Liu",
+    "Huiping Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389138798",
+   "doi": "10.1016/j.redox.2023.102975",
+   "title": "Epigenetically upregulated NSUN2 confers ferroptosis resistance in endometrial cancer via m5C modification of SLC7A11 mRNA",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuai-Jun Chen",
+    "Jun Zhang",
+    "Ting Zhou",
+    "Shan‐Shan Rao",
+    "Qian Li",
+    "Ling-Yan Xiao",
+    "Sitian Wei",
+    "Hongfeng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982826615",
+   "doi": "10.1016/j.molmed.2019.09.006",
+   "title": "Crosstalk between Sertoli and Germ Cells in Male Fertility",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Siwen Wu",
+    "Ming Yan",
+    "Ren‐Shan Ge",
+    "C. Yan Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996951353",
+   "doi": "10.1016/j.fertnstert.2011.01.002",
+   "title": "The great debate: varicocele treatment and impact on fertility",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matthew A. Will",
+    "Jason E. Swain",
+    "Mikkel Mejlgaard Fode",
+    "Jens Sønksen",
+    "Gregory M. Christman",
+    "Dana A. Ohl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1498663519",
+   "doi": "10.1111/j.1440-169x.2011.01320.x",
+   "title": "piRNAs and their involvement in male germline development in mice",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ramesh S. Pillai",
+    "Shinichiro Chuma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120064081",
+   "doi": "10.1186/s13059-020-02221-x",
+   "title": "Roles of piRNAs in transposon and pseudogene regulation of germline mRNAs and lncRNAs",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chen Wang",
+    "Haifan Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400280621",
+   "doi": "10.1073/pnas.2320655121",
+   "title": "The CRL3 KCTD10 ubiquitin ligase–USP18 axis coordinately regulates cystine uptake and ferroptosis by modulating SLC7A11",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Qiyin Zhou",
+    "Hongfei Yu",
+    "Yongxia Chen",
+    "Jiayi Ren",
+    "Yan Lü",
+    "Yi Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400094832",
+   "doi": "10.1016/j.redox.2024.103259",
+   "title": "Protein modification and degradation in ferroptosis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuan Wang",
+    "Yan Ding",
+    "Jinbao Liu",
+    "Daolin Tang",
+    "Xin Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388344767",
+   "doi": "10.1186/s12958-023-01155-w",
+   "title": "Small RNAs, spermatogenesis, and male infertility: a decade of retrospect",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Meghali Joshi",
+    "Shruti Sethi",
+    "Poonam Mehta",
+    "Anamika Kumari",
+    "Singh Rajender"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2144073503",
+   "doi": "10.1093/humupd/7.1.78",
+   "title": "The study of varicocele through the use of animal models",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Terry T. Turner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980938725",
+   "doi": "10.1038/aja.2012.98",
+   "title": "Microsurgical varicocelectomy: a review",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Akanksha Mehta",
+    "Marc Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087978060",
+   "doi": "10.4103/0970-1591.78428",
+   "title": "Varicocele-induced infertility: Newer insights into its pathophysiology",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Larry I. Lipshultz",
+    "Michael L. Eisenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2896260119",
+   "doi": "10.1016/j.eururo.2018.09.042",
+   "title": "Treatment of Varicocele in Children and Adolescents: A Systematic Review and Meta-analysis from the European Association of Urology/European Society for Paediatric Urology Guidelines Panel",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mesrur Selçuk Sılay",
+    "Lisette ’t Hoen",
+    "J. Quadackaers",
+    "Shabnam Undre",
+    "Guy Bogaert",
+    "Hasan Serkan Doğan",
+    "Radim Kočvara",
+    "Rien J.M. Nijman",
+    "Christian Radmayr",
+    "Serdar Tekgül"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3004793783",
+   "doi": "10.1186/s13046-020-1535-y",
+   "title": "The interplay between HIF-1α and noncoding RNAs in cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiafeng Peng",
+    "Han Gao",
+    "Rui Xu",
+    "Huiyu Wang",
+    "Jie Mei",
+    "Chaoying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307657410",
+   "doi": "10.1016/j.freeradbiomed.2022.10.314",
+   "title": "Inhibition of ferroptosis attenuates oligospermia in male Nrf2 knockout mice",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ping Han",
+    "Xia Wang",
+    "Tianqiu Zhou",
+    "Jinmei Cheng",
+    "Chengniu Wang",
+    "Fei Sun",
+    "Xi Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402136149",
+   "doi": "10.1007/s00018-024-05399-6",
+   "title": "The functions and mechanisms of piRNAs in mediating mammalian spermatogenesis and their applications in reproductive medicine",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Li Du",
+    "Wei Chen",
+    "Dong Zhang",
+    "Yinghong Cui",
+    "Zuping He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130351801",
+   "doi": "10.1016/s0022-5347(05)00417-9",
+   "title": "Increased Expression of Hypoxia-Inducible Factor-1α in the Internal Spermatic Vein of Patients With Varicocele",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jane‐Dar Lee",
+    "Shaw-Yeu Jeng",
+    "Tsung‐Han Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2611929944",
+   "doi": "10.21037/tau.2017.03.36",
+   "title": "A review of varicocele repair for pain",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ryan C. Owen",
+    "Benjamin J. McCormick",
+    "Bradley D. Figler",
+    "Robert Matthew Coward"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134683621",
+   "doi": "10.3390/ijms22052373",
+   "title": "piRNAs as Modulators of Disease Pathogenesis",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kayla J. Rayford",
+    "Ayorinde Cooley",
+    "Jelonia Tasha Rumph",
+    "Ashutosh Arun",
+    "Girish Rachakonda",
+    "Fernando Villalta",
+    "Maria F. Lima",
+    "Siddharth Pratap",
+    "Smita Misra",
+    "Pius N. Nde"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137172330",
+   "doi": "10.1093/molehr/gaab020",
+   "title": "RNA N6-methyladenosine modification, spermatogenesis, and human male infertility",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhonglin Cai",
+    "Yamei Niu",
+    "Hongjun Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4223530923",
+   "doi": "10.1093/humrep/deac057",
+   "title": "Whole-exome sequencing in patients with maturation arrest: a potential additional diagnostic tool for prevention of recurrent negative testicular sperm extraction outcomes",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Farah Ghieh",
+    "Anne‐Laure Barbotin",
+    "Nelly Swierkowski-Blanchard",
+    "Clara Leroy",
+    "Johanne Fortemps",
+    "Carole Gerault",
+    "Christophe Hue",
+    "Hendrick Mambu Mambueni",
+    "Sylvie Jaillard",
+    "Martine Albert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391344160",
+   "doi": "10.3390/biology13020080",
+   "title": "The Evolving Landscape of Male Varicocele Pathophysiology in the Era of Multi-Omics: A Narrative Review of the Current Literature",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlos Muñoz-López",
+    "Anne Wong",
+    "Kieran Lewis",
+    "Raevti Bole",
+    "Sarah Coleman Vij",
+    "Scott D. Lundy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952149286",
+   "doi": "10.3389/fphys.2019.00765",
+   "title": "Overexpression of MicroRNA-10a in Germ Cells Causes Male Infertility by Targeting Rad51 in Mouse and Human",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huihui Gao",
+    "Hui Wen",
+    "Congcong Cao",
+    "Daqian Dong",
+    "Chenhao Yang",
+    "Shengsong Xie",
+    "Jin Zhang",
+    "Xunbin Huang",
+    "Xingxu Huang",
+    "Shuiqiao Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283272718",
+   "doi": "10.1007/s43032-022-01004-y",
+   "title": "Reduction of SLC7A11 and GPX4 Contributing to Ferroptosis in Sperm from Asthenozoospermia Individuals",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaoling Hao",
+    "Hong Wang",
+    "Fang Cui",
+    "Zihan Yang",
+    "Ye Liu",
+    "Run Huang",
+    "Jiangping Meng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367856848",
+   "doi": "10.1016/j.jbc.2023.104783",
+   "title": "Fat mass and obesity-associated factor (FTO)-mediated N6-methyladenosine regulates spermatogenesis in an age-dependent manner",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yifei Wu",
+    "Jincheng Li",
+    "Chenmeijie Li",
+    "Shuai Lü",
+    "Xiaoyu Wei",
+    "Yang Li",
+    "Wenjuan Xia",
+    "Chunfeng Qian",
+    "Zihang Wang",
+    "Mingxi Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2512037717",
+   "doi": "10.1055/s-0036-1586147",
+   "title": "Varicocele: A Review",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Brian Baigorri",
+    "Robert Dixon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901117890",
+   "doi": "10.1016/j.omtn.2018.11.004",
+   "title": "miRNA-31-5p Mediates the Proliferation and Apoptosis of Human Spermatogonial Stem Cells via Targeting JAZF1 and Cyclin A2",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongyong Fu",
+    "Fan Zhou",
+    "Qingqing Yuan",
+    "Wenhui Zhang",
+    "Qianqian Qiu",
+    "Xing Yu",
+    "Zuping He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3090947841",
+   "doi": "10.1111/andr.12913",
+   "title": "Seminal exosomal miR‐210‐3p as a potential marker of Sertoli cell damage in Varicocele",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yi Ma",
+    "Yan Zhou",
+    "Qian Xiao",
+    "Sha‐Sha Zou",
+    "Yinci Zhu",
+    "Ping Ping",
+    "Xiangfeng Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313244850",
+   "doi": "10.3390/genes14010043",
+   "title": "Ferroptosis: A Novel Type of Cell Death in Male Reproduction",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanjing Su",
+    "Zelan Liu",
+    "Keyu Xie",
+    "Yingxin Ren",
+    "Chunyun Li",
+    "Wei Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009337996",
+   "doi": "10.14366/usg.19087",
+   "title": "Testicular stiffness in varicocele: evaluation with shear wave elastography",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Önder Turna",
+    "Mustafa Devran Aybar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150857371",
+   "doi": "10.1002/wrna.1252",
+   "title": "Small noncoding RNAs and male infertility",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lan‐Tao Gou",
+    "Peng Dai",
+    "Mo‐Fang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984771414",
+   "doi": "10.22074/ijfs.2019.5344",
+   "title": "Varicocelectomy May Improve Results for Sperm Retrieval and Pregnancy Rate in Non-Obstructive Azoospermic Men.",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hesamoddin Sajadi",
+    "Jalil Hosseini",
+    "Faramarz Farrahi",
+    "Farid Dadkhah",
+    "Mahdi Sepidarkish",
+    "Marjan Sabbaghian",
+    "Poopak Eftekhari‐Yazdi",
+    "Mohammad Ali Sadighi Gilani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010591954",
+   "doi": "10.1186/s12881-020-0970-0",
+   "title": "Testicular expression of TDRD1, TDRD5, TDRD9 and TDRD12 in azoospermia",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Emad Babakhanzadeh",
+    "Ali Khodadadian",
+    "Saadi Rostami",
+    "Iraj Alipourfard",
+    "Seyed Mohsen Aghaei Zarch",
+    "Majid Nazari",
+    "Mehdi Hosseinnia",
+    "Mohammad Yahya Vahidi Mehrjardi",
+    "Yalda Jamshidi",
+    "Nasrin Ghasemi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200558865",
+   "doi": "10.1016/j.fertnstert.2021.11.010",
+   "title": "Circulatory exosomal tRF-Glu-CTC-005 and tRF-Gly-GCC-002 serve as predictive factors of successful microdissection testicular sperm extraction in patients with nonobstructive azoospermia",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Qiang Zhang",
+    "Zhao Liu",
+    "Xiaoxiao Han",
+    "Ying Li",
+    "Tian Xia",
+    "Yao Zhu",
+    "Zhenbei Li",
+    "Liang Wang",
+    "Lin Hao",
+    "Fangfang Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401410739",
+   "doi": "10.1016/j.bbadis.2024.167456",
+   "title": "PiRNA CFAPIR inhibits cardiac fibrosis by regulating the muscleblind-like protein MBNL2",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lin Lv",
+    "Keying Yuan",
+    "Jiahao Li",
+    "Jing Lü",
+    "Qi Zhao",
+    "Hongyan Wang",
+    "Qiuyu Chen",
+    "Xinyu Dong",
+    "Siqi Sheng",
+    "Mingyu Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185182841",
+   "doi": "10.1007/s43032-021-00696-y",
+   "title": "Expression of Hypoxia-Inducible Factor1-α in Varicocele Disease: a Comprehensive Systematic Review",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Atefeh Babaei",
+    "Sajjad Moradi",
+    "Zohreh Hoseinkhani",
+    "Davood Rezazadeh",
+    "Sadat Dokaneheifard",
+    "Reza Asadpour",
+    "Gaurav Sharma",
+    "Kamran Mansouri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982238092",
+   "doi": "10.4103/aja.aja_114_19",
+   "title": "Seminal plasma miR-210-3p induces spermatogenic cell apoptosis by activating caspase-3 in patients with varicocele",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yegang Chen",
+    "Xiaoqiang Liu",
+    "Yawei Xu",
+    "Ningjing Ou",
+    "Yuxuan Song",
+    "Xian-Hao Wang",
+    "Jiaqi Kang",
+    "Yongjiao Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283699776",
+   "doi": "10.1071/rd21131",
+   "title": "MicroRNA expression in male infertility",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carlos Felipe Burgos",
+    "Rocio Cikutović-Molina",
+    "Marcelo A. Alarcón"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391425003",
+   "doi": "10.1071/rd23136",
+   "title": "Lycopene inhibits apoptosis of mouse spermatocytes in varicocele via miR-23a/b-induced downregulation of PROK2",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongqiang Wang",
+    "Baojuan Zhu",
+    "Tao Jing",
+    "Lei Yu",
+    "Kaishu Zhang",
+    "Yujie Liu",
+    "Hanshu Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402521620",
+   "doi": "10.1038/s41585-024-00946-z",
+   "title": "piRNA pathway disruption in human infertility",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maria Chiara Masone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214586494",
+   "doi": "10.1016/j.jri.2021.103442",
+   "title": "Characterization of varicocele-induced animal models: Potential role of inflammasome complex in the varicocele pathophysiology",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gustavo Augusto Keusch Albano Nogueira",
+    "Valter Luiz Maciel",
+    "Aram Minas",
+    "Mariana Pereira Antoniassi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7136306912",
+   "doi": "10.3390/ijms27062685",
+   "title": "piRNA: Molecular Mechanisms from Germline Silencing to Somatic Regulation and Roles in Disease",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunmei Zhang",
+    "Kexin Yang",
+    "Zelong Zhao",
+    "Minmin Feng",
+    "Linxia Song",
+    "Zhenbiao Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124143293",
+   "doi": "10.1038/s41586-025-09940-w",
+   "title": "A nowhere-to-hide mechanism ensures complete piRNA-directed DNA methylation",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tamoghna Chowdhury",
+    "Shelagh Boyle",
+    "Ansgar Zoch",
+    "Xinyu Xiang",
+    "Madeleine Dias Mirandela",
+    "Hanna Fieler",
+    "Christos Spanos",
+    "Juan Zou",
+    "David A. Kelly",
+    "Wendy A. Bickmore"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403317225",
+   "doi": "10.4103/aja202488",
+   "title": "Research advances in inflammation and oxidative stress in varicocele-induced male infertility: a narrative review",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lihong Wang",
+    "Lei Zheng",
+    "Hui Jiang",
+    "Tao Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410090771",
+   "doi": "10.1016/j.molcel.2025.04.019",
+   "title": "DNA methyltransferase 1 modulates mitochondrial function through bridging m5C RNA methylation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jing Wang",
+    "Xiaoqian Deng",
+    "Tianshen Jian",
+    "Shanshan Yin",
+    "L.R. Chen",
+    "Laurent Vergnes",
+    "Zhehao Li",
+    "H.-C. Liu",
+    "Ryan C. Lee",
+    "Sin Yee Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7154506381",
+   "doi": "10.3389/fendo.2026.1751903",
+   "title": "Testicular microenvironment disruption in varicocele: mechanisms and implications for spermatogenesis",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dongyue Ma",
+    "Anmin Wang",
+    "Hongyuan Chang",
+    "Yan Zhao",
+    "Wenguang Zhou",
+    "ShengJing Liu",
+    "Jun Guo",
+    "Fang Wang",
+    "Ming Zhao",
+    "Boda Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415666860",
+   "doi": "10.1016/j.molcel.2025.10.006",
+   "title": "The Piwi-piRNA complex initiates transposon silencing via transcription termination factors PNUTS and Senataxin",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yaning Wu",
+    "Rin Imai",
+    "Hidetaka Kosako",
+    "Toshiya Nakahara",
+    "Therese Solberg",
+    "Haruhiko Siomi",
+    "Kensaku Murano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414397547",
+   "doi": "10.3389/fcell.2025.1657744",
+   "title": "Cracking the code: how piRNA pathway shapes spermatogenesis and combats male infertility",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhidan Hong",
+    "Sihan Huang",
+    "Li Li",
+    "Ying Jun Gao",
+    "Binyu Ma",
+    "Qigang Fan",
+    "Yuanzhen Zhang",
+    "Mei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7118448255",
+   "doi": "10.1371/journal.ppat.1013848",
+   "title": "piR-bmo-796514 facilitates the proliferation of exogenous DNA virus (baculovirus) by targeting the host E3 ubiquitin ligase RNF181",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junming Xia",
+    "Shigang Fei",
+    "Wenjie Luo",
+    "Mingyang Zhou",
+    "Yibing Kong",
+    "Yigui Huang",
+    "Luc Swevers",
+    "Min Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7134901088",
+   "doi": "10.1093/intbio/zyag006",
+   "title": "DNMT1 stabilizes MAPK10 via m5C RNA methylation to ameliorate hepatic steatosis and mitochondrial dysfunction in non-alcoholic fatty liver disease",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiayi Liu",
+    "C. -J. Liu",
+    "Huanzhi Xiao",
+    "Peng Cao",
+    "Sufang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413436156",
+   "doi": "10.1186/s13148-025-01956-3",
+   "title": "Landscape analysis of m5C modification regulators unveils DNMT1-mediated dysregulated pyrimidine metabolism in hepatocellular carcinoma",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuhui Zhao",
+    "Shengwei Mao",
+    "Yuan Fang",
+    "Jiafeng Chen",
+    "Lifu Bi",
+    "Jie Li",
+    "Jinglei Wu",
+    "Jun Gao",
+    "Shiguang Yang",
+    "Jialu Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416818697",
+   "doi": "10.1016/j.phymed.2025.157633",
+   "title": "Salidroside mitigates Oligoasthenospermia by attenuating ferroptosis via NF-κB pathway inhibition",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiaolong Zhao",
+    "Keying Zhang",
+    "Xiaoju Lei",
+    "Fa Yang",
+    "Hongji Li",
+    "Yu Li",
+    "Chao Xu",
+    "Shaojie Liu",
+    "Zhengxuan Li",
+    "Shengjia Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416777777",
+   "doi": "10.1002/jev2.70204",
+   "title": "Cardiac Myofibroblast‐Derived Small Extracellular Vesicles Moderate Fibrotic Responses via piRNA‐62788/PIWIL2‐Mediated SRF Silencing",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shichao Li",
+    "Shuwen Su",
+    "Gaopeng Xian",
+    "Li Shunyi",
+    "Guoheng Zhong",
+    "Liming Wen",
+    "Dingli Xu",
+    "Qingchun Zeng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407642337",
+   "doi": "10.3390/biom15020297",
+   "title": "Functional Investigation of a Novel PIWIL4 Mutation in Nonobstructive Azoospermia During the First Wave of Spermatogenesis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiayu Wang",
+    "千恵子 石渡",
+    "Wanqian Li",
+    "Zhongyu Zou",
+    "Chikun Wang",
+    "Yan Zhou",
+    "Zhibin Hu",
+    "Yayun Gu",
+    "Feng Li"
+   ]
+  }
+ ]
+}

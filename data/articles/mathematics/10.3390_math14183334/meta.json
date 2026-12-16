@@ -1,0 +1,1400 @@
+{
+ "doi": "10.3390/math14183334",
+ "key": "10.3390_math14183334",
+ "field": "mathematics",
+ "journal": "Mathematics",
+ "title": "Predictive Opportunistic Maintenance for k-out-of-n Systems with Heterogeneous Two-Stage Degradation",
+ "publication_date": "2026-09-14",
+ "authors": [
+  "Jiantai Wang",
+  "Yu Zhao",
+  "Chenning Liu",
+  "Shaoxun Li",
+  "Runyu Zhang",
+  "Jiaxuan Zhan",
+  "Haodi Ji"
+ ],
+ "openalex_id": "https://openalex.org/W7212621276",
+ "publisher": "MDPI AG",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.mdpi.com/2227-7390/14/18/3334/pdf",
+ "words": 9106,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref_1",
+   "doi": "10.1016/j.ejor.2019.04.042",
+   "author": "Scarf",
+   "year": "2019",
+   "title": "Delay-time modelling of a critical system subject to random inspections",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref_2",
+   "doi": "10.1016/j.ress.2026.112602",
+   "author": "Li",
+   "year": "2026",
+   "title": "Joint optimisation of dynamic quality monitoring and maintenance strategy with quality and degradation considerations",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref_3",
+   "doi": "10.1109/tr.2020.2995277",
+   "author": "Zhang",
+   "year": "2020",
+   "title": "State-based opportunistic maintenance with multifunctional maintenance windows",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref_4",
+   "doi": "10.1016/j.engappai.2025.112627",
+   "author": "Ma",
+   "year": "2025",
+   "title": "Sharpness-aware debiased alignment for imbalanced domain generalization fault diagnosis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref_5",
+   "doi": "10.1109/tr.2023.3273082",
+   "author": "Yang",
+   "year": "2024",
+   "title": "A Prognosis-Centered Intelligent Maintenance Optimization Framework Under Uncertain Failure Threshold",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref_6",
+   "doi": "10.1016/j.cie.2022.108193",
+   "author": "Wu",
+   "year": "2022",
+   "title": "A two-dimensional maintenance optimization framework balancing hazard risk and energy consumption rates",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref_7",
+   "doi": "10.1109/tr.2026.3721127",
+   "author": "Liu",
+   "year": "2026",
+   "title": "Hierarchical Deep Reinforcement Learning for Fleet-Level Multi-Mission Selective Maintenance Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref_8",
+   "doi": "10.1109/tsmc.2023.3279310",
+   "author": "Wu",
+   "year": "2023",
+   "title": "Maintenance Optimization of k-out-of-n Load-Sharing Systems Under Continuous Operation",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref_9",
+   "doi": "10.1016/j.ress.2021.108132",
+   "author": "Jia",
+   "year": "2022",
+   "title": "Reliability evaluation of demand-based warm standby systems with capacity storage",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref_10",
+   "doi": "10.1109/tste.2020.2986586",
+   "author": "Yang",
+   "year": "2021",
+   "title": "Operations & Maintenance Optimization of Wind Turbines Integrating Wind and Aging Information",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref_11",
+   "doi": "10.1016/j.apm.2026.117170",
+   "author": "Liu",
+   "year": "2026",
+   "title": "Dynamic mission execution and abort for unmanned swarms in adversarial environments via multi-agent deep reinforcement learning",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref_12",
+   "doi": "10.3390/math9212798",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rykov, V., Kochueva, O., and Rykov, Y. (2021). Preventive Maintenance of the k-out-of-n System with Respect to Cost-Type Criterion. Mathematics, 9."
+  },
+  {
+   "n": 13,
+   "key": "ref_13",
+   "doi": "10.3390/math11020422",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rykov, V., and Kochueva, O. (2023). Preventive Maintenance of k-out-of-n System with Dependent Failures. Mathematics, 11."
+  },
+  {
+   "n": 14,
+   "key": "ref_14",
+   "doi": "10.1080/16843703.2017.1383550",
+   "author": "Park",
+   "year": "2019",
+   "title": "An optimal maintenance policy for a k-out-of-n system without monitoring component failures",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref_15",
+   "doi": "10.1016/j.ress.2021.108006",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Joint optimization of multi-window maintenance and spare part provisioning policies for production systems",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref_16",
+   "doi": "10.1007/s10479-023-05236-2",
+   "author": "Chang",
+   "year": "2023",
+   "title": "Optimal maintenance policy for a k-out-of-n system with replacement first and last",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref_17",
+   "doi": "10.1080/08982112.2022.2033774",
+   "author": "Jamali",
+   "year": "2022",
+   "title": "Opportunistic maintenance model for load sharing k-out-of-n systems with perfect PM and minimal repairs",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref_18",
+   "doi": "10.1016/j.ress.2020.107065",
+   "author": "Zhang",
+   "year": "2020",
+   "title": "Postponed maintenance scheduling integrating state variation and environmental impact",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref_19",
+   "doi": "10.1016/j.ress.2025.111265",
+   "author": "Kheyri",
+   "year": "2025",
+   "title": "Constrained optimal maintenance strategies for k-out-of-n systems with dependent components and mission duration",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref_20",
+   "doi": "10.1016/j.ress.2025.110967",
+   "author": "Levitin",
+   "year": "2025",
+   "title": "Optimal operation and maintenance scheduling in generalized repairable m-out-of-n standby systems with common shocks",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref_21",
+   "doi": "10.1016/j.cie.2017.01.012",
+   "author": "Yang",
+   "year": "2017",
+   "title": "A condition-based maintenance model for a three-state system subject to degradation and environmental shocks",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref_22",
+   "doi": "10.1109/tr.2026.3696061",
+   "author": "Ling",
+   "year": "2026",
+   "title": "Reliability-Based Preventive Maintenance for a Humanoid Robot System Under Dependent Competing Failure Processes",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref_23",
+   "doi": "10.1002/qre.70326",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, Y., Ding, Y., Su, J., and Yang, L. (2026). Quality-based tool remaining useful life prediction under time-varying processing parameters by windowed sparse-attention transformer. Qual. Reliab. Eng. Int."
+  },
+  {
+   "n": 24,
+   "key": "ref_24",
+   "doi": "10.1016/j.oceaneng.2025.123601",
+   "author": "Jing",
+   "year": "2026",
+   "title": "Dynamic risk assessment and critical equipment identification for multi-state USV based on multi-agent model and importance measure",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref_25",
+   "doi": "10.1109/jiot.2026.3694109",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Timely reliability evaluation and optimization of wireless sensor networks considering channel capacity randomness and energy depletion",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref_26",
+   "doi": "10.1002/qre.70214",
+   "author": "Fan",
+   "year": "2026",
+   "title": "Health State Assessment Method for Complex Mechanical System Based on Multi-Heterogeneous Information",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref_27",
+   "doi": "10.1109/tii.2022.3141416",
+   "author": "Yang",
+   "year": "2022",
+   "title": "Risk Control of Mission-Critical Systems: Abort Decision-Makings Integrating Health and Age Conditions",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref_28",
+   "doi": "10.1109/jiot.2026.3675163",
+   "author": "Ma",
+   "year": "2026",
+   "title": "Mutual Information Optimization Using Large Language Model for Domain Generalized Remaining Useful Life Prediction in IIoT",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref_29",
+   "doi": "10.1016/j.ress.2022.109064",
+   "author": "Wang",
+   "year": "2023",
+   "title": "An inspection-based replacement planning in consideration of state-driven imperfect inspections",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref_30",
+   "doi": "10.1016/j.ress.2023.109629",
+   "author": "Wang",
+   "year": "2023",
+   "title": "A hybrid inspection-replacement policy for multi-stage degradation considering imperfect inspection with variable probabilities",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref_31",
+   "doi": "10.1002/qre.3613",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Condition-based maintenance management for two-stage continuous deterioration with two-dimensional inspection errors",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref_32",
+   "doi": "10.1016/j.ress.2022.108909",
+   "author": "Wang",
+   "year": "2022",
+   "title": "Prognosis-driven reliability analysis and replacement policy optimization for two-phase continuous degradation",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref_33",
+   "doi": "10.1016/j.ress.2018.02.017",
+   "author": "Yang",
+   "year": "2018",
+   "title": "Hybrid preventive maintenance of competing failures under random environment",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref_34",
+   "doi": "10.1016/j.cie.2026.112140",
+   "author": "Li",
+   "year": "2026",
+   "title": "Group inspection and maintenance policy design for a heterogeneous multi-component system",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref_35",
+   "doi": "10.1109/tii.2023.3240727",
+   "author": "Yang",
+   "year": "2023",
+   "title": "A State-Age-Dependent Opportunistic Intelligent Maintenance Framework for Wind Turbines Under Dynamic Wind Conditions",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref_36",
+   "doi": "10.1016/j.ress.2026.112921",
+   "author": "Zhou",
+   "year": "2027",
+   "title": "A self-adaptive group maintenance policy for multi-state systems under postponed replacement: A state-action interaction approach",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref_37",
+   "doi": "",
+   "author": "Wu",
+   "year": "2026",
+   "title": "Optimal preventive maintenance policy considering technical-innovation-empowered renewals",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref_38",
+   "doi": "10.1016/j.apm.2026.117023",
+   "author": "Ling",
+   "year": "2026",
+   "title": "Variational Bayesian inference-assisted approach for multi-objective reliability-based design optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref_39",
+   "doi": "10.1016/j.ress.2024.110420",
+   "author": "Ma",
+   "year": "2024",
+   "title": "Intelligent spare ordering and replacement optimisation leveraging adaptive prediction information",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref_40",
+   "doi": "10.1016/j.ress.2024.110426",
+   "author": "Yang",
+   "year": "2024",
+   "title": "Group machinery intelligent maintenance: Adaptive health prediction and global dynamic maintenance decision-making",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref_41",
+   "doi": "10.1109/tr.2025.3607028",
+   "author": "Wang",
+   "year": "2025",
+   "title": "A State-Age-Dependent Maintenance-Spare Control Strategy Under Inspection Error Compensation",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref_42",
+   "doi": "10.1016/j.ress.2026.112524",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Hybrid maintenance optimization for multi-state competing failure systems under inspection uncertainties and spare dynamics",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref_43",
+   "doi": "10.1080/24725854.2025.2561567",
+   "author": "Wei",
+   "year": "2026",
+   "title": "Making an optimal inspection-free maintenance decision for a coherent system subject to hidden malfunctions",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref_44",
+   "doi": "10.1002/qre.70073",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Joint Optimization of Condition-Based Postponed Replacement-Spare Control Policy with Adaptive Imperfect Inspection for Three-State System",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref_45",
+   "doi": "",
+   "author": "Huynh",
+   "year": "2013",
+   "title": "A Reliability-based Opportunistic Predictive Maintenance Model for k-out-of-n Deteriorating Systems",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref_46",
+   "doi": "10.1016/j.ress.2022.108671",
+   "author": "Huynh",
+   "year": "2022",
+   "title": "A predictive maintenance model for k-out-of-n:F continuously deteriorating systems subject to stochastic and economic dependencies",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref_47",
+   "doi": "10.1016/j.ress.2026.113171",
+   "author": "Wang",
+   "year": "2026",
+   "title": "A self-adaptive mission abort policy under joint effect of environmental shocks and intrinsic degradation",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "ref_48",
+   "doi": "10.1016/j.ress.2025.112095",
+   "author": "Liu",
+   "year": "2026",
+   "title": "An online prediction method for airplane landing risk in extremely windy conditions based on stream learning",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "ref_49",
+   "doi": "10.1016/j.ast.2026.112920",
+   "author": "Gao",
+   "year": "2026",
+   "title": "Safe Path Planning For Fixed-Wing UAVs in Dynamic Urban Wind Fields",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "ref_50",
+   "doi": "10.1016/j.ejor.2018.10.049",
+   "author": "Yang",
+   "year": "2019",
+   "title": "A two-phase preventive maintenance policy considering imperfect repair and postponed replacement",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "ref_51",
+   "doi": "10.1016/j.ress.2025.112138",
+   "author": "Ma",
+   "year": "2026",
+   "title": "Multi-level adaptive risk control: Synergistic maintenance-termination optimization with online parameter learning",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "ref_52",
+   "doi": "10.1109/tr.2025.3583769",
+   "author": "Tan",
+   "year": "2025",
+   "title": "Systemic Condition-Based Maintenance Optimization Under Inspection Uncertainties: A Customized Multiagent Reinforcement Learning Approach",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "ref_53",
+   "doi": "10.1016/j.ress.2025.111766",
+   "author": "Ma",
+   "year": "2025",
+   "title": "Auto-learning process risk optimization considering uncertain degradation pathways: A bayesian-learning-informed termination approach",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "ref_54",
+   "doi": "10.1016/j.tws.2026.114489",
+   "author": "Li",
+   "year": "2026",
+   "title": "A Data-Driven Framework for Real-Time Failure Prediction in Adhesively Bonded Composite Joint with Acoustic Emission Data",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "ref_55",
+   "doi": "10.1016/j.ress.2025.111697",
+   "author": "Wei",
+   "year": "2026",
+   "title": "Adaptive mission risk control under incomplete health information and resource limitation: A constrained multi-state predictive maintenance model",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "ref_56",
+   "doi": "10.1111/risa.17696",
+   "author": "Yang",
+   "year": "2025",
+   "title": "Controlling mission hazards through integrated abort and spare support optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "ref_57",
+   "doi": "10.1109/tr.2025.3643598",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yang, L., Chen, Y., Wei, F., Ma, X., and Xiao, H. (2025). Global Adaptive Optimization of System Maintenance: An Interval-Constraint-Free Iteration Approach. IEEE Trans. Reliab., 1–15."
+  },
+  {
+   "n": 58,
+   "key": "ref_58",
+   "doi": "10.1111/risa.14187",
+   "author": "Yang",
+   "year": "2024",
+   "title": "Mission Risk Control via Joint Optimization of Sampling and Abort Decisions",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "ref_59",
+   "doi": "10.1007/s42524-026-5427-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fan, D., Liu, M., Liu, Y., Huang, J., Ren, Y., and Wang, Z. (2026). A review of the research on identifying influential nodes in complex networks considering cascading effects: Theory and engineering applications. Eng. Manag."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2900019985",
+   "doi": "10.1016/j.ejor.2018.10.049",
+   "title": "A two-phase preventive maintenance policy considering imperfect repair and postponed replacement",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Zhi-sheng Ye",
+    "Chi-Guhn Lee",
+    "Su‐Fen Yang",
+    "Rui Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206835608",
+   "doi": "10.1109/tii.2022.3141416",
+   "title": "Risk Control of Mission-Critical Systems: Abort Decision-Makings Integrating Health and Age Conditions",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Yi Chen",
+    "Qingan Qiu",
+    "Jiantai Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385489554",
+   "doi": "10.1109/tr.2023.3273082",
+   "title": "A Prognosis-Centered Intelligent Maintenance Optimization Framework Under Uncertain Failure Threshold",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Yi Chen",
+    "Xiaobing Ma",
+    "Qingan Qiu",
+    "Rui Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382181352",
+   "doi": "10.1111/risa.14187",
+   "title": "Mission risk control via joint optimization of sampling and abort decisions",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Fanping Wei",
+    "Qingan Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319866196",
+   "doi": "10.1109/tii.2023.3240727",
+   "title": "A State-Age-Dependent Opportunistic Intelligent Maintenance Framework for Wind Turbines Under Dynamic Wind Conditions",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Yi Chen",
+    "Xiaobing Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406062576",
+   "doi": "10.1111/risa.17696",
+   "title": "Controlling mission hazards through integrated abort and spare support optimization",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Li",
+    "Fanping Wei",
+    "Xiaobing Ma",
+    "Qingan Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412879783",
+   "doi": "10.1109/tr.2025.3583769",
+   "title": "Systemic Condition-Based Maintenance Optimization Under Inspection Uncertainties: A Customized Multiagent Reinforcement Learning Approach",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Longyan Tan",
+    "Fanping Wei",
+    "Xiaobing Ma",
+    "Rui Peng",
+    "Hui Xiao",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414432421",
+   "doi": "10.1109/tr.2025.3607028",
+   "title": "A State-Age-Dependent Maintenance-Spare Control Strategy Under Inspection Error Compensation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Yu Zhao",
+    "Xiaobing Ma",
+    "Hui Xiao",
+    "Yuhan Ma",
+    "Rui Peng",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160160969",
+   "doi": "10.1016/j.apm.2026.117023",
+   "title": "Variational Bayesian inference-assisted approach for multi-objective reliability-based design optimization",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chunyan Ling",
+    "Lechang Yang",
+    "Minjie Wang",
+    "Enrico Zio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133231759",
+   "doi": "10.1016/j.ress.2026.112524",
+   "title": "Hybrid maintenance optimization for multi-state competing failure systems under inspection uncertainties and spare dynamics",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Xiaobing Ma",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125954322",
+   "doi": "10.1177/1748006x251412931",
+   "title": "Optimal preventive maintenance policy considering technical-innovation-empowered renewals",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Di Wu",
+    "Kaiye Gao",
+    "Rui Peng",
+    "Jiahuan Sun",
+    "Li Yang",
+    "Fanping Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7118198561",
+   "doi": "10.1016/j.tws.2026.114489",
+   "title": "A data-driven framework for real-time failure prediction in adhesively bonded composite joint with acoustic emission data",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qian Li",
+    "Zongyang Liu",
+    "Dingcheng Ji",
+    "Tian Zhang",
+    "Yi Xiong",
+    "Wenhao Li",
+    "Jing Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161543692",
+   "doi": "10.1109/jiot.2026.3694109",
+   "title": "Timely Reliability Evaluation and Optimization of Wireless Sensor Networks Considering Channel Capacity Randomness and Energy Depletion",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ning Wang",
+    "Tianzi Tian",
+    "Li Yang",
+    "Changzhen Zhang",
+    "Lujie Liu",
+    "Jun Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7154412767",
+   "doi": "10.1002/qre.70214",
+   "title": "Health State Assessment Method for Complex Mechanical System Based on Multi‐Heterogeneous Information",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xu Fan",
+    "Jianguo Zhang",
+    "Xiaoqi Xiao",
+    "Ziqi Ni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789514784",
+   "doi": "10.1016/j.ress.2018.02.017",
+   "title": "Hybrid preventive maintenance of competing failures under random environment",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Yu Zhao",
+    "Rui Peng",
+    "Xiaobing Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3018718829",
+   "doi": "10.1109/tste.2020.2986586",
+   "title": "Operations & Maintenance Optimization of Wind Turbines Integrating Wind and Aging Information",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Gaoyang Li",
+    "Zihan Zhang",
+    "Xiaobing Ma",
+    "Yu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033721775",
+   "doi": "10.1109/tr.2020.2995277",
+   "title": "State-Based Opportunistic Maintenance With Multifunctional Maintenance Windows",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zihan Zhang",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3205793822",
+   "doi": "10.1016/j.ress.2021.108132",
+   "title": "Reliability evaluation of demand-based warm standby systems with capacity storage",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Heping Jia",
+    "Rui Peng",
+    "Li Yang",
+    "Tianyi Wu",
+    "Dunnan Liu",
+    "Yanbin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313398096",
+   "doi": "10.1016/j.ress.2022.109064",
+   "title": "An inspection-based replacement planning in consideration of state-driven imperfect inspections",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Shihan Zhou",
+    "Rui Peng",
+    "Qingan Qiu",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306928730",
+   "doi": "10.1016/j.ress.2022.108909",
+   "title": "Prognosis-driven reliability analysis and replacement policy optimization for two-phase continuous degradation",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Longyan Tan",
+    "Xiaobing Ma",
+    "Kaiye Gao",
+    "Heping Jia",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401568869",
+   "doi": "10.1016/j.ress.2024.110426",
+   "title": "Group machinery intelligent maintenance: Adaptive health prediction and global dynamic maintenance decision-making",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Shihan Zhou",
+    "Xiaobing Ma",
+    "Yi Chen",
+    "Heping Jia",
+    "Wei Dai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386484244",
+   "doi": "10.1016/j.ress.2023.109629",
+   "title": "A hybrid inspection-replacement policy for multi-stage degradation considering imperfect inspection with variable probabilities",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Xiaobing Ma",
+    "Li Yang",
+    "Qingan Qiu",
+    "Lijun Shang",
+    "Jingjing Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7116707477",
+   "doi": "10.1016/j.ress.2025.112138",
+   "title": "Multi-level adaptive risk control: synergistic maintenance-termination optimization with online parameter learning",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuhan Ma",
+    "Fanping Wei",
+    "Zijian Kang",
+    "Qingan Qiu",
+    "Xiaobing Ma",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414217198",
+   "doi": "10.1016/j.ress.2025.111697",
+   "title": "Adaptive mission risk control under incomplete health information and resource limitation: A constrained multi-state predictive maintenance model",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fanping Wei",
+    "Xiaobing Ma",
+    "Qingan Qiu",
+    "Yuhan Ma",
+    "Jingjing Wang",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2577713878",
+   "doi": "10.1016/j.cie.2017.01.012",
+   "title": "A condition-based maintenance model for a three-state system subject to degradation and environmental shocks",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Li",
+    "Xiaobing Ma",
+    "Yu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197686284",
+   "doi": "10.1016/j.ress.2021.108006",
+   "title": "Joint optimization of multi-window maintenance and spare part provisioning policies for production systems",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jingjing Wang",
+    "Li Yang",
+    "Xiaobing Ma",
+    "Rui Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400368794",
+   "doi": "10.1002/qre.3613",
+   "title": "Condition‐based maintenance management for two‐stage continuous deterioration with two‐dimensional inspection errors",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Xiaobing Ma",
+    "Kaiye Gao",
+    "Yu Feng Zhao",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117167651",
+   "doi": "10.1109/tr.2025.3643598",
+   "title": "Global Adaptive Optimization of System Maintenance: An Interval-Constraint-Free Iteration Approach",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Yi Chen",
+    "Fanping Wei",
+    "Xiaobing Ma",
+    "Hui Xiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417147786",
+   "doi": "10.1016/j.ress.2025.112095",
+   "title": "An online prediction method for airplane landing risk in extremely windy conditions based on stream learning",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yeyang Liu",
+    "Dezhen Yang",
+    "Yi Ren",
+    "Dongming Fan",
+    "Zili Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414130352",
+   "doi": "10.1002/qre.70073",
+   "title": "Joint Optimization of Condition‐Based Postponed Replacement‐Spare Control Policy with Adaptive Imperfect Inspection for Three‐State System",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiantai Wang",
+    "Xiaobing Ma",
+    "Fanping Wei",
+    "Yuhan Ma",
+    "Runyu Zhang",
+    "Yu Zhao",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407866984",
+   "doi": "10.1016/j.ress.2025.110967",
+   "title": "Optimal operation and maintenance scheduling in generalized repairable m-out-of-n standby systems with common shocks",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gregory Levitin",
+    "Liudong Xing",
+    "Yuanshun Dai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139004835",
+   "doi": "10.1109/jiot.2026.3675163",
+   "title": "Mutual Information Optimization Using Large Language Model for Domain Generalized Remaining Useful Life Prediction in IIoT",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yulin Ma",
+    "Xing Yu Guo",
+    "Jia Wang",
+    "Jun Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034763826",
+   "doi": "10.1016/j.ress.2020.107065",
+   "title": "Postponed maintenance scheduling integrating state variation and environmental impact",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zihan Zhang",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224491628",
+   "doi": "10.1016/j.cie.2022.108193",
+   "title": "A two-dimensional maintenance optimization framework balancing hazard risk and energy consumption rates",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Di Wu",
+    "Ruoran Han",
+    "Ye Ma",
+    "Li Yang",
+    "Fanping Wei",
+    "Rui Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401542007",
+   "doi": "10.1016/j.ress.2024.110420",
+   "title": "Intelligent spare ordering and replacement optimisation leveraging adaptive prediction information",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaobing Ma",
+    "Ruoran Han",
+    "Yi Chen",
+    "Qingan Qiu",
+    "Rui Yan",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414558999",
+   "doi": "10.1016/j.ress.2025.111766",
+   "title": "Auto-learning process risk optimization considering uncertain degradation pathways: A bayesian-learning-informed termination approach",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuhan Ma",
+    "Fanping Wei",
+    "Qingan Qiu",
+    "Rui Peng",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7135407602",
+   "doi": "10.1016/j.ress.2026.112602",
+   "title": "Joint optimisation of dynamic quality monitoring and maintenance strategy with quality and degradation considerations",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qi Li",
+    "Jin Li",
+    "Amittava Mukherjee",
+    "Jun Yang",
+    "Yu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2943356543",
+   "doi": "10.1016/j.ejor.2019.04.042",
+   "title": "Delay-time modelling of a critical system subject to random inspections",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Phil Scarf",
+    "Cristiano Alexandre Virgínio Cavalcante",
+    "Rodrigo Sampaio Lopes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283212622",
+   "doi": "10.1016/j.ress.2022.108671",
+   "title": "A predictive maintenance model for k -out-of- n :F continuously deteriorating systems subject to stochastic and economic dependencies",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Khac Tuan Huynh",
+    "Hai Canh Vu",
+    "T.D. Nguyen",
+    "A.C. Ho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382371197",
+   "doi": "10.1109/tsmc.2023.3279310",
+   "title": "Maintenance Optimization of k-Out-of-n Load-Sharing Systems Under Continuous Operation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tianyi Wu",
+    "Fanping Wei",
+    "Li Yang",
+    "Xiaobing Ma",
+    "Linmin Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416443017",
+   "doi": "10.1016/j.oceaneng.2025.123601",
+   "title": "Dynamic risk assessment and critical equipment identification for multi-state USV based on multi-agent model and importance measure",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yongfeng Jing",
+    "Jian Jiao",
+    "Yuan Yuan",
+    "Ximing Luo",
+    "Chen Lü",
+    "Hongyan Dui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410976732",
+   "doi": "10.1016/j.ress.2025.111265",
+   "title": "Constrained optimal maintenance strategies for k -out-of- n systems with dependent components and mission duration",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Azam Kheyri",
+    "Sharareh Taghipour"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414596920",
+   "doi": "10.1080/24725854.2025.2561567",
+   "title": "Making an optimal inspection-free maintenance decision for a coherent system subject to hidden malfunctions",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yian Wei",
+    "Haitao Liao",
+    "Yao Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214848418",
+   "doi": "10.1080/08982112.2022.2033774",
+   "title": "Opportunistic maintenance model for load sharing k-out-of-n systems with perfect PM and minimal repairs",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maryam Arabzadeh Jamali",
+    "Hoang Pham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2557943167",
+   "doi": "10.3303/cet1333083",
+   "title": "A Reliability-based Opportunistic Predictive Maintenance Model for k-out-of-n Deteriorating Systems",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Khac Tuan Huynh",
+    "Anne Barros",
+    "Christophe Bérenguer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320913367",
+   "doi": "10.1007/s10479-023-05236-2",
+   "title": "Optimal maintenance policy for a k-out-of-n system with replacement first and last",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chin-Chih Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2761782248",
+   "doi": "10.1080/16843703.2017.1383550",
+   "title": "An optimal maintenance policy for a k-out-of-n system without monitoring component failures",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minjae Park",
+    "Jinpyo Lee",
+    "Seungbeom Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210640827",
+   "doi": "10.3390/math9212798",
+   "title": "Preventive Maintenance of the k-out-of-n System with Respect to Cost-Type Criterion",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vladimir Rykov",
+    "Olga Kochueva",
+    "Yaroslav Rykov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4316037948",
+   "doi": "10.3390/math11020422",
+   "title": "Preventive Maintenance of k-out-of-n System with Dependent Failures",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vladimir Rykov",
+    "Olga Kochueva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7162147088",
+   "doi": "10.1109/tr.2026.3696061",
+   "title": "Reliability-Based Preventive Maintenance for a Humanoid Robot System Under Dependent Competing Failure Processes",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chunyan Ling",
+    "Lechang Yang",
+    "Jingzhe Lei",
+    "Suk Joo Bae"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7168100852",
+   "doi": "10.1002/qre.70326",
+   "title": "Quality‐Based Tool Remaining Useful Life Prediction Under Time‐Varying Processing Parameters by Windowed Sparse‐Attention Transformer",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuqing Zhang",
+    "Yi Ding",
+    "Jiantao Su",
+    "Lechang Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7162255722",
+   "doi": "10.1016/j.cie.2026.112140",
+   "title": "Group inspection and maintenance policy design for a heterogeneous multi-component system",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anchi Li",
+    "Yian Wei",
+    "Yang Li",
+    "Yao Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7162084796",
+   "doi": "10.1016/j.ress.2026.112921",
+   "title": "A self-adaptive group maintenance policy for multi-state systems under postponed replacement: A state-action interaction approach",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shihan Zhou",
+    "Li Yang",
+    "Lechang Yang",
+    "Xiaobing Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7204655452",
+   "doi": "10.1007/s42524-026-5427-5",
+   "title": "A review of the research on identifying influential nodes in complex networks considering cascading effects: Theory and engineering applications",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongming Fan",
+    "Meng Liu",
+    "Yiliu Liu",
+    "Jingsi Huang",
+    "Yi Ren",
+    "Zili Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7166698634",
+   "doi": "10.1016/j.apm.2026.117170",
+   "title": "Dynamic mission execution and abort for unmanned swarms in adversarial environments via multi-agent deep reinforcement learning",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lujie Liu",
+    "Jie Yang",
+    "Tianzi Tian",
+    "Ning Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7168275826",
+   "doi": "10.1016/j.ress.2026.113171",
+   "title": "A self-adaptive mission abort policy under joint effect of environmental shocks and intrinsic degradation",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Binshi Wang",
+    "Xiaobing Ma",
+    "Ning Wang",
+    "Li Yang",
+    "Fanping Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164943968",
+   "doi": "10.1016/j.ast.2026.112920",
+   "title": "Safe path planning for fixed‑wing UAVs in dynamic urban wind fields",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuntian Gao",
+    "Dezhen Yang",
+    "Dongming Fan",
+    "Yi Ren",
+    "Xingshuo Hai",
+    "Zili Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7197026764",
+   "doi": "10.1109/tr.2026.3721127",
+   "title": "Hierarchical Deep Reinforcement Learning for Fleet-Level Multimission Selective Maintenance Optimization",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lujie Liu",
+    "Jun Yang"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,981 @@
+{
+ "doi": "10.1016/j.aiia.2026.08.003",
+ "key": "10.1016_j.aiia.2026.08.003",
+ "field": "computer-science",
+ "journal": "Artificial Intelligence in Agriculture",
+ "title": "From on-device vision to assisted harvesting: A lightweight real-time ripeness evaluation system for truss-harvested cherry tomatoes on augmented reality glasses",
+ "publication_date": "2026-08-10",
+ "authors": [
+  "Yang Shao",
+  "Jiale Cui",
+  "Chen Tang",
+  "Zhenqing Liu",
+  "Fengjiao Xu",
+  "Ruifang Zhai",
+  "Wanneng Yang",
+  "Peng Song"
+ ],
+ "openalex_id": "https://openalex.org/W7202124005",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 12408,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.aiia.2026.08.003_bb0005",
+   "doi": "10.1016/j.heliyon.2020.e03749",
+   "author": "Abera",
+   "year": "2020",
+   "title": "Assessment on post-harvest losses of tomato (Lycopersicon esculentem mill.) in selected districts of east Shewa zone of Ethiopia using a commodity system analysis methodology",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.aiia.2026.08.003_bb0010",
+   "doi": "10.26389/ajsrp.k091025",
+   "author": "Ahmed",
+   "year": "2025",
+   "title": "Edge AI for real-time vision: challenges, limitations, and future research directions",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.aiia.2026.08.003_bb0015",
+   "doi": "10.3390/computers11020028",
+   "author": "Arena",
+   "year": "2022",
+   "title": "An overview of augmented reality",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.aiia.2026.08.003_bb0020",
+   "doi": "10.3390/s23177639",
+   "author": "Chai",
+   "year": "2023",
+   "title": "Real-time detection of strawberry ripeness using augmented reality and deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.aiia.2026.08.003_bb0025",
+   "doi": "",
+   "author": "Chattopadhay",
+   "year": "2018",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.aiia.2026.08.003_bb0030",
+   "doi": "10.1016/j.compag.2021.106450",
+   "author": "Chen",
+   "year": "2021",
+   "title": "Detecting ripe fruits under natural occlusion and illumination conditions",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.aiia.2026.08.003_bb0035",
+   "doi": "",
+   "author": "Costa",
+   "year": "2018",
+   "title": "The global tomato industry",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.aiia.2026.08.003_bb0040",
+   "doi": "10.32604/cmc.2025.066056",
+   "author": "Dalal",
+   "year": "2025",
+   "title": "A systematic review of deep learning-based object detection in agriculture: methods, challenges, and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.aiia.2026.08.003_bb0045",
+   "doi": "",
+   "author": "El Hariri",
+   "year": "2014",
+   "title": "Automated ripeness assessment system of tomatoes using PCA and SVM techniques",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.aiia.2026.08.003_bb0050",
+   "doi": "10.1016/j.eswa.2014.09.057",
+   "author": "El-Bendary",
+   "year": "2015",
+   "title": "Using machine learning techniques for evaluating tomato ripeness",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.aiia.2026.08.003_bb0055",
+   "doi": "10.1016/j.compag.2015.05.021",
+   "author": "Gongal",
+   "year": "2015",
+   "title": "Sensors and systems for fruit detection and localization: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.aiia.2026.08.003_bb0060",
+   "doi": "10.1007/s11694-023-02349-x",
+   "author": "Goyal",
+   "year": "2024",
+   "title": "Tomato ripeness and shelf-life prediction system using machine learning",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.aiia.2026.08.003_bb0065",
+   "doi": "10.3390/smartcities4040077",
+   "author": "Hurst",
+   "year": "2021",
+   "title": "Augmented reality in precision farming: concepts and applications",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.aiia.2026.08.003_bb0070",
+   "doi": "10.1016/j.compag.2018.08.039",
+   "author": "Huuskonen",
+   "year": "2018",
+   "title": "Soil sampling with drones and augmented reality in precision agriculture",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.aiia.2026.08.003_bb0075",
+   "doi": "10.1016/j.aac.2022.10.001",
+   "author": "Javaid",
+   "year": "2023",
+   "title": "Understanding the potential applications of artificial intelligence in agriculture sector",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.aiia.2026.08.003_bb0080",
+   "doi": "",
+   "author": "Kaizu",
+   "year": "2012",
+   "title": "Development of a tractor navigation system using augmented reality",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.aiia.2026.08.003_bb0085",
+   "doi": "10.3390/agriculture15131351",
+   "author": "Khan",
+   "year": "2025",
+   "title": "Object detection in agriculture: a comprehensive review of methods, applications, challenges, and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.aiia.2026.08.003_bb0090",
+   "doi": "",
+   "author": "Khanam",
+   "year": "2024",
+   "title": "YOLOv11: an overview of the key architectural enhancements",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.aiia.2026.08.003_bb0095",
+   "doi": "",
+   "author": "Lachhwani",
+   "year": "2022",
+   "title": "Augmented reality in agriculture",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.aiia.2026.08.003_bb0100",
+   "doi": "",
+   "author": "Lei",
+   "year": "2025",
+   "title": "YOLOv13: real-time object detection with hypergraph-enhanced adaptive visual perception",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.aiia.2026.08.003_bb0105",
+   "doi": "",
+   "author": "Li",
+   "year": "2023",
+   "title": "SCConv: spatial and channel reconstruction convolution for feature redundancy",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.aiia.2026.08.003_bb0110",
+   "doi": "",
+   "author": "Lin",
+   "year": "2017",
+   "title": "Feature pyramid networks for object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.aiia.2026.08.003_bb0115",
+   "doi": "",
+   "author": "Ma",
+   "year": "2018",
+   "title": "ShuffleNet V2: Practical guidelines for efficient CNN architecture design",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.aiia.2026.08.003_bb0120",
+   "doi": "10.3390/s20102984",
+   "author": "Mu",
+   "year": "2020",
+   "title": "Intact detection of highly occluded immature tomatoes on plants using deep learning techniques",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.aiia.2026.08.003_bb0125",
+   "doi": "10.1016/j.measurement.2024.114117",
+   "author": "Qi",
+   "year": "2024",
+   "title": "An improved framework based on tracking-by-detection for simultaneous estimation of yield and maturity level in cherry tomatoes",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.aiia.2026.08.003_bb0130",
+   "doi": "",
+   "author": "Roopa",
+   "year": "2022",
+   "title": "Leaf's diseases and its characteristics visualization using augmented reality",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.aiia.2026.08.003_bb0135",
+   "doi": "10.26555/jifo.v16i1.a21985",
+   "author": "Septiarini",
+   "year": "2022",
+   "title": "Image processing for maturity classification of tomato using Otsu and Manhattan distance methods",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.aiia.2026.08.003_bb0140",
+   "doi": "",
+   "author": "Shankar",
+   "year": "2024",
+   "title": "Edge AI: a comprehensive survey of technologies, applications, and challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.aiia.2026.08.003_bb0145",
+   "doi": "10.1007/s40974-017-0074-7",
+   "author": "Singh",
+   "year": "2017",
+   "title": "Traditional agriculture: a climate-smart approach for sustainable food production",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.aiia.2026.08.003_bb0150",
+   "doi": "10.3390/agronomy12071638",
+   "author": "Su",
+   "year": "2022",
+   "title": "Tomato maturity classification based on SE-YOLOv3-MobileNetV1 network under nature greenhouse environment",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.aiia.2026.08.003_bb0155",
+   "doi": "10.1007/s11694-022-01394-2",
+   "author": "Sugino",
+   "year": "2022",
+   "title": "Effect of transportation temperature on tomato fruit quality: chilling injury and relationship between mass loss and a* values",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.aiia.2026.08.003_bb0160",
+   "doi": "",
+   "author": "Tian",
+   "year": "2025",
+   "title": "YOLOv12: attention-centric real-time object detectors",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.aiia.2026.08.003_bb0165",
+   "doi": "10.1109/access.2021.3100369",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Adaptive feature pyramid networks for object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.aiia.2026.08.003_bb0170",
+   "doi": "10.3390/app142311111",
+   "author": "Wang",
+   "year": "2024",
+   "title": "A method for detecting tomato maturity based on deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.aiia.2026.08.003_bb0175",
+   "doi": "10.3390/s22218333",
+   "author": "Xie",
+   "year": "2022",
+   "title": "Trends of augmented reality for Agri-food applications",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.aiia.2026.08.003_bb0180",
+   "doi": "",
+   "author": "Xiong",
+   "year": "2021",
+   "title": "MobileDets: searching for object detection architectures for mobile accelerators",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.aiia.2026.08.003_bb0185",
+   "doi": "10.3390/agronomy13071824",
+   "author": "Yang",
+   "year": "2023",
+   "title": "A lightweight YOLOv8 tomato detection algorithm combining feature enhancement and attention",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.aiia.2026.08.003_bb0190",
+   "doi": "",
+   "author": "Yang",
+   "year": "2024",
+   "title": "Multi-branch auxiliary fusion YOLO with re-parameterization heterogeneous convolutional for accurate object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.aiia.2026.08.003_bb0195",
+   "doi": "10.3390/horticulturae11010015",
+   "author": "Yang",
+   "year": "2024",
+   "title": "A method for tomato ripeness recognition and detection based on an improved YOLOv8 model",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.aiia.2026.08.003_bb0200",
+   "doi": "10.1016/j.compag.2022.107582",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "Verification of improved YOLOX model in detection of greenhouse crop organs: considering tomato as example",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.aiia.2026.08.003_bb0205",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "Depth information assisted collaborative mutual promotion network for single image dehazing",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2565639579",
+   "doi": "10.1109/cvpr.2017.106",
+   "title": "Feature Pyramid Networks for Object Detection",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tsung-Yi Lin",
+    "Piotr Dollár",
+    "Ross Girshick",
+    "Kaiming He",
+    "Bharath Hariharan",
+    "Serge Belongie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883780447",
+   "doi": "10.1007/978-3-030-01264-9_8",
+   "title": "ShuffleNet V2: Practical Guidelines for Efficient CNN Architecture Design",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ningning Ma",
+    "Xiangyu Zhang",
+    "Hai-Tao Zheng",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404303854",
+   "doi": "10.48550/arxiv.2410.17725",
+   "title": "YOLOv11: An Overview of the Key Architectural Enhancements",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rahima Khanam",
+    "Muhammad Hussain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765793020",
+   "doi": "10.1109/wacv.2018.00097",
+   "title": "Grad-CAM++: Generalized Gradient-Based Visual Explanations for Deep Convolutional Networks",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aditya Chattopadhay",
+    "Anirban Sarkar",
+    "Prantik Howlader",
+    "Vineeth Nallure Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407759488",
+   "doi": "10.52202/085713-2627",
+   "title": "YOLOv12: Attention-Centric Real-Time Object Detectors",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yunjie Tian",
+    "Qixiang Ye",
+    "David Doermann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307486628",
+   "doi": "10.1016/j.aac.2022.10.001",
+   "title": "Understanding the potential applications of Artificial Intelligence in Agriculture Sector",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mohd Javaid",
+    "Abid Haleem",
+    "Ibrahim Haleem Khan",
+    "Rajiv Suman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386071462",
+   "doi": "10.1109/cvpr52729.2023.00596",
+   "title": "SCConv: Spatial and Channel Reconstruction Convolution for Feature Redundancy",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiafeng Li",
+    "Ying Wen",
+    "Lianghua He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185377372",
+   "doi": "10.3390/agriculture11080707",
+   "title": "Review on Convolutional Neural Network (CNN) Applied to Plant Leaf Disease Classification",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinzhu Lu",
+    "Lijuan Tan",
+    "Huanyu Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212812504",
+   "doi": "10.3390/computers11020028",
+   "title": "An Overview of Augmented Reality",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fabio Arena",
+    "Mario Collotta",
+    "Giovanni Pau",
+    "Francesco Termine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2396098103",
+   "doi": "10.1016/j.compag.2015.05.021",
+   "title": "Sensors and systems for fruit detection and localization: A review",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Aleana Gongal",
+    "Suraj Amatya",
+    "Manoj Karkee",
+    "Q. Zhang",
+    "K. Lewis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2750970844",
+   "doi": "10.1007/s40974-017-0074-7",
+   "title": "Traditional agriculture: a climate-smart approach for sustainable food production",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rinku Singh",
+    "Gopal Shankar Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383695095",
+   "doi": "10.3390/agronomy13071824",
+   "title": "A Lightweight YOLOv8 Tomato Detection Algorithm Combining Feature Enhancement and Attention",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guoliang Yang",
+    "Jixiang Wang",
+    "Ziling Nie",
+    "Hao Yang",
+    "Shuaiying Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2892203049",
+   "doi": "10.1016/j.compag.2018.08.039",
+   "title": "Soil sampling with drones and augmented reality in precision agriculture",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Janna Huuskonen",
+    "Timo Oksanen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402704549",
+   "doi": "10.1109/cvpr52733.2024.00275",
+   "title": "Depth Information Assisted Collaborative Mutual Promotion Network for Single Image Dehazing",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yafei Zhang",
+    "Shen Zhou",
+    "Huafeng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404001958",
+   "doi": "10.1007/978-981-97-8858-3_34",
+   "title": "Multi-branch Auxiliary Fusion YOLO with Re-parameterization Heterogeneous Convolutional for Accurate Object Detection",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhiqiang Yang",
+    "Qiu Guan",
+    "Keer Zhao",
+    "Jianmin Yang",
+    "Xinli Xu",
+    "Haixia Long",
+    "Ying Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168643403",
+   "doi": "10.1109/cvpr46437.2021.00382",
+   "title": "MobileDets: Searching for Object Detection Architectures for Mobile Accelerators",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yunyang Xiong",
+    "Hanxiao Liu",
+    "Suyog Gupta",
+    "Berkin Akin",
+    "Gabriel Bender",
+    "Yongzhe Wang",
+    "Pieter-Jan Kindermans",
+    "Mingxing Tan",
+    "Vikas Singh",
+    "Bo Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411606265",
+   "doi": "10.3390/agriculture15131351",
+   "title": "ObjectDetection in Agriculture: A Comprehensive Review of Methods, Applications, Challenges, and Future Directions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zohaib Khan",
+    "Yue Shen",
+    "Hui Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410505457",
+   "doi": "10.32604/cmc.2025.066056",
+   "title": "A Systematic Review of Deep Learning-Based Object Detection in Agriculture: Methods, Challenges, and Future Directions",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mukesh Dalal",
+    "Payal Mittal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072600888",
+   "doi": "10.1016/j.eswa.2014.09.057",
+   "title": "Using machine learning techniques for evaluating tomato ripeness",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nashwa El-Bendary",
+    "Esraa Elhariri",
+    "Aboul Ella Hassanien",
+    "Amr Ahmed Badr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998303855",
+   "doi": "10.1079/9781780641935.0001",
+   "title": "The global tomato industry.",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J.M. Costa",
+    "E. Heuvelink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3026754942",
+   "doi": "10.3390/s20102984",
+   "title": "Intact Detection of Highly Occluded Immature Tomatoes on Plants Using Deep Learning Techniques",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yue Mu",
+    "Tai-Shen Chen",
+    "S. Ninomiya",
+    "Wei Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3019139886",
+   "doi": "10.1016/j.heliyon.2020.e03749",
+   "title": "Assessment on post-harvest losses of tomato (Lycopersicon esculentem Mill.) in selected districts of East Shewa Zone of Ethiopia using a commodity system analysis methodology",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gezai Abera",
+    "Ali Mohammed Ibrahim",
+    "Sirawdink Fikreyesus Forsido",
+    "Chala G. Kuyu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3183430731",
+   "doi": "10.1109/access.2021.3100369",
+   "title": "Adaptive Feature Pyramid Networks for Object Detection",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chengyang Wang",
+    "Caiming Zhong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3215302686",
+   "doi": "10.3390/smartcities4040077",
+   "title": "Augmented Reality in Precision Farming: Concepts and Applications",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William Hurst",
+    "Frida Ruiz Mendoza",
+    "Bedir Tekinerdoğan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4284959810",
+   "doi": "10.3390/agronomy12071638",
+   "title": "Tomato Maturity Classification Based on SE-YOLOv3-MobileNetV1 Network under Nature Greenhouse Environment",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fei Su",
+    "Yanping Zhao",
+    "Guanghui Wang",
+    "Pingzeng Liu",
+    "Yinfa Yan",
+    "Linlu Zu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403864611",
+   "doi": "10.1109/acet61898.2024.10730112",
+   "title": "Edge AI: A Comprehensive Survey of Technologies, Applications, and Challenges",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vasuki Shankar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391617638",
+   "doi": "10.1007/s11694-023-02349-x",
+   "title": "Tomato ripeness and shelf-life prediction system using machine learning",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kashish Goyal",
+    "Parteek Kumar",
+    "Karun Verma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386418067",
+   "doi": "10.3390/s23177639",
+   "title": "Real-Time Detection of Strawberry Ripeness Using Augmented Reality and Deep Learning",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jackey J. K. Chai",
+    "Jun‐Li Xu",
+    "Carol O’Sullivan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401414391",
+   "doi": "10.1109/icra57147.2024.10610454",
+   "title": "AHPPEBot: Autonomous Robot for Tomato Harvesting based on Phenotyping and Pose Estimation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xingxu Li",
+    "Nan Ma",
+    "Yiheng Han",
+    "Shun Kun Yang",
+    "Siyi Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199024160",
+   "doi": "10.1016/j.compag.2021.106450",
+   "title": "Detecting ripe fruits under natural occlusion and illumination conditions",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiqing Chen",
+    "Jiahua Wu",
+    "Zhikui Wang",
+    "Hu Qiang",
+    "Ganwei Cai",
+    "Chengzhi Tan",
+    "Chaoyang Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313567973",
+   "doi": "10.1016/j.compag.2022.107582",
+   "title": "Verification of improved YOLOX model in detection of greenhouse crop organs: Considering tomato as example",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fujie Zhang",
+    "Zhiyuan Lv",
+    "Huixin Zhang",
+    "Jia Guo",
+    "Jian Wang",
+    "Tiangang Lu",
+    "Lili Zhangzhong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404863449",
+   "doi": "10.3390/app142311111",
+   "title": "A Method for Detecting Tomato Maturity Based on Deep Learning",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Song Wang",
+    "Jianxia Xiang",
+    "Chen Daqing",
+    "Cong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390619974",
+   "doi": "10.1016/j.measurement.2024.114117",
+   "title": "An improved framework based on tracking-by-detection for simultaneous estimation of yield and maturity level in cherry tomatoes",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhongxian Qi",
+    "Wenqiang Zhang",
+    "Ting Yuan",
+    "Jiacheng Rong",
+    "Wanjia Hua",
+    "Zhiqin Zhang",
+    "Xue Deng",
+    "Junxiong Zhang",
+    "Li Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405833970",
+   "doi": "10.3390/horticulturae11010015",
+   "title": "A Method for Tomato Ripeness Recognition and Detection Based on an Improved YOLOv8 Model",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhanshuo Yang",
+    "Yaxian Li",
+    "Qiyu Han",
+    "Haoming Wang",
+    "Chunjiang Li",
+    "Zhandong Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307940636",
+   "doi": "10.3390/s22218333",
+   "title": "Trends of Augmented Reality for Agri-Food Applications",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junhao Xie",
+    "Jackey J. K. Chai",
+    "Carol O’Sullivan",
+    "Jun‐Li Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417528713",
+   "doi": "10.26389/ajsrp.k091025",
+   "title": "Edge AI for Real-Time Vision: Challenges, Limitations, and Future Research Directions",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zamo Rzgar Ahmed"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2037702027",
+   "doi": "10.1016/s1881-8366(12)80021-8",
+   "title": "Development of a Tractor Navigation System Using Augmented Reality",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yutaka Kaizu",
+    "Jong‐Min Choi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2495078017",
+   "doi": "10.4018/978-1-4666-6030-4.ch006",
+   "title": "Automated Ripeness Assessment System of Tomatoes Using PCA and SVM Techniques",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Esraa Elhariri",
+    "Nashwa El-Bendary",
+    "Aboul Ella Hassanien",
+    "Amr Ahmed Badr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224255724",
+   "doi": "10.1007/s11694-022-01394-2",
+   "title": "Effect of transportation temperature on tomato fruit quality: chilling injury and relationship between mass loss and a*values",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Naoki Sugino",
+    "Takashi Watanabe",
+    "H. Kitazawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312545913",
+   "doi": "10.26555/jifo.v16i1.a21985",
+   "title": "Image processing for maturity classification of tomato using otsu and manhattan distance methods",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Anindita Septiarini",
+    "Hamdani Hamdani",
+    "Muhammad Sofian Sauri",
+    "Joan Angelina Widians"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327774090",
+   "doi": "10.1109/iihc55949.2022.10059707",
+   "title": "Augmented Reality in Agriculture",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ritu Lachhwani",
+    "Avinash Aslekar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320801831",
+   "doi": "10.1109/iccst55948.2022.10040474",
+   "title": "Leaf's Diseases and Its Characteristics Visualization using Augmented Reality",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. Roopa",
+    "Sanjay Kumar Bose"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1728 @@
+{
+ "doi": "10.1016/j.metrad.2026.100249",
+ "key": "10.1016_j.metrad.2026.100249",
+ "field": "computer-science",
+ "journal": "Meta-Radiology",
+ "title": "ClinicalGated: Gait video classification of adult spinal deformity as a potential functional adjunct to spinal imaging",
+ "publication_date": "2026-10-29",
+ "authors": [
+  "Kaixu Chen",
+  "Zihang Xie",
+  "Weihang You",
+  "Tomoyuki Asada",
+  "Kousei Miura",
+  "Hideki Kadone",
+  "Naoya Kikuchi",
+  "Yasuhiro Homma",
+  "Masashi Yamazaki",
+  "Itaru Kitahara",
+  "Yoshihiro Kuroda"
+ ],
+ "openalex_id": "https://openalex.org/W7224356214",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7224356214.pdf",
+ "words": 11302,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.metrad.2026.100249_bib1",
+   "doi": "10.22603/ssrr.2024-0028",
+   "author": "Asano",
+   "year": "2024",
+   "title": "Dynamic alignment changes of the spine, pelvis, and lower limbs during gait analyzed using inertial motion capture in patients with adult spinal deformity",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.metrad.2026.100249_bib2",
+   "doi": "10.1186/1743-0003-3-4",
+   "author": "Baker",
+   "year": "2006",
+   "title": "Gait analysis methods in rehabilitation",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.metrad.2026.100249_bib3",
+   "doi": "",
+   "author": "Chao",
+   "year": "2019",
+   "title": "GaitSet: regarding gait as a set for cross-view gait recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.metrad.2026.100249_bib4",
+   "doi": "",
+   "author": "Feichtenhofer",
+   "year": "2019",
+   "title": "SlowFast networks for video recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.metrad.2026.100249_bib5",
+   "doi": "10.1038/s41598-021-97358-5",
+   "author": "Miura",
+   "year": "2021",
+   "title": "The fatty degeneration of the lumbar erector spinae muscles affects dynamic spinal compensation ability during gait in adult spinal deformity",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.metrad.2026.100249_bib6",
+   "doi": "10.3390/jcm11195871",
+   "author": "Asada",
+   "year": "2022",
+   "title": "Can proximal junctional kyphosis after surgery for adult spinal deformity be predicted by preoperative dynamic sagittal alignment change with 3D gait analysis? A case–control study",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.metrad.2026.100249_bib8",
+   "doi": "",
+   "author": "Hu",
+   "year": "2018",
+   "title": "Squeeze-and-excitation networks",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.metrad.2026.100249_bib9",
+   "doi": "",
+   "author": "Vaswani",
+   "year": "2017",
+   "title": "Attention is all you need",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.metrad.2026.100249_bib10",
+   "doi": "",
+   "author": "Chen",
+   "year": "2026",
+   "title": "A clinical knowledge-guided attention framework for gait-based adult spinal deformity diagnosis",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.metrad.2026.100249_bib11",
+   "doi": "",
+   "author": "Karpathy",
+   "year": "2014",
+   "title": "Large-scale video classification with convolutional neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.metrad.2026.100249_bib12",
+   "doi": "",
+   "author": "Feichtenhofer",
+   "year": "2016",
+   "title": "Convolutional two-stream network fusion for video action recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.metrad.2026.100249_bib13",
+   "doi": "10.1109/msp.2017.2738401",
+   "author": "Ramachandram",
+   "year": "2017",
+   "title": "Deep multimodal learning: a survey on recent advances and trends",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.metrad.2026.100249_bib14",
+   "doi": "",
+   "author": "Kendall",
+   "year": "2018",
+   "title": "Multi-task learning using uncertainty to weigh losses for scene geometry and semantics",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.metrad.2026.100249_bib15",
+   "doi": "",
+   "author": "Tran",
+   "year": "2015",
+   "title": "Learning spatiotemporal features with 3D convolutional networks",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.metrad.2026.100249_bib16",
+   "doi": "",
+   "author": "Carreira",
+   "year": "2017",
+   "title": "Quo vadis, action recognition? A new model and the kinetics dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.metrad.2026.100249_bib17",
+   "doi": "",
+   "author": "Tran",
+   "year": "2018",
+   "title": "A closer look at spatiotemporal convolutions for action recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.metrad.2026.100249_bib18",
+   "doi": "",
+   "author": "Hara",
+   "year": "2018",
+   "title": "Can spatiotemporal 3D CNNs retrace the history of 2D CNNs and ImageNet?",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.metrad.2026.100249_bib19",
+   "doi": "",
+   "author": "Deng",
+   "year": "2009",
+   "title": "ImageNet: a large-scale hierarchical image database",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.metrad.2026.100249_bib20",
+   "doi": "",
+   "author": "Simonyan",
+   "year": "2014",
+   "title": "Two-stream convolutional networks for action recognition in videos",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.metrad.2026.100249_bib21",
+   "doi": "",
+   "author": "Wang",
+   "year": "2018",
+   "title": "Non-local neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.metrad.2026.100249_bib22",
+   "doi": "",
+   "author": "Arnab",
+   "year": "2021",
+   "title": "ViViT: a video vision transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.metrad.2026.100249_bib23",
+   "doi": "",
+   "author": "Bertasius",
+   "year": "2021",
+   "title": "Is space-time attention all you need for video understanding?",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.metrad.2026.100249_bib24",
+   "doi": "",
+   "author": "Kay",
+   "year": "2017",
+   "title": "The kinetics human action video dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.metrad.2026.100249_bib25",
+   "doi": "10.3389/fnins.2023.1278584",
+   "author": "Chen",
+   "year": "2023",
+   "title": "Two-stage video-based convolutional neural networks for adult spinal deformity classification",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.metrad.2026.100249_bib26",
+   "doi": "10.1109/access.2024.3479165",
+   "author": "Chen",
+   "year": "2024",
+   "title": "PhaseMix: a periodic motion fusion method for adult spinal deformity classification",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.metrad.2026.100249_bib27",
+   "doi": "10.7717/peerj.12995",
+   "author": "Wade",
+   "year": "2022",
+   "title": "Applications and limitations of current markerless motion capture methods for clinical gait biomechanics",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.metrad.2026.100249_bib28",
+   "doi": "10.1007/s00586-020-06312-y",
+   "author": "Miura",
+   "year": "2020",
+   "title": "Thoracic kyphosis and pelvic anteversion in patients with adult spinal deformity increase while walking: analyses of dynamic alignment change using a three-dimensional gait motion analysis system",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.metrad.2026.100249_bib29",
+   "doi": "10.1007/s00586-016-4648-4",
+   "author": "Shiba",
+   "year": "2016",
+   "title": "Dynamic global sagittal alignment evaluated by three-dimensional gait analysis in patients with degenerative lumbar kyphoscoliosis",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.metrad.2026.100249_bib30",
+   "doi": "10.1016/j.gaitpost.2021.06.003",
+   "author": "Kawkabani",
+   "year": "2021",
+   "title": "Gait kinematic alterations in subjects with adult spinal deformity and their radiological determinants",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.metrad.2026.100249_bib31",
+   "doi": "10.5435/00124635-201212000-00004",
+   "author": "Sharan",
+   "year": "2012",
+   "title": "Dropped head syndrome: etiology and management",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.metrad.2026.100249_bib32",
+   "doi": "10.1371/journal.pcbi.1008935",
+   "author": "Stenum",
+   "year": "2021",
+   "title": "Two-dimensional video-based analysis of human gait using pose estimation",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.metrad.2026.100249_bib33",
+   "doi": "10.1038/s41467-020-17807-z",
+   "author": "Kidziński",
+   "year": "2020",
+   "title": "Deep neural networks enable quantitative movement analysis using single-camera videos",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.metrad.2026.100249_bib34",
+   "doi": "",
+   "author": "Woo",
+   "year": "2018",
+   "title": "CBAM: convolutional block attention module",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.metrad.2026.100249_bib35",
+   "doi": "",
+   "author": "Dosovitskiy",
+   "year": "2021",
+   "title": "An image is worth 16x16 words: transformers for image recognition at scale",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.metrad.2026.100249_bib36",
+   "doi": "",
+   "author": "Arevalo",
+   "year": "2017",
+   "title": "Gated multimodal units for information fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.metrad.2026.100249_bib37",
+   "doi": "",
+   "author": "Perez",
+   "year": "2018",
+   "title": "FiLM: visual reasoning with a general conditioning layer",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.metrad.2026.100249_bib38",
+   "doi": "",
+   "author": "Choutas",
+   "year": "2018",
+   "title": "PoTion: pose MoTion representation for action recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.metrad.2026.100249_bib39",
+   "doi": "",
+   "author": "Duan",
+   "year": "2022",
+   "title": "Revisiting skeleton-based action recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.metrad.2026.100249_bib40",
+   "doi": "",
+   "author": "Baradel",
+   "year": "2018",
+   "title": "Glimpse clouds: human activity recognition from unstructured feature points",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.metrad.2026.100249_bib41",
+   "doi": "10.1016/j.metrad.2024.100070",
+   "author": "Liu",
+   "year": "2024",
+   "title": "MCFCN: multi-Scale capsule-weighted fusion classification network for lung disease classification based on chest CT scans",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.metrad.2026.100249_bib42",
+   "doi": "10.1016/j.metrad.2025.100183",
+   "author": "Zhao",
+   "year": "2025",
+   "title": "Transformer-based integration of radiomics and deep learning for differentiating lipid-poor adrenal adenomas from malignant tumors",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.metrad.2026.100249_bib43",
+   "doi": "10.1109/tmi.2017.2743464",
+   "author": "Oktay",
+   "year": "2018",
+   "title": "Anatomically constrained neural networks (ACNNs): application to cardiac image enhancement and segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.metrad.2026.100249_bib44",
+   "doi": "10.1016/j.media.2019.01.012",
+   "author": "Schlemper",
+   "year": "2019",
+   "title": "Attention gated networks: learning to leverage salient regions in medical images",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.metrad.2026.100249_bib45",
+   "doi": "10.1109/tmi.2022.3146973",
+   "author": "Wang",
+   "year": "2022",
+   "title": "Follow my eye: using gaze to supervise computer-aided diagnosis",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.metrad.2026.100249_bib46",
+   "doi": "",
+   "author": "Saab",
+   "year": "2021",
+   "title": "Observational supervision for medical image classification using gaze data",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.metrad.2026.100249_bib47",
+   "doi": "",
+   "author": "Cao",
+   "year": "2017",
+   "title": "Realtime multi-person 2D pose estimation using part affinity fields",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.metrad.2026.100249_bib48",
+   "doi": "",
+   "author": "Sun",
+   "year": "2019",
+   "title": "Deep high-resolution representation learning for human pose estimation",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.metrad.2026.100249_bib49",
+   "doi": "",
+   "author": "Ronneberger",
+   "year": "2015",
+   "title": "U-Net: convolutional networks for biomedical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.metrad.2026.100249_bib50",
+   "doi": "",
+   "author": "Milletari",
+   "year": "2016",
+   "title": "V-Net: fully convolutional neural networks for volumetric medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.metrad.2026.100249_bib51",
+   "doi": "",
+   "author": "Bjřrkeli",
+   "year": "2025",
+   "title": "Multi-task glioma segmentation and IDH mutation and 1p19q codeletion classification via a deep learning model on multimodal MRI",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.metrad.2026.100249_bib52",
+   "doi": "",
+   "author": "Zhou",
+   "year": "2016",
+   "title": "Learning deep features for discriminative localization",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.metrad.2026.100249_bib53",
+   "doi": "",
+   "author": "Selvaraju",
+   "year": "2017",
+   "title": "Grad-CAM: visual explanations from deep networks via gradient-based localization",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.metrad.2026.100249_bib54",
+   "doi": "",
+   "author": "Judd",
+   "year": "2009",
+   "title": "Learning to predict where humans look",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.metrad.2026.100249_bib55",
+   "doi": "10.1109/tpami.2018.2815601",
+   "author": "Bylinskii",
+   "year": "2019",
+   "title": "What do different evaluation metrics tell Us about saliency models?",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.metrad.2026.100249_bib56",
+   "doi": "",
+   "author": "Chen",
+   "year": "2026",
+   "title": "FilterNet: a filtered gait motion fusion network for classifying adult spinal deformity",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.metrad.2026.100249_bib57",
+   "doi": "10.1117/1.jmi.13.5.054002",
+   "author": "Chen",
+   "year": "2026",
+   "title": "Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.metrad.2026.100249_bib58",
+   "doi": "",
+   "author": "Tsukumo",
+   "year": "2025",
+   "title": "Spinal disease classification using deep learning on dual-view videos",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.metrad.2026.100249_bib59",
+   "doi": "",
+   "author": "Liu",
+   "year": "2026",
+   "title": "Data-efficient spinal disease classification via fusion of explicit part-aware shape subspace features and implicit learned features",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.metrad.2026.100249_bib60",
+   "doi": "",
+   "author": "Jocher",
+   "year": "2023",
+   "title": "Ultralytics YOLOv8",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.metrad.2026.100249_bib61",
+   "doi": "",
+   "author": "Ioffe",
+   "year": "2015",
+   "title": "Batch normalization: accelerating deep network training by reducing internal covariate shift",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.metrad.2026.100249_bib62",
+   "doi": "",
+   "author": "Kingma",
+   "year": "2015",
+   "title": "Adam: a method for stochastic optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.metrad.2026.100249_bib63",
+   "doi": "",
+   "author": "Loshchilov",
+   "year": "2017",
+   "title": "SGDR: stochastic gradient descent with warm restarts",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.metrad.2026.100249_bib64",
+   "doi": "",
+   "author": "Lin",
+   "year": "2017",
+   "title": "Focal loss for dense object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.metrad.2026.100249_bib65",
+   "doi": "",
+   "author": "Paszke",
+   "year": "2019",
+   "title": "PyTorch: an imperative style, high-performance deep learning library",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.metrad.2026.100249_bib66",
+   "doi": "",
+   "author": "He",
+   "year": "2016",
+   "title": "Deep residual learning for image recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.metrad.2026.100249_bib67",
+   "doi": "",
+   "author": "Yan",
+   "year": "2018",
+   "title": "Spatial temporal graph convolutional networks for skeleton-based action recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.metrad.2026.100249_bib68",
+   "doi": "",
+   "author": "Mutegeki",
+   "year": "2020",
+   "title": "A CNN-LSTM approach to human activity recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.metrad.2026.100249_bib69",
+   "doi": "10.1371/journal.pone.0267851",
+   "author": "Fraiwan",
+   "year": "2022",
+   "title": "Using deep transfer learning to detect scoliosis and spondylolisthesis from x-ray images",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.metrad.2026.100249_bib70",
+   "doi": "",
+   "author": "Fraiwan",
+   "year": "2022",
+   "title": "A dataset of scoliosis, spondylolisthesis, and normal vertebrae X-ray images",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.metrad.2026.100249_bib71",
+   "doi": "",
+   "author": "Masood",
+   "year": "2026",
+   "title": "LSMA-PQR: Lumbar spine Multi-view annotations with pfirrmann grading, quantitative measurements and structured radiological reports",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.metrad.2026.100249_bib72",
+   "doi": "",
+   "author": "Sudirman",
+   "year": "2019",
+   "title": "Lumbar spine MRI dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.metrad.2026.100249_bib73",
+   "doi": "10.1186/s13018-019-1323-6",
+   "author": "Sun",
+   "year": "2019",
+   "title": "Correlation between multifidus muscle atrophy, spinopelvic parameters, and severity of deformity in patients with adult degenerative scoliosis: the parallelogram effect of LMA on the diagonal through the apical vertebra",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "10.1016/j.metrad.2026.100249_bib74",
+   "doi": "10.21037/qims-22-222",
+   "author": "Kiram",
+   "year": "2022",
+   "title": "The role of paraspinal muscle degeneration in coronal imbalance in patients with degenerative scoliosis",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "10.1016/j.metrad.2026.100249_bib75",
+   "doi": "10.1002/jmri.21321",
+   "author": "Liu",
+   "year": "2008",
+   "title": "MR analysis of regional brain volume in adolescent idiopathic scoliosis: neurological manifestation of a systemic disease",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2194775991",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaiming He",
+    "Xiangyu Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964121744",
+   "doi": "",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "D.P. Kingma",
+    "L.J. Ba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108598243",
+   "doi": "10.1109/cvpr.2009.5206848",
+   "title": "ImageNet: A large-scale hierarchical image database",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jia Deng",
+    "Wei Dong",
+    "Richard Socher",
+    "Li-Jia Li",
+    "Kai Li",
+    "Li Fei-Fei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970971581",
+   "doi": "10.48550/arxiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Adam Paszke",
+    "Sam Gross",
+    "Francisco Massa",
+    "Adam K. Lerer",
+    "James Bradbury",
+    "Gregory Chanan",
+    "Trevor Killeen",
+    "Zeming Lin",
+    "Natalia E. Gimelshein",
+    "Luca Antiga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752782242",
+   "doi": "10.1109/cvpr.2018.00745",
+   "title": "Squeeze-and-Excitation Networks",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Hu",
+    "Li Shen",
+    "Gang Zheng Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1836465849",
+   "doi": "10.48550/arxiv.1502.03167",
+   "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sergey Ioffe",
+    "Christian Szegedy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963351448",
+   "doi": "10.1109/iccv.2017.324",
+   "title": "Focal Loss for Dense Object Detection",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tsung-Yi Lin",
+    "Priya Goyal",
+    "Ross Girshick",
+    "Kaiming He",
+    "Piotr Dollár"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962858109",
+   "doi": "10.1109/iccv.2017.74",
+   "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ramprasaath R. Selvaraju",
+    "Michael Cogswell",
+    "Abhishek Das",
+    "Ramakrishna Vedantam",
+    "Devi Parikh",
+    "Dhruv Batra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884585870",
+   "doi": "10.1007/978-3-030-01234-2_1",
+   "title": "CBAM: Convolutional Block Attention Module",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sanghyun Woo",
+    "Jongchan Park",
+    "Joon‐Young Lee",
+    "In So Kweon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119786062",
+   "doi": "",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952232639",
+   "doi": "10.48550/arxiv.1505.04597",
+   "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Olaf Ronneberger",
+    "Philipp Fischer",
+    "Thomas Brox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2432481613",
+   "doi": "10.1109/3dv.2016.79",
+   "title": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fausto Milletarì",
+    "Nassir Navab",
+    "Seyed‐Ahmad Ahmadi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2295107390",
+   "doi": "10.1109/cvpr.2016.319",
+   "title": "Learning Deep Features for Discriminative Localization",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bolei Zhou",
+    "Aditya Khosla",
+    "Àgata Lapedriza",
+    "Aude Oliva",
+    "Antonio B. Torralba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963091558",
+   "doi": "10.1109/cvpr.2018.00813",
+   "title": "Non-local Neural Networks",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaolong Wang",
+    "Ross Girshick",
+    "Abhinav Gupta",
+    "Kaiming He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2518108298",
+   "doi": "10.48550/arxiv.1608.03983",
+   "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ilya Loshchilov",
+    "Frank Hutter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2619082050",
+   "doi": "10.1109/cvpr.2017.502",
+   "title": "Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "João Carreira",
+    "Andrew Zisserman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1522734439",
+   "doi": "10.1109/iccv.2015.510",
+   "title": "Learning Spatiotemporal Features with 3D Convolutional Networks",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Du Tran",
+    "Lubomir D. Bourdev",
+    "Rob Fergus",
+    "Lorenzo Torresani",
+    "Manohar Paluri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156303437",
+   "doi": "10.48550/arxiv.1406.2199",
+   "title": "Two-Stream Convolutional Networks for Action Recognition in Videos",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Karen Simonyan",
+    "Andrew Zisserman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016053056",
+   "doi": "10.1109/cvpr.2014.223",
+   "title": "Large-Scale Video Classification with Convolutional Neural Networks",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andrej Karpathy",
+    "George D. Toderici",
+    "Sanketh Shetty",
+    "Thomas Leung",
+    "Rahul Sukthankar",
+    "Li Fei-Fei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2916798096",
+   "doi": "10.1109/cvpr.2019.00584",
+   "title": "Deep High-Resolution Representation Learning for Human Pose Estimation",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ke Sun",
+    "Bin Xiao",
+    "Dong Liu",
+    "Jingdong Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963076818",
+   "doi": "10.1609/aaai.v32i1.12328",
+   "title": "Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sijie Yan",
+    "Yuanjun Xiong",
+    "Dahua Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963677766",
+   "doi": "10.1109/cvpr.2018.00781",
+   "title": "Multi-task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Roberto Cipolla",
+    "Yarin Gal",
+    "Alex Kendall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990503944",
+   "doi": "10.1109/iccv.2019.00630",
+   "title": "SlowFast Networks for Video Recognition",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christoph Feichtenhofer",
+    "Haoqi Fan",
+    "Jitendra Malik",
+    "Kaiming He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2619947201",
+   "doi": "10.48550/arxiv.1705.06950",
+   "title": "The Kinetics Human Action Video Dataset",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Will Kay",
+    "João Carreira",
+    "Karen Simonyan",
+    "Brian Zhang",
+    "Chloe Hillier",
+    "Sudheendra Vijayanarasimhan",
+    "Fabio Viola",
+    "Tim Green",
+    "Trevor Back",
+    "Paul Natsev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963155035",
+   "doi": "10.1109/cvpr.2018.00675",
+   "title": "A Closer Look at Spatiotemporal Convolutions for Action Recognition",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Du Tran",
+    "Heng Wang",
+    "Lorenzo Torresani",
+    "Jamie Ray",
+    "Yann LeCun",
+    "Manohar Paluri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3147387781",
+   "doi": "10.1109/iccv48922.2021.00676",
+   "title": "ViViT: A Video Vision Transformer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anurag Arnab",
+    "Mostafa Dehghani",
+    "Georg Heigold",
+    "Chen Sun",
+    "Mario Lučić",
+    "Cordelia Schmid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126721948",
+   "doi": "10.48550/arxiv.2102.05095",
+   "title": "Is Space-Time Attention All You Need for Video Understanding?",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gedas Bertasius",
+    "Heng Wang",
+    "Lorenzo Torresani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2342662179",
+   "doi": "10.1109/cvpr.2016.213",
+   "title": "Convolutional Two-Stream Network Fusion for Video Action Recognition",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christoph Feichtenhofer",
+    "Axel J. Pinz",
+    "Andrew Zisserman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962934715",
+   "doi": "10.1109/cvpr.2018.00685",
+   "title": "Can Spatiotemporal 3D CNNs Retrace the History of 2D CNNs and ImageNet?",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kensho Hara",
+    "Hirokatsu Kataoka",
+    "Yutaka Satoh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888358068",
+   "doi": "10.1016/j.media.2019.01.012",
+   "title": "Attention gated networks: Learning to leverage salient regions in medical images",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jo Schlemper",
+    "Ozan Oktay",
+    "Michiel Schaap",
+    "Mattias P. Heinrich",
+    "Bernhard Kainz",
+    "Ben Glocker",
+    "Daniel Rueckert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1510835000",
+   "doi": "10.1109/iccv.2009.5459462",
+   "title": "Learning to predict where humans look",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tilke Judd",
+    "Krista A. Ehinger",
+    "Frédo Durand",
+    "Antonio B. Torralba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767290858",
+   "doi": "10.1109/msp.2017.2738401",
+   "title": "Deep Multimodal Learning: A Survey on Recent Advances and Trends",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dhanesh Ramachandram",
+    "Graham W. Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2336525740",
+   "doi": "10.1109/tpami.2018.2815601",
+   "title": "What Do Different Evaluation Metrics Tell Us About Saliency Models?",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zoya Bylinskii",
+    "Tilke Judd",
+    "Aude Oliva",
+    "Antonio B. Torralba",
+    "Frédo Durand"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2734498959",
+   "doi": "10.48550/arxiv.1709.07871",
+   "title": "FiLM: Visual Reasoning with a General Conditioning Layer",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ethan Perez",
+    "Florian Strub",
+    "Harm de Vries",
+    "Vincent Dumoulin",
+    "Aaron C. Courville"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587372848",
+   "doi": "10.48550/arxiv.1702.01992",
+   "title": "Gated Multimodal Units for Information Fusion",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John Arévalo",
+    "Thamar Solorio",
+    "Manuel Montes-y-Gómez",
+    "Fabio Augusto Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2620296437",
+   "doi": "10.1109/tmi.2017.2743464",
+   "title": "Anatomically Constrained Neural Networks (ACNNs): Application to Cardiac Image Enhancement and Segmentation",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ozan Oktay",
+    "Enzo Ferrante",
+    "Konstantinos Kamnitsas",
+    "Mattias P. Heinrich",
+    "Wenjia Bai",
+    "José Caballero",
+    "Stuart A. Cook",
+    "Antonio de Marvao",
+    "Timothy J. W. Dawes",
+    "Declan P. O’Regan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963301258",
+   "doi": "10.1609/aaai.v33i01.33018126",
+   "title": "GaitSet: Regarding Gait as a Set for Cross-View Gait Recognition",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hanqing Chao",
+    "Yiwei He",
+    "Junping Zhang",
+    "Jianfeng Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1823431077",
+   "doi": "10.1186/1743-0003-3-4",
+   "title": "Gait analysis methods in rehabilitation",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Richard J. Baker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017361427",
+   "doi": "10.1109/icaiic48513.2020.9065078",
+   "title": "A CNN-LSTM Approach to Human Activity Recognition",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ronald Mutegeki",
+    "Dong Seog Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3154625726",
+   "doi": "10.1371/journal.pcbi.1008935",
+   "title": "Two-dimensional video-based analysis of human gait using pose estimation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jan Stenum",
+    "Cristina Rossi",
+    "Ryan Thomas Roemmich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048912365",
+   "doi": "10.1038/s41467-020-17807-z",
+   "title": "Deep neural networks enable quantitative movement analysis using single-camera videos",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Łukasz Kidziński",
+    "Bryan Yang",
+    "Jennifer L. Hicks",
+    "Apoorva Rajagopal",
+    "Scott L. Delp",
+    "Michael Hunter Schwartz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789011059",
+   "doi": "10.1109/cvpr.2018.00056",
+   "title": "Glimpse Clouds: Human Activity Recognition from Unstructured Feature Points",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fabien Baradel",
+    "Christian Wolf",
+    "Julien Mille",
+    "Graham W. Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065210770",
+   "doi": "10.5435/00124635-201212000-00004",
+   "title": "Dropped Head Syndrome: Etiology and Management",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alok D. Sharan",
+    "David I. Kaye",
+    "Wilsa M.S. Charles Malveaux",
+    "Daniel K. Riew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2418310095",
+   "doi": "10.1007/s00586-016-4648-4",
+   "title": "Dynamic global sagittal alignment evaluated by three-dimensional gait analysis in patients with degenerative lumbar kyphoscoliosis",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yo Shiba",
+    "Hiroshi Taneichi",
+    "Satoshi Inami",
+    "Hiroshi Moridaira",
+    "Daisaku Takeuchi",
+    "Yutaka Nohara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204296065",
+   "doi": "10.1007/978-3-030-87196-3_56",
+   "title": "Observational Supervision for Medical Image Classification Using Gaze Data",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Khaled Kamal Saab",
+    "Sarah Hooper",
+    "Nimit S. Sohoni",
+    "Jupinder Parmar",
+    "Brian Pogatchnik",
+    "Sen Wu",
+    "Jared Dunnmon",
+    "Hongyang R. Zhang",
+    "Daniel L. Rubin",
+    "Christopher Ré"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139055152",
+   "doi": "10.1002/jmri.21321",
+   "title": "MR analysis of regional brain volume in adolescent idiopathic scoliosis: Neurological manifestation of a systemic disease",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tianming Liu",
+    "Chiu‐Wing Winnie Chu",
+    "Geoffrey S. Young",
+    "Kaiming Li",
+    "Benson H. Y. Yeung",
+    "Lei Guo",
+    "Gene Chi Wai Man",
+    "Wynnie W. M. Lam",
+    "Stephen T. C. Wong",
+    "Jack C. Y. Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3004135363",
+   "doi": "10.1007/s00586-020-06312-y",
+   "title": "Thoracic kyphosis and pelvic anteversion in patients with adult spinal deformity increase while walking: analyses of dynamic alignment change using a three-dimensional gait motion analysis system",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Masao Koda",
+    "Tetsuya Abe",
+    "Toru Funayama",
+    "Hiroshi Noguchi",
+    "Kentaro Mataki",
+    "Katsuya Nagashima",
+    "Hiroshi Kumagai",
+    "Yosuke Shibao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168717204",
+   "doi": "10.1016/j.gaitpost.2021.06.003",
+   "title": "Gait kinematic alterations in subjects with adult spinal deformity and their radiological determinants",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Georges Kaoukabani",
+    "Renée Maria Saliby",
+    "Mario Mekhael",
+    "Rami Rachkidi",
+    "Abir Massaad",
+    "Ismat B. Ghanem",
+    "Khalil E. Kharrat",
+    "Gaby E. Kreichati",
+    "Eddy Saad",
+    "Virginie Lafage"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3004098125",
+   "doi": "10.1186/s13018-019-1323-6",
+   "title": "Correlation between multifidus muscle atrophy, spinopelvic parameters, and severity of deformity in patients with adult degenerative scoliosis: the parallelogram effect of LMA on the diagonal through the apical vertebra",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiangyao Sun",
+    "Chao Kong",
+    "Tong-Tong Zhang",
+    "Shibao Lu",
+    "Wei Wang",
+    "Siyuan Sun",
+    "Ma-Chao Guo",
+    "Junzhe Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3158475444",
+   "doi": "10.1038/s41598-021-97358-5",
+   "title": "The fatty degeneration of the lumbar erector spinae muscles affects dynamic spinal compensation ability during gait in adult spinal deformity",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Tomoyuki Asada",
+    "Masao Koda",
+    "Toru Funayama",
+    "Hiroshi Takahashi",
+    "Hiroshi Noguchi",
+    "Kentaro Mataki",
+    "Yosuke Shibao",
+    "Kosuke Sato"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312245820",
+   "doi": "10.1109/cvpr52688.2022.00298",
+   "title": "Revisiting Skeleton-based Action Recognition",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haodong Duan",
+    "Yue Zhao",
+    "Kai Chen",
+    "Dahua Lin",
+    "Bo Dai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214681617",
+   "doi": "10.7717/peerj.12995",
+   "title": "Applications and limitations of current markerless motion capture methods for clinical gait biomechanics",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Logan Wade",
+    "Laurie Needham",
+    "Polly M. McGuigan",
+    "James Bilzon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210418316",
+   "doi": "10.1109/tmi.2022.3146973",
+   "title": "Follow My Eye: Using Gaze to Supervise Computer-Aided Diagnosis",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sheng Wang",
+    "Xi Ouyang",
+    "Tianming Liu",
+    "Qian Wang",
+    "Dinggang G. Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225270188",
+   "doi": "10.1371/journal.pone.0267851",
+   "title": "Using deep transfer learning to detect scoliosis and spondylolisthesis from x-ray images",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Fraiwan",
+    "Ziad Ali Audat",
+    "Luay Fraiwan",
+    "Tarek Manasreh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409972571",
+   "doi": "10.1016/j.metrad.2025.100152",
+   "title": "Multi-task glioma segmentation and IDH mutation and 1p19q codeletion classification via a deep learning model on multimodal MRI",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Erin Beate Bjørkeli",
+    "Morteza Esmaeili"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293216080",
+   "doi": "10.21037/qims-22-222",
+   "title": "The role of paraspinal muscle degeneration in coronal imbalance in patients with degenerative scoliosis",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Abdukahar Kiram",
+    "Zongshan Hu",
+    "Gene Chi Wai Man",
+    "Hongru Ma",
+    "Jie Li",
+    "Yanjie Xu",
+    "Zhikai Qian",
+    "Zezhang Zhu",
+    "Zhen Liu",
+    "Yong Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130393437",
+   "doi": "10.1109/iceic69189.2026.11386438",
+   "title": "FilterNet: A Filtered Gait Motion Fusion Network for Classifying Adult Spinal Deformity",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "KaiXu Chen",
+    "Tomoyuki Asada",
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Kotaro Sakashita",
+    "Takahiro Sunami",
+    "Masashi Yamazaki",
+    "Itaru Kitahara",
+    "Yoshihiro Kuroda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7148972757",
+   "doi": "10.1117/12.3083822",
+   "title": "A clinical knowledge-guided attention framework for gait-based adult spinal deformity diagnosis",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "KaiXu Chen",
+    "Tomoyuki Asada",
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Kotaro Sakashita",
+    "Takahiro Sunami",
+    "Masashi Yamazaki",
+    "Yoshihiro Kuroda",
+    "Itaru Kitahara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7220932608",
+   "doi": "10.1117/1.jmi.13.5.054002",
+   "title": "Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kaixu Chen",
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Naoya Kikuchi",
+    "Yasuhiro Homma",
+    "Masashi Yamazaki",
+    "Itaru Kitahara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414696271",
+   "doi": "10.1016/j.metrad.2025.100183",
+   "title": "Transformer-based integration of radiomics and deep learning for differentiating lipid-poor adrenal adenomas from malignant tumors",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kai Zhao",
+    "Zhongqi Sun",
+    "Hao Jiang",
+    "Zhixuan Zou",
+    "Qiong Wu",
+    "Yanjie Xin",
+    "Xiang-Ru Liu",
+    "Huijie Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4303709863",
+   "doi": "10.3390/jcm11195871",
+   "title": "Can Proximal Junctional Kyphosis after Surgery for Adult Spinal Deformity Be Predicted by Preoperative Dynamic Sagittal Alignment Change with 3D Gait Analysis? A Case–Control Study",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tomoyuki Asada",
+    "Kousei Miura",
+    "Masao Koda",
+    "Hideki Kadone",
+    "Toru Funayama",
+    "Hiroshi Takahashi",
+    "Hiroshi Noguchi",
+    "Yosuke Shibao",
+    "Kosuke Sato",
+    "Fumihiko Eto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389571133",
+   "doi": "10.3389/fnins.2023.1278584",
+   "title": "Two-stage video-based convolutional neural networks for adult spinal deformity classification",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaixu Chen",
+    "Tomoyuki Asada",
+    "Naoto Ienaga",
+    "Kousei Miura",
+    "Kotaro Sakashita",
+    "Takahiro Sunami",
+    "Hideki Kadone",
+    "Masashi Yamazaki",
+    "Yoshihiro Kuroda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399470211",
+   "doi": "10.22603/ssrr.2024-0028",
+   "title": "Dynamic Alignment Changes of the Spine, Pelvis, and Lower Limbs during Gait Analyzed Using Inertial Motion Capture in Patients with Adult Spinal Deformity",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Futoshi Asano",
+    "Satoshi Inami",
+    "Daisaku Takeuchi",
+    "Hiroshi Moridaira",
+    "Haruki Ueda",
+    "Hiromichi Aoki",
+    "Takuya Iimura",
+    "Hiroshi Taneichi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403331345",
+   "doi": "10.1109/access.2024.3479165",
+   "title": "PhaseMix: A Periodic Motion Fusion Method for Adult Spinal Deformity Classification",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaixu Chen",
+    "Jiayi Xu",
+    "Tomoyuki Asada",
+    "Kousei Miura",
+    "Kotaro Sakashita",
+    "Takahiro Sunami",
+    "Hideki Kadone",
+    "Masashi Yamazaki",
+    "Naoto Ienaga",
+    "Yoshihiro Kuroda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416961057",
+   "doi": "10.1109/embc58623.2025.11254342",
+   "title": "Spinal Disease Classification Using Deep Learning on Dual-View Videos",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tsuguhiro Tsukumo",
+    "Kaixu Chen",
+    "Tomoyuki Asada",
+    "Kousei Miura",
+    "Hideki Kadone",
+    "Kotaro Sakashita",
+    "Takahiro Sunami",
+    "Masashi Yamazaki",
+    "Naoto Ienaga",
+    "Yoshihiro Kuroda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392752389",
+   "doi": "10.1016/j.metrad.2024.100070",
+   "title": "MCFCN: Multi-scale capsule-weighted fusion classification network for lung disease classification based on chest CT scans",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ao Liu",
+    "Shaowu Liu",
+    "Cuihong Wen"
+   ]
+  }
+ ]
+}

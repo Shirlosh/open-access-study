@@ -1,0 +1,1486 @@
+{
+ "doi": "10.26599/cvm.2026.9450572",
+ "key": "10.26599_cvm.2026.9450572",
+ "field": "computer-science",
+ "journal": "Computational Visual Media",
+ "title": "DU-Net: Dual-Level Uncertainty-Aware Few-Shot Medical Image Segmentation via Evidential Deep Learning",
+ "publication_date": "2026-08-01",
+ "authors": [
+  "Lanrong Bian",
+  "Yiyi Zhuang",
+  "Long Ying"
+ ],
+ "openalex_id": "https://openalex.org/W7208704525",
+ "publisher": "Tsinghua University Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7208704525.pdf",
+ "words": 10971,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "10.1038/nature14539",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.1016/j.media.2017.07.005",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "10.1007/s10916-018-1088-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.1109/access.2017.2788044",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "10.26599/cvm.2025.9450510",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "10.26599/cvm.2025.9450407",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "10.1007/s41095-021-0239-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "10.1007/978-3-319-24574-4_28",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "10.1002/mp.15932",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "10.1002/mp.14320",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "10.1016/j.media.2021.102208",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.1007/978-3-031-08999-2_22",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.1109/iccv48922.2021.00389",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.1109/tmi.2021.3060551",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "10.1109/tmi.2022.3150682",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.1109/wacv56688.2023.00252",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "10.1109/tcds.2021.3100883",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "10.1109/tmi.2024.3358295",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "10.1016/j.media.2023.102870",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "",
+   "author": "Sensoy",
+   "year": "2018",
+   "title": "Evidential deep learning to quantify classification uncertainty",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "",
+   "author": "Malinin",
+   "year": "2018",
+   "title": "Predictive uncertainty estimation via prior networks",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "10.1109/tpami.2025.3625258",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "10.1007/978-3-030-32226-7_75",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "10.1016/j.media.2020.101855",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "",
+   "author": "Gudhe",
+   "year": "2023",
+   "title": "Multi-view deep evidential fusion neural network for assessment of screening mammograms",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.1109/isbi53787.2023.10230515",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.1007/978-3-031-16452-1_48",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "10.1109/isbi48211.2021.9433885",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.1007/s00521-022-08016-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.1109/tip.2024.3482175",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "10.1016/j.compbiomed.2024.108004",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref32",
+   "doi": "10.1007/s10462-020-09854-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref33",
+   "doi": "10.1016/j.media.2019.101587",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref34",
+   "doi": "10.1007/978-3-030-58526-6_45",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref35",
+   "doi": "10.1016/j.media.2022.102385",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref36",
+   "doi": "10.1007/978-3-031-47724-9_40",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref37",
+   "doi": "10.1016/j.neucom.2024.127990",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref38",
+   "doi": "10.1109/jbhi.2026.3658836",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref39",
+   "doi": "10.1016/j.media.2024.103223",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref40",
+   "doi": "10.1007/978-3-319-10404-1_34",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref41",
+   "doi": "10.1016/j.media.2013.10.006",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref42",
+   "doi": "",
+   "author": "Blundell",
+   "year": "2015",
+   "title": "Weight uncertainty in neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref43",
+   "doi": "10.1002/wics.1314",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref44",
+   "doi": "10.1007/3-540-45014-9_1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref45",
+   "doi": "10.2514/2.164",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref46",
+   "doi": "10.1007/978-1-4615-3640-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref47",
+   "doi": "10.2307/2335042",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "ref48",
+   "doi": "10.1515/9780691214696",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "ref49",
+   "doi": "10.1007/978-3-540-44792-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "ref50",
+   "doi": "10.1007/978-3-319-42337-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "ref51",
+   "doi": "10.1109/iccv48922.2021.01310",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "ref52",
+   "doi": "10.1145/3581783.3611824",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "ref53",
+   "doi": "10.1145/3503161.3548091",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "ref54",
+   "doi": "10.1109/tpami.2023.3308571",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "ref55",
+   "doi": "10.1109/iccv.2019.00929",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "ref56",
+   "doi": "10.1007/978-3-319-10602-1_48",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "ref57",
+   "doi": "10.1109/cvpr.2016.90",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "ref58",
+   "doi": "",
+   "author": "Landman",
+   "year": "2025",
+   "title": "MICCAI multi-atlas labeling beyond the cranial vault: Workshop and challenge",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "ref59",
+   "doi": "10.1016/j.media.2020.101950",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "ref60",
+   "doi": "10.1109/tpami.2018.2869576",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "ref61",
+   "doi": "10.1007/978-3-031-45857-6_16",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "ref62",
+   "doi": "10.1007/978-3-031-43895-0_22",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "ref63",
+   "doi": "10.1007/978-3-031-43901-8_26",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2194775991",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaiming He",
+    "Xiangyu Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1901129140",
+   "doi": "10.1007/978-3-319-24574-4_28",
+   "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Olaf Ronneberger",
+    "Philipp Fischer",
+    "Thomas Brox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2919115771",
+   "doi": "10.1038/nature14539",
+   "title": "Deep learning",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yann LeCun",
+    "Yoshua Bengio",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1861492603",
+   "doi": "10.1007/978-3-319-10602-1_48",
+   "title": "Microsoft COCO: Common Objects in Context",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tsung-Yi Lin",
+    "Michael Maire",
+    "Serge Belongie",
+    "James H. Hays",
+    "Pietro Perona",
+    "Deva Ramanan",
+    "Piotr Dollár",
+    "C. Lawrence Zitnick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592929672",
+   "doi": "10.1016/j.media.2017.07.005",
+   "title": "A survey on deep learning in medical image analysis",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Geert J. S. Litjens",
+    "Thijs Kooi",
+    "Babak Ehteshami Bejnordi",
+    "Arnaud A. A. Setio",
+    "Francesco Ciompi",
+    "Mohsen Ghafoorian",
+    "Jeroen A. W. M. van der Laak",
+    "Bram van Ginneken",
+    "Clara I. Sánchez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4301347335",
+   "doi": "10.1515/9780691214696",
+   "title": "A Mathematical Theory of Evidence",
+   "year": 1976,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Glenn R. Shafer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1534477342",
+   "doi": "10.1007/3-540-45014-9_1",
+   "title": "Ensemble Methods in Machine Learning",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas G. Dietterich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221163766",
+   "doi": "10.1007/978-3-031-08999-2_22",
+   "title": "Swin UNETR: Swin Transformers for Semantic Segmentation of Brain Tumors in MRI Images",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ali Hatamizadeh",
+    "Vishwesh Nath",
+    "Yucheng Tang",
+    "Dong Lin Yang",
+    "Holger R. Roth",
+    "Daguang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806471870",
+   "doi": "10.48550/arxiv.1806.01768",
+   "title": "Evidential Deep Learning to Quantify Classification Uncertainty",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Murat Şensoy",
+    "Lance Kaplan",
+    "Melih Kandemir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990230185",
+   "doi": "10.1109/iccv.2019.00929",
+   "title": "PANet: Few-Shot Image Semantic Segmentation With Prototype Alignment",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaixin Wang",
+    "Jun Hao Liew",
+    "Yingtian Zou",
+    "Daquan Zhou",
+    "Jiashi Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951266961",
+   "doi": "10.48550/arxiv.1505.05424",
+   "title": "Weight Uncertainty in Neural Networks",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Charles Blundell",
+    "Julien Cornebise",
+    "Koray Kavukcuoglu",
+    "Daan Wierstra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2777186991",
+   "doi": "10.1109/access.2017.2788044",
+   "title": "Deep Learning Applications in Medical Image Analysis",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Justin Ker",
+    "Lipo Wang",
+    "Jai Prashanth Rao",
+    "C. C. Tchoyoson Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752517284",
+   "doi": "10.1007/s10916-018-1088-1",
+   "title": "Medical Image Analysis using Convolutional Neural Networks: A Review",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Syed Muhammad Anwar",
+    "Muhammad Majid",
+    "Adnan Qayyum",
+    "Muhammad Awais",
+    "Majdi R. Alnowami",
+    "Muhammad Khurram Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162602080",
+   "doi": "10.1002/wics.1314",
+   "title": "Why the Monte Carlo method is so important today",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dirk P. Kroese",
+    "Tim J. Brereton",
+    "Thomas Taimre",
+    "Zdravko I. Botev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963215553",
+   "doi": "10.17863/cam.35237",
+   "title": "Predictive Uncertainty Estimation via Prior Networks",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andrey Malinin",
+    "Mark Gales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002569343",
+   "doi": "10.1016/j.media.2020.101950",
+   "title": "CHAOS Challenge - combined (CT-MR) healthy abdominal organ segmentation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ali Emre Kavur",
+    "Naciye Sinem Gezer",
+    "Mustafa Barış",
+    "Sinem Aslan",
+    "Pierre-Henri Conze",
+    "Vladimir Groza",
+    "Duc Duy Pham",
+    "Soumick Chatterjee",
+    "Philipp Ernst",
+    "Savaş Özkan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2981227223",
+   "doi": "10.1007/s10462-020-09854-1",
+   "title": "Deep semantic segmentation of natural and medical images: a review",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Saeid Asgari Taghanaki",
+    "Kumar Abhishek",
+    "Joseph Cohen",
+    "Julien Cohen‐Adad",
+    "Ghassan Hamarneh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2995848654",
+   "doi": "10.1109/tpami.2018.2869576",
+   "title": "Multivariate Mixture Model for Myocardial Segmentation Combining Multi-Source Images",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiahai Zhuang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2144113299",
+   "doi": "10.2514/2.164",
+   "title": "Analysis of Uncertain Structural Systems Using Interval Analysis",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "S. S. Rao",
+    "L. Berke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1590762254",
+   "doi": "10.1007/978-1-4615-3640-6",
+   "title": "An Introduction to Fuzzy Logic Applications in Intelligent Systems",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "JF Baldwin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1578800471",
+   "doi": "10.1007/978-3-540-44792-4",
+   "title": "Classic Works of the Dempster-Shafer Theory of Belief Functions",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roland R Yager",
+    "Liping Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4234587807",
+   "doi": "10.1007/978-3-319-42337-1",
+   "title": "Subjective Logic",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Audun Jøsang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097337894",
+   "doi": "10.1007/978-3-030-58526-6_45",
+   "title": "Self-supervision with Superpixels: Training Few-Shot Medical Image Segmentation Without Annotation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cheng Ouyang",
+    "Carlo Biffi",
+    "Chen Chen",
+    "Turkay Kart",
+    "Huaqi Qiu",
+    "Daniel Rueckert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211031152",
+   "doi": "10.1109/tmi.2022.3150682",
+   "title": "Self-Supervised Learning for Few-Shot Medical Image Segmentation",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cheng Ouyang",
+    "Carlo Biffi",
+    "Chen Chen",
+    "Turkay Kart",
+    "Huaqi Qiu",
+    "Daniel Rueckert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204210525",
+   "doi": "10.1109/iccv48922.2021.01310",
+   "title": "Evidential Deep Learning for Open Set Action Recognition",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wentao Bao",
+    "Qi Yu",
+    "Yu Kong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979808779",
+   "doi": "10.1016/j.media.2019.101587",
+   "title": "‘Squeeze & excite’ guided few-shot segmentation of volumetric images",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Abhijit Guha Roy",
+    "Shayan Siddiqui",
+    "Sebastian Pölsterl",
+    "Nassir Navab",
+    "Christian Wachinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970092746",
+   "doi": "10.1093/biomet/54.3-4.515",
+   "title": "Upper and Lower Probability Inferences Based on a Sample from a Finite Univariate Population",
+   "year": 1967,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arthur P. Dempster"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211030596",
+   "doi": "10.1016/j.media.2022.102385",
+   "title": "Anomaly detection-inspired few-shot medical image segmentation through self-supervision with supervoxels",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stine Hansen",
+    "Srishti Gautam",
+    "Robert Jenssen",
+    "Michael Kampffmeyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3188064562",
+   "doi": "10.1109/iccv48922.2021.00389",
+   "title": "Recurrent Mask Refinement for Few-Shot Medical Image Segmentation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hao Tang",
+    "Xingwei Liu",
+    "Shanlin Sun",
+    "Xiangyi Yan",
+    "Xiaohui S. Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319300548",
+   "doi": "10.1109/wacv56688.2023.00252",
+   "title": "Few-shot Medical Image Segmentation with Cycle-resemblance Attention",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hao Ding",
+    "Changchang Sun",
+    "Hao Tang",
+    "Dawen Cai",
+    "Yan Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033944192",
+   "doi": "10.1002/mp.14320",
+   "title": "Auto‐segmentation of organs at risk for head and neck radiotherapy planning: From atlas‐based to deep learning methods",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tomaž Vrtovec",
+    "Domen Močnik",
+    "Primož Strojan",
+    "Franjo Pernuš",
+    "Bulat Ibragimov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131362130",
+   "doi": "10.1109/tmi.2021.3060551",
+   "title": "Interactive Few-Shot Learning: Limited Supervision, Better Medical Image Segmentation",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruiwei Feng",
+    "Xiangshang Zheng",
+    "Tianxiang Gao",
+    "Jintai Chen",
+    "Wenzhe Wang",
+    "Danny Z. Chen",
+    "Jian Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295916009",
+   "doi": "10.1007/978-3-031-16452-1_48",
+   "title": "TBraTS: Trusted Brain Tumor Segmentation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ke Zou",
+    "Xuedong Yuan",
+    "Xiaojing Shen",
+    "Meng Wang",
+    "Huazhu Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041449742",
+   "doi": "10.1016/j.media.2020.101855",
+   "title": "Quantifying and leveraging predictive uncertainty for medical image assessment",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Florin C. Ghesu",
+    "Bogdan Georgescu",
+    "Awais Mansoor",
+    "Youngjin Yoo",
+    "Eli Gibson",
+    "Reddappagari Suryanarayana Vishwanath",
+    "Abishek Balachandran",
+    "James M. Balter",
+    "Yue Cao",
+    "Ramandeep Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387225878",
+   "doi": "10.1007/978-3-031-43895-0_22",
+   "title": "Few Shot Medical Image Segmentation with Cross Attention Transformer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yi Lin",
+    "Yufan Chen",
+    "Kwang-Ting Tim Cheng",
+    "Hao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387211355",
+   "doi": "10.1007/978-3-031-43901-8_26",
+   "title": "Few-Shot Medical Image Segmentation via a Region-Enhanced Prototypical Transformer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yazhou Zhu",
+    "Shidong Wang",
+    "Tong Xin",
+    "Haofeng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309635395",
+   "doi": "10.1007/s00521-022-08016-4",
+   "title": "Region-based evidential deep learning to quantify uncertainty and improve robustness of brain tumor segmentation",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hao Li",
+    "Nan Yang",
+    "Javier Del Ser",
+    "Guang Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387602657",
+   "doi": "10.1007/978-3-031-45857-6_16",
+   "title": "Self-prompting Large Vision Models for Few-Shot Medical Image Segmentation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qi Wu",
+    "Yuyao Zhang",
+    "Marawan Elbatel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386180992",
+   "doi": "10.1109/tpami.2023.3308571",
+   "title": "Uncertainty-Aware Dual-Evidential Learning for Weakly-Supervised Temporal Action Localization",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mengyuan Chen",
+    "Junyu Gao",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382044977",
+   "doi": "10.1016/j.media.2023.102870",
+   "title": "ADNet++: A few-shot learning framework for multi-class medical image volume segmentation with uncertainty-guided feature refinement",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stine Hansen",
+    "Srishti Gautam",
+    "Suaiba A. Salahuddin",
+    "Michael Kampffmeyer",
+    "Robert Jenssen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949975570",
+   "doi": "10.1007/978-3-030-32226-7_75",
+   "title": "Quantifying and Leveraging Classification Uncertainty for Chest Radiograph Assessment",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Florin C. Ghesu",
+    "Bogdan Georgescu",
+    "Eli Gibson",
+    "Sebastian Gündel",
+    "Mannudeep K. Kalra",
+    "Ramandeep Singh",
+    "Subba Rao Digumarthy",
+    "Saša Grbić",
+    "Dorin Comaniciu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293103839",
+   "doi": "10.1002/mp.15932",
+   "title": "Automated segmentation of five different body tissues on computed tomography using deep learning",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lucy Pu",
+    "Naciye Sinem Gezer",
+    "Syed Faaz Ashraf",
+    "İclal Ocak",
+    "Daniel E. Dresser",
+    "Rajeev Dhupar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164244900",
+   "doi": "10.1109/isbi48211.2021.9433885",
+   "title": "Belief Function-Based Semi-Supervised Learning For Brain Tumor Segmentation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ling Huang",
+    "Su Ruan",
+    "Thierry Denœux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997062487",
+   "doi": "10.1016/j.media.2013.10.006",
+   "title": "Computational methods to reduce uncertainty in the estimation of cardiac conduction properties from electroanatomical recordings",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mikael Wallman",
+    "Nicolas P. Smith",
+    "Blanca Rodríguez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4304080369",
+   "doi": "10.1145/3503161.3548091",
+   "title": "Evidential Reasoning for Video Anomaly Detection",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Che Sun",
+    "Yunde Jia",
+    "Yuwei Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386352926",
+   "doi": "10.1109/isbi53787.2023.10230515",
+   "title": "Addressing Deep Learning Model Calibration Using Evidential Neural Networks and Uncertainty-Aware Training",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tareen Dawood",
+    "Emily Chan",
+    "Reza Razavi",
+    "Andrew Peter King",
+    "Esther Puyol Anton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3187978113",
+   "doi": "10.1007/s41095-021-0239-3",
+   "title": "Improved fuzzy clustering for image segmentation based on a low-rank prior",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xiaofeng Zhang",
+    "Hua Wang",
+    "Yan Zhang",
+    "Xin Gao",
+    "Gang Wang",
+    "Caiming Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3188927595",
+   "doi": "10.1109/tcds.2021.3100883",
+   "title": "Hierarchical Graph Pooling With Self-Adaptive Cluster Aggregation",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhipeng Li",
+    "Hailong Su",
+    "Xiao-Bo Zhu",
+    "Xiumei Wei",
+    "Xuesong Jiang",
+    "Valeriya V. Gribova",
+    "Vladimir Fedorovich Filaretov",
+    "De-Shuang Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W266389306",
+   "doi": "10.1007/978-3-319-10404-1_34",
+   "title": "Gaussian Process Interpolation for Uncertainty Estimation in Image Registration",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian Wachinger",
+    "Polina Golland",
+    "Martin Reuter",
+    "William M. Wells"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3193467134",
+   "doi": "10.1016/j.media.2021.102208",
+   "title": "Normative ascent with local gaussians for unsupervised lesion detection",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiaoran Chen",
+    "Nick Pawlowski",
+    "Ben Glocker",
+    "Ender Konukoğlu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399258783",
+   "doi": "10.1016/j.media.2024.103223",
+   "title": "A review of uncertainty quantification in medical image analysis: Probabilistic and non-probabilistic methods",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ling Huang",
+    "Su Ruan",
+    "Yucheng Xing",
+    "Mengling Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415554422",
+   "doi": "10.1109/tpami.2025.3625258",
+   "title": "A Comprehensive Survey on Evidential Deep Learning and its Applications",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Junyu Gao",
+    "Mengyuan Chen",
+    "Liangyu Xiang",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394984056",
+   "doi": "10.1007/978-3-031-47724-9_40",
+   "title": "Q-Net: Query-Informed Few-Shot Medical Image Segmentation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qianqian Shen",
+    "Yanan Li",
+    "Jiyong Jin",
+    "Bin Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391164115",
+   "doi": "10.1109/tmi.2024.3358295",
+   "title": "Few-Shot Medical Image Segmentation via Generating Multiple Representative Descriptors",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ziming Cheng",
+    "Shidong Wang",
+    "Tong Xin",
+    "Tao Zhou",
+    "Haofeng Zhang",
+    "Ling Shao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412030816",
+   "doi": "10.26599/cvm.2025.9450407",
+   "title": "TransCeption: Enhancing Medical Image Segmentation with an Inception-Like Transformer Design for Efficient Feature Fusion",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Reza Azad",
+    "Yiwei Jia",
+    "Ehsan Khodapanah Aghdam",
+    "Julien Cohen‐Adad",
+    "Dorit Merhof"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128305074",
+   "doi": "10.26599/cvm.2025.9450510",
+   "title": "PraNet-V2: Dual-Supervised Reverse Attention for Medical Image Segmentation",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Bo Hu",
+    "Ge-Peng Ji",
+    "Dian Shao",
+    "Deng-Ping Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391179369",
+   "doi": "10.1016/j.compbiomed.2024.108004",
+   "title": "Evidence-based uncertainty-aware semi-supervised medical image segmentation",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yingyu Chen",
+    "Ziyuan Yang",
+    "Chenyu Shen",
+    "Zhiwen Wang",
+    "Zhongzhou Zhang",
+    "Yang Qin",
+    "Xin Wei",
+    "Jingfeng Lu",
+    "Yan Liu",
+    "Yi Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403635746",
+   "doi": "10.1109/tip.2024.3482175",
+   "title": "EviPrompt: A Training-Free Evidential Prompt Generation Method for Adapting Segment Anything Model in Medical Images",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yinsong Xu",
+    "Jiaowei Tang",
+    "Aidong Men",
+    "Qingchao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125930184",
+   "doi": "10.1109/jbhi.2026.3658836",
+   "title": "DUCore: Dual Uncertainty-Guided Consistency and Regional Contrastive Learning for Semi-Supervised Medical Image Segmentation",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maregu Assefa",
+    "Muzammal Naseer",
+    "Kumie Gedamu",
+    "Iyyakutti Iyappan Ganapathi",
+    "Syed Sadaf Ali",
+    "Mohamed Lamine Seghier",
+    "Ernesto Damiani",
+    "Naoufel Werghi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399283128",
+   "doi": "10.1016/j.neucom.2024.127990",
+   "title": "Beyond singular prototype: A prototype splitting strategy for few-shot medical image segmentation",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pengrui Teng",
+    "Wenjian Liu",
+    "Xuesong Wang",
+    "Di Wu",
+    "Changan Yuan",
+    "Yuhu Cheng",
+    "De-Shuang Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387969017",
+   "doi": "10.1145/3581783.3611824",
+   "title": "Learning Discriminative Feature Representation for Open Set Action Recognition",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hongjie Zhang",
+    "Yi Liu",
+    "Yali Wang",
+    "Limin Wang",
+    "Yu Qiao"
+   ]
+  }
+ ]
+}

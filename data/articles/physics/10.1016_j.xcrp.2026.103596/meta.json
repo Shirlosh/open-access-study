@@ -1,0 +1,1475 @@
+{
+ "doi": "10.1016/j.xcrp.2026.103596",
+ "key": "10.1016_j.xcrp.2026.103596",
+ "field": "physics",
+ "journal": "Cell Reports Physical Science",
+ "title": "Enhancing interpretability of cryo-EM maps using hybrid attention Transformers",
+ "publication_date": "2026-10-01",
+ "authors": [
+  "Jie Lin",
+  "Ziying Zhang",
+  "Yu Zhang",
+  "Feng Cheng",
+  "Chengyuan Wang",
+  "Guijun Zhang",
+  "Xiaogen Zhou"
+ ],
+ "openalex_id": "https://openalex.org/W7220857439",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.biorxiv.org/content/biorxiv/early/2026/01/27/2026.01.26.701621.full.pdf",
+ "words": 11897,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Elsevier API: Elsevier API HTTP 403 (key not accepted)",
+  "Crossref TDM links: Elsevier links need the API key (see elsevier route)",
+  "OpenAlex OA PDF: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.xcrp.2026.103596_bib1",
+   "doi": "10.1038/nmeth.3694",
+   "author": "Nogales",
+   "year": "2016",
+   "title": "The development of cryo-EM into a mainstream structural biology technique",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.xcrp.2026.103596_bib2",
+   "doi": "10.1038/s41592-020-01014-1",
+   "author": "Strack",
+   "year": "2020",
+   "title": "Cryo-EM goes atomic",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.xcrp.2026.103596_bib3",
+   "doi": "10.1038/s41586-020-2833-4",
+   "author": "Yip",
+   "year": "2020",
+   "title": "Atomic-resolution protein structure determination by cryo-EM",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.xcrp.2026.103596_bib4",
+   "doi": "10.1038/s41586-024-07215-4",
+   "author": "Jamali",
+   "year": "2024",
+   "title": "Automated model building and protein identification in cryo-EM maps",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.xcrp.2026.103596_bib5",
+   "doi": "10.1038/s41594-026-01744-4",
+   "author": "Zhou",
+   "year": "2026",
+   "title": "When cryo-EM modeling meets structure prediction: Structural biology technologies",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.xcrp.2026.103596_bib6",
+   "doi": "10.1021/acs.jcim.5c00004",
+   "author": "Cai",
+   "year": "2025",
+   "title": "Fitting atomic structures into Cryo-EM maps by coupling deep learning-enhanced map processing with global-local optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.xcrp.2026.103596_bib7",
+   "doi": "10.1016/j.jsb.2021.107780",
+   "author": "Fernández-Giménez",
+   "year": "2021",
+   "title": "Cryo-EM density maps adjustment for subtraction, consensus and sharpening",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.xcrp.2026.103596_bib8",
+   "doi": "",
+   "author": "Terwilliger",
+   "year": "2018",
+   "title": "Automated map sharpening by maximization of detail and connectivity",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.xcrp.2026.103596_bib9",
+   "doi": "10.1016/j.jmb.2003.07.013",
+   "author": "Rosenthal",
+   "year": "2003",
+   "title": "Optimal determination of particle orientation, absolute hand, and contrast loss in single-particle electron cryomicroscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.xcrp.2026.103596_bib10",
+   "doi": "10.1038/nmeth.4169",
+   "author": "Punjani",
+   "year": "2017",
+   "title": "cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.xcrp.2026.103596_bib11",
+   "doi": "10.7554/elife.27131",
+   "author": "Jakobi",
+   "year": "2017",
+   "title": "Model-based local density sharpening of cryo-EM maps",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.xcrp.2026.103596_bib12",
+   "doi": "10.1093/bioinformatics/btz671",
+   "author": "Ramírez-Aportela",
+   "year": "2020",
+   "title": "Automatic local resolution-based sharpening of cryo-EM maps",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.xcrp.2026.103596_bib13",
+   "doi": "10.1038/s41467-021-21509-5",
+   "author": "Kaur",
+   "year": "2021",
+   "title": "Local computational methods to improve the interpretability and analysis of cryo-EM maps",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.xcrp.2026.103596_bib14",
+   "doi": "10.1073/pnas.2013756118",
+   "author": "Luo",
+   "year": "2021",
+   "title": "Sparseness and Smoothness Regularized Imaging for improving the resolution of Cryo-EM single-particle reconstruction",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.xcrp.2026.103596_bib15",
+   "doi": "10.1038/s42003-021-02399-1",
+   "author": "Sanchez-Garcia",
+   "year": "2021",
+   "title": "DeepEMhancer: a deep learning solution for cryo-EM volume post-processing",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.xcrp.2026.103596_bib16",
+   "doi": "10.1016/j.bpj.2020.11.1801",
+   "author": "Venkata Subramaniya",
+   "year": "2021",
+   "title": "Super resolution Cryo-EM maps with 3D deep generative networks",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.xcrp.2026.103596_bib17",
+   "doi": "10.1038/s41467-023-39031-1",
+   "author": "He",
+   "year": "2023",
+   "title": "Improvement of cryo-EM maps by simultaneous local and non-local deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.xcrp.2026.103596_bib18",
+   "doi": "10.1002/mp.15017",
+   "author": "Guo",
+   "year": "2021",
+   "title": "SCU-Net: A deep learning method for segmentation and quantification of breast arterial calcifications on mammograms",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.xcrp.2026.103596_bib19",
+   "doi": "10.1093/bioinformatics/btaf092",
+   "author": "Selvaraj",
+   "year": "2025",
+   "title": "CryoTEN: efficiently enhancing cryo-EM density maps using transformers",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.xcrp.2026.103596_bib20",
+   "doi": "10.1109/tmi.2024.3398728",
+   "author": "Shaker",
+   "year": "2024",
+   "title": "UNETR++: delving into efficient and accurate 3D medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.xcrp.2026.103596_bib21",
+   "doi": "10.1038/s41467-026-71794-1",
+   "author": "Cao",
+   "year": "2026",
+   "title": "EMReady2: improvement of cryo-EM and cryo-ET maps by local quality-aware deep learning with Mamba",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.xcrp.2026.103596_bib22",
+   "doi": "",
+   "author": "Zhou",
+   "year": "2024",
+   "title": "CryoFM: A flow-based foundation model for cryo-EM densities",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.xcrp.2026.103596_bib23",
+   "doi": "",
+   "author": "Hu",
+   "year": "2018",
+   "title": "Squeeze-and-excitation networks",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.xcrp.2026.103596_bib24",
+   "doi": "",
+   "author": "Chu",
+   "year": "2024",
+   "title": "Hybrid multi-axis aggregation network for image super-resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.xcrp.2026.103596_bib25",
+   "doi": "10.1093/nar/gkv1126",
+   "author": "Lawson",
+   "year": "2016",
+   "title": "EMDataBank unified data resource for 3DEM",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.xcrp.2026.103596_bib26",
+   "doi": "10.1093/nar/30.1.245",
+   "author": "Westbrook",
+   "year": "2002",
+   "title": "The protein data bank: unifying the archive",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.xcrp.2026.103596_bib27",
+   "doi": "",
+   "author": "Afonine",
+   "year": "2018",
+   "title": "New tools for the analysis and validation of cryo-EM maps and atomic models",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.xcrp.2026.103596_bib28",
+   "doi": "10.1038/s41592-020-0731-1",
+   "author": "Pintilie",
+   "year": "2020",
+   "title": "Measurement of atom resolvability in cryo-EM maps with Q-scores",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.xcrp.2026.103596_bib29",
+   "doi": "10.1002/jcc.20084",
+   "author": "Pettersen",
+   "year": "2004",
+   "title": "UCSF Chimera—a visualization system for exploratory research and analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.xcrp.2026.103596_bib30",
+   "doi": "10.1002/pro.3943",
+   "author": "Pettersen",
+   "year": "2021",
+   "title": "UCSF ChimeraX: Structure visualization for researchers, educators, and developers",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.xcrp.2026.103596_bib31",
+   "doi": "10.1038/s41586-022-05324-6",
+   "author": "Hirano",
+   "year": "2022",
+   "title": "Structure of the OMEGA nickase IsrB in complex with ωRNA and target DNA",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.xcrp.2026.103596_bib32",
+   "doi": "10.1073/pnas.2405659121",
+   "author": "Jin",
+   "year": "2024",
+   "title": "Cryo-EM structure of the zinc-activated channel (ZAC) in the Cys-loop receptor superfamily",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.xcrp.2026.103596_bib33",
+   "doi": "10.15252/embj.2022111965",
+   "author": "Jiang",
+   "year": "2023",
+   "title": "The cryo-EM structure of the CENP-A nucleosome in complex with ggKNL2",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.xcrp.2026.103596_bib34",
+   "doi": "10.1093/nar/gkae324",
+   "author": "Chen",
+   "year": "2024",
+   "title": "Molecular mechanism for target RNA recognition and cleavage of Cas13h",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.xcrp.2026.103596_bib35",
+   "doi": "10.1038/nmeth.4347",
+   "author": "Tan",
+   "year": "2017",
+   "title": "Addressing preferred specimen orientation in single-particle cryo-EM through tilting",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.xcrp.2026.103596_bib36",
+   "doi": "10.1038/s41592-023-01874-3",
+   "author": "Vilas",
+   "year": "2023",
+   "title": "New measures of anisotropy of cryo-EM maps",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.xcrp.2026.103596_bib37",
+   "doi": "10.1038/s41592-024-02505-1",
+   "author": "Liu",
+   "year": "2025",
+   "title": "Overcoming the preferred-orientation problem in cryo-EM with self-supervised deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.xcrp.2026.103596_bib38",
+   "doi": "10.1002/pro.3740",
+   "author": "Terwilliger",
+   "year": "2020",
+   "title": "Cryo-EM map interpretation and protein model-building using iterative map segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.xcrp.2026.103596_bib39",
+   "doi": "10.1038/s41592-020-01051-w",
+   "author": "Lawson",
+   "year": "2021",
+   "title": "Cryo-EM model validation recommendations based on outcomes of the 2019 EMDataResource challenge",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.xcrp.2026.103596_bib40",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "Abramson",
+   "year": "2024",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.xcrp.2026.103596_bib41",
+   "doi": "10.1093/nar/gkaf416",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "DEMO-EMol: modeling protein-nucleic acid complex structures from cryo-EM maps by coupling chain assembly with map segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.xcrp.2026.103596_bib42",
+   "doi": "10.1038/s43588-022-00232-1",
+   "author": "Zhou",
+   "year": "2022",
+   "title": "Progressive assembly of multi-domain protein structures from cryo-EM density maps",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.xcrp.2026.103596_bib43",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "DEMO-EM2: assembling protein complex structures from cryo-EM maps through intertwined chain and domain fitting",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.xcrp.2026.103596_bib44",
+   "doi": "10.1093/nar/gki524",
+   "author": "Zhang",
+   "year": "2005",
+   "title": "TM-align: a protein structure alignment algorithm based on the TM-score",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.xcrp.2026.103596_bib45",
+   "doi": "10.1038/s41594-025-01713-3",
+   "author": "Su",
+   "year": "2026",
+   "title": "CryoAtom improves model building for cryo-EM",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.xcrp.2026.103596_bib46",
+   "doi": "10.1038/s41467-022-31748-9",
+   "author": "He",
+   "year": "2022",
+   "title": "Model building of protein complexes from intermediate-resolution cryo-EM maps with deep learning-guided automatic assembly",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.xcrp.2026.103596_bib47",
+   "doi": "10.3390/molecules26206224",
+   "author": "Strelak",
+   "year": "2021",
+   "title": "Advances in xmipp for cryo–electron microscopy: From xmipp to scipion",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.xcrp.2026.103596_bib48",
+   "doi": "10.1016/j.jmb.2023.168059",
+   "author": "Dai",
+   "year": "2023",
+   "title": "CryoRes: local resolution estimation of cryo-EM density maps by deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.xcrp.2026.103596_bib49",
+   "doi": "10.1109/wacv57701.2024.00758",
+   "author": "Chen",
+   "year": "2024",
+   "title": "Scunet++: Swin-unet and cnn bottleneck hybrid architecture with multi-fusion dense skip connection for pulmonary embolism ct image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.xcrp.2026.103596_bib50",
+   "doi": "10.1002/pro.3060",
+   "author": "Wang",
+   "year": "2017",
+   "title": "On the interpretation of electron microscopic maps of biological macromolecules",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.xcrp.2026.103596_bib51",
+   "doi": "10.1107/s1600576716011274",
+   "author": "Yonekura",
+   "year": "2016",
+   "title": "Refinement of cryo-EM structures using scattering factors of charged atoms",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.xcrp.2026.103596_bib52",
+   "doi": "10.1107/s2052252518005237",
+   "author": "Yonekura",
+   "year": "2018",
+   "title": "Ionic scattering factors of atoms that compose biological molecules",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.xcrp.2026.103596_bib53",
+   "doi": "10.1038/s41467-023-44593-1",
+   "author": "Beton",
+   "year": "2024",
+   "title": "Cryo-EM structure and B-factor refinement with ensemble representation",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.xcrp.2026.103596_bib54",
+   "doi": "10.1038/nbt.3988",
+   "author": "Steinegger",
+   "year": "2017",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.xcrp.2026.103596_bib55",
+   "doi": "10.1016/j.jmb.2009.07.008",
+   "author": "DiMaio",
+   "year": "2009",
+   "title": "Refinement of protein structures into low-resolution density maps using rosetta",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.xcrp.2026.103596_bib56",
+   "doi": "10.7717/peerj-cs.623",
+   "author": "Chicco",
+   "year": "2021",
+   "title": "The coefficient of determination R-squared is more informative than SMAPE, MAE, MAPE, MSE and RMSE in regression analysis evaluation",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.xcrp.2026.103596_bib57",
+   "doi": "",
+   "author": "Hore",
+   "year": "2010",
+   "title": "Image quality metrics: PSNR vs. SSIM",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.xcrp.2026.103596_bib58",
+   "doi": "10.1038/s41596-025-01189-x",
+   "author": "Zhang",
+   "year": "2026",
+   "title": "A graphic and command line protocol for quick and accurate comparisons of protein and nucleic acid structures with US-align",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2132629607",
+   "doi": "10.1002/jcc.20084",
+   "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric F. Pettersen",
+    "Thomas D. Goddard",
+    "Conrad C. Huang",
+    "Gregory S. Couch",
+    "Daniel M. Greenblatt",
+    "Elaine C. Meng",
+    "Thomas E. Ferrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752782242",
+   "doi": "10.1109/cvpr.2018.00745",
+   "title": "Squeeze-and-Excitation Networks",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Hu",
+    "Li Shen",
+    "Gang Zheng Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3083406432",
+   "doi": "10.1002/pro.3943",
+   "title": "UCSF ChimeraX: Structure visualization for researchers, educators, and developers",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eric F. Pettersen",
+    "Thomas D. Goddard",
+    "Conrad C. Huang",
+    "Elaine C. Meng",
+    "Gregory S. Couch",
+    "Tristan Ian Croll",
+    "John H. Morris",
+    "Thomas E. Ferrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587625522",
+   "doi": "10.1038/nmeth.4169",
+   "title": "cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ali Punjani",
+    "John L. Rubinstein",
+    "David J. Fleet",
+    "Marcus A. Brubaker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3182706339",
+   "doi": "10.7717/peerj-cs.623",
+   "title": "The coefficient of determination R-squared is more informative than SMAPE, MAE, MAPE, MSE and RMSE in regression analysis evaluation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Chicco",
+    "Matthijs J. Warrens",
+    "Giuseppe Jurman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064076387",
+   "doi": "10.1109/icpr.2010.579",
+   "title": "Image Quality Metrics: PSNR vs. SSIM",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alain Horé",
+    "Djemel Ziou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950954328",
+   "doi": "10.1038/nbt.3988",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Steinegger",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102245393",
+   "doi": "10.1093/nar/gki524",
+   "title": "TM-align: a protein structure alignment algorithm based on the TM-score",
+   "year": 2005,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Zhang",
+    "Jeffrey Skolnick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152562710",
+   "doi": "10.1016/j.jmb.2003.07.013",
+   "title": "Optimal Determination of Particle Orientation, Absolute Hand, and Contrast Loss in Single-particle Electron Cryomicroscopy",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter B. Rosenthal",
+    "Richard A. Henderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3182767159",
+   "doi": "10.1038/s42003-021-02399-1",
+   "title": "DeepEMhancer: a deep learning solution for cryo-EM volume post-processing",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rubén Sánchez-García",
+    "Josué Gómez-Blanco",
+    "Ana Cuervo",
+    "J.M. Carazo",
+    "Carlos Óscar S. Sorzano",
+    "Javier Vargas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2728385286",
+   "doi": "10.1038/nmeth.4347",
+   "title": "Addressing preferred specimen orientation in single-particle cryo-EM through tilting",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yong Zi Tan",
+    "Philip Rupert Baldwin",
+    "Joseph H Davis",
+    "James R. Williamson",
+    "Clinton S. Potter",
+    "Bridget O Carragher",
+    "Dmitry Lyumkis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094051077",
+   "doi": "10.1038/s41586-020-2833-4",
+   "title": "Atomic-resolution protein structure determination by cryo-EM",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ka Man Yip",
+    "Niels Fischer",
+    "Elham Paknia",
+    "Ashwin Chari",
+    "Holger Stark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791670278",
+   "doi": "10.1107/s2059798318009324",
+   "title": "New tools for the analysis and validation of cryo-EM maps and atomic models",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pavel V. Afonine",
+    "Bruno P. Klaholz",
+    "Nigel W. Moriarty",
+    "Billy K. Poon",
+    "Oleg V. Sobolev",
+    "Thomas C. Terwilliger",
+    "Paul D. Adams",
+    "Alexandre Urzhumtsev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392155415",
+   "doi": "10.1038/s41586-024-07215-4",
+   "title": "Automated model building and protein identification in cryo-EM maps",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kiarash Jamali",
+    "Lukas Käll",
+    "Rui Zhang",
+    "Alan Brown",
+    "Dari Kimanius",
+    "Sjors H. W. Scheres"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396783545",
+   "doi": "10.1109/tmi.2024.3398728",
+   "title": "UNETR++: Delving Into Efficient and Accurate 3D Medical Image Segmentation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Abdelrahman Shaker",
+    "Muhammad Maaz",
+    "Hanoona Rasheed",
+    "Salman Hameed Khan",
+    "Ming–Hsuan Yang",
+    "Fahad Shahbaz Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2212589734",
+   "doi": "10.1038/nmeth.3694",
+   "title": "The development of cryo-EM into a mainstream structural biology technique",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eva Nogales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005016287",
+   "doi": "10.1038/s41592-020-0731-1",
+   "title": "Measurement of atom resolvability in cryo-EM maps with Q-scores",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Grigore D Pintilie",
+    "Kaiming Zhang",
+    "Zhaoming Su",
+    "Shanshan Li",
+    "Michael F. Schmid",
+    "Wah Chiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2180441778",
+   "doi": "10.1093/nar/gkv1126",
+   "title": "EMDataBank unified data resource for 3DEM",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Catherine L. Lawson",
+    "Ardan Patwardhan",
+    "Matthew L. Baker",
+    "Corey F. Hryc",
+    "Eduardo Sanz‐García",
+    "Brian P. Hudson",
+    "Ingvar C. Lagerstedt",
+    "Steven J. Ludtke",
+    "Grigore D Pintilie",
+    "Raul Sala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788833468",
+   "doi": "10.1107/s2059798318004655",
+   "title": "Automated map sharpening by maximization of detail and connectivity",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thomas C. Terwilliger",
+    "Oleg V. Sobolev",
+    "Pavel V. Afonine",
+    "Paul D. Adams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379207267",
+   "doi": "10.1038/s41467-023-39031-1",
+   "title": "Improvement of cryo-EM maps by simultaneous local and non-local deep learning",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiahua He",
+    "Tao Li",
+    "Sheng‐You Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394596954",
+   "doi": "10.1109/wacv57701.2024.00758",
+   "title": "SCUNet++: Swin-UNet and CNN Bottleneck Hybrid Architecture with Multi-Fusion Dense Skip Connection for Pulmonary Embolism CT Image Segmentation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yifei Chen",
+    "Binfeng Zou",
+    "Zhaoxin Guo",
+    "Yiyu Huang",
+    "Yifan Huang",
+    "Feiwei Qin",
+    "Qinhai Li",
+    "Changmiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147809382",
+   "doi": "10.1093/nar/30.1.245",
+   "title": "The Protein Data Bank: unifying the archive",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "John Westbrook",
+    "Zukang Feng",
+    "Shri Jain",
+    "T N Bhat",
+    "Narmada Thanki",
+    "Veerasamy Ravichandran",
+    "Gary L. Gilliland",
+    "Wolfgang Bluhm",
+    "Helge Weissig",
+    "Douglas S. Greer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985145180",
+   "doi": "10.1016/j.jmb.2009.07.008",
+   "title": "Refinement of Protein Structures into Low-Resolution Density Maps Using Rosetta",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Frank DiMaio",
+    "Michael Dominik Tyka",
+    "Matthew L. Baker",
+    "Wah Chiu",
+    "David A. Baker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766274239",
+   "doi": "10.7554/elife.27131",
+   "title": "Model-based local density sharpening of cryo-EM maps",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arjen J. Jakobi",
+    "Matthias Wilmanns",
+    "Carsten Sachse"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970462530",
+   "doi": "10.1093/bioinformatics/btz671",
+   "title": "Automatic local resolution-based sharpening of cryo-EM maps",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Erney Ramírez-Aportela",
+    "José Luis Vilas",
+    "Alisa Glukhova",
+    "Roberto Melero",
+    "Pablo Conesa",
+    "Marta Martínez",
+    "David Maluenda",
+    "Javier Mota",
+    "Amaya Jiménez",
+    "Javier Vargas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127623024",
+   "doi": "10.1038/s41592-020-01051-w",
+   "title": "Cryo-EM model validation recommendations based on outcomes of the 2019 EMDataResource challenge",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Catherine L. Lawson",
+    "Andriy Kryshtafovych",
+    "Paul D. Adams",
+    "Pavel V. Afonine",
+    "Matthew L. Baker",
+    "Benjamin A. Barad",
+    "Paul S. Bond",
+    "B. Tom Burnley",
+    "Renzhi Cao",
+    "Jianlin Jack Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285393885",
+   "doi": "10.1038/s41467-022-31748-9",
+   "title": "Model building of protein complexes from intermediate-resolution cryo-EM maps with deep learning-guided automatic assembly",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiahua He",
+    "Peicong Lin",
+    "Ji Chen",
+    "Hong Cao",
+    "Sheng‐You Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285816840",
+   "doi": "10.1038/s43588-022-00232-1",
+   "title": "Progressive assembly of multi-domain protein structures from cryo-EM density maps",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaogen Zhou",
+    "Yang Li",
+    "Chengxin Zhang",
+    "Wei Hui Zheng",
+    "Guijun Zhang",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129932070",
+   "doi": "10.1038/s41467-021-21509-5",
+   "title": "Local computational methods to improve the interpretability and analysis of cryo-EM maps",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Satinder Kaur",
+    "Josué Gómez-Blanco",
+    "Ahmad Abdelzaher Zaki Khalifa",
+    "Swathi Adinarayanan",
+    "Rubén Sánchez-García",
+    "Daniel Wrapp",
+    "Jason S. McLellan",
+    "Khanh Huy Bui",
+    "Javier Vargas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402916771",
+   "doi": "10.1109/cvprw63382.2024.00629",
+   "title": "HMANet: Hybrid Multi-Axis Aggregation Network for Image Super-Resolution",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shu‐Chuan Chu",
+    "Zhi-Chao Dou",
+    "Jeng‐Shyang Pan",
+    "Shaowei Weng",
+    "Junbao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390708062",
+   "doi": "10.1038/s41467-023-44593-1",
+   "title": "Cryo-EM structure and B-factor refinement with ensemble representation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joseph George Beton",
+    "Thomas Mulvaney",
+    "Tristan Cragnolini",
+    "Maya Topf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2511934564",
+   "doi": "10.1107/s1600576716011274",
+   "title": "Refinement of cryo-EM structures using scattering factors of charged atoms",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Koji Yonekura",
+    "Saori Maki-Yonekura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4304756623",
+   "doi": "10.1038/s41586-022-05324-6",
+   "title": "Structure of the OMEGA nickase IsrB in complex with ωRNA and target DNA",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Seiichi Hirano",
+    "Kalli Kappel",
+    "Han Altae-Tran",
+    "Guilhem Faure",
+    "Max E. Wilkinson",
+    "Soumya Kannan",
+    "F. Esra Demircioglu",
+    "Rui Yan",
+    "Momoko Shiozaki",
+    "Zhiheng Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393100304",
+   "doi": "10.1093/bib/bbae113",
+   "title": "DEMO-EM2: assembling protein complex structures from cryo-EM maps through intertwined chain and domain fitting",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ziying Zhang",
+    "Yaxian Cai",
+    "Biao Zhang",
+    "Wei Hui Zheng",
+    "Lydia Freddolino",
+    "Guijun Zhang",
+    "Xiaogen Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2529135110",
+   "doi": "10.1002/pro.3060",
+   "title": "On the interpretation of electron microscopic maps of biological macromolecules",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jimin Wang",
+    "Peter B. Moore"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403444423",
+   "doi": "10.48550/arxiv.2410.08631",
+   "title": "CryoFM: A Flow-based Foundation Model for Cryo-EM Densities",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yi Zhou",
+    "Yilai Li",
+    "Jing Yuan",
+    "Quanquan Gu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2801068682",
+   "doi": "10.1107/s2052252518005237",
+   "title": "Ionic scattering factors of atoms that compose biological molecules",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Koji Yonekura",
+    "Rei Matsuoka",
+    "Yoshiki Yamashita",
+    "Tsutomu Yamane",
+    "Mitsunori Ikeguchi",
+    "Akinori Kidera",
+    "Saori Maki-Yonekura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3143863809",
+   "doi": "10.1038/s41586-021-03378-6",
+   "title": "Structural basis of malaria RIFIN binding by LILRB1-containing antibodies",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yiwei Chen",
+    "Kai Y. Xu",
+    "Luca Piccoli",
+    "Mathilde Foglierini",
+    "Joshua Tan",
+    "Wenjie Jin",
+    "Jason Gorman",
+    "Yaroslav I. Tsybovsky",
+    "Baoshan Zhang",
+    "Boubacar Traoré"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360842379",
+   "doi": "10.1016/j.jmb.2023.168059",
+   "title": "CryoRes: Local Resolution Estimation of Cryo-EM Density Maps by Deep Learning",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Muzhi Dai",
+    "Zhuo-er Dong",
+    "Kui Xu",
+    "Qiangfeng Cliff Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3183478831",
+   "doi": "10.1002/mp.15017",
+   "title": "SCU‐Net: A deep learning method for segmentation and quantification of breast arterial calcifications on mammograms",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaoyuan Guo",
+    "William Charles O'Neill",
+    "Brianna L. Vey",
+    "Tianen Christopher Yang",
+    "Thomas J. Kim",
+    "Maryzeh Ghassemi",
+    "Ian Pan",
+    "Judy Wawira Gichoya",
+    "Hari Trivedi",
+    "Imon Banerjee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3206275591",
+   "doi": "10.3390/molecules26206224",
+   "title": "Advances in Xmipp for Cryo–Electron Microscopy: From Xmipp to Scipion",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Střelák",
+    "Amaya Jiménez-Moreno",
+    "José Luis Vilas",
+    "Erney Ramírez-Aportela",
+    "Rubén Sánchez-García",
+    "David Maluenda",
+    "Javier Vargas",
+    "David Herreros",
+    "Estrella Fernández-Giménez",
+    "F.P. de Isidro-Gómez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378672635",
+   "doi": "10.1038/s41592-023-01874-3",
+   "title": "New measures of anisotropy of cryo-EM maps",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "José Luis Vilas",
+    "Hemant D. Tagare"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979414277",
+   "doi": "10.1002/pro.3740",
+   "title": "Cryo‐EM map interpretation and protein model‐building using iterative map segmentation",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thomas C. Terwilliger",
+    "Paul D. Adams",
+    "Pavel V. Afonine",
+    "Oleg V. Sobolev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319294898",
+   "doi": "10.15252/embj.2022111965",
+   "title": "The cryo‐EM structure of the CENP‐A nucleosome in complex with ggKNL2",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Honghui Jiang",
+    "Mariko Ariyoshi",
+    "Tetsuya Hori",
+    "Reito Watanabe",
+    "Fumiaki Makino",
+    "Keiichi Namba",
+    "Tatsuo Fukagawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395452428",
+   "doi": "10.1093/nar/gkae324",
+   "title": "Molecular mechanism for target RNA recognition and cleavage of Cas13h",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fugen Chen",
+    "Chendi Zhang",
+    "Jialin Xue",
+    "Feng Wang",
+    "Zhuang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133343513",
+   "doi": "10.1016/j.bpj.2020.11.1801",
+   "title": "Super Resolution Cryo-EM Maps with 3D Deep Generative Networks",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sai Raghavendra Maddhuri Venkata Subramaniya",
+    "Genki Terashi",
+    "Daisuke Kihara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3106851345",
+   "doi": "10.1038/s41592-020-01014-1",
+   "title": "Cryo-EM goes atomic",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rita L. Strack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196538839",
+   "doi": "10.1016/j.jsb.2021.107780",
+   "title": "Cryo-EM density maps adjustment for subtraction, consensus and sharpening",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Estrella Fernández-Giménez",
+    "Marta Martínez",
+    "Rubén Sánchez-García",
+    "R. Marabini",
+    "Erney Ramírez-Aportela",
+    "Pablo Conesa",
+    "J.M. Carazo",
+    "Carlos Óscar S. Sorzano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118556198",
+   "doi": "10.1073/pnas.2013756118",
+   "title": "Sparseness and Smoothness Regularized Imaging for improving the resolution of Cryo-EM single-particle reconstruction",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zhenwei Luo",
+    "Adam A. Campos-Acevedo",
+    "Longfei Lv",
+    "Qinghua Wang",
+    "Jianpeng Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416199605",
+   "doi": "10.1038/s41594-025-01713-3",
+   "title": "CryoAtom improves model building for cryo-EM",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Baoquan Su",
+    "Kun Huang",
+    "Zhenling Peng",
+    "Alexey Amunts",
+    "Jianyi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161244936",
+   "doi": "10.1038/s41467-026-71794-1",
+   "title": "EMReady2: improvement of cryo-EM and cryo-ET maps by local quality-aware deep learning with Mamba",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hong Cao",
+    "Yueting Zhu",
+    "Tao Li",
+    "Ji Chen",
+    "Jiahua He",
+    "Xinggang Wang",
+    "Sheng‐You Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404460735",
+   "doi": "10.1038/s41592-024-02505-1",
+   "title": "Overcoming the preferred-orientation problem in cryo-EM with self-supervised deep learning",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yun-Tao Liu",
+    "Hongcheng Fan",
+    "Jason J. Hu",
+    "Z. Hong Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410370348",
+   "doi": "10.1093/nar/gkaf416",
+   "title": "DEMO-EMol: modeling protein-nucleic acid complex structures from cryo-EM maps by coupling chain assembly with map segmentation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ziying Zhang",
+    "Liang Xu",
+    "Shuai Zhang",
+    "Chunxiang Peng",
+    "Guijun Zhang",
+    "Xiaogen Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411955576",
+   "doi": "10.1038/s41596-025-01189-x",
+   "title": "A graphic and command line protocol for quick and accurate comparisons of protein and nucleic acid structures with US-align",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chengxin Zhang",
+    "Lydia Freddolino",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125505050",
+   "doi": "10.1038/s41594-026-01744-4",
+   "title": "When cryo-EM modeling meets structure prediction",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaogen Zhou",
+    "Xiangyu Xu",
+    "Guijun Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408141423",
+   "doi": "10.1093/bioinformatics/btaf092",
+   "title": "CryoTEN: efficiently enhancing cryo-EM density maps using transformers",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joel Selvaraj",
+    "Liguo Wang",
+    "Jianlin Jack Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408943178",
+   "doi": "10.1021/acs.jcim.5c00004",
+   "title": "Fitting Atomic Structures into Cryo-EM Maps by Coupling Deep Learning-Enhanced Map Processing with Global-Local Optimization",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yaxian Cai",
+    "Ziying Zhang",
+    "Xiangyu Xu",
+    "Liang Xu",
+    "Yu Chen",
+    "Guijun Zhang",
+    "Xiaogen Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403681062",
+   "doi": "10.1073/pnas.2405659121",
+   "title": "Cryo-EM structure of the zinc-activated channel (ZAC) in the Cys-loop receptor superfamily",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fei Jin",
+    "Yi-Yu Lin",
+    "Ru-Chun Wang",
+    "Tang-Xuan Xie",
+    "Yimeng Zhao",
+    "Cheng Shen",
+    "Danqi Sheng",
+    "Muneyoshi Ichikawa",
+    "Ye Yu",
+    "Jin Wang"
+   ]
+  }
+ ]
+}

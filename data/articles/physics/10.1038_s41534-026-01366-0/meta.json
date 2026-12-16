@@ -1,0 +1,742 @@
+{
+ "doi": "10.1038/s41534-026-01366-0",
+ "key": "10.1038_s41534-026-01366-0",
+ "field": "physics",
+ "journal": "npj Quantum Information",
+ "title": "The security of practical post-selection in Gaussian-modulated continuous-variable quantum key distribution",
+ "publication_date": "2026-09-26",
+ "authors": [
+  "Adam Alderton",
+  "Amanda Weerasinghe",
+  "Muataz Alhussein",
+  "A. Wonfor",
+  "Richard V. Penty"
+ ],
+ "openalex_id": "https://openalex.org/W7214027906",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.nature.com/articles/s41534-026-01366-0_reference.pdf",
+ "words": 12893,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: text/html: HTTP 200 (not the article)",
+  "OpenAlex OA PDF: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W135467536",
+   "doi": "",
+   "title": "Elements of Information Theory (Wiley Series in Telecommunications and Signal Processing)",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas M. Cover",
+    "Joy A. Thomas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970948459",
+   "doi": "10.1103/revmodphys.84.621",
+   "title": "Gaussian quantum information",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian Weedbrook",
+    "Stefano Pirandola",
+    "Raúl García−Patrón",
+    "Nicolas J. Cerf",
+    "Timothy C. Ralph",
+    "Jeffrey H. Shapiro",
+    "Seth Lloyd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121213780",
+   "doi": "10.1103/revmodphys.81.1301",
+   "title": "The security of practical quantum key distribution",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Valerio Scarani",
+    "Helle Bechmann-Pasquinucci",
+    "Nicolas J. Cerf",
+    "Miloslav Dušek",
+    "Norbert Lütkenhaus",
+    "Momtchil Peev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2099213070",
+   "doi": "10.1109/tit.1973.1055037",
+   "title": "Noiseless coding of correlated information sources",
+   "year": 1973,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Slepian",
+    "Jack K. Wolf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948602808",
+   "doi": "10.1364/aop.361502",
+   "title": "Advances in quantum cryptography",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stefano Pirandola",
+    "Ulrik L. Andersen",
+    "Leonardo Banchi",
+    "Mario Berta",
+    "Darius Bunandar",
+    "Roger Colbeck",
+    "Dirk Robert Englund",
+    "Tobias Gehring",
+    "Cosmo Lupo",
+    "Carlo Ottaviani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2804172638",
+   "doi": "10.1017/9781316848142",
+   "title": "The Theory of Quantum Information",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Watrous"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4254197176",
+   "doi": "10.1109/18.720541",
+   "title": "Quantization",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert M. Gray",
+    "David L. Neuhoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977148550",
+   "doi": "10.1038/nature01289",
+   "title": "Quantum key distribution using gaussian-modulated coherent states",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Frédéric Grosshans",
+    "Gilles Van Assche",
+    "Jérôme Wenger",
+    "Rosa Tualle-Brouri",
+    "Nicolas J. Cerf",
+    "Philippe Grangier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011008529",
+   "doi": "10.1098/rspa.2004.1372",
+   "title": "Distillation of secret key and entanglement from quantum states",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Igor Devetak",
+    "Andreas Winter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2119291831",
+   "doi": "10.1103/physrevlett.97.190503",
+   "title": "Unconditional Optimality of Gaussian Attacks against Continuous-Variable Quantum Key Distribution",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Raúl García−Patrón",
+    "Nicolas J. Cerf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2600990055",
+   "doi": "10.1002/qute.201870011",
+   "title": "Continuous‐Variable Quantum Key Distribution with Gaussian Modulation—The Theory of Practical Implementations",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fabian Laudenbach",
+    "Christoph Pacher",
+    "Chi‐Hang Fred Fung",
+    "Andreas Poppe",
+    "Momtchil Peev",
+    "Bernhard Schrenk",
+    "Michael Hentschel",
+    "Philip John Walther",
+    "Hannes Hübel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001505783",
+   "doi": "10.1103/physrevlett.97.190502",
+   "title": "Optimality of Gaussian Attacks in Continuous-Variable Quantum Cryptography",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Miguel Navascués",
+    "Frédéric Grosshans",
+    "Antonio Acín"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983266622",
+   "doi": "10.1103/physreva.81.062343",
+   "title": "Finite-size analysis of a continuous-variable quantum key distribution",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier",
+    "Frédéric Grosshans",
+    "Philippe Grangier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1559699582",
+   "doi": "10.1007/s00220-016-2609-8",
+   "title": "Tight Uniform Continuity Bounds for Quantum Entropies: Conditional Entropy, Relative Entropy Distance and Energy Constraints",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Winter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057574680",
+   "doi": "10.1103/physrevlett.96.080502",
+   "title": "Extremality of Gaussian Quantum States",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael M. Wolf",
+    "G. Giedke",
+    "J. I. Cirac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1910706370",
+   "doi": "10.3390/e17096072",
+   "title": "Distributing Secret Keys with Quantum Continuous Variables: Principle, Security and Implementations",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eleni Diamanti",
+    "Anthony Leverrier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2584442059",
+   "doi": "10.1103/physrevlett.118.200501",
+   "title": "Security of Continuous-Variable Quantum Key Distribution via a Gaussian de Finetti Reduction",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393237550",
+   "doi": "10.1063/5.0179566",
+   "title": "Continuous-variable quantum key distribution system: Past, present, and future",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yichen Zhang",
+    "Yiming Bian",
+    "Zhengyu Li",
+    "Song Yu",
+    "Hong Mei Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024229900",
+   "doi": "10.1103/physrevlett.110.030502",
+   "title": "Security of Continuous-Variable Quantum Key Distribution Against General Attacks",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier",
+    "Raúl García−Patrón",
+    "Renato Renner",
+    "Nicolas J. Cerf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011725149",
+   "doi": "10.1088/1367-2630/17/4/043027",
+   "title": "Coexistence of continuous variable QKD with intense DWDM classical channels",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rupesh Kumar",
+    "Hao Qin",
+    "Romain Alléaume"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2955148567",
+   "doi": "10.1103/physrevx.9.021059",
+   "title": "Asymptotic Security of Continuous-Variable Quantum Key Distribution with a Discrete Modulation",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shouvik Ghorai",
+    "Philippe Grangier",
+    "Eleni Diamanti",
+    "Anthony Leverrier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401075641",
+   "doi": "10.1364/optica.530080",
+   "title": "Continuous-variable quantum key distribution at 10 GBaud using an integrated photonic-electronic receiver",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adnan A. E. Hajomer",
+    "Cédric Bruynsteen",
+    "Ivan D. Derkach",
+    "Nitin Jain",
+    "Axl Bomhals",
+    "Sarah Bastiaens",
+    "Ulrik L. Andersen",
+    "Xin Liang Yin",
+    "Tobias Gehring"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417267803",
+   "doi": "10.1103/mgj7-t6d3",
+   "title": "Continuous-variable quantum communication",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vladyslav C. Usenko",
+    "Antonio Acín",
+    "Romain Alléaume",
+    "Ulrik L. Andersen",
+    "Eleni Diamanti",
+    "Tobias Gehring",
+    "Adnan A. E. Hajomer",
+    "Florian Kanitschar",
+    "Christoph Pacher",
+    "Stefano Pirandola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997709380",
+   "doi": "10.1103/physrevlett.89.167901",
+   "title": "Continuous Variable Quantum Cryptography: Beating the 3 dB Loss Limit",
+   "year": 2002,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christine Silberhorn",
+    "Timothy C. Ralph",
+    "Norbert Lütkenhaus",
+    "Gerd Leuchs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963572916",
+   "doi": "10.1103/physreva.77.042325",
+   "title": "Multidimensional reconciliation for a continuous-variable quantum key distribution",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier",
+    "Romain Alléaume",
+    "Joseph J. Boutros",
+    "Gilles Zémor",
+    "Philippe Grangier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984609266",
+   "doi": "10.1016/0079-6727(94)00007-l",
+   "title": "Measuring the quantum state of light",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ulf Leonhardt",
+    "Henryk Paul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100278976",
+   "doi": "10.1017/cbo9780511617744",
+   "title": "Quantum Cryptography and Secret-Key Distillation",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gilles Van Assche"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150206017",
+   "doi": "10.1109/tit.2003.822618",
+   "title": "Reconciliation of a Quantum-Distributed Gaussian Key",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "G. VanAssche",
+    "Jean Cardinal",
+    "Nicolas J. Cerf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971487905",
+   "doi": "10.1126/science.1162086",
+   "title": "Complete Characterization of Quantum-Optical Processes",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mirko Lobino",
+    "Dmitry Korystov",
+    "Connor Kupchak",
+    "Eden V. Figueroa",
+    "Barry C. Sanders",
+    "Alexander I. Lvovsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592247191",
+   "doi": "10.1103/physreva.86.012327",
+   "title": "Improving the maximum transmission distance of continuous-variable quantum key distribution using a noiseless amplifier",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rémi Blandino",
+    "Anthony Leverrier",
+    "Marco Barbieri",
+    "Jean Etesse",
+    "Philippe Grangier",
+    "Rosa Tualle-Brouri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387494967",
+   "doi": "10.1103/prxquantum.4.040306",
+   "title": "Finite-Size Security for Discrete-Modulated Continuous-Variable Quantum Key Distribution Protocols",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Florian Kanitschar",
+    "Ian George",
+    "Jie Lin",
+    "Twesh Upadhyaya",
+    "Norbert Lütkenhaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399970800",
+   "doi": "10.1103/physrevresearch.6.023321",
+   "title": "Improved composable key rates for CV-QKD",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stefano Pirandola",
+    "Panagiotis Papanastasiou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3143458671",
+   "doi": "10.1103/physreva.86.060302",
+   "title": "Gaussian postselection and virtual noiseless amplification in continuous-variable quantum key distribution",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jaromír Fiurášek",
+    "Nicolas J. Cerf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120248018",
+   "doi": "10.1103/prxquantum.2.020325",
+   "title": "Dimension Reduction in Quantum Key Distribution for Continuous- and Discrete-Variable Protocols",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Twesh Upadhyaya",
+    "Thomas van Himbeeck",
+    "Jie Lin",
+    "Norbert Lütkenhaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387401741",
+   "doi": "10.1140/epjqt/s40507-023-00197-8",
+   "title": "Information reconciliation of continuous-variables quantum key distribution: principles, implementations and applications",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shenshen Yang",
+    "Zhilei Yan",
+    "Hongzhao Yang",
+    "Qing Hua Lu",
+    "Zhenguo Lu",
+    "Liu‐Yong Cheng",
+    "Xiangyang Miao",
+    "Yongmin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060813403",
+   "doi": "10.1088/1367-2630/13/1/013006",
+   "title": "Quantum process tomography with coherent states",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Saleh Rahimi-Keshari",
+    "Artur Scherer",
+    "A. Mann",
+    "A. T. Rezakhani",
+    "Alexander I. Lvovsky",
+    "Barry C. Sanders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2120186389",
+   "doi": "10.1103/physreva.87.020303",
+   "title": "Security of continuous-variable quantum cryptography with Gaussian postselection",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nathan Walk",
+    "Timothy C. Ralph",
+    "Thomas Symul",
+    "Ping Koy Lam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2236508892",
+   "doi": "10.1103/physreva.93.012310",
+   "title": "Non-Gaussian postselection and virtual photon subtraction in continuous-variable quantum key distribution",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhengyu Li",
+    "Yichen Zhang",
+    "Xiangyu Wang",
+    "Bingjie Xu",
+    "Xiang Peng",
+    "Hong Mei Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323723069",
+   "doi": "10.1007/s11432-022-3712-3",
+   "title": "Practical continuous-variable quantum key distribution with feasible optimization parameters",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ma Li",
+    "Jie Yang",
+    "Tao Zhang",
+    "Yun Feng Shao",
+    "Jinlu Liu",
+    "Yujie Luo",
+    "Heng Wang",
+    "Wei Huang",
+    "Fan Fan",
+    "Chuang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041947476",
+   "doi": "10.1103/physreva.73.052316",
+   "title": "Efficiency of coherent-state quantum cryptography in the presence of loss: Influence of realistic error correction",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthias Heid",
+    "Norbert Lütkenhaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966410077",
+   "doi": "10.1103/physreva.81.062314",
+   "title": "Simple proof that Gaussian attacks are optimal among collective attacks against continuous-variable quantum key distribution with a Gaussian modulation",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anthony Leverrier",
+    "Philippe Grangier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022625593",
+   "doi": "10.1103/physreva.76.022313",
+   "title": "Security of coherent-state quantum cryptography in the presence of Gaussian noise",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthias Heid",
+    "Norbert Lütkenhaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415203281",
+   "doi": "10.1038/s42005-025-02317-5",
+   "title": "Enhanced continuous-variable quantum key distribution protocol via adaptive signal processing",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Özlem Erkılıç",
+    "Biveen Shajilal",
+    "Lorcán O. Conlon",
+    "Angus Walsh",
+    "Aritra Das",
+    "Sebastian P. Kish",
+    "Thomas Symul",
+    "Ping Koy Lam",
+    "Syed M. Assad",
+    "Jie Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321607992",
+   "doi": "10.1109/jlt.2023.3246175",
+   "title": "Performance Analysis on Co-Existence of COW-QKD and Classical DWDM Channels Transmission in UK National Quantum Networks",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Duan Xiao",
+    "Joseph Pearse",
+    "A. Wonfor",
+    "Catherine White",
+    "Arash Bahrami",
+    "Andrew Straw",
+    "Tim Edwards",
+    "Richard V. Penty",
+    "Andrew Lord",
+    "Rupesh Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389373431",
+   "doi": "10.1038/s41598-023-47517-7",
+   "title": "Practical, high-speed Gaussian coherent state continuous variable quantum key distribution with real-time parameter monitoring, optimised slicing, and post-processed key distillation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amanda Weerasinghe",
+    "Muataz Alhussein",
+    "Adam Alderton",
+    "A. Wonfor",
+    "Richard V. Penty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902104086",
+   "doi": "10.1007/s11128-018-2126-0",
+   "title": "An improved multidimensional reconciliation algorithm for continuous-variable quantum key distribution",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qiong Li",
+    "Xuan Wen",
+    "Haokun Mao",
+    "Xiaojun Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017734477",
+   "doi": "10.1016/j.optcom.2020.126034",
+   "title": "Performance of continuous variable quantum key distribution system at different detector bandwidth",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xinke Tang",
+    "Rupesh Kumar",
+    "Shengjun Ren",
+    "A. Wonfor",
+    "Richard V. Penty",
+    "Ian H. White"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3106533791",
+   "doi": "10.1103/physreva.101.052335",
+   "title": "Finite-size effects in continuous-variable quantum key distribution with Gaussian postselection",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nedasadat Hosseinidehaj",
+    "Andrew M. Lance",
+    "Thomas Symul",
+    "Nathan Walk",
+    "Timothy C. Ralph"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207825523",
+   "doi": "10.3390/e23101317",
+   "title": "An Improved Slice Reconciliation Protocol for Continuous-Variable Quantum Key Distribution",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuan Wen",
+    "Qiong Li",
+    "Haokun Mao",
+    "Xiaojun Wen",
+    "Nan Chen"
+   ]
+  }
+ ]
+}

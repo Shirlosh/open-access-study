@@ -1,0 +1,1550 @@
+{
+ "doi": "10.1186/s13321-026-01296-1",
+ "key": "10.1186_s13321-026-01296-1",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Open-source DNA-encoded library informatics package for design, decoding, and analysis: DELi",
+ "publication_date": "2026-09-04",
+ "authors": [
+  "James Wellnitz",
+  "Brandon Novy",
+  "Shu-Hang Lin",
+  "Travis Maxfield",
+  "Matthew Axtman",
+  "Tina M. Leisner",
+  "Eric M. Merten",
+  "Ivanna Zhilinskaya",
+  "Devan J. Shell",
+  "Kellyn M. Schroeder",
+  "Jacqueline L. Norris-Drouin",
+  "P. Brian Hardy",
+  "Kenneth H. Pearce",
+  "Konstantin Popov"
+ ],
+ "openalex_id": "https://openalex.org/W7208747121",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13813440",
+ "words": 8693,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. AI’s potential to accelerate drug discovery needs a reality check. Nature 2023, 622 (7982), 217–217. 10.1038/d41586-023-03172-6 37817040",
+   "doi": "10.1038/d41586-023-03172-6"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Jaroszewicz W Morcinek-Orłowska J Pierzynowska K Gaffke L Węgrzyn G Phage display and other peptide display technologies FEMS Microbiol Rev 2022 46 2 fuab052 10.1093/femsre/fuab052 34673942 Jaroszewicz W, Morcinek-Orłowska J, Pierzynowska K, Gaffke L, Węgrzyn G (2022) Phage display and other peptide display technologies. FEMS Microbiol Rev 46(2):fuab052. 10.1093/femsre/fuab052 34673942",
+   "doi": "10.1093/femsre/fuab052"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Sergeeva A Kolonin MG Molldrem JJ Pasqualini R Arap W Display technologies: application for the discovery of drug and gene delivery agents Adv Drug Deliv Rev 2006 58 15 1622 1654 10.1016/j.addr.2006.09.018 17123658 PMC1847402 Sergeeva A, Kolonin MG, Molldrem JJ, Pasqualini R, Arap W (2006) Display technologies: application for the discovery of drug and gene delivery agents. Adv Drug Deliv Rev 58(15):1622–1654. 10.1016/j.addr.2006.09.018 PMC1847402 17123658",
+   "doi": "10.1016/j.addr.2006.09.018"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Gironda-Martínez A Donckele EJ Samain F Neri D DNA-encoded chemical libraries: a comprehensive review with succesful stories and future challenges ACS Pharmacol Transl Sci 2021 4 4 1265 1279 10.1021/acsptsci.1c00118 34423264 PMC8369695 Gironda-Martínez A, Donckele EJ, Samain F, Neri D (2021) DNA-encoded chemical libraries: a comprehensive review with succesful stories and future challenges. ACS Pharmacol Transl Sci 4(4):1265–1279. 10.1021/acsptsci.1c00118 PMC8369695 34423264",
+   "doi": "10.1021/acsptsci.1c00118"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Satz AL Brunschweiger A Flanagan ME Gloger A Hansen NJV Kuai L Kunig VBK Lu X Madsen D Marcaurelle LA Mulrooney C O’Donovan G Sakata S Scheuermann J DNA-encoded chemical libraries Nat Rev Methods Primer 2022 2 1 1 17 10.1038/s43586-021-00084-5 Satz AL, Brunschweiger A, Flanagan ME, Gloger A, Hansen NJV, Kuai L, Kunig VBK, Lu X, Madsen D, Marcaurelle LA, Mulrooney C, O’Donovan G, Sakata S, Scheuermann J (2022) DNA-encoded chemical libraries. Nat Rev Methods Primer 2(1):1–17. 10.1038/s43586-021-00084-5",
+   "doi": "10.1038/s43586-021-00084-5"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Brenner S Lerner RA Encoded combinatorial chemistry Proc Natl Acad Sci U S A 1992 89 12 5381 5383 10.1073/pnas.89.12.5381 1608946 PMC49295 Brenner S, Lerner RA (1992) Encoded combinatorial chemistry. Proc Natl Acad Sci U S A 89(12):5381–5383. 10.1073/pnas.89.12.5381 PMC49295 1608946",
+   "doi": "10.1073/pnas.89.12.5381"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Clark MA Acharya RA Arico-Muendel CC Belyanskaya SL Benjamin DR Carlson NR Centrella PA Chiu CH Creaser SP Cuozzo JW Davie CP Ding Y Franklin GJ Franzen KD Gefter ML Hale SP Hansen NJV Israel DI Jiang J Kavarana MJ Kelley MS Kollmann CS Li F Lind K Mataruse S Medeiros PF Messer JA Myers P O’Keefe H Oliff MC Rise CE Satz AL Skinner SR Svendsen JL Tang L van Vloten K Wagner RW Yao G Zhao B Morgan BA Design, synthesis and selection of DNA-encoded small-molecule libraries Nat Chem Biol 2009 5 9 647 654 10.1038/nchembio.211 19648931 Clark MA, Acharya RA, Arico-Muendel CC, Belyanskaya SL, Benjamin DR, Carlson NR, Centrella PA, Chiu CH, Creaser SP, Cuozzo JW, Davie CP, Ding Y, Franklin GJ, Franzen KD, Gefter ML, Hale SP, Hansen NJV, Israel DI, Jiang J, Kavarana MJ, Kelley MS, Kollmann CS, Li F, Lind K, Mataruse S, Medeiros PF, Messer JA, Myers P, O’Keefe H, Oliff MC, Rise CE, Satz AL, Skinner SR, Svendsen JL, Tang L, van Vloten K, Wagner RW, Yao G, Zhao B, Morgan BA (2009) Design, synthesis and selection of DNA-encoded small-molecule libraries. Nat Chem Biol 5(9):647–654. 10.1038/nchembio.211 19648931",
+   "doi": "10.1038/nchembio.211"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Modukuri RK Monsivais D Li F Palaniappan M Bohren KM Tan Z Ku AF Wang Y Madasu C Li J-Y Tang S Miklossy G Palmer SS Young DW Matzuk MM Discovery of highly potent and BMPR2-selective kinase inhibitors using DNA-encoded chemical library screening J Med Chem 2023 66 3 2143 2160 10.1021/acs.jmedchem.2c01886 36719862 PMC9924264 Modukuri RK, Monsivais D, Li F, Palaniappan M, Bohren KM, Tan Z, Ku AF, Wang Y, Madasu C, Li J-Y, Tang S, Miklossy G, Palmer SS, Young DW, Matzuk MM (2023) Discovery of highly potent and BMPR2-selective kinase inhibitors using DNA-encoded chemical library screening. J Med Chem 66(3):2143–2160. 10.1021/acs.jmedchem.2c01886 PMC9924264 36719862",
+   "doi": "10.1021/acs.jmedchem.2c01886"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Ahn S Kahsai AW Pani B Wang Q-T Zhao S Wall AL Strachan RT Staus DP Wingler LM Sun LD Sinnaeve J Choi M Cho T Xu TT Hansen GM Burnett MB Lamerdin JE Bassoni DL Gavino BJ Husemoen G Olsen EK Franch T Costanzi S Chen X Lefkowitz RJ Allosteric, “beta-blocker” isolated from a DNA-encoded small molecule library Proc Natl Acad Sci U S A 2017 114 7 1708 1713 10.1073/pnas.1620645114 28130548 PMC5321036 Ahn S, Kahsai AW, Pani B, Wang Q-T, Zhao S, Wall AL, Strachan RT, Staus DP, Wingler LM, Sun LD, Sinnaeve J, Choi M, Cho T, Xu TT, Hansen GM, Burnett MB, Lamerdin JE, Bassoni DL, Gavino BJ, Husemoen G, Olsen EK, Franch T, Costanzi S, Chen X, Lefkowitz RJ (2017) Allosteric, “beta-blocker” isolated from a DNA-encoded small molecule library. Proc Natl Acad Sci U S A 114(7):1708–1713. 10.1073/pnas.1620645114 PMC5321036 28130548",
+   "doi": "10.1073/pnas.1620645114"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Shell DJ Foley CA Wang Q Smith CM Guduru SKR Zeng H Dong A Norris-Drouin JL Axtman M Hardy PB Gupta G Halabelian L Frye SV James LI Pearce KH Discovery of a 53BP1 small molecule antagonist using a focused DNA-encoded library screen J Med Chem 2023 66 20 14133 14149 10.1021/acs.jmedchem.3c01192 37782247 PMC10630848 Shell DJ, Foley CA, Wang Q, Smith CM, Guduru SKR, Zeng H, Dong A, Norris-Drouin JL, Axtman M, Hardy PB, Gupta G, Halabelian L, Frye SV, James LI, Pearce KH (2023) Discovery of a 53BP1 small molecule antagonist using a focused DNA-encoded library screen. J Med Chem 66(20):14133–14149. 10.1021/acs.jmedchem.3c01192 PMC10630848 37782247",
+   "doi": "10.1021/acs.jmedchem.3c01192"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Collie GW Clark MA Keefe AD Madin A Read JA Rivers EL Zhang Y Screening ultra-large encoded compound libraries leads to novel protein–ligand interactions and high selectivity J Med Chem 2024 67 2 864 884 10.1021/acs.jmedchem.3c01861 38197367 PMC10823476 Collie GW, Clark MA, Keefe AD, Madin A, Read JA, Rivers EL, Zhang Y (2024) Screening ultra-large encoded compound libraries leads to novel protein–ligand interactions and high selectivity. J Med Chem 67(2):864–884. 10.1021/acs.jmedchem.3c01861 PMC10823476 38197367",
+   "doi": "10.1021/acs.jmedchem.3c01861"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Harris PA Berger SB Jeong JU Nagilla R Bandyopadhyay D Campobasso N Capriotti CA Cox JA Dare L Dong X Eidam PM Finger JN Hoffman SJ Kang J Kasparcova V King BW Lehr R Lan Y Leister LK Lich JD MacDonald TT Miller NA Ouellette MT Pao CS Rahman A Reilly MA Rendina AR Rivera EJ Schaeffer MC Sehon CA Singhaus RR Sun HH Swift BA Totoritis RD Vossenkämper A Ward P Wisnoski DD Zhang D Marquis RW Gough PJ Bertin J Discovery of a first-in-class receptor interacting protein 1 (RIP1) kinase specific clinical candidate (GSK2982772) for the treatment of inflammatory diseases J Med Chem 2017 60 4 1247 1261 10.1021/acs.jmedchem.6b01751 28151659 Harris PA, Berger SB, Jeong JU, Nagilla R, Bandyopadhyay D, Campobasso N, Capriotti CA, Cox JA, Dare L, Dong X, Eidam PM, Finger JN, Hoffman SJ, Kang J, Kasparcova V, King BW, Lehr R, Lan Y, Leister LK, Lich JD, MacDonald TT, Miller NA, Ouellette MT, Pao CS, Rahman A, Reilly MA, Rendina AR, Rivera EJ, Schaeffer MC, Sehon CA, Singhaus RR, Sun HH, Swift BA, Totoritis RD, Vossenkämper A, Ward P, Wisnoski DD, Zhang D, Marquis RW, Gough PJ, Bertin J (2017) Discovery of a first-in-class receptor interacting protein 1 (RIP1) kinase specific clinical candidate (GSK2982772) for the treatment of inflammatory diseases. J Med Chem 60(4):1247–1261. 10.1021/acs.jmedchem.6b01751 28151659",
+   "doi": "10.1021/acs.jmedchem.6b01751"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Belyanskaya SL Ding Y Callahan JF Lazaar AL Israel DI Discovering drugs with DNA-encoded library technology: from concept to clinic with an inhibitor of soluble epoxide hydrolase ChemBioChem 2017 18 9 837 842 10.1002/cbic.201700014 28281333 Belyanskaya SL, Ding Y, Callahan JF, Lazaar AL, Israel DI (2017) Discovering drugs with DNA-encoded library technology: from concept to clinic with an inhibitor of soluble epoxide hydrolase. ChemBioChem 18(9):837–842. 10.1002/cbic.201700014 28281333",
+   "doi": "10.1002/cbic.201700014"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Belmontes B Slemmons KK Su C Liu S Policheni AN Moriguchi J Tan H Xie F Aiello DA Yang Y Lazaro R Aeffner F Rees MG Ronan MM Roth JA Vestergaard M Cowland S Andersson J Sarvary I Chen Q Sharma P Lopez P Tamayo N Pettus LH Ghimire-Rijal S Mukund S Allen JR DeVoss J Coxon A Rodon J Ghiringhelli F Penel N Prenen H Glad S Chuang C-H Keyvanjah K Townsley DM Butler JR Bourbeau MP Caenepeel S Hughes PE AMG 193, a clinical stage MTA-cooperative PRMT5 inhibitor, drives antitumor activity preclinically and in patients with MTAP-deleted cancers Cancer Discov 2025 15 1 139 161 10.1158/2159-8290.CD-24-0887 39282709 PMC11726016 Belmontes B, Slemmons KK, Su C, Liu S, Policheni AN, Moriguchi J, Tan H, Xie F, Aiello DA, Yang Y, Lazaro R, Aeffner F, Rees MG, Ronan MM, Roth JA, Vestergaard M, Cowland S, Andersson J, Sarvary I, Chen Q, Sharma P, Lopez P, Tamayo N, Pettus LH, Ghimire-Rijal S, Mukund S, Allen JR, DeVoss J, Coxon A, Rodon J, Ghiringhelli F, Penel N, Prenen H, Glad S, Chuang C-H, Keyvanjah K, Townsley DM, Butler JR, Bourbeau MP, Caenepeel S, Hughes PE (2025) AMG 193, a clinical stage MTA-cooperative PRMT5 inhibitor, drives antitumor activity preclinically and in patients with MTAP-deleted cancers. Cancer Discov 15(1):139–161. 10.1158/2159-8290.CD-24-0887 PMC11726016 39282709",
+   "doi": "10.1158/2159-8290.cd-24-0887"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Halford B Breakthroughs with Bar Codes CEN Glob Enterp 2017 95 25 28 33 10.1021/cen-09525-cover Halford B (2017) Breakthroughs with Bar Codes. CEN Glob Enterp 95(25):28–33. 10.1021/cen-09525-cover",
+   "doi": "10.1021/cen-09525-cover"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Zhu H Foley TL Montgomery JI Stanton RV Understanding data noise and uncertainty through analysis of replicate samples in DNA-encoded library selection J Chem Inf Model 2022 62 9 2239 2247 10.1021/acs.jcim.1c00986 34865473 Zhu H, Foley TL, Montgomery JI, Stanton RV (2022) Understanding data noise and uncertainty through analysis of replicate samples in DNA-encoded library selection. J Chem Inf Model 62(9):2239–2247. 10.1021/acs.jcim.1c00986 34865473",
+   "doi": "10.1021/acs.jcim.1c00986"
+  },
+  {
+   "id": "CR17",
+   "text": "17. McCarthy KA Franklin GJ Lancia DR Olbrot M Pardo E O’Connell JC Kollmann CS The impact of variable selection coverage on detection of ligands from a DNA-encoded library screen SLAS Discov Adv Sci Drug Discov 2020 25 5 515 522 10.1177/2472555220908240 32107961 McCarthy KA, Franklin GJ, Lancia DR, Olbrot M, Pardo E, O’Connell JC, Kollmann CS (2020) The impact of variable selection coverage on detection of ligands from a DNA-encoded library screen. SLAS Discov Adv Sci Drug Discov 25(5):515–522. 10.1177/2472555220908240 32107961",
+   "doi": "10.1177/2472555220908240"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Wichert M Guasch L Franzini RM Challenges and prospects of DNA-encoded library data interpretation Chem Rev 2024 124 22 12551 12572 10.1021/acs.chemrev.4c00284 39508428 Wichert M, Guasch L, Franzini RM (2024) Challenges and prospects of DNA-encoded library data interpretation. Chem Rev 124(22):12551–12572. 10.1021/acs.chemrev.4c00284 39508428",
+   "doi": "10.1021/acs.chemrev.4c00284"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Iqbal S Jiang W Hansen E Aristotelous T Liu S Reidenbach A Raffier C Leed A Chen C Chung L Sigel E Burgin A Gould S Soutter HH Evaluation of DNA encoded library and machine learning model combinations for hit discovery Npj Drug Discov 2025 2 1 5 10.1038/s44386-025-00007-4 42380223 PMC13267125 Iqbal S, Jiang W, Hansen E, Aristotelous T, Liu S, Reidenbach A, Raffier C, Leed A, Chen C, Chung L, Sigel E, Burgin A, Gould S, Soutter HH (2025) Evaluation of DNA encoded library and machine learning model combinations for hit discovery. Npj Drug Discov 2(1):5. 10.1038/s44386-025-00007-4 PMC13267125 42380223",
+   "doi": "10.1038/s44386-025-00007-4"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Fitzgerald PR Dixit A Zhang C Mobley DL Paegel BM Building block-centric approach to DNA-encoded library design J Chem Inf Model 2024 64 12 4661 4672 10.1021/acs.jcim.4c00232 38860710 PMC11200258 Fitzgerald PR, Dixit A, Zhang C, Mobley DL, Paegel BM (2024) Building block-centric approach to DNA-encoded library design. J Chem Inf Model 64(12):4661–4672. 10.1021/acs.jcim.4c00232 PMC11200258 38860710",
+   "doi": "10.1021/acs.jcim.4c00232"
+  },
+  {
+   "id": "CR21",
+   "text": "21. OpenDEL®. https://www.hitgen.com/en/capabilities-details-21.html . Accessed 24 Feb 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Barsainyan AA, Singh R, Mengade AP, Irfan R, Ramsundar B (2025) DeepChem-DEL: an open source framework for reproducible DEL modeling and benchmarking. ChemRxiv (1015). 10.26434/chemrxiv-2025-f11mk",
+   "doi": "10.26434/chemrxiv-2025-f11mk"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Dolorfino M, Perez DS, Fu Y, Lin SH, McCarty S, O’Meara MJ, Sztain T (2026) Assessing the generalizability of machine learning and physics-based methods with DNA-encoded libraries. bioRxiv May 20, 2026, p 2026.04.18.719394. 10.64898/2026.04.18.719394 PMC13663858 42912910",
+   "doi": "10.64898/2026.04.18.719394"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Trisovic A Lau MK Pasquier T Crosas M A large-scale study on research code quality and execution Sci Data 2022 9 1 60 10.1038/s41597-022-01143-6 35190569 PMC8861064 Trisovic A, Lau MK, Pasquier T, Crosas M (2022) A large-scale study on research code quality and execution. Sci Data 9(1):60. 10.1038/s41597-022-01143-6 PMC8861064 35190569",
+   "doi": "10.1038/s41597-022-01143-6"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Zhang B (2019) An explorative study of github repositories of AI papers. arXiv March 6, 2019. 10.48550/arXiv.1903.01555",
+   "doi": "10.48550/arxiv.1903.01555"
+  },
+  {
+   "id": "CR26",
+   "text": "26. chanind.github.io. Academics: you’re doing open source wrong. chanind.github.io. https://chanind.github.io/2023/06/04/academics-open-source-research-code-python-tips.html . Accessed 12 Nov 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Mangul S Mosqueiro T Abdill RJ Duong D Mitchell K Sarwal V Hill B Brito J Littman RJ Statz B Lam AK-M Dayama G Grieneisen L Martin LS Flint J Eskin E Blekhman R Challenges and recommendations to improve the installability and archival stability of omics computational tools PLoS Biol 2019 17 6 e3000333 10.1371/journal.pbio.3000333 31220077 PMC6605654 Mangul S, Mosqueiro T, Abdill RJ, Duong D, Mitchell K, Sarwal V, Hill B, Brito J, Littman RJ, Statz B, Lam AK-M, Dayama G, Grieneisen L, Martin LS, Flint J, Eskin E, Blekhman R (2019) Challenges and recommendations to improve the installability and archival stability of omics computational tools. PLoS Biol 17(6):e3000333. 10.1371/journal.pbio.3000333 PMC6605654 31220077",
+   "doi": "10.1371/journal.pbio.3000333"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Samuel S Mietchen D Computational reproducibility of Jupyter notebooks from biomedical publications Gigascience 2024 13 giad113 10.1093/gigascience/giad113 38206590 PMC10783158 Samuel S, Mietchen D (2024) Computational reproducibility of Jupyter notebooks from biomedical publications. Gigascience 13:giad113. 10.1093/gigascience/giad113 PMC10783158 38206590",
+   "doi": "10.1093/gigascience/giad113"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Bystrykh LV Generalized DNA barcode design based on Hamming codes PLoS ONE 2012 7 5 e36852 10.1371/journal.pone.0036852 22615825 PMC3355179 Bystrykh LV (2012) Generalized DNA barcode design based on Hamming codes. PLoS ONE 7(5):e36852. 10.1371/journal.pone.0036852 PMC3355179 22615825",
+   "doi": "10.1371/journal.pone.0036852"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Levenshtein VI et al. (1966) Binary codes capable of correcting deletions, insertions, and reversals. In: Soviet physics doklady; Soviet Union, 10:707–710",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Hug H Schuler R Measurement of the number of molecules of a single mRNA species in a complex mRNA preparation J Theor Biol 2003 221 4 615 624 10.1006/jtbi.2003.3211 12713944 Hug H, Schuler R (2003) Measurement of the number of molecules of a single mRNA species in a complex mRNA preparation. J Theor Biol 221(4):615–624. 10.1006/jtbi.2003.3211 12713944",
+   "doi": "10.1006/jtbi.2003.3211"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Smith TS Heger A Sudbery I UMI-Tools: modelling sequencing errors in unique molecular identifiers to improve quantification accuracy Genome Res 2017 10.1101/gr.209601.116 28100584 PMC5340976 Smith TS, Heger A, Sudbery I (2017) UMI-Tools: modelling sequencing errors in unique molecular identifiers to improve quantification accuracy. Genome Res. 10.1101/gr.209601.116 PMC5340976 28100584",
+   "doi": "10.1101/gr.209601.116"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Liu Z Wang P Chen H Wold EA Tian B Brasier AR Zhou J Drug discovery targeting bromodomain-containing protein 4 J Med Chem 2017 60 11 4533 4558 10.1021/acs.jmedchem.6b01761 28195723 PMC5464988 Liu Z, Wang P, Chen H, Wold EA, Tian B, Brasier AR, Zhou J (2017) Drug discovery targeting bromodomain-containing protein 4. J Med Chem 60(11):4533–4558. 10.1021/acs.jmedchem.6b01761 PMC5464988 28195723",
+   "doi": "10.1021/acs.jmedchem.6b01761"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Iqbal S, Jiang W, Hansen E, Aristotelous T, Liu S, Reidenbach A, Raffier C, Leed A, Chen C, Chung L, Sigel E, Burgin A, Gould S, Soutter H (2024) DEL+ML paradigm for actionable hit discovery—a cross DEL and cross ML model assessment. ChemRxiv. 10.26434/chemrxiv-2024-2xrx4",
+   "doi": "10.26434/chemrxiv-2024-2xrx4"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Chiesa L, Ahmad S, Sun J, Wang X, Bagale N, Reza S, Wellnitz J, Chung V, Andreoletti G, The First DREAM Target 2035 Challenge Consortium, Foschini L, Antolin AA, Haibe-Kains B, Peng H, Halabelian L, Stolovitzky G, Meyer P, Schapira M (2026) A Machine learning crowdsourcing initiative to accelerate DEL-ML hit finding in drug discovery. ChemRxiv (0604). 10.26434/chemrxiv.15004205/v2",
+   "doi": "10.26434/chemrxiv.15004205/v2"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Chen Q Li Y Lin C Chen L Luo H Xia S Liu C Cheng X Liu C Li J Dou D Expanding the DNA-encoded library toolbox: identifying small molecules targeting RNA Nucleic Acids Res 2022 50 12 e67 10.1093/nar/gkac173 35288754 PMC9262588 Chen Q, Li Y, Lin C, Chen L, Luo H, Xia S, Liu C, Cheng X, Liu C, Li J, Dou D (2022) Expanding the DNA-encoded library toolbox: identifying small molecules targeting RNA. Nucleic Acids Res 50(12):e67. 10.1093/nar/gkac173 PMC9262588 35288754",
+   "doi": "10.1093/nar/gkac173"
+  },
+  {
+   "id": "CR37",
+   "text": "37. McCloskey K Sigel EA Kearnes S Xue L Tian X Moccia D Gikunju D Bazzaz S Chan B Clark MA Cuozzo JW Guié M-A Guilinger JP Huguet C Hupp CD Keefe AD Mulhern CJ Zhang Y Riley P Machine learning on DNA-encoded libraries: a new paradigm for hit finding J Med Chem 2020 63 16 8857 8866 10.1021/acs.jmedchem.0c00452 32525674 McCloskey K, Sigel EA, Kearnes S, Xue L, Tian X, Moccia D, Gikunju D, Bazzaz S, Chan B, Clark MA, Cuozzo JW, Guié M-A, Guilinger JP, Huguet C, Hupp CD, Keefe AD, Mulhern CJ, Zhang Y, Riley P (2020) Machine learning on DNA-encoded libraries: a new paradigm for hit finding. J Med Chem 63(16):8857–8866. 10.1021/acs.jmedchem.0c00452 32525674",
+   "doi": "10.1021/acs.jmedchem.0c00452"
+  },
+  {
+   "id": "CR38",
+   "text": "38. Edwards AM Owen DR Protein–ligand data at scale to support machine learning Nat Rev Chem 2025 9 9 634 645 10.26434/chemrxiv-2025-b009c 40702244 Edwards AM, Owen DR (2025) Protein–ligand data at scale to support machine learning. Nat Rev Chem 9(9):634–645. 10.26434/chemrxiv-2025-b009c 40702244",
+   "doi": "10.26434/chemrxiv-2025-b009c"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Wellaway CR Amans D Bamborough P Barnett H Bit RA Brown JA Carlson NR Chung CW Cooper AW Craggs PD Davis RP Discovery of a bromodomain and extraterminal inhibitor with a low predicted human dose through synergistic use of encoded library technology and fragment screening J Med Chem 2020 10.1021/acs.jmedchem.9b01670 31904959 Wellaway CR, Amans D, Bamborough P, Barnett H, Bit RA, Brown JA, Carlson NR, Chung CW, Cooper AW, Craggs PD, Davis RP (2020) Discovery of a bromodomain and extraterminal inhibitor with a low predicted human dose through synergistic use of encoded library technology and fragment screening. J Med Chem. 10.1021/acs.jmedchem.9b01670 31904959",
+   "doi": "10.1021/acs.jmedchem.9b01670"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Aircheck. https://aircheck.ai/mainframe . Accessed 19 Jul 2026",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Wellnitz J Ahmad S Bagale N Cheng X Joseph J Zeng H Bolotokova A Dong A Reza S Ghiabi P Gibson E Tu G Li X Liu J Dou D Li J Foley TL Harris AR Klug-McLeod JL Lee J Lengyel-Zhand Z Montgomery JI Sakata S Zhang J Zhu H Owen DR Harding RJ Edwards AM Haibe-Kains B Halabelian L Tropsha A Couñago RM Enabling open machine learning of deoxyribonucleic acid-encoded library selections to accelerate the discovery of small molecule protein binders J Med Chem 2025 68 20 21635 21648 10.1021/acs.jmedchem.5c01972 41047897 PMC12557371 Wellnitz J, Ahmad S, Bagale N, Cheng X, Joseph J, Zeng H, Bolotokova A, Dong A, Reza S, Ghiabi P, Gibson E, Tu G, Li X, Liu J, Dou D, Li J, Foley TL, Harris AR, Klug-McLeod JL, Lee J, Lengyel-Zhand Z, Montgomery JI, Sakata S, Zhang J, Zhu H, Owen DR, Harding RJ, Edwards AM, Haibe-Kains B, Halabelian L, Tropsha A, Couñago RM (2025) Enabling open machine learning of deoxyribonucleic acid-encoded library selections to accelerate the discovery of small molecule protein binders. J Med Chem 68(20):21635–21648. 10.1021/acs.jmedchem.5c01972 PMC12557371 41047897",
+   "doi": "10.1021/acs.jmedchem.5c01972"
+  },
+  {
+   "id": "CR42",
+   "text": "42. McGann M FRED pose prediction and virtual screening accuracy J Chem Inf Model 2011 51 3 578 596 10.1021/ci100436p 21323318 McGann M (2011) FRED pose prediction and virtual screening accuracy. J Chem Inf Model 51(3):578–596. 10.1021/ci100436p 21323318",
+   "doi": "10.1021/ci100436p"
+  },
+  {
+   "id": "CR43",
+   "text": "43. Friesner RA Banks JL Murphy RB Halgren TA Klicic JJ Mainz DT Repasky MP Knoll EH Shelley M Perry JK Shaw DE Francis P Shenkin PS Glide: a new approach for rapid, accurate docking and scoring 1 method and assessment of docking accuracy J Med Chem 2004 47 7 1739 1749 10.1021/jm0306430 15027865 Friesner RA, Banks JL, Murphy RB, Halgren TA, Klicic JJ, Mainz DT, Repasky MP, Knoll EH, Shelley M, Perry JK, Shaw DE, Francis P, Shenkin PS (2004) Glide: a new approach for rapid, accurate docking and scoring 1 method and assessment of docking accuracy. J Med Chem 47(7):1739–1749. 10.1021/jm0306430 15027865",
+   "doi": "10.1021/jm0306430"
+  },
+  {
+   "id": "CR44",
+   "text": "44. Goodsell DS Morris GM Olson AJ Automated docking of flexible ligands: applications of autodock J Mol Recognit 1996 9 1 1 5 10.1002/(SICI)1099-1352(199601)9:1<1::AID-JMR241>3.0.CO;2-6 8723313 Goodsell DS, Morris GM, Olson AJ (1996) Automated docking of flexible ligands: applications of autodock. J Mol Recognit 9(1):1–5. 10.1002/(SICI)1099-1352(199601)9:1<1::AID-JMR241>3.0.CO;2-6 8723313",
+   "doi": "10.1002/(sici)1099-1352(199601)9:1<1::aid-jmr241>3.0.co;2-6"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Peterson AA Liu DR Small-molecule discovery through DNA-encoded libraries Nat Rev Drug Discov 2023 22 9 699 722 10.1038/s41573-023-00713-6 37328653 PMC10924799 Peterson AA, Liu DR (2023) Small-molecule discovery through DNA-encoded libraries. Nat Rev Drug Discov 22(9):699–722. 10.1038/s41573-023-00713-6 PMC10924799 37328653",
+   "doi": "10.1038/s41573-023-00713-6"
+  },
+  {
+   "id": "CR46",
+   "text": "46. DELenable. X-Chem. https://www.x-chemrx.com/delenable/ . Accessed 24 Feb 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Franzini RM Ekblad T Zhong N Wichert M Decurtins W Nauer A Zimmermann M Samain F Scheuermann J Brown PJ Hall J Gräslund S Schüler H Neri D Identification of structure-activity relationships from screening a structurally compact DNA-encoded chemical library Angew Chem Int Ed 2015 54 13 3927 3931 10.1002/anie.201410736 25650139 Franzini RM, Ekblad T, Zhong N, Wichert M, Decurtins W, Nauer A, Zimmermann M, Samain F, Scheuermann J, Brown PJ, Hall J, Gräslund S, Schüler H, Neri D (2015) Identification of structure-activity relationships from screening a structurally compact DNA-encoded chemical library. Angew Chem Int Ed 54(13):3927–3931. 10.1002/anie.201410736 25650139",
+   "doi": "10.1002/anie.201410736"
+  },
+  {
+   "id": "CR48",
+   "text": "48. Hou R Xie C Gui Y Li G Li X Machine-learning-based data analysis method for cell-based selection of DNA-encoded libraries ACS Omega 2023 8 21 19057 19071 10.1021/acsomega.3c02152 37273617 PMC10233830 Hou R, Xie C, Gui Y, Li G, Li X (2023) Machine-learning-based data analysis method for cell-based selection of DNA-encoded libraries. ACS Omega 8(21):19057–19071. 10.1021/acsomega.3c02152 PMC10233830 37273617",
+   "doi": "10.1021/acsomega.3c02152"
+  },
+  {
+   "id": "CR49",
+   "text": "49. Faver JC Riehle K Lancia DR Jr. Milbank JBJ Kollmann CS Simmons N Yu Z Matzuk MM Quantitative comparison of enrichment from DNA-encoded chemical library selections ACS Comb Sci 2019 21 2 75 82 10.1021/acscombsci.8b00116 30672692 PMC6372980 Faver JC, Riehle K, Lancia DR Jr., Milbank JBJ, Kollmann CS, Simmons N, Yu Z, Matzuk MM (2019) Quantitative comparison of enrichment from DNA-encoded chemical library selections. ACS Comb Sci 21(2):75–82. 10.1021/acscombsci.8b00116 PMC6372980 30672692",
+   "doi": "10.1021/acscombsci.8b00116"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Duvenaud D, Maclaurin D, Aguilera-Iparraguirre J, Gómez-Bombarelli R, Hirzel T, Aspuru-Guzik A, Adams RP (2015) Convolutional networks on graphs for learning molecular fingerprints. arXiv November 3, 2015. 10.48550/arXiv.1509.09292",
+   "doi": "10.48550/arxiv.1509.09292"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1296_CR1",
+   "doi": "10.1038/d41586-023-03172-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "AI’s potential to accelerate drug discovery needs a reality check. Nature 2023, 622 (7982), 217–217. https://doi.org/10.1038/d41586-023-03172-6"
+  },
+  {
+   "n": 2,
+   "key": "1296_CR2",
+   "doi": "10.1093/femsre/fuab052",
+   "author": "W Jaroszewicz",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Jaroszewicz W, Morcinek-Orłowska J, Pierzynowska K, Gaffke L, Węgrzyn G (2022) Phage display and other peptide display technologies. FEMS Microbiol Rev 46(2):fuab052. https://doi.org/10.1093/femsre/fuab052"
+  },
+  {
+   "n": 3,
+   "key": "1296_CR3",
+   "doi": "10.1016/j.addr.2006.09.018",
+   "author": "A Sergeeva",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Sergeeva A, Kolonin MG, Molldrem JJ, Pasqualini R, Arap W (2006) Display technologies: application for the discovery of drug and gene delivery agents. Adv Drug Deliv Rev 58(15):1622–1654. https://doi.org/10.1016/j.addr.2006.09.018"
+  },
+  {
+   "n": 4,
+   "key": "1296_CR4",
+   "doi": "10.1021/acsptsci.1c00118",
+   "author": "A Gironda-Martínez",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Gironda-Martínez A, Donckele EJ, Samain F, Neri D (2021) DNA-encoded chemical libraries: a comprehensive review with succesful stories and future challenges. ACS Pharmacol Transl Sci 4(4):1265–1279. https://doi.org/10.1021/acsptsci.1c00118"
+  },
+  {
+   "n": 5,
+   "key": "1296_CR5",
+   "doi": "10.1038/s43586-021-00084-5",
+   "author": "AL Satz",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Satz AL, Brunschweiger A, Flanagan ME, Gloger A, Hansen NJV, Kuai L, Kunig VBK, Lu X, Madsen D, Marcaurelle LA, Mulrooney C, O’Donovan G, Sakata S, Scheuermann J (2022) DNA-encoded chemical libraries. Nat Rev Methods Primer 2(1):1–17. https://doi.org/10.1038/s43586-021-00084-5"
+  },
+  {
+   "n": 6,
+   "key": "1296_CR6",
+   "doi": "10.1073/pnas.89.12.5381",
+   "author": "S Brenner",
+   "year": "1992",
+   "title": "",
+   "unstructured": "Brenner S, Lerner RA (1992) Encoded combinatorial chemistry. Proc Natl Acad Sci U S A 89(12):5381–5383. https://doi.org/10.1073/pnas.89.12.5381"
+  },
+  {
+   "n": 7,
+   "key": "1296_CR7",
+   "doi": "10.1038/nchembio.211",
+   "author": "MA Clark",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Clark MA, Acharya RA, Arico-Muendel CC, Belyanskaya SL, Benjamin DR, Carlson NR, Centrella PA, Chiu CH, Creaser SP, Cuozzo JW, Davie CP, Ding Y, Franklin GJ, Franzen KD, Gefter ML, Hale SP, Hansen NJV, Israel DI, Jiang J, Kavarana MJ, Kelley MS, Kollmann CS, Li F, Lind K, Mataruse S, Medeiros PF, Messer JA, Myers P, O’Keefe H, Oliff MC, Rise CE, Satz AL, Skinner SR, Svendsen JL, Tang L, van Vloten K, Wagner RW, Yao G, Zhao B, Morgan BA (2009) Design, synthesis and selection of DNA-encoded small-molecule libraries. Nat Chem Biol 5(9):647–654. https://doi.org/10.1038/nchembio.211"
+  },
+  {
+   "n": 8,
+   "key": "1296_CR8",
+   "doi": "10.1021/acs.jmedchem.2c01886",
+   "author": "RK Modukuri",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Modukuri RK, Monsivais D, Li F, Palaniappan M, Bohren KM, Tan Z, Ku AF, Wang Y, Madasu C, Li J-Y, Tang S, Miklossy G, Palmer SS, Young DW, Matzuk MM (2023) Discovery of highly potent and BMPR2-selective kinase inhibitors using DNA-encoded chemical library screening. J Med Chem 66(3):2143–2160. https://doi.org/10.1021/acs.jmedchem.2c01886"
+  },
+  {
+   "n": 9,
+   "key": "1296_CR9",
+   "doi": "10.1073/pnas.1620645114",
+   "author": "S Ahn",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Ahn S, Kahsai AW, Pani B, Wang Q-T, Zhao S, Wall AL, Strachan RT, Staus DP, Wingler LM, Sun LD, Sinnaeve J, Choi M, Cho T, Xu TT, Hansen GM, Burnett MB, Lamerdin JE, Bassoni DL, Gavino BJ, Husemoen G, Olsen EK, Franch T, Costanzi S, Chen X, Lefkowitz RJ (2017) Allosteric, “beta-blocker” isolated from a DNA-encoded small molecule library. Proc Natl Acad Sci U S A 114(7):1708–1713. https://doi.org/10.1073/pnas.1620645114"
+  },
+  {
+   "n": 10,
+   "key": "1296_CR10",
+   "doi": "10.1021/acs.jmedchem.3c01192",
+   "author": "DJ Shell",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shell DJ, Foley CA, Wang Q, Smith CM, Guduru SKR, Zeng H, Dong A, Norris-Drouin JL, Axtman M, Hardy PB, Gupta G, Halabelian L, Frye SV, James LI, Pearce KH (2023) Discovery of a 53BP1 small molecule antagonist using a focused DNA-encoded library screen. J Med Chem 66(20):14133–14149. https://doi.org/10.1021/acs.jmedchem.3c01192"
+  },
+  {
+   "n": 11,
+   "key": "1296_CR11",
+   "doi": "10.1021/acs.jmedchem.3c01861",
+   "author": "GW Collie",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Collie GW, Clark MA, Keefe AD, Madin A, Read JA, Rivers EL, Zhang Y (2024) Screening ultra-large encoded compound libraries leads to novel protein–ligand interactions and high selectivity. J Med Chem 67(2):864–884. https://doi.org/10.1021/acs.jmedchem.3c01861"
+  },
+  {
+   "n": 12,
+   "key": "1296_CR12",
+   "doi": "10.1021/acs.jmedchem.6b01751",
+   "author": "PA Harris",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Harris PA, Berger SB, Jeong JU, Nagilla R, Bandyopadhyay D, Campobasso N, Capriotti CA, Cox JA, Dare L, Dong X, Eidam PM, Finger JN, Hoffman SJ, Kang J, Kasparcova V, King BW, Lehr R, Lan Y, Leister LK, Lich JD, MacDonald TT, Miller NA, Ouellette MT, Pao CS, Rahman A, Reilly MA, Rendina AR, Rivera EJ, Schaeffer MC, Sehon CA, Singhaus RR, Sun HH, Swift BA, Totoritis RD, Vossenkämper A, Ward P, Wisnoski DD, Zhang D, Marquis RW, Gough PJ, Bertin J (2017) Discovery of a first-in-class receptor interacting protein 1 (RIP1) kinase specific clinical candidate (GSK2982772) for the treatment of inflammatory diseases. J Med Chem 60(4):1247–1261. https://doi.org/10.1021/acs.jmedchem.6b01751"
+  },
+  {
+   "n": 13,
+   "key": "1296_CR13",
+   "doi": "10.1002/cbic.201700014",
+   "author": "SL Belyanskaya",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Belyanskaya SL, Ding Y, Callahan JF, Lazaar AL, Israel DI (2017) Discovering drugs with DNA-encoded library technology: from concept to clinic with an inhibitor of soluble epoxide hydrolase. ChemBioChem 18(9):837–842. https://doi.org/10.1002/cbic.201700014"
+  },
+  {
+   "n": 14,
+   "key": "1296_CR14",
+   "doi": "10.1158/2159-8290.cd-24-0887",
+   "author": "B Belmontes",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Belmontes B, Slemmons KK, Su C, Liu S, Policheni AN, Moriguchi J, Tan H, Xie F, Aiello DA, Yang Y, Lazaro R, Aeffner F, Rees MG, Ronan MM, Roth JA, Vestergaard M, Cowland S, Andersson J, Sarvary I, Chen Q, Sharma P, Lopez P, Tamayo N, Pettus LH, Ghimire-Rijal S, Mukund S, Allen JR, DeVoss J, Coxon A, Rodon J, Ghiringhelli F, Penel N, Prenen H, Glad S, Chuang C-H, Keyvanjah K, Townsley DM, Butler JR, Bourbeau MP, Caenepeel S, Hughes PE (2025) AMG 193, a clinical stage MTA-cooperative PRMT5 inhibitor, drives antitumor activity preclinically and in patients with MTAP-deleted cancers. Cancer Discov 15(1):139–161. https://doi.org/10.1158/2159-8290.CD-24-0887"
+  },
+  {
+   "n": 15,
+   "key": "1296_CR15",
+   "doi": "10.1021/cen-09525-cover",
+   "author": "B Halford",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Halford B (2017) Breakthroughs with Bar Codes. CEN Glob Enterp 95(25):28–33. https://doi.org/10.1021/cen-09525-cover"
+  },
+  {
+   "n": 16,
+   "key": "1296_CR16",
+   "doi": "10.1021/acs.jcim.1c00986",
+   "author": "H Zhu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zhu H, Foley TL, Montgomery JI, Stanton RV (2022) Understanding data noise and uncertainty through analysis of replicate samples in DNA-encoded library selection. J Chem Inf Model 62(9):2239–2247. https://doi.org/10.1021/acs.jcim.1c00986"
+  },
+  {
+   "n": 17,
+   "key": "1296_CR17",
+   "doi": "10.1177/2472555220908240",
+   "author": "KA McCarthy",
+   "year": "2020",
+   "title": "",
+   "unstructured": "McCarthy KA, Franklin GJ, Lancia DR, Olbrot M, Pardo E, O’Connell JC, Kollmann CS (2020) The impact of variable selection coverage on detection of ligands from a DNA-encoded library screen. SLAS Discov Adv Sci Drug Discov 25(5):515–522. https://doi.org/10.1177/2472555220908240"
+  },
+  {
+   "n": 18,
+   "key": "1296_CR18",
+   "doi": "10.1021/acs.chemrev.4c00284",
+   "author": "M Wichert",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wichert M, Guasch L, Franzini RM (2024) Challenges and prospects of DNA-encoded library data interpretation. Chem Rev 124(22):12551–12572. https://doi.org/10.1021/acs.chemrev.4c00284"
+  },
+  {
+   "n": 19,
+   "key": "1296_CR19",
+   "doi": "10.1038/s44386-025-00007-4",
+   "author": "S Iqbal",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Iqbal S, Jiang W, Hansen E, Aristotelous T, Liu S, Reidenbach A, Raffier C, Leed A, Chen C, Chung L, Sigel E, Burgin A, Gould S, Soutter HH (2025) Evaluation of DNA encoded library and machine learning model combinations for hit discovery. Npj Drug Discov 2(1):5. https://doi.org/10.1038/s44386-025-00007-4"
+  },
+  {
+   "n": 20,
+   "key": "1296_CR20",
+   "doi": "10.1021/acs.jcim.4c00232",
+   "author": "PR Fitzgerald",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Fitzgerald PR, Dixit A, Zhang C, Mobley DL, Paegel BM (2024) Building block-centric approach to DNA-encoded library design. J Chem Inf Model 64(12):4661–4672. https://doi.org/10.1021/acs.jcim.4c00232"
+  },
+  {
+   "n": 21,
+   "key": "1296_CR21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "OpenDEL®. https://www.hitgen.com/en/capabilities-details-21.html. Accessed 24 Feb 2025"
+  },
+  {
+   "n": 22,
+   "key": "1296_CR22",
+   "doi": "10.26434/chemrxiv-2025-f11mk",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Barsainyan AA, Singh R, Mengade AP, Irfan R, Ramsundar B (2025) DeepChem-DEL: an open source framework for reproducible DEL modeling and benchmarking. ChemRxiv (1015). https://doi.org/10.26434/chemrxiv-2025-f11mk"
+  },
+  {
+   "n": 23,
+   "key": "1296_CR23",
+   "doi": "10.64898/2026.04.18.719394",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Dolorfino M, Perez DS, Fu Y, Lin SH, McCarty S, O’Meara MJ, Sztain T (2026) Assessing the generalizability of machine learning and physics-based methods with DNA-encoded libraries. bioRxiv May 20, 2026, p 2026.04.18.719394. https://doi.org/10.64898/2026.04.18.719394"
+  },
+  {
+   "n": 24,
+   "key": "1296_CR24",
+   "doi": "10.1038/s41597-022-01143-6",
+   "author": "A Trisovic",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Trisovic A, Lau MK, Pasquier T, Crosas M (2022) A large-scale study on research code quality and execution. Sci Data 9(1):60. https://doi.org/10.1038/s41597-022-01143-6"
+  },
+  {
+   "n": 25,
+   "key": "1296_CR25",
+   "doi": "10.48550/arxiv.1903.01555",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang B (2019) An explorative study of github repositories of AI papers. arXiv March 6, 2019. https://doi.org/10.48550/arXiv.1903.01555"
+  },
+  {
+   "n": 26,
+   "key": "1296_CR26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "chanind.github.io. Academics: you’re doing open source wrong. chanind.github.io. https://chanind.github.io/2023/06/04/academics-open-source-research-code-python-tips.html. Accessed 12 Nov 2025"
+  },
+  {
+   "n": 27,
+   "key": "1296_CR27",
+   "doi": "10.1371/journal.pbio.3000333",
+   "author": "S Mangul",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Mangul S, Mosqueiro T, Abdill RJ, Duong D, Mitchell K, Sarwal V, Hill B, Brito J, Littman RJ, Statz B, Lam AK-M, Dayama G, Grieneisen L, Martin LS, Flint J, Eskin E, Blekhman R (2019) Challenges and recommendations to improve the installability and archival stability of omics computational tools. PLoS Biol 17(6):e3000333. https://doi.org/10.1371/journal.pbio.3000333"
+  },
+  {
+   "n": 28,
+   "key": "1296_CR28",
+   "doi": "10.1093/gigascience/giad113",
+   "author": "S Samuel",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Samuel S, Mietchen D (2024) Computational reproducibility of Jupyter notebooks from biomedical publications. Gigascience 13:giad113. https://doi.org/10.1093/gigascience/giad113"
+  },
+  {
+   "n": 29,
+   "key": "1296_CR29",
+   "doi": "10.1371/journal.pone.0036852",
+   "author": "LV Bystrykh",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Bystrykh LV (2012) Generalized DNA barcode design based on Hamming codes. PLoS ONE 7(5):e36852. https://doi.org/10.1371/journal.pone.0036852"
+  },
+  {
+   "n": 30,
+   "key": "1296_CR30",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Levenshtein VI et al. (1966) Binary codes capable of correcting deletions, insertions, and reversals. In: Soviet physics doklady; Soviet Union, 10:707–710"
+  },
+  {
+   "n": 31,
+   "key": "1296_CR31",
+   "doi": "10.1006/jtbi.2003.3211",
+   "author": "H Hug",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Hug H, Schuler R (2003) Measurement of the number of molecules of a single mRNA species in a complex mRNA preparation. J Theor Biol 221(4):615–624. https://doi.org/10.1006/jtbi.2003.3211"
+  },
+  {
+   "n": 32,
+   "key": "1296_CR32",
+   "doi": "10.1101/gr.209601.116",
+   "author": "TS Smith",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Smith TS, Heger A, Sudbery I (2017) UMI-Tools: modelling sequencing errors in unique molecular identifiers to improve quantification accuracy. Genome Res. https://doi.org/10.1101/gr.209601.116"
+  },
+  {
+   "n": 33,
+   "key": "1296_CR33",
+   "doi": "10.1021/acs.jmedchem.6b01761",
+   "author": "Z Liu",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Liu Z, Wang P, Chen H, Wold EA, Tian B, Brasier AR, Zhou J (2017) Drug discovery targeting bromodomain-containing protein 4. J Med Chem 60(11):4533–4558. https://doi.org/10.1021/acs.jmedchem.6b01761"
+  },
+  {
+   "n": 34,
+   "key": "1296_CR34",
+   "doi": "10.26434/chemrxiv-2024-2xrx4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Iqbal S, Jiang W, Hansen E, Aristotelous T, Liu S, Reidenbach A, Raffier C, Leed A, Chen C, Chung L, Sigel E, Burgin A, Gould S, Soutter H (2024) DEL+ML paradigm for actionable hit discovery—a cross DEL and cross ML model assessment. ChemRxiv. https://doi.org/10.26434/chemrxiv-2024-2xrx4"
+  },
+  {
+   "n": 35,
+   "key": "1296_CR35",
+   "doi": "10.26434/chemrxiv.15004205/v2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chiesa L, Ahmad S, Sun J, Wang X, Bagale N, Reza S, Wellnitz J, Chung V, Andreoletti G, The First DREAM Target 2035 Challenge Consortium, Foschini L, Antolin AA, Haibe-Kains B, Peng H, Halabelian L, Stolovitzky G, Meyer P, Schapira M (2026) A Machine learning crowdsourcing initiative to accelerate DEL-ML hit finding in drug discovery. ChemRxiv (0604). https://doi.org/10.26434/chemrxiv.15004205/v2"
+  },
+  {
+   "n": 36,
+   "key": "1296_CR36",
+   "doi": "10.1093/nar/gkac173",
+   "author": "Q Chen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Chen Q, Li Y, Lin C, Chen L, Luo H, Xia S, Liu C, Cheng X, Liu C, Li J, Dou D (2022) Expanding the DNA-encoded library toolbox: identifying small molecules targeting RNA. Nucleic Acids Res 50(12):e67. https://doi.org/10.1093/nar/gkac173"
+  },
+  {
+   "n": 37,
+   "key": "1296_CR37",
+   "doi": "10.1021/acs.jmedchem.0c00452",
+   "author": "K McCloskey",
+   "year": "2020",
+   "title": "",
+   "unstructured": "McCloskey K, Sigel EA, Kearnes S, Xue L, Tian X, Moccia D, Gikunju D, Bazzaz S, Chan B, Clark MA, Cuozzo JW, Guié M-A, Guilinger JP, Huguet C, Hupp CD, Keefe AD, Mulhern CJ, Zhang Y, Riley P (2020) Machine learning on DNA-encoded libraries: a new paradigm for hit finding. J Med Chem 63(16):8857–8866. https://doi.org/10.1021/acs.jmedchem.0c00452"
+  },
+  {
+   "n": 38,
+   "key": "1296_CR38",
+   "doi": "10.26434/chemrxiv-2025-b009c",
+   "author": "AM Edwards",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Edwards AM, Owen DR (2025) Protein–ligand data at scale to support machine learning. Nat Rev Chem 9(9):634–645. https://doi.org/10.26434/chemrxiv-2025-b009c"
+  },
+  {
+   "n": 39,
+   "key": "1296_CR39",
+   "doi": "10.1021/acs.jmedchem.9b01670",
+   "author": "CR Wellaway",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Wellaway CR, Amans D, Bamborough P, Barnett H, Bit RA, Brown JA, Carlson NR, Chung CW, Cooper AW, Craggs PD, Davis RP (2020) Discovery of a bromodomain and extraterminal inhibitor with a low predicted human dose through synergistic use of encoded library technology and fragment screening. J Med Chem. https://doi.org/10.1021/acs.jmedchem.9b01670"
+  },
+  {
+   "n": 40,
+   "key": "1296_CR40",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Aircheck. https://aircheck.ai/mainframe. Accessed 19 Jul 2026"
+  },
+  {
+   "n": 41,
+   "key": "1296_CR41",
+   "doi": "10.1021/acs.jmedchem.5c01972",
+   "author": "J Wellnitz",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wellnitz J, Ahmad S, Bagale N, Cheng X, Joseph J, Zeng H, Bolotokova A, Dong A, Reza S, Ghiabi P, Gibson E, Tu G, Li X, Liu J, Dou D, Li J, Foley TL, Harris AR, Klug-McLeod JL, Lee J, Lengyel-Zhand Z, Montgomery JI, Sakata S, Zhang J, Zhu H, Owen DR, Harding RJ, Edwards AM, Haibe-Kains B, Halabelian L, Tropsha A, Couñago RM (2025) Enabling open machine learning of deoxyribonucleic acid-encoded library selections to accelerate the discovery of small molecule protein binders. J Med Chem 68(20):21635–21648. https://doi.org/10.1021/acs.jmedchem.5c01972"
+  },
+  {
+   "n": 42,
+   "key": "1296_CR42",
+   "doi": "10.1021/ci100436p",
+   "author": "M McGann",
+   "year": "2011",
+   "title": "",
+   "unstructured": "McGann M (2011) FRED pose prediction and virtual screening accuracy. J Chem Inf Model 51(3):578–596. https://doi.org/10.1021/ci100436p"
+  },
+  {
+   "n": 43,
+   "key": "1296_CR43",
+   "doi": "10.1021/jm0306430",
+   "author": "RA Friesner",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Friesner RA, Banks JL, Murphy RB, Halgren TA, Klicic JJ, Mainz DT, Repasky MP, Knoll EH, Shelley M, Perry JK, Shaw DE, Francis P, Shenkin PS (2004) Glide: a new approach for rapid, accurate docking and scoring 1 method and assessment of docking accuracy. J Med Chem 47(7):1739–1749. https://doi.org/10.1021/jm0306430"
+  },
+  {
+   "n": 44,
+   "key": "1296_CR44",
+   "doi": "10.1002/(sici)1099-1352(199601)9:1<1::aid-jmr241>3.0.co;2-6",
+   "author": "DS Goodsell",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Goodsell DS, Morris GM, Olson AJ (1996) Automated docking of flexible ligands: applications of autodock. J Mol Recognit 9(1):1–5. https://doi.org/10.1002/(SICI)1099-1352(199601)9:1%3c1::AID-JMR241%3e3.0.CO;2-6"
+  },
+  {
+   "n": 45,
+   "key": "1296_CR45",
+   "doi": "10.1038/s41573-023-00713-6",
+   "author": "AA Peterson",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Peterson AA, Liu DR (2023) Small-molecule discovery through DNA-encoded libraries. Nat Rev Drug Discov 22(9):699–722. https://doi.org/10.1038/s41573-023-00713-6"
+  },
+  {
+   "n": 46,
+   "key": "1296_CR46",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "DELenable. X-Chem. https://www.x-chemrx.com/delenable/. Accessed 24 Feb 2025"
+  },
+  {
+   "n": 47,
+   "key": "1296_CR47",
+   "doi": "10.1002/anie.201410736",
+   "author": "RM Franzini",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Franzini RM, Ekblad T, Zhong N, Wichert M, Decurtins W, Nauer A, Zimmermann M, Samain F, Scheuermann J, Brown PJ, Hall J, Gräslund S, Schüler H, Neri D (2015) Identification of structure-activity relationships from screening a structurally compact DNA-encoded chemical library. Angew Chem Int Ed 54(13):3927–3931. https://doi.org/10.1002/anie.201410736"
+  },
+  {
+   "n": 48,
+   "key": "1296_CR48",
+   "doi": "10.1021/acsomega.3c02152",
+   "author": "R Hou",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Hou R, Xie C, Gui Y, Li G, Li X (2023) Machine-learning-based data analysis method for cell-based selection of DNA-encoded libraries. ACS Omega 8(21):19057–19071. https://doi.org/10.1021/acsomega.3c02152"
+  },
+  {
+   "n": 49,
+   "key": "1296_CR49",
+   "doi": "10.1021/acscombsci.8b00116",
+   "author": "JC Faver",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Faver JC, Riehle K, Lancia DR Jr., Milbank JBJ, Kollmann CS, Simmons N, Yu Z, Matzuk MM (2019) Quantitative comparison of enrichment from DNA-encoded chemical library selections. ACS Comb Sci 21(2):75–82. https://doi.org/10.1021/acscombsci.8b00116"
+  },
+  {
+   "n": 50,
+   "key": "1296_CR50",
+   "doi": "10.48550/arxiv.1509.09292",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Duvenaud D, Maclaurin D, Aguilera-Iparraguirre J, Gómez-Bombarelli R, Hirzel T, Aspuru-Guzik A, Adams RP (2015) Convolutional networks on graphs for learning molecular fingerprints. arXiv November 3, 2015. https://doi.org/10.48550/arXiv.1509.09292"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2036897871",
+   "doi": "10.14806/ej.17.1.200",
+   "title": "Cutadapt removes adapter sequences from high-throughput sequencing reads",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marcel Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1647671624",
+   "doi": "",
+   "title": "Binary Codes capable of currecting deletions, insertions, and reversals",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "V.I. Levenshtein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985588649",
+   "doi": "10.1021/jm0306430",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Jay L. Banks",
+    "Robert B. Murphy",
+    "Thomas A. Halgren",
+    "Jasna J. Klicic",
+    "Daniel T. Mainz",
+    "Matthew P. Repasky",
+    "Eric H. Knoll",
+    "Mee Y. Shelley",
+    "Jason K. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605897695",
+   "doi": "10.1038/nbt.3820",
+   "title": "Nextflow enables reproducible computational workflows",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paolo Di Tommaso",
+    "Maria Chatzou",
+    "Evan W. Floden",
+    "Pablo Prieto",
+    "Emilio Palumbo",
+    "Cédric Notredame"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2173027866",
+   "doi": "10.48550/arxiv.1509.09292",
+   "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Duvenaud",
+    "Dougal Maclaurin",
+    "Jorge Aguilera‐Iparraguirre",
+    "Rafael Gómez‐Bombarelli",
+    "Timothy D. Hirzel",
+    "Alán Aspuru‐Guzik",
+    "Ryan Prescott Adams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952109315",
+   "doi": "10.1101/gr.209601.116",
+   "title": "UMI-tools: modeling sequencing errors in Unique Molecular Identifiers to improve quantification accuracy",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tom S. Smith",
+    "Andreas Heger",
+    "Ian M. Sudbery"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964958542",
+   "doi": "10.1002/(sici)1099-1352(199601)9:1<1::aid-jmr241>3.0.co;2-6",
+   "title": "Automated docking of flexible ligands: Applications of autodock",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David S. Goodsell",
+    "Garrett M. Morris",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017423606",
+   "doi": "10.1073/pnas.89.12.5381",
+   "title": "Encoded combinatorial chemistry.",
+   "year": 1992,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sydney Brenner",
+    "Richard Alan Lerner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061583504",
+   "doi": "10.1021/ci100436p",
+   "title": "FRED Pose Prediction and Virtual Screening Accuracy",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark R. McGann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211123163",
+   "doi": "10.1038/s43586-021-00093-4",
+   "title": "High-content CRISPR screening",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christoph Bock",
+    "Paul Datlinger",
+    "Florence M. Chardon",
+    "Matthew A. Coelho",
+    "Matthew B. Dong",
+    "Keith A. Lawson",
+    "Tian Lu",
+    "Laetitia Maroc",
+    "Thomas M. Norman",
+    "Bicna Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968753037",
+   "doi": "10.1038/nchembio.211",
+   "title": "Design, synthesis and selection of DNA-encoded small-molecule libraries",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Matthew Clark",
+    "Raksha A. Acharya",
+    "Christopher C. Arico-Muendel",
+    "Svetlana L. Belyanskaya",
+    "Dennis R. Benjamin",
+    "Neil R. Carlson",
+    "Paolo A Centrella",
+    "Cynthia H. Chiu",
+    "Steffen P. Creaser",
+    "John W. Cuozzo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3173362574",
+   "doi": "10.1186/s12967-021-02936-w",
+   "title": "TPM, FPKM, or Normalized Counts? A Comparative Study of Quantification Measures for the Analysis of RNA-seq Data from the NCI Patient-Derived Models Repository",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingdong Zhao",
+    "Ming‐Chung Li",
+    "Mariam M. Konaté",
+    "Li Chen",
+    "Biswajit Das",
+    "Chris Karlovich",
+    "Paul Mickey Williams",
+    "Yvonne A. Evrard",
+    "James H. Doroshow",
+    "Lisa M. McShane"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2584580415",
+   "doi": "10.1021/acs.jmedchem.6b01751",
+   "title": "Discovery of a First-in-Class Receptor Interacting Protein 1 (RIP1) Kinase Specific Clinical Candidate (GSK2982772) for the Treatment of Inflammatory Diseases",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Philip A. Harris",
+    "Scott B. Berger",
+    "Jae Uk Jeong",
+    "Rakesh Nagilla",
+    "Deepak Bandyopadhyay",
+    "Nino Campobasso",
+    "Carol A. Capriotti",
+    "Julie A. Cox",
+    "Lauren C. Dare",
+    "Xiaoyang Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229028232",
+   "doi": "10.1093/femsre/fuab052",
+   "title": "Phage display and other peptide display technologies",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Weronika Jaroszewicz",
+    "Joanna Morcinek-Orłowska",
+    "Karolina Pierzynowska",
+    "Lidia Gaffke",
+    "Grzegorz Węgrzyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166642179",
+   "doi": "10.1021/acsptsci.1c00118",
+   "title": "DNA-Encoded Chemical Libraries: A Comprehensive Review with Succesful Stories and Future Challenges",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Adrián Gironda-Martínez",
+    "Etienne J. Donckèle",
+    "Florent Samain",
+    "Dario Neri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587935821",
+   "doi": "10.1021/acs.jmedchem.6b01761",
+   "title": "Drug Discovery Targeting Bromodomain-Containing Protein 4",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zhiqing Liu",
+    "Pingyuan Wang",
+    "Haiying Chen",
+    "Eric A. Wold",
+    "Bing Tian",
+    "Allan R. Brasier",
+    "Jia Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380879631",
+   "doi": "10.1038/s41573-023-00713-6",
+   "title": "Small-molecule discovery through DNA-encoded libraries",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexander A. Peterson",
+    "David R. Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137174954",
+   "doi": "10.1038/s41597-022-01143-6",
+   "title": "A large-scale study on research code quality and execution",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ana Trišović",
+    "Matthew K. Lau",
+    "Thomas Pasquier",
+    "Mercè Crosas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205460523",
+   "doi": "10.1038/s43586-021-00084-5",
+   "title": "DNA-encoded chemical libraries",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexander Lee Satz",
+    "Andreas Brunschweiger",
+    "Mark E. Flanagan",
+    "Andreas Gloger",
+    "Nils Jakob Vest Hansen",
+    "Letian Kuai",
+    "Verena B. K. Kunig",
+    "Xiaojie Lu",
+    "Daniel Hargbøll Madsen",
+    "Lisa A. Marcaurelle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390739569",
+   "doi": "10.1093/gigascience/giad113",
+   "title": "Computational reproducibility of Jupyter notebooks from biomedical publications",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sheeba Samuel",
+    "Daniel Mietchen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402581269",
+   "doi": "10.1158/2159-8290.cd-24-0887",
+   "title": "AMG 193, a Clinical Stage MTA-Cooperative PRMT5 Inhibitor, Drives Antitumor Activity Preclinically and in Patients with MTAP-Deleted Cancers",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Brian Belmontes",
+    "Katherine K. Slemmons",
+    "Chun Su",
+    "Siyuan Liu",
+    "Antonia N. Policheni",
+    "Jodi Moriguchi",
+    "Hong Lin Evelyn Tan",
+    "Fang Xie",
+    "Daniel Andrew Aiello",
+    "Yajing Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412597606",
+   "doi": "10.1038/s41570-025-00737-z",
+   "title": "Protein–ligand data at scale to support machine learning",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "A.M. Edwards",
+    "Dafydd R. Owen",
+    "Leili Zhang",
+    "Damian W. Young",
+    "Timothy M. Willson",
+    "James Wellnitz",
+    "Yanli Wang",
+    "Jarrod J. Walsh",
+    "Erik Vernet",
+    "Alexander Tropsha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060742905",
+   "doi": "10.1016/j.addr.2006.09.018",
+   "title": "Display technologies: Application for the discovery of drug and gene delivery agents☆",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anne Sergeeva",
+    "Mikhail G. Kolonin",
+    "Jeffrey J. Molldrem",
+    "Renata Pasqualini",
+    "Wadih Arap"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592709654",
+   "doi": "10.1002/cbic.201700014",
+   "title": "Discovering Drugs with DNA‐Encoded Library Technology: From Concept to Clinic with an Inhibitor of Soluble Epoxide Hydrolase",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Svetlana L. Belyanskaya",
+    "Yun Ding",
+    "James F. Callahan",
+    "Aili L. Lazaar",
+    "David I. Israel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034612930",
+   "doi": "10.1021/acs.jmedchem.0c00452",
+   "title": "Machine Learning on DNA-Encoded Libraries: A New Paradigm for Hit Finding",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kevin McCloskey",
+    "Eric A. Sigel",
+    "Steven M. Kearnes",
+    "Ling Xue",
+    "Xia Tian",
+    "Dennis Moccia",
+    "Diana Gikunju",
+    "Sana Bazzaz",
+    "Betty Chan",
+    "Matthew Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2580819390",
+   "doi": "10.1073/pnas.1620645114",
+   "title": "Allosteric “beta-blocker” isolated from a DNA-encoded small molecule library",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Seungkirl Ahn",
+    "Alem W. Kahsai",
+    "Biswaranjan Pani",
+    "Qin-Ting Wang",
+    "Shuai Zhao",
+    "Alissa L. Wall",
+    "Ryan T. Strachan",
+    "Dean P. Staus",
+    "Laura M. Wingler",
+    "Lillian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951034038",
+   "doi": "10.1371/journal.pbio.3000333",
+   "title": "Challenges and recommendations to improve the installability and archival stability of omics computational tools",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Serghei Mangul",
+    "Thiago Schiavo Mosqueiro",
+    "Richard J. Abdill",
+    "Dat Duong",
+    "Keith Mitchell",
+    "Varuni Sarwal",
+    "Brian L. Hill",
+    "Jaqueline Brito",
+    "Russell Littman",
+    "Benjamin Statz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404142247",
+   "doi": "10.1021/acs.chemrev.4c00284",
+   "title": "Challenges and Prospects of DNA-Encoded Library Data Interpretation",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Moreno Wichert",
+    "Laura Guasch",
+    "Raphael M. Franzini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409152593",
+   "doi": "10.1038/s44386-025-00007-4",
+   "title": "Evaluation of DNA encoded library and machine learning model combinations for hit discovery",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sumaiya Iqbal",
+    "Wei Jiang",
+    "Eric Hansen",
+    "Tonia Aristotelous",
+    "Shuang Liu",
+    "Andrew G. Reidenbach",
+    "Cerise Raffier",
+    "Alison Leed",
+    "Chengkuan Chen",
+    "Lawrence Chung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7213561783",
+   "doi": "10.1021/acs.jcim.6c01611",
+   "title": "Assessing the Generalizability of Machine Learning and Physics-Based Methods with DNA-Encoded Libraries",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marissa Dolorfino",
+    "Daniel Santos Perez",
+    "Yao Fu",
+    "Shu-Hang Lin",
+    "Sean McCarty",
+    "Matthew J. O’Meara",
+    "Terra Sztain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003342954",
+   "doi": "10.1371/journal.pone.0036852",
+   "title": "Generalized DNA Barcode Design Based on Hamming Codes",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Leonid V Bystrykh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137216204",
+   "doi": "10.1002/anie.201410736",
+   "title": "Identification of Structure–Activity Relationships from Screening a Structurally Compact DNA‐Encoded Chemical Library",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Raphael M. Franzini",
+    "Torun Ekblad",
+    "Nan Zhong",
+    "Moreno Wichert",
+    "Willy Decurtins",
+    "Angela Nauer",
+    "Mauro Zimmermann",
+    "Florent Samain",
+    "Jörg Scheuermann",
+    "Peter J. Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913049367",
+   "doi": "10.1021/acscombsci.8b00116",
+   "title": "Quantitative Comparison of Enrichment from DNA-Encoded Chemical Library Selections",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "John C. Faver",
+    "Kevin P. Riehle",
+    "David R. Lancia",
+    "Jared B. J. Milbank",
+    "Christopher S. Kollmann",
+    "Nicholas Simmons",
+    "Zhifeng Yu",
+    "Martin Matthew Matzuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387473803",
+   "doi": "10.1038/d41586-023-03172-6",
+   "title": "AI’s potential to accelerate drug discovery needs a reality check",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": []
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390695697",
+   "doi": "10.1021/acs.jmedchem.3c01861",
+   "title": "Screening Ultra-Large Encoded Compound Libraries Leads to Novel Protein–Ligand Interactions and High Selectivity",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gavin W. Collie",
+    "Matthew Clark",
+    "Anthony D. Keefe",
+    "Andrew Madin",
+    "Jon A. Read",
+    "Emma L. Rivers",
+    "Ying Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414846902",
+   "doi": "10.1021/acs.jmedchem.5c01972",
+   "title": "Enabling Open Machine Learning of Deoxyribonucleic Acid-Encoded Library Selections to Accelerate the Discovery of Small Molecule Protein Binders",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "James Wellnitz",
+    "Shabbir Ahmad",
+    "Nabin Bagale",
+    "Xue‐Min Cheng",
+    "Jermiah Joseph",
+    "Hong Zeng",
+    "Albina Bolotokova",
+    "Aiping Dong",
+    "Shaghayegh Reza",
+    "Pegah Ghiabi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415230279",
+   "doi": "10.1021/acs.jcim.6c02673",
+   "title": "DeepChem-DEL: An Open-Source Framework for Reproducible DEL Modeling and Benchmarking",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aryan Amit Barsainyan",
+    "Riya Singh",
+    "Abhiraj Pravin Mengade",
+    "Rida Irfan",
+    "Bharath Ramsundar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000211595",
+   "doi": "10.1021/acs.jmedchem.9b01670",
+   "title": "Discovery of a Bromodomain and Extraterminal Inhibitor with a Low Predicted Human Dose through Synergistic Use of Encoded Library Technology and Fragment Screening",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher R. Wellaway",
+    "Dominique Amans",
+    "Paul Bamborough",
+    "Heather Barnett",
+    "Rino A. Bit",
+    "Jack A. Brown",
+    "Neil R. Carlson",
+    "Chun‐wa Chung",
+    "Anthony W. J. Cooper",
+    "Peter D. Craggs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376608712",
+   "doi": "10.1021/acsomega.3c02152",
+   "title": "Machine-Learning-Based Data Analysis Method for Cell-Based Selection of DNA-Encoded Libraries",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rui Hou",
+    "Chao Xie",
+    "Yuhan Gui",
+    "Gang Li",
+    "Xiaoyu Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318667424",
+   "doi": "10.1021/acs.jmedchem.2c01886",
+   "title": "Discovery of Highly Potent and BMPR2-Selective Kinase Inhibitors Using DNA-Encoded Chemical Library Screening",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ram K. Modukuri",
+    "Diana Monsivais",
+    "Feng Li",
+    "Murugesan Palaniappan",
+    "Kurt M. Bohren",
+    "Zhi Tan",
+    "Angela F. Ku",
+    "Yong Wang",
+    "Chandrashekhar Madasu",
+    "Jianyuan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7163209084",
+   "doi": "10.26434/chemrxiv.15004205/v2",
+   "title": "A Machine Learning Crowdsourcing Initiative to Accelerate DEL-ML Hit Finding in Drug Discovery",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Luca Chiesa",
+    "Shabbir Ahmad",
+    "Jianxian Sun",
+    "Xiaoyun Wang",
+    "Nabin Bagale",
+    "Shaghayegh Reza",
+    "James Wellnitz",
+    "Verena Chung",
+    "Gaia Andreoletti",
+    "The First DREAM Target 2035 Challenge Consortium"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214934254",
+   "doi": "10.1093/nar/gkac173",
+   "title": "Expanding the DNA-encoded library toolbox: identifying small molecules targeting RNA",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qiuxia Chen",
+    "You Li",
+    "Chunrong Lin",
+    "Liu Chen",
+    "Hao Luo",
+    "Shuai Xia",
+    "Chuan Liu",
+    "Xue‐Min Cheng",
+    "Chengzhong Liu",
+    "Jin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399523912",
+   "doi": "10.1021/acs.jcim.4c00232",
+   "title": "Building Block-Centric Approach to DNA-Encoded Library Design",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Patrick R. Fitzgerald",
+    "Anjali Dixit",
+    "Chris Zhang",
+    "David L. Mobley",
+    "Brian M. Paegel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028319246",
+   "doi": "10.1006/jtbi.2003.3211",
+   "title": "Measurement of the Number of Molecules of a Single mRNA Species in a Complex mRNA Preparation",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hubert Hug",
+    "Rainer Schuler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3008886954",
+   "doi": "10.1177/2472555220908240",
+   "title": "The Impact of Variable Selection Coverage on Detection of Ligands from a DNA-Encoded Library Screen",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kelly A. McCarthy",
+    "G. Joseph Franklin",
+    "David R. Lancia",
+    "Martin Olbrot",
+    "Eneida Pardo",
+    "Jonathan C. O’Connell",
+    "Christopher S. Kollmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2681240415",
+   "doi": "10.1021/cen-09525-cover",
+   "title": "Breakthroughs with bar codes",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bethany Halford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200226776",
+   "doi": "10.1021/acs.jcim.1c00986",
+   "title": "Understanding Data Noise and Uncertainty through Analysis of Replicate Samples in DNA-Encoded Library Selection",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongyao Zhu",
+    "Timothy L. Foley",
+    "Justin I. Montgomery",
+    "Robert V. Stanton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387241313",
+   "doi": "10.1021/acs.jmedchem.3c01192",
+   "title": "Discovery of a 53BP1 Small Molecule Antagonist Using a Focused DNA-Encoded Library Screen",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Devan J. Shell",
+    "Caroline A. Foley",
+    "Qinhong Wang",
+    "Chelsea M. Smith",
+    "Shiva Krishna Reddy Guduru",
+    "Hong Zeng",
+    "Aiping Dong",
+    "Jacqueline L. Norris-Drouin",
+    "Matthew Axtman",
+    "P. Brian Hardy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3157629089",
+   "doi": "10.1016/j.bmc.2021.116178",
+   "title": "Normalization of DNA encoded library affinity selection results driven by high throughput sequencing and HPLC purification",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ramón Rama-Garda",
+    "Jorge Amigo",
+    "Julián Priego",
+    "Manuel Molina‐Martín",
+    "Leticia Cano",
+    "Eduardo Domínguez",
+    "María Isabel Loza",
+    "Alfonso Rivera‐Sagredo",
+    "Jesús de Blas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2919228007",
+   "doi": "10.48550/arxiv.1903.01555",
+   "title": "An Explorative Study of GitHub Repositories of AI Papers",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Boyang Zhang"
+   ]
+  }
+ ]
+}

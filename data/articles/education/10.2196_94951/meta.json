@@ -1,0 +1,1047 @@
+{
+ "doi": "10.2196/94951",
+ "key": "10.2196_94951",
+ "field": "education",
+ "journal": "JMIR Medical Education",
+ "title": "Integrating Generative AI Into Clinical Reasoning Education for Medical Students: Mixed Methods Study",
+ "publication_date": "2026-08-13",
+ "authors": [
+  "Cheng‐Heng Liu",
+  "Yu-Ting Chen",
+  "Chiun Hsu",
+  "Huey‐Ling Chen",
+  "Chih‐Wei Yang"
+ ],
+ "openalex_id": "https://openalex.org/W7202363690",
+ "publisher": "JMIR Publications Inc.",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13472228",
+ "words": 6022,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "1. Howell MD. Generative artificial intelligence, patient safety and healthcare quality: a review. BMJ Qual Saf. 2024 Oct 18;33(11):748–754. doi: 10.1136/bmjqs-2023-016690. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R2",
+   "text": "2. Jiang F, Jiang Y, Zhi H, et al. Artificial intelligence in healthcare: past, present and future. Stroke Vasc Neurol. 2017;2(4):230–243. doi: 10.1136/svn-2017-000101. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R3",
+   "text": "3. Car J, Ong QC, Erlikh Fox T, et al. The digital health competencies in medical education framework: an international consensus statement based on a Delphi study. JAMA Netw Open. 2025 Jan 2;8(1):e2453131. doi: 10.1001/jamanetworkopen.2024.53131. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R4",
+   "text": "4. Cabral S, Restrepo D, Kanjee Z, et al. Clinical reasoning of a generative artificial intelligence model compared with physicians. JAMA Intern Med. 2024 May 1;184(5):581–583. doi: 10.1001/jamainternmed.2024.0295. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R5",
+   "text": "5. Goh E, Gallo R, Hom J, et al. Large language model influence on diagnostic reasoning: a randomized clinical trial. JAMA Netw Open. 2024 Oct 1;7(10):e2440969. doi: 10.1001/jamanetworkopen.2024.40969. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R6",
+   "text": "6. Sandmann S, Riepenhausen S, Plagwitz L, Varghese J. Systematic analysis of ChatGPT, Google Search and Llama 2 for clinical decision support tasks. Nat Commun. 2024 Mar 6;15(1):2050. doi: 10.1038/s41467-024-46411-8. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R7",
+   "text": "7. Price WN. Big data and black-box medical algorithms. Sci Transl Med. 2018 Dec 12;10(471):eaao5333. doi: 10.1126/scitranslmed.aao5333. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R8",
+   "text": "8. Tikhomirov L, Semmler C, McCradden M, Searston R, Ghassemi M, Oakden-Rayner L. Medical artificial intelligence for clinicians: the lost cognitive perspective. Lancet Digit Health. 2024 Aug;6(8):e589–e594. doi: 10.1016/S2589-7500(24)00095-5. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R9",
+   "text": "9. Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual-process theory. Med Educ Online. 2011 Mar 14;16:5890. doi: 10.3402/meo.v16i0.5890. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R10",
+   "text": "10. Saposnik G, Redelmeier D, Ruff CC, Tobler PN. Cognitive biases associated with medical decisions: a systematic review. BMC Med Inform Decis Mak. 2016 Nov 3;16(1):138. doi: 10.1186/s12911-016-0377-1. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R11",
+   "text": "11. Civaner MM, Uncu Y, Bulut F, Chalil EG, Tatli A. Artificial intelligence in medical education: a cross-sectional needs assessment. BMC Med Educ. 2022 Nov 9;22(1):772. doi: 10.1186/s12909-022-03852-3. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R12",
+   "text": "12. Li Q, Qin Y. AI in medical education: medical student perception, curriculum recommendations and design suggestions. BMC Med Educ. 2023 Nov 9;23(1):852. doi: 10.1186/s12909-023-04700-8. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R13",
+   "text": "13. Duan S, Liu C, Rong T, Zhao Y, Liu B. Integrating AI in medical education: a comprehensive study of medical students’ attitudes, concerns, and behavioral intentions. BMC Med Educ. 2025 Apr 23;25(1):599. doi: 10.1186/s12909-025-07177-9. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R14",
+   "text": "14. O’Cathain A, Murphy E, Nicholl J. The quality of mixed methods studies in health services research. J Health Serv Res Policy. 2008 Apr;13(2):92–98. doi: 10.1258/jhsrp.2007.007074. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R15",
+   "text": "15. Carolus A, Koch MJ, Straka S, Latoschik ME, Wienrich C. MAILS - Meta AI Literacy Scale: development and testing of an AI literacy questionnaire based on well-founded competency models and psychological change- and meta-competencies. Comput Hum Behav Artif Hum. 2023 Aug;1(2):100014. doi: 10.1016/j.chbah.2023.100014. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R16",
+   "text": "16. Ng DTK, Leung JKL, Chu SKW, Qiao MS. Conceptualizing AI literacy: an exploratory review. Comput Educ Artif Intell. 2021;2:100041. doi: 10.1016/j.caeai.2021.100041. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R17",
+   "text": "17. Jiang Y, Wei J, Shi L, Cao J, Zhu B, Hong X. A 4-factor perspective of the Patient-Practitioner Orientation Scale (PPOS): a deeper understanding of patient-centredness. BMC Med Educ. 2022 Nov 29;22(1):818. doi: 10.1186/s12909-022-03867-w. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R18",
+   "text": "18. Pauli R, Wilhelmy S. A short scale for measuring attitudes towards the doctor-patient relationship: psychometric properties and measurement invariance of the German Patient-Practitioner-Orientation Scale (PPOS-D6) PeerJ. 2021;9:e12604. doi: 10.7717/peerj.12604. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R19",
+   "text": "19. Berger-Estilita J, Chiang H, Stricker D, Fuchs A, Greif R, McAleer S. Attitudes of medical students towards interprofessional education: a mixed-methods study. PLoS One. 2020;15(10):e0240835. doi: 10.1371/journal.pone.0240835. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R20",
+   "text": "20. Chao CT, Chiu YL, Tsai CL, et al. Moving from tangibility toward digitalization: investigating team dynamics and facilitator support among medical students in conventional and digital small-group tutorials. BMC Med Educ. 2022 Nov 28;22(1):814. doi: 10.1186/s12909-022-03893-8. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R21",
+   "text": "21. Malterud K, Siersma VD, Guassora AD. Sample size in qualitative interview studies: guided by information power. Qual Health Res. 2016 Nov;26(13):1753–1760. doi: 10.1177/1049732315617444. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R22",
+   "text": "22. Guest G, Bunce A, Johnson L. How many interviews are enough?: an experiment with data saturation and variability. Field methods. 2006;18(1):59–82. doi: 10.1177/1525822X05279903. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R23",
+   "text": "23. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Series B Stat Methodol. 1995 Jan 1;57(1):289–300. doi: 10.1111/j.2517-6161.1995.tb02031.x. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R24",
+   "text": "24. Braun V, Clarke V. Using thematic analysis in psychology. Qual Res Psychol. 2006;3(2):77–101. doi: 10.1191/1478088706qp063oa. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R25",
+   "text": "25. Braun V, Clarke V. Thematic Analysis: A Practical Guide. SAGE; 2021. ISBN.9781526417305",
+   "doi": ""
+  },
+  {
+   "id": "R26",
+   "text": "26. Braun V, Clarke V. Toward good practice in thematic analysis: avoiding common problems and be(com)ing a knowing researcher. Int J Transgend Health. 2023;24(1):1–6. doi: 10.1080/26895269.2022.2129597. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R27",
+   "text": "27. Goddard K, Roudsari A, Wyatt JC. Automation bias: a systematic review of frequency, effect mediators, and mitigators. J Am Med Inform Assoc. 2012;19(1):121–127. doi: 10.1136/amiajnl-2011-000089. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R28",
+   "text": "28. Jacobs M, He J, Pradier MF, et al. Designing AI for trust and collaboration in time-constrained medical decisions: a sociotechnical lens. Proc CHI Conf Hum Factors Comput Syst. 2021:1–14. doi: 10.1145/3411764.3445385. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R29",
+   "text": "29. Sweller J, Ayres P, Kalyuga S. Cognitive Load Theory. Springer; 2011. ISBN.9781441981257",
+   "doi": ""
+  },
+  {
+   "id": "R30",
+   "text": "30. Young JQ, Van Merrienboer J, Durning S, Ten Cate O. Cognitive load theory: implications for medical education: AMEE Guide No. 86. Med Teach. 2014 May;36(5):371–384. doi: 10.3109/0142159X.2014.889290. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R31",
+   "text": "31. Topol E. Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again. Basic Books; 2019. ISBN.9781541644649",
+   "doi": ""
+  },
+  {
+   "id": "R32",
+   "text": "32. Cruess RL, Cruess SR, Boudreau JD, Snell L, Steinert Y. A schematic representation of the professional identity formation and socialization of medical students and residents: a guide for medical educators. Acad Med. 2015 Jun;90(6):718–725. doi: 10.1097/ACM.0000000000000700. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R33",
+   "text": "33. Masters K. Artificial intelligence in medical education. Med Teach. 2019 Sep;41(9):976–980. doi: 10.1080/0142159X.2019.1595557. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R34",
+   "text": "34. Fokkema M, Greiff S. How performing PCA and CFA on the same data equals trouble. Eur J Psychol Assess. 2017;33(6):399–402. doi: 10.1027/1015-5759/a000460. doi.",
+   "doi": ""
+  },
+  {
+   "id": "R35",
+   "text": "35. Holzinger A, Langs G, Denk H, Zatloukal K, Müller H. Causability and explainability of artificial intelligence in medicine. Wiley Interdiscip Rev Data Min Knowl Discov. 2019;9(4):e1312. doi: 10.1002/widm.1312. doi. Medline.",
+   "doi": ""
+  },
+  {
+   "id": "R36",
+   "text": "36. Editage. [29-07-2026]. https://www.editage.com/ URL. Accessed.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "R1",
+   "doi": "10.1136/bmjqs-2023-016690",
+   "author": "Howell",
+   "year": "",
+   "title": "Generative artificial intelligence, patient safety and healthcare quality: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "R2",
+   "doi": "10.1136/svn-2017-000101",
+   "author": "Jiang",
+   "year": "",
+   "title": "Artificial intelligence in healthcare: past, present and future",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "R3",
+   "doi": "10.1001/jamanetworkopen.2024.53131",
+   "author": "Car",
+   "year": "",
+   "title": "The digital health competencies in medical education framework: an international consensus statement based on a Delphi study",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "R4",
+   "doi": "10.1001/jamainternmed.2024.0295",
+   "author": "Cabral",
+   "year": "",
+   "title": "Clinical reasoning of a generative artificial intelligence model compared with physicians",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "R5",
+   "doi": "10.1001/jamanetworkopen.2024.40969",
+   "author": "Goh",
+   "year": "",
+   "title": "Large language model influence on diagnostic reasoning: a randomized clinical trial",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "R6",
+   "doi": "10.1038/s41467-024-46411-8",
+   "author": "Sandmann",
+   "year": "",
+   "title": "Systematic analysis of ChatGPT, Google Search and Llama 2 for clinical decision support tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "R7",
+   "doi": "10.1126/scitranslmed.aao5333",
+   "author": "Price",
+   "year": "",
+   "title": "Big data and black-box medical algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "R8",
+   "doi": "10.1016/s2589-7500(24)00095-5",
+   "author": "Tikhomirov",
+   "year": "",
+   "title": "Medical artificial intelligence for clinicians: the lost cognitive perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "R9",
+   "doi": "10.3402/meo.v16i0.5890",
+   "author": "Pelaccia",
+   "year": "",
+   "title": "An analysis of clinical reasoning through a recent and comprehensive approach: the dual-process theory",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "R10",
+   "doi": "10.1186/s12911-016-0377-1",
+   "author": "Saposnik",
+   "year": "",
+   "title": "Cognitive biases associated with medical decisions: a systematic review",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "R11",
+   "doi": "10.1186/s12909-022-03852-3",
+   "author": "Civaner",
+   "year": "",
+   "title": "Artificial intelligence in medical education: a cross-sectional needs assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "R12",
+   "doi": "10.1186/s12909-023-04700-8",
+   "author": "Li",
+   "year": "",
+   "title": "AI in medical education: medical student perception, curriculum recommendations and design suggestions",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "R13",
+   "doi": "10.1186/s12909-025-07177-9",
+   "author": "Duan",
+   "year": "",
+   "title": "Integrating AI in medical education: a comprehensive study of medical students’ attitudes, concerns, and behavioral intentions",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "R14",
+   "doi": "10.1258/jhsrp.2007.007074",
+   "author": "O’Cathain",
+   "year": "",
+   "title": "The quality of mixed methods studies in health services research",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "R15",
+   "doi": "10.1016/j.chbah.2023.100014",
+   "author": "Carolus",
+   "year": "",
+   "title": "MAILS - Meta AI Literacy Scale: development and testing of an AI literacy questionnaire based on well-founded competency models and psychological change- and meta-competencies",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "R16",
+   "doi": "10.1016/j.caeai.2021.100041",
+   "author": "Ng",
+   "year": "",
+   "title": "Conceptualizing AI literacy: an exploratory review",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "R17",
+   "doi": "10.1186/s12909-022-03867-w",
+   "author": "Jiang",
+   "year": "",
+   "title": "A 4-factor perspective of the Patient-Practitioner Orientation Scale (PPOS): a deeper understanding of patient-centredness",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "R18",
+   "doi": "10.7717/peerj.12604",
+   "author": "Pauli",
+   "year": "",
+   "title": "A short scale for measuring attitudes towards the doctor-patient relationship: psychometric properties and measurement invariance of the German Patient-Practitioner-Orientation Scale (PPOS-D6)",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "R19",
+   "doi": "10.1371/journal.pone.0240835",
+   "author": "Berger-Estilita",
+   "year": "",
+   "title": "Attitudes of medical students towards interprofessional education: a mixed-methods study",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "R20",
+   "doi": "10.1186/s12909-022-03893-8",
+   "author": "Chao",
+   "year": "",
+   "title": "Moving from tangibility toward digitalization: investigating team dynamics and facilitator support among medical students in conventional and digital small-group tutorials",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "R21",
+   "doi": "10.1177/1049732315617444",
+   "author": "Malterud",
+   "year": "",
+   "title": "Sample size in qualitative interview studies: guided by information power",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "R22",
+   "doi": "10.1177/1525822x05279903",
+   "author": "Guest",
+   "year": "",
+   "title": "How many interviews are enough?: an experiment with data saturation and variability",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "R23",
+   "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+   "author": "Benjamini",
+   "year": "",
+   "title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "R24",
+   "doi": "10.1191/1478088706qp063oa",
+   "author": "Braun",
+   "year": "",
+   "title": "Using thematic analysis in psychology",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "R25",
+   "doi": "10.4135/9781036232078.n9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Braun V Clarke V . Thematic Analysis: A Practical Guide. SAGE; 2021. ISBN: 9781526417305"
+  },
+  {
+   "n": 26,
+   "key": "R26",
+   "doi": "10.1080/26895269.2022.2129597",
+   "author": "Braun",
+   "year": "",
+   "title": "Toward good practice in thematic analysis: avoiding common problems and be(com)ing a knowing researcher",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "R27",
+   "doi": "10.1136/amiajnl-2011-000089",
+   "author": "Goddard",
+   "year": "",
+   "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "R28",
+   "doi": "10.1145/3411764.3445385",
+   "author": "Jacobs",
+   "year": "",
+   "title": "Designing AI for trust and collaboration in time-constrained medical decisions: a sociotechnical lens",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "R29",
+   "doi": "10.1007/978-1-4419-8126-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sweller J Ayres P Kalyuga S . Cognitive Load Theory. Springer; 2011. ISBN: 9781441981257"
+  },
+  {
+   "n": 30,
+   "key": "R30",
+   "doi": "10.3109/0142159x.2014.889290",
+   "author": "Young",
+   "year": "",
+   "title": "Cognitive load theory: implications for medical education: AMEE Guide No. 86",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "R31",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Topol E . Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again. Basic Books; 2019. ISBN: 9781541644649"
+  },
+  {
+   "n": 32,
+   "key": "R32",
+   "doi": "10.1097/acm.0000000000000700",
+   "author": "Cruess",
+   "year": "",
+   "title": "A schematic representation of the professional identity formation and socialization of medical students and residents: a guide for medical educators",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "R33",
+   "doi": "10.1080/0142159x.2019.1595557",
+   "author": "Masters",
+   "year": "",
+   "title": "Artificial intelligence in medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "R34",
+   "doi": "10.1027/1015-5759/a000460",
+   "author": "Fokkema",
+   "year": "",
+   "title": "How performing PCA and CFA on the same data equals trouble",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "R35",
+   "doi": "10.1002/widm.1312",
+   "author": "Holzinger",
+   "year": "",
+   "title": "Causability and explainability of artificial intelligence in medicine",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "R36",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Editage. URL: https://www.editage.com/ [Accessed 29-07-2026]"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1979290264",
+   "doi": "10.1191/1478088706qp063oa",
+   "title": "Using thematic analysis in psychology",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Virginia Braun",
+    "Victoria Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110065044",
+   "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+   "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yoav Benjamini",
+    "Yosef Hochberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129660502",
+   "doi": "10.1177/1525822x05279903",
+   "title": "How Many Interviews Are Enough? An Experiment with Data Saturation and Variability",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Greg Guest",
+    "Arwen Bunce",
+    "Laura Johnson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2305278139",
+   "doi": "10.1177/1049732315617444",
+   "title": "Sample Size in Qualitative Interview Studies: Guided by Information Power",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kirsti Malterud",
+    "Volkert Siersma",
+    "Ann Dorrit Guassora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2664267452",
+   "doi": "10.1136/svn-2017-000101",
+   "title": "Artificial intelligence in healthcare: past, present and future",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fei Jiang",
+    "Yong Jiang",
+    "Hui Zhi",
+    "Yi Dong",
+    "Hao Li",
+    "Sufeng Ma",
+    "Yilong Wang",
+    "Qiang Dong",
+    "Haipeng Shen",
+    "Yongjun Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1602862533",
+   "doi": "10.1016/b978-0-12-818630-5.14020-5",
+   "title": "Cognitive Load Theory",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Sweller",
+    "Paul Ayres",
+    "Slava Kalyuga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307217168",
+   "doi": "10.1080/26895269.2022.2129597",
+   "title": "Toward good practice in thematic analysis: Avoiding common problems and be(com)ing a knowing researcher",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Virginia Braun",
+    "Victoria Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3215201135",
+   "doi": "10.1016/j.caeai.2021.100041",
+   "title": "Conceptualizing AI literacy: An exploratory review",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davy Tsz Kit Ng",
+    "Jac Ka Lok Leung",
+    "Samuel Kai Wah Chu",
+    "Maggie Shen Qiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7165805879",
+   "doi": "10.4135/9781036232078.n9",
+   "title": "Thematic Analysis",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Virginia Braun",
+    "Victoria Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2955653438",
+   "doi": "",
+   "title": "Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric J. Topol",
+    "Graham Winton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2927351257",
+   "doi": "10.1002/widm.1312",
+   "title": "Causability and explainability of artificial intelligence in medicine",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andreas Holzinger",
+    "Georg Langs",
+    "Helmut Denk",
+    "Kurt Zatloukal",
+    "Heimo Müller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7204303865",
+   "doi": "",
+   "title": "Thematic Analysis: A Practical Guide",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Victoria Clarke",
+    "Virginia Braun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152129467",
+   "doi": "10.1258/jhsrp.2007.007074",
+   "title": "The Quality of Mixed Methods Studies in Health Services Research",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alicia O’Cathain",
+    "Elizabeth Murphy",
+    "Jon P Nicholl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2281090488",
+   "doi": "10.1136/amiajnl-2011-000089",
+   "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kate Goddard",
+    "Abdul Roudsari",
+    "Jeremy C Wyatt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997378480",
+   "doi": "10.1097/acm.0000000000000700",
+   "title": "A Schematic Representation of the Professional Identity Formation and Socialization of Medical Students and Residents: A Guide for Medical Educators",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard L. Cruess",
+    "Sylvia R. Cruess",
+    "Joseph Donald Boudreau",
+    "Linda S Snell",
+    "Yvonne Steinert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403813762",
+   "doi": "10.1001/jamanetworkopen.2024.40969",
+   "title": "Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ethan Goh",
+    "Robert J. Gallo",
+    "Jason Hom",
+    "Eric Strong",
+    "Yingjie Weng",
+    "Hannah M. Kerman",
+    "Joséphine A. Cool",
+    "Zahir Kanjee",
+    "Andrew S. Parsons",
+    "Neera K. Ahuja"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2548421507",
+   "doi": "10.1186/s12911-016-0377-1",
+   "title": "Cognitive biases associated with medical decisions: a systematic review",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gustavo Saposnik",
+    "Donald A. Redelmeier",
+    "Christian Carl Ruff",
+    "Philippe N. Tobler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114309687",
+   "doi": "10.3109/0142159x.2014.889290",
+   "title": "Cognitive Load Theory: Implications for medical education: AMEE Guide No. 86",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John Q. Young",
+    "Jeroen J. G. van Merriënboer",
+    "Steve Durning",
+    "Olle ten Cate"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387368391",
+   "doi": "10.1016/j.chbah.2023.100014",
+   "title": "MAILS - Meta AI literacy scale: Development and testing of an AI literacy questionnaire based on well-founded competency models and psychological change- and meta-competencies",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Astrid Carolus",
+    "Martin Jakobus Koch",
+    "Samantha Straka",
+    "Marc Erich Latoschik",
+    "Carolin Wienrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2937037822",
+   "doi": "10.1080/0142159x.2019.1595557",
+   "title": "Artificial intelligence in medical education",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ken Masters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308730821",
+   "doi": "10.1186/s12909-022-03852-3",
+   "title": "Artificial intelligence in medical education: a cross-sectional needs assessment",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Murat Civaner",
+    "Yeşim Uncu",
+    "Filiz BULUT",
+    "Esra Giounous Chalil",
+    "Abdülhamit Tatli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980216664",
+   "doi": "10.3402/meo.v16i0.5890",
+   "title": "An analysis of clinical reasoning through a recent and comprehensive approach: the dual-process theory",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thierry Pelaccia",
+    "Jacques Tardif",
+    "Emmanuel Triby",
+    "Bernard Charlin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2772491505",
+   "doi": "10.1027/1015-5759/a000460",
+   "title": "How Performing PCA and CFA on the Same Data Equals Trouble: Overfitting in the Assessment of Internal Structure and Some Editorial Thoughts on It",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marjolein Fokkema",
+    "Samuel Greiff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2905322176",
+   "doi": "10.1126/scitranslmed.aao5333",
+   "title": "Big data and black-box medical algorithms",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "W. Nicholson Price"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392504747",
+   "doi": "10.1038/s41467-024-46411-8",
+   "title": "Systematic analysis of ChatGPT, Google search and Llama 2 for clinical decision support tasks",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sarah Sandmann",
+    "Sarah Riepenhausen",
+    "Lucas Plagwitz",
+    "Julian Varghese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407010033",
+   "doi": "10.1001/jamanetworkopen.2024.53131",
+   "title": "The Digital Health Competencies in Medical Education Framework: An International Consensus Statement Based on a Delphi Study",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Josip Car",
+    "Qi Chwen Ong",
+    "Tatiana Erlikh Fox",
+    "Daniel Leightley",
+    "Sandra J. Kemp",
+    "Igor Švab",
+    "Kelvin K.F. Tsoi",
+    "Amir H. Sam",
+    "Fiona Kent",
+    "Attila Julius Hertelendy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127032480",
+   "doi": "10.1145/3411764.3445385",
+   "title": "Designing AI for Trust and Collaboration in Time-Constrained Medical Decisions: A Sociotechnical Lens",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maia L. Jacobs",
+    "Jeffrey He",
+    "Melanie F. Pradier",
+    "Barbara D. Lam",
+    "Andrew C. Ahn",
+    "Thomas H. McCoy",
+    "Roy H. Perlis",
+    "Finale Doshi‐Velez",
+    "Krzysztof Z. Gajos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393386222",
+   "doi": "10.1001/jamainternmed.2024.0295",
+   "title": "Clinical Reasoning of a Generative Artificial Intelligence Model Compared With Physicians",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stephanie Cabral",
+    "Daniel Restrepo",
+    "Zahir Kanjee",
+    "Philip Wilson",
+    "Byron Crowe",
+    "Raja-Elie E. Abdulnour",
+    "Adam M. Rodman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388522403",
+   "doi": "10.1186/s12909-023-04700-8",
+   "title": "AI in medical education: medical student perception, curriculum recommendations and design suggestions",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qianying Li",
+    "Yunhao Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409728140",
+   "doi": "10.1186/s12909-025-07177-9",
+   "title": "Integrating AI in medical education: a comprehensive study of medical students’ attitudes, concerns, and behavioral intentions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuo Duan",
+    "Chunyu Liu",
+    "Tianhua Rong",
+    "Yixin Zhao",
+    "Baoge Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400937457",
+   "doi": "10.1016/s2589-7500(24)00095-5",
+   "title": "Medical artificial intelligence for clinicians: the lost cognitive perspective",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lana Tikhomirov",
+    "Carolyn Semmler",
+    "Melissa D. McCradden",
+    "Rachel A Searston",
+    "Marzyeh Ghassemi",
+    "Lauren Oakden‐Rayner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400948229",
+   "doi": "10.1136/bmjqs-2023-016690",
+   "title": "Generative artificial intelligence, patient safety and healthcare quality: a review",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael Howell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094398827",
+   "doi": "10.1371/journal.pone.0240835",
+   "title": "Attitudes of medical students towards interprofessional education: A mixed-methods study",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joana Berger‐Estilita",
+    "Hsin Chiang",
+    "Daniel Stricker",
+    "Alexander Fuchs",
+    "Robert Greif",
+    "Sean McAleer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310189344",
+   "doi": "10.1186/s12909-022-03867-w",
+   "title": "A 4-factor perspective of the patient-practitioner orientation scale (PPOS): a deeper understanding of patient-centredness",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yinan Jiang",
+    "Jing Wei",
+    "Lili Shi",
+    "Jinya Cao",
+    "Boheng Zhu",
+    "Xia Hong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310212410",
+   "doi": "10.1186/s12909-022-03893-8",
+   "title": "Moving from tangibility toward digitalization: investigating team dynamics and facilitator support among medical students in conventional and digital small-group tutorials",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chia‐Ter Chao",
+    "Yen‐Lin Chiu",
+    "Chiao‐Ling Tsai",
+    "Mong‐Wei Lin",
+    "Chih‐Wei Yang",
+    "Chao‐Chi Ho",
+    "Yen‐Yuan Chen",
+    "Chiun Hsu",
+    "Huey‐Ling Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200551688",
+   "doi": "10.7717/peerj.12604",
+   "title": "A short scale for measuring attitudes towards the doctor-patient relationship: psychometric properties and measurement invariance of the German Patient-Practitioner-Orientation Scale (PPOS-D6)",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roman Pauli",
+    "Saskia Wilhelmy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "doi": "10.1016/j.hcc.2026.100425",
+ "key": "10.1016_j.hcc.2026.100425",
+ "field": "computer-science",
+ "journal": "High-Confidence Computing",
+ "title": "Outlier elimination for MIMO millimeter-wave radar point cloud based on improved DBSCAN algorithm",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Kai Ding",
+  "荣英佼 Rong Yingjiao",
+  "Zihang Yan",
+  "Bo Yang",
+  "Genguo Ouyang",
+  "Hua Zhang",
+  "Yujie Ren"
+ ],
+ "openalex_id": "https://openalex.org/W7235795943",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 6628,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.hcc.2026.100425_b1",
+   "doi": "10.1109/jstars.2024.3478069",
+   "author": "Jiang",
+   "year": "2024",
+   "title": "A maximum entropy based outlier removal for airborne LiDAR point clouds",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.hcc.2026.100425_b2",
+   "doi": "10.1109/tim.2024.3476563",
+   "author": "Lv",
+   "year": "2024",
+   "title": "Indoor radar point cloud ghost elimination method based on point cloud cluster occlusion",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.hcc.2026.100425_b3",
+   "doi": "10.1109/tgrs.2024.3353676",
+   "author": "Harcourt",
+   "year": "2024",
+   "title": "3D terrain mapping and filtering from coarse-resolution data cubes extracted from real-aperture 94-GHz radar",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.hcc.2026.100425_b4",
+   "doi": "",
+   "author": "Xu",
+   "year": "2024",
+   "title": "VMB module for low-overlap point cloud registration",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.hcc.2026.100425_b5",
+   "doi": "10.3390/rs16101733",
+   "author": "Kim",
+   "year": "2024",
+   "title": "Implementation of MIMO radar-based point cloud images for environmental recognition of unmanned vehicles and its application",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.hcc.2026.100425_b6",
+   "doi": "10.3390/s25041097",
+   "author": "Shen",
+   "year": "2025",
+   "title": "Point-level fusion and channel attention for 3D object detection in autonomous driving",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.hcc.2026.100425_b7",
+   "doi": "10.1109/access.2024.3464611",
+   "author": "Zhao",
+   "year": "2024",
+   "title": "Denoising method based on improved DBSCAN for lidar point cloud",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.hcc.2026.100425_b8",
+   "doi": "10.1109/access.2021.3089036",
+   "author": "Bushra",
+   "year": "2021",
+   "title": "Comparative analysis review of pioneering DBSCAN and successive density-based clustering algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.hcc.2026.100425_b9",
+   "doi": "10.1016/j.comcom.2020.12.019",
+   "author": "Li",
+   "year": "2021",
+   "title": "A method of two-stage clustering learning based on improved DBSCAN and density peak algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.hcc.2026.100425_b10",
+   "doi": "10.3390/rs16183356",
+   "author": "Yang",
+   "year": "2024",
+   "title": "A target detection algorithm based on fusing radar with a camera in the presence of a fluctuating signal intensity",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.hcc.2026.100425_b11",
+   "doi": "10.1016/j.knosys.2024.112286",
+   "author": "Guo",
+   "year": "2024",
+   "title": "An integrated MCDM model with enhanced decision support in transport safety using machine learning optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.hcc.2026.100425_b12",
+   "doi": "10.1016/j.future.2019.09.038",
+   "author": "Garg",
+   "year": "2020",
+   "title": "A multi-stage anomaly detection scheme for augmenting the security in IoT-enabled applications",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.hcc.2026.100425_b13",
+   "doi": "",
+   "author": "Starczewski",
+   "year": "2021",
+   "title": "A novel approach to determining the radius of the neighborhood required for the DBSCAN algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.hcc.2026.100425_b14",
+   "doi": "10.1007/s00521-021-05777-2",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Relative density-based clustering algorithm for identifying diverse density clusters effectively",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.hcc.2026.100425_b15",
+   "doi": "",
+   "author": "Yang",
+   "year": "2021",
+   "title": "Research on path planning based on improved RRT-connect algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.hcc.2026.100425_b16",
+   "doi": "10.3390/rs16152856",
+   "author": "Wan",
+   "year": "2024",
+   "title": "A point cloud improvement method for high-resolution 4D mmwave radar imagery",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.hcc.2026.100425_b17",
+   "doi": "10.1063/5.0181265",
+   "author": "Huang",
+   "year": "2024",
+   "title": "An adaptive algorithm for generating 3D point clouds of the human body based on 4D millimeter-wave radar",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.hcc.2026.100425_b18",
+   "doi": "",
+   "author": "Zheng",
+   "year": "2023",
+   "title": "Deep-neural-network-enabled vehicle detection using high-resolution automotive radar imaging",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.hcc.2026.100425_b19",
+   "doi": "10.1016/j.energy.2025.136660",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Ceemdan-se-hdbscan-vmd-tcn-bigru: A two-stage decomposition-based parallel model for multi-altitude ultra-short-term wind speed forecasting",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.hcc.2026.100425_b20",
+   "doi": "",
+   "author": "Wei",
+   "year": "2024",
+   "title": "Improved adaptive multi-density DBSCAN method for radar signal sorting in complex electromagnetic environment",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.hcc.2026.100425_b21",
+   "doi": "10.3390/rs14215536",
+   "author": "Zhang",
+   "year": "2022",
+   "title": "Research on multi-domain dimensionality reduction joint adaptive processing method for range ambiguous clutter of FDA-phase-MIMO space-based early warning radar",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.hcc.2026.100425_b22",
+   "doi": "10.1109/jsen.2024.3361509",
+   "author": "Wu",
+   "year": "2024",
+   "title": "Real-time point cloud clustering algorithm based on roadside lidar",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.hcc.2026.100425_b23",
+   "doi": "10.1109/taes.2024.3525444",
+   "author": "Li",
+   "year": "2025",
+   "title": "High resolution DOA estimation of coherent distributed millimeter-wave radar",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.hcc.2026.100425_b24",
+   "doi": "10.3390/rs16091522",
+   "author": "Hwangbo",
+   "year": "2024",
+   "title": "Efficient target classification based on vehicle volume estimation in high-resolution radar systems",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.hcc.2026.100425_b25",
+   "doi": "10.1109/tits.2023.3258688",
+   "author": "Jiang",
+   "year": "2024",
+   "title": "4D high-resolution imagery of point clouds for automotive mmwave radar",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.hcc.2026.100425_b26",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "Multi-dimensional DBSCAN clustering approach for millimeter wave radar point cloud data",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.hcc.2026.100425_b27",
+   "doi": "10.3390/s25030628",
+   "author": "Yang",
+   "year": "2025",
+   "title": "Fast registration algorithm for laser point cloud based on 3D-SIFT features",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3170382704",
+   "doi": "10.1109/access.2021.3089036",
+   "title": "Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adil Abdu Bushra",
+    "Gangman Yi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411021232",
+   "doi": "10.1016/j.energy.2025.136660",
+   "title": "CEEMDAN-SE-HDBSCAN-VMD-TCN-BiGRU: A two-stage decomposition-based parallel model for multi-altitude ultra-short-term wind speed forecasting",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaobang Wu",
+    "Deguang Wang",
+    "Ming Bo Yang",
+    "Chengbin Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2975052829",
+   "doi": "10.1016/j.future.2019.09.038",
+   "title": "A multi-stage anomaly detection scheme for augmenting the security in IoT-enabled applications",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sahil Garg",
+    "Kuljeet Kaur",
+    "Shalini Batra",
+    "Georges Kaddoum",
+    "Neeraj Kumar",
+    "Azzedine Boukerche"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360584401",
+   "doi": "10.1109/tits.2023.3258688",
+   "title": "4D High-Resolution Imagery of Point Clouds for Automotive mmWave Radar",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mengjie Jiang",
+    "Gang Xu",
+    "Hao Pei",
+    "Zeyun Feng",
+    "Shuai Ma",
+    "Hui Zhang",
+    "Wei Hong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401026180",
+   "doi": "10.1016/j.knosys.2024.112286",
+   "title": "An integrated MCDM model with enhanced decision support in transport safety using machine learning optimization",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zeyu Guo",
+    "Jiani Liu",
+    "Xiangchen Liu",
+    "Ziyue Meng",
+    "Meilin Pu",
+    "Haoyan Wu",
+    "Yan Lei Xu",
+    "Gilbert Yang",
+    "Xingjian Zhang",
+    "Changlan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120481525",
+   "doi": "10.1016/j.comcom.2020.12.019",
+   "title": "A method of two-stage clustering learning based on improved DBSCAN and density peak algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mingyang Li",
+    "Xinhua Bi",
+    "Limin Wang",
+    "Xuming Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376607945",
+   "doi": "10.1109/taes.2023.3275887",
+   "title": "Deep Neural Networks-Enabled Vehicle Detection Using High-Resolution Automotive Radar Imaging",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruxin Zheng",
+    "Shunqiao Sun",
+    "Hongshan Liu",
+    "Teresa Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406610437",
+   "doi": "10.1109/taes.2024.3525444",
+   "title": "High Resolution DOA Estimation of Coherent Distributed Millimeter-Wave Radar",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yi Li",
+    "Weijie Xia",
+    "Lingzhi Zhu",
+    "Cao Qu",
+    "Jianjiang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406705538",
+   "doi": "10.3390/s25030628",
+   "title": "Fast Registration Algorithm for Laser Point Cloud Based on 3D-SIFT Features",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lihong Yang",
+    "Shunqin Xu",
+    "Zhiqiang Yang",
+    "Jia He",
+    "Lei Gong",
+    "Wanjun Wang",
+    "Yao Li",
+    "Liguo Wang",
+    "Zhili Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407416881",
+   "doi": "10.3390/s25041097",
+   "title": "Point-Level Fusion and Channel Attention for 3D Object Detection in Autonomous Driving",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juntao Shen",
+    "Zheng Fang",
+    "Jin Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3215495640",
+   "doi": "10.1109/ccdc52312.2021.9602203",
+   "title": "Research on path planning based on improved RRT-Connect algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongtao Yang",
+    "Huanyu Li",
+    "Keping Liu",
+    "Weibo Yu",
+    "Xiaoyuan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402673442",
+   "doi": "10.1109/access.2024.3464611",
+   "title": "Denoising Method Based on Improved DBSCAN for Lidar Point Cloud",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhe Zhao",
+    "Weilong Zhou",
+    "Denghui Liang",
+    "Juntao Liu",
+    "Xiaobao Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391640612",
+   "doi": "10.1109/jsen.2024.3361509",
+   "title": "Real-Time Point Cloud Clustering Algorithm Based on Roadside LiDAR",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianqing Wu",
+    "Xucai Zhuang",
+    "Yuan Tian",
+    "Zhiheng Cheng",
+    "Shijie Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401331566",
+   "doi": "10.3390/rs16152856",
+   "title": "A Point Cloud Improvement Method for High-Resolution 4D mmWave Radar Imagery",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qingmian Wan",
+    "Hong-Li Peng",
+    "Xing Liao",
+    "WeiHao Li",
+    "Kuayue Liu",
+    "Junfa Mao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391406291",
+   "doi": "10.1063/5.0181265",
+   "title": "An adaptive algorithm for generating 3D point clouds of the human body based on 4D millimeter-wave radar",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaohong Huang",
+    "Jiachen Zhu",
+    "Ziran Tian",
+    "Kunqiang Xu",
+    "Yingchao Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402416852",
+   "doi": "10.3390/rs16183356",
+   "title": "A Target Detection Algorithm Based on Fusing Radar with a Camera in the Presence of a Fluctuating Signal Intensity",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanqiu Yang",
+    "Xianpeng Wang",
+    "Xiaoqin Wu",
+    "Xiang Lan",
+    "Ting Su",
+    "Yuehao Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138778472",
+   "doi": "10.1007/s00521-021-05777-2",
+   "title": "Relative density-based clustering algorithm for identifying diverse density clusters effectively",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuying Wang",
+    "Youlong Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403278061",
+   "doi": "10.1109/tim.2024.3476563",
+   "title": "Indoor Radar Point Cloud Ghost Elimination Method Based on Point Cloud Cluster Occlusion",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yun-Feng Lv",
+    "Ling‐Feng Shi",
+    "Wei Yin",
+    "Yifan Shi",
+    "Lei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309089740",
+   "doi": "10.3390/rs14215536",
+   "title": "Research on Multi-Domain Dimensionality Reduction Joint Adaptive Processing Method for Range Ambiguous Clutter of FDA-Phase-MIMO Space-Based Early Warning Radar",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianfu Zhang",
+    "Zhihao Wang",
+    "Mengdao Xing",
+    "Shuangxi Zhang",
+    "Yongliang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402835214",
+   "doi": "10.1109/icmmt61774.2024.10672122",
+   "title": "Multi-Dimensional DBSCAN Clustering Approach for Millimeter Wave Radar Point Cloud Data",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hanchen Li",
+    "Chaowei Fu",
+    "Guangrong Xi",
+    "Qingmian Wang",
+    "Hong-Li Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403295451",
+   "doi": "10.1109/jstars.2024.3478069",
+   "title": "A Maximum Entropy Based Outlier Removal for Airborne LiDAR Point Clouds",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ge Jiang",
+    "Derek D. Lichti",
+    "Tiangang Yin",
+    "Wai Yeung Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390829395",
+   "doi": "10.1109/tgrs.2024.3353676",
+   "title": "3D Terrain Mapping and Filtering From Coarse-Resolution Data Cubes Extracted From Real-Aperture 94-GHz Radar",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "William D. Harcourt",
+    "David G. Macfarlane",
+    "Duncan Alexander Robertson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405490110",
+   "doi": "10.1109/iccspa61559.2024.10794403",
+   "title": "Improved Adaptive Multi-Density DBSCAN Method for Radar Signal Sorting in Complex Electromagnetic Environment",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yi Wei",
+    "Qian Xiang",
+    "Yubi Qian",
+    "Chao Li",
+    "Shangrong Ouyang",
+    "Xiaoxiao Zhuo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389076286",
+   "doi": "10.1109/lgrs.2023.3336303",
+   "title": "VMB Module for Low-Overlap Point Cloud Registration",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zheyu Xu",
+    "Yan Zhang",
+    "Jintao Chen",
+    "Feifan Ma",
+    "Kun Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396895014",
+   "doi": "10.3390/rs16101733",
+   "title": "Implementation of MIMO Radar-Based Point Cloud Images for Environmental Recognition of Unmanned Vehicles and Its Application",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jongseok Kim",
+    "Seung‐Tae Khang",
+    "Sungdo Choi",
+    "Minsung Eo",
+    "Jin Yong Jeon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395686413",
+   "doi": "10.3390/rs16091522",
+   "title": "Efficient Target Classification Based on Vehicle Volume Estimation in High-Resolution Radar Systems",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sanghyeok Hwangbo",
+    "Seonmin Cho",
+    "Junho Kim",
+    "Seongwook Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202769152",
+   "doi": "10.1007/978-3-030-87986-0_32",
+   "title": "A Novel Approach to Determining the Radius of the Neighborhood Required for the DBSCAN Algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Artur Starczewski"
+   ]
+  }
+ ]
+}

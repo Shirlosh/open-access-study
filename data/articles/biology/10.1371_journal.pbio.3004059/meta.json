@@ -1,0 +1,3481 @@
+{
+ "doi": "10.1371/journal.pbio.3004059",
+ "key": "10.1371_journal.pbio.3004059",
+ "field": "biology",
+ "journal": "PLOS BIOLOGY",
+ "title": "A systematic fluorescently tagged protein toolkit for dissecting apical extracellular matrix patterning in C. elegans",
+ "publication_date": "2026-10-14",
+ "authors": [
+  "James Matthew Ragle",
+  "Murugesan Pooranachithra",
+  "Guinevere E. Ashley",
+  "Emma Cadena",
+  "Batia Blank",
+  "Katelyn Kang",
+  "Cincy Chen",
+  "Aditree R. Bhowmick",
+  "Soraya Hawk Mercado",
+  "Tabatha E. Wells",
+  "John C Clancy",
+  "Andrew D. Chisholm",
+  "Jordan D. Ward"
+ ],
+ "openalex_id": "https://openalex.org/W7221759832",
+ "publisher": "Public Library of Science (PLoS)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13705611",
+ "words": 15366,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "pbio.3004059.ref001",
+   "text": "1 Walma DAC , Yamada KM . The extracellular matrix in development . Development . 2020 ; 147 ( 10 ):dev175596. doi: 10.1242/dev.175596 32467294 PMC7272360",
+   "doi": "10.1242/dev.175596"
+  },
+  {
+   "id": "pbio.3004059.ref002",
+   "text": "2 Theocharis AD , Manou D , Karamanos NK . The extracellular matrix as a multitasking player in disease . FEBS J . 2019 ; 286 ( 15 ): 2830 – 69 . doi: 10.1111/febs.14818 30908868",
+   "doi": "10.1111/febs.14818"
+  },
+  {
+   "id": "pbio.3004059.ref003",
+   "text": "3 Teuscher AC , Statzer C , Goyala A , Domenig SA , Schoen I , Hess M , et al . Longevity interventions modulate mechanotransduction and extracellular matrix homeostasis in C. elegans . Nat Commun . 2024 ; 15 ( 1 ): 276 . doi: 10.1038/s41467-023-44409-2 38177158 PMC10766642",
+   "doi": "10.1038/s41467-023-44409-2"
+  },
+  {
+   "id": "pbio.3004059.ref004",
+   "text": "4 Hynes RO , Naba A . Overview of the matrisome–an inventory of extracellular matrix constituents and functions . Cold Spring Harb Perspect Biol . 2012 ; 4 ( 1 ):a004903. doi: 10.1101/cshperspect.a004903 21937732 PMC3249625",
+   "doi": "10.1101/cshperspect.a004903"
+  },
+  {
+   "id": "pbio.3004059.ref005",
+   "text": "5 Naba A . Mechanisms of assembly and remodelling of the extracellular matrix . Nat Rev Mol Cell Biol . 2024 ; 25 ( 11 ): 865 – 85 . doi: 10.1038/s41580-024-00767-3 39223427 PMC11931590",
+   "doi": "10.1038/s41580-024-00767-3"
+  },
+  {
+   "id": "pbio.3004059.ref006",
+   "text": "6 Töpfer U . Basement membrane dynamics and mechanics in tissue morphogenesis . Biol Open . 2023 ; 12 ( 8 ):bio059980. doi: 10.1242/bio.059980 37531197 PMC10411871",
+   "doi": "10.1242/bio.059980"
+  },
+  {
+   "id": "pbio.3004059.ref007",
+   "text": "7 Keeley DP , Hastie E , Jayadev R , Kelley LC , Chi Q , Payne SG , et al . Comprehensive endogenous tagging of basement membrane components reveals dynamic movement within the matrix scaffolding . Dev Cell . 2020 ; 54 ( 1 ):60-74.e7. doi: 10.1016/j.devcel.2020.05.022 32585132 PMC7394237",
+   "doi": "10.1016/j.devcel.2020.05.022"
+  },
+  {
+   "id": "pbio.3004059.ref008",
+   "text": "8 Jayadev R , Morais MRPT , Ellingford JM , Srinivasan S , Naylor RW , Lawless C , et al . A basement membrane discovery pipeline uncovers network complexity, regulators, and human disease associations . Sci Adv . 2022 ; 8 ( 20 ):eabn2265. doi: 10.1126/sciadv.abn2265 35584218 PMC9116610",
+   "doi": "10.1126/sciadv.abn2265"
+  },
+  {
+   "id": "pbio.3004059.ref009",
+   "text": "9 Li Zheng S , Adams JG , Chisholm AD . Form and function of the apical extracellular matrix: new insights from Caenorhabditis elegans, Drosophila melanogaster , and the vertebrate inner ear . Fac Rev . 2020 ; 9 : 27 . doi: 10.12703/r/9-27 33659959 PMC7886070",
+   "doi": "10.12703/r/9-27"
+  },
+  {
+   "id": "pbio.3004059.ref010",
+   "text": "10 Sundaram MV , Pujol N . The Caenorhabditis elegans cuticle and precuticle: a model for studying dynamic apical extracellular matrices in vivo . Genetics . 2024 ; 227 ( 4 ):iyae072. doi: 10.1093/genetics/iyae072 38995735 PMC11304992",
+   "doi": "10.1093/genetics/iyae072"
+  },
+  {
+   "id": "pbio.3004059.ref011",
+   "text": "11 Cohen JD , Sundaram MV . C. elegans apical extracellular matrices shape epithelia . J Dev Biol . 2020 ; 8 ( 4 ): 23 . doi: 10.3390/jdb8040023 33036165 PMC7712855",
+   "doi": "10.3390/jdb8040023"
+  },
+  {
+   "id": "pbio.3004059.ref012",
+   "text": "12 Priess JR , Hirsh DI . Caenorhabditis elegans morphogenesis: the role of the cytoskeleton in elongation of the embryo . Dev Biol . 1986 ; 117 ( 1 ): 156 – 73 . doi: 10.1016/0012-1606(86)90358-1 3743895",
+   "doi": "10.1016/0012-1606(86)90358-1"
+  },
+  {
+   "id": "pbio.3004059.ref013",
+   "text": "13 Dodd W , Tang L , Lone J-C , Wimberly K , Wu C-W , Consalvo C , et al . A damage sensor associated with the cuticle coordinates three core environmental stress responses in Caenorhabditis elegans . Genetics . 2018 ; 208 ( 4 ): 1467 – 82 . doi: 10.1534/genetics.118.300827 29487136 PMC5887142",
+   "doi": "10.1534/genetics.118.300827"
+  },
+  {
+   "id": "pbio.3004059.ref014",
+   "text": "14 Pooranachithra M , Jyo EM , Brouilly N , Pujol N , Ernst AM , Chisholm AD . C. elegans epicuticlins define specific compartments in the apical extracellular matrix and function in wound repair . Development . 2024 ; 151 ( 21 ):dev204330. doi: 10.1242/dev.204330 39373389 PMC11529277",
+   "doi": "10.1242/dev.204330"
+  },
+  {
+   "id": "pbio.3004059.ref015",
+   "text": "15 Iliff AJ , Wang C , Ronan EA , Hake AE , Guo Y , Li X , et al . The nematode C. elegans senses airborne sound . Neuron . 2021 ; 109 ( 22 ): 3633 – 46 e7. Epub 20210922. doi: 10.1016/j.neuron.2021.08.035 34555314 PMC8602785",
+   "doi": "10.1016/j.neuron.2021.08.035"
+  },
+  {
+   "id": "pbio.3004059.ref016",
+   "text": "16 Osman GA , Fasseas MK , Koneru SL , Essmann CL , Kyrou K , Srinivasan MA , et al . Natural infection of C. elegans by an oomycete reveals a new pathogen-specific immune response . Curr Biol . 2018 ; 28 ( 4 ): 640 – 8 e5. doi: 10.1016/j.cub.2018.01.029 29398216",
+   "doi": "10.1016/j.cub.2018.01.029"
+  },
+  {
+   "id": "pbio.3004059.ref017",
+   "text": "17 Pujol N , Zugasti O , Wong D , Couillault C , Kurz CL , Schulenburg H , et al . Anti-fungal innate immunity in C. elegans is enhanced by evolutionary diversification of antimicrobial peptides . PLoS Pathog . 2008 ; 4 ( 7 ):e1000105. doi: 10.1371/journal.ppat.1000105 18636113 PMC2453101",
+   "doi": "10.1371/journal.ppat.1000105"
+  },
+  {
+   "id": "pbio.3004059.ref018",
+   "text": "18 Weng J-W , Park H , Valotteau C , Chen R-T , Essmann CL , Pujol N , et al . Body stiffness is a mechanical property that facilitates contact-mediated mate recognition in Caenorhabditis elegans . Curr Biol . 2023 ; 33 ( 17 ):3585-3596.e5. doi: 10.1016/j.cub.2023.07.020 37541249 PMC10530406",
+   "doi": "10.1016/j.cub.2023.07.020"
+  },
+  {
+   "id": "pbio.3004059.ref019",
+   "text": "19 Fung W , Tan TM , Kolotuev I , Heiman MG . A sex-specific switch in a single glial cell patterns the apical extracellular matrix . Curr Biol . 2023 ; 33 ( 19 ):4174-4186.e7. doi: 10.1016/j.cub.2023.08.046 37708887 PMC10578079",
+   "doi": "10.1016/j.cub.2023.08.046"
+  },
+  {
+   "id": "pbio.3004059.ref020",
+   "text": "20 Cohen JD , Sparacio AP , Belfi AC , Forman-Rubinsky R , Hall DH , Maul-Newby H , et al . A multi-layered and dynamic apical extracellular matrix shapes the vulva lumen in Caenorhabditis elegans . Elife . 2020 ; 9 :e57874. doi: 10.7554/eLife.57874 32975517 PMC7544507",
+   "doi": "10.7554/elife.57874"
+  },
+  {
+   "id": "pbio.3004059.ref021",
+   "text": "21 Njume FN , Razzauti A , Soler M , Perschin V , Fazeli G , Bourez A , et al . A lipid transfer protein ensures nematode cuticular impermeability . iScience . 2022 ; 25 ( 11 ): 105357 . doi: 10.1016/j.isci.2022.105357 36339267 PMC9626681",
+   "doi": "10.1016/j.isci.2022.105357"
+  },
+  {
+   "id": "pbio.3004059.ref022",
+   "text": "22 Hodgkin J , Félix M-A , Clark LC , Stroud D , Gravato-Nobre MJ . Two Leucobacter strains exert complementary virulence on Caenorhabditis including death by worm-star formation . Curr Biol . 2013 ; 23 ( 21 ): 2157 – 61 . doi: 10.1016/j.cub.2013.08.060 24206844 PMC3898767",
+   "doi": "10.1016/j.cub.2013.08.060"
+  },
+  {
+   "id": "pbio.3004059.ref023",
+   "text": "23 Katz SS , Barker TJ , Maul-Newby HM , Sparacio AP , Nguyen KCQ , Maybrun CL , et al . A transient apical extracellular matrix relays cytoskeletal patterns to shape permanent acellular ridges on the surface of adult C. elegans . PLoS Genet . 2022 ; 18 ( 8 ):e1010348. doi: 10.1371/journal.pgen.1010348 35960773 PMC9401183",
+   "doi": "10.1371/journal.pgen.1010348"
+  },
+  {
+   "id": "pbio.3004059.ref024",
+   "text": "24 Adams JRG , Pooranachithra M , Jyo EM , Zheng SL , Goncharov A , Crew JR , et al . Nanoscale patterning of collagens in C. elegans apical extracellular matrix . Nat Commun . 2023 ; 14 ( 1 ): 7506 . doi: 10.1038/s41467-023-43058-9 37980413 PMC10657453",
+   "doi": "10.1038/s41467-023-43058-9"
+  },
+  {
+   "id": "pbio.3004059.ref025",
+   "text": "25 Teuscher AC , Jongsma E , Davis MN , Statzer C , Gebauer JM , Naba A , et al . The in-silico characterization of the Caenorhabditis elegans matrisome and proposal of a novel collagen classification . Matrix Biol Plus . 2019 ; 1 : 100001 . doi: 10.1016/j.mbplus.2018.11.001 33543001 PMC7852208",
+   "doi": "10.1016/j.mbplus.2018.11.001"
+  },
+  {
+   "id": "pbio.3004059.ref026",
+   "text": "26 McMahon L , Muriel JM , Roberts B , Quinn M , Johnstone IL . Two sets of interacting collagens form functionally distinct substructures within a Caenorhabditis elegans extracellular matrix . Mol Biol Cell . 2003 ; 14 ( 4 ): 1366 – 78 . doi: 10.1091/mbc.e02-08-0479 12686594 PMC153107",
+   "doi": "10.1091/mbc.e02-08-0479"
+  },
+  {
+   "id": "pbio.3004059.ref027",
+   "text": "27 Kim D hyun , Grün D , van Oudenaarden A . Dampening of expression oscillations by synchronous regulation of a microRNA and its target . Nat Genet . 2013 ; 45 ( 11 ): 1337 – 44 . doi: 10.1038/ng.2763 24036951 PMC3812263",
+   "doi": "10.1038/ng.2763"
+  },
+  {
+   "id": "pbio.3004059.ref028",
+   "text": "28 Hendriks G-J , Gaidatzis D , Aeschimann F , Großhans H . Extensive oscillatory gene expression during C. elegans larval development . Mol Cell . 2014 ; 53 ( 3 ): 380 – 92 . doi: 10.1016/j.molcel.2013.12.013 24440504",
+   "doi": "10.1016/j.molcel.2013.12.013"
+  },
+  {
+   "id": "pbio.3004059.ref029",
+   "text": "29 Meeuse MW , Hauser YP , Morales Moya LJ , Hendriks G-J , Eglinger J , Bogaarts G , et al . Developmental function and state transitions of a gene expression oscillator in Caenorhabditis elegans . Mol Syst Biol . 2020 ; 16 ( 10 ):e9975. doi: 10.15252/msb.209975 33438821 PMC7588024",
+   "doi": "10.15252/msb.209975"
+  },
+  {
+   "id": "pbio.3004059.ref030",
+   "text": "30 Page A . The cuticle . WormBook . 2007 . doi: 10.1895/wormbook.1.138.1 PMC4781593 18050497",
+   "doi": "10.1895/wormbook.1.138.1"
+  },
+  {
+   "id": "pbio.3004059.ref031",
+   "text": "31 Dokshin GA , Ghanta KS , Piscopo KM , Mello CC . Robust Genome editing with short single-stranded and long, partially single-stranded DNA donors in Caenorhabditis elegans . Genetics . 2018 ; 210 ( 3 ): 781 – 7 . doi: 10.1534/genetics.118.301532 30213854 PMC6218216",
+   "doi": "10.1534/genetics.118.301532"
+  },
+  {
+   "id": "pbio.3004059.ref032",
+   "text": "32 Ghanta KS , Mello CC . Melting dsDNA donor molecules greatly improves precision genome editing in Caenorhabditis elegans . Genetics . 2020 ; 216 ( 3 ): 643 – 50 . doi: 10.1534/genetics.120.303564 32963112 PMC7648581",
+   "doi": "10.1534/genetics.120.303564"
+  },
+  {
+   "id": "pbio.3004059.ref033",
+   "text": "33 Seki A , Rutz S . Optimized RNP transfection for highly efficient CRISPR/Cas9-mediated gene knockout in primary T cells . J Exp Med . 2018 ; 215 ( 3 ): 985 – 97 . doi: 10.1084/jem.20171626 29436394 PMC5839763",
+   "doi": "10.1084/jem.20171626"
+  },
+  {
+   "id": "pbio.3004059.ref034",
+   "text": "34 Paix A , Folkmann A , Rasoloson D , Seydoux G . High efficiency, homology-directed genome editing in Caenorhabditis elegans using CRISPR-Cas9 ribonucleoprotein complexes . Genetics . 2015 ; 201 ( 1 ): 47 – 54 . doi: 10.1534/genetics.115.179382 26187122 PMC4566275",
+   "doi": "10.1534/genetics.115.179382"
+  },
+  {
+   "id": "pbio.3004059.ref035",
+   "text": "35 Min Y-L , Li H , Rodriguez-Caycedo C , Mireault AA , Huang J , Shelton JM , et al . CRISPR-Cas9 corrects Duchenne muscular dystrophy exon 44 deletion mutations in mice and human cells . Sci Adv . 2019 ; 5 ( 3 ):eaav4324. doi: 10.1126/sciadv.aav4324 30854433 PMC6402849",
+   "doi": "10.1126/sciadv.aav4324"
+  },
+  {
+   "id": "pbio.3004059.ref036",
+   "text": "36 Ghanta KS , Chen Z , Mir A , Dokshin GA , Krishnamurthy PM , Yoon Y , et al . 5’-Modifications improve potency and efficacy of DNA donors for precision genome editing . Elife . 2021 ; 10 :e72216. doi: 10.7554/eLife.72216 34665130 PMC8568340",
+   "doi": "10.7554/elife.72216"
+  },
+  {
+   "id": "pbio.3004059.ref037",
+   "text": "37 Eroglu M , Yu B , Derry WB . Efficient CRISPR/Cas9 mediated large insertions using long single-stranded oligonucleotide donors in C. elegans . FEBS J . 2023 ; 290 ( 18 ): 4429 – 39 . doi: 10.1111/febs.16876 37254814",
+   "doi": "10.1111/febs.16876"
+  },
+  {
+   "id": "pbio.3004059.ref038",
+   "text": "38 Arribere JA , Bell RT , Fu BXH , Artiles KL , Hartman PS , Fire AZ . Efficient marker-free recovery of custom genetic modifications with CRISPR/Cas9 in Caenorhabditis elegans . Genetics . 2014 ; 198 ( 3 ): 837 – 46 . doi: 10.1534/genetics.114.169730 25161212 PMC4224173",
+   "doi": "10.1534/genetics.114.169730"
+  },
+  {
+   "id": "pbio.3004059.ref039",
+   "text": "39 Farboud B , Meyer BJ . Dramatic enhancement of genome editing by CRISPR/Cas9 through improved guide RNA design . Genetics . 2015 ; 199 ( 4 ): 959 – 71 . doi: 10.1534/genetics.115.175166 25695951 PMC4391549",
+   "doi": "10.1534/genetics.115.175166"
+  },
+  {
+   "id": "pbio.3004059.ref040",
+   "text": "40 Hostettler L , Grundy L , Kaser-Pebernard S , Wicky C , Schafer WR , Glauser DA . The bright fluorescent protein mNeonGreen facilitates protein expression analysis in vivo . G3 (Bethesda) . 2017 ; 7 ( 2 ): 607 – 15 . doi: 10.1534/g3.116.038133 28108553 PMC5295605",
+   "doi": "10.1534/g3.116.038133"
+  },
+  {
+   "id": "pbio.3004059.ref041",
+   "text": "41 Heppert JK , Dickinson DJ , Pani AM , Higgins CD , Steward A , Ahringer J , et al . Comparative assessment of fluorescent proteins for in vivo imaging in an animal model system . Mol Biol Cell . 2016 ; 27 ( 22 ): 3385 – 94 . doi: 10.1091/mbc.E16-01-0063 27385332 PMC5221575",
+   "doi": "10.1091/mbc.e16-01-0063"
+  },
+  {
+   "id": "pbio.3004059.ref042",
+   "text": "42 Novelli J , Ahmed S , Hodgkin J . Gene interactions in Caenorhabditis elegans define DPY-31 as a candidate procollagen C-proteinase and SQT-3/ROL-4 as its predicted major target . Genetics . 2004 ; 168 ( 3 ): 1259 – 73 . doi: 10.1534/genetics.104.027953 15579684 PMC1448789",
+   "doi": "10.1534/genetics.104.027953"
+  },
+  {
+   "id": "pbio.3004059.ref043",
+   "text": "43 Ward JD . Rapid and precise engineering of the Caenorhabditis elegans genome with lethal mutation co-conversion and inactivation of NHEJ repair . Genetics . 2015 ; 199 ( 2 ): 363 – 77 . doi: 10.1534/genetics.114.172361 25491644 PMC4317648",
+   "doi": "10.1534/genetics.114.172361"
+  },
+  {
+   "id": "pbio.3004059.ref044",
+   "text": "44 Schwartz ML , Jorgensen EM . SapTrap, a toolkit for high-throughput CRISPR/Cas9 gene modification in Caenorhabditis elegans . Genetics . 2016 ; 202 ( 4 ): 1277 – 88 . doi: 10.1534/genetics.115.184275 26837755 PMC4905529",
+   "doi": "10.1534/genetics.115.184275"
+  },
+  {
+   "id": "pbio.3004059.ref045",
+   "text": "45 Dickinson DJ , Pani AM , Heppert JK , Higgins CD , Goldstein B . Streamlined genome engineering with a self-excising drug selection cassette . Genetics . 2015 ; 200 ( 4 ): 1035 – 49 . doi: 10.1534/genetics.115.178335 PMC4574250 26044593",
+   "doi": "10.1534/genetics.115.178335"
+  },
+  {
+   "id": "pbio.3004059.ref046",
+   "text": "46 Omi S , Pujol N . unc-119 mutants have an increased fungal spore adhesion that is not rescued by Cb-unc-119 . MicroPubl Biol . 2021 ; 2021 :10.17912/micropub.biology.000344. doi: 10.17912/micropub.biology.000344 33543000 PMC7847803",
+   "doi": "10.17912/micropub.biology.000344"
+  },
+  {
+   "id": "pbio.3004059.ref047",
+   "text": "47 Suh J , Hutter H . A survey of putative secreted and transmembrane proteins encoded in the C. elegans genome . BMC Genomics . 2012 ; 13 : 333 . doi: 10.1186/1471-2164-13-333 22823938 PMC3534327",
+   "doi": "10.1186/1471-2164-13-333"
+  },
+  {
+   "id": "pbio.3004059.ref048",
+   "text": "48 Taylor SR , Santpere G , Weinreb A , Barrett A , Reilly MB , Xu C , et al . Molecular topography of an entire nervous system . Cell . 2021 ; 184 ( 16 ):4329-4347.e23. doi: 10.1016/j.cell.2021.06.023 34237253 PMC8710130",
+   "doi": "10.1016/j.cell.2021.06.023"
+  },
+  {
+   "id": "pbio.3004059.ref049",
+   "text": "49 Sun S , Theska T , Witte H , Ragsdale EJ , Sommer RJ . The oscillating Mucin-type protein DPY-6 has a conserved role in nematode mouth and cuticle formation . Genetics . 2022 ; 220 ( 3 ):iyab233. doi: 10.1093/genetics/iyab233 35088845 PMC9208649",
+   "doi": "10.1093/genetics/iyab233"
+  },
+  {
+   "id": "pbio.3004059.ref050",
+   "text": "50 Sonntag T , Omi S , Andreeva A , Valotteau C , Eichelbrenner J , Chisholm AD , et al . A defining member of the new cysteine-cradle family is an aECM protein signalling skin damage in C. elegans . PLoS Genet . 2025 ; 21 ( 3 ):e1011593. doi: 10.1371/journal.pgen.1011593 40112269 PMC11925461",
+   "doi": "10.1371/journal.pgen.1011593"
+  },
+  {
+   "id": "pbio.3004059.ref051",
+   "text": "51 Soete G , Betist MC , Korswagen HC . Regulation of Caenorhabditis elegans body size and male tail development by the novel gene lon-8 . BMC Dev Biol . 2007 ; 7 : 20 . doi: 10.1186/1471-213X-7-20 17374156 PMC1847802",
+   "doi": "10.1186/1471-213x-7-20"
+  },
+  {
+   "id": "pbio.3004059.ref052",
+   "text": "52 Vuong-Brender TTK , Suman SK , Labouesse M . The apical ECM preserves embryonic integrity and distributes mechanical stress during morphogenesis . Development . 2017 ; 144 ( 23 ): 4336 – 49 . doi: 10.1242/dev.150383 28526752 PMC5769628",
+   "doi": "10.1242/dev.150383"
+  },
+  {
+   "id": "pbio.3004059.ref053",
+   "text": "53 Lassandro F , Sebastiano M , Zei F , Bazzicalupo P . The role of dityrosine formation in the crosslinking of CUT-2, the product of a second cuticlin gene of Caenorhabditis elegans . Mol Biochem Parasitol . 1994 ; 65 ( 1 ): 147 – 59 . doi: 10.1016/0166-6851(94)90123-6 7935621",
+   "doi": "10.1016/0166-6851(94)90123-6"
+  },
+  {
+   "id": "pbio.3004059.ref054",
+   "text": "54 Park J-O , Pan J , Möhrlen F , Schupp M-O , Johnsen R , Baillie DL , et al . Characterization of the astacin family of metalloproteases in C. elegans . BMC Dev Biol . 2010 ; 10 : 14 . doi: 10.1186/1471-213X-10-14 20109220 PMC2824743",
+   "doi": "10.1186/1471-213x-10-14"
+  },
+  {
+   "id": "pbio.3004059.ref055",
+   "text": "55 Pees B , Yang W , Zárate-Potes A , Schulenburg H , Dierking K . High innate immune specificity through diversified C-type lectin-like domain proteins in invertebrates . J Innate Immun . 2016 ; 8 ( 2 ): 129 – 42 . doi: 10.1159/000441475 26580547 PMC6738811",
+   "doi": "10.1159/000441475"
+  },
+  {
+   "id": "pbio.3004059.ref056",
+   "text": "56 Olson SK , Bishop JR , Yates JR , Oegema K , Esko JD . Identification of novel chondroitin proteoglycans in Caenorhabditis elegans : embryonic cell division depends on CPG-1 and CPG-2 . J Cell Biol . 2006 ; 173 ( 6 ): 985 – 94 . doi: 10.1083/jcb.200603003 16785326 PMC2063922",
+   "doi": "10.1083/jcb.200603003"
+  },
+  {
+   "id": "pbio.3004059.ref057",
+   "text": "57 Frand AR , Russel S , Ruvkun G . Functional genomic analysis of C. elegans molting . PLoS Biol . 2005 ; 3 ( 10 ):e312. doi: 10.1371/journal.pbio.0030312 16122351 PMC1233573",
+   "doi": "10.1371/journal.pbio.0030312"
+  },
+  {
+   "id": "pbio.3004059.ref058",
+   "text": "58 Kennedy MW . The polyprotein allergens of nematodes (NPAs) - structure at last, but still mysterious . Exp Parasitol . 2011 ; 129 ( 2 ): 81 – 4 . doi: 10.1016/j.exppara.2011.06.007 21741973",
+   "doi": "10.1016/j.exppara.2011.06.007"
+  },
+  {
+   "id": "pbio.3004059.ref059",
+   "text": "59 Yochem J , Tuck S , Greenwald I , Han M . A gp330/megalin-related protein is required in the major epidermis of Caenorhabditis elegan s for completion of molting . Development . 1999 ; 126 ( 3 ): 597 – 606 . doi: 10.1242/dev.126.3.597 9876188",
+   "doi": "10.1242/dev.126.3.597"
+  },
+  {
+   "id": "pbio.3004059.ref060",
+   "text": "60 Baird SE , Emmons SW . Properties of a class of genes required for ray morphogenesis in Caenorhabditis elegans . Genetics . 1990 ; 126 ( 2 ): 335 – 44 . doi: 10.1093/genetics/126.2.335 2245913 PMC1204188",
+   "doi": "10.1093/genetics/126.2.335"
+  },
+  {
+   "id": "pbio.3004059.ref061",
+   "text": "61 Watanabe M , Mitani N , Ishii N , Miki K . A mutation in a cuticle collagen causes hypersensitivity to the endocrine disrupting chemical, bisphenol A, in Caenorhabditis elegans . Mutat Res . 2005 ; 570 ( 1 ): 71 – 80 . doi: 10.1016/j.mrfmmm.2004.10.005 15680404",
+   "doi": "10.1016/j.mrfmmm.2004.10.005"
+  },
+  {
+   "id": "pbio.3004059.ref062",
+   "text": "62 Birnbaum SK , Cohen JD , Belfi A , Murray JI , Adams JRG , Chisholm AD , et al . The proprotein convertase BLI-4 promotes collagen secretion prior to assembly of the Caenorhabditis elegans cuticle . PLoS Genet . 2023 ; 19 ( 9 ):e1010944. doi: 10.1371/journal.pgen.1010944 37721936 PMC10538796",
+   "doi": "10.1371/journal.pgen.1010944"
+  },
+  {
+   "id": "pbio.3004059.ref063",
+   "text": "63 Miao R , Li M , Zhang Q , Yang C , Wang X . An ECM-to-nucleus signaling pathway activates lysosomes for C. elegans larval development . Dev Cell . 2020; 52 ( 1 ): 21 – 37 e5. Epub 2019 /11/19. doi: 10.1016/j.devcel.2019.10.020 31735670",
+   "doi": "10.1016/j.devcel.2019.10.020"
+  },
+  {
+   "id": "pbio.3004059.ref064",
+   "text": "64 Mazzoli S , Sonntag T , Cadena E , Valotteau C , Birnbaum SK , Sundaram MV , et al . Pre-cuticle DPY-6 acts as a blueprint for aECM periodic organization in C. elegans . PLoS Genet . 2026 ; 22 ( 5 ):e1012168. doi: 10.1371/journal.pgen.1012168 42189886 PMC13225626",
+   "doi": "10.1371/journal.pgen.1012168"
+  },
+  {
+   "id": "pbio.3004059.ref065",
+   "text": "65 Sandhu A , Badal D , Sheokand R , Tyagi S , Singh V . Specific collagens maintain the cuticle permeability barrier in Caenorhabditis elegans . Genetics . 2021 ; 217 ( 3 ):iyaa047. doi: 10.1093/genetics/iyaa047 33789349 PMC8045729",
+   "doi": "10.1093/genetics/iyaa047"
+  },
+  {
+   "id": "pbio.3004059.ref066",
+   "text": "66 Cox GN , Kusch M , Edgar RS . Cuticle of Caenorhabditis elegans : its isolation and partial characterization . J Cell Biol . 1981 ; 90 ( 1 ): 7 – 17 . doi: 10.1083/jcb.90.1.7 7251677 PMC2111847",
+   "doi": "10.1083/jcb.90.1.7"
+  },
+  {
+   "id": "pbio.3004059.ref067",
+   "text": "67 Altun Z , Hall DH . C. elegans atlas . Cold Spring Harbor, NY : Cold Spring Harbor Laboratory Press ; 2008 .",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004059.ref068",
+   "text": "68 Cox GN , Laufer JS , Kusch M , Edgar RS . Genetic and phenotypic characterization of roller mutants of Caenorhabditis elegans . Genetics . 1980 ; 95 ( 2 ): 317 – 39 . 17249038 10.1093/genetics/95.2.317 PMC1214229",
+   "doi": "10.1093/genetics/95.2.317"
+  },
+  {
+   "id": "pbio.3004059.ref069",
+   "text": "69 Yang J , Kramer JM . In vitro mutagenesis of Caenorhabditis elegans cuticle collagens identifies a potential subtilisin-like protease cleavage site and demonstrates that carboxyl domain disulfide bonding is required for normal function but not assembly . Mol Cell Biol . 1994 ; 14 ( 4 ): 2722 – 30 . doi: 10.1128/mcb.14.4.2722-2730.1994 8139571 PMC358638",
+   "doi": "10.1128/mcb.14.4.2722-2730.1994"
+  },
+  {
+   "id": "pbio.3004059.ref070",
+   "text": "70 Kaur T , Rockman MV . Crossover heterogeneity in the absence of hotspots in Caenorhabditis elegans . Genetics . 2014 ; 196 ( 1 ): 137 – 48 . doi: 10.1534/genetics.113.158857 24172135 PMC3872180",
+   "doi": "10.1534/genetics.113.158857"
+  },
+  {
+   "id": "pbio.3004059.ref071",
+   "text": "71 Thacker C , Peters K , Srayko M , Rose AM . The bli-4 locus of Caenorhabditis elegans encodes structurally distinct kex2/subtilisin-like endoproteases essential for early development and adult morphology . Genes Dev . 1995 ; 9 ( 8 ): 956 – 71 . doi: 10.1101/gad.9.8.956 7774813",
+   "doi": "10.1101/gad.9.8.956"
+  },
+  {
+   "id": "pbio.3004059.ref072",
+   "text": "72 Novelli J , Page AP , Hodgkin J . The C terminus of collagen SQT-3 has complex and essential functions in nematode collagen assembly . Genetics . 2006 ; 172 ( 4 ): 2253 – 67 . doi: 10.1534/genetics.105.053637 16452136 PMC1456373",
+   "doi": "10.1534/genetics.105.053637"
+  },
+  {
+   "id": "pbio.3004059.ref073",
+   "text": "73 Clancy JC , Vo AA , Myles KM , Levenson MT , Ragle JM , Ward JD . Experimental considerations for study of C. elegans lysosomal proteins . G3 (Bethesda) . 2023 ; 13 ( 4 ):jkad032. doi: 10.1093/g3journal/jkad032 36748711 PMC10085801",
+   "doi": "10.1093/g3journal/jkad032"
+  },
+  {
+   "id": "pbio.3004059.ref074",
+   "text": "74 Thein MC , McCormack G , Winter AD , Johnstone IL , Shoemaker CB , Page AP . Caenorhabditis elegans exoskeleton collagen COL-19: an adult-specific marker for collagen modification and assembly, and the analysis of organismal morphology . Dev Dyn . 2003 ; 226 ( 3 ): 523 – 39 . doi: 10.1002/dvdy.10259 12619137",
+   "doi": "10.1002/dvdy.10259"
+  },
+  {
+   "id": "pbio.3004059.ref075",
+   "text": "75 Abete-Luzi P , Eisenmann DM . Regulation of C. elegans L4 cuticle collagen genes by the heterochronic protein LIN-29 . Genesis . 2018 ; 56 ( 5 ):10.1002/dvg.23106. doi: 10.1002/dvg.23106 29604168 PMC8672679",
+   "doi": "10.1002/dvg.23106"
+  },
+  {
+   "id": "pbio.3004059.ref076",
+   "text": "76 Abete-Luzi P , Fukushige T , Yun S , Krause MW , Eisenmann DM . New roles for the heterochronic transcription factor LIN-29 in Cuticle maintenance and lipid metabolism at the larval-to-adult transition in Caenorhabditis elegans . Genetics . 2020 ; 214 ( 3 ): 669 – 90 . doi: 10.1534/genetics.119.302860 31974205 PMC7054012",
+   "doi": "10.1534/genetics.119.302860"
+  },
+  {
+   "id": "pbio.3004059.ref077",
+   "text": "77 Bergmann DC , Crew JR , Kramer JM , Wood WB . Cuticle chirality and body handedness in Caenorhabditis elegans . Dev Genet . 1998 ; 23 ( 3 ): 164 – 74 . doi: 10.1002/(SICI)1520-6408(1998)23:3<164::AID-DVG2>3.0.CO;2-C 9842711",
+   "doi": "10.1002/(sici)1520-6408(1998)23:3<164::aid-dvg2>3.0.co;2-c"
+  },
+  {
+   "id": "pbio.3004059.ref078",
+   "text": "78 Gaidatzis D , Graf-Landua M , Methot SP , Wölk M , Brancati G , Hauser YP , et al . A scheduler for rhythmic gene expression . Mol Syst Biol . 2025 ; 21 ( 12 ): 1793 – 821 . doi: 10.1038/s44320-025-00155-9 41073798 PMC12673066",
+   "doi": "10.1038/s44320-025-00155-9"
+  },
+  {
+   "id": "pbio.3004059.ref079",
+   "text": "79 Johnstone IL , Barry JD . Temporal reiteration of a precise gene expression pattern during nematode development . EMBO J . 1996 ; 15 ( 14 ): 3633 – 9 . doi: 10.1002/j.1460-2075.1996.tb00732.x 8670866 PMC451985",
+   "doi": "10.1002/j.1460-2075.1996.tb00732.x"
+  },
+  {
+   "id": "pbio.3004059.ref080",
+   "text": "80 Meeuse MWM , Hauser YP , Nahar S , Smith AAT , Braun K , Azzi C , et al . C. elegans molting requires rhythmic accumulation of the Grainyhead/LSF transcription factor GRH-1 . EMBO J . 2023 ; 42 ( 4 ):e111895. doi: 10.15252/embj.2022111895 36688410 PMC9929640",
+   "doi": "10.15252/embj.2022111895"
+  },
+  {
+   "id": "pbio.3004059.ref081",
+   "text": "81 Sapio MR , Hilliard MA , Cermola M , Favre R , Bazzicalupo P . The Zona Pellucida domain containing proteins, CUT-1, CUT-3, and CUT-5, play essential roles in the development of the larval alae in Caenorhabditis elegans . Dev Biol . 2005 ; 282 ( 1 ): 231 – 45 . doi: 10.1016/j.ydbio.2005.03.011 15936343",
+   "doi": "10.1016/j.ydbio.2005.03.011"
+  },
+  {
+   "id": "pbio.3004059.ref082",
+   "text": "82 Schmidt HF , Darwin CB , Sundaram MV . The Pax transcription factor EGL-38 links EGFR signaling to assembly of a cell type-specific apical extracellular matrix in the Caenorhabditis elegans vulva . Dev Biol . 2025 ; 517 : 265 – 77 . doi: 10.1016/j.ydbio.2024.10.008 39489317 PMC11631643",
+   "doi": "10.1016/j.ydbio.2024.10.008"
+  },
+  {
+   "id": "pbio.3004059.ref083",
+   "text": "83 Zhou Y , Chen H , Zhong W , Tao YJ . Collagen and actin network mediate antiviral immunity against Orsay virus in C. elegans intestinal cells . PLoS Pathog . 2024 ; 20 ( 1 ):e1011366. doi: 10.1371/journal.ppat.1011366 38190406 PMC10798621",
+   "doi": "10.1371/journal.ppat.1011366"
+  },
+  {
+   "id": "pbio.3004059.ref084",
+   "text": "84 Kalugotla G , Marmerstein V , Schriefer LA , Wang L , Morrison SA , Perez LC , et al . ATG-3 limits Orsay virus infection in C. elegans and regulates collagen pathways . PLoS Pathog . 2025 ; 21 ( 11 ):e1012900. doi: 10.1371/journal.ppat.1012900 41252446 PMC12646485",
+   "doi": "10.1371/journal.ppat.1012900"
+  },
+  {
+   "id": "pbio.3004059.ref085",
+   "text": "85 Stolzenbach V , Griffin SS , Goncalves L , Agarwal P , Zaidel-Bar R , Cram EJ . A switch in collagen expression regulates cessation of distal tip cell migration in C. elegans . Matrix Biol . 2026 ; 145 : 1 – 14 . doi: 10.1016/j.matbio.2026.02.002 41720312",
+   "doi": "10.1016/j.matbio.2026.02.002"
+  },
+  {
+   "id": "pbio.3004059.ref086",
+   "text": "86 Zimmerman SM , Hinkson IV , Elias JE , Kim SK . Reproductive aging drives protein accumulation in the uterus and limits lifespan in C. elegans . PLoS Genet . 2015 ; 11 ( 12 ):e1005725. doi: 10.1371/journal.pgen.1005725 26656270 PMC4676719",
+   "doi": "10.1371/journal.pgen.1005725"
+  },
+  {
+   "id": "pbio.3004059.ref087",
+   "text": "87 Harris JE , Crofton HD . Structure and function in the nematodes: internal pressure and cuticular structure in Ascaris . J Exp Biol . 1957 ; 34 : 116 – 30 .",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004059.ref088",
+   "text": "88 Blom AW , Stickler PB , Gürdal Z . Optimization of a composite cylinder under bending by tailoring stiffness properties in circumferential direction . Composites Part B . 2010 ; 41 ( 2 ): 157 – 65 . doi: 10.1016/j.compositesb.2009.10.004",
+   "doi": "10.1016/j.compositesb.2009.10.004"
+  },
+  {
+   "id": "pbio.3004059.ref089",
+   "text": "89 Lee JS , Shih P-Y , Schaedel ON , Quintero-Cadena P , Rogers AK , Sternberg PW . FMRFamide-like peptides expand the behavioral repertoire of a densely connected nervous system . Proc Natl Acad Sci U S A . 2017 ; 114 ( 50 ):E10726– 35 . doi: 10.1073/pnas.1710374114 29167374 PMC5740649",
+   "doi": "10.1073/pnas.1710374114"
+  },
+  {
+   "id": "pbio.3004059.ref090",
+   "text": "90 Fujimoto D , Kanaya S . Cuticlin: a noncollagen structural protein from Ascaris cuticle . Arch Biochem Biophys . 1973 ; 157 ( 1 ): 1 – 6 . doi: 10.1016/0003-9861(73)90382-2 4352055",
+   "doi": "10.1016/0003-9861(73)90382-2"
+  },
+  {
+   "id": "pbio.3004059.ref091",
+   "text": "91 Serra ND , Darwin CB , Sundaram MV . Caenorhabditis elegans Hedgehog-related proteins are tissue- and substructure-specific components of the cuticle and precuticle . Genetics . 2024 ; 227 ( 4 ):iyae081. doi: 10.1093/genetics/iyae081 38739761 PMC11304973",
+   "doi": "10.1093/genetics/iyae081"
+  },
+  {
+   "id": "pbio.3004059.ref092",
+   "text": "92 Chiyoda H , Kume M , Del Castillo CC , Kontani K , Spang A , Katada T , et al . Caenorhabditis elegans PTR/PTCHD PTR-18 promotes the clearance of extracellular hedgehog-related protein via endocytosis . PLoS Genet . 2021 ; 17 ( 4 ):e1009457. doi: 10.1371/journal.pgen.1009457 33872306 PMC8104386",
+   "doi": "10.1371/journal.pgen.1009457"
+  },
+  {
+   "id": "pbio.3004059.ref093",
+   "text": "93 Cox GN . Molecular and biochemical aspects of nematode collagens . J Parasitol . 1992 ; 78 ( 1 ): 1 – 15 . doi: 10.2307/3283678 1738051",
+   "doi": "10.2307/3283678"
+  },
+  {
+   "id": "pbio.3004059.ref094",
+   "text": "94 Ricard-Blum S . The collagen family . Cold Spring Harb Perspect Biol . 2011 ; 3 ( 1 ):a004978. doi: 10.1101/cshperspect.a004978 21421911 PMC3003457",
+   "doi": "10.1101/cshperspect.a004978"
+  },
+  {
+   "id": "pbio.3004059.ref095",
+   "text": "95 Cao J , Packer JS , Ramani V , Cusanovich DA , Huynh C , Daza R , et al . Comprehensive single-cell transcriptional profiling of a multicellular organism . Science . 2017 ; 357 ( 6352 ): 661 – 7 . doi: 10.1126/science.aam8940 28818938 PMC5894354",
+   "doi": "10.1126/science.aam8940"
+  },
+  {
+   "id": "pbio.3004059.ref096",
+   "text": "96 Dickinson DJ , Ward JD , Reiner DJ , Goldstein B . Engineering the Caenorhabditis elegans genome using Cas9-triggered homologous recombination . Nat Methods . 2013 ; 10 ( 10 ): 1028 – 34 . doi: 10.1038/nmeth.2641 23995389 PMC3905680",
+   "doi": "10.1038/nmeth.2641"
+  },
+  {
+   "id": "pbio.3004059.ref097",
+   "text": "97 Eroglu M , Hobert O . A pilot study for whole proteome tagging in C. elegans . eLife . 2026 . doi: 10.7554/eLife.110717.4.sa0 42341054 PMC13293606",
+   "doi": "10.7554/elife.110717.4.sa0"
+  },
+  {
+   "id": "pbio.3004059.ref098",
+   "text": "98 Hefel A , Kruse K , Wall K , Jorgensen SB , Ng KH , Stolley R . Modular gene tagging in C. elegans . bioRxiv . 2026 . doi: 10.64898/2026.01.15.699741 41648400 PMC12871313",
+   "doi": "10.64898/2026.01.15.699741"
+  },
+  {
+   "id": "pbio.3004059.ref099",
+   "text": "99 Han F , Raj V , Lemon RD , Wu QA , Stubbe AN , Huang X , et al . TAG-IN, a swappable strategy for endogenous gene tagging in Caenorhabditis elegans using cassette exchange . bioRxiv . 2026 . doi: 10.64898/2026.01.16.700006 41648440 PMC12871614",
+   "doi": "10.64898/2026.01.16.700006"
+  },
+  {
+   "id": "pbio.3004059.ref100",
+   "text": "100 Bateman JF , Shoulders MD , Lamandé SR . Collagen misfolding mutations: the contribution of the unfolded protein response to the molecular pathology . Connect Tissue Res . 2022 ; 63 ( 3 ): 210 – 27 . doi: 10.1080/03008207.2022.2036735 35225118 PMC8977234",
+   "doi": "10.1080/03008207.2022.2036735"
+  },
+  {
+   "id": "pbio.3004059.ref101",
+   "text": "101 Wuergezhen D , Gindroz E , Morita R , Hashimoto K , Abe T , Kiyonari H , et al . An eGFP-Col4a2 mouse model reveals basement membrane dynamics underlying hair follicle morphogenesis . J Cell Biol . 2025 ; 224 ( 2 ):e202404003. doi: 10.1083/jcb.202404003 39656438 PMC11629887",
+   "doi": "10.1083/jcb.202404003"
+  },
+  {
+   "id": "pbio.3004059.ref102",
+   "text": "102 Kocsy K , Wilkinson H , Felix-Ilemhenbhio F , Bax B , Van Agtmael T , Azzouz M , et al . Gene editing for collagen disorders: current advances and future perspectives . Gene Ther . 2025 ; 32 ( 6 ): 676 – 89 . doi: 10.1038/s41434-025-00560-7 40790091 PMC12714581",
+   "doi": "10.1038/s41434-025-00560-7"
+  },
+  {
+   "id": "pbio.3004059.ref103",
+   "text": "103 Kamal M , Tokmakjian L , Knox J , Mastrangelo P , Ji J , Cai H , et al . A spatiotemporal reconstruction of the C. elegans pharyngeal cuticle reveals a structure rich in phase-separating proteins . Elife . 2022 ; 11 :e79396. doi: 10.7554/eLife.79396 36259463 PMC9629831",
+   "doi": "10.7554/elife.79396"
+  },
+  {
+   "id": "pbio.3004059.ref104",
+   "text": "104 Betschart B , Bisoffi M , Alaeddine F . Identification and characterization of epicuticular proteins of nematodes sharing motifs with cuticular proteins of arthropods . PLoS One . 2022 ; 17 ( 10 ):e0274751. doi: 10.1371/journal.pone.0274751 36301857 PMC9612446",
+   "doi": "10.1371/journal.pone.0274751"
+  },
+  {
+   "id": "pbio.3004059.ref105",
+   "text": "105 Uhlén M , Karlsson MJ , Hober A , Svensson A-S , Scheffel J , Kotol D , et al . The human secretome . Sci Signal . 2019 ; 12 ( 609 ):eaaz0274. doi: 10.1126/scisignal.aaz0274 31772123",
+   "doi": "10.1126/scisignal.aaz0274"
+  },
+  {
+   "id": "pbio.3004059.ref106",
+   "text": "106 Leyhr J , Chi Q , Zeng L , Li X , Cao B , Shen E-Z , et al . WormTagDB: a systematic survey of endogenously tagged proteins in Caenorhabditis elegans and roadmap toward the tagged proteome . G3 (Bethesda) . 2026 ; 16 ( 6 ):jkag068. doi: 10.1093/g3journal/jkag068 41873681 PMC13232489",
+   "doi": "10.1093/g3journal/jkag068"
+  },
+  {
+   "id": "pbio.3004059.ref107",
+   "text": "107 Au V , Li-Leger E , Raymant G , Flibotte S , Chen G , Martin K , et al . CRISPR/Cas9 methodology for the generation of knockout deletions in Caenorhabditis elegans . G3 (Bethesda) . 2019 ; 9 ( 1 ): 135 – 44 . doi: 10.1534/g3.118.200778 30420468 PMC6325907",
+   "doi": "10.1534/g3.118.200778"
+  },
+  {
+   "id": "pbio.3004059.ref108",
+   "text": "108 Ashley GE , Duong T , Levenson MT , Martinez MAQ , Johnson LC , Hibshman JD , et al . An expanded auxin-inducible degron toolkit for Caenorhabditis elegans . Genetics . 2021 ; 217 ( 3 ):iyab006. doi: 10.1093/genetics/iyab006 33677541 PMC8045686",
+   "doi": "10.1093/genetics/iyab006"
+  },
+  {
+   "id": "pbio.3004059.ref109",
+   "text": "109 Schwartz M , Jorgensen E . SapTrap Builder: a desktop utility for CRISPR edit design . MicroPubl Biol . 2018 ; 2018 :10.17912/m4qq-2x02. doi: 10.17912/m4qq-2x02 32550386 PMC7282510",
+   "doi": "10.17912/m4qq-2x02"
+  },
+  {
+   "id": "pbio.3004059.ref110",
+   "text": "110 Nonet ML . Efficient transgenesis in Caenorhabditis elegans Using flp recombinase-mediated cassette exchange . Genetics . 2020 ; 215 ( 4 ): 903 – 21 . doi: 10.1534/genetics.120.303388 32513816 PMC7404237",
+   "doi": "10.1534/genetics.120.303388"
+  },
+  {
+   "id": "pbio.3004059.ref111",
+   "text": "111 Dickinson D , Slabodnick M , Chen A , Goldstein B . SapTrap assembly of repair templates for Cas9-triggered homologous recombination with a self-excising cassette . MicroPubl Biol . 2018 ; 2018 :10.17912/W2KT0N. doi: 10.17912/W2KT0N 32550377 PMC7255845",
+   "doi": "10.17912/w2kt0n"
+  },
+  {
+   "id": "pbio.3004059.ref112",
+   "text": "112 Sun H , Beets I , Schafer W , Hobert O . Comparing engineered nuclear-localized reporter cassettes . MicroPubl Biol . 2023 ; 2023 :10.17912/micropub.biology.001014. doi: 10.17912/micropub.biology.001014 38021170 PMC10654776",
+   "doi": "10.17912/micropub.biology.001014"
+  },
+  {
+   "id": "pbio.3004059.ref113",
+   "text": "113 El Mouridi S , Peng Y , Frøkjær-Jensen C . Characterizing a strong pan-muscular promoter (Pmlc-1) as a fluorescent co-injection marker to select for single-copy insertions . MicroPubl Biol . 2020 ; 2020 :10.17912/micropub.biology.000302. doi: 10.17912/micropub.biology.000302 32908967 PMC7474950",
+   "doi": "10.17912/micropub.biology.000302"
+  },
+  {
+   "id": "pbio.3004059.ref114",
+   "text": "114 Aljohani MD , El Mouridi S , Priyadarshini M , Vargas-Velazquez AM , Frøkjær-Jensen C . Engineering rules that minimize germline silencing of transgenes in simple extrachromosomal arrays in C. elegans . Nat Commun . 2020 ; 11 ( 1 ): 6300 . doi: 10.1038/s41467-020-19898-0 33298957 PMC7725773",
+   "doi": "10.1038/s41467-020-19898-0"
+  },
+  {
+   "id": "pbio.3004059.ref115",
+   "text": "115 El Mouridi S , AlHarbi S , Frøkjær-Jensen C . A histamine-gated channel is an efficient negative selection marker for C. elegans transgenesis . MicroPubl Biol . 2021 ; 2021 :10.17912/micropub.biology.000349. doi: 10.17912/micropub.biology.000349 33437931 PMC7794662",
+   "doi": "10.17912/micropub.biology.000349"
+  },
+  {
+   "id": "pbio.3004059.ref116",
+   "text": "116 El Mouridi S , Alkhaldi F , Frøkjær-Jensen C . Modular safe-harbor transgene insertion for targeted single-copy and extrachromosomal array integration in Caenorhabditis elegans . G3 (Bethesda) . 2022 ; 12 ( 9 ):jkac184. doi: 10.1093/g3journal/jkac184 35900171 PMC9434227",
+   "doi": "10.1093/g3journal/jkac184"
+  },
+  {
+   "id": "pbio.3004059.ref117",
+   "text": "117 Johnson LC , Vo AA , Clancy JC , Myles KM , Pooranachithra M , Aguilera J , et al . NHR-23 activity is necessary for C. elegans developmental progression and apical extracellular matrix structure and function . Development . 2023 ; 150 ( 10 ):dev201085. doi: 10.1242/dev.201085 37129010 PMC10233720",
+   "doi": "10.1242/dev.201085"
+  },
+  {
+   "id": "pbio.3004059.ref118",
+   "text": "118 Noble LM , Miah A , Kaur T , Rockman MV . The Ancestral Caenorhabditis elegans Cuticle Suppresses rol-1 . G3 (Bethesda) . 2020 ; 10 ( 7 ): 2385 – 95 . doi: 10.1534/g3.120.401336 32423919 PMC7341120",
+   "doi": "10.1534/g3.120.401336"
+  },
+  {
+   "id": "pbio.3004059.ref119",
+   "text": "119 Park S , Noblett N , Pitts L , Colavita A , Wehman AM , Jin Y , et al . Dopey-dependent regulation of extracellular vesicles maintains neuronal morphology . Curr Biol . 2024 ; 34 ( 21 ):4920-4933.e11. doi: 10.1016/j.cub.2024.09.018 39378880 PMC11537831",
+   "doi": "10.1016/j.cub.2024.09.018"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "pbio.3004059.ref001",
+   "doi": "",
+   "author": "DAC Walma",
+   "year": "2020",
+   "title": "The extracellular matrix in development",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "pbio.3004059.ref002",
+   "doi": "10.1111/febs.14818",
+   "author": "AD Theocharis",
+   "year": "2019",
+   "title": "The extracellular matrix as a multitasking player in disease",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "pbio.3004059.ref003",
+   "doi": "10.1038/s41467-023-44409-2",
+   "author": "AC Teuscher",
+   "year": "2024",
+   "title": "Longevity interventions modulate mechanotransduction and extracellular matrix homeostasis in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "pbio.3004059.ref004",
+   "doi": "10.1101/cshperspect.a004903",
+   "author": "RO Hynes",
+   "year": "2012",
+   "title": "Overview of the matrisome–an inventory of extracellular matrix constituents and functions",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "pbio.3004059.ref005",
+   "doi": "10.1038/s41580-024-00767-3",
+   "author": "A Naba",
+   "year": "2024",
+   "title": "Mechanisms of assembly and remodelling of the extracellular matrix",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "pbio.3004059.ref006",
+   "doi": "10.1242/bio.059980",
+   "author": "U Töpfer",
+   "year": "2023",
+   "title": "Basement membrane dynamics and mechanics in tissue morphogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "pbio.3004059.ref007",
+   "doi": "10.1016/j.devcel.2020.05.022",
+   "author": "DP Keeley",
+   "year": "2020",
+   "title": "Comprehensive endogenous tagging of basement membrane components reveals dynamic movement within the matrix scaffolding",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "pbio.3004059.ref008",
+   "doi": "10.1126/sciadv.abn2265",
+   "author": "R Jayadev",
+   "year": "2022",
+   "title": "A basement membrane discovery pipeline uncovers network complexity, regulators, and human disease associations",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "pbio.3004059.ref009",
+   "doi": "10.12703/r/9-27",
+   "author": "S Li Zheng",
+   "year": "2020",
+   "title": "Form and function of the apical extracellular matrix: new insights from Caenorhabditis elegans, Drosophila melanogaster, and the vertebrate inner ear",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "pbio.3004059.ref010",
+   "doi": "10.1093/genetics/iyae072",
+   "author": "MV Sundaram",
+   "year": "2024",
+   "title": "The Caenorhabditis elegans cuticle and precuticle: a model for studying dynamic apical extracellular matrices in vivo",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "pbio.3004059.ref011",
+   "doi": "10.3390/jdb8040023",
+   "author": "JD Cohen",
+   "year": "2020",
+   "title": "C. elegans apical extracellular matrices shape epithelia",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "pbio.3004059.ref012",
+   "doi": "10.1016/0012-1606(86)90358-1",
+   "author": "JR Priess",
+   "year": "1986",
+   "title": "Caenorhabditis elegans morphogenesis: the role of the cytoskeleton in elongation of the embryo",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "pbio.3004059.ref013",
+   "doi": "10.1534/genetics.118.300827",
+   "author": "W Dodd",
+   "year": "2018",
+   "title": "A damage sensor associated with the cuticle coordinates three core environmental stress responses in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "pbio.3004059.ref014",
+   "doi": "10.1242/dev.204330",
+   "author": "M Pooranachithra",
+   "year": "2024",
+   "title": "C. elegans epicuticlins define specific compartments in the apical extracellular matrix and function in wound repair",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "pbio.3004059.ref015",
+   "doi": "10.1016/j.neuron.2021.08.035",
+   "author": "AJ Iliff",
+   "year": "2021",
+   "title": "The nematode C. elegans senses airborne sound",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "pbio.3004059.ref016",
+   "doi": "10.1016/j.cub.2018.01.029",
+   "author": "GA Osman",
+   "year": "2018",
+   "title": "Natural infection of C. elegans by an oomycete reveals a new pathogen-specific immune response",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "pbio.3004059.ref017",
+   "doi": "10.1371/journal.ppat.1000105",
+   "author": "N Pujol",
+   "year": "2008",
+   "title": "Anti-fungal innate immunity in C. elegans is enhanced by evolutionary diversification of antimicrobial peptides",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "pbio.3004059.ref018",
+   "doi": "",
+   "author": "J-W Weng",
+   "year": "2023",
+   "title": "Body stiffness is a mechanical property that facilitates contact-mediated mate recognition in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "pbio.3004059.ref019",
+   "doi": "10.1016/j.cub.2023.08.046",
+   "author": "W Fung",
+   "year": "2023",
+   "title": "A sex-specific switch in a single glial cell patterns the apical extracellular matrix",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "pbio.3004059.ref020",
+   "doi": "10.7554/elife.57874",
+   "author": "JD Cohen",
+   "year": "2020",
+   "title": "A multi-layered and dynamic apical extracellular matrix shapes the vulva lumen in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "pbio.3004059.ref021",
+   "doi": "10.1016/j.isci.2022.105357",
+   "author": "FN Njume",
+   "year": "2022",
+   "title": "A lipid transfer protein ensures nematode cuticular impermeability",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "pbio.3004059.ref022",
+   "doi": "10.1016/j.cub.2013.08.060",
+   "author": "J Hodgkin",
+   "year": "2013",
+   "title": "Two Leucobacter strains exert complementary virulence on Caenorhabditis including death by worm-star formation",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "pbio.3004059.ref023",
+   "doi": "",
+   "author": "SS Katz",
+   "year": "2022",
+   "title": "A transient apical extracellular matrix relays cytoskeletal patterns to shape permanent acellular ridges on the surface of adult C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "pbio.3004059.ref024",
+   "doi": "10.1038/s41467-023-43058-9",
+   "author": "JRG Adams",
+   "year": "2023",
+   "title": "Nanoscale patterning of collagens in C. elegans apical extracellular matrix",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "pbio.3004059.ref025",
+   "doi": "10.1016/j.mbplus.2018.11.001",
+   "author": "AC Teuscher",
+   "year": "2019",
+   "title": "The in-silico characterization of the Caenorhabditis elegans matrisome and proposal of a novel collagen classification",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "pbio.3004059.ref026",
+   "doi": "10.1091/mbc.e02-08-0479",
+   "author": "L McMahon",
+   "year": "2003",
+   "title": "Two sets of interacting collagens form functionally distinct substructures within a Caenorhabditis elegans extracellular matrix",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "pbio.3004059.ref027",
+   "doi": "10.1038/ng.2763",
+   "author": "hyun Kim D",
+   "year": "2013",
+   "title": "Dampening of expression oscillations by synchronous regulation of a microRNA and its target",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "pbio.3004059.ref028",
+   "doi": "10.1016/j.molcel.2013.12.013",
+   "author": "G-J Hendriks",
+   "year": "2014",
+   "title": "Extensive oscillatory gene expression during C. elegans larval development",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "pbio.3004059.ref029",
+   "doi": "10.15252/msb.209975",
+   "author": "MW Meeuse",
+   "year": "2020",
+   "title": "Developmental function and state transitions of a gene expression oscillator in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "pbio.3004059.ref030",
+   "doi": "",
+   "author": "A Page",
+   "year": "2007",
+   "title": "The cuticle",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "pbio.3004059.ref031",
+   "doi": "10.1534/genetics.118.301532",
+   "author": "GA Dokshin",
+   "year": "2018",
+   "title": "Robust Genome editing with short single-stranded and long, partially single-stranded DNA donors in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "pbio.3004059.ref032",
+   "doi": "10.1534/genetics.120.303564",
+   "author": "KS Ghanta",
+   "year": "2020",
+   "title": "Melting dsDNA donor molecules greatly improves precision genome editing in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "pbio.3004059.ref033",
+   "doi": "10.1084/jem.20171626",
+   "author": "A Seki",
+   "year": "2018",
+   "title": "Optimized RNP transfection for highly efficient CRISPR/Cas9-mediated gene knockout in primary T cells",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "pbio.3004059.ref034",
+   "doi": "10.1534/genetics.115.179382",
+   "author": "A Paix",
+   "year": "2015",
+   "title": "High efficiency, homology-directed genome editing in Caenorhabditis elegans using CRISPR-Cas9 ribonucleoprotein complexes",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "pbio.3004059.ref035",
+   "doi": "",
+   "author": "Y-L Min",
+   "year": "2019",
+   "title": "CRISPR-Cas9 corrects Duchenne muscular dystrophy exon 44 deletion mutations in mice and human cells",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "pbio.3004059.ref036",
+   "doi": "10.7554/elife.72216",
+   "author": "KS Ghanta",
+   "year": "2021",
+   "title": "5’-Modifications improve potency and efficacy of DNA donors for precision genome editing",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "pbio.3004059.ref037",
+   "doi": "10.1111/febs.16876",
+   "author": "M Eroglu",
+   "year": "2023",
+   "title": "Efficient CRISPR/Cas9 mediated large insertions using long single-stranded oligonucleotide donors in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "pbio.3004059.ref038",
+   "doi": "10.1534/genetics.114.169730",
+   "author": "JA Arribere",
+   "year": "2014",
+   "title": "Efficient marker-free recovery of custom genetic modifications with CRISPR/Cas9 in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "pbio.3004059.ref039",
+   "doi": "10.1534/genetics.115.175166",
+   "author": "B Farboud",
+   "year": "2015",
+   "title": "Dramatic enhancement of genome editing by CRISPR/Cas9 through improved guide RNA design",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "pbio.3004059.ref040",
+   "doi": "10.1534/g3.116.038133",
+   "author": "L Hostettler",
+   "year": "2017",
+   "title": "The bright fluorescent protein mNeonGreen facilitates protein expression analysis in vivo",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "pbio.3004059.ref041",
+   "doi": "10.1091/mbc.e16-01-0063",
+   "author": "JK Heppert",
+   "year": "2016",
+   "title": "Comparative assessment of fluorescent proteins for in vivo imaging in an animal model system",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "pbio.3004059.ref042",
+   "doi": "10.1534/genetics.104.027953",
+   "author": "J Novelli",
+   "year": "2004",
+   "title": "Gene interactions in Caenorhabditis elegans define DPY-31 as a candidate procollagen C-proteinase and SQT-3/ROL-4 as its predicted major target",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "pbio.3004059.ref043",
+   "doi": "10.1534/genetics.114.172361",
+   "author": "JD Ward",
+   "year": "2015",
+   "title": "Rapid and precise engineering of the Caenorhabditis elegans genome with lethal mutation co-conversion and inactivation of NHEJ repair",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "pbio.3004059.ref044",
+   "doi": "10.1534/genetics.115.184275",
+   "author": "ML Schwartz",
+   "year": "2016",
+   "title": "SapTrap, a toolkit for high-throughput CRISPR/Cas9 gene modification in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "pbio.3004059.ref045",
+   "doi": "10.1534/genetics.115.178335",
+   "author": "DJ Dickinson",
+   "year": "2015",
+   "title": "Streamlined genome engineering with a self-excising drug selection cassette",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "pbio.3004059.ref046",
+   "doi": "",
+   "author": "S Omi",
+   "year": "2021",
+   "title": "unc-119 mutants have an increased fungal spore adhesion that is not rescued by Cb-unc-119",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "pbio.3004059.ref047",
+   "doi": "10.1186/1471-2164-13-333",
+   "author": "J Suh",
+   "year": "2012",
+   "title": "A survey of putative secreted and transmembrane proteins encoded in the C. elegans genome",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "pbio.3004059.ref048",
+   "doi": "10.1016/j.cell.2021.06.023",
+   "author": "SR Taylor",
+   "year": "2021",
+   "title": "Molecular topography of an entire nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "pbio.3004059.ref049",
+   "doi": "",
+   "author": "S Sun",
+   "year": "2022",
+   "title": "The oscillating Mucin-type protein DPY-6 has a conserved role in nematode mouth and cuticle formation",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "pbio.3004059.ref050",
+   "doi": "10.1371/journal.pgen.1011593",
+   "author": "T Sonntag",
+   "year": "2025",
+   "title": "A defining member of the new cysteine-cradle family is an aECM protein signalling skin damage in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "pbio.3004059.ref051",
+   "doi": "10.1186/1471-213x-7-20",
+   "author": "G Soete",
+   "year": "2007",
+   "title": "Regulation of Caenorhabditis elegans body size and male tail development by the novel gene lon-8",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "pbio.3004059.ref052",
+   "doi": "",
+   "author": "TTK Vuong-Brender",
+   "year": "2017",
+   "title": "The apical ECM preserves embryonic integrity and distributes mechanical stress during morphogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "pbio.3004059.ref053",
+   "doi": "10.1016/0166-6851(94)90123-6",
+   "author": "F Lassandro",
+   "year": "1994",
+   "title": "The role of dityrosine formation in the crosslinking of CUT-2, the product of a second cuticlin gene of Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "pbio.3004059.ref054",
+   "doi": "10.1186/1471-213x-10-14",
+   "author": "J-O Park",
+   "year": "2010",
+   "title": "Characterization of the astacin family of metalloproteases in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "pbio.3004059.ref055",
+   "doi": "10.1159/000441475",
+   "author": "B Pees",
+   "year": "2016",
+   "title": "High innate immune specificity through diversified C-type lectin-like domain proteins in invertebrates",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "pbio.3004059.ref056",
+   "doi": "10.1083/jcb.200603003",
+   "author": "SK Olson",
+   "year": "2006",
+   "title": "Identification of novel chondroitin proteoglycans in Caenorhabditis elegans: embryonic cell division depends on CPG-1 and CPG-2",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "pbio.3004059.ref057",
+   "doi": "10.1371/journal.pbio.0030312",
+   "author": "AR Frand",
+   "year": "2005",
+   "title": "Functional genomic analysis of C. elegans molting",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "pbio.3004059.ref058",
+   "doi": "10.1016/j.exppara.2011.06.007",
+   "author": "MW Kennedy",
+   "year": "2011",
+   "title": "The polyprotein allergens of nematodes (NPAs) - structure at last, but still mysterious",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "pbio.3004059.ref059",
+   "doi": "10.1242/dev.126.3.597",
+   "author": "J Yochem",
+   "year": "1999",
+   "title": "A gp330/megalin-related protein is required in the major epidermis of Caenorhabditis elegans for completion of molting",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "pbio.3004059.ref060",
+   "doi": "10.1093/genetics/126.2.335",
+   "author": "SE Baird",
+   "year": "1990",
+   "title": "Properties of a class of genes required for ray morphogenesis in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "pbio.3004059.ref061",
+   "doi": "",
+   "author": "M Watanabe",
+   "year": "2005",
+   "title": "A mutation in a cuticle collagen causes hypersensitivity to the endocrine disrupting chemical, bisphenol A, in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "pbio.3004059.ref062",
+   "doi": "10.1371/journal.pgen.1010944",
+   "author": "SK Birnbaum",
+   "year": "2023",
+   "title": "The proprotein convertase BLI-4 promotes collagen secretion prior to assembly of the Caenorhabditis elegans cuticle",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "pbio.3004059.ref063",
+   "doi": "10.1016/j.devcel.2019.10.020",
+   "author": "R Miao",
+   "year": "2019",
+   "title": "An ECM-to-nucleus signaling pathway activates lysosomes for C. elegans larval development",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "pbio.3004059.ref064",
+   "doi": "10.1371/journal.pgen.1012168",
+   "author": "S Mazzoli",
+   "year": "2026",
+   "title": "Pre-cuticle DPY-6 acts as a blueprint for aECM periodic organization in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "pbio.3004059.ref065",
+   "doi": "10.1093/genetics/iyaa047",
+   "author": "A Sandhu",
+   "year": "2021",
+   "title": "Specific collagens maintain the cuticle permeability barrier in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "pbio.3004059.ref066",
+   "doi": "10.1083/jcb.90.1.7",
+   "author": "GN Cox",
+   "year": "1981",
+   "title": "Cuticle of Caenorhabditis elegans: its isolation and partial characterization",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "pbio.3004059.ref067",
+   "doi": "",
+   "author": "Z Altun",
+   "year": "2008",
+   "title": "C. elegans atlas",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "pbio.3004059.ref068",
+   "doi": "10.1093/genetics/95.2.317",
+   "author": "GN Cox",
+   "year": "1980",
+   "title": "Genetic and phenotypic characterization of roller mutants of Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "pbio.3004059.ref069",
+   "doi": "",
+   "author": "J Yang",
+   "year": "1994",
+   "title": "In vitro mutagenesis of Caenorhabditis elegans cuticle collagens identifies a potential subtilisin-like protease cleavage site and demonstrates that carboxyl domain disulfide bonding is required for normal function but not assembly",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "pbio.3004059.ref070",
+   "doi": "10.1534/genetics.113.158857",
+   "author": "T Kaur",
+   "year": "2014",
+   "title": "Crossover heterogeneity in the absence of hotspots in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "pbio.3004059.ref071",
+   "doi": "10.1101/gad.9.8.956",
+   "author": "C Thacker",
+   "year": "1995",
+   "title": "The bli-4 locus of Caenorhabditis elegans encodes structurally distinct kex2/subtilisin-like endoproteases essential for early development and adult morphology",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "pbio.3004059.ref072",
+   "doi": "10.1534/genetics.105.053637",
+   "author": "J Novelli",
+   "year": "2006",
+   "title": "The C terminus of collagen SQT-3 has complex and essential functions in nematode collagen assembly",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "pbio.3004059.ref073",
+   "doi": "10.1093/g3journal/jkad032",
+   "author": "JC Clancy",
+   "year": "2023",
+   "title": "Experimental considerations for study of C. elegans lysosomal proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "pbio.3004059.ref074",
+   "doi": "10.1002/dvdy.10259",
+   "author": "MC Thein",
+   "year": "2003",
+   "title": "Caenorhabditis elegans exoskeleton collagen COL-19: an adult-specific marker for collagen modification and assembly, and the analysis of organismal morphology",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "pbio.3004059.ref075",
+   "doi": "10.1002/dvg.23106",
+   "author": "P Abete-Luzi",
+   "year": "2018",
+   "title": "Regulation of C. elegans L4 cuticle collagen genes by the heterochronic protein LIN-29",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "pbio.3004059.ref076",
+   "doi": "10.1534/genetics.119.302860",
+   "author": "P Abete-Luzi",
+   "year": "2020",
+   "title": "New roles for the heterochronic transcription factor LIN-29 in Cuticle maintenance and lipid metabolism at the larval-to-adult transition in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "pbio.3004059.ref077",
+   "doi": "10.1002/(sici)1520-6408(1998)23:3<164::aid-dvg2>3.0.co;2-c",
+   "author": "DC Bergmann",
+   "year": "1998",
+   "title": "Cuticle chirality and body handedness in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "pbio.3004059.ref078",
+   "doi": "10.1038/s44320-025-00155-9",
+   "author": "D Gaidatzis",
+   "year": "2025",
+   "title": "A scheduler for rhythmic gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "pbio.3004059.ref079",
+   "doi": "10.1002/j.1460-2075.1996.tb00732.x",
+   "author": "IL Johnstone",
+   "year": "1996",
+   "title": "Temporal reiteration of a precise gene expression pattern during nematode development",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "pbio.3004059.ref080",
+   "doi": "",
+   "author": "MWM Meeuse",
+   "year": "2023",
+   "title": "C. elegans molting requires rhythmic accumulation of the Grainyhead/LSF transcription factor GRH-1",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "pbio.3004059.ref081",
+   "doi": "10.1016/j.ydbio.2005.03.011",
+   "author": "MR Sapio",
+   "year": "2005",
+   "title": "The Zona Pellucida domain containing proteins, CUT-1, CUT-3, and CUT-5, play essential roles in the development of the larval alae in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "pbio.3004059.ref082",
+   "doi": "10.1016/j.ydbio.2024.10.008",
+   "author": "HF Schmidt",
+   "year": "2025",
+   "title": "The Pax transcription factor EGL-38 links EGFR signaling to assembly of a cell type-specific apical extracellular matrix in the Caenorhabditis elegans vulva",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "pbio.3004059.ref083",
+   "doi": "10.1371/journal.ppat.1011366",
+   "author": "Y Zhou",
+   "year": "2024",
+   "title": "Collagen and actin network mediate antiviral immunity against Orsay virus in C. elegans intestinal cells",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "pbio.3004059.ref084",
+   "doi": "10.1371/journal.ppat.1012900",
+   "author": "G Kalugotla",
+   "year": "2025",
+   "title": "ATG-3 limits Orsay virus infection in C. elegans and regulates collagen pathways",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "pbio.3004059.ref085",
+   "doi": "10.1016/j.matbio.2026.02.002",
+   "author": "V Stolzenbach",
+   "year": "2026",
+   "title": "A switch in collagen expression regulates cessation of distal tip cell migration in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 86,
+   "key": "pbio.3004059.ref086",
+   "doi": "10.1371/journal.pgen.1005725",
+   "author": "SM Zimmerman",
+   "year": "2015",
+   "title": "Reproductive aging drives protein accumulation in the uterus and limits lifespan in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "pbio.3004059.ref087",
+   "doi": "10.1242/jeb.34.1.116",
+   "author": "JE Harris",
+   "year": "1957",
+   "title": "Structure and function in the nematodes: internal pressure and cuticular structure in Ascaris",
+   "unstructured": ""
+  },
+  {
+   "n": 88,
+   "key": "pbio.3004059.ref088",
+   "doi": "10.1016/j.compositesb.2009.10.004",
+   "author": "AW Blom",
+   "year": "2010",
+   "title": "Optimization of a composite cylinder under bending by tailoring stiffness properties in circumferential direction",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "pbio.3004059.ref089",
+   "doi": "",
+   "author": "JS Lee",
+   "year": "2017",
+   "title": "FMRFamide-like peptides expand the behavioral repertoire of a densely connected nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 90,
+   "key": "pbio.3004059.ref090",
+   "doi": "10.1016/0003-9861(73)90382-2",
+   "author": "D Fujimoto",
+   "year": "1973",
+   "title": "Cuticlin: a noncollagen structural protein from Ascaris cuticle",
+   "unstructured": ""
+  },
+  {
+   "n": 91,
+   "key": "pbio.3004059.ref091",
+   "doi": "10.1093/genetics/iyae081",
+   "author": "ND Serra",
+   "year": "2024",
+   "title": "Caenorhabditis elegans Hedgehog-related proteins are tissue- and substructure-specific components of the cuticle and precuticle",
+   "unstructured": ""
+  },
+  {
+   "n": 92,
+   "key": "pbio.3004059.ref092",
+   "doi": "10.1371/journal.pgen.1009457",
+   "author": "H Chiyoda",
+   "year": "2021",
+   "title": "Caenorhabditis elegans PTR/PTCHD PTR-18 promotes the clearance of extracellular hedgehog-related protein via endocytosis",
+   "unstructured": ""
+  },
+  {
+   "n": 93,
+   "key": "pbio.3004059.ref093",
+   "doi": "10.2307/3283678",
+   "author": "GN Cox",
+   "year": "1992",
+   "title": "Molecular and biochemical aspects of nematode collagens",
+   "unstructured": ""
+  },
+  {
+   "n": 94,
+   "key": "pbio.3004059.ref094",
+   "doi": "10.1101/cshperspect.a004978",
+   "author": "S Ricard-Blum",
+   "year": "2011",
+   "title": "The collagen family",
+   "unstructured": ""
+  },
+  {
+   "n": 95,
+   "key": "pbio.3004059.ref095",
+   "doi": "10.1126/science.aam8940",
+   "author": "J Cao",
+   "year": "2017",
+   "title": "Comprehensive single-cell transcriptional profiling of a multicellular organism",
+   "unstructured": ""
+  },
+  {
+   "n": 96,
+   "key": "pbio.3004059.ref096",
+   "doi": "10.1038/nmeth.2641",
+   "author": "DJ Dickinson",
+   "year": "2013",
+   "title": "Engineering the Caenorhabditis elegans genome using Cas9-triggered homologous recombination",
+   "unstructured": ""
+  },
+  {
+   "n": 97,
+   "key": "pbio.3004059.ref097",
+   "doi": "",
+   "author": "M Eroglu",
+   "year": "2026",
+   "title": "A pilot study for whole proteome tagging in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 98,
+   "key": "pbio.3004059.ref098",
+   "doi": "",
+   "author": "A Hefel",
+   "year": "2026",
+   "title": "Modular gene tagging in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 99,
+   "key": "pbio.3004059.ref099",
+   "doi": "",
+   "author": "F Han",
+   "year": "2026",
+   "title": "TAG-IN, a swappable strategy for endogenous gene tagging in Caenorhabditis elegans using cassette exchange",
+   "unstructured": ""
+  },
+  {
+   "n": 100,
+   "key": "pbio.3004059.ref100",
+   "doi": "10.1080/03008207.2022.2036735",
+   "author": "JF Bateman",
+   "year": "2022",
+   "title": "Collagen misfolding mutations: the contribution of the unfolded protein response to the molecular pathology",
+   "unstructured": ""
+  },
+  {
+   "n": 101,
+   "key": "pbio.3004059.ref101",
+   "doi": "10.1083/jcb.202404003",
+   "author": "D Wuergezhen",
+   "year": "2025",
+   "title": "An eGFP-Col4a2 mouse model reveals basement membrane dynamics underlying hair follicle morphogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 102,
+   "key": "pbio.3004059.ref102",
+   "doi": "10.1038/s41434-025-00560-7",
+   "author": "K Kocsy",
+   "year": "2025",
+   "title": "Gene editing for collagen disorders: current advances and future perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 103,
+   "key": "pbio.3004059.ref103",
+   "doi": "10.7554/elife.79396",
+   "author": "M Kamal",
+   "year": "2022",
+   "title": "A spatiotemporal reconstruction of the C. elegans pharyngeal cuticle reveals a structure rich in phase-separating proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 104,
+   "key": "pbio.3004059.ref104",
+   "doi": "10.1371/journal.pone.0274751",
+   "author": "B Betschart",
+   "year": "2022",
+   "title": "Identification and characterization of epicuticular proteins of nematodes sharing motifs with cuticular proteins of arthropods",
+   "unstructured": ""
+  },
+  {
+   "n": 105,
+   "key": "pbio.3004059.ref105",
+   "doi": "10.1126/scisignal.aaz0274",
+   "author": "M Uhlén",
+   "year": "2019",
+   "title": "The human secretome",
+   "unstructured": ""
+  },
+  {
+   "n": 106,
+   "key": "pbio.3004059.ref106",
+   "doi": "10.1093/g3journal/jkag068",
+   "author": "J Leyhr",
+   "year": "2026",
+   "title": "WormTagDB: a systematic survey of endogenously tagged proteins in Caenorhabditis elegans and roadmap toward the tagged proteome",
+   "unstructured": ""
+  },
+  {
+   "n": 107,
+   "key": "pbio.3004059.ref107",
+   "doi": "10.1534/g3.118.200778",
+   "author": "V Au",
+   "year": "2019",
+   "title": "CRISPR/Cas9 methodology for the generation of knockout deletions in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 108,
+   "key": "pbio.3004059.ref108",
+   "doi": "10.1093/genetics/iyab006",
+   "author": "GE Ashley",
+   "year": "2021",
+   "title": "An expanded auxin-inducible degron toolkit for Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 109,
+   "key": "pbio.3004059.ref109",
+   "doi": "",
+   "author": "M Schwartz",
+   "year": "2018",
+   "title": "SapTrap Builder: a desktop utility for CRISPR edit design",
+   "unstructured": ""
+  },
+  {
+   "n": 110,
+   "key": "pbio.3004059.ref110",
+   "doi": "10.1534/genetics.120.303388",
+   "author": "ML Nonet",
+   "year": "2020",
+   "title": "Efficient transgenesis in Caenorhabditis elegans Using flp recombinase-mediated cassette exchange",
+   "unstructured": ""
+  },
+  {
+   "n": 111,
+   "key": "pbio.3004059.ref111",
+   "doi": "",
+   "author": "D Dickinson",
+   "year": "2018",
+   "title": "SapTrap assembly of repair templates for Cas9-triggered homologous recombination with a self-excising cassette",
+   "unstructured": ""
+  },
+  {
+   "n": 112,
+   "key": "pbio.3004059.ref112",
+   "doi": "",
+   "author": "H Sun",
+   "year": "2023",
+   "title": "Comparing engineered nuclear-localized reporter cassettes",
+   "unstructured": ""
+  },
+  {
+   "n": 113,
+   "key": "pbio.3004059.ref113",
+   "doi": "",
+   "author": "S El Mouridi",
+   "year": "2020",
+   "title": "Characterizing a strong pan-muscular promoter (Pmlc-1) as a fluorescent co-injection marker to select for single-copy insertions",
+   "unstructured": ""
+  },
+  {
+   "n": 114,
+   "key": "pbio.3004059.ref114",
+   "doi": "10.1038/s41467-020-19898-0",
+   "author": "MD Aljohani",
+   "year": "2020",
+   "title": "Engineering rules that minimize germline silencing of transgenes in simple extrachromosomal arrays in C. elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 115,
+   "key": "pbio.3004059.ref115",
+   "doi": "",
+   "author": "S El Mouridi",
+   "year": "2021",
+   "title": "A histamine-gated channel is an efficient negative selection marker for C. elegans transgenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 116,
+   "key": "pbio.3004059.ref116",
+   "doi": "10.1093/g3journal/jkac184",
+   "author": "S El Mouridi",
+   "year": "2022",
+   "title": "Modular safe-harbor transgene insertion for targeted single-copy and extrachromosomal array integration in Caenorhabditis elegans",
+   "unstructured": ""
+  },
+  {
+   "n": 117,
+   "key": "pbio.3004059.ref117",
+   "doi": "10.1242/dev.201085",
+   "author": "LC Johnson",
+   "year": "2023",
+   "title": "NHR-23 activity is necessary for C. elegans developmental progression and apical extracellular matrix structure and function",
+   "unstructured": ""
+  },
+  {
+   "n": 118,
+   "key": "pbio.3004059.ref118",
+   "doi": "10.1534/g3.120.401336",
+   "author": "LM Noble",
+   "year": "2020",
+   "title": "The Ancestral Caenorhabditis elegans Cuticle Suppresses rol-1",
+   "unstructured": ""
+  },
+  {
+   "n": 119,
+   "key": "pbio.3004059.ref119",
+   "doi": "10.1016/j.cub.2024.09.018",
+   "author": "S Park",
+   "year": "2024",
+   "title": "Dopey-dependent regulation of extracellular vesicles maintains neuronal morphology",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2119792393",
+   "doi": "10.1101/cshperspect.a004903",
+   "title": "Overview of the Matrisome--An Inventory of Extracellular Matrix Constituents and Functions",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Richard O. Hynes",
+    "Alexandra Naba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2747545374",
+   "doi": "10.1126/science.aam8940",
+   "title": "Comprehensive single-cell transcriptional profiling of a multicellular organism",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Junyue Cao",
+    "Jonathan S. Packer",
+    "Vijay Ramani",
+    "Darren A. Cusanovich",
+    "Chau Huynh",
+    "Riza M. Daza",
+    "Xiaojie Qiu",
+    "Choli Lee",
+    "Scott N. Furlan",
+    "Frank J. Steemers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060297895",
+   "doi": "10.1038/nmeth.2641",
+   "title": "Engineering the Caenorhabditis elegans genome using Cas9-triggered homologous recombination",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Dickinson",
+    "Jordan D. Ward",
+    "David J. Reiner",
+    "Bob Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140341433",
+   "doi": "10.1534/genetics.114.169730",
+   "title": "Efficient Marker-Free Recovery of Custom Genetic Modifications with CRISPR/Cas9 in Caenorhabditis elegans",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua A. Arribere",
+    "Ryan T. Bell",
+    "Becky Xu Hua Fu",
+    "Karen L. Artiles",
+    "Philip S. Hartman",
+    "Andrew Z. Fire"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2120998017",
+   "doi": "10.1534/genetics.115.179382",
+   "title": "High Efficiency, Homology-Directed Genome Editing in Caenorhabditis elegans Using CRISPR-Cas9 Ribonucleoprotein Complexes",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexandre Paix",
+    "Andrew W. Folkmann",
+    "Dominique Rasoloson",
+    "Géraldine Seydoux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132654115",
+   "doi": "10.1534/genetics.115.178335",
+   "title": "Streamlined Genome Engineering with a Self-Excising Drug Selection Cassette",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Dickinson",
+    "Ariel M. Pani",
+    "Jennifer K. Heppert",
+    "Christopher D. Higgins",
+    "Bob Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015468345",
+   "doi": "10.1016/0012-1606(86)90358-1",
+   "title": "Caenorhabditis elegans morphogenesis: The role of the cytoskeleton in elongation of the embryo",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James R Priess",
+    "David Hirsh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2790984880",
+   "doi": "10.1084/jem.20171626",
+   "title": "Optimized RNP transfection for highly efficient CRISPR/Cas9-mediated gene knockout in primary T cells",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Akiko Seki",
+    "Sascha Rutz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971233190",
+   "doi": "10.1083/jcb.90.1.7",
+   "title": "Cuticle of Caenorhabditis elegans: its isolation and partial characterization.",
+   "year": 1981,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "George N. Cox",
+    "Meredith Kusch",
+    "R. S. Edgar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2891018818",
+   "doi": "10.1534/genetics.118.301532",
+   "title": "Robust Genome Editing with Short Single-Stranded and Long, Partially Single-Stranded DNA Donors in Caenorhabditis elegans",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gregoriy A. Dokshin",
+    "Krishna Sumanth Ghanta",
+    "Katherine M. Piscopo",
+    "Craig C. Mello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134100064",
+   "doi": "10.1534/genetics.115.175166",
+   "title": "Dramatic Enhancement of Genome Editing by CRISPR/Cas9 Through Improved Guide RNA Design",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Behnom Farboud",
+    "Barbara J Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2345006198",
+   "doi": "10.1242/jeb.34.1.116",
+   "title": "Structure and Function in the Nematodes: Internal Pressure and Cuticular Structure in Ascaris",
+   "year": 1957,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. E. Harris",
+    "H. D. Crofton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147515706",
+   "doi": "10.1371/journal.pbio.0030312",
+   "title": "Functional Genomic Analysis of C. elegans Molting",
+   "year": 2005,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alison R. Frand",
+    "Sascha Russel",
+    "Gary Ruvkun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980120566",
+   "doi": "10.1371/journal.ppat.1000105",
+   "title": "Anti-Fungal Innate Immunity in C. elegans Is Enhanced by Evolutionary Diversification of Antimicrobial Peptides",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nathalie Pujol",
+    "Olivier Zugasti",
+    "Daniel Wong",
+    "Carole Couillault",
+    "C. Léopold Kurz",
+    "Hinrich Schulenburg",
+    "Jonathan J. Ewbank"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110819817",
+   "doi": "10.1534/genetics.114.172361",
+   "title": "Rapid and Precise Engineering of the Caenorhabditis elegans Genome with Lethal Mutation Co-Conversion and Inactivation of NHEJ Repair",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jordan D. Ward"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980179012",
+   "doi": "10.1016/j.molcel.2013.12.013",
+   "title": "Extensive Oscillatory Gene Expression during C. elegans Larval Development",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gert‐Jan Hendriks",
+    "Dimos Gaidatzis",
+    "Florian Aeschimann",
+    "Helge Großhans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081911923",
+   "doi": "10.1016/j.compositesb.2009.10.004",
+   "title": "Optimization of a composite cylinder under bending by tailoring stiffness properties in circumferential direction",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adriana W. Blom",
+    "Patrick B. Stickler",
+    "Zafer Gürdal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2287904753",
+   "doi": "10.1534/genetics.115.184275",
+   "title": "SapTrap, a Toolkit for High-Throughput CRISPR/Cas9 Gene Modification in Caenorhabditis elegans",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew L. Schwartz",
+    "Erik M. Jørgensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2471526055",
+   "doi": "10.1091/mbc.e16-01-0063",
+   "title": "Comparative assessment of fluorescent proteins for in vivo imaging in an animal model system",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jennifer K. Heppert",
+    "Daniel J. Dickinson",
+    "Ariel M. Pani",
+    "Christopher D. Higgins",
+    "Annette Steward",
+    "Julie Ahringer",
+    "Jeffrey R. Kuhn",
+    "Bob Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2176592904",
+   "doi": "10.1159/000441475",
+   "title": "High Innate Immune Specificity through Diversified C-Type Lectin-Like Domain Proteins in Invertebrates",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Barbara Pees",
+    "Wentao Yang",
+    "Alejandra Zárate-Potes",
+    "Hinrich Schulenburg",
+    "Katja Dierking"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W306302075",
+   "doi": "10.1002/j.1460-2075.1996.tb00732.x",
+   "title": "Temporal reiteration of a precise gene expression pattern during nematode development.",
+   "year": 1996,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Iain L. Johnstone",
+    "J. David Barry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134427448",
+   "doi": "10.1242/dev.126.3.597",
+   "title": "A gp330/megalin-related protein is required in the major epidermis of Caenorhabditis elegans for completion of molting",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Yochem",
+    "Simon Tuck",
+    "Iva Greenwald",
+    "Min Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143066563",
+   "doi": "10.1093/genetics/95.2.317",
+   "title": "GENETIC AND PHENOTYPIC CHARACTERIZATION OF ROLLER MUTANTS OF CAENORHABDITIS ELEGANS",
+   "year": 1980,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "George N. Cox",
+    "John S. Laufer",
+    "Meredith Kusch",
+    "R. S. Edgar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2059473757",
+   "doi": "10.1038/ng.2763",
+   "title": "Dampening of expression oscillations by synchronous regulation of a microRNA and its target",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dong hyun Kim",
+    "Dominic Grün",
+    "Alexander van Oudenaarden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788519071",
+   "doi": "10.1534/genetics.118.300827",
+   "title": "A Damage Sensor Associated with the Cuticle Coordinates Three Core Environmental Stress Responses in Caenorhabditis elegans",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "William Dodd",
+    "Lanlan Tang",
+    "Jean‐Christophe Lone",
+    "Keon Wimberly",
+    "Cheng‐Wei Wu",
+    "Claudia D. Consalvo",
+    "Joni E. Wright",
+    "Nathalie Pujol",
+    "Keith Patrick Choe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2574960833",
+   "doi": "10.1534/g3.116.038133",
+   "title": "The Bright Fluorescent Protein mNeonGreen Facilitates Protein Expression Analysis In Vivo",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lola Hostettler",
+    "Laura J Grundy",
+    "Stephanie Kaeser-Pebernard",
+    "Chantal Wicky",
+    "William R Schafer",
+    "Dominique A. Glauser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009156384",
+   "doi": "10.1016/0003-9861(73)90382-2",
+   "title": "Cuticlin: A noncollagen structural protein from Ascaris cuticle",
+   "year": 1973,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daisaburo Fujimoto",
+    "Shigenori Kanaya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103336842",
+   "doi": "10.1002/dvdy.10259",
+   "title": "Caenorhabditis elegans exoskeleton collagen COL‐19: An adult‐specific marker for collagen modification and assembly, and the analysis of organismal morphology",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Melanie C. Thein",
+    "Gillian McCormack",
+    "Alan D. Winter",
+    "Iain L. Johnstone",
+    "Charles B. Shoemaker",
+    "Antony P. Page"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980052659",
+   "doi": "10.1083/jcb.200603003",
+   "title": "Identification of novel chondroitin proteoglycans in Caenorhabditis elegans: embryonic cell division depends on CPG-1 and CPG-2",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sara K. Olson",
+    "Joseph R. Bishop",
+    "John R. Yates",
+    "Karen Oegema",
+    "Jeffrey D. Esko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2769168599",
+   "doi": "10.1073/pnas.1710374114",
+   "title": "FMRFamide-like peptides expand the behavioral repertoire of a densely connected nervous system",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "James Siho Lee",
+    "Pei-Yin Shih",
+    "Oren N. Schaedel",
+    "Porfirio Quintero-Cadena",
+    "Alicia Rogers",
+    "Paul W. Sternberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057672812",
+   "doi": "10.1016/j.cub.2013.08.060",
+   "title": "Two Leucobacter Strains Exert Complementary Virulence on Caenorhabditis Including Death by Worm-Star Formation",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Hodgkin",
+    "Marie‐Anne Félix",
+    "Laura C. Clark",
+    "Dave Stroud",
+    "Maria Joao Gravato-Nobre"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096818703",
+   "doi": "10.1534/genetics.113.158857",
+   "title": "Crossover Heterogeneity in the Absence of Hotspots in Caenorhabditis elegans",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Taniya Kaur",
+    "Matthew V. Rockman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2616612296",
+   "doi": "10.1242/dev.150383",
+   "title": "The apical ECM preserves embryonic integrity and distributes mechanical stress during morphogenesis",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thanh Thi Kim Vuong-Brender",
+    "Shashi Kumar Suman",
+    "Michel Labouesse"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149517003",
+   "doi": "10.1091/mbc.e02-08-0479",
+   "title": "Two Sets of Interacting Collagens Form Functionally Distinct Substructures within a Caenorhabditis elegans Extracellular Matrix",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Laura McMahon",
+    "Joaquin M. Muriel",
+    "Brett Roberts",
+    "Martyn Quinn",
+    "Iain L. Johnstone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087701580",
+   "doi": "10.1101/gad.9.8.956",
+   "title": "The bli-4 locus of Caenorhabditis elegans encodes structurally distinct kex2/subtilisin-like endoproteases essential for early development and adult morphology.",
+   "year": 1995,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Colin M. Thacker",
+    "K Peters",
+    "Martin Srayko",
+    "Ann M. Rose"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2786551169",
+   "doi": "10.1016/j.cub.2018.01.029",
+   "title": "Natural Infection of C. elegans by an Oomycete Reveals a New Pathogen-Specific Immune Response",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Guled A. Osman",
+    "Michael K. Fasseas",
+    "Sneha L. Koneru",
+    "Clara L. Essmann",
+    "Kyros Kyrou",
+    "Mandayam A. Srinivasan",
+    "Gaotian Zhang",
+    "Peter Sarkies",
+    "Marie‐Anne Félix",
+    "Michalis Barkoulas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081849640",
+   "doi": "10.1016/j.ydbio.2005.03.011",
+   "title": "The Zona Pellucida domain containing proteins, CUT-1, CUT-3 and CUT-5, play essential roles in the development of the larval alae in Caenorhabditis elegans",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Maria Rosaria Sapio",
+    "Massimo A. Hilliard",
+    "Michele Cermola",
+    "Renée Favre",
+    "Paolo Bazzicalupo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146274451",
+   "doi": "10.1186/1471-213x-10-14",
+   "title": "Characterization of the astacin family of metalloproteases in C. elegans",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ja-On Park",
+    "Jie Pan",
+    "Frank Möhrlen",
+    "Marcus-Oliver Schupp",
+    "Robert C. Johnsen",
+    "David L. Baillie",
+    "Richard Zapf",
+    "Donald G. Moerman",
+    "Harald Hutter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102089623",
+   "doi": "10.1534/genetics.104.027953",
+   "title": "Gene Interactions in Caenorhabditis elegans Define DPY-31 as a Candidate Procollagen C-Proteinase and SQT-3/ROL-4 as Its Predicted Major Target",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacopo F. Novelli",
+    "Shawn Cameron Ahmed",
+    "Jonathan Hodgkin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2168394260",
+   "doi": "10.1186/1471-2164-13-333",
+   "title": "A survey of putative secreted and transmembrane proteins encoded in the C. elegans genome",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinkyo Suh",
+    "Harald Hutter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2218106415",
+   "doi": "10.1371/journal.pgen.1005725",
+   "title": "Reproductive Aging Drives Protein Accumulation in the Uterus and Limits Lifespan in C. elegans",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephanie M. Zimmerman",
+    "Izumi V. Hinkson",
+    "Joshua Eric Elias",
+    "Stuart K. Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2010968362",
+   "doi": "10.1016/0166-6851(94)90123-6",
+   "title": "The role of dityrosine formation in the crosslinking of CUT-2, the product of a second cuticlin gene of Caenorhabditis elegans",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesco Lassandro",
+    "Marisa Sebastiano",
+    "Fiorella Zei",
+    "Paolo Bazzicalupo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083207344",
+   "doi": "10.1534/genetics.105.053637",
+   "title": "The C Terminus of Collagen SQT-3 Has Complex and Essential Functions in Nematode Collagen Assembly",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacopo F. Novelli",
+    "Antony P. Page",
+    "Jonathan Hodgkin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993942531",
+   "doi": "10.1016/j.mrfmmm.2004.10.005",
+   "title": "A mutation in a cuticle collagen causes hypersensitivity to the endocrine disrupting chemical, bisphenol A, in Caenorhabditis elegans",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Masahito Watanabe",
+    "Nanako Mitani",
+    "Naoaki Ishii",
+    "Keizaburo Miki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018301249",
+   "doi": "10.1128/mcb.14.4.2722-2730.1994",
+   "title": "In Vitro Mutagenesis of Caenorhabditis elegans Cuticle Collagens Identifies a Potential Subtilisin-Like Protease Cleavage Site and Demonstrates that Carboxyl Domain Disulfide Bonding Is Required for Normal Function but Not Assembly",
+   "year": 1994,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jie Yang",
+    "James M. Kramer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1898985322",
+   "doi": "10.1093/genetics/126.2.335",
+   "title": "Properties of a class of genes required for ray morphogenesis in Caenorhabditis elegans.",
+   "year": 1990,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott Everet Baird",
+    "Scott W. Emmons"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982368642",
+   "doi": "10.1002/(sici)1520-6408(1998)23:3<164::aid-dvg2>3.0.co;2-c",
+   "title": "Cuticle chirality and body handedness inCaenorhabditis elegans",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dominique C. Bergmann",
+    "Jennifer R. Crew",
+    "James M. Kramer",
+    "William B. Wood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994220637",
+   "doi": "10.1186/1471-213x-7-20",
+   "title": "Regulation of Caenorhabditis elegans body size and male tail development by the novel gene lon-8",
+   "year": 2007,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gwen Soete",
+    "Marco C. Betist",
+    "Hendrik C. Korswagen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026570587",
+   "doi": "10.1016/j.exppara.2011.06.007",
+   "title": "The polyprotein allergens of nematodes (NPAs) – Structure at last, but still mysterious",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Malcolm W. Kennedy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2795172489",
+   "doi": "10.1002/dvg.23106",
+   "title": "Regulation of C. elegans L4 cuticle collagen genes by the heterochronic protein LIN‐29",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patricia Abete‐Luzi",
+    "David M. Eisenmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3180956051",
+   "doi": "10.1016/j.cell.2021.06.023",
+   "title": "Molecular topography of an entire nervous system",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Seth R. Taylor",
+    "Gabriel Santpere",
+    "Alexis Weinreb",
+    "Alec Barrett",
+    "Molly B. Reilly",
+    "Chuan Xu",
+    "Erdem Varol",
+    "Panos Oikonomou",
+    "Lori Glenwinkel",
+    "Rebecca D. McWhirter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2938801784",
+   "doi": "10.1111/febs.14818",
+   "title": "The extracellular matrix as a multitasking player in disease",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Achilleas D. Theocharis",
+    "Dimitra Manou",
+    "Nikos K. Karamanos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990646888",
+   "doi": "10.1126/scisignal.aaz0274",
+   "title": "The human secretome",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mathias Uhlén",
+    "Max Karlsson",
+    "Andreas Hober",
+    "Anne-Sophie Svensson",
+    "Julia Scheffel",
+    "David Kotol",
+    "Wen Zhong",
+    "Abdellah Tebani",
+    "Linnéa Strandberg",
+    "Fredrik Edfors"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3029750330",
+   "doi": "10.1242/dev.175596",
+   "title": "The extracellular matrix in development",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David Alexandre Cruz Walma",
+    "Kenneth M. Yamada"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4243859336",
+   "doi": "10.1895/wormbook.1.138.1",
+   "title": "The cuticle",
+   "year": 2007,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anthony Page",
+    "Iain L. Johnstone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2918808095",
+   "doi": "10.1126/sciadv.aav4324",
+   "title": "CRISPR-Cas9 corrects Duchenne muscular dystrophy exon 44 deletion mutations in mice and human cells",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yi-Li Min",
+    "Hui zi Li",
+    "Cristina Rodríguez-Caycedo",
+    "Alex A. Mireault",
+    "Jian Hua Huang",
+    "John Michael Shelton",
+    "John McAnally",
+    "Leonela Amoasii",
+    "Pradeep P.A. Mammen",
+    "Rhonda Bassel‐Duby"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088402783",
+   "doi": "10.1534/genetics.120.303564",
+   "title": "Melting dsDNA Donor Molecules Greatly Improves Precision Genome Editing in Caenorhabditis elegans",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Krishna Sumanth Ghanta",
+    "Craig C. Mello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280499086",
+   "doi": "10.1126/sciadv.abn2265",
+   "title": "A basement membrane discovery pipeline uncovers network complexity, regulators, and human disease associations",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ranjay Jayadev",
+    "Mychel Morais",
+    "Jamie M. Ellingford",
+    "Sandhya Srinivasan",
+    "Richard William Naylor",
+    "Craig Lawless",
+    "Anna S. Li",
+    "Jack Ingham",
+    "Eric L. Hastie",
+    "Qiuyi Chi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3123739312",
+   "doi": "10.1093/genetics/iyab006",
+   "title": "An expanded auxin-inducible degron toolkit for Caenorhabditis elegans",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Guinevere E. Ashley",
+    "Tam Duong",
+    "Max T. Levenson",
+    "Michael A. Q. Martinez",
+    "Londen C. Johnson",
+    "Jonathan D. Hibshman",
+    "Hannah N. Saeger",
+    "Nicholas J. Palmisano",
+    "Ryan Doonan",
+    "Raquel Martínez-Méndez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037764427",
+   "doi": "10.1016/j.devcel.2020.05.022",
+   "title": "Comprehensive Endogenous Tagging of Basement Membrane Components Reveals Dynamic Movement within the Matrix Scaffolding",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel P. Keeley",
+    "Eric L. Hastie",
+    "Ranjay Jayadev",
+    "Laura C. Kelley",
+    "Qiuyi Chi",
+    "Sara G. Payne",
+    "Jonathan Litvak Jeger",
+    "Brenton D. Hoffman",
+    "David R. Sherwood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127342724",
+   "doi": "10.1093/genetics/iyaa047",
+   "title": "Specific collagens maintain the cuticle permeability barrier in Caenorhabditis elegans",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anjali Sandhu",
+    "Divakar Badal",
+    "Riya Sheokand",
+    "Shalini Tyagi",
+    "Varsha Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390589310",
+   "doi": "10.1038/s41467-023-44409-2",
+   "title": "Longevity interventions modulate mechanotransduction and extracellular matrix homeostasis in C. elegans",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alina C. Teuscher",
+    "Cyril Statzer",
+    "Anita Goyala",
+    "Seraina A. Domenig",
+    "Ingmar Schoen",
+    "Max Hess",
+    "Alexander M. Hofer",
+    "Andrea Fossati",
+    "Viola Vogel",
+    "Orçun Göksel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901672380",
+   "doi": "10.1534/g3.118.200778",
+   "title": "CRISPR/Cas9 Methodology for the Generation of Knockout Deletions in Caenorhabditis elegans",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vinci Au",
+    "Erica Li-Leger",
+    "Greta Raymant",
+    "Stéphane Flibotte",
+    "George Chen",
+    "Kiana Martin",
+    "Lisa Fernando",
+    "Claudia Doell",
+    "Federico I. Rosell",
+    "Su Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2987537097",
+   "doi": "10.1016/j.devcel.2019.10.020",
+   "title": "An ECM-to-Nucleus Signaling Pathway Activates Lysosomes for C. elegans Larval Development",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rui Miao",
+    "Meijiao Li",
+    "Qianqian Zhang",
+    "Chonglin Yang",
+    "Xiaochen Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922856627",
+   "doi": "10.1016/j.mbplus.2018.11.001",
+   "title": "The in-silico characterization of the Caenorhabditis elegans matrisome and proposal of a novel collagen classification",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alina C. Teuscher",
+    "Elisabeth Jongsma",
+    "Martin N. Davis",
+    "Cyril Statzer",
+    "Jan M. Gebauer",
+    "Alexandra Naba",
+    "Collin Y. Ewald"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033059448",
+   "doi": "10.1534/genetics.120.303388",
+   "title": "Efficient Transgenesis in Caenorhabditis elegans Using Flp Recombinase-Mediated Cassette Exchange",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael L. Nonet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3206678867",
+   "doi": "10.7554/elife.72216",
+   "title": "5′-Modifications improve potency and efficacy of DNA donors for precision genome editing",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Krishna Sumanth Ghanta",
+    "Zexiang Chen",
+    "Aamir Mir",
+    "Gregoriy A. Dokshin",
+    "Pranathi Meda Krishnamurthy",
+    "Yeonsoo Yoon",
+    "Judith Gallant",
+    "Ping Xu",
+    "Xiao-Ou Zhang",
+    "Ahmet Rasit Ozturk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385477207",
+   "doi": "10.1242/bio.059980",
+   "title": "Basement membrane dynamics and mechanics in tissue morphogenesis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Uwe Töpfer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378781294",
+   "doi": "10.1111/febs.16876",
+   "title": "Efficient CRISPR /Cas9 mediated large insertions using long single‐stranded oligonucleotide donors in C. elegans",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Matthew Eroglu",
+    "Bin Yu",
+    "W. Brent Derry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3111423657",
+   "doi": "10.1038/s41467-020-19898-0",
+   "title": "Engineering rules that minimize germline silencing of transgenes in simple extrachromosomal arrays in C. elegans",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohammed D. Aljohani",
+    "Sonia El Mouridi",
+    "Monika Priyadarshini",
+    "Amhed Missael Vargas Velazquez",
+    "Christian Frøkjær‐Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288430728",
+   "doi": "10.1093/g3journal/jkac184",
+   "title": "Modular safe-harbor transgene insertion for targeted single-copy and extrachromosomal array integration in Caenorhabditis elegans",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sonia El Mouridi",
+    "Faisal Alkhaldi",
+    "Christian Frøkjær‐Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390659907",
+   "doi": "10.1371/journal.ppat.1011366",
+   "title": "Collagen and actin network mediate antiviral immunity against Orsay virus in C. elegans intestinal cells",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ying Yin Zhou",
+    "Hanqiao Chen",
+    "Weiwei Zhong",
+    "Yizhi Jane Tao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367668415",
+   "doi": "10.1242/dev.201085",
+   "title": "NHR-23 activity is necessary for C. elegans developmental progression and apical extracellular matrix structure and function",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Londen C. Johnson",
+    "An A. Vo",
+    "John C Clancy",
+    "Krista M Myles",
+    "Murugesan Pooranachithra",
+    "Joseph Aguilera",
+    "Max T. Levenson",
+    "Chloe Wohlenberg",
+    "Andreas Rechtsteiner",
+    "James Matthew Ragle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388796502",
+   "doi": "10.1038/s41467-023-43058-9",
+   "title": "Nanoscale patterning of collagens in C. elegans apical extracellular matrix",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jennifer R. G. Adams",
+    "Murugesan Pooranachithra",
+    "Erin M. Jyo",
+    "Sherry Li Zheng",
+    "Alexandr Goncharov",
+    "Jennifer R. Crew",
+    "James M. Kramer",
+    "Yishi Jin",
+    "Andreas Max Ernst",
+    "Andrew D. Chisholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4248084213",
+   "doi": "10.2307/3283678",
+   "title": "Molecular and Biochemical Aspects of Nematode Collagens",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George N. Cox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087920740",
+   "doi": "10.7554/elife.57874",
+   "title": "A multi-layered and dynamic apical extracellular matrix shapes the vulva lumen in Caenorhabditis elegans",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jennifer D. Cohen",
+    "Alessandro P. Sparacio",
+    "Alexandra C. Belfi",
+    "Rachel Forman-Rubinsky",
+    "David H. Hall",
+    "Hannah M. Maul-Newby",
+    "Alison R. Frand",
+    "Meera V. Sundaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3091884798",
+   "doi": "10.3390/jdb8040023",
+   "title": "C. elegans Apical Extracellular Matrices Shape Epithelia",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jennifer D. Cohen",
+    "Meera V. Sundaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199838334",
+   "doi": "10.1016/j.neuron.2021.08.035",
+   "title": "The nematode C. elegans senses airborne sound",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Adam J. Iliff",
+    "Can Wang",
+    "Elizabeth A. Ronan",
+    "Alison E. Hake",
+    "Yuling Guo",
+    "Xia Li",
+    "Xinxing Zhang",
+    "Maohua Zheng",
+    "Jianfeng Liu",
+    "Karl Grosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214727341",
+   "doi": "10.1080/03008207.2022.2036735",
+   "title": "Collagen misfolding mutations: the contribution of the unfolded protein response to the molecular pathology",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John F. Bateman",
+    "Matthew D. Shoulders",
+    "Shireen R. Lamandé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306174895",
+   "doi": "10.1016/j.isci.2022.105357",
+   "title": "A lipid transfer protein ensures nematode cuticular impermeability",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ferdinand Ngale Njume",
+    "Adrià Razzauti",
+    "Miguel Soler",
+    "Veronika Perschin",
+    "Gholamreza Fazeli",
+    "Axelle Bourez",
+    "Cédric Delporte",
+    "Stephen Mbigha Ghogomu",
+    "Philippe Poelvoorde",
+    "Simon Pichard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4290852271",
+   "doi": "10.1371/journal.pgen.1010348",
+   "title": "A transient apical extracellular matrix relays cytoskeletal patterns to shape permanent acellular ridges on the surface of adult C. elegans",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sophie S. Katz",
+    "Trevor J. Barker",
+    "Hannah M. Maul-Newby",
+    "Alessandro P. Sparacio",
+    "Ken C. Q. Nguyen",
+    "Chloe L. Maybrun",
+    "Alexandra C. Belfi",
+    "Jennifer D. Cohen",
+    "David H. Hall",
+    "Meera V. Sundaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317746819",
+   "doi": "10.15252/embj.2022111895",
+   "title": "C. elegans molting requires rhythmic accumulation of the Grainyhead/LSF transcription factor GRH‐1",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Milou W.M. Meeuse",
+    "Yannick P. Hauser",
+    "Smita Nahar",
+    "Alexander Smith",
+    "Kathrin Braun",
+    "Chiara Azzi",
+    "Markus Rempfler",
+    "Helge Großhans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386709491",
+   "doi": "10.1016/j.cub.2023.08.046",
+   "title": "A sex-specific switch in a single glial cell patterns the apical extracellular matrix",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Wendy Fung",
+    "Taralyn M. Tan",
+    "Irina Kolotuev",
+    "Maxwell G. Heiman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386825714",
+   "doi": "10.1371/journal.pgen.1010944",
+   "title": "The proprotein convertase BLI-4 promotes collagen secretion prior to assembly of the Caenorhabditis elegans cuticle",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Susanna K. Birnbaum",
+    "Jennifer D. Cohen",
+    "Alexandra C. Belfi",
+    "John I. Murray",
+    "Jennifer R. G. Adams",
+    "Andrew D. Chisholm",
+    "Meera V. Sundaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965516537",
+   "doi": "10.17912/w2kt0n",
+   "title": "SapTrap assembly of repair templates for Cas9-triggered homologous recombination with a self-excising cassette",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Dickinson",
+    "Mark M. Slabodnick",
+    "Alicia H. Chen",
+    "Bob Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3115003529",
+   "doi": "10.12703/r/9-27",
+   "title": "Form and function of the apical extracellular matrix: new insights from Caenorhabditis elegans, Drosophila melanogaster, and the vertebrate inner ear",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sherry Li Zheng",
+    "J. Adams",
+    "Andrew D. Chisholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4241778822",
+   "doi": "10.15252/msb.209975",
+   "title": "Erratum To: Developmental function and state transitions of a gene expression oscillator in Caenorhabditis elegans",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Milou W.M. Meeuse",
+    "Yannick P. Hauser",
+    "Lucas J Morales Moya",
+    "Gert‐Jan Hendriks",
+    "Jan Eglinger",
+    "Guy Bogaarts",
+    "Charisios D. Tsiairis",
+    "Helge Großhans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306784391",
+   "doi": "10.7554/elife.79396",
+   "title": "A spatiotemporal reconstruction of the C. elegans pharyngeal cuticle reveals a structure rich in phase-separating proteins",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Muntasir Kamal",
+    "Levon Tokmakjian",
+    "Jessica Knox",
+    "Peter Mastrangelo",
+    "Jingxiu Ji",
+    "Hao Cai",
+    "Jakub W. Wojciechowski",
+    "Michael P. Hughes",
+    "Kristóf Takács",
+    "Xiaoquan Chu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3086384605",
+   "doi": "10.17912/micropub.biology.000302",
+   "title": "Characterizing a strong pan-muscular promoter (Pmlc-1) as a fluorescent co-injection marker to select for single-copy insertions",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sonia El Mouridi",
+    "Yuli Peng",
+    "Christian Frøkjær‐Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119048826",
+   "doi": "10.17912/micropub.biology.000349",
+   "title": "A histamine-gated channel is an efficient negative selection marker for C. elegans transgenesis",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sonia El Mouridi",
+    "Sarah AlHarbi",
+    "Christian Frøkjær‐Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3154886655",
+   "doi": "10.1371/journal.pgen.1009457",
+   "title": "Caenorhabditis elegans PTR/PTCHD PTR-18 promotes the clearance of extracellular hedgehog-related protein via endocytosis",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hirohisa Chiyoda",
+    "Masahiko Kume",
+    "Carla Elizabeth Cadena del Castillo",
+    "Kenji Kontani",
+    "Anne Spang",
+    "Toshiaki Katada",
+    "Masamitsu Fukuyama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319333784",
+   "doi": "10.1093/g3journal/jkad032",
+   "title": "Experimental considerations for study of C. elegans lysosomal proteins",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John C Clancy",
+    "An A. Vo",
+    "Krista M Myles",
+    "Max T. Levenson",
+    "James Matthew Ragle",
+    "Jordan D. Ward"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385547733",
+   "doi": "10.1016/j.cub.2023.07.020",
+   "title": "Body stiffness is a mechanical property that facilitates contact-mediated mate recognition in Caenorhabditis elegans",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jen-Wei Weng",
+    "Heenam Park",
+    "Claire Valotteau",
+    "Rui-Tsung Chen",
+    "Clara L. Essmann",
+    "Nathalie Pujol",
+    "Paul W. Sternberg",
+    "Chun‐Hao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200352034",
+   "doi": "10.1093/genetics/iyab233",
+   "title": "The oscillating Mucin-type protein DPY-6 has a conserved role in nematode mouth and cuticle formation",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shuai Sun",
+    "Tobias Theska",
+    "Hanh Witte",
+    "Erik J. Ragsdale",
+    "Ralf J. Sommer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002155440",
+   "doi": "10.1534/genetics.119.302860",
+   "title": "New Roles for the Heterochronic Transcription Factor LIN-29 in Cuticle Maintenance and Lipid Metabolism at the Larval-to-Adult Transition in Caenorhabditis elegans",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Patricia Abete‐Luzi",
+    "Tetsunari Fukushige",
+    "Sijung Yun",
+    "Michael Krause",
+    "David M. Eisenmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389180793",
+   "doi": "10.17912/micropub.biology.001014",
+   "title": "Comparing engineered nuclear-localized reporter cassettes",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "HaoSheng Sun",
+    "Isabel Beets",
+    "William R Schafer",
+    "Oliver Hobert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3028274676",
+   "doi": "10.1534/g3.120.401336",
+   "title": "The Ancestral Caenorhabditis elegans Cuticle Suppresses rol-1",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Luke M. Noble",
+    "Asif Miah",
+    "Taniya Kaur",
+    "Matthew V. Rockman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2957555479",
+   "doi": "10.17912/m4qq-2x02",
+   "title": "SapTrap Builder: a desktop utility for CRISPR edit design",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthew L. Schwartz",
+    "Erik M. Jørgensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307411077",
+   "doi": "10.1371/journal.pone.0274751",
+   "title": "Identification and characterization of epicuticular proteins of nematodes sharing motifs with cuticular proteins of arthropods",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bruno Betschart",
+    "Marco Bisoffi",
+    "Ferial Alaeddine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120856728",
+   "doi": "10.17912/micropub.biology.000344",
+   "title": "unc-119 mutants have an increased fungal spore adhesion that is not rescued by Cb-unc-119",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shizue Omi",
+    "Nathalie Pujol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402126619",
+   "doi": "10.1038/s41580-024-00767-3",
+   "title": "Mechanisms of assembly and remodelling of the extracellular matrix",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexandra Naba"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400580344",
+   "doi": "10.1093/genetics/iyae072",
+   "title": "The Caenorhabditis elegans cuticle and precuticle: a model for studying dynamic apical extracellular matrices in vivo",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Meera V. Sundaram",
+    "Nathalie Pujol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140225709",
+   "doi": "10.1093/g3journal/jkag068",
+   "title": "WormTagDB: a systematic survey of endogenously tagged proteins in Caenorhabditis elegans and roadmap toward the tagged proteome",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jake Leyhr",
+    "Qiuyi Chi",
+    "Lin Zeng",
+    "Xuejia Li",
+    "Beibei Cao",
+    "En-Zhi Shen",
+    "Wei Zou",
+    "David R. Sherwood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124419919",
+   "doi": "10.21203/rs.3.rs-8482393/v1",
+   "title": "Modular gene tagging in C. elegans",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erik M. Jørgensen",
+    "Adam Hefel",
+    "Kevin Kruse",
+    "Kaden Wall",
+    "Soren Jorgensen",
+    "Kam Ng",
+    "Ryan Stolley",
+    "Matthew S. Rich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7162438549",
+   "doi": "10.1371/journal.pgen.1012168",
+   "title": "Pre-cuticle DPY-6 acts as a blueprint for aECM periodic organization in C. elegans",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sophie Mazzoli",
+    "Thomas Sonntag",
+    "Emma Cadena",
+    "Claire Valotteau",
+    "Susanna K. Birnbaum",
+    "Meera V. Sundaram",
+    "Nathalie Pujol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128481866",
+   "doi": "10.7554/elife.110717.4",
+   "title": "A pilot study for whole proteome tagging in Caenorhabditis elegans",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthew Eroglu",
+    "Oliver Hobert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130346579",
+   "doi": "10.1016/j.matbio.2026.02.002",
+   "title": "A switch in collagen expression regulates cessation of distal tip cell migration in C. elegans",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Victor Stolzenbach",
+    "Sophie S. Griffin",
+    "Luke Goncalves",
+    "Priti Agarwal",
+    "Ronen Zaidel‐Bar",
+    "Erin J. Cram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7124945341",
+   "doi": "10.64898/2026.01.16.700006",
+   "title": "TAG-IN, a modular strategy for swappable endogenous gene tagging in Caenorhabditis elegans",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fujia Han",
+    "Vishnu Raj",
+    "Robert D. Lemon",
+    "Qianru A. Wu",
+    "Addison Noel Stubbe",
+    "Xinyu Huang",
+    "Han Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405250045",
+   "doi": "10.1083/jcb.202404003",
+   "title": "An eGFP-Col4a2 mouse model reveals basement membrane dynamics underlying hair follicle morphogenesis",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Duligengaowa Wuergezhen",
+    "Eleonore Gindroz",
+    "Ritsuko Morita",
+    "Kei Hashimoto",
+    "Takaya Abe",
+    "Hiroshi Kiyonari",
+    "Hironobu Fujiwara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396852273",
+   "doi": "10.1093/genetics/iyae081",
+   "title": "Caenorhabditis elegans Hedgehog-related proteins are tissue- and substructure-specific components of the cuticle and precuticle",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nicholas D Serra",
+    "Chelsea B Darwin",
+    "Meera V. Sundaram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7165766131",
+   "doi": "10.7554/elife.110717.4.sa0",
+   "title": "eLife Assessment: A pilot study for whole proteome tagging in Caenorhabditis elegans",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Douglas Portman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413106491",
+   "doi": "10.1038/s41434-025-00560-7",
+   "title": "Gene editing for collagen disorders: current advances and future perspectives",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Klaudia Kocsy",
+    "Harry Wilkinson",
+    "Favour Felix-Ilemhenbhio",
+    "B.D. Bax",
+    "Tom Van Agtmael",
+    "Mimoun Azzouz",
+    "Arshad Majid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404168084",
+   "doi": "10.1371/journal.pgen.1011593",
+   "title": "A defining member of the new cysteine-cradle family is an aECM protein signalling skin damage in C. elegans",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas Sonntag",
+    "Shizue Omi",
+    "Antonina E. Andreeva",
+    "Claire Valotteau",
+    "Jeanne Eichelbrenner",
+    "Andrew D. Chisholm",
+    "Jordan D. Ward",
+    "Nathalie Pujol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415024987",
+   "doi": "10.1038/s44320-025-00155-9",
+   "title": "A scheduler for rhythmic gene expression",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dimos Gaidatzis",
+    "Maike Graf-Landua",
+    "Stephen P. Methot",
+    "Michaela Wölk",
+    "Giovanna Brancati",
+    "Yannick P. Hauser",
+    "Milou W.M. Meeuse",
+    "Smita Nahar",
+    "Kathrin Braun",
+    "Marit van der Does"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403186747",
+   "doi": "10.1016/j.cub.2024.09.018",
+   "title": "Dopey-dependent regulation of extracellular vesicles maintains neuronal morphology",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Seungmee Park",
+    "Nathaniel Noblett",
+    "Lauren J. Pitts",
+    "Antonio Colavita",
+    "Ann Marie Wehman",
+    "Yishi Jin",
+    "Andrew D. Chisholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416324059",
+   "doi": "10.1371/journal.ppat.1012900",
+   "title": "ATG-3 limits Orsay virus infection in C. elegans and regulates collagen pathways",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gowri Kalugotla",
+    "Vivien Marmerstein",
+    "Lawrence A. Schriefer",
+    "Leran Wang",
+    "Stephanie A. Morrison",
+    "Luis Casorla Perez",
+    "Gary A. Silverman",
+    "Tim Schedl",
+    "Stephen C. Pak",
+    "Megan T. Baldridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403190806",
+   "doi": "10.1242/dev.204330",
+   "title": "C. elegans epicuticlins define specific compartments in the apical extracellular matrix and function in wound repair",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Murugesan Pooranachithra",
+    "Erin M. Jyo",
+    "Nicolas Brouilly",
+    "Nathalie Pujol",
+    "Andreas Max Ernst",
+    "Andrew D. Chisholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403978356",
+   "doi": "10.1016/j.ydbio.2024.10.008",
+   "title": "The Pax transcription factor EGL-38 links EGFR signaling to assembly of a cell type-specific apical extracellular matrix in the Caenorhabditis elegans vulva",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Helen Schmidt",
+    "Chelsea B Darwin",
+    "Meera V. Sundaram"
+   ]
+  }
+ ]
+}

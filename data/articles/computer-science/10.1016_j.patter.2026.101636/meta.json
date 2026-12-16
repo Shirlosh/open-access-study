@@ -1,0 +1,1941 @@
+{
+ "doi": "10.1016/j.patter.2026.101636",
+ "key": "10.1016_j.patter.2026.101636",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "BiomarkerKB: An integrated knowledgebase supporting biomarker-centric exploration of biomedical data",
+ "publication_date": "2026-08-17",
+ "authors": [
+  "Daniall Masood",
+  "Mariia Kim",
+  "Jeet Kiran Vora",
+  "Robel Kahsay",
+  "Patrick M. McNeely",
+  "Sean Kim",
+  "Cyrus Chun Hong Au Yeung",
+  "Sujeet Kulkarni",
+  "Darren A. Natale",
+  "Srinivasan Ramachandran",
+  "Shakti Gupta",
+  "Mano Ram Maurya",
+  "Cristian Bologa",
+  "Thomas S. DeNapoli",
+  "Vincent T. Metzger",
+  "Praveen Kumar",
+  "Nasheath Ahmed",
+  "John Erol Evangelista",
+  "Nia Lingam",
+  "Sean C. Kelly",
+  "Jorge L. Sepulveda",
+  "Avi Ma’ayan",
+  "Jonathan C. Silverstein",
+  "Deanne M. Taylor",
+  "Daniel J. Crichton",
+  "Ashish Mahabal",
+  "Jeremy J. Yang",
+  "Christophe Gerard Lambert",
+  "Shankar Subramaniam",
+  "Michael Tiemeyer",
+  "René Ranzinger",
+  "Raja Mazumder"
+ ],
+ "openalex_id": "https://openalex.org/W7203651184",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13810288",
+ "words": 11073,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Califf R.M. Biomarker definitions and their applications Exp. Biol. Med. 243 2018 213 221 10.1177/1535370217750088 PMC5813875 29405771",
+   "doi": "10.1177/1535370217750088"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Strimbu K. Tavel J.A. What are biomarkers? Curr. Opin. HIV AIDS 5 2010 463 466 10.1097/COH.0b013e32833ed177 PMC3078627 20978388",
+   "doi": "10.1097/coh.0b013e32833ed177"
+  },
+  {
+   "id": "bib3",
+   "text": "3 FDA-NIH_Biomarker_Working_Group. BEST (Biomarkers, EndpointS, and other Tools) Resource [Internet]. 2016. Food and Drug Administration (US) and National Institutes of Health (US). BEST (Biomarkers, EndpointS, and Other Tools) Resource. https://www.ncbi.nlm.nih.gov/books/NBK326791/ 27010052",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4 Zhao Q. Zhang C. Zhang W. Zhang S. Liu Q. Guo Y. Applications and challenges of biomarker-based predictive models in proactive health management Front. Public Health 13 2025 1633487 10.3389/fpubh.2025.1633487 PMC12399543 40900695",
+   "doi": "10.3389/fpubh.2025.1633487"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Sweeney S.M. Hamadeh H.K. Abrams N. Adam S.J. Brenner S. Connors D.E. Davis G.J. Fiore L. Gawel S.H. Grossman R.L. Challenges to Using Big Data in Cancer Cancer Res. 83 2023 1175 1182 10.1158/0008-5472.CAN-22-1274 PMC10102837 36625843",
+   "doi": "10.1158/0008-5472.can-22-1274"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Sun Q. Welsh K.J. Bruns D.E. Sacks D.B. Zhao Z. Inadequate Reporting of Analytical Characteristics of Biomarkers Used in Clinical Research: A Threat to Interpretation and Replication of Study Findings Clin. Chem. 65 2019 1554 1562 10.1373/clinchem.2019.309575 PMC7055667 31672858",
+   "doi": "10.1373/clinchem.2019.309575"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Alterovitz G. Dean D. Goble C. Crusoe M.R. Soiland-Reyes S. Bell A. Hayes A. Suresh A. Purkayastha A. King C.H. Enabling precision medicine via standard communication of HTS provenance, analysis, and results PLoS Biol. 16 2018 e3000099 10.1371/journal.pbio.3000099 PMC6338479 30596645",
+   "doi": "10.1371/journal.pbio.3000099"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Tamborero D. Rubio-Perez C. Deu-Pons J. Schroeder M.P. Vivancos A. Rovira A. Tusquets I. Albanell J. Rodon J. Tabernero J. Cancer Genome Interpreter annotates the biological and clinical relevance of tumor alterations Genome Med. 10 2018 25 10.1186/s13073-018-0531-8 PMC5875005 29592813",
+   "doi": "10.1186/s13073-018-0531-8"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Pérez-Granado J. Piñero J. Furlong L.I. ResMarkerDB: a database of biomarkers of response to antibody therapy in breast and colorectal cancer Database. 2019 2019 baz060 10.1093/database/baz060 PMC6551372 31169290",
+   "doi": "10.1093/database/baz060"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Tate J.G. Bamford S. Jubb H.C. Sondka Z. Beare D.M. Bindal N. Boutselakis H. Cole C.G. Creatore C. Dawson E. COSMIC: the Catalogue Of Somatic Mutations In Cancer Nucleic Acids Res. 47 2019 D941 D947 10.1093/nar/gky1015 PMC6323903 30371878",
+   "doi": "10.1093/nar/gky1015"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Jackson H. Oler E. Torres-Calzada C. Kruger R. Hira A.S. López-Hernández Y. Pandit D. Wang J. Yang K. Fatokun O. MarkerDB 2.0: a comprehensive molecular biomarker database for 2025 Nucleic Acids Res. 53 2025 D1415 D1426 10.1093/nar/gkae1056 PMC11701609 39535054",
+   "doi": "10.1093/nar/gkae1056"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Sollis E. Mosaku A. Abid A. Buniello A. Cerezo M. Gil L. Groza T. Güneş O. Hall P. Hayhurst J. The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource Nucleic Acids Res. 51 2023 D977 D985 10.1093/nar/gkac1010 PMC9825413 36350656",
+   "doi": "10.1093/nar/gkac1010"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Krysiak K. Danos A.M. Saliba J. McMichael J.F. Coffman A.C. Kiwala S. Barnell E.K. Sheta L. Grisdale C.J. Kujan L. CIViCdb 2022: evolution of an open-access cancer variant interpretation knowledgebase Nucleic Acids Res. 51 2023 D1230 D1241 10.1093/nar/gkac979 PMC9825608 36373660",
+   "doi": "10.1093/nar/gkac979"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Zhang Y. Zhou Y. Zhou Y. Yu X. Shen X. Hong Y. Zhang Y. Wang S. Mou M. Zhang J. TheMarker: a comprehensive database of therapeutic biomarkers Nucleic Acids Res. 52 2024 D1450 D1464 10.1093/nar/gkad862 PMC10767989 37850638",
+   "doi": "10.1093/nar/gkad862"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Zhang X. Li M. Ye S. Shen K. Yuan H. Bakhtyar S. Peng Q. Liu Y. Wang Y. Li M. CBD2: A functional biomarker database for colorectal cancer iMeta 3 2024 e155 10.1002/imt2.155 PMC10989088 38868513",
+   "doi": "10.1002/imt2.155"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Wu W.S. Yang T.H. Chen K.D. Lin P.H. Chen G.R. Kuo H.C. KDmarkers: A biomarker database for investigating epigenetic methylation and gene expression levels in Kawasaki disease Comput. Struct. Biotechnol. J. 20 2022 1295 1305 10.1016/j.csbj.2022.02.032 PMC8931344 35356542",
+   "doi": "10.1016/j.csbj.2022.02.032"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Ran Z. Yang J. Liu Y. Chen X. Ma Z. Wu S. Huang Y. Song Y. Gu Y. Zhao S. GlioMarker: An integrated database for knowledge exploration of diagnostic biomarkers in gliomas Front. Oncol. 12 2022 792055 10.3389/fonc.2022.792055 PMC9446481 36081550",
+   "doi": "10.3389/fonc.2022.792055"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Abbasi A. Sahlqvist A.S. Lotta L. Brosnan J.M. Vollenweider P. Giabbanelli P. Nunez D.J. Waterworth D. Scott R.A. Langenberg C. Wareham N.J. A Systematic Review of Biomarkers and Risk of Incident Type 2 Diabetes: An Overview of Epidemiological, Prediction and Aetiological Research Literature PLoS One 11 2016 e0163721 10.1371/journal.pone.0163721 PMC5082867 27788146",
+   "doi": "10.1371/journal.pone.0163721"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Ahooyi T.M. Stear B. Simmons J.A. Metzger V.T. Kumar P. Evangelista J.E. Clarke D.J.B. Xie Z. Kim H. Jenkins S.L. The Data Distillery: A Graph Framework for Semantic Integration and Querying of Biomedical Data Preprint at bioRxiv 2025 10.1101/2025.08.11.666099",
+   "doi": "10.1101/2025.08.11.666099"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Wilkinson M.D. Dumontier M. Aalbersberg I.J.J. Appleton G. Axton M. Baak A. Blomberg N. Boiten J.W. da Silva Santos L.B. Bourne P.E. The FAIR Guiding Principles for scientific data management and stewardship Sci. Data 3 2016 160018 10.1038/sdata.2016.18 PMC4792175 26978244",
+   "doi": "10.1038/sdata.2016.18"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Sud M. Fahy E. Cotter D. Azam K. Vadivelu I. Burant C. Edison A. Fiehn O. Higashi R. Nair K.S. Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools Nucleic Acids Res. 44 2016 D463 D470 10.1093/nar/gkv1042 PMC4702780 26467476",
+   "doi": "10.1093/nar/gkv1042"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Stathias V. Turner J. Koleti A. Vidovic D. Cooper D. Fazel-Najafabadi M. Pilarczyk M. Terryn R. Chung C. Umeano A. LINCS Data Portal 2.0: next generation access point for perturbation-response signatures Nucleic Acids Res. 48 2020 D431 D439 10.1093/nar/gkz1023 PMC7145650 31701147",
+   "doi": "10.1093/nar/gkz1023"
+  },
+  {
+   "id": "bib23",
+   "text": "23 York W.S. Mazumder R. Ranzinger R. Edwards N. Kahsay R. Aoki-Kinoshita K.F. Campbell M.P. Cummings R.D. Feizi T. Martin M. GlyGen: Computational and Informatics Resources for Glycoscience Glycobiology 30 2020 72 73 10.1093/glycob/cwz080 PMC7335483 31616925",
+   "doi": "10.1093/glycob/cwz080"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Honnibal M. Montani I. Van Landeghem S. Boyd A. spaCy: Industrial-Strength Natural Language Processing in Python 2020 Zenodo 10.5281/zenodo.1212303",
+   "doi": "10.5281/zenodo.1212303"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Neumann M. King D. Beltagy I. Ammar W. ScispaCy: Fast and Robust Models for Biomedical Natural Language Processing Proceedings of the 18th BioNLP Workshop and Shared Task 2019 Association for Computational Linguistics 319 327 10.18653/v1/W19-5034",
+   "doi": "10.18653/v1/w19-5034"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Qi P. Zhang Y. Zhang Y. Bolton J. Manning C.D. Stanza: A Python Natural Language Processing Toolkit for Many Human Languages Preprint at ArXiv 2020 10.48550/arXiv.2003.07082",
+   "doi": "10.48550/arxiv.2003.07082"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Dingerdissen H.M. Torcivia-Rodriguez J. Hu Y. Chang T.C. Mazumder R. Kahsay R. BioMuta and BioXpress: mutation and expression knowledgebases for cancer biomarker discovery Nucleic Acids Res. 46 2018 D1128 D1136 10.1093/nar/gkx907 PMC5753215 30053270",
+   "doi": "10.1093/nar/gkx907"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Smigielski E.M. Sirotkin K. Ward M. Sherry S.T. dbSNP: a database of single nucleotide polymorphisms Nucleic Acids Res. 28 2000 352 355 10.1093/nar/28.1.352 PMC102496 10592272",
+   "doi": "10.1093/nar/28.1.352"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Diehl A.D. Meehan T.F. Bradford Y.M. Brush M.H. Dahdul W.M. Dougall D.S. He Y. Osumi-Sutherland D. Ruttenberg A. Sarntivijai S. The Cell Ontology 2016: enhanced content, modularization, and ontology interoperability J. Biomed. Semantics 7 2016 44 10.1186/s13326-016-0088-7 PMC4932724 27377652",
+   "doi": "10.1186/s13326-016-0088-7"
+  },
+  {
+   "id": "bib30",
+   "text": "30 Malik A. Arsalan M. Moreno C. Mosquera J. Félix E. Kizilören T. Muthukrishnan V. Zdrazil B. Leach A.R. O'Boyle N.M. ChEBI: re-engineered for a sustainable future Nucleic Acids Res. 54 2026 D1768 D1778 10.1093/nar/gkaf1271 PMC12807787 41312627",
+   "doi": "10.1093/nar/gkaf1271"
+  },
+  {
+   "id": "bib31",
+   "text": "31 GTEx Consortium The GTEx Consortium atlas of genetic regulatory effects across human tissues Science 369 2020 1318 1330 10.1126/science.aaz1776 PMC7737656 32913098",
+   "doi": "10.1126/science.aaz1776"
+  },
+  {
+   "id": "bib32",
+   "text": "32 Nguyen D.T. Mathias S. Bologa C. Brunak S. Fernandez N. Gaulton A. Hersey A. Holmes J. Jensen L.J. Karlsson A. Pharos: Collating protein information to shed light on the druggable genome Nucleic Acids Res. 45 2017 D995 D1002 10.1093/nar/gkw1072 PMC5210555 27903890",
+   "doi": "10.1093/nar/gkw1072"
+  },
+  {
+   "id": "bib33",
+   "text": "33 Milacic M. Beavers D. Conley P. Gong C. Gillespie M. Griss J. Haw R. Jassal B. Matthews L. May B. The Reactome Pathway Knowledgebase 2024 Nucleic Acids Res. 52 2024 D672 D678 10.1093/nar/gkad1025 PMC10767911 37941124",
+   "doi": "10.1093/nar/gkad1025"
+  },
+  {
+   "id": "bib34",
+   "text": "34 Kim S. Chen J. Cheng T. Gindulyte A. He J. He S. Li Q. Shoemaker B.A. Thiessen P.A. Yu B. PubChem 2025 update Nucleic Acids Res. 53 2025 D1516 D1525 10.1093/nar/gkae1059 PMC11701573 39558165",
+   "doi": "10.1093/nar/gkae1059"
+  },
+  {
+   "id": "bib35",
+   "text": "35 UniProt Consortium UniProt: the Universal Protein Knowledgebase in 2025 Nucleic Acids Res. 53 2025 D609 D617 10.1093/nar/gkae1010 PMC11701636 39552041",
+   "doi": "10.1093/nar/gkae1010"
+  },
+  {
+   "id": "bib36",
+   "text": "36 Charbonneau A.L. Brady A. Czajkowski K. Aluvathingal J. Canchi S. Carter R. Chard K. Clarke D.J.B. Crabtree J. Creasy H.H. Making Common Fund data more findable: catalyzing a data ecosystem GigaScience 11 2022 giac105 10.1093/gigascience/giac105 PMC9677336 36409836",
+   "doi": "10.1093/gigascience/giac105"
+  },
+  {
+   "id": "bib37",
+   "text": "37 Unni D.R. Moxon S.A.T. Bada M. Brush M. Bruskiewich R. Caufield J.H. Clemons P.A. Dancik V. Dumontier M. Fecho K. Biolink Model: A universal schema for knowledge graphs in clinical, biomedical, and translational science Clin. Transl. Sci. 15 2022 1848 1855 10.1111/cts.13302 PMC9372416 36125173",
+   "doi": "10.1111/cts.13302"
+  },
+  {
+   "id": "bib60",
+   "text": "38 Natale D.A. Arighi C.N. Blake J.A. Bona J. Chen C. Chen S.C. Christie K.R. Cowart J. D’Eustachio P. Diehl A.D. Drabkin H.J. Duncan W.D. Huang H. Ren J. Ross K. Ruttenberg A. Shamovsky V. Smith B. Wang Q. Zhang J. El-Sayed A. Wu C.H. Protein Ontology (PRO): enhancing and scaling up the representation of protein entities Nucleic Acids Res 45 2017 D339 D346 10.1093/nar/gkw1075 PMC5210558 27899649",
+   "doi": "10.1093/nar/gkw1075"
+  },
+  {
+   "id": "bib38",
+   "text": "39 Evangelista J.E. Lutsky A.D. Byrd A.I. Clarke D.J.B. Prabhakaran A. Jenkins S.L. Ma'ayan A. Creating an Interactive Web Interface for Networks Stored in Knowledge Graph Databases Curr. Protoc. 5 2025 e70200 10.1002/cpz1.70200 PMC12439869 40956607",
+   "doi": "10.1002/cpz1.70200"
+  },
+  {
+   "id": "bib39",
+   "text": "40 Raphael J. Lefebvre C. Allan A. Helou J. Boldt G. Vandenberg T. Blanchette P.S. Everolimus in Advanced Breast Cancer: A Systematic Review and Meta-analysis Target. Oncol. 15 2020 723 732 10.1007/s11523-020-00770-6 33151471",
+   "doi": "10.1007/s11523-020-00770-6"
+  },
+  {
+   "id": "bib40",
+   "text": "41 Bisht A. Avinash D. Sahu K.K. Patel P. Das Gupta G. Kurmi B.D. A comprehensive review on doxorubicin: mechanisms, toxicity, clinical trials, combination therapies and nanoformulations in breast cancer Drug Deliv. Transl. Res. 15 2025 102 133 10.1007/s13346-024-01648-0 38884850",
+   "doi": "10.1007/s13346-024-01648-0"
+  },
+  {
+   "id": "bib41",
+   "text": "42 Abu Samaan T.M. Samec M. Liskova A. Kubatka P. Büsselberg D. Paclitaxel's Mechanistic and Clinical Effects on Breast Cancer Biomolecules 9 2019 789 10.3390/biom9120789 PMC6995578 31783552",
+   "doi": "10.3390/biom9120789"
+  },
+  {
+   "id": "bib42",
+   "text": "43 Speth P.A. van Hoesel Q.G. Haanen C. Clinical pharmacokinetics of doxorubicin Clin. Pharmacokinet. 15 1988 15 31 10.2165/00003088-198815010-00002 3042244",
+   "doi": "10.2165/00003088-198815010-00002"
+  },
+  {
+   "id": "bib43",
+   "text": "44 Falkowski S. Woillard J.B. Therapeutic Drug Monitoring of Everolimus in Oncology: Evidences and Perspectives Ther. Drug Monit. 41 2019 568 574 10.1097/FTD.0000000000000628 30913132",
+   "doi": "10.1097/ftd.0000000000000628"
+  },
+  {
+   "id": "bib44",
+   "text": "45 Lai C. Cole D.E. Steinberg S.M. Lucas N. Dombi E. Melani C. Roschewski M. Balis F. Widemann B.C. Wilson W.H. Doxorubicin pharmacokinetics and toxicity in patients with aggressive lymphoma and hepatic impairment Blood Adv. 7 2023 529 532 10.1182/bloodadvances.2022007431 PMC9979767 35882475",
+   "doi": "10.1182/bloodadvances.2022007431"
+  },
+  {
+   "id": "bib45",
+   "text": "46 Dingerdissen H.M. Vora J. Cauley E. Bell A. King C.H. Mazumder R. Differential expression of glycosyltransferases identified through comprehensive pan-cancer analysis Preprint at Biorxiv 2021 10.1101/2021.06.15.448506",
+   "doi": "10.1101/2021.06.15.448506"
+  },
+  {
+   "id": "bib46",
+   "text": "47 Yang H.Y. Shen J.X. Wang Y. Liu Y. Shen D.Y. Quan S. Tankyrase Promotes Aerobic Glycolysis and Proliferation of Ovarian Cancer through Activation of Wnt/beta-Catenin Signaling Biomed Res. Int. 2019 2019 2686340 10.1155/2019/2686340 PMC6402242 30915350",
+   "doi": "10.1155/2019/2686340"
+  },
+  {
+   "id": "bib47",
+   "text": "48 Gogate N. Lyman D. Bell A. Cauley E. Crandall K.A. Joseph A. Kahsay R. Natale D.A. Schriml L.M. Sen S. Mazumder R. COVID-19 biomarkers and their overlap with comorbidities in a disease biomarker data model Brief. Bioinform. 22 2021 bbab191 10.1093/bib/bbab191 PMC8195003 34015823",
+   "doi": "10.1093/bib/bbab191"
+  },
+  {
+   "id": "bib48",
+   "text": "49 Lyman D. Natale D. Schriml L. Anton K. Crichton D.C. Mazumder R. Analysis of Biomarker Data Towards Development of a Molecular Biomarker Ontology Proceedings of the International Conference on Biomedical Ontologies 2021 (CEUR Workshop Proceedings) 2021 https://ceur-ws.org/Vol-3073/paper13.pdf",
+   "doi": ""
+  },
+  {
+   "id": "bib49",
+   "text": "50 Lyman D.F. Bell A. Black A. Dingerdissen H. Cauley E. Gogate N. Liu D. Joseph A. Kahsay R. Crichton D.J. Modeling and integration of N-glycan biomarkers in a comprehensive biomarker data model Glycobiology 32 2022 855 870 10.1093/glycob/cwac046 PMC9487899 35925813",
+   "doi": "10.1093/glycob/cwac046"
+  },
+  {
+   "id": "bib50",
+   "text": "51 Dingerdissen H.M. Bastian F. Vijay-Shanker K. Robinson-Rechavi M. Bell A. Gogate N. Gupta S. Holmes E. Kahsay R. Keeney J. OncoMX: A Knowledgebase for Exploring Cancer Biomarkers in the Context of Related Cancer and Healthy Data JCO Clin. Cancer Inform. 4 2020 210 220 10.1200/CCI.19.00117 PMC7101249 32142370",
+   "doi": "10.1200/cci.19.00117"
+  },
+  {
+   "id": "bib51",
+   "text": "52 Ochoa D. Hercules A. Carmona M. Suveges D. Baker J. Malangone C. Lopez I. Miranda A. Cruz-Castillo C. Fumis L. The next-generation Open Targets Platform: reimagined, redesigned, rebuilt Nucleic Acids Res. 51 2023 D1353 D1359 10.1093/nar/gkac1046 PMC9825572 36399499",
+   "doi": "10.1093/nar/gkac1046"
+  },
+  {
+   "id": "bib52",
+   "text": "53 Landrum M.J. Chitipiralla S. Brown G.R. Chen C. Gu B. Hart J. Hoffman D. Jang W. Kaur K. Liu C. ClinVar: improvements to accessing data Nucleic Acids Res. 48 2020 D835 D844 10.1093/nar/gkz972 PMC6943040 31777943",
+   "doi": "10.1093/nar/gkz972"
+  },
+  {
+   "id": "bib53",
+   "text": "54 Chakravarty D. Gao J. Phillips S.M. Kundra R. Zhang H. Wang J. Rudolph J.E. Yaeger R. Soumerai T. Nissan M.H. OncoKB: A Precision Oncology Knowledge Base JCO Precis. Oncol. 1, 1-16 2017 10.1200/PO.17.00011 PMC5586540 28890946",
+   "doi": "10.1200/po.17.00011"
+  },
+  {
+   "id": "bib54",
+   "text": "55 Simonyan V. Goecks J. Mazumder R. Biocompute Objects-A Step towards Evaluation and Validation of Biomedical Scientific Computations PDA J. Pharm. Sci. Technol. 71 2017 136 146 10.5731/pdajpst.2016.006734 PMC5510742 27974626",
+   "doi": "10.5731/pdajpst.2016.006734"
+  },
+  {
+   "id": "bib55",
+   "text": "56 Srivastava S. Wagner P.D. The Early Detection Research Network: A National Infrastructure to Support the Discovery, Development, and Validation of Cancer Biomarkers Cancer Epidemiol. Biomarkers Prev. 29 2020 2401 2410 10.1158/1055-9965.EPI-20-0237 PMC11106613 32357955",
+   "doi": "10.1158/1055-9965.epi-20-0237"
+  },
+  {
+   "id": "bib56",
+   "text": "57 Roberts R.J. PubMed Central: The GenBank of the published literature Proc. Natl. Acad. Sci. USA 98 2001 381 382 10.1073/pnas.98.2.381 PMC33354 11209037",
+   "doi": "10.1073/pnas.98.2.381"
+  },
+  {
+   "id": "bib57",
+   "text": "58 Clarke D.J.B. Marino G.B. Deng E.Z. Xie Z. Evangelista J.E. Ma'ayan A. Rummagene: massive mining of gene sets from supporting materials of biomedical research publications Commun. Biol. 7 2024 482 10.1038/s42003-024-06177-7 PMC11032387 38643247",
+   "doi": "10.1038/s42003-024-06177-7"
+  },
+  {
+   "id": "bib58",
+   "text": "59 Fahy E. Subramaniam S. RefMet: a reference nomenclature for metabolomics Nat. Methods 17 2020 1173 1174 10.1038/s41592-020-01009-y 33199890",
+   "doi": "10.1038/s41592-020-01009-y"
+  },
+  {
+   "id": "bib59",
+   "text": "60 BiomarkerKB Knowledgebase BiomarkerKB All Datasets V 3.2.2 (June 22, 2026) 2026 figshare 10.6084/m9.figshare.32775033.v1",
+   "doi": "10.6084/m9.figshare.32775033.v1"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101636_bib1",
+   "doi": "10.1177/1535370217750088",
+   "author": "Califf",
+   "year": "2018",
+   "title": "Biomarker definitions and their applications",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101636_bib2",
+   "doi": "10.1097/coh.0b013e32833ed177",
+   "author": "Strimbu",
+   "year": "2010",
+   "title": "What are biomarkers?",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101636_bib3",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "FDA-NIH_Biomarker_Working_Group. BEST (Biomarkers, EndpointS, and other Tools) Resource [Internet]. 2016. Food and Drug Administration (US) and National Institutes of Health (US). BEST (Biomarkers, EndpointS, and Other Tools) Resource. https://www.ncbi.nlm.nih.gov/books/NBK326791/"
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101636_bib4",
+   "doi": "",
+   "author": "Zhao",
+   "year": "2025",
+   "title": "Applications and challenges of biomarker-based predictive models in proactive health management",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101636_bib5",
+   "doi": "10.1158/0008-5472.can-22-1274",
+   "author": "Sweeney",
+   "year": "2023",
+   "title": "Challenges to Using Big Data in Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101636_bib6",
+   "doi": "10.1373/clinchem.2019.309575",
+   "author": "Sun",
+   "year": "2019",
+   "title": "Inadequate Reporting of Analytical Characteristics of Biomarkers Used in Clinical Research: A Threat to Interpretation and Replication of Study Findings",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101636_bib7",
+   "doi": "10.1371/journal.pbio.3000099",
+   "author": "Alterovitz",
+   "year": "2018",
+   "title": "Enabling precision medicine via standard communication of HTS provenance, analysis, and results",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101636_bib8",
+   "doi": "10.1186/s13073-018-0531-8",
+   "author": "Tamborero",
+   "year": "2018",
+   "title": "Cancer Genome Interpreter annotates the biological and clinical relevance of tumor alterations",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101636_bib9",
+   "doi": "10.1093/database/baz060",
+   "author": "Pérez-Granado",
+   "year": "2019",
+   "title": "ResMarkerDB: a database of biomarkers of response to antibody therapy in breast and colorectal cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101636_bib10",
+   "doi": "10.1093/nar/gky1015",
+   "author": "Tate",
+   "year": "2019",
+   "title": "COSMIC: the Catalogue Of Somatic Mutations In Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101636_bib11",
+   "doi": "10.1093/nar/gkae1056",
+   "author": "Jackson",
+   "year": "2025",
+   "title": "MarkerDB 2.0: a comprehensive molecular biomarker database for 2025",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101636_bib12",
+   "doi": "10.1093/nar/gkac1010",
+   "author": "Sollis",
+   "year": "2023",
+   "title": "The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101636_bib13",
+   "doi": "10.1093/nar/gkac979",
+   "author": "Krysiak",
+   "year": "2023",
+   "title": "CIViCdb 2022: evolution of an open-access cancer variant interpretation knowledgebase",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101636_bib14",
+   "doi": "10.1093/nar/gkad862",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "TheMarker: a comprehensive database of therapeutic biomarkers",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101636_bib15",
+   "doi": "10.1002/imt2.155",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "CBD2: A functional biomarker database for colorectal cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101636_bib16",
+   "doi": "10.1016/j.csbj.2022.02.032",
+   "author": "Wu",
+   "year": "2022",
+   "title": "KDmarkers: A biomarker database for investigating epigenetic methylation and gene expression levels in Kawasaki disease",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101636_bib17",
+   "doi": "10.3389/fonc.2022.792055",
+   "author": "Ran",
+   "year": "2022",
+   "title": "GlioMarker: An integrated database for knowledge exploration of diagnostic biomarkers in gliomas",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101636_bib18",
+   "doi": "10.1371/journal.pone.0163721",
+   "author": "Abbasi",
+   "year": "2016",
+   "title": "A Systematic Review of Biomarkers and Risk of Incident Type 2 Diabetes: An Overview of Epidemiological, Prediction and Aetiological Research Literature",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101636_bib19",
+   "doi": "",
+   "author": "Ahooyi",
+   "year": "2025",
+   "title": "The Data Distillery: A Graph Framework for Semantic Integration and Querying of Biomedical Data",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101636_bib20",
+   "doi": "10.1038/sdata.2016.18",
+   "author": "Wilkinson",
+   "year": "2016",
+   "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101636_bib21",
+   "doi": "10.1093/nar/gkv1042",
+   "author": "Sud",
+   "year": "2016",
+   "title": "Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101636_bib22",
+   "doi": "10.1093/nar/gkz1023",
+   "author": "Stathias",
+   "year": "2020",
+   "title": "LINCS Data Portal 2.0: next generation access point for perturbation-response signatures",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101636_bib23",
+   "doi": "10.1093/glycob/cwz080",
+   "author": "York",
+   "year": "2020",
+   "title": "GlyGen: Computational and Informatics Resources for Glycoscience",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101636_bib24",
+   "doi": "",
+   "author": "Honnibal",
+   "year": "2020",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101636_bib25",
+   "doi": "",
+   "author": "Neumann",
+   "year": "2019",
+   "title": "ScispaCy: Fast and Robust Models for Biomedical Natural Language Processing",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101636_bib26",
+   "doi": "",
+   "author": "Qi",
+   "year": "2020",
+   "title": "Stanza: A Python Natural Language Processing Toolkit for Many Human Languages",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101636_bib27",
+   "doi": "10.1093/nar/gkx907",
+   "author": "Dingerdissen",
+   "year": "2018",
+   "title": "BioMuta and BioXpress: mutation and expression knowledgebases for cancer biomarker discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101636_bib28",
+   "doi": "10.1093/nar/28.1.352",
+   "author": "Smigielski",
+   "year": "2000",
+   "title": "dbSNP: a database of single nucleotide polymorphisms",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101636_bib29",
+   "doi": "10.1186/s13326-016-0088-7",
+   "author": "Diehl",
+   "year": "2016",
+   "title": "The Cell Ontology 2016: enhanced content, modularization, and ontology interoperability",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101636_bib30",
+   "doi": "10.1093/nar/gkaf1271",
+   "author": "Malik",
+   "year": "2026",
+   "title": "ChEBI: re-engineered for a sustainable future",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101636_bib31",
+   "doi": "10.1126/science.aaz1776",
+   "author": "",
+   "year": "2020",
+   "title": "The GTEx Consortium atlas of genetic regulatory effects across human tissues",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101636_bib32",
+   "doi": "10.1093/nar/gkw1072",
+   "author": "Nguyen",
+   "year": "2017",
+   "title": "Pharos: Collating protein information to shed light on the druggable genome",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101636_bib33",
+   "doi": "10.1093/nar/gkad1025",
+   "author": "Milacic",
+   "year": "2024",
+   "title": "The Reactome Pathway Knowledgebase 2024",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101636_bib34",
+   "doi": "10.1093/nar/gkae1059",
+   "author": "Kim",
+   "year": "2025",
+   "title": "PubChem 2025 update",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101636_bib35",
+   "doi": "10.1093/nar/gkae1010",
+   "author": "",
+   "year": "2025",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2025",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101636_bib36",
+   "doi": "10.1093/gigascience/giac105",
+   "author": "Charbonneau",
+   "year": "2022",
+   "title": "Making Common Fund data more findable: catalyzing a data ecosystem",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101636_bib37",
+   "doi": "10.1111/cts.13302",
+   "author": "Unni",
+   "year": "2022",
+   "title": "Biolink Model: A universal schema for knowledge graphs in clinical, biomedical, and translational science",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101636_bib60",
+   "doi": "10.1093/nar/gkw1075",
+   "author": "Natale",
+   "year": "2017",
+   "title": "Protein Ontology (PRO): enhancing and scaling up the representation of protein entities",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.patter.2026.101636_bib38",
+   "doi": "10.1002/cpz1.70200",
+   "author": "Evangelista",
+   "year": "2025",
+   "title": "Creating an Interactive Web Interface for Networks Stored in Knowledge Graph Databases",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.patter.2026.101636_bib39",
+   "doi": "10.1007/s11523-020-00770-6",
+   "author": "Raphael",
+   "year": "2020",
+   "title": "Everolimus in Advanced Breast Cancer: A Systematic Review and Meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.patter.2026.101636_bib40",
+   "doi": "10.1007/s13346-024-01648-0",
+   "author": "Bisht",
+   "year": "2025",
+   "title": "A comprehensive review on doxorubicin: mechanisms, toxicity, clinical trials, combination therapies and nanoformulations in breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.patter.2026.101636_bib41",
+   "doi": "10.3390/biom9120789",
+   "author": "Abu Samaan",
+   "year": "2019",
+   "title": "Paclitaxel's Mechanistic and Clinical Effects on Breast Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.patter.2026.101636_bib42",
+   "doi": "10.2165/00003088-198815010-00002",
+   "author": "Speth",
+   "year": "1988",
+   "title": "Clinical pharmacokinetics of doxorubicin",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.patter.2026.101636_bib43",
+   "doi": "10.1097/ftd.0000000000000628",
+   "author": "Falkowski",
+   "year": "2019",
+   "title": "Therapeutic Drug Monitoring of Everolimus in Oncology: Evidences and Perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.patter.2026.101636_bib44",
+   "doi": "10.1182/bloodadvances.2022007431",
+   "author": "Lai",
+   "year": "2023",
+   "title": "Doxorubicin pharmacokinetics and toxicity in patients with aggressive lymphoma and hepatic impairment",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.patter.2026.101636_bib45",
+   "doi": "",
+   "author": "Dingerdissen",
+   "year": "2021",
+   "title": "Differential expression of glycosyltransferases identified through comprehensive pan-cancer analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.patter.2026.101636_bib46",
+   "doi": "",
+   "author": "Yang",
+   "year": "2019",
+   "title": "Tankyrase Promotes Aerobic Glycolysis and Proliferation of Ovarian Cancer through Activation of Wnt/beta-Catenin Signaling",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.patter.2026.101636_bib47",
+   "doi": "10.1093/bib/bbab191",
+   "author": "Gogate",
+   "year": "2021",
+   "title": "COVID-19 biomarkers and their overlap with comorbidities in a disease biomarker data model",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.patter.2026.101636_bib48",
+   "doi": "",
+   "author": "Lyman",
+   "year": "2021",
+   "title": "Analysis of Biomarker Data Towards Development of a Molecular Biomarker Ontology",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.patter.2026.101636_bib49",
+   "doi": "",
+   "author": "Lyman",
+   "year": "2022",
+   "title": "Modeling and integration of N-glycan biomarkers in a comprehensive biomarker data model",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.patter.2026.101636_bib50",
+   "doi": "10.1200/cci.19.00117",
+   "author": "Dingerdissen",
+   "year": "2020",
+   "title": "OncoMX: A Knowledgebase for Exploring Cancer Biomarkers in the Context of Related Cancer and Healthy Data",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.patter.2026.101636_bib51",
+   "doi": "10.1093/nar/gkac1046",
+   "author": "Ochoa",
+   "year": "2023",
+   "title": "The next-generation Open Targets Platform: reimagined, redesigned, rebuilt",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.patter.2026.101636_bib52",
+   "doi": "10.1093/nar/gkz972",
+   "author": "Landrum",
+   "year": "2020",
+   "title": "ClinVar: improvements to accessing data",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.patter.2026.101636_bib53",
+   "doi": "10.1200/po.17.00011",
+   "author": "Chakravarty",
+   "year": "2017",
+   "title": "OncoKB: A Precision Oncology Knowledge Base",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.patter.2026.101636_bib54",
+   "doi": "10.5731/pdajpst.2016.006734",
+   "author": "Simonyan",
+   "year": "2017",
+   "title": "Biocompute Objects-A Step towards Evaluation and Validation of Biomedical Scientific Computations",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.patter.2026.101636_bib55",
+   "doi": "10.1158/1055-9965.epi-20-0237",
+   "author": "Srivastava",
+   "year": "2020",
+   "title": "The Early Detection Research Network: A National Infrastructure to Support the Discovery, Development, and Validation of Cancer Biomarkers",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.patter.2026.101636_bib56",
+   "doi": "10.1073/pnas.98.2.381",
+   "author": "Roberts",
+   "year": "2001",
+   "title": "PubMed Central: The GenBank of the published literature",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.patter.2026.101636_bib57",
+   "doi": "10.1038/s42003-024-06177-7",
+   "author": "Clarke",
+   "year": "2024",
+   "title": "Rummagene: massive mining of gene sets from supporting materials of biomedical research publications",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.patter.2026.101636_bib58",
+   "doi": "10.1038/s41592-020-01009-y",
+   "author": "Fahy",
+   "year": "2020",
+   "title": "RefMet: a reference nomenclature for metabolomics",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.patter.2026.101636_bib59",
+   "doi": "",
+   "author": "",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2302501749",
+   "doi": "10.1038/sdata.2016.18",
+   "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mark D. Wilkinson",
+    "Michel Dumontier",
+    "IJsbrand Jan Aalbersberg",
+    "Gabrielle Appleton",
+    "Myles Axton",
+    "Arie Baak",
+    "Niklas Blomberg",
+    "Jan‐Willem Boiten",
+    "Luiz Olavo Bonino da Silva Santos",
+    "Philip E. Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133859624",
+   "doi": "10.1126/science.aaz1776",
+   "title": "The GTEx Consortium atlas of genetic regulatory effects across human tissues",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "François Aguet",
+    "Shankara K. Anand",
+    "Kristin Ardlie",
+    "Stacey Gabriel",
+    "Gad A. Getz",
+    "Aaron P. Graubert",
+    "Kane Hadley",
+    "Robert E. Handsaker",
+    "Katherine H Huang",
+    "Seva Kashin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2898789672",
+   "doi": "10.1093/nar/gky1015",
+   "title": "COSMIC: the Catalogue Of Somatic Mutations In Cancer",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John G. Tate",
+    "Sally Bamford",
+    "Harry C. Jubb",
+    "Zbysław Sońdka",
+    "David M. Beare",
+    "Nidhi Bindal",
+    "Harry Boutselakis",
+    "Charlotte G. Cole",
+    "Celestino Creatore",
+    "Elisabeth Dawson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980541833",
+   "doi": "10.1097/coh.0b013e32833ed177",
+   "title": "What are biomarkers?",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kyle Strimbu",
+    "Jorge A. Tavel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037109418",
+   "doi": "10.18653/v1/2020.acl-demos.14",
+   "title": "Stanza: A Python Natural Language Processing Toolkit for Many Human Languages",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Peng Qi",
+    "Yuhao Zhang",
+    "Yuhui Zhang",
+    "Jason Bolton",
+    "Christopher D. Manning"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2614443510",
+   "doi": "10.1200/po.17.00011",
+   "title": "OncoKB: A Precision Oncology Knowledge Base",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Debyani Chakravarty",
+    "Jianjiong Gao",
+    "Sarah M. Phillips",
+    "Ritika Kundra",
+    "Hongxin Zhang",
+    "Jiaojiao Wang",
+    "Julia E. Rudolph",
+    "Rona D. Yaeger",
+    "Tara E. Soumerai",
+    "Moriah H. Nissan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388539829",
+   "doi": "10.1093/nar/gkad1025",
+   "title": "The Reactome Pathway Knowledgebase 2024",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marija Orlic-Milacic",
+    "Deidre Beavers",
+    "Patrick Conley",
+    "Chuqiao Gong",
+    "Marc E. Gillespie",
+    "Johannes Griss",
+    "Robin Haw",
+    "Bijay Jassal",
+    "Lisa R. Matthews",
+    "Bruce May"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789662105",
+   "doi": "10.1177/1535370217750088",
+   "title": "Biomarker definitions and their applications",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert M. Califf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308616307",
+   "doi": "10.1093/nar/gkac1010",
+   "title": "The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elliot Sollis",
+    "Abayomi Mosaku",
+    "Ala Abid",
+    "Annalisa Buniello",
+    "María Cerezo",
+    "Laurent Gil",
+    "Tudor Groza",
+    "Osman Güneş",
+    "Peggy Hall",
+    "James D. Hayhurst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2915623326",
+   "doi": "10.18653/v1/w19-5034",
+   "title": "ScispaCy: Fast and Robust Models for Biomedical Natural Language Processing",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mark Neumann",
+    "Daniel King",
+    "Iz Beltagy",
+    "Waleed Ammar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1960974681",
+   "doi": "10.1093/nar/gkv1042",
+   "title": "Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manish Sud",
+    "Eoin Fahy",
+    "Dawn Cotter",
+    "Kenan Azam",
+    "Ilango Vadivelu",
+    "Charles Burant",
+    "Arthur S. Edison",
+    "Oliver Fiehn",
+    "Richard M. Higashi",
+    "K. Sreekumaran Nair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990435446",
+   "doi": "10.1093/nar/gkz972",
+   "title": "ClinVar: improvements to accessing data",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Melissa Landrum",
+    "Shanmuga Chitipiralla",
+    "Garth Brown",
+    "Chao Chen",
+    "Baoshan Gu",
+    "Jennifer Anne Hart",
+    "Douglas C. Hoffman",
+    "Wonhee Jang",
+    "Kuljeet Kaur",
+    "Chunlei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2805978167",
+   "doi": "10.7171/jbt.18-2902-002",
+   "title": "The Cellosaurus, a Cell-Line Knowledge Resource",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Amos Bairoch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100428244",
+   "doi": "10.1093/nar/28.1.352",
+   "title": "dbSNP: a database of single nucleotide polymorphisms",
+   "year": 2000,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth M. Smigielski",
+    "K Sirotkin",
+    "M Ward",
+    "S T Sherry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2991274658",
+   "doi": "10.3390/biom9120789",
+   "title": "Paclitaxel’s Mechanistic and Clinical Effects on Breast Cancer",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tala M. Abu Samaan",
+    "Marek Samec",
+    "Alena Líšková",
+    "Peter Kubatka",
+    "Dietrich Büsselberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949492942",
+   "doi": "10.1186/s13073-018-0531-8",
+   "title": "Cancer Genome Interpreter annotates the biological and clinical relevance of tumor alterations",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Tamborero",
+    "Carlota Rubio-Pérez",
+    "Jordi Deu-Pons",
+    "Michael P. Schroeder",
+    "Ana P. Vivancos",
+    "Ana Rovira",
+    "Ignasi Tusquets",
+    "Joan Albanell",
+    "Jordi Ahnert Rodon",
+    "Josep M. Tabernero"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309306035",
+   "doi": "10.1093/nar/gkac1046",
+   "title": "The next-generation Open Targets Platform: reimagined, redesigned, rebuilt",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Ochoa",
+    "Andrew Hercules",
+    "Miguel Carmona",
+    "Dániel Süveges",
+    "Jarrod Baker",
+    "Cinzia Malangone",
+    "Irene López",
+    "Alfredo Miranda",
+    "Carlos Cruz-Castillo",
+    "Luca Fumis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2070005495",
+   "doi": "10.2165/00003088-198815010-00002",
+   "title": "Clinical Pharmacokinetics of Doxorubicin",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul A. J. Speth",
+    "Quirinus G.C.M. van Hoesel",
+    "C. Haanen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2462007197",
+   "doi": "10.1186/s13326-016-0088-7",
+   "title": "The Cell Ontology 2016: enhanced content, modularization, and ontology interoperability",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alexander D. Diehl",
+    "Terrence F. Meehan",
+    "Yvonne M. Bradford",
+    "Matthew Brush",
+    "Wasila Dahdul",
+    "David S. Dougall",
+    "Yongqun Oliver He",
+    "David Osumi-Sutherland",
+    "Alan Ruttenberg",
+    "Sirarat Sarntivijai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2558366645",
+   "doi": "10.1093/nar/gkw1072",
+   "title": "Pharos: Collating protein information to shed light on the druggable genome",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ðắc-Trung Nguyễn",
+    "Stephen L. Mathias",
+    "Cristian Bologa",
+    "Søren Brunak",
+    "Nicolas Fernandez",
+    "Anna Gaulton",
+    "Anne Hersey",
+    "Jayme Holmes",
+    "Lars Juhl Jensen",
+    "Anneli Karlsson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281704579",
+   "doi": "10.1111/cts.13302",
+   "title": "Biolink Model: A universal schema for knowledge graphs in clinical, biomedical, and translational science",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Deepak Unni",
+    "Sierra A. Taylor Moxon",
+    "Michael A. Bada",
+    "Matthew Brush",
+    "Richard Bruskiewich",
+    "John Harry Caufield",
+    "Paul A. Clemons",
+    "Vlado Dančík",
+    "Michel Dumontier",
+    "Karamarie Fecho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2029017735",
+   "doi": "10.1073/pnas.98.2.381",
+   "title": "PubMed Central: The GenBank of the published literature",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard John Roberts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2981114078",
+   "doi": "10.1093/glycob/cwz080",
+   "title": "GlyGen: Computational and Informatics Resources for Glycoscience",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "William S. York",
+    "Raja Mazumder",
+    "René Ranzinger",
+    "Nathan J Edwards",
+    "Robel Kahsay",
+    "Kiyoko Flora Aoki-Kinoshita",
+    "Matthew P. Campbell",
+    "Richard D. Cummings",
+    "Ten Feizi",
+    "Maria Jesus Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984998864",
+   "doi": "10.1093/nar/gkz1023",
+   "title": "LINCS Data Portal 2.0: next generation access point for perturbation-response signatures",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vasileios Stathias",
+    "John Turner",
+    "Amar Koleti",
+    "Dušica Vidović",
+    "Daniel J. Cooper",
+    "Mehdi Fazel‐Najafabadi",
+    "Marcin Pilarczyk",
+    "Raymond Terryn",
+    "Caty Chung",
+    "Afoma C. Umeano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105594762",
+   "doi": "10.1038/s41592-020-01009-y",
+   "title": "RefMet: a reference nomenclature for metabolomics",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eoin Fahy",
+    "Shankar Subramaniam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4315435576",
+   "doi": "10.1158/0008-5472.can-22-1274",
+   "title": "Challenges to Using Big Data in Cancer",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shawn M. Sweeney",
+    "Hisham K. Hamadeh",
+    "Natalie Abrams",
+    "Stacey J. Adam",
+    "Sara Brenner",
+    "Dana E. Connors",
+    "Gerard J. Davis",
+    "Louis D. Fiore",
+    "Susan H. Gawel",
+    "Robert L. Grossman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387729281",
+   "doi": "10.1093/nar/gkad862",
+   "title": "TheMarker: a comprehensive database of therapeutic biomarkers",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yintao Zhang",
+    "Ying Zhou",
+    "Yuan Zhou",
+    "Xinyuan Yu",
+    "Xinyi Shen",
+    "Yanfeng Hong",
+    "Yuxin Zhang",
+    "Shanshan Wang",
+    "Minjie Mou",
+    "Jinsong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2557399158",
+   "doi": "10.1093/nar/gkw1075",
+   "title": "Protein Ontology (PRO): enhancing and scaling up the representation of protein entities",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Darren A. Natale",
+    "Cecilia N. Arighi",
+    "Judith A. Blake",
+    "Jonathan P. Bona",
+    "Chuming Chen",
+    "Sheng‐Chih Chen",
+    "Karen Christie",
+    "Julie E. Cowart",
+    "Peter D’Eustachio",
+    "Alexander D. Diehl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2762091108",
+   "doi": "10.1093/nar/gkx907",
+   "title": "BioMuta and BioXpress: mutation and expression knowledgebases for cancer biomarker discovery",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hayley Dingerdissen",
+    "John Torcivia-Rodriguez",
+    "Yu Hu",
+    "Ting-Chia Chang",
+    "Raja Mazumder",
+    "Robel Kahsay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095652813",
+   "doi": "10.1093/nar/gkaa947",
+   "title": "The international glycan repository GlyTouCan version 3.0",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Akihiro Fujita",
+    "Nobuyuki P. Aoki",
+    "Daisuke Shinmachi",
+    "Masaaki Matsubara",
+    "Shinichiro Tsuchiya",
+    "Masaaki Shiota",
+    "Tamiko Ono",
+    "Issaku Yamada",
+    "Kiyoko Flora Aoki-Kinoshita"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394976547",
+   "doi": "10.1038/s42003-024-06177-7",
+   "title": "Rummagene: massive mining of gene sets from supporting materials of biomedical research publications",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. B. Clarke",
+    "Giacomo B. Marino",
+    "Eden Z. Deng",
+    "Zhuorui Xie",
+    "John Erol Evangelista",
+    "Avi Ma’ayan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2546223835",
+   "doi": "10.1371/journal.pone.0163721",
+   "title": "A Systematic Review of Biomarkers and Risk of Incident Type 2 Diabetes: An Overview of Epidemiological, Prediction and Aetiological Research Literature",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ali Abbasi",
+    "Anna‐Stina Sahlqvist",
+    "Luca Andrea Lotta",
+    "Julia M. Brosnan",
+    "Péter Vollenweider",
+    "Philippe J. Giabbanelli",
+    "Derek J. Nunez",
+    "Dawn M. Waterworth",
+    "Robert A. Scott",
+    "Claudia Langenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308957884",
+   "doi": "10.1093/nar/gkac979",
+   "title": "CIViCdb 2022: evolution of an open-access cancer variant interpretation knowledgebase",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kilannin Krysiak",
+    "Arpad M. Danos",
+    "Jason Saliba",
+    "Joshua F. McMichael",
+    "Adam C. Coffman",
+    "Susanna Kiwala",
+    "Erica Kay Barnell",
+    "Lana M. Sheta",
+    "Cameron J. Grisdale",
+    "Lynzey Kujan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010327427",
+   "doi": "10.1200/cci.19.00117",
+   "title": "OncoMX: A Knowledgebase for Exploring Cancer Biomarkers in the Context of Related Cancer and Healthy Data",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hayley Dingerdissen",
+    "Frederic Bastian",
+    "K. Vijay‐Shanker",
+    "Marc Robinson‐Rechavi",
+    "Amanda L. Bell",
+    "Nikhita Gogate",
+    "Samir Gupta",
+    "Evan Holmes",
+    "Robel Kahsay",
+    "Jonathon Keeney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2567253780",
+   "doi": "10.5731/pdajpst.2016.006734",
+   "title": "Biocompute Objects—A Step towards Evaluation and Validation of Biomedical Scientific Computations",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vahan V. Simonyan",
+    "Jeremy Goecks",
+    "Raja Mazumder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2917597984",
+   "doi": "10.1155/2019/2686340",
+   "title": "Tankyrase Promotes Aerobic Glycolysis and Proliferation of Ovarian Cancer through Activation of Wnt/β-Catenin Signaling",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hongyi Yang",
+    "Jin-Xing Shen",
+    "Yi Wang",
+    "Yu Liu",
+    "Dong‐Yan Shen",
+    "Song Quan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951097674",
+   "doi": "10.1371/journal.pbio.3000099",
+   "title": "Enabling precision medicine via standard communication of HTS provenance, analysis, and results",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gil Alterovitz",
+    "Dennis A. Dean",
+    "Carole Goble",
+    "Michael Robin Crusoe",
+    "Stian Soiland‐Reyes",
+    "Amanda L. Bell",
+    "Anais Hayes",
+    "Anita Suresh",
+    "Anjan Purkayastha",
+    "Charles H. King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309669662",
+   "doi": "10.1093/gigascience/giac105",
+   "title": "Making Common Fund data more findable: catalyzing a data ecosystem",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amanda L. Charbonneau",
+    "Arthur Brady",
+    "Karl Czajkowski",
+    "Jain Aluvathingal",
+    "Saranya Canchi",
+    "Robert Carter",
+    "Kyle Chard",
+    "Daniel J. B. Clarke",
+    "Jonathan Crabtree",
+    "Heather H. Creasy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288037736",
+   "doi": "10.1182/bloodadvances.2022007431",
+   "title": "Doxorubicin pharmacokinetics and toxicity in patients with aggressive lymphoma and hepatic impairment",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Catherine Lai",
+    "Diane E. Cole",
+    "Seth M. Steinberg",
+    "Nicole R. Lucas",
+    "Eva Dombi",
+    "Christopher Joseph Melani",
+    "Mark J. Roschewski",
+    "Frank M. Balis",
+    "Brigitte C. Widemann",
+    "Wyndham Hopkins Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023905945",
+   "doi": "10.1158/1055-9965.epi-20-0237",
+   "title": "The Early Detection Research Network: A National Infrastructure to Support the Discovery, Development, and Validation of Cancer Biomarkers",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sudhir Srivastava",
+    "Paul Daniel Wagner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982663989",
+   "doi": "10.1373/clinchem.2019.309575",
+   "title": "Inadequate Reporting of Analytical Characteristics of Biomarkers Used in Clinical Research: A Threat to Interpretation and Replication of Study Findings",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qian Sun",
+    "Kerry J. Welsh",
+    "David E. Bruns",
+    "David B. Sacks",
+    "Zhen Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2924840404",
+   "doi": "10.1097/ftd.0000000000000628",
+   "title": "Therapeutic Drug Monitoring of Everolimus in Oncology: Evidences and Perspectives",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sabrina Falkowski",
+    "Jean‐Baptiste Woillard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3160776171",
+   "doi": "10.1093/bib/bbab191",
+   "title": "COVID-19 biomarkers and their overlap with comorbidities in a disease biomarker data model",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nikhita Gogate",
+    "Daniel Lyman",
+    "Amanda L. Bell",
+    "Edmund S. Cauley",
+    "Keith A. Crandall",
+    "Ashia Joseph",
+    "Robel Kahsay",
+    "Darren A. Natale",
+    "Lynn M. Schriml",
+    "Sabyasach Sen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095962378",
+   "doi": "10.1007/s11523-020-00770-6",
+   "title": "Everolimus in Advanced Breast Cancer: A Systematic Review and Meta-analysis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jacques Raphael",
+    "Cory Lefebvre",
+    "Alison L. Allan",
+    "Joelle Antoine Helou",
+    "Gabriel Boldt",
+    "Theodore A. Vandenberg",
+    "Phillip Blanchette"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2954571587",
+   "doi": "10.1093/database/baz060",
+   "title": "ResMarkerDB: a database of biomarkers of response to antibody therapy in breast and colorectal cancer",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Judith Pérez‐Granado",
+    "Janet Piñero",
+    "Laura Ines Furlong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289783315",
+   "doi": "10.1093/glycob/cwac046",
+   "title": "Modeling and integration of N-glycan biomarkers in a comprehensive biomarker data model",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Lyman",
+    "Amanda L. Bell",
+    "Alyson P. Black",
+    "Hayley Dingerdissen",
+    "Edmund S. Cauley",
+    "Nikhita Gogate",
+    "David Liu",
+    "Ashia Joseph",
+    "Robel Kahsay",
+    "Daniel J. Crichton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220971250",
+   "doi": "10.1016/j.csbj.2022.02.032",
+   "title": "KDmarkers: A biomarker database for investigating epigenetic methylation and gene expression levels in Kawasaki disease",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei-Sheng Wu",
+    "Tzu-Hsien Yang",
+    "Kuang‐Den Chen",
+    "Po-Heng Lin",
+    "Guan‐Ru Chen",
+    "Ho‐Chang Kuo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4291015900",
+   "doi": "10.3389/fonc.2022.792055",
+   "title": "GlioMarker: An integrated database for knowledge exploration of diagnostic biomarkers in gliomas",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zihan Ran",
+    "Jingcheng Yang",
+    "Yaqing Liu",
+    "XiuWen Chen",
+    "Zijing Ma",
+    "Shaobo Wu",
+    "Yechao Huang",
+    "Yueqiang Song",
+    "Yu Gu",
+    "Shuo Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389343200",
+   "doi": "10.1002/imt2.155",
+   "title": "CBD2: A functional biomarker database for colorectal cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xueli Zhang",
+    "Min Li",
+    "Siting Ye",
+    "Ke Shen",
+    "Haining Yuan",
+    "Shoaib Bakhtyar",
+    "Qiliang Peng",
+    "Yongsheng Liu",
+    "Yingying Wang",
+    "Manshi Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168351828",
+   "doi": "10.1101/2021.06.15.448506",
+   "title": "Differential expression of glycosyltransferases identified through comprehensive pan-cancer analysis",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hayley Dingerdissen",
+    "Jeet Kiran Vora",
+    "Edmund S. Cauley",
+    "Amanda L. Bell",
+    "Charles H. King",
+    "Raja Mazumder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404458588",
+   "doi": "10.1093/nar/gkae1010",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2025",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alex G. Bateman",
+    "Maria Jesus Martin",
+    "Sandra E. Orchard",
+    "Michele Magrane",
+    "Aduragbemi S. Adesina",
+    "Shadab Ahmad",
+    "Emily Bowler-Barnett",
+    "Hema Bye‐A‐Jee",
+    "David C. J. Carpentier",
+    "Paul Denny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404511389",
+   "doi": "10.1093/nar/gkae1059",
+   "title": "PubChem 2025 update",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunghwan Kim",
+    "Jie Chen",
+    "Tiejun Cheng",
+    "Asta Gindulytė",
+    "Jia He",
+    "Siqian He",
+    "Qingliang Li",
+    "Benjamin A. Shoemaker",
+    "Paul A Thiessen",
+    "Bo Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399737484",
+   "doi": "10.1007/s13346-024-01648-0",
+   "title": "A comprehensive review on doxorubicin: mechanisms, toxicity, clinical trials, combination therapies and nanoformulations in breast cancer",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anjali Bisht",
+    "Dubey Avinash",
+    "Kantrol Kumar Sahu",
+    "Preeti Patel",
+    "Ghanshyam Das Gupta",
+    "Balak Das Kurmi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413297555",
+   "doi": "10.3389/fpubh.2025.1633487",
+   "title": "Applications and challenges of biomarker-based predictive models in proactive health management",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qiming Zhao",
+    "Chen Zhang",
+    "Wanxin Zhang",
+    "Shengchuan Zhang",
+    "Qiyuan Liu",
+    "You Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416815674",
+   "doi": "10.1093/nar/gkaf1271",
+   "title": "ChEBI: re-engineered for a sustainable future",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adnan Malik",
+    "Muhammad Arsalan",
+    "Carlos Moreno",
+    "Juan Miguel Mosquera",
+    "Eloy Félix",
+    "Tevfik Kizilören",
+    "Venkatesh Muthukrishnan",
+    "Barbara Zdrazil",
+    "Andrew R. Leach",
+    "Noel M. O’Boyle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404328518",
+   "doi": "10.1093/nar/gkae1056",
+   "title": "MarkerDB 2.0: a comprehensive molecular biomarker database for 2025",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hayley Jackson",
+    "Eponine Oler",
+    "Claudia Torres-Calzada",
+    "Ray Kruger",
+    "Amandeep Singh Hira",
+    "Yamilé López‐Hernández",
+    "Devanshi Pandit",
+    "Jiaxuan Wang",
+    "Kellie Yang",
+    "Omolola Fatokun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7165641800",
+   "doi": "10.6084/m9.figshare.32775033",
+   "title": "BiomarkerKB All Datasets v 3.2.2 (June 22, 2026)",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "BiomarkerKB BiomarkerKB"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413348275",
+   "doi": "10.1101/2025.08.11.666099",
+   "title": "The Data Distillery: A Graph Framework for Semantic Integration and Querying of Biomedical Data",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Taha Mohseni Ahooyi",
+    "Benjamin J. Stear",
+    "J. Alan Simmons",
+    "Vincent T. Metzger",
+    "Praveen Kumar",
+    "John Erol Evangelista",
+    "Daniel J. B. Clarke",
+    "Zhuorui Xie",
+    "Hee-Su Kim",
+    "Sherry L. Jenkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414263590",
+   "doi": "10.1002/cpz1.70200",
+   "title": "Creating an Interactive Web Interface for Networks Stored in Knowledge Graph Databases",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "John Erol Evangelista",
+    "Andrew D. Lutsky",
+    "Anna I. Byrd",
+    "Daniel J. B. Clarke",
+    "Abinanda Prabhakaran",
+    "Sherry L. Jenkins",
+    "Avi Ma’ayan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7239502433",
+   "doi": "",
+   "title": "Analysis of Biomarker Data Towards Development of a Molecular Biomarker Ontology",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Daniel Lyman",
+    "Darren Natale",
+    "Lynn Schriml",
+    "Kriston Anton",
+    "Daniel C. Crichton",
+    "Raja Mazumder"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,929 @@
+{
+ "doi": "10.1016/j.hcc.2026.100457",
+ "key": "10.1016_j.hcc.2026.100457",
+ "field": "computer-science",
+ "journal": "High-Confidence Computing",
+ "title": "The privacy-utility gap in retrieval-augmented generation: An evaluation of embedding inversion defenses against adaptive attackers",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Srikar Reddy Gunupati",
+  "Alen K. Varghese",
+  "Ji-Han Jiang"
+ ],
+ "openalex_id": "https://openalex.org/W7237337931",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7237337931.pdf",
+ "words": 10386,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.hcc.2026.100457_b1",
+   "doi": "",
+   "author": "Lewis",
+   "year": "2020",
+   "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.hcc.2026.100457_b2",
+   "doi": "10.1109/tbdata.2019.2921572",
+   "author": "Johnson",
+   "year": "2021",
+   "title": "Billion-scale similarity search with GPUs",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.hcc.2026.100457_b3",
+   "doi": "",
+   "author": "Song",
+   "year": "2020",
+   "title": "Information leakage in embedding models",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.hcc.2026.100457_b4",
+   "doi": "",
+   "author": "Morris",
+   "year": "2023",
+   "title": "Text embeddings reveal (almost) as much as text",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.hcc.2026.100457_b5",
+   "doi": "",
+   "author": "Lin",
+   "year": "2004",
+   "title": "ROUGE: A package for automatic evaluation of summaries",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.hcc.2026.100457_b6",
+   "doi": "10.18653/v1/d19-1410",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N. Reimers, I. Gurevych, Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks, in: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing, 2019, pp. 3982–3992."
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.hcc.2026.100457_b7",
+   "doi": "10.18653/v1/2020.emnlp-main.550",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. Karpukhin, B. Oguz, S. Min, P. Lewis, L. Wu, S. Edunov, D. Chen, W. tau Yih, Dense Passage Retrieval for Open-Domain Question Answering, in: Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, 2020, pp. 6769–6781."
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.hcc.2026.100457_b8",
+   "doi": "10.18653/v1/2022.emnlp-main.669",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Ni, C. Qu, J. Lu, Z. Dai, G.H. Àbrego, J. Ma, V. Zhao, Y. Luan, K. Hall, M.-W. Chang, Y. Yang, Large Dual Encoders Are Generalizable Retrievers, in: Proceedings of EMNLP, 2022, pp. 9844–9855."
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.hcc.2026.100457_b9",
+   "doi": "",
+   "author": "Xiao",
+   "year": "2024",
+   "title": "C-Pack: Packed resources for general Chinese embeddings",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.hcc.2026.100457_b10",
+   "doi": "",
+   "author": "Chen",
+   "year": "2025",
+   "title": "ALGEN: Few-shot inversion attacks on textual embeddings via cross-model alignment and generation",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.hcc.2026.100457_b11",
+   "doi": "",
+   "author": "Li",
+   "year": "2023",
+   "title": "Sentence embedding leaks more information than you expect: Generative embedding inversion attack to recover the whole sentence",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.hcc.2026.100457_b12",
+   "doi": "10.1007/11681878_14",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. Dwork, F. McSherry, K. Nissim, A.D. Smith, Calibrating Noise to Sensitivity in Private Data Analysis, in: Theory of Cryptography, Third Theory of Cryptography Conference, TCC 2006, 2006, pp. 265–284."
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.hcc.2026.100457_b13",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.hcc.2026.100457_b14",
+   "doi": "",
+   "author": "Yao",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.hcc.2026.100457_b15",
+   "doi": "",
+   "author": "Bajaj",
+   "year": "2016",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.hcc.2026.100457_b16",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.hcc.2026.100457_b17",
+   "doi": "",
+   "author": "Kim",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.hcc.2026.100457_b18",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Hsu, S.M. Kakade, T. Zhang, Random Design Analysis of Ridge Regression, in: Proceedings of COLT, 2012, pp. 9.1–9.24."
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.hcc.2026.100457_b19",
+   "doi": "",
+   "author": "Huang",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.hcc.2026.100457_b20",
+   "doi": "",
+   "author": "Mezzadri",
+   "year": "2007",
+   "title": "How to generate random matrices from the classical compact groups",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.hcc.2026.100457_b21",
+   "doi": "",
+   "author": "Kurilenko",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.hcc.2026.100457_b22",
+   "doi": "",
+   "author": "Raelijohn",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.hcc.2026.100457_b23",
+   "doi": "",
+   "author": "OWASP Gen AI Security Project",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.hcc.2026.100457_b24",
+   "doi": "",
+   "author": "Ammann",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.hcc.2026.100457_b25",
+   "doi": "10.1109/satml68715.2026.00039",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A.-E. Bodea, S. Meisenbacher, A. Klymenko, F. Matthes, SoK: Privacy Risks and Mitigations in Retrieval-Augmented Generation Systems, in: IEEE Conference on Secure and Trustworthy Machine Learning, SaTML, 2026."
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.hcc.2026.100457_b26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Kirchenbauer, J. Geiping, Y. Wen, J. Katz, I. Miers, T. Goldstein, A Watermark for Large Language Models, in: Proceedings of the 40th International Conference on Machine Learning, 2023."
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.hcc.2026.100457_b27",
+   "doi": "",
+   "author": "Koga",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.hcc.2026.100457_b28",
+   "doi": "",
+   "author": "Tsai",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.hcc.2026.100457_b29",
+   "doi": "10.1109/ton.2026.3729842",
+   "author": "Jin",
+   "year": "2026",
+   "title": "Privacy-preserving LLM embedding transmission for end-cloud collaboration",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.hcc.2026.100457_b30",
+   "doi": "10.1016/j.ipm.2025.104150",
+   "author": "He",
+   "year": "2025",
+   "title": "Mitigating privacy risks in Retrieval-Augmented Generation via locally private entity perturbation",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.hcc.2026.100457_b31",
+   "doi": "10.1016/j.ipm.2025.104505",
+   "author": "Zhang",
+   "year": "2026",
+   "title": "Privacy protection in RAG: A novel method and evaluation framework",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.hcc.2026.100457_b32",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "I.J. Goodfellow, J. Shlens, C. Szegedy, Explaining and Harnessing Adversarial Examples, in: Proceedings of the Third International Conference on Learning Representations, 2015."
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.hcc.2026.100457_b33",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu, Towards Deep Learning Models Resistant to Adversarial Attacks, in: Proceedings of the Sixth International Conference on Learning Representations, 2018."
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.hcc.2026.100457_b34",
+   "doi": "",
+   "author": "Cohen",
+   "year": "2019",
+   "title": "Certified adversarial robustness via randomized smoothing",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.hcc.2026.100457_b35",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Chen, S. Kornblith, M. Norouzi, G.E. Hinton, A Simple Framework for Contrastive Learning of Visual Representations, in: Proceedings of the 37th International Conference on Machine Learning, 2020, pp. 1597–1607."
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.hcc.2026.100457_b36",
+   "doi": "10.1109/cvpr42600.2020.00975",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. He, H. Fan, Y. Wu, S. Xie, R. Girshick, Momentum Contrast for Unsupervised Visual Representation Learning, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2020, pp. 9729–9738."
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.hcc.2026.100457_b37",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. Jing, P. Vincent, Y. LeCun, Y. Tian, Understanding Dimensional Collapse in Contrastive Self-supervised Learning, in: Proceedings of the Tenth International Conference on Learning Representations, 2022."
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.hcc.2026.100457_b38",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Bardes, J. Ponce, Y. LeCun, VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning, in: Proceedings of the Tenth International Conference on Learning Representations, 2022."
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.hcc.2026.100457_b39",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Zbontar, L. Jing, I. Misra, Y. LeCun, S. Deny, Barlow Twins: Self-Supervised Learning via Redundancy Reduction, in: Proceedings of the 38th International Conference on Machine Learning, 2021, pp. 12310–12320."
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.hcc.2026.100457_b40",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Kornblith, M. Norouzi, H. Lee, G.E. Hinton, Similarity of Neural Network Representations Revisited, in: Proceedings of the 36th International Conference on Machine Learning, 2019, pp. 3519–3529."
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.hcc.2026.100457_b41",
+   "doi": "10.18653/v1/2023.emnlp-main.849",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Zhong, Z. Huang, A. Wettig, D. Chen, Poisoning Retrieval Corpora by Injecting Adversarial Passages, in: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, 2023, pp. 13764–13775."
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.hcc.2026.100457_b42",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.hcc.2026.100457_b43",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "W. Zou, R. Geng, B. Wang, J. Jia, PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models, in: 34th USENIX Security Symposium, 2025."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3098425262",
+   "doi": "10.48550/arxiv.2005.11401",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Patrick Lewis",
+    "Ethan Perez",
+    "Aleksandra Piktus",
+    "Fabio Petroni",
+    "Vladimir Karpukhin",
+    "Naman Goyal",
+    "Heinrich Küttler",
+    "Mike Lewis",
+    "Wen-tau Yih",
+    "Tim Rocktäschel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970641574",
+   "doi": "10.18653/v1/d19-1410",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nils Reimers",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154652894",
+   "doi": "",
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chin-Yew Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035524453",
+   "doi": "10.1109/cvpr42600.2020.00975",
+   "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaiming He",
+    "Haoqi Fan",
+    "Yuxin Wu",
+    "Saining Xie",
+    "Ross Girshick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1873763122",
+   "doi": "10.1007/11681878_14",
+   "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cynthia Dwork",
+    "Frank McSherry",
+    "Kobbi Nissim",
+    "Adam Smith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015883388",
+   "doi": "10.18653/v1/2020.emnlp-main.550",
+   "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Vladimir Karpukhin",
+    "Barlas Oğuz",
+    "Sewon Min",
+    "Patrick Lewis",
+    "Ledell Wu",
+    "Sergey Edunov",
+    "Danqi Chen",
+    "Wen-tau Yih"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2593864460",
+   "doi": "10.1109/tbdata.2019.2921572",
+   "title": "Billion-Scale Similarity Search with GPUs",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeff Johnson",
+    "Matthijs Douze",
+    "Hervé Jeǵou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2942810103",
+   "doi": "10.48550/arxiv.1905.00414",
+   "title": "Similarity of Neural Network Representations Revisited",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Simon Kornblith",
+    "Mohammad Norouzi",
+    "Honglak Lee",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911634294",
+   "doi": "10.48550/arxiv.1902.02918",
+   "title": "Certified Adversarial Robustness via Randomized Smoothing",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jeremy Cohen",
+    "Elan Rosenfeld",
+    "J. Zico Kolter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400531953",
+   "doi": "10.1145/3626772.3657878",
+   "title": "C-Pack: Packed Resources For General Chinese Embeddings",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shitao Xiao",
+    "Zheng Liu",
+    "Peitian Zhang",
+    "Niklas Muennighoff",
+    "Defu Lian",
+    "Jian‐Yun Nie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951534261",
+   "doi": "10.48550/arxiv.1611.09268",
+   "title": "MS MARCO: A Human Generated MAchine Reading COmprehension Dataset",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Payal Bajaj",
+    "Daniel Campos",
+    "Nick Craswell",
+    "Li Deng",
+    "Jianfeng Gao",
+    "Xiaodong Liu",
+    "Rangan Majumder",
+    "Andrew McNamara",
+    "Bhaskar Mitra",
+    "Tri Gia Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318149317",
+   "doi": "10.48550/arxiv.2301.10226",
+   "title": "A Watermark for Large Language Models",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "John Kirchenbauer",
+    "Jonas Geiping",
+    "Yuxin Wen",
+    "Jonathan I. Katz",
+    "Ian Miers",
+    "Tom Goldstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1556310567",
+   "doi": "10.48550/arxiv.math-ph/0609050",
+   "title": "How to generate random matrices from the classical compact groups",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Francesco Mezzadri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391801218",
+   "doi": "10.48550/arxiv.2402.07867",
+   "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wei Zou",
+    "Runpeng Geng",
+    "Binghui Wang",
+    "Jinyuan Jia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385573970",
+   "doi": "10.18653/v1/2022.emnlp-main.669",
+   "title": "Large Dual Encoders Are Generalizable Retrievers",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jianmo Ni",
+    "Chen Qu",
+    "Jing Lü",
+    "Zhuyun Dai",
+    "Gustavo Hernández Ábrego",
+    "Ji Ma",
+    "Vincent Zhao",
+    "Yi Luan",
+    "Keith Hall",
+    "Ming-Wei Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3205065023",
+   "doi": "10.48550/arxiv.2110.09348",
+   "title": "Understanding Dimensional Collapse in Contrastive Self-supervised Learning",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Li Jing",
+    "Pascal Vincent",
+    "Yann LeCun",
+    "Yuandong Tian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096738375",
+   "doi": "10.1145/3372297.3417270",
+   "title": "Information Leakage in Embedding Models",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Congzheng Song",
+    "Ananth Raghunathan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389520346",
+   "doi": "10.18653/v1/2023.emnlp-main.765",
+   "title": "Text Embeddings Reveal (Almost) As Much As Text",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "John X. Morris",
+    "Volodymyr Kuleshov",
+    "Vitaly Shmatikov",
+    "Alexander M. Rush"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389519591",
+   "doi": "10.18653/v1/2023.emnlp-main.849",
+   "title": "Poisoning Retrieval Corpora by Injecting Adversarial Passages",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zexuan Zhong",
+    "Ziqing Huang",
+    "Alexander Wettig",
+    "Danqi Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385572432",
+   "doi": "10.18653/v1/2023.findings-acl.881",
+   "title": "Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Haoran Li",
+    "Mingshi Xu",
+    "Yangqiu Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408977202",
+   "doi": "10.1016/j.ipm.2025.104150",
+   "title": "Mitigating privacy risks in Retrieval-Augmented Generation via locally private entity perturbation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Longzhu He",
+    "Peng Tang",
+    "Yuanhe Zhang",
+    "Pengpeng Zhou",
+    "Sen Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119472059",
+   "doi": "10.1109/satml68715.2026.00039",
+   "title": "SoK: Privacy Risks and Mitigations in Retrieval-Augmented Generation Systems",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreea-Elena Bodea",
+    "Stephen Meisenbacher",
+    "Alexandra Klymenko",
+    "Florian Matthes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7127430114",
+   "doi": "10.48550/arxiv.2602.01757",
+   "title": "Zero2Text: Zero-Training Cross-Domain Inversion Attacks on Textual Embeddings",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Doohyun Kim",
+    "Donghwa Kang",
+    "Kyungjae Lee",
+    "Hyeongboo Baek",
+    "Brent Byunghoon Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405173318",
+   "doi": "10.48550/arxiv.2412.04697",
+   "title": "Privacy-Preserving Retrieval-Augmented Generation with Differential Privacy",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tatsuki Koga",
+    "Ruihan Wu",
+    "Zhiyuan Zhang",
+    "Kamalika Chaudhuri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402671971",
+   "doi": "10.18653/v1/2024.acl-long.230",
+   "title": "Transferable Embedding Inversion Attack: Uncovering Privacy Risks in Text Embeddings without Model Queries",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yu-Hsiang John Huang",
+    "Yu‐Che Tsai",
+    "Hsiang Hsiao",
+    "Hong‐Yi Lin",
+    "Shou-De Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404342860",
+   "doi": "10.48550/arxiv.2410.22832",
+   "title": "HijackRAG: Hijacking Attacks against Retrieval-Augmented Large Language Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yucheng Zhang",
+    "Qinfeng Li",
+    "Tianyu Du",
+    "Zhang, Xuhong",
+    "Xinkui Zhao",
+    "Z. Y. Feng",
+    "Jianwei Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412945170",
+   "doi": "10.18653/v1/2025.acl-long.1185",
+   "title": "ALGEN: Few-shot Inversion Attacks on Textual Embeddings via Cross-Model Alignment and Generation",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yiyi Chen",
+    "Qiongkai Xu",
+    "Johannes Bjerva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417088966",
+   "doi": "10.48550/arxiv.2504.09593",
+   "title": "ControlNET: A Firewall for RAG-based LLM System",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hongwei Yao",
+    "Haoran Shi",
+    "Yidou Chen",
+    "Yixin Jiang",
+    "Cong Wang",
+    "Zhan Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412871961",
+   "doi": "10.1109/sds66131.2025.00024",
+   "title": "Securing RAG: A Risk Assessment and Mitigation Framework",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lukas Ammann",
+    "Sara Ott",
+    "Christoph R. Landolt",
+    "Marco P. Lehmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417224471",
+   "doi": "10.48550/arxiv.2504.00147",
+   "title": "Universal Zero-shot Embedding Inversion",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Collin Zhang",
+    "John X. Morris",
+    "Vitaly Shmatikov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7206182661",
+   "doi": "10.1109/ton.2026.3729842",
+   "title": "Privacy-Preserving LLM Embedding Transmission for End-Cloud Collaboration",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shuaifan Jin",
+    "Xiaoyi Pang",
+    "Zhibo Wang",
+    "He Wang",
+    "Jiacheng Du",
+    "Jiahui Hu",
+    "Kui Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128474349",
+   "doi": "10.48550/arxiv.2602.07090",
+   "title": "Concept-Aware Privacy Mechanisms for Defending Embedding Inversion Attacks",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yu-Che Tsai",
+    "Hsiang Hsiao",
+    "Kuan-Yu Chen",
+    "Shou-De Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417322637",
+   "doi": "10.1016/j.ipm.2025.104505",
+   "title": "Privacy protection in RAG: A novel method and evaluation framework",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuan Zhang",
+    "Jun Wu",
+    "Rui Li",
+    "Tong Zhang",
+    "Yujie Song",
+    "Chuanyi Li",
+    "Shangqi Wang",
+    "Hao Shen",
+    "Jiao Yin",
+    "Jidong Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7166563927",
+   "doi": "10.48550/arxiv.2606.27976",
+   "title": "SHARD: cell-keyed residual splitting for alignment-resistant private dense retrieval",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sergey Kurilenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7167213407",
+   "doi": "10.48550/arxiv.2607.01276",
+   "title": "Embedding Inference Attack",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cedric Fitiavana Raelijohn",
+    "Sébastien Gambs",
+    "Jean-François Rajotte"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,723 @@
+{
+ "doi": "10.53941/ijndi.2026.100026",
+ "key": "10.53941_ijndi.2026.100026",
+ "field": "computer-science",
+ "journal": "International Journal of Network Dynamics and Intelligence",
+ "title": "Fed-VQCS: Vector-Quantized Content-Style State-Space Disentanglement for Federated EEG Generalization",
+ "publication_date": "2026-11-09",
+ "authors": [
+  "Jun Li",
+  "Jiping Cui",
+  "Rui Yang",
+  "Hanjing Cheng",
+  "Jinling Liang"
+ ],
+ "openalex_id": "https://openalex.org/W7225716659",
+ "publisher": "Scilight Press Pty Ltd",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7225716659.pdf",
+ "words": 9380,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2162800060",
+   "doi": "10.1161/01.cir.101.23.e215",
+   "title": "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ary L. Goldberger",
+    "Luís A. Nunes Amaral",
+    "Leon Glass",
+    "Jeffrey M. Hausdorff",
+    "Plamen Ch. Ivanov",
+    "Roger G. Mark",
+    "Joseph E. Mietus",
+    "George B Moody",
+    "Chung‐Kang Peng",
+    "Eugene Stanley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2912213068",
+   "doi": "10.1145/3298981",
+   "title": "Federated Machine Learning: Concept and Applications",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qiang Yang",
+    "Yang Liu",
+    "Tianjian Chen",
+    "Yongxin Tong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2559463885",
+   "doi": "10.1088/1741-2552/aace8c",
+   "title": "EEGNet: a compact convolutional neural network for EEG-based brain–computer interfaces",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vernon J. Lawhern",
+    "Amelia J. Solon",
+    "Nicholas R. Waytowich",
+    "Stephen M. Gordon",
+    "Chou Po Hung",
+    "Brent J. Lance"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2741907166",
+   "doi": "10.1002/hbm.23730",
+   "title": "Deep learning with convolutional neural networks for EEG decoding and visualization",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Robin Tibor Schirrmeister",
+    "Jost Tobias Springenberg",
+    "Lukas D. J. Fiederer",
+    "Martin Glasstetter",
+    "Katharina Eggensperger",
+    "Michael Tangermann",
+    "Frank Hutter",
+    "Wolfram Burgard",
+    "Tonio Ball"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312597583",
+   "doi": "10.1109/tnsre.2022.3230250",
+   "title": "EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yonghao Song",
+    "Qingqing Zheng",
+    "Bingchuan Liu",
+    "Xiaorong Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2900802277",
+   "doi": "10.1088/1741-2552/aaf12e",
+   "title": "A comprehensive review of EEG-based brain–computer interface paradigms",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Reza Abiri",
+    "Soheil Borhani",
+    "Eric W. Sellers",
+    "Yang Jiang",
+    "Xiaopeng Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3111919937",
+   "doi": "10.1109/tnnls.2022.3216981",
+   "title": "Privacy and Robustness in Federated Learning: Attacks and Defenses",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lingjuan Lyu",
+    "Han Yu",
+    "Xingjun Ma",
+    "Chen Chen",
+    "Lichao Sun",
+    "Jun Zhao",
+    "Qiang Yang",
+    "Philip S. Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3194020089",
+   "doi": "10.1007/s00521-021-06352-5",
+   "title": "Deep learning techniques for classification of electroencephalogram (EEG) motor imagery (MI) signals: a review",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hamdi Altaheri",
+    "Ghulam Muhammad",
+    "Mansour M. Alsulaiman",
+    "Syed Umar Amin",
+    "Ghadir Ali Altuwaijri",
+    "Wadood Abdul",
+    "Mohamed Abdelkader Bencherif",
+    "Mohammed Faisal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3140416091",
+   "doi": "10.1109/taffc.2022.3169001",
+   "title": "TSception: Capturing Temporal Dynamics and Spatial Asymmetry From EEG for Emotion Recognition",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yi Ding",
+    "Neethu Robinson",
+    "Su Zhang",
+    "Qiuhao Zeng",
+    "Cuntai Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3090425814",
+   "doi": "10.1016/j.neucom.2020.09.017",
+   "title": "A review on transfer learning in EEG signal analysis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zitong Wan",
+    "Rui Yang",
+    "Mengjie Huang",
+    "Nianyin Zeng",
+    "Xiaohui Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3156463266",
+   "doi": "10.1038/s41746-021-00440-5",
+   "title": "U-Sleep: resilient high-frequency sleep staging",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mathias Perslev",
+    "Sune Darkner",
+    "Lykke Kempfner",
+    "Miki Nikolic",
+    "Poul Jennum",
+    "Christian Igel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224943994",
+   "doi": "10.3390/s22093331",
+   "title": "Past, Present, and Future of EEG-Based BCI Applications",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaido Värbu",
+    "Naveed Muhammad",
+    "Yar Muhammad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399531961",
+   "doi": "10.1016/j.neucom.2024.128019",
+   "title": "Recent advances on federated learning: A systematic survey",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bingyan Liu",
+    "Nuoyan Lv",
+    "Yuanchun Guo",
+    "Yawen Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402037270",
+   "doi": "10.1038/s41598-024-71118-7",
+   "title": "CTNet: a convolutional transformer network for EEG-based motor imagery classification",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Zhao",
+    "Xiaolu Jiang",
+    "Baocan Zhang",
+    "Shixiao Xiao",
+    "Sujun Weng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4316468747",
+   "doi": "10.3389/fncom.2022.1006763",
+   "title": "Status of deep learning for EEG-based brain–computer interface applications",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Khondoker Murad Hossain",
+    "Md. Ariful Islam",
+    "Shahera Hossain",
+    "Anton Nijholt",
+    "Md Atiqur Rahman Ahad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411492716",
+   "doi": "10.3390/electronics14132512",
+   "title": "A Review on Federated Learning Architectures for Privacy-Preserving AI: Lightweight and Secure Cloud–Edge–End Collaboration",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shanhao Zhan",
+    "Lianfen Huang",
+    "Gaoyu Luo",
+    "Shaolong Zheng",
+    "Zhibin Gao",
+    "Han‐Chieh Chao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407980026",
+   "doi": "10.1080/21642583.2025.2467083",
+   "title": "A systematic literature review on incomplete multimodal learning: techniques and challenges",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yifan Zhan",
+    "Rui Yang",
+    "Junxian You",
+    "Mengjie Huang",
+    "Weibo Liu",
+    "Xiaohui Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409193913",
+   "doi": "10.1080/21642583.2025.2488120",
+   "title": "A survey on learning from data with label noise via deep neural networks",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Baoye Song",
+    "Shihao Zhao",
+    "Linjing Dang",
+    "Haoguang Wang",
+    "Lin Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407557465",
+   "doi": "10.1080/21642583.2025.2460434",
+   "title": "A survey on fault detection for networked systems under communication constraints",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Weilu Chen",
+    "Jun Feng Hu",
+    "Zhihui Wu",
+    "Siteng Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408221064",
+   "doi": "10.1080/21642583.2025.2474471",
+   "title": "A survey on outlier-resistant state estimation and its applications",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei Zou",
+    "Baoye Song",
+    "Jinghui Suo",
+    "Na Li",
+    "Chenxi Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3113058752",
+   "doi": "10.1016/j.jneumeth.2020.109037",
+   "title": "MI-EEGNET: A novel convolutional neural network for motor imagery classification",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mouad Riyad",
+    "Mohammed Khalil",
+    "Abdellah Adib"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4368372711",
+   "doi": "10.1007/s11042-023-15653-x",
+   "title": "Electroencephalogram based brain-computer interface: Applications, challenges, and opportunities",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hitesh Yadav",
+    "Surita Maini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400291648",
+   "doi": "10.1080/21642583.2024.2357796",
+   "title": "Encryption–decryption-based state estimation for nonlinear complex networks subject to coupled perturbation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peixia Gao",
+    "Chaoqing Jia",
+    "Aozhan Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133185295",
+   "doi": "10.52202/075280-3403",
+   "title": "Adaptive Test-Time Personalization for Federated Learning",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenxuan Bao",
+    "Tianxin Wei",
+    "Haohan Wang",
+    "Jingrui He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402401431",
+   "doi": "10.1109/tnsre.2024.3457504",
+   "title": "Federated Motor Imagery Classification for Privacy-Preserving Brain-Computer Interfaces",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianwang Jia",
+    "Lubin Meng",
+    "Siyang Li",
+    "Jiajing Liu",
+    "Dongrui Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406684610",
+   "doi": "10.1080/00207721.2024.2448775",
+   "title": "Recursive filtering of networked systems with communication protocol scheduling: a survey",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuai Liu",
+    "Licheng Wang",
+    "Yuhan Zhang",
+    "Yu-Ang Wang",
+    "Hongli Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411779268",
+   "doi": "10.53941/ijndi.2025.100012",
+   "title": "Privacy-Preserving Distributed Recursive Filtering for State-Saturated Systems with Quantization Effects",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yun Hu",
+    "Chen Bo Calvin Zhang",
+    "Shuai Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412973679",
+   "doi": "10.34133/cbsystems.0379",
+   "title": "Augmenting Electroencephalogram Transformer for Steady-State Visually Evoked Potential-Based Brain–Computer Interfaces",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jin Yue",
+    "Xiaolin Xiao",
+    "Kun Wang",
+    "Weibo Yi",
+    "Tzyy‐Ping Jung",
+    "Minpeng Xu",
+    "Dong Ming"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408834373",
+   "doi": "10.53941/ijndi.2025.100004",
+   "title": "Privacy-Preserving Distributed Entropy Filtering for Microgrids With Innovation Decomposition",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yan Liang",
+    "Yangkai Chen",
+    "Dengfeng Pan",
+    "Haifang Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406108860",
+   "doi": "10.1080/00207721.2024.2448773",
+   "title": "Privacy-preserving distributed state estimation for microgrids based on encrypted measurements under bit-rate constraints",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peifeng Zhao",
+    "Yangkai Chen",
+    "Derui Ding",
+    "Hongjian Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390988847",
+   "doi": "10.1016/j.neunet.2024.106100",
+   "title": "Aggregating intrinsic information to enhance BCI performance through federated learning",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rui Liu",
+    "Yuanyuan Chen",
+    "Anran Li",
+    "Yi Ding",
+    "Han Yu",
+    "Cuntai Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411712118",
+   "doi": "10.53941/ijndi.2025.100009",
+   "title": "Federated Bimodal Graph Neural Networks for Text-Image Retrieval",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xueming Yan",
+    "Chuyue Wang",
+    "Yaochu Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409882874",
+   "doi": "10.1109/tnsre.2025.3565158",
+   "title": "EEGUnity: Open-Source Tool in Facilitating Unified EEG Datasets Toward Large-Scale EEG Model",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chengxuan Qin",
+    "Rui Yang",
+    "Wenlong You",
+    "Zhige Chen",
+    "Longsheng Zhu",
+    "Mengjie Huang",
+    "Zidong Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406042630",
+   "doi": "10.1080/00207721.2024.2445726",
+   "title": "Leader-following privacy-preserving consensus control of nonlinear multi-agent systems: a state decomposition approach",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yingying Cai",
+    "Xuebin Yang",
+    "Yang Yang",
+    "Qidong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296027702",
+   "doi": "10.1109/tnsre.2022.3207494",
+   "title": "Multi-Source Decentralized Transfer for Privacy-Preserving BCIs",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wen Zhang",
+    "Ziwei Wang",
+    "Dongrui Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306376960",
+   "doi": "10.3390/electronics11203316",
+   "title": "EEG Emotion Recognition Based on Federated Learning Framework",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chang Xu",
+    "Hong Liu",
+    "Wei Qi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324316636",
+   "doi": "10.48550/arxiv.2303.06530",
+   "title": "Making Batch Normalization Great in Federated Deep Learning",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jike Zhong",
+    "Hong-You Chen",
+    "Wei‐Lun Chao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406303765",
+   "doi": "10.1080/00207721.2024.2436639",
+   "title": "Distributed observers for linear systems with communication noises over Markovian switching topologies",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kairui Chen",
+    "Minyi Liu",
+    "Zhangmou Zhu",
+    "Junwei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7116938391",
+   "doi": "10.1016/j.neucom.2025.132481",
+   "title": "FA-STTM: A hybrid Transformer-Mamba network for motor imagery EEG classification",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mingjie Gao",
+    "Caicai Gao",
+    "Zifeng Yao",
+    "Weina Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416439035",
+   "doi": "10.1109/tnsre.2025.3635018",
+   "title": "EEG-Infinity: A Mathematical Modeling-Inspired Architecture for Addressing Cross-Device Challenges in Motor Imagery",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chengxuan Qin",
+    "Rui Yang",
+    "Longsheng Zhu",
+    "Zhige Chen",
+    "Mengjie Huang",
+    "Fuad Eid Salem Alsaadi",
+    "Zidong Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117240905",
+   "doi": "10.1016/j.neucom.2025.132532",
+   "title": "Integrating channel priors and shared pattern learning for enhanced motor imagery EEG classification",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yangjie Luo",
+    "Haoran Wang",
+    "Zihua Chen",
+    "Junkongshuai Wang",
+    "Zhongxue Gan",
+    "Lihua Zhang",
+    "Xiaoyang Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386484617",
+   "doi": "10.1016/j.eswa.2023.121427",
+   "title": "A federated semi-supervised automatic sleep staging method based on relationship knowledge sharing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bian Ma",
+    "Lijuan Duan",
+    "Zhaoyang Huang",
+    "Yuanhua Qiao",
+    "Bei Gong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296890893",
+   "doi": "10.1142/s0218213022400188",
+   "title": "Sleep Staging Method for Imbalanced EEG Data Based on Differential Privacy Federated Learning",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kangning Yin",
+    "Zhen Ding",
+    "Xiaoyu Yang",
+    "Zhuofu Tan",
+    "Rui Zhu",
+    "Xinhui Ji",
+    "Zhiguo Wang",
+    "Guangqiang Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390493826",
+   "doi": "10.1109/icce-berlin58801.2023.10375664",
+   "title": "Federated Learning for Sleep Stage Classification on Edge Devices via a Model-Agnostic Meta-Learning-Based Pre-Trained Model",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sunghwan Moon",
+    "Tae Seong Kim",
+    "Jihye Ryu",
+    "Won Hee Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401507397",
+   "doi": "10.1007/s00521-024-10282-3",
+   "title": "Privacy-preserving hierarchical federated learning with biosignals to detect drowsiness while driving",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sergio López Bernal",
+    "José Manuel Hidalgo Rogel",
+    "Enrique Tomás Martínez Beltrán",
+    "Mario Quiles Pérez",
+    "Gregorio Martínez Pérez",
+    "Alberto Huertas Celdrán"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405271833",
+   "doi": "10.1109/bsn63547.2024.10780473",
+   "title": "Hardware-Assisted Privacy-Preserving Multi-Channel EEG Computational Headwear",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Abdul Aziz",
+    "Bhawana Chhaglani",
+    "Amirmohammad Radmehr",
+    "Joseph Collins",
+    "Jeremy Gummeson",
+    "Sunghoon Ivan Lee",
+    "Ravi Karkar",
+    "Phuc Nguyen"
+   ]
+  }
+ ]
+}

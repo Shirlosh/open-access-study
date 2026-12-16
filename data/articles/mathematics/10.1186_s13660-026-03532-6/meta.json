@@ -1,0 +1,876 @@
+{
+ "doi": "10.1186/s13660-026-03532-6",
+ "key": "10.1186_s13660-026-03532-6",
+ "field": "mathematics",
+ "journal": "JOURNAL OF INEQUALITIES AND APPLICATIONS",
+ "title": "Generalized normal operators and the $\\mathcal{P}$-absolute value of operators",
+ "publication_date": "2026-08-26",
+ "authors": [
+  "Najla A. Altwaijry"
+ ],
+ "openalex_id": "https://openalex.org/W7204235054",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://link.springer.com/content/pdf/10.1186/s13660-026-03532-6.pdf",
+ "words": 3989,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "3532_CR1",
+   "doi": "10.1007/bf01199886",
+   "author": "A. Aluthge",
+   "year": "1990",
+   "title": "",
+   "unstructured": "Aluthge, A.: On p-hyponormal operators for $0< p<1$. Integral Equ. Oper. Theory 13, 307–315 (1990)"
+  },
+  {
+   "n": 2,
+   "key": "3532_CR2",
+   "doi": "10.1016/j.laa.2007.09.031",
+   "author": "M.L. Arias",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Arias, M.L., Corach, G., Gonzalez, M.C.: Partial isometries in semi-Hilbertian spaces. Linear Algebra Appl. 428(7), 1460–1475 (2008)"
+  },
+  {
+   "n": 3,
+   "key": "3532_CR3",
+   "doi": "10.1007/s00020-008-1613-6",
+   "author": "M.L. Arias",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Arias, M.L., Corach, G., Gonzalez, M.C.: Metric properties of projections in semi-Hilbertian spaces. Integral Equ. Oper. Theory 62, 11–28 (2008)"
+  },
+  {
+   "n": 4,
+   "key": "3532_CR4",
+   "doi": "",
+   "author": "M.L. Arias",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Arias, M.L., Corach, G., Gonzalez, M.C.: Lifting properties in operator ranges. Acta Sci. Math. (Szeged) 75(3–4), 635–653 (2009)"
+  },
+  {
+   "n": 5,
+   "key": "3532_CR5",
+   "doi": "10.1016/j.laa.2013.04.011",
+   "author": "M.L. Arias",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Arias, M.L., Mbekhta, M.: A-partial isometries and generalized inverses. Linear Algebra Appl. 439, 1286–1293 (2013)"
+  },
+  {
+   "n": 6,
+   "key": "3532_CR6",
+   "doi": "10.1016/j.laa.2018.06.021",
+   "author": "H. Baklouti",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Baklouti, H., Feki, K., Sid Ahmed, O.A.M.: Joint numerical ranges of operators in semi-Hilbertian spaces. Linear Algebra Appl. 555, 266–284 (2018)"
+  },
+  {
+   "n": 7,
+   "key": "3532_CR7",
+   "doi": "10.1080/03081087.2019.1593925",
+   "author": "H. Baklouti",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Baklouti, H., Feki, K., Sid Ahmed, O.A.M.: Joint normality of operators in semi-Hilbertian spaces. Linear Multilinear Algebra 68(4), 845–866 (2020)"
+  },
+  {
+   "n": 8,
+   "key": "3532_CR8",
+   "doi": "10.1007/978-3-031-13670-2",
+   "author": "P. Bhunia",
+   "year": "2022",
+   "title": "Lectures on Numerical Radius Inequalities",
+   "unstructured": "Bhunia, P., Dragomir, S.S., Moslehian, M.S., Paul, K.: Lectures on Numerical Radius Inequalities. Springer, Cham (2022). https://doi.org/10.1007/978-3-031-13670-2"
+  },
+  {
+   "n": 9,
+   "key": "3532_CR9",
+   "doi": "10.1016/j.laa.2022.10.019",
+   "author": "P. Bhunia",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Bhunia, P., Kittaneh, F., Paul, K., Sen, A.: Anderson’s theorem and A-spectral radius bounds for semi-Hilbertian space operators. Linear Algebra Appl. 657, 147–162 (2023)"
+  },
+  {
+   "n": 10,
+   "key": "3532_CR10",
+   "doi": "10.1090/s0002-9939-1953-0059483-2",
+   "author": "A. Brown",
+   "year": "1953",
+   "title": "",
+   "unstructured": "Brown, A.: On a class of operators. Proc. Am. Math. Soc. 4, 723–728 (1953)"
+  },
+  {
+   "n": 11,
+   "key": "3532_CR11",
+   "doi": "10.1090/surv/036",
+   "author": "J.B. Conway",
+   "year": "1991",
+   "title": "The Theory of Subnormal Operators",
+   "unstructured": "Conway, J.B.: The Theory of Subnormal Operators. Am. Math. Soc., Providence (1991)"
+  },
+  {
+   "n": 12,
+   "key": "3532_CR12",
+   "doi": "10.1007/978-1-4757-4383-8_9",
+   "author": "J.B. Conway",
+   "year": "2007",
+   "title": "A Course in Functional Analysis",
+   "unstructured": "Conway, J.B.: Normal operators on Hilbert space. In: A Course in Functional Analysis. Graduate Texts in Mathematics, vol. 96. Springer, New York (2007). https://doi.org/10.1007/978-1-4757-4383-8_9"
+  },
+  {
+   "n": 13,
+   "key": "3532_CR13",
+   "doi": "10.1016/j.jmaa.2024.128216",
+   "author": "D.S. Cvetković-Ilić",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Cvetković-Ilić, D.S., Stanković, H.: On normal complements. J. Math. Anal. Appl. 535(2), 128216 (2024). https://doi.org/10.1016/j.jmaa.2024.128216"
+  },
+  {
+   "n": 14,
+   "key": "3532_CR14",
+   "doi": "10.1090/s0002-9939-1966-0203464-1",
+   "author": "R.G. Douglas",
+   "year": "1966",
+   "title": "",
+   "unstructured": "Douglas, R.G.: On majorization, factorization and range inclusion of operators in Hilbert space. Proc. Am. Math. Soc. 17, 413–416 (1966)"
+  },
+  {
+   "n": 15,
+   "key": "3532_CR15",
+   "doi": "10.1007/s43034-020-00064-y",
+   "author": "K. Feki",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Feki, K.: Spectral radius of semi-Hilbertian space operators and its applications. Ann. Funct. Anal. 11(4), 929–946 (2020)"
+  },
+  {
+   "n": 16,
+   "key": "3532_CR16",
+   "doi": "10.1016/j.laa.2016.01.026",
+   "author": "G. Fongi",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Fongi, G., Gonzalez, M.C.: Partial isometries and pseudoinverses in semi-Hilbertian spaces. Linear Algebra Appl. 495, 324–343 (2016)"
+  },
+  {
+   "n": 17,
+   "key": "3532_CR17",
+   "doi": "",
+   "author": "T. Furuta",
+   "year": "1983",
+   "title": "",
+   "unstructured": "Furuta, T.: On the polar decomposition of an operator. Acta Sci. Math. (Szeged) 46(1–4), 261–268 (1983)"
+  },
+  {
+   "n": 18,
+   "key": "3532_CR18",
+   "doi": "",
+   "author": "T. Furuta",
+   "year": "2001",
+   "title": "Invitation to Linear Operators. From Matrices to Bounded Linear Operators on a Hilbert Space",
+   "unstructured": "Furuta, T.: Invitation to Linear Operators. From Matrices to Bounded Linear Operators on a Hilbert Space. Taylor and Francis, London and New York (2001)"
+  },
+  {
+   "n": 19,
+   "key": "3532_CR19",
+   "doi": "10.1016/j.laa.2010.08.034",
+   "author": "M.C. Gonzalez",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Gonzalez, M.C.: Operator norm inequalities in semi-Hilbertian spaces. Linear Algebra Appl. 434, 370–378 (2011)"
+  },
+  {
+   "n": 20,
+   "key": "3532_CR20",
+   "doi": "10.1090/s0002-9904-1970-12502-2",
+   "author": "P.R. Halmos",
+   "year": "1970",
+   "title": "",
+   "unstructured": "Halmos, P.R.: Ten problems in Hilbert space. Bull. Am. Math. Soc. 76, 887–933 (1970)"
+  },
+  {
+   "n": 21,
+   "key": "3532_CR21",
+   "doi": "10.1007/978-1-4684-9330-6",
+   "author": "P.R. Halmos",
+   "year": "1982",
+   "title": "A Hilbert Space Problem Book",
+   "unstructured": "Halmos, P.R.: A Hilbert Space Problem Book, 2nd edn. Springer, New York (1982)"
+  },
+  {
+   "n": 22,
+   "key": "3532_CR22",
+   "doi": "10.1090/s0002-9939-97-04004-5",
+   "author": "T. Huruya",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Huruya, T.: A note on p-hyponormal operators. Proc. Am. Math. Soc. 125(12), 3617–3624 (1997)"
+  },
+  {
+   "n": 23,
+   "key": "3532_CR23",
+   "doi": "10.1007/s00020-002-1215-7",
+   "author": "M. Ito",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Ito, M., Yamazaki, T., Yanagida, M.: On the polar decomposition of the product of two operators and its applications. Integral Equ. Oper. Theory 49, 461–472 (2004)"
+  },
+  {
+   "n": 24,
+   "key": "3532_CR24",
+   "doi": "10.12988/imf.2014.4229",
+   "author": "S.H. Jah",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Jah, S.H., Sid Ahmed, O.A.M.: Positive-normal operators in semi-Hilbertian spaces. Int. Math. Forum 9(11), 533–559 (2014)"
+  },
+  {
+   "n": 25,
+   "key": "3532_CR25",
+   "doi": "10.26637/mjm0901/0124",
+   "author": "P.S. Johnson",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Johnson, P.S., Vinoth, A., Karamaj, K.: Fuglede-Putnam type commutativity theorems for EP operators. Malaya J. Mat. 9(1), 709–714 (2021)"
+  },
+  {
+   "n": 26,
+   "key": "3532_CR26",
+   "doi": "10.1080/03081087.2012.667094",
+   "author": "W. Majdak",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Majdak, W., Secelean, N.A., Suciu, L.: Ergodic properties of operators in some semi-Hilbertian spaces. Linear Multilinear Algebra 61(2), 139–159 (2013)"
+  },
+  {
+   "n": 27,
+   "key": "3532_CR27",
+   "doi": "10.1007/978-3-0348-7466-3",
+   "author": "M. Martin",
+   "year": "1989",
+   "title": "Lectures on Hyponormal Operators",
+   "unstructured": "Martin, M., Putinar, M.: Lectures on Hyponormal Operators. Oper. Theory Adv. Appl., vol. 39. Birkhäuser, Boston (1989)"
+  },
+  {
+   "n": 28,
+   "key": "3532_CR28",
+   "doi": "10.1007/s12215-018-0356-8",
+   "author": "M.H. Mortad",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Mortad, M.H.: On the absolute value of the product and the sum of linear operators. Rend. Circ. Mat. Palermo, II. Ser. 68(2), 247–257 (2019)"
+  },
+  {
+   "n": 29,
+   "key": "3532_CR29",
+   "doi": "10.1215/17358787-2019-0019",
+   "author": "M.S. Moslehian",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Moslehian, M.S., Kian, M., Xu, Q.: Positivity of $2\\times 2$ block matrices of operators. Banach J. Math. Anal. 13(3), 726–743 (2019)"
+  },
+  {
+   "n": 30,
+   "key": "3532_CR30",
+   "doi": "10.1007/bf01222020",
+   "author": "S.M. Patel",
+   "year": "1995",
+   "title": "",
+   "unstructured": "Patel, S.M.: A note on p-hyponormal operators for $0< p<1$. Integral Equ. Oper. Theory 21, 498–503 (1995)"
+  },
+  {
+   "n": 31,
+   "key": "3532_CR31",
+   "doi": "10.1007/s43034-021-00156-3",
+   "author": "N.C. Rout",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Rout, N.C., Mishra, D.: Further results on A-numerical radius inequalities. Ann. Funct. Anal. 13, 13 (2022). https://doi.org/10.1007/s43034-021-00156-3"
+  },
+  {
+   "n": 32,
+   "key": "3532_CR32",
+   "doi": "",
+   "author": "A. Saddi",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Saddi, A.: A-normal operators in semi-Hilbertian spaces. Aust. J. Math. Anal. Appl. 9(1), 5 (2012), pp. 1–12"
+  },
+  {
+   "n": 33,
+   "key": "3532_CR33",
+   "doi": "10.1016/j.laa.2010.01.016",
+   "author": "K.S. Saito",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Saito, K.S., Tominaga, M.: A Dunkl–Williams type inequality for absolute value operators. Linear Algebra Appl. 432(12), 3258–3264 (2010)"
+  },
+  {
+   "n": 34,
+   "key": "3532_CR34",
+   "doi": "10.1016/j.laa.2024.09.008",
+   "author": "A. Sen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Sen, A., Birbonshi, R., Paul, K.: A note on the A-numerical range of semi-Hilbertian operators. Linear Algebra Appl. 703, 268–288 (2024)"
+  },
+  {
+   "n": 35,
+   "key": "3532_CR35",
+   "doi": "",
+   "author": "O.A.M. Sid Ahmed",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Sid Ahmed, O.A.M., Benali, A.: Hyponormal and k-quasi-hyponormal operators on semi-Hilbertian spaces. Aust. J. Math. Anal. Appl. 13(1), 7 (2016), pp. 1–22"
+  },
+  {
+   "n": 36,
+   "key": "3532_CR36",
+   "doi": "10.2298/fil2316325s",
+   "author": "H. Stanković",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Stanković, H.: Subnormal n-th roots of matricially and spherically quasinormal pairs. Filomat 37(16), 5325–5331 (2023). https://doi.org/10.2298/FIL2316325S"
+  },
+  {
+   "n": 37,
+   "key": "3532_CR37",
+   "doi": "10.7153/oam-2023-17-46",
+   "author": "H. Stanković",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Stanković, H.: Converse of Fuglede theorem. Oper. Matrices 17(3), 705–714 (2023). https://doi.org/10.7153/oam-2023-17-46"
+  },
+  {
+   "n": 38,
+   "key": "3532_CR38",
+   "doi": "10.1007/s11785-024-01596-0",
+   "author": "H. Stanković",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Stanković, H.: Conditions implying self-adjointness and normality of operators. Complex Anal. Oper. Theory 18, 149 (2024). https://doi.org/10.1007/s11785-024-01596-0"
+  },
+  {
+   "n": 39,
+   "key": "3532_CR39",
+   "doi": "10.1515/ms-2025-0088",
+   "author": "H. Stanković",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Stanković, H.: On Fong-Tsui conjecture and binormality of operators. Math. Slovaca 75(5), 1221–1228 (2025). https://doi.org/10.1515/ms-2025-0088"
+  },
+  {
+   "n": 40,
+   "key": "3532_CR40",
+   "doi": "10.1007/s43034-025-00455-z",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Stanković, H., Kubrusly, C.S.: On roots of normal operators and extensions of Ando’s Theorem. Ann. Funct. Anal. 16(60) (2025). https://doi.org/10.1007/s43034-025-00455-z"
+  },
+  {
+   "n": 41,
+   "key": "3532_CR41",
+   "doi": "10.1016/j.laa.2008.12.021",
+   "author": "L. Suciu",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Suciu, L.: Quasi-isometries in semi-Hilbertian spaces. Linear Algebra Appl. 430, 2474–2487 (2009)"
+  },
+  {
+   "n": 42,
+   "key": "3532_CR42",
+   "doi": "10.1007/978-3-0348-5435-1",
+   "author": "D. Xia",
+   "year": "1983",
+   "title": "Spectral Theory of Hyponormal Operators",
+   "unstructured": "Xia, D.: Spectral Theory of Hyponormal Operators. Birkhäuser, Basel (1983)"
+  },
+  {
+   "n": 43,
+   "key": "3532_CR43",
+   "doi": "10.1016/j.jmaa.2006.12.024",
+   "author": "F. Zhang",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Zhang, F.: On the Bohr inequality of operators. J. Math. Anal. Appl. 333, 1264–1271 (2007)"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2076687762",
+   "doi": "10.1007/978-1-4684-9330-6",
+   "title": "A Hilbert Space Problem Book",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul Richard Halmos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025256645",
+   "doi": "10.1090/s0002-9939-1966-0203464-1",
+   "title": "On Majorization, Factorization, and Range Inclusion of Operators on Hilbert Space",
+   "year": 1966,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "R. G. Douglas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083669027",
+   "doi": "10.1090/surv/036",
+   "title": "The Theory of Subnormal Operators",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John B. Conway"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072575998",
+   "doi": "10.1007/bf01199886",
+   "title": "Onp-hyponormal operators for 0<p<1",
+   "year": 1990,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ariyadasa Aluthge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022051090",
+   "doi": "10.1090/s0002-9904-1970-12502-2",
+   "title": "Ten problems in Hilbert space",
+   "year": 1970,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Paul Richard Halmos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312848149",
+   "doi": "10.1007/978-3-031-13670-2",
+   "title": "Lectures on Numerical Radius Inequalities",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pintu Bhunia",
+    "Sever S Dragomir",
+    "Mohammad Sal Moslehian",
+    "Kallol Paul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W30182476",
+   "doi": "10.1007/978-3-0348-5435-1",
+   "title": "Spectral Theory of Hyponormal Operators",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daoxing Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1516165312",
+   "doi": "10.1007/978-3-0348-7466-3",
+   "title": "Lectures on Hyponormal Operators",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mircea Martin",
+    "Mihai Putinar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061335929",
+   "doi": "10.1016/j.laa.2007.09.031",
+   "title": "Partial isometries in semi-Hilbertian spaces",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "M. Laura Arias",
+    "Gustavo Corach",
+    "M. Celeste Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966725979",
+   "doi": "10.1090/s0002-9939-1953-0059483-2",
+   "title": "On a Class of Operators",
+   "year": 1953,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arlen Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809123384",
+   "doi": "10.1016/j.laa.2018.06.021",
+   "title": "Joint numerical ranges of operators in semi-Hilbertian spaces",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hamadi Baklouti",
+    "Kais Feki",
+    "Sid Ahmed Ould Ahmed Mahmoud"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2988381336",
+   "doi": "10.1007/s43034-020-00064-y",
+   "title": "Spectral radius of semi-Hilbertian space operators and its applications",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kais Feki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990586898",
+   "doi": "10.1007/s00020-008-1613-6",
+   "title": "Metric Properties of Projections in Semi-Hilbertian Spaces",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "M. Laura Arias",
+    "Gustavo Corach",
+    "M. Celeste Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093686300",
+   "doi": "",
+   "title": "Lifting properties in operator ranges",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "M. Laura Arias",
+    "Gustavo Corach",
+    "María Celeste González"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2938045018",
+   "doi": "10.1215/17358787-2019-0019",
+   "title": "Positivity of $2\\times 2$ block matrices of operators",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Sal Moslehian",
+    "Mohsen Kian",
+    "Qingxiang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2925306025",
+   "doi": "10.1080/03081087.2019.1593925",
+   "title": "Joint normality of operators in semi-Hilbertian spaces",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hamadi Baklouti",
+    "Kais Feki",
+    "Sid Ahmed Ould Ahmed Mahmoud"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306958060",
+   "doi": "10.1016/j.laa.2022.10.019",
+   "title": "Anderson's theorem and A-spectral radius bounds for semi-Hilbertian space operators",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pintu Bhunia",
+    "Fuad Kıttaneh",
+    "Kallol Paul",
+    "Anirban Sen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1551734501",
+   "doi": "10.1090/s0002-9939-97-04004-5",
+   "title": "A note on 𝑝-hyponormal operators",
+   "year": 1997,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tadasi Huruya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015877937",
+   "doi": "10.1080/03081087.2012.667094",
+   "title": "Ergodic properties of operators in some semi-Hilbertian spaces",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Witold Majdak",
+    "Nicolae Adrian Secelean",
+    "Laurian Suciu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402404432",
+   "doi": "10.1016/j.laa.2024.09.008",
+   "title": "A note on the A-numerical range of semi-Hilbertian operators",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anirban Sen",
+    "Riddhick Birbonshi",
+    "Kallol Paul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393225853",
+   "doi": "10.2298/fil2316325s",
+   "title": "Subnormal n-th roots of matricially and spherically quasinormal pairs",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hranislav Stanković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415586251",
+   "doi": "10.1515/ms-2025-0088",
+   "title": "On Fong-Tsui conjecture and binormality of operators",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hranislav Stanković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000889805",
+   "doi": "10.1016/j.jmaa.2006.12.024",
+   "title": "On the Bohr inequality of operators",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fuzhen Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076018930",
+   "doi": "10.1016/j.laa.2013.04.011",
+   "title": "A -partial isometries and generalized inverses",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "M. Laura Arias",
+    "Mostafa Mbekhta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412577859",
+   "doi": "10.1007/s43034-025-00455-z",
+   "title": "On roots of normal operators and extensions of Ando’s Theorem",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hranislav Stanković",
+    "Carlos S. Kubrusly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100301981",
+   "doi": "10.1016/j.laa.2008.12.021",
+   "title": "Quasi-isometries in semi-Hilbertian spaces",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Laurian Suciu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402240435",
+   "doi": "10.1007/s11785-024-01596-0",
+   "title": "Conditions Implying Self-adjointness and Normality of Operators",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hranislav Stanković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387716845",
+   "doi": "10.7153/oam-2023-17-46",
+   "title": "Converse of Fuglede Theorem",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hranislav Stanković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391775518",
+   "doi": "10.1016/j.jmaa.2024.128216",
+   "title": "On normal complements",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dragana S. Cvetković‐Ilić",
+    "Hranislav Stanković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2613580978",
+   "doi": "10.1007/s12215-018-0356-8",
+   "title": "On the absolute value of the product and the sum of linear operators",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohammed Hichem Mortad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018313976",
+   "doi": "10.1007/bf01222020",
+   "title": "A note onp-hyponormal operators for 0<p<1",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "S. M. Patel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2053157059",
+   "doi": "10.1007/s00020-002-1215-7",
+   "title": "On the Polar Decomposition of the Product of Two Operators and Its Applications",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Masatoshi Ito",
+    "Takeaki Yamazaki",
+    "Masahiro Yanagida"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992651371",
+   "doi": "10.1016/j.laa.2010.08.034",
+   "title": "Operator norm inequalities in semi-Hilbertian spaces",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "María Celeste González"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992541809",
+   "doi": "10.1016/j.laa.2010.01.016",
+   "title": "A Dunkl–Williams type inequality for absolute value operators",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kichi-Suke Saito",
+    "Masaru Tominaga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2265307864",
+   "doi": "10.1016/j.laa.2016.01.026",
+   "title": "Partial isometries and pseudoinverses in semi-Hilbertian spaces",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Guillermina Fongi",
+    "M. Celeste Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200026008",
+   "doi": "10.1007/s43034-021-00156-3",
+   "title": "Further results on A-numerical radius inequalities",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nirmal Chandra Rout",
+    "Debasisha Mishra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2515048011",
+   "doi": "10.12988/imf.2014.4229",
+   "title": "Positive-normal operators in semi-Hilbertian spaces",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sidi Hamidou Jah",
+    "Sid Ahmed Ould Ahmed Mahmoud"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229594939",
+   "doi": "10.1007/978-1-4757-4383-8_9",
+   "title": "Normal Operators on Hilbert Space",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John B. Conway"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138385465",
+   "doi": "10.26637/mjm0901/0124",
+   "title": "Fuglede-Putnam type commutativity theorems for $ EP $ operators",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "P. Sam Johnson",
+    "A. Vinoth",
+    "K. Kamaraj"
+   ]
+  }
+ ]
+}

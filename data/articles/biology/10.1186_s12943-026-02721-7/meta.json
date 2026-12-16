@@ -1,0 +1,2932 @@
+{
+ "doi": "10.1186/s12943-026-02721-7",
+ "key": "10.1186_s12943-026-02721-7",
+ "field": "biology",
+ "journal": "Molecular Cancer",
+ "title": "Deep molecular profiling of lung neuroendocrine tumours and supra-carcinoids",
+ "publication_date": "2026-08-27",
+ "authors": [
+  "Alexandra Sexton‐Oates",
+  "Émilie Mathian",
+  "Noah Candeli",
+  "Yuliya Lim",
+  "Catherine Voegele",
+  "Alex Di Genova",
+  "Laurane Mangé",
+  "Zhaozhi Li",
+  "Tijmen J.J. van Weert",
+  "Lipika Kalson",
+  "Tiffany Myriam Delhomme",
+  "Lisa Maria Hillen",
+  "Ricardo Blázquez‐Encinas",
+  "Abel González-Pérez",
+  "Maike L. Morrison",
+  "Eleonora Lauricella",
+  "Lise Mangiante",
+  "Lisa Bonheme",
+  "Laura Moonen",
+  "Gudrun Absenger",
+  "Janine Altmüller",
+  "Cyril Dégletagne",
+  "Odd Terje Brustugun",
+  "Vincent Cahais",
+  "Giovanni Centonze",
+  "Amélie Chabrier",
+  "Cyrille Cuenin",
+  "Francesca Damiola",
+  "Vincent de Montpréville",
+  "Jean‐François Deleuze",
+  "Anne‐Marie C. Dingemans",
+  "Élie Fadel",
+  "Nicolas Gadot",
+  "Akram Ghantous",
+  "Paolo Graziano",
+  "Paul M Hofman",
+  "Véronique Hofman",
+  "Alejandro Ibáñez‐Costa",
+  "Stéphanie Lacomme",
+  "Núria López-Bigas",
+  "Marius Lund‐Iversen",
+  "Massimo Milione",
+  "Lucia Anna Muscarella",
+  "Sergio Pedraza‐Arévalo",
+  "Corinne Perrin",
+  "Gaétane Planchard",
+  "Helmut Popper",
+  "Luca Roz",
+  "Angelo Sparaneo",
+  "Wieneke A. Buikhuisen",
+  "José G. van den Berg",
+  "Margot E. T. Tesselaar",
+  "Jaehee Kim",
+  "Ernst‐Jan M. Speel",
+  "Séverine Tabone‐Eglinger",
+  "Thomas Walter",
+  "Gavin M. Wright",
+  "Justo Pastor Castano",
+  "Lara Chalabreysse",
+  "Liming Chen",
+  "Christophe Caux",
+  "Marco Volante",
+  "Nicolas Girard",
+  "Jean-Michel Vignaud",
+  "Esther Conde",
+  "Audrey Mansuet‐Lupo",
+  "Luka Brčić",
+  "Giuseppe Pelosi",
+  "Mauro Giulio Papotti",
+  "Sylvie Lantuéjoul",
+  "Jules L. Derks",
+  "Talya L. Dayton",
+  "Nicolas Alcala",
+  "Matthieu Foll",
+  "Lynnette Fernandez‐Cuesta"
+ ],
+ "openalex_id": "https://openalex.org/W7204243257",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13520247",
+ "words": 9090,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. WHO Classification of Tumours Editorial Board. Thoracic tumours 5th edn, vol. vol. 5. Lyon: International Agency for Research on Cancer; 2021.",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Nicholson AG, et al. The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015. J Thorac Oncol. 2022;17:362–87.",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Tsao MS, Nicholson AG, Maleszewski JJ, Marx A, Travis WD. Introduction to 2021 WHO Classification of Thoracic Tumors. J Thorac Oncol. 2022;17:e1–4.",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Swarts DRA, et al. Interobserver variability for the WHO classification of pulmonary carcinoids. Am J Surg Pathol. 2014;38:1429–36.",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Mathian É, et al. Assessment of the current and emerging criteria for the histopathological classification of lung neuroendocrine tumours in the lungNENomics project. ESMO Open. 2024;9:103591.",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Alcala N, et al. Integrative and comparative genomic analyses identify clinically relevant pulmonary carcinoid groups and unveil the supra-carcinoids. Nat Commun. 2019;10:3407.",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Gabriel AAG, et al. A molecular map of lung neuroendocrine neoplasms. Gigascience. 2020;9:giaa112.",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Laddha SV, et al. Integrative genomic characterization identifies molecular subtypes of lung carcinoids. Cancer Res. 2019;79:4339–47.",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Leunissen DJG, et al. Identification of defined molecular subgroups on the basis of immunohistochemical analyses and potential therapeutic vulnerabilities of pulmonary carcinoids. J Thorac Oncol. 2025;20:451–64.",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Sun TY, Hendifar A, Padda SK. Lung Neuroendocrine Tumors: How Does Molecular Profiling Help? Curr Oncol Rep. 2022;24:819–24.",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Boilève A, et al. Molecular profiling and target actionability for precision medicine in neuroendocrine neoplasms: real-world data. Eur J Cancer. 2023;186:122–32.",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Miyanaga A, et al. Whole-exome and RNA sequencing of pulmonary carcinoid reveals chromosomal rearrangements associated with recurrence. Lung Cancer. 2020;145:85–94.",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Fernandez-Cuesta L, et al. Basic science and translational implications of current knowledge on neuroendocrine tumors. J Clin Invest. 2025;135:e186702.",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Fernandez-Cuesta L, et al. Spotlight on Small-Cell Lung Cancer and Other Lung Neuroendocrine Neoplasms. Am Soc Clin Oncol Educ Book. 2023;43:e390794.",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Hermans BCM, et al. Unique Metastatic Patterns in Neuroendocrine Neoplasms of Different Primary Origin. Neuroendocrinology. 2021;111:1111–20.",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Rekhtman N, et al. Stage IV lung carcinoids: spectrum and evolution of proliferation rate, focusing on variants with elevated proliferation indices. Mod Pathol. 2019;32:1106–22.",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Argelaguet R, et al. MOFA+: A statistical framework for comprehensive integration of multi-modal single-cell data. Genome Biol. 2020;21:111.",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Kalson L, et al. A multi-omic, spatial, and whole-slide image dataset of lung neuroendocrine tumours from the lungNENomics cohort. bioRxiv 2026.05.12.724489. 2026. 10.64898/2026.05.12.724489.",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Hausser J, Alon U. Tumour heterogeneity and the evolutionary trade-offs of cancer. Nat Rev Cancer. 2020;20:247–57.",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Hausser J, et al. Tumor diversity and the trade-off between universal cancer tasks. Nat Commun. 2019;10:5423.",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Morrison ML, et al. Variability of mutational signatures is a footprint of carcinogens. medRxiv 2023.11.23.23298821. 2023. 10.1101/2023.11.23.23298821.",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Hanahan D, Weinberg RA. Hallmarks of cancer: the next generation. Cell. 2011;144:646–74.",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Hanahan D. Hallmarks of Cancer: New Dimensions. Cancer Discov. 2022;12:31–46.",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Bielski CM, et al. Genome doubling shapes the evolution and prognosis of advanced cancers. Nat Genet. 2018;50:1189–95.",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Venet D, Dumont JE, Detours V. Most random gene expression signatures are significantly associated with breast cancer outcome. PLoS Comput Biol. 2011;7:e10002240 .",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Finotello F, et al. Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data. Genome Med. 2019;11:34.",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Sturm G, et al. Comprehensive evaluation of transcriptome-based cell-type quantification methods for immuno-oncology. Bioinformatics. 2019;35:i436–45.",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Cassetta L, Pollard JW. A timeline of tumour-associated macrophage biology. Nat Rev Cancer. 2023;23:238–57.",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Combes AJ, et al. Discovering dominant tumor immune archetypes in a pan-cancer census. Cell. 2022;185:184-203.e19.",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Combes AJ, Samad B, Krummel MF. Defining and using immune archetypes to classify and treat cancer. Nat Rev Cancer. 2023;23:491–505.",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Alvarez MJ, et al. A precision oncology approach to the pharmacological targeting of mechanistic dependencies in neuroendocrine tumors. Nat Genet. 2018;50:979–89.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Hofving T, et al. The Microenvironment of Small Intestinal Neuroendocrine Tumours Contains Lymphocytes Capable of Recognition and Activation after Expansion. Cancers (Basel). 2021;13:4305.",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Greenberg J, et al. Metastatic pancreatic neuroendocrine tumors feature elevated T cell infiltration. JCI Insight. 2022;7:e160130.",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Uccella S. Molecular Classification of Gastrointestinal and Pancreatic Neuroendocrine Neoplasms: Are We Ready for That? Endocr Pathol. 2024;35:91–106.",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Barkley D, et al. Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment. Nat Genet. 2022;54:1192–201.",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Bischoff P, et al. The single-cell transcriptional landscape of lung carcinoid tumors. Int J Cancer. 2022;150:2058–71.",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Dayton T, Hartigh LD, Böttinger L, Chuva de Sousa Lopes SM, Clevers H. PO-271 Using human lung organoids to study pulmonary neuroendocrine cells. ESMO Open. 2018;3:A126.",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Conchola AS, et al. Regionally distinct progenitor cells in the lower airway give rise to neuroendocrine and multiciliated cells in the developing human lung. Proc Natl Acad Sci U S A. 2023;120:e2210113120.",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Jin S, et al. Inference and analysis of cell-cell communication using Cell Chat. Nat Commun. 2021;12:1088.",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Bui TM, Wiesolek HL, Sumagin R. ICAM-1: A master regulator of cellular responses in inflammation, injury resolution, and tumorigenesis. J Leukoc Biol. 2020;108:787–99.",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Martínez-Jiménez F, et al. A compendium of mutational cancer driver genes. Nat Rev Cancer. 2020;20:555–72.",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Mermel CH, et al. GISTIC2.0 facilitates sensitive and confident localization of the targets of focal somatic copy-number alteration in human cancers. Genome Biol. 2011;12:R41.",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Caravagna G, et al. Detecting repeated cancer evolution from multi-region tumor sequencing data. Nat Methods. 2018;15:707–14.",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Pelosi G, et al. Most high-grade neuroendocrine tumours of the lung are likely to secondarily develop from pre-existing carcinoids: innovative findings skipping the current pathogenesis paradigm. Virchows Arch. 2018;472:567–77.",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Pelosi G, et al. An in-silico analysis reveals further evidence of an aggressive subset of lung carcinoids sharing molecular features of high-grade neuroendocrine neoplasms. Exp Mol Pathol. 2024;135:104882.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Dayton TL, et al. Druggable growth dependencies and tumor evolution analysis in patient-derived organoids of neuroendocrine neoplasms from multiple body sites. Cancer Cell. 2023;41:2083-2099.e9.",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Poulikakos PI, et al. RAF inhibitor resistance is mediated by dimerization of aberrantly spliced BRAF(V600E). Nature. 2011;480:387–90.",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Fernandez-Cuesta L, et al. Frequent mutations in chromatin-remodelling genes in pulmonary carcinoids. Nat Commun. 2014;5:3518.",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Rekhtman N, et al. Chromothripsis-Mediated Small Cell Lung Carcinoma. Cancer Discov. 2025;15:83–104.",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. George J, et al. Comprehensive genomic profiles of small cell lung cancer. Nature. 2015;524:47–53.",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Beasley MB, et al. IASLC Update on Classification of Pulmonary Neuroendocrine Neoplasms. J Thoracic Oncol. 2026; Jun 6:103977.",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Zhang Y, et al. Clinic and genetic similarity assessments of atypical carcinoid, neuroendocrine neoplasm with atypical carcinoid morphology and elevated mitotic count and large cell neuroendocrine carcinoma. BMC Cancer. 2022;22:321.",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Hermans BCM, et al. Pulmonary neuroendocrine neoplasms with well differentiated morphology and high proliferative activity: illustrated by a case series and review of the literature. Lung Cancer. 2020;150:152–8.",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Quinn AM, Chaturvedi A, Nonaka D. High-grade Neuroendocrine Carcinoma of the Lung With Carcinoid Morphology: A Study of 12 Cases. Am J Surg Pathol. 2017;41:263–70.",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Cros J, et al. Specific Genomic Alterations in High-Grade Pulmonary Neuroendocrine Tumours with Carcinoid Morphology. Neuroendocrinology. 2021;111:158–69.",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Kucab JE, et al. A Compendium of Mutational Signatures of Environmental Agents. Cell. 2019;177:821-836.e16.",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Zapata L, et al. Immune selection determines tumor antigenicity and influences response to checkpoint inhibitors. Nat Genet. 2023;55:451–60.",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Li Q, Wang K. InterVar: Clinical Interpretation of Genetic Variants by the 2015 ACMG-AMP Guidelines. Am J Hum Genet. 2017;100:267–80.",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Travaglini KJ, et al. A molecular cell atlas of the human lung from single-cell RNA sequencing. Nature. 2020;587:619–25.",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Reddy J, et al. Predicting master transcription factors from pan-cancer expression data. Sci Adv. 2021;7:eabf6123.",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Kuo CS, et al. Neuroendocrinology of the lung revealed by single-cell RNA sequencing. Elife. 2022;11:e78216.",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Mall M, et al. Myt1l safeguards neuronal identity by actively repressing many non-neuronal fates. Nature. 2017;544:245–9.",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Zbontar J, Jing L, Misra I, LeCun Y, Deny S. Barlow Twins: Self-Supervised Learning via Redundancy Reduction. Proceedings of the 38th International Conference on Machine Learning. 2021;139:12310-12320.",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Pochet E, Maroun R, Trullo R. RoFormer for Position Aware Multiple Instance Learning in Whole Slide Image Classification. Int Workshop Mach Learn Med Imaging. 2023:437-446.",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Lu MY, et al. A visual-language foundation model for computational pathology. Nat Med. 2024;30:863–74.",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Werr L, et al. TERT Expression and Clinical Outcome in Pulmonary Carcinoids. J Clin Oncol. 2025;43:214–25.",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Davis E, et al. Enhancer landscape of lung neuroendocrine tumors reveals regulatory and developmental signatures with potential theranostic implications. Proc Natl Acad Sci U S A. 2024;121:e2405001121.",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Sen T, et al. Emerging advances in defining the molecular and therapeutic landscape of small-cell lung cancer. Nat Rev Clin Oncol. 2024;21:610–27.",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Cooper AJ, et al. First Report of Response to Tarlatamab in a Patient With DLL3-Positive Pulmonary Carcinoid: Case Report. JTO Clin Res Rep. 2024;5:100750.",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Caplin ME, et al. Lanreotide in metastatic enteropancreatic neuroendocrine tumors. N Engl J Med. 2014;371:224–33.",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Rinke A, et al. Placebo-controlled, double-blind, prospective, randomized study on the effect of octreotide LAR in the control of tumor growth in patients with metastatic neuroendocrine midgut tumors: a report from the PROMID Study Group. J Clin Oncol. 2009;27:4656–63.",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. Kunz PL, et al. Randomized Study of Temozolomide or Temozolomide and Capecitabine in Patients With Advanced Pancreatic Neuroendocrine Tumors (ECOG-ACRIN E2211). J Clin Oncol. 2023;41:1359–69.",
+   "doi": ""
+  },
+  {
+   "id": "CR73",
+   "text": "73. Walter T, et al. Oxaliplatin-Based Versus Alkylating Agent in Neuroendocrine Tumors According to the O6-Methylguanine-DNA Methyltransferase Status: A Randomized Phase II Study (MGMT-NET). J Clin Oncol. 2025;43:960–71.",
+   "doi": ""
+  },
+  {
+   "id": "CR74",
+   "text": "74. Ayers M, et al. IFN-γ-related mRNA profile predicts clinical response to PD-1 blockade. J Clin Invest. 2017;127:2930–40.",
+   "doi": ""
+  },
+  {
+   "id": "CR75",
+   "text": "75. Papaxoinis G, Lamarca A, Quinn AM, Mansoor W, Nonaka D. Clinical and pathologic characteristics of pulmonary carcinoid tumors in central and peripheral locations. Endocr Pathol. 2018;29:259–68.",
+   "doi": ""
+  },
+  {
+   "id": "CR76",
+   "text": "76. Ura A, et al. Phenotypic Landscape of Pulmonary Neuroendocrine Tumors: Subtyped by OTP/ASCL1 Expression Correlated with Histology, Hormones and Outcome. Endocr Pathol. 2025;36:43.",
+   "doi": ""
+  },
+  {
+   "id": "CR77",
+   "text": "77. Zuo W-L, et al. Ontogeny and biology of human small airway epithelial club cells. Am J Respir Crit Care Med. 2018;198:1375–88.",
+   "doi": ""
+  },
+  {
+   "id": "CR78",
+   "text": "78. Allain EP, Rouleau M, Lévesque E, Guillemette C. Emerging roles for UDP-glucuronosyltransferases in drug resistance and cancer progression. Br J Cancer. 2020;122:1277–87.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2721_CR1",
+   "doi": "",
+   "author": "WHO Classification of Tumours Editorial Board",
+   "year": "2021",
+   "title": "Thoracic tumours 5th edn",
+   "unstructured": "WHO Classification of Tumours Editorial Board. Thoracic tumours 5th edn, vol. vol. 5. Lyon: International Agency for Research on Cancer; 2021."
+  },
+  {
+   "n": 2,
+   "key": "2721_CR2",
+   "doi": "10.1016/j.jtho.2021.11.003",
+   "author": "AG Nicholson",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Nicholson AG, et al. The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015. J Thorac Oncol. 2022;17:362–87."
+  },
+  {
+   "n": 3,
+   "key": "2721_CR3",
+   "doi": "10.1016/j.jtho.2021.09.017",
+   "author": "MS Tsao",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Tsao MS, Nicholson AG, Maleszewski JJ, Marx A, Travis WD. Introduction to 2021 WHO Classification of Thoracic Tumors. J Thorac Oncol. 2022;17:e1–4."
+  },
+  {
+   "n": 4,
+   "key": "2721_CR4",
+   "doi": "10.1097/pas.0000000000000300",
+   "author": "DRA Swarts",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Swarts DRA, et al. Interobserver variability for the WHO classification of pulmonary carcinoids. Am J Surg Pathol. 2014;38:1429–36."
+  },
+  {
+   "n": 5,
+   "key": "2721_CR5",
+   "doi": "10.1016/j.esmoop.2024.103591",
+   "author": "É Mathian",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Mathian É, et al. Assessment of the current and emerging criteria for the histopathological classification of lung neuroendocrine tumours in the lungNENomics project. ESMO Open. 2024;9:103591."
+  },
+  {
+   "n": 6,
+   "key": "2721_CR6",
+   "doi": "10.1038/s41467-019-11276-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Alcala N, et al. Integrative and comparative genomic analyses identify clinically relevant pulmonary carcinoid groups and unveil the supra-carcinoids. Nat Commun. 2019;10:3407."
+  },
+  {
+   "n": 7,
+   "key": "2721_CR7",
+   "doi": "10.1093/gigascience/giaa112",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gabriel AAG, et al. A molecular map of lung neuroendocrine neoplasms. Gigascience. 2020;9:giaa112."
+  },
+  {
+   "n": 8,
+   "key": "2721_CR8",
+   "doi": "10.1158/0008-5472.can-19-0214",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Laddha SV, et al. Integrative genomic characterization identifies molecular subtypes of lung carcinoids. Cancer Res. 2019;79:4339–47."
+  },
+  {
+   "n": 9,
+   "key": "2721_CR9",
+   "doi": "10.1016/j.jtho.2024.11.018",
+   "author": "DJG Leunissen",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Leunissen DJG, et al. Identification of defined molecular subgroups on the basis of immunohistochemical analyses and potential therapeutic vulnerabilities of pulmonary carcinoids. J Thorac Oncol. 2025;20:451–64."
+  },
+  {
+   "n": 10,
+   "key": "2721_CR10",
+   "doi": "10.1007/s11912-022-01253-9",
+   "author": "TY Sun",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Sun TY, Hendifar A, Padda SK. Lung Neuroendocrine Tumors: How Does Molecular Profiling Help? Curr Oncol Rep. 2022;24:819–24."
+  },
+  {
+   "n": 11,
+   "key": "2721_CR11",
+   "doi": "10.1016/j.ejca.2023.03.024",
+   "author": "A Boilève",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Boilève A, et al. Molecular profiling and target actionability for precision medicine in neuroendocrine neoplasms: real-world data. Eur J Cancer. 2023;186:122–32."
+  },
+  {
+   "n": 12,
+   "key": "2721_CR12",
+   "doi": "10.1016/j.lungcan.2020.03.027",
+   "author": "A Miyanaga",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Miyanaga A, et al. Whole-exome and RNA sequencing of pulmonary carcinoid reveals chromosomal rearrangements associated with recurrence. Lung Cancer. 2020;145:85–94."
+  },
+  {
+   "n": 13,
+   "key": "2721_CR13",
+   "doi": "10.1172/jci186702",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fernandez-Cuesta L, et al. Basic science and translational implications of current knowledge on neuroendocrine tumors. J Clin Invest. 2025;135:e186702."
+  },
+  {
+   "n": 14,
+   "key": "2721_CR14",
+   "doi": "10.1200/edbk_390794",
+   "author": "L Fernandez-Cuesta",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Fernandez-Cuesta L, et al. Spotlight on Small-Cell Lung Cancer and Other Lung Neuroendocrine Neoplasms. Am Soc Clin Oncol Educ Book. 2023;43:e390794."
+  },
+  {
+   "n": 15,
+   "key": "2721_CR15",
+   "doi": "10.1159/000513249",
+   "author": "BCM Hermans",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Hermans BCM, et al. Unique Metastatic Patterns in Neuroendocrine Neoplasms of Different Primary Origin. Neuroendocrinology. 2021;111:1111–20."
+  },
+  {
+   "n": 16,
+   "key": "2721_CR16",
+   "doi": "10.1038/s41379-019-0248-2",
+   "author": "N Rekhtman",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Rekhtman N, et al. Stage IV lung carcinoids: spectrum and evolution of proliferation rate, focusing on variants with elevated proliferation indices. Mod Pathol. 2019;32:1106–22."
+  },
+  {
+   "n": 17,
+   "key": "2721_CR17",
+   "doi": "10.1186/s13059-020-02015-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Argelaguet R, et al. MOFA+: A statistical framework for comprehensive integration of multi-modal single-cell data. Genome Biol. 2020;21:111."
+  },
+  {
+   "n": 18,
+   "key": "2721_CR18",
+   "doi": "10.64898/2026.05.12.724489",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kalson L, et al. A multi-omic, spatial, and whole-slide image dataset of lung neuroendocrine tumours from the lungNENomics cohort. bioRxiv 2026.05.12.724489. 2026. https://doi.org/10.64898/2026.05.12.724489."
+  },
+  {
+   "n": 19,
+   "key": "2721_CR19",
+   "doi": "10.1038/s41568-020-0241-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hausser J, Alon U. Tumour heterogeneity and the evolutionary trade-offs of cancer. Nat Rev Cancer. 2020;20:247–57."
+  },
+  {
+   "n": 20,
+   "key": "2721_CR20",
+   "doi": "10.1038/s41467-019-13195-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hausser J, et al. Tumor diversity and the trade-off between universal cancer tasks. Nat Commun. 2019;10:5423."
+  },
+  {
+   "n": 21,
+   "key": "2721_CR21",
+   "doi": "10.1101/2023.11.23.23298821",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Morrison ML, et al. Variability of mutational signatures is a footprint of carcinogens. medRxiv 2023.11.23.23298821. 2023. https://doi.org/10.1101/2023.11.23.23298821."
+  },
+  {
+   "n": 22,
+   "key": "2721_CR22",
+   "doi": "10.1016/j.cell.2011.02.013",
+   "author": "D Hanahan",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Hanahan D, Weinberg RA. Hallmarks of cancer: the next generation. Cell. 2011;144:646–74."
+  },
+  {
+   "n": 23,
+   "key": "2721_CR23",
+   "doi": "10.1158/2159-8290.cd-21-1059",
+   "author": "D Hanahan",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Hanahan D. Hallmarks of Cancer: New Dimensions. Cancer Discov. 2022;12:31–46."
+  },
+  {
+   "n": 24,
+   "key": "2721_CR24",
+   "doi": "10.1038/s41588-018-0165-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bielski CM, et al. Genome doubling shapes the evolution and prognosis of advanced cancers. Nat Genet. 2018;50:1189–95."
+  },
+  {
+   "n": 25,
+   "key": "2721_CR25",
+   "doi": "10.1371/journal.pcbi.1002240",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Venet D, Dumont JE, Detours V. Most random gene expression signatures are significantly associated with breast cancer outcome. PLoS Comput Biol. 2011;7:e10002240 ."
+  },
+  {
+   "n": 26,
+   "key": "2721_CR26",
+   "doi": "10.1186/s13073-019-0638-6",
+   "author": "F Finotello",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Finotello F, et al. Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data. Genome Med. 2019;11:34."
+  },
+  {
+   "n": 27,
+   "key": "2721_CR27",
+   "doi": "10.1093/bioinformatics/btz363",
+   "author": "G Sturm",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Sturm G, et al. Comprehensive evaluation of transcriptome-based cell-type quantification methods for immuno-oncology. Bioinformatics. 2019;35:i436–45."
+  },
+  {
+   "n": 28,
+   "key": "2721_CR28",
+   "doi": "10.1038/s41568-022-00547-1",
+   "author": "L Cassetta",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Cassetta L, Pollard JW. A timeline of tumour-associated macrophage biology. Nat Rev Cancer. 2023;23:238–57."
+  },
+  {
+   "n": 29,
+   "key": "2721_CR29",
+   "doi": "10.1016/j.cell.2021.12.004",
+   "author": "AJ Combes",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Combes AJ, et al. Discovering dominant tumor immune archetypes in a pan-cancer census. Cell. 2022;185:184-203.e19."
+  },
+  {
+   "n": 30,
+   "key": "2721_CR30",
+   "doi": "10.1038/s41568-023-00578-2",
+   "author": "AJ Combes",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Combes AJ, Samad B, Krummel MF. Defining and using immune archetypes to classify and treat cancer. Nat Rev Cancer. 2023;23:491–505."
+  },
+  {
+   "n": 31,
+   "key": "2721_CR31",
+   "doi": "10.1038/s41588-018-0138-4",
+   "author": "MJ Alvarez",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Alvarez MJ, et al. A precision oncology approach to the pharmacological targeting of mechanistic dependencies in neuroendocrine tumors. Nat Genet. 2018;50:979–89."
+  },
+  {
+   "n": 32,
+   "key": "2721_CR32",
+   "doi": "10.3390/cancers13174305",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hofving T, et al. The Microenvironment of Small Intestinal Neuroendocrine Tumours Contains Lymphocytes Capable of Recognition and Activation after Expansion. Cancers (Basel). 2021;13:4305."
+  },
+  {
+   "n": 33,
+   "key": "2721_CR33",
+   "doi": "10.1172/jci.insight.160130",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Greenberg J, et al. Metastatic pancreatic neuroendocrine tumors feature elevated T cell infiltration. JCI Insight. 2022;7:e160130."
+  },
+  {
+   "n": 34,
+   "key": "2721_CR34",
+   "doi": "10.1007/s12022-024-09807-2",
+   "author": "S Uccella",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Uccella S. Molecular Classification of Gastrointestinal and Pancreatic Neuroendocrine Neoplasms: Are We Ready for That? Endocr Pathol. 2024;35:91–106."
+  },
+  {
+   "n": 35,
+   "key": "2721_CR35",
+   "doi": "10.1038/s41588-022-01141-9",
+   "author": "D Barkley",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Barkley D, et al. Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment. Nat Genet. 2022;54:1192–201."
+  },
+  {
+   "n": 36,
+   "key": "2721_CR36",
+   "doi": "10.1002/ijc.33995",
+   "author": "P Bischoff",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Bischoff P, et al. The single-cell transcriptional landscape of lung carcinoid tumors. Int J Cancer. 2022;150:2058–71."
+  },
+  {
+   "n": 37,
+   "key": "2721_CR37",
+   "doi": "10.1136/esmoopen-2018-eacr25.302",
+   "author": "T Dayton",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Dayton T, Hartigh LD, Böttinger L, Chuva de Sousa Lopes SM, Clevers H. PO-271 Using human lung organoids to study pulmonary neuroendocrine cells. ESMO Open. 2018;3:A126."
+  },
+  {
+   "n": 38,
+   "key": "2721_CR38",
+   "doi": "10.1073/pnas.2210113120",
+   "author": "AS Conchola",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Conchola AS, et al. Regionally distinct progenitor cells in the lower airway give rise to neuroendocrine and multiciliated cells in the developing human lung. Proc Natl Acad Sci U S A. 2023;120:e2210113120."
+  },
+  {
+   "n": 39,
+   "key": "2721_CR39",
+   "doi": "10.1038/s41467-021-21246-9",
+   "author": "S Jin",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jin S, et al. Inference and analysis of cell-cell communication using Cell Chat. Nat Commun. 2021;12:1088."
+  },
+  {
+   "n": 40,
+   "key": "2721_CR40",
+   "doi": "10.1002/jlb.2mr0220-549r",
+   "author": "TM Bui",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bui TM, Wiesolek HL, Sumagin R. ICAM-1: A master regulator of cellular responses in inflammation, injury resolution, and tumorigenesis. J Leukoc Biol. 2020;108:787–99."
+  },
+  {
+   "n": 41,
+   "key": "2721_CR41",
+   "doi": "10.1038/s41568-020-0290-x",
+   "author": "F Martínez-Jiménez",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Martínez-Jiménez F, et al. A compendium of mutational cancer driver genes. Nat Rev Cancer. 2020;20:555–72."
+  },
+  {
+   "n": 42,
+   "key": "2721_CR42",
+   "doi": "10.1186/gb-2011-12-4-r41",
+   "author": "CH Mermel",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Mermel CH, et al. GISTIC2.0 facilitates sensitive and confident localization of the targets of focal somatic copy-number alteration in human cancers. Genome Biol. 2011;12:R41."
+  },
+  {
+   "n": 43,
+   "key": "2721_CR43",
+   "doi": "10.1038/s41592-018-0108-x",
+   "author": "G Caravagna",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Caravagna G, et al. Detecting repeated cancer evolution from multi-region tumor sequencing data. Nat Methods. 2018;15:707–14."
+  },
+  {
+   "n": 44,
+   "key": "2721_CR44",
+   "doi": "10.1007/s00428-018-2307-3",
+   "author": "G Pelosi",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Pelosi G, et al. Most high-grade neuroendocrine tumours of the lung are likely to secondarily develop from pre-existing carcinoids: innovative findings skipping the current pathogenesis paradigm. Virchows Arch. 2018;472:567–77."
+  },
+  {
+   "n": 45,
+   "key": "2721_CR45",
+   "doi": "10.1016/j.yexmp.2024.104882",
+   "author": "G Pelosi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Pelosi G, et al. An in-silico analysis reveals further evidence of an aggressive subset of lung carcinoids sharing molecular features of high-grade neuroendocrine neoplasms. Exp Mol Pathol. 2024;135:104882."
+  },
+  {
+   "n": 46,
+   "key": "2721_CR46",
+   "doi": "10.1016/j.ccell.2023.11.007",
+   "author": "TL Dayton",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Dayton TL, et al. Druggable growth dependencies and tumor evolution analysis in patient-derived organoids of neuroendocrine neoplasms from multiple body sites. Cancer Cell. 2023;41:2083-2099.e9."
+  },
+  {
+   "n": 47,
+   "key": "2721_CR47",
+   "doi": "10.1038/nature10662",
+   "author": "PI Poulikakos",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Poulikakos PI, et al. RAF inhibitor resistance is mediated by dimerization of aberrantly spliced BRAF(V600E). Nature. 2011;480:387–90."
+  },
+  {
+   "n": 48,
+   "key": "2721_CR48",
+   "doi": "10.1038/ncomms4518",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fernandez-Cuesta L, et al. Frequent mutations in chromatin-remodelling genes in pulmonary carcinoids. Nat Commun. 2014;5:3518."
+  },
+  {
+   "n": 49,
+   "key": "2721_CR49",
+   "doi": "10.1158/2159-8290.cd-24-0286",
+   "author": "N Rekhtman",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Rekhtman N, et al. Chromothripsis-Mediated Small Cell Lung Carcinoma. Cancer Discov. 2025;15:83–104."
+  },
+  {
+   "n": 50,
+   "key": "2721_CR50",
+   "doi": "10.1038/nature14664",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "George J, et al. Comprehensive genomic profiles of small cell lung cancer. Nature. 2015;524:47–53."
+  },
+  {
+   "n": 51,
+   "key": "2721_CR51",
+   "doi": "10.1016/j.jtho.2026.103977",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Beasley MB, et al. IASLC Update on Classification of Pulmonary Neuroendocrine Neoplasms. J Thoracic Oncol. 2026; Jun 6:103977."
+  },
+  {
+   "n": 52,
+   "key": "2721_CR52",
+   "doi": "10.1186/s12885-022-09391-w",
+   "author": "Y Zhang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zhang Y, et al. Clinic and genetic similarity assessments of atypical carcinoid, neuroendocrine neoplasm with atypical carcinoid morphology and elevated mitotic count and large cell neuroendocrine carcinoma. BMC Cancer. 2022;22:321."
+  },
+  {
+   "n": 53,
+   "key": "2721_CR53",
+   "doi": "10.1016/j.lungcan.2020.10.015",
+   "author": "BCM Hermans",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Hermans BCM, et al. Pulmonary neuroendocrine neoplasms with well differentiated morphology and high proliferative activity: illustrated by a case series and review of the literature. Lung Cancer. 2020;150:152–8."
+  },
+  {
+   "n": 54,
+   "key": "2721_CR54",
+   "doi": "10.1097/pas.0000000000000767",
+   "author": "AM Quinn",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Quinn AM, Chaturvedi A, Nonaka D. High-grade Neuroendocrine Carcinoma of the Lung With Carcinoid Morphology: A Study of 12 Cases. Am J Surg Pathol. 2017;41:263–70."
+  },
+  {
+   "n": 55,
+   "key": "2721_CR55",
+   "doi": "10.1159/000506292",
+   "author": "J Cros",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Cros J, et al. Specific Genomic Alterations in High-Grade Pulmonary Neuroendocrine Tumours with Carcinoid Morphology. Neuroendocrinology. 2021;111:158–69."
+  },
+  {
+   "n": 56,
+   "key": "2721_CR56",
+   "doi": "10.1016/j.cell.2019.03.001",
+   "author": "JE Kucab",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Kucab JE, et al. A Compendium of Mutational Signatures of Environmental Agents. Cell. 2019;177:821-836.e16."
+  },
+  {
+   "n": 57,
+   "key": "2721_CR57",
+   "doi": "10.1038/s41588-023-01313-1",
+   "author": "L Zapata",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zapata L, et al. Immune selection determines tumor antigenicity and influences response to checkpoint inhibitors. Nat Genet. 2023;55:451–60."
+  },
+  {
+   "n": 58,
+   "key": "2721_CR58",
+   "doi": "10.1016/j.ajhg.2017.01.004",
+   "author": "Q Li",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Li Q, Wang K. InterVar: Clinical Interpretation of Genetic Variants by the 2015 ACMG-AMP Guidelines. Am J Hum Genet. 2017;100:267–80."
+  },
+  {
+   "n": 59,
+   "key": "2721_CR59",
+   "doi": "10.1038/s41586-020-2922-4",
+   "author": "KJ Travaglini",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Travaglini KJ, et al. A molecular cell atlas of the human lung from single-cell RNA sequencing. Nature. 2020;587:619–25."
+  },
+  {
+   "n": 60,
+   "key": "2721_CR60",
+   "doi": "10.1126/sciadv.abf6123",
+   "author": "J Reddy",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Reddy J, et al. Predicting master transcription factors from pan-cancer expression data. Sci Adv. 2021;7:eabf6123."
+  },
+  {
+   "n": 61,
+   "key": "2721_CR61",
+   "doi": "10.7554/elife.78216",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kuo CS, et al. Neuroendocrinology of the lung revealed by single-cell RNA sequencing. Elife. 2022;11:e78216."
+  },
+  {
+   "n": 62,
+   "key": "2721_CR62",
+   "doi": "10.1038/nature21722",
+   "author": "M Mall",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Mall M, et al. Myt1l safeguards neuronal identity by actively repressing many non-neuronal fates. Nature. 2017;544:245–9."
+  },
+  {
+   "n": 63,
+   "key": "2721_CR63",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zbontar J, Jing L, Misra I, LeCun Y, Deny S. Barlow Twins: Self-Supervised Learning via Redundancy Reduction. Proceedings of the 38th International Conference on Machine Learning. 2021;139:12310-12320."
+  },
+  {
+   "n": 64,
+   "key": "2721_CR64",
+   "doi": "10.1007/978-3-031-45676-3_44",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Pochet E, Maroun R, Trullo R. RoFormer for Position Aware Multiple Instance Learning in Whole Slide Image Classification. Int Workshop Mach Learn Med Imaging. 2023:437-446."
+  },
+  {
+   "n": 65,
+   "key": "2721_CR65",
+   "doi": "10.1038/s41591-024-02856-4",
+   "author": "MY Lu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Lu MY, et al. A visual-language foundation model for computational pathology. Nat Med. 2024;30:863–74."
+  },
+  {
+   "n": 66,
+   "key": "2721_CR66",
+   "doi": "10.1200/jco.23.02708",
+   "author": "L Werr",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Werr L, et al. TERT Expression and Clinical Outcome in Pulmonary Carcinoids. J Clin Oncol. 2025;43:214–25."
+  },
+  {
+   "n": 67,
+   "key": "2721_CR67",
+   "doi": "10.1073/pnas.2405001121",
+   "author": "E Davis",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Davis E, et al. Enhancer landscape of lung neuroendocrine tumors reveals regulatory and developmental signatures with potential theranostic implications. Proc Natl Acad Sci U S A. 2024;121:e2405001121."
+  },
+  {
+   "n": 68,
+   "key": "2721_CR68",
+   "doi": "10.1038/s41571-024-00914-x",
+   "author": "T Sen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Sen T, et al. Emerging advances in defining the molecular and therapeutic landscape of small-cell lung cancer. Nat Rev Clin Oncol. 2024;21:610–27."
+  },
+  {
+   "n": 69,
+   "key": "2721_CR69",
+   "doi": "",
+   "author": "AJ Cooper",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Cooper AJ, et al. First Report of Response to Tarlatamab in a Patient With DLL3-Positive Pulmonary Carcinoid: Case Report. JTO Clin Res Rep. 2024;5:100750."
+  },
+  {
+   "n": 70,
+   "key": "2721_CR70",
+   "doi": "10.1056/nejmoa1316158",
+   "author": "ME Caplin",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Caplin ME, et al. Lanreotide in metastatic enteropancreatic neuroendocrine tumors. N Engl J Med. 2014;371:224–33."
+  },
+  {
+   "n": 71,
+   "key": "2721_CR71",
+   "doi": "10.1200/jco.2009.22.8510",
+   "author": "A Rinke",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Rinke A, et al. Placebo-controlled, double-blind, prospective, randomized study on the effect of octreotide LAR in the control of tumor growth in patients with metastatic neuroendocrine midgut tumors: a report from the PROMID Study Group. J Clin Oncol. 2009;27:4656–63."
+  },
+  {
+   "n": 72,
+   "key": "2721_CR72",
+   "doi": "10.1200/jco.22.01013",
+   "author": "PL Kunz",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kunz PL, et al. Randomized Study of Temozolomide or Temozolomide and Capecitabine in Patients With Advanced Pancreatic Neuroendocrine Tumors (ECOG-ACRIN E2211). J Clin Oncol. 2023;41:1359–69."
+  },
+  {
+   "n": 73,
+   "key": "2721_CR73",
+   "doi": "10.1200/jco.23.02724",
+   "author": "T Walter",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Walter T, et al. Oxaliplatin-Based Versus Alkylating Agent in Neuroendocrine Tumors According to the O6-Methylguanine-DNA Methyltransferase Status: A Randomized Phase II Study (MGMT-NET). J Clin Oncol. 2025;43:960–71."
+  },
+  {
+   "n": 74,
+   "key": "2721_CR74",
+   "doi": "10.1172/jci91190",
+   "author": "M Ayers",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Ayers M, et al. IFN-γ-related mRNA profile predicts clinical response to PD-1 blockade. J Clin Invest. 2017;127:2930–40."
+  },
+  {
+   "n": 75,
+   "key": "2721_CR75",
+   "doi": "10.1007/s12022-018-9530-y",
+   "author": "G Papaxoinis",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Papaxoinis G, Lamarca A, Quinn AM, Mansoor W, Nonaka D. Clinical and pathologic characteristics of pulmonary carcinoid tumors in central and peripheral locations. Endocr Pathol. 2018;29:259–68."
+  },
+  {
+   "n": 76,
+   "key": "2721_CR76",
+   "doi": "10.1007/s12022-025-09882-z",
+   "author": "A Ura",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ura A, et al. Phenotypic Landscape of Pulmonary Neuroendocrine Tumors: Subtyped by OTP/ASCL1 Expression Correlated with Histology, Hormones and Outcome. Endocr Pathol. 2025;36:43."
+  },
+  {
+   "n": 77,
+   "key": "2721_CR77",
+   "doi": "10.1164/rccm.201710-2107oc",
+   "author": "W-L Zuo",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Zuo W-L, et al. Ontogeny and biology of human small airway epithelial club cells. Am J Respir Crit Care Med. 2018;198:1375–88."
+  },
+  {
+   "n": 78,
+   "key": "2721_CR78",
+   "doi": "10.1038/s41416-019-0722-0",
+   "author": "EP Allain",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Allain EP, Rouleau M, Lévesque E, Guillemette C. Emerging roles for UDP-glucuronosyltransferases in drug resistance and cancer progression. Br J Cancer. 2020;122:1277–87."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2117692326",
+   "doi": "10.1016/j.cell.2011.02.013",
+   "title": "Hallmarks of Cancer: The Next Generation",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Douglas Hanahan",
+    "Robert A. Weinberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3132661792",
+   "doi": "10.1038/s41467-021-21246-9",
+   "title": "Inference and analysis of cell-cell communication using CellChat",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Suoqin Jin",
+    "Christian Fernando Guerrero‐Juarez",
+    "Lihua Zhang",
+    "Ivan Chang",
+    "Raúl Ramos",
+    "Chen‐Hsiang Kuan",
+    "Peggy S. Myung",
+    "Maksim V. Plikus",
+    "Qing Hua Nie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2655262992",
+   "doi": "10.1172/jci91190",
+   "title": "IFN-γ–related mRNA profile predicts clinical response to PD-1 blockade",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mark Ayers",
+    "Jared K. Lunceford",
+    "Michael Nebozhyn",
+    "Erin Murphy",
+    "Andrey P. Loboda",
+    "David Ross Kaufman",
+    "Andrew V Albright",
+    "Jonathan D. Cheng",
+    "Shijun Kang",
+    "Veena Shankaran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2608160487",
+   "doi": "10.1001/jamaoncol.2017.0589",
+   "title": "Trends in the Incidence, Prevalence, and Survival Outcomes in Patients With Neuroendocrine Tumors in the United States",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arvind N. Dasari",
+    "Chan Shen",
+    "Daniel M. Halperin",
+    "Bo Zhao",
+    "Shouhao Zhou",
+    "Ying Xu",
+    "Ya‐Chen Tina Shih",
+    "James C. Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2157852151",
+   "doi": "10.1186/gb-2011-12-4-r41",
+   "title": "GISTIC2.0 facilitates sensitive and confident localization of the targets of focal somatic copy-number alteration in human cancers",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Craig H. Mermel",
+    "Steven E. Schumacher",
+    "Barbara Hill",
+    "Matthew M. Meyerson",
+    "Rameen Beroukhim",
+    "Gad A. Getz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137142564",
+   "doi": "10.1200/jco.2009.22.8510",
+   "title": "Placebo-Controlled, Double-Blind, Prospective, Randomized Study on the Effect of Octreotide LAR in the Control of Tumor Growth in Patients With Metastatic Neuroendocrine Midgut Tumors: A Report From the PROMID Study Group",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anja Rinke",
+    "Hans‐Helge Müller",
+    "Carmen Schade‐Brittinger",
+    "Klaus‐Jochen Klose",
+    "Peter Josef Barth",
+    "M. Wied",
+    "Christina Mayer",
+    "Behnaz Aminossadati",
+    "Ulrich‐Frank Pape",
+    "Michael Bläker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1903523058",
+   "doi": "10.1038/nature14664",
+   "title": "Comprehensive genomic profiles of small cell lung cancer",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Julie George",
+    "Jing Shan Lim",
+    "Se Jin Jang",
+    "Yupeng Cun",
+    "Luka Ozretić",
+    "Gu Kong",
+    "Frauke Leenders",
+    "Xin L. Lu",
+    "Lynnette Fernandez‐Cuesta",
+    "Graziella Bosco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135049144",
+   "doi": "10.1056/nejmoa1316158",
+   "title": "Lanreotide in Metastatic Enteropancreatic Neuroendocrine Tumors",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Martyn Evan Caplin",
+    "Marianne Ellen Pavel",
+    "Jarosław Bogdan Ćwikła",
+    "Alexandria T. Phan",
+    "Markus Raderer",
+    "Eva Sedláčková",
+    "Guillaume Cadiot",
+    "Edward M. Wolin",
+    "Jaume Capdevila",
+    "Lucy R. Wall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121328438",
+   "doi": "10.1038/s41572-020-00235-0",
+   "title": "Small-cell lung cancer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Charles M. Rudin",
+    "Elisabeth M. Brambilla",
+    "Corinne Faivre Finn",
+    "Julien Sage"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3101697142",
+   "doi": "10.1038/s41586-020-2922-4",
+   "title": "A molecular cell atlas of the human lung from single-cell RNA sequencing",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kyle J. Travaglini",
+    "Ahmad N. Nabhan",
+    "Lolita Penland",
+    "Rahul Sinha",
+    "Astrid Gillich",
+    "Rene V. Sit",
+    "Stephen Chang",
+    "Stephanie D. Conley",
+    "Yasuo Mori",
+    "Jun Seita"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043058822",
+   "doi": "10.1038/nature10662",
+   "title": "RAF inhibitor resistance is mediated by dimerization of aberrantly spliced BRAF(V600E)",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Poulikos I. Poulikakos",
+    "Yogindra Persaud",
+    "Manickam Janakiraman",
+    "Xiangju Kong",
+    "Charles Ng",
+    "Gatien Moriceau",
+    "Hubing Shi",
+    "Mohammad S. Atefi",
+    "Bjoern Titz",
+    "May Tal Gabay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947554843",
+   "doi": "10.1186/s13073-019-0638-6",
+   "title": "Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesca Finotello",
+    "Clemens Mayer",
+    "Christina Plattner",
+    "Gerhard Thomas Laschober",
+    "Dietmar Rieder",
+    "Hubert Hackl",
+    "Anne Krogsdam",
+    "Zuzana Loncová",
+    "Wilfried Posch",
+    "Doris Wilflingseder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108927999",
+   "doi": "10.1038/ng.2396",
+   "title": "Integrative genome analyses identify key somatic driver mutations of small-cell lung cancer",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Peifer",
+    "Lynnette Fernandez‐Cuesta",
+    "Martin L. Sos",
+    "Julie George",
+    "Danila Seidel",
+    "Lawryn H. Kasper",
+    "Dennis Plenker",
+    "Frauke Leenders",
+    "Ruping Sun",
+    "Thomas Zander"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3047825284",
+   "doi": "10.1038/s41568-020-0290-x",
+   "title": "A compendium of mutational cancer driver genes",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francisco Martínez-Jiménez",
+    "Ferran Muiños",
+    "Inés Sentís",
+    "Jordi Deu-Pons",
+    "Iker Reyes-Salazar",
+    "Claudia Arnedo-Pac",
+    "Loris Mularoni",
+    "Oriol Pich",
+    "Jose Bonet",
+    "Hanna Kranas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027051073",
+   "doi": "10.1186/s13059-020-02015-1",
+   "title": "MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ricard Argelaguet",
+    "Damien Arnol",
+    "Danila Bredikhin",
+    "Yonatan Deloro",
+    "Britta Velten",
+    "John C. Marioni",
+    "Oliver Stegle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2580887223",
+   "doi": "10.1016/j.ajhg.2017.01.004",
+   "title": "InterVar: Clinical Interpretation of Genetic Variants by the 2015 ACMG-AMP Guidelines",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Quan Li",
+    "Kai Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010838109",
+   "doi": "10.1002/jlb.2mr0220-549r",
+   "title": "ICAM-1: A master regulator of cellular responses in inflammation, injury resolution, and tumorigenesis",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Triet Minh Bui",
+    "Hannah L. Wiesolek",
+    "Ronen Sumagin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953757801",
+   "doi": "10.1093/bioinformatics/btz363",
+   "title": "Comprehensive evaluation of transcriptome-based cell-type quantification methods for immuno-oncology",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gregor Sturm",
+    "Francesca Finotello",
+    "Florent Petitprez",
+    "Jitao David Zhang",
+    "Jan Baumbach",
+    "Wolf H. Fridman",
+    "Markus List",
+    "Tatsiana Aneichyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164252602",
+   "doi": "10.1093/annonc/mdv041",
+   "title": "Pulmonary neuroendocrine (carcinoid) tumors: European Neuroendocrine Tumor Society expert consensus and recommendations for best practice for typical and atypical pulmonary carcinoids",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Martyn Evan Caplin",
+    "Éric Baudin",
+    "Piero Ferollà",
+    "Pier Luigi Filosso",
+    "Mariano García‐Yuste",
+    "Eric Kian Saik Lim",
+    "Kjell Öberg",
+    "Giuseppe Pelosi",
+    "Aurel A. Perren",
+    "Roberta Elisa Rossi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2938255062",
+   "doi": "10.1016/j.cell.2019.03.001",
+   "title": "A Compendium of Mutational Signatures of Environmental Agents",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jill E. Kucab",
+    "Xueqing Zoe Zou",
+    "Sandro Morganella",
+    "Madeleine Joel",
+    "Arjun Scott Nanda",
+    "Eszter Nagy",
+    "Céline Gomez",
+    "Andrea Degasperi",
+    "Rebecca Harris",
+    "Stephen P. Jackson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022397091",
+   "doi": "10.1371/journal.pcbi.1002240",
+   "title": "Most Random Gene Expression Signatures Are Significantly Associated with Breast Cancer Outcome",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Venet",
+    "Jacques E. Dumont",
+    "Vincent Detours"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884903585",
+   "doi": "10.1038/s41588-018-0165-1",
+   "title": "Genome doubling shapes the evolution and prognosis of advanced cancers",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Craig M. Bielski",
+    "Ahmet Zehir",
+    "Alexander V. Penson",
+    "Mark T.A. Donoghue",
+    "Walid Khaled Chatila",
+    "Joshua Armenia",
+    "Matthew T. Chang",
+    "Alison M. Schram",
+    "Philip Jonsson",
+    "Chaitanya Bandlamudi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2479269395",
+   "doi": "10.1016/j.celrep.2016.06.081",
+   "title": "ASCL1 and NEUROD1 Reveal Heterogeneity in Pulmonary Neuroendocrine Tumors and Regulate Distinct Genetic Programs",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mark D. Borromeo",
+    "Trisha K. Savage",
+    "Rahul Krishna Kollipara",
+    "Min Yi He",
+    "Alexander Augustyn",
+    "Jihan K. Osborne",
+    "Luc Girard",
+    "John Dorrance Minna",
+    "Adi F. Gazdar",
+    "Melanie H. Cobb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2294290225",
+   "doi": "10.1158/1078-0432.ccr-15-2946",
+   "title": "Next-Generation Sequencing of Pulmonary Large Cell Neuroendocrine Carcinoma Reveals Small Cell Carcinoma–like and Non–Small Cell Carcinoma–like Subsets",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Natasha Rekhtman",
+    "Maria Catherine Pietanza",
+    "Matthew David Hellmann",
+    "Jarushka Naidoo",
+    "Arshi Arora",
+    "Helen H. Won",
+    "Darragh F. Halpenny",
+    "Hangjun Wang",
+    "Shaozhou Ken Tian",
+    "Anya M. Litvak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143827882",
+   "doi": "10.1038/ncomms4518",
+   "title": "Frequent mutations in chromatin-remodelling genes in pulmonary carcinoids",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lynnette Fernandez‐Cuesta",
+    "Martin Peifer",
+    "Xin Lu",
+    "Ruping Sun",
+    "Luka Ozretić",
+    "Danila Seidel",
+    "Thomas Zander",
+    "Frauke Leenders",
+    "Julie George",
+    "Christian Müller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2604658068",
+   "doi": "10.1038/nature21722",
+   "title": "Myt1l safeguards neuronal identity by actively repressing many non-neuronal fates",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Moritz Mall",
+    "Michael S. Kareta",
+    "Soham Chanda",
+    "Henrik Ahlenius",
+    "Nicholas H. Perotti",
+    "Bo Zhou",
+    "Sarah D. Grieder",
+    "Xuecai Ge",
+    "Sienna Drake",
+    "Cheen Euong Ang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969244921",
+   "doi": "10.1038/s41467-019-11276-9",
+   "title": "Integrative and comparative genomic analyses identify clinically relevant pulmonary carcinoid groups and unveil the supra-carcinoids",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Alcala",
+    "Noémie Leblay",
+    "Alice‐Agnes Gabriel",
+    "Lise Mangiante",
+    "David Hervás",
+    "Théo Giffon",
+    "Anne-Sophie Sertier",
+    "Anthony Ferrari",
+    "Jules L. Derks",
+    "Akram Ghantous"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3008217150",
+   "doi": "10.1038/s41568-020-0241-6",
+   "title": "Tumour heterogeneity and the evolutionary trade-offs of cancer",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean Hausser",
+    "Uri Saggie Alon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2808357284",
+   "doi": "10.1038/s41588-018-0138-4",
+   "title": "A precision oncology approach to the pharmacological targeting of mechanistic dependencies in neuroendocrine tumors",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mariano J. Alvarez",
+    "Prem S. Subramaniam",
+    "Laura H. Tang",
+    "Adina Grunn",
+    "Mahalaxmi Aburi",
+    "Gabrielle E. Rieckhof",
+    "Elena V. Komissarova",
+    "Elizabeth A. Hagan",
+    "Lisa Bodei",
+    "Paul A. Clemons"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3006091015",
+   "doi": "10.1038/s41416-019-0722-0",
+   "title": "Emerging roles for UDP-glucuronosyltransferases in drug resistance and cancer progression",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eric Pierre Allain",
+    "Michèle Rouleau",
+    "Éric Lévesque",
+    "Chantal Guillemette"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888094747",
+   "doi": "10.1038/s41592-018-0108-x",
+   "title": "Detecting repeated cancer evolution from multi-region tumor sequencing data",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giulio Caravagna",
+    "Ylenia Giarratano",
+    "Daniele Ramazzotti",
+    "Ian P.M. Tomlinson",
+    "Trevor A. Graham",
+    "Guido Sanguinetti",
+    "Andrea Sottoriva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2898444937",
+   "doi": "10.1038/s41467-018-06970-z",
+   "title": "Prefrontal projections to the thalamic nucleus reuniens mediate fear extinction",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Karthik R. Ramanathan",
+    "Jingji Jin",
+    "Thomas F. Giustino",
+    "Martin R. Payne",
+    "Stephen Maren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806088584",
+   "doi": "10.1164/rccm.201710-2107oc",
+   "title": "Ontogeny and Biology of Human Small Airway Epithelial Club Cells",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wu‐Lin Zuo",
+    "Sushila A. Shenoy",
+    "Sheng Li",
+    "Sarah L. O’Beirne",
+    "Yael Strulovici‐Barel",
+    "Philip L. Leopold",
+    "Guoqing Wang",
+    "Michelle R. Staudt",
+    "Matthew S. Walters",
+    "Christopher Mason"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979035301",
+   "doi": "10.1158/1078-0432.ccr-19-2035",
+   "title": "Facts and New Hopes on Selective FGFR Inhibitors in Solid Tumors",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Francesco Facchinetti",
+    "Antoine Hollebecque",
+    "Rastislav Bahleda",
+    "Yohann Loriot",
+    "Ken André Olaussen",
+    "Christophe Massard",
+    "Luc Friboulet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049915173",
+   "doi": "10.1097/pas.0000000000000300",
+   "title": "Interobserver Variability for the WHO Classification of Pulmonary Carcinoids",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dorian R.A. Swarts",
+    "Robert Jan van Suylen",
+    "Michael A. den Bakker",
+    "Matthijs F.M. van Oosterhout",
+    "Erik Thunnissen",
+    "Marco Volante",
+    "Anne‐Marie C. Dingemans",
+    "Marc R. Scheltinga",
+    "Gerben P Bootsma",
+    "HM Pouwels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2555044978",
+   "doi": "10.1097/pas.0000000000000767",
+   "title": "High-grade Neuroendocrine Carcinoma of the Lung With Carcinoid Morphology: A Study of 12 Cases",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anne Marie Quinn",
+    "Anshuman Chaturvedi",
+    "Daisuke Nonaka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922736145",
+   "doi": "10.1038/s41379-019-0248-2",
+   "title": "Stage IV lung carcinoids: spectrum and evolution of proliferation rate, focusing on variants with elevated proliferation indices",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Natasha Rekhtman",
+    "Patrice Desmeules",
+    "Anna Maria Litvak",
+    "Maria Catherine Pietanza",
+    "Maria L. Santos-Zabala",
+    "Ai Ni",
+    "Joseph Montecalvo",
+    "Jason C. Chang",
+    "Amanda Beras",
+    "Isabel Ruth Preeshagul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133000857",
+   "doi": "10.1016/j.lungcan.2012.08.004",
+   "title": "Impact of visceral pleural invasion on the survival of patients with non-small cell lung cancer",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yujin Kudo",
+    "Hisashi Saji",
+    "Yoshihisa Shimada",
+    "Masaharu Nomura",
+    "Jun Matsubayashi",
+    "Toshitaka Nagao",
+    "Masatoshi Kakihana",
+    "Jitsuo Usuda",
+    "Naohiro Kajiwara",
+    "Tatsuo Ohira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962513732",
+   "doi": "10.1158/0008-5472.can-19-0214",
+   "title": "Integrative Genomic Characterization Identifies Molecular Subtypes of Lung Carcinoids",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Saurabh Vishnu Laddha",
+    "Edaise M. da Silva",
+    "Kenneth Robzyk",
+    "Brian R. Untch",
+    "Hua Ke",
+    "Natasha Rekhtman",
+    "John Thomas Poirier",
+    "William David Travis",
+    "Laura H. Tang",
+    "Chang S. Chan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2787524671",
+   "doi": "10.1007/s00428-018-2307-3",
+   "title": "Most high-grade neuroendocrine tumours of the lung are likely to secondarily develop from pre-existing carcinoids: innovative findings skipping the current pathogenesis paradigm",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giuseppe Pelosi",
+    "Fabrizio Bianchi",
+    "Elisa Dama",
+    "Michele Simbolo",
+    "Andrea Mafficini",
+    "Angelica Sonzogni",
+    "Sara Pilotto",
+    "Sergio Alfonso Harari",
+    "Mauro Giulio Papotti",
+    "Marco Volante"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2989983430",
+   "doi": "10.1038/s41467-019-13195-1",
+   "title": "Tumor diversity and the trade-off between universal cancer tasks",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jean Hausser",
+    "Pablo Székely",
+    "Noam Bar",
+    "Anat Zimmer",
+    "Hila Sheftel",
+    "Carlos Caldas",
+    "Uri Saggie Alon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005199194",
+   "doi": "10.1159/000506292",
+   "title": "Specific Genomic Alterations in High-Grade Pulmonary Neuroendocrine Tumours with Carcinoid Morphology",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jerome F. Cros",
+    "Nathalie Théou–Anton",
+    "Valérie Gounant",
+    "Rémy Nicolle",
+    "Cécile Réyès",
+    "Sarah Humez",
+    "S. Hescot",
+    "Vincent de Montpréville",
+    "Serge Guyétant",
+    "Jean‐Yves Scoazec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2804437703",
+   "doi": "10.1007/s12022-018-9530-y",
+   "title": "Clinical and Pathologic Characteristics of Pulmonary Carcinoid Tumors in Central and Peripheral Locations",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "George Papaxoinis",
+    "Ángela Lamarca",
+    "Anne Marie Quinn",
+    "Wasat Mansoor",
+    "Daisuke Nonaka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3046384148",
+   "doi": "10.1159/000513249",
+   "title": "Unique Metastatic Patterns in Neuroendocrine Neoplasms of Different Primary Origin",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "B.C.M. Hermans",
+    "Judith de Vos‐Geelen",
+    "Jules L. Derks",
+    "Loes Latten",
+    "Ing Han Liem",
+    "Jan Maarten van der Zwan",
+    "Ernst‐Jan M. Speel",
+    "Marcus Wouter Dercksen",
+    "Anne‐Marie C. Dingemans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3021105336",
+   "doi": "10.1016/j.lungcan.2020.03.027",
+   "title": "Whole-exome and RNA sequencing of pulmonary carcinoid reveals chromosomal rearrangements associated with recurrence",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Akihiko Miyanaga",
+    "Mari Masuda",
+    "Noriko Motoi",
+    "Koji Tsuta",
+    "Yuka Nakamura",
+    "Nobuhiko Nishijima",
+    "Shun-ichi J. WATANABE",
+    "Hisao Asamura",
+    "Akihiko Tsuchida",
+    "Masahiro Seike"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097246853",
+   "doi": "10.1016/j.lungcan.2020.10.015",
+   "title": "Pulmonary neuroendocrine neoplasms with well differentiated morphology and high proliferative activity: illustrated by a case series and review of the literature",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "B.C.M. Hermans",
+    "Jules L. Derks",
+    "Laura Moonen",
+    "C.H.J. Habraken",
+    "Jan H. von der Thüsen",
+    "Lisa Maria Hillen",
+    "Ernst‐Jan M. Speel",
+    "Anne‐Marie C. Dingemans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097328237",
+   "doi": "10.1093/gigascience/giaa112",
+   "title": "A molecular map of lung neuroendocrine neoplasms",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aurélie AG Gabriel",
+    "Émilie Mathian",
+    "Lise Mangiante",
+    "Catherine Voegele",
+    "Vincent Cahais",
+    "Akram Ghantous",
+    "James McKay",
+    "Nicolas Alcala",
+    "Lynnette Fernandez‐Cuesta",
+    "Matthieu Foll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031489153",
+   "doi": "10.1007/s00428-012-1317-9",
+   "title": "Invasion of the inner and outer layers of the visceral pleura in pT1 size lung adenocarcinoma measuring ≤3 cm: correlation with malignant aggressiveness and prognosis",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Makoto Hamasaki",
+    "Fumiaki Kato",
+    "Kaori Koga",
+    "Hiroyuki Hayashi",
+    "Mikiko Aoki",
+    "Yoshihiro Miyake",
+    "Akinori Iwasaki",
+    "Kazuki Nabeshima"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2598029858",
+   "doi": "10.18632/oncotarget.16476",
+   "title": "Visceral pleural invasion predict a poor survival among lung adenocarcinoma patients with tumor size ≤ 3cm",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianxiang Chen",
+    "Jizhuang Luo",
+    "Rui Wang",
+    "Haiyong Gu",
+    "Yu Gu",
+    "Qingyuan Huang",
+    "Yiyang Wang",
+    "Jiajie Zheng",
+    "Chang Gu",
+    "Xufeng Pan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809946483",
+   "doi": "10.1136/esmoopen-2018-eacr25.302",
+   "title": "PO-271 Using human lung organoids to study pulmonary neuroendocrine cells",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Talya L. Dayton",
+    "Lisanne den Hartigh",
+    "Lena Böttinger",
+    "Susana M. Chuva de Sousa Lopes",
+    "Hans C. Clevers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206662285",
+   "doi": "10.1158/2159-8290.cd-21-1059",
+   "title": "Hallmarks of Cancer: New Dimensions",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Douglas Hanahan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134652006",
+   "doi": "10.48550/arxiv.2103.03230",
+   "title": "Barlow Twins: Self-Supervised Learning via Redundancy Reduction",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jure Žbontar",
+    "Li Jing",
+    "Ishan Misra",
+    "Yann LeCun",
+    "Stéphane Deny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3215921195",
+   "doi": "10.1016/j.jtho.2021.11.003",
+   "title": "The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrew Gordon Nicholson",
+    "Ming‐Sound Tsao",
+    "Mary Beth Beasley",
+    "Alain Borczuk",
+    "Elisabeth M. Brambilla",
+    "Wendy A. Cooper",
+    "Sanja Đačić",
+    "Deepali Jain",
+    "Keith M. Kerr",
+    "Sylvie Lantuéjoul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392947532",
+   "doi": "10.1038/s41591-024-02856-4",
+   "title": "A visual-language foundation model for computational pathology",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ming Y. Lu",
+    "Bowen Chen",
+    "Drew F. K. Williamson",
+    "Richard J. Chen",
+    "Ivy Liang",
+    "Tong Ding",
+    "Guillaume Jaume",
+    "Igor Odintsov",
+    "Long P. Le",
+    "Georg Kurt Gerber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321004466",
+   "doi": "10.1038/s41568-022-00547-1",
+   "title": "A timeline of tumour-associated macrophage biology",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Luca Cassetta",
+    "Jeffrey W. Pollard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4290188763",
+   "doi": "10.1038/s41588-022-01141-9",
+   "title": "Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dalia Barkley",
+    "Reuben M. Moncada",
+    "Maayan Pour",
+    "Deborah A. Liberman",
+    "Ian D. Dryg",
+    "Gregor Werba",
+    "Wei Wang",
+    "Maayan Baron",
+    "Anjali N. Rao",
+    "Bo Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324046265",
+   "doi": "10.1016/j.ccell.2023.02.012",
+   "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Douglas Hanahan",
+    "Michelle Monje"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306822619",
+   "doi": "10.1200/jco.22.01013",
+   "title": "Randomized Study of Temozolomide or Temozolomide and Capecitabine in Patients With Advanced Pancreatic Neuroendocrine Tumors (ECOG-ACRIN E2211)",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pamela L. Kunz",
+    "Noah Graham",
+    "Paul J. Catalano",
+    "Halla Sayed Nimeiri",
+    "George Albert Fisher",
+    "Teri A. Longacre",
+    "Carlos Jose Suarez",
+    "Brock A. Martin",
+    "James C. Yao",
+    "Matthew H. Kulke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200048296",
+   "doi": "10.1016/j.cell.2021.12.004",
+   "title": "Discovering dominant tumor immune archetypes in a pan-cancer census",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alexis J. Combes",
+    "Bushra Samad",
+    "Jessica L. Tsui",
+    "Nayvin W. Chew",
+    "Peter Yan",
+    "Gabriella C. Reeder",
+    "Divyashree Kushnoor",
+    "Alan S. Shen",
+    "Brittany R. Davidson",
+    "Andrea J. Barczak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400317109",
+   "doi": "10.1038/s41571-024-00914-x",
+   "title": "Emerging advances in defining the molecular and therapeutic landscape of small-cell lung cancer",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Triparna Sen",
+    "Nobuyuki Takahashi",
+    "Subhamoy Chakraborty",
+    "Naoko Takebe",
+    "Amin H. Nassar",
+    "Nagla Abdel Karim",
+    "Sonam Puri",
+    "Abdul Rafeh Naqash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394565495",
+   "doi": "10.1038/s41568-024-00680-z",
+   "title": "Hallmarks of sex bias in immuno-oncology: mechanisms and therapeutic implications",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tong Xiao",
+    "Juyeun Lee",
+    "Timothy D. Gauntner",
+    "Maria Velegraki",
+    "Justin Durla Lathia",
+    "Zihai Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406002681",
+   "doi": "10.1038/s41698-024-00784-7",
+   "title": "Assessment of targets of antibody drug conjugates in SCLC",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Abhishek Ajay",
+    "Han Wang",
+    "Ali Rezvani",
+    "Omid Savari",
+    "Brandon J. Grubb",
+    "Karen S. McColl",
+    "Suzy Yoon",
+    "Peronne L. Joseph",
+    "Shelby Rose Kopp",
+    "Adam M. Kresak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7163740232",
+   "doi": "10.1016/j.jtho.2026.103977",
+   "title": "IASLC Update on Classification of Pulmonary Neuroendocrine Neoplasms",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mary Beth Beasley",
+    "Yasushi Yatabe",
+    "Mauro PAPOTTI",
+    "Wendy A. Cooper",
+    "Jules L. Derks",
+    "Lynnette Fernandez‐Cuesta",
+    "Atsuko Kasajima",
+    "Sylvie Lantuéjoul",
+    "Giuseppe Pelosi",
+    "Natasha Rekhtman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200228455",
+   "doi": "10.1016/j.jtho.2021.09.017",
+   "title": "Introduction to 2021 WHO Classification of Thoracic Tumors",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ming‐Sound Tsao",
+    "Andrew Gordon Nicholson",
+    "Joseph John Maleszewski",
+    "Alexander Marx",
+    "William David Travis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323669716",
+   "doi": "10.1038/s41588-023-01313-1",
+   "title": "Immune selection determines tumor antigenicity and influences response to checkpoint inhibitors",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luis Zapata",
+    "Giulio Caravagna",
+    "Marc J. Williams",
+    "Eszter Lakatos",
+    "Khalid AbdulJabbar",
+    "Benjamin Werner",
+    "Diego Chowell",
+    "Chela T. James",
+    "Lucie E. Gourmet",
+    "Salvatore Milite"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389552516",
+   "doi": "10.1016/j.ccell.2023.11.007",
+   "title": "Druggable growth dependencies and tumor evolution analysis in patient-derived organoids of neuroendocrine neoplasms from multiple body sites",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Talya L. Dayton",
+    "Nicolas Alcala",
+    "Laura Moonen",
+    "Lisanne den Hartigh",
+    "Veerle Geurts",
+    "Lise Mangiante",
+    "Lisa M. V. Lap",
+    "Antonella F. M. Dost",
+    "Joep Beumer",
+    "Sonja Levy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379384449",
+   "doi": "10.1038/s41568-023-00578-2",
+   "title": "Defining and using immune archetypes to classify and treat cancer",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexis J. Combes",
+    "Bushra Samad",
+    "Matthew F. Krummel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401883799",
+   "doi": "10.1158/2159-8290.cd-24-0286",
+   "title": "Chromothripsis-Mediated Small Cell Lung Carcinoma",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Natasha Rekhtman",
+    "Sam E. Tischfield",
+    "Christopher A. Febres‐Aldana",
+    "Jake June-Koo Lee",
+    "Jason C. Chang",
+    "Benjamin O. Herzberg",
+    "Pier Selenica",
+    "Hyung Jun Woo",
+    "Chad Vanderbilt",
+    "Soo‐Ryum Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392087686",
+   "doi": "10.1126/science.adi3808",
+   "title": "An immunogenetic basis for lung cancer risk",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chirag Krishna",
+    "Anniina Tervi",
+    "Miriam Saffern",
+    "Eric Wilson",
+    "Seong‐Keun Yoo",
+    "Nina Mars",
+    "Vladimir Roudko",
+    "Byuri Angela Cho",
+    "Samuel Edward Jones",
+    "Natalie Vaninov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3217376115",
+   "doi": "10.1126/sciadv.abf6123",
+   "title": "Predicting master transcription factors from pan-cancer expression data",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jessica Reddy",
+    "Marcos A. Fonseca",
+    "Rosario I. Corona",
+    "Robbin Nameki",
+    "Felipe Segato Dezem",
+    "Isaac A. Klein",
+    "Heidi S. Y. Chang",
+    "Daniele Chaves‐Moreira",
+    "Lena K. Afeyan",
+    "Tathiane Maistro Malta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307776422",
+   "doi": "10.1038/s41571-022-00696-0",
+   "title": "Neuroendocrine neoplasms of the lung and gastrointestinal system: convergent biology and a path to better therapies",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenta Kawasaki",
+    "Natasha Rekhtman",
+    "Àlvaro Quintanal-Villalonga",
+    "Charles M. Rudin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311500598",
+   "doi": "10.7554/elife.78216",
+   "title": "Neuroendocrinology of the lung revealed by single-cell RNA sequencing",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christin S. Kuo",
+    "Spyros Darmanis",
+    "Alex Diaz de Arce",
+    "Yin Liu",
+    "Nicole Almanzar",
+    "Ting-Hsuan Wu",
+    "Stephen R. Quake",
+    "Mark A. Krasnow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392714944",
+   "doi": "10.1007/s12022-024-09807-2",
+   "title": "Molecular Classification of Gastrointestinal and Pancreatic Neuroendocrine Neoplasms: Are We Ready for That?",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Silvia Uccella"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399960956",
+   "doi": "10.1530/erc-23-0337",
+   "title": "Treatment of advanced BP-NETS with lanreotide autogel/depot vs placebo: the phase III SPINET study",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Éric Baudin",
+    "Jaume Capdevila",
+    "Dieter Hörsch",
+    "Simron Singh",
+    "Martyn Evan Caplin",
+    "Edward M. Wolin",
+    "Wieneke A. Buikhuisen",
+    "Markus Raderer",
+    "Éric Dansin",
+    "Christian Grohé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404625225",
+   "doi": "10.1016/j.jtho.2024.11.018",
+   "title": "Identification of Defined Molecular Subgroups on the Basis of Immunohistochemical Analyses and Potential Therapeutic Vulnerabilities of Pulmonary Carcinoids",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Daphne J. G. Leunissen",
+    "Laura Moonen",
+    "Jan H. von der Thüsen",
+    "Michael A. den Bakker",
+    "Lisa Maria Hillen",
+    "Tijmen J.J. van Weert",
+    "Axel zur Hausen",
+    "Thierry P. P. van den Bosch",
+    "Lisa M. V. Lap",
+    "Ronald A.M. Damhuis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161233642",
+   "doi": "10.1038/s41597-026-08173-4",
+   "title": "A multi-omic, spatial, and whole-slide image dataset of lung neuroendocrine tumours",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lipika Kalson",
+    "Alexandra Sexton‐Oates",
+    "Émilie Mathian",
+    "Catherine Voegele",
+    "Alex Di Genova",
+    "Zhaozhi Li",
+    "Jaehee Kim",
+    "Leigh Matthew Marsh",
+    "Luka Brčić",
+    "Lynnette Fernandez‐Cuesta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3169524793",
+   "doi": "10.1016/j.jtho.2021.05.020",
+   "title": "Clinical-Pathologic Challenges in the Classification of Pulmonary Neuroendocrine Neoplasms and Targets on the Horizon for Future Clinical Practice",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jules L. Derks",
+    "Nicole Rijnsburger",
+    "B.C.M. Hermans",
+    "Laura Moonen",
+    "Lisa Maria Hillen",
+    "Jan H. von der Thüsen",
+    "Michael A. den Bakker",
+    "Robert Jan van Suylen",
+    "Ernst‐Jan M. Speel",
+    "Anne‐Marie C. Dingemans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360874226",
+   "doi": "10.1016/j.ejca.2023.03.024",
+   "title": "Molecular profiling and target actionability for precision medicine in neuroendocrine neoplasms: real-world data",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alice Boilève",
+    "Matthieu Faron",
+    "Sarah Fodil-Cherif",
+    "Arnaud Bayle",
+    "Livia Lamartina",
+    "David Planchard",
+    "Lambros Tselikas",
+    "Christina Kanaan",
+    "Jean‐Yves Scoazec",
+    "Michel Pierre Ducreux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379536673",
+   "doi": "10.1073/pnas.2210113120",
+   "title": "Regionally distinct progenitor cells in the lower airway give rise to neuroendocrine and multiciliated cells in the developing human lung",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ansley S. Conchola",
+    "Tristan Frum",
+    "Zhiwei Xiao",
+    "Peggy P. Hsu",
+    "Kamika Kaur",
+    "Michael S. Downey",
+    "Renee F. C. Hein",
+    "Alyssa J. Miller",
+    "Yu-Hwai Tsai",
+    "Angeline Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399671865",
+   "doi": "10.1016/j.esmoop.2024.103591",
+   "title": "Assessment of the current and emerging criteria for the histopathological classification of lung neuroendocrine tumours in the lungNENomics project",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Émilie Mathian",
+    "Youenn Drouet",
+    "Alexandra Sexton‐Oates",
+    "Mauro Giulio Papotti",
+    "Giuseppe Pelosi",
+    "Jean-Michel Vignaud",
+    "L Brcic",
+    "Audrey Mansuet‐Lupo",
+    "Francesca Damiola",
+    "C. Altun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404676204",
+   "doi": "10.1200/jco.23.02724",
+   "title": "Oxaliplatin-Based Versus Alkylating Agent in Neuroendocrine Tumors According to the O 6 -Methylguanine-DNA Methyltransferase Status: A Randomized Phase II Study (MGMT-NET)",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas Walter",
+    "Thierry Lecomte",
+    "Julien Hadoux",
+    "Patricia Niccoli",
+    "Léa Saban-Roche",
+    "Élisabeth Gaye",
+    "Rosine Guimbaud",
+    "Mathieu Baconnier",
+    "Vincent Hautefeuille",
+    "Christine Do Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390986192",
+   "doi": "10.2967/jnumed.123.265706",
+   "title": "Sequencing of Somatostatin-Receptor–Based Therapies in Neuroendocrine Tumor Patients",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Strosberg",
+    "Taymeyah Al‐Toubah",
+    "Ghassan E. El-Haddad",
+    "Diane L. Reidy‐Lagunes",
+    "Lisa Bodei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415951456",
+   "doi": "10.1007/s12022-025-09882-z",
+   "title": "Phenotypic Landscape of Pulmonary Neuroendocrine Tumors: Subtyped by OTP/ASCL1 Expression Correlated with Histology, Hormones and Outcome",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ayako Ura",
+    "Katja Evert",
+    "Matthias Evert",
+    "Bruno Märkl",
+    "Marcus Kremer",
+    "Elisa Moser",
+    "Hironobu Sasano",
+    "Yoshinori Okada",
+    "Katja Steiger",
+    "Carolin Mogler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402969484",
+   "doi": "10.1200/jco.23.02708",
+   "title": "TERT Expression and Clinical Outcome in Pulmonary Carcinoids",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lisa Werr",
+    "Christoph Bartenhagen",
+    "Carolina Rosswog",
+    "Maria Cartolano",
+    "Catherine Voegele",
+    "Alexandra Sexton‐Oates",
+    "Alex Di Genova",
+    "Angela Ernst",
+    "Yvonne Kahlert",
+    "Nadine Hemstedt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408088505",
+   "doi": "10.1172/jci186702",
+   "title": "Basic science and translational implications of current knowledge on neuroendocrine tumors",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lynnette Fernandez‐Cuesta",
+    "Nicolas Alcala",
+    "Émilie Mathian",
+    "Jules L. Derks",
+    "Christina Thirlwell",
+    "Talya L. Dayton",
+    "Ilaria Marinoni",
+    "Aurel A. Perren",
+    "Thomas Walter",
+    "Matthieu Foll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220872165",
+   "doi": "10.1002/ijc.33995",
+   "title": "The single‐cell transcriptional landscape of lung carcinoid tumors",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Philip Bischoff",
+    "Alexandra Trinks",
+    "Jennifer Wiederspahn",
+    "Benedikt Obermayer",
+    "J. Patrick Pett",
+    "Philipp Sebastian Jurmeister",
+    "Aron Elsner",
+    "Tomasz Dziodzio",
+    "Jens Carsten Rückert",
+    "Jens Neudecker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307407924",
+   "doi": "10.1172/jci.insight.160130",
+   "title": "Metastatic pancreatic neuroendocrine tumors feature elevated T cell infiltration",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jacques A. Greenberg",
+    "Jessica N. Limberg",
+    "Akanksha Verma",
+    "David Kim",
+    "Xiang 'Anthony' Chen",
+    "Yeon J. Lee",
+    "Maureen D. Moore",
+    "Timothy M. Ullmann",
+    "Jessica W. Thiesmeyer",
+    "Zachary Loewenstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378193453",
+   "doi": "10.1200/edbk_390794",
+   "title": "Spotlight on Small-Cell Lung Cancer and Other Lung Neuroendocrine Neoplasms",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lynnette Fernandez‐Cuesta",
+    "Alexandra Sexton‐Oates",
+    "Leyla Bayat",
+    "Matthieu Foll",
+    "Sally C. M. Lau",
+    "Ticiana A.B. Leal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391036171",
+   "doi": "10.1016/j.yexmp.2024.104882",
+   "title": "An in-silico analysis reveals further evidence of an aggressive subset of lung carcinoids sharing molecular features of high-grade neuroendocrine neoplasms",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Giuseppe Pelosi",
+    "Valentina Melocchi",
+    "Elisa Dama",
+    "Paul M Hofman",
+    "Marco De Luca",
+    "Adriana Albini",
+    "Maria Teresa Gemelli",
+    "Riccardo Ricotta",
+    "Mauro Giulio Papotti",
+    "Stefano La Rosa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403561727",
+   "doi": "10.1016/j.jtocrr.2024.100750",
+   "title": "First Report of Response to Tarlatamab in a Patient With DLL3-Positive Pulmonary Carcinoid: Case Report",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alissa Jamie Cooper",
+    "Natasha Rekhtman",
+    "Marina K. Baine",
+    "Marie C. Thomas",
+    "Alia C. Lynch",
+    "Ryan D. Gentzler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403092649",
+   "doi": "10.1073/pnas.2405001121",
+   "title": "Enhancer landscape of lung neuroendocrine tumors reveals regulatory and developmental signatures with potential theranostic implications",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ester Davis",
+    "Shani Avniel-Polak",
+    "Shahd Abu-Kamel",
+    "Israel Antman",
+    "Tsipora Saadoun",
+    "Chava Brim",
+    "Mohammad Jumaa",
+    "Yariv Maron",
+    "Ofra Maimon",
+    "Anat Bel-Ange"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206994148",
+   "doi": "10.1002/ijc.33939",
+   "title": "Differential Orthopedia Homeobox expression in pulmonary carcinoids is associated with changes in DNA methylation",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Laura Moonen",
+    "Lise Mangiante",
+    "Daphne J. G. Leunissen",
+    "Lisa M. V. Lap",
+    "Aurélie AG Gabriel",
+    "Lisa Maria Hillen",
+    "Guido M.J.M. Roemen",
+    "Alexander Koch",
+    "Manon van Engeland",
+    "Anne‐Marie C. Dingemans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221093345",
+   "doi": "10.1007/s11912-022-01253-9",
+   "title": "Lung Neuroendocrine Tumors: How Does Molecular Profiling Help?",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas Yang Sun",
+    "Andrew Eugene Hendifar",
+    "Sukhmani Kaur Padda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220927860",
+   "doi": "10.1186/s12885-022-09391-w",
+   "title": "Clinic and genetic similarity assessments of atypical carcinoid, neuroendocrine neoplasm with atypical carcinoid morphology and elevated mitotic count and large cell neuroendocrine carcinoma",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ying Zhang",
+    "Weiya Wang",
+    "Qianrong Hu",
+    "Zuoyu Liang",
+    "Ping Zhou",
+    "Yuan Tang",
+    "Lili Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387642383",
+   "doi": "10.1007/978-3-031-45676-3_44",
+   "title": "RoFormer for Position Aware Multiple Instance Learning in Whole Slide Image Classification",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Etienne Pochet",
+    "Rami Maroun",
+    "Roger Trullo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3194337161",
+   "doi": "10.3390/cancers13174305",
+   "title": "The Microenvironment of Small Intestinal Neuroendocrine Tumours Contains Lymphocytes Capable of Recognition and Activation after Expansion",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tobias Hofving",
+    "Frank Liang",
+    "Joakim W. Karlsson",
+    "Ulf Yrlid",
+    "Jonas A. Nilsson",
+    "Ola Nilsson",
+    "Lisa M. Nilsson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388978207",
+   "doi": "10.1101/2023.11.23.23298821",
+   "title": "Variability of mutational signatures is a footprint of carcinogens",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maike L. Morrison",
+    "Laurane Mangé",
+    "Sergey Senkin",
+    "Noah A. Rosenberg",
+    "Matthieu Foll",
+    "Lynnette Fernandez‐Cuesta",
+    "Nicolas Alcala"
+   ]
+  }
+ ]
+}

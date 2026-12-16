@@ -1,0 +1,507 @@
+{
+ "doi": "10.53941/ijndi.2026.100022",
+ "key": "10.53941_ijndi.2026.100022",
+ "field": "computer-science",
+ "journal": "International Journal of Network Dynamics and Intelligence",
+ "title": "Receding Horizon Team Optimal Decentralized Filter for Discrete Multi-agent Systems with Delay",
+ "publication_date": "2026-10-26",
+ "authors": [
+  "Xinrui Li",
+  "Junzhe Liu",
+  "Xiaohua Liu",
+  "Hongxia Guo",
+  "Rong Gao"
+ ],
+ "openalex_id": "https://openalex.org/W7223700475",
+ "publisher": "Scilight Press Pty Ltd",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7223700475.pdf",
+ "words": 5837,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2105934661",
+   "doi": "10.1115/1.3662552",
+   "title": "A New Approach to Linear Filtering and Prediction Problems",
+   "year": 1960,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rudolf E. Kalman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164894752",
+   "doi": "10.1109/tac.1978.1101704",
+   "title": "Survey of decentralized control methods for large scale systems",
+   "year": 1978,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nils R. Sandell Jr.",
+    "Pravin P. Varaiya",
+    "Michael Athans",
+    "Michael G. Safonov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169329579",
+   "doi": "10.1109/tac.2010.2042987",
+   "title": "Diffusion Strategies for Distributed Kalman Filtering and Smoothing",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Federico S. Cattivelli",
+    "Ali H. Sayed"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158191982",
+   "doi": "10.1109/cdc.2009.5399678",
+   "title": "Kalman-Consensus Filter : Optimality, stability, and performance",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Reza Olfati‐Saber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108587916",
+   "doi": "10.1109/87.974338",
+   "title": "Outliers in process modeling and identification",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ronald K. Pearson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2157428011",
+   "doi": "10.1109/tac.1968.1098981",
+   "title": "Limited memory optimal filtering",
+   "year": 1968,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andrew H. Jazwinski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146812611",
+   "doi": "10.1109/tac.2010.2046058",
+   "title": "Distributed Moving Horizon Estimation for Linear Constrained Systems",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marcello Farina",
+    "Giancarlo Ferrari-Trecate",
+    "Riccardo Scattolini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141179401",
+   "doi": "10.1109/tac.2003.809155",
+   "title": "Receding-horizon estimation for discrete-time linear systems",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "A. Alessandri",
+    "Marco Baglietto",
+    "Giorgio Battistelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151970086",
+   "doi": "10.1109/tnn.2006.875969",
+   "title": "Delay-Dependent State Estimation for Delayed Neural Networks",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yong Min He",
+    "Qing‐Guo Wang",
+    "Min Wu",
+    "Chong Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948178128",
+   "doi": "10.1109/tac.2019.2910167",
+   "title": "Moving Horizon Estimation for Networked Time-Delay Systems Under Round-Robin Protocol",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lei Zou",
+    "Zidong Wang",
+    "Qing‐Long Han",
+    "Donghua Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3001028887",
+   "doi": "10.1109/tac.2020.2968975",
+   "title": "Moving Horizon Estimation With Unknown Inputs Under Dynamic Quantization Effects",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lei Zou",
+    "Zidong Wang",
+    "Jun Feng Hu",
+    "Donghua Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2293429011",
+   "doi": "10.1016/j.automatica.2016.01.015",
+   "title": "Moving-horizon estimation with guaranteed robustness for discrete-time linear systems and measurements subject to outliers",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "A. Alessandri",
+    "Moath Awawdeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411779268",
+   "doi": "10.53941/ijndi.2025.100012",
+   "title": "Privacy-Preserving Distributed Recursive Filtering for State-Saturated Systems with Quantization Effects",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yun Hu",
+    "Chen Bo Calvin Zhang",
+    "Shuai Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411811958",
+   "doi": "10.53941/ijndi.2025.100014",
+   "title": "Least-Squares Linear Estimation for Multirate Uncertain Systems subject to DoS Attacks",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R. Caballero‐Águila",
+    "María Pilar Frías",
+    "Antonia Oya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2089897235",
+   "doi": "10.1016/s0005-1098(01)00242-4",
+   "title": "A receding horizon unbiased FIR filter for discrete-time state space models",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wook Hyun Kwon",
+    "Pyung Soo Kim",
+    "Soo Hee Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134535165",
+   "doi": "10.1016/j.automatica.2010.02.010",
+   "title": "Moving-horizon partition-based state estimation of large-scale systems",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marcello Farina",
+    "Giancarlo Ferrari-Trecate",
+    "Riccardo Scattolini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148743453",
+   "doi": "10.1109/tac.1976.1101235",
+   "title": "Decentralization, stabilization, and estimation of large-scale linear systems",
+   "year": 1976,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dragoslav D. Šiljak",
+    "M. B. Vukčević"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2851543567",
+   "doi": "10.1109/tac.2018.2854644",
+   "title": "Distributed Kalman Filtering Over Wireless Sensor Networks in the Presence of Data Packet Drops",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianming Zhou",
+    "Guoxiang Gu",
+    "Xiang Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064939225",
+   "doi": "10.1016/j.jfranklin.2015.01.002",
+   "title": "Distributed Kalman consensus filter with intermittent observations",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenling Li",
+    "Yingmin Jia",
+    "Junping Du"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2059330422",
+   "doi": "10.1109/tac.2014.2308451",
+   "title": "Optimal Distributed Kalman Filtering Fusion With Singular Covariances of Filtering Errors and Measurement Noises",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Enbin Song",
+    "Jie Xu",
+    "Yunmin Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2126119985",
+   "doi": "10.1109/tcst.2002.806462",
+   "title": "A distributed state estimation and control algorithm for plantwide processes",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rajanikanth Vadigepalli",
+    "Francis J. Doyle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2127660785",
+   "doi": "10.1109/tit.1985.1057031",
+   "title": "Recursive limited memory filtering and scattering theory (Corresp.)",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alfred Marcel Bruckstein",
+    "T. Kailath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106027304",
+   "doi": "10.1016/0005-1098(92)90024-a",
+   "title": "Decentralized state estimation in large-scale interconnected dynamical systems",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mehrdad Saif",
+    "Y. Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899901919",
+   "doi": "10.1109/tac.2018.2879598",
+   "title": "Distributed Moving-Horizon Estimation With Arrival-Cost Consensus",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Giorgio Battistelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791111128",
+   "doi": "10.1016/j.isatra.2018.01.007",
+   "title": "Decentralized state estimation for a large-scale spatially interconnected system",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huabo Liu",
+    "Haisheng Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323914138",
+   "doi": "10.1109/tac.2023.3255201",
+   "title": "Distributed Moving-Horizon Estimation With Event-Triggered Communication Over Sensor Networks",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongdong Yu",
+    "Yuanqing Xia",
+    "Di‐Hua Zhai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008379277",
+   "doi": "10.1109/7.62253",
+   "title": "Optimal FIR filters for time-varying state-space models",
+   "year": 1990,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "W.H. Kwon",
+    "K.S. Lee",
+    "Oakyoung Kwon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406094045",
+   "doi": "10.1109/tsipn.2025.3525977",
+   "title": "Event-Triggered Distributed Cubature Kalman Filtering Algorithm With Stealthy Attacks Over Sensor Networks",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yinping Ma",
+    "Zhoujian Ma",
+    "Yinya Li",
+    "Yuan Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409986114",
+   "doi": "10.1109/tac.2025.3565956",
+   "title": "Performance Analysis of Distributed Filtering Under Misspecified Noise Covariances",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaoxu Lyu",
+    "Guanghui Wen",
+    "Ling Shi",
+    "Peihu Duan",
+    "Zhisheng Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065832725",
+   "doi": "10.1016/j.automatica.2012.09.009",
+   "title": "A combined Moving Horizon and Direct Virtual Sensor approach for constrained nonlinear estimation",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lorenzo Fagiano",
+    "Carlo Novara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2569101515",
+   "doi": "10.1109/lsp.2017.2647984",
+   "title": "Precoding for Robust Decentralized Estimation in Coherent-MAC-Based Wireless Sensor Networks",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Naveen K. D. Venkategowda",
+    "B Narayana Bhargav",
+    "Aditya K. Jagannatham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313555823",
+   "doi": "10.1109/tac.2023.3234453",
+   "title": "Event-Triggered Distributed State Estimation: A Conditional Expectation Method",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiachen Qian",
+    "Peihu Duan",
+    "Zhisheng Duan",
+    "Ling Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1791342187",
+   "doi": "10.1016/j.automatica.2018.06.002",
+   "title": "Synchronization in large-scale nonlinear network systems with uncertain links",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amit Diwadkar",
+    "Umesh Vaidya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964251733",
+   "doi": "10.1109/lsp.2014.2368253",
+   "title": "Optimal Minimum Variance Distortionless Precoding (MVDP) for Decentralized Estimation in MIMO Wireless Sensor Networks",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Naveen K. D. Venkategowda",
+    "Aditya K. Jagannatham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3092800917",
+   "doi": "10.1109/tsp.2021.3104981",
+   "title": "Multi-Agent Estimation and Filtering for Minimizing Team Mean-Squared Error",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Pooya Afshari",
+    "Aditya Mahajan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911681174",
+   "doi": "10.1109/cdc.2018.8619493",
+   "title": "Team Optimal Decentralized State Estimation",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Pooya Afshari",
+    "Aditya Mahajan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1987903216",
+   "doi": "10.1109/lsp.2014.2334495",
+   "title": "Efficient Estimation of Linear Parameters from Correlated Node Measurements over Networks",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhiyuan Weng",
+    "Petar M. Djurić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2584616457",
+   "doi": "10.1016/j.dsp.2017.02.007",
+   "title": "Team-optimal distributed MMSE estimation in general and tree networks",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Muhammed O. Sayin",
+    "Süleyman S. Kozat",
+    "Tamer Başar"
+   ]
+  }
+ ]
+}

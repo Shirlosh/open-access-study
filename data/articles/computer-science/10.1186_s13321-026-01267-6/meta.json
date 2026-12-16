@@ -1,0 +1,2176 @@
+{
+ "doi": "10.1186/s13321-026-01267-6",
+ "key": "10.1186_s13321-026-01267-6",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "OpencanSARchem: chemical registration and standardization pipeline for FAIR integration of bioassay data",
+ "publication_date": "2026-08-20",
+ "authors": [
+  "Rezvan Chitsazi",
+  "Phillip W. Gingrich",
+  "James P. Long",
+  "Chong Wu",
+  "Kaitlyn P. Russell",
+  "Bissan Al‐Lazikani"
+ ],
+ "openalex_id": "https://openalex.org/W7203834979",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13836009",
+ "words": 9228,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Mansouri K, Moreira-Filho JT, Lowe CN et al (2024) Free and open-source QSAR-ready workflow for automated standardization of chemical structures in support of QSAR modeling. J Cheminform 16:19",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Bento AP, Hersey A, Félix E et al (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12:51",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Dhaked DK, Ihlenfeldt W-D, Patel H et al (2020) Toward a comprehensive treatment of tautomerism in chemoinformatics including in InChI V2. J Chem Inf Model 60:1253–1275",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Kim S, Chen J, Cheng T et al (2025) PubChem 2025 update. Nucleic Acids Res 53:D1516–D1525",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Dhaked DK, Nicklaus MC (2024) What impact does tautomerism have on drug discovery and development? Expert Opin Drug Discov 19:1011–1016",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Dhaked DK, Nicklaus MC (2024) Tautomeric conflicts in forty small-molecule databases. J Chem Inf Model 64:7409–7421",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Guasch L, Yapamudiyansel W, Peach ML et al (2016) Experimental and chemoinformatics study of tautomerism in a database of commercially available screening samples. J Chem Inf Model 56:2149–2161",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Martin YC (2018) Experimental and pKa prediction aspects of tautomerism of drug-like molecules. Drug Discov Today Technol 27:59–64",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Milletti F, Storchi L, Sforna G et al (2009) Tautomer enumeration and stability prediction for virtual screening on large chemical databases. J Chem Inf Model 49:68–75",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Knox C, Wilson M, Klinger CM et al (2024) DrugBank 6.0: the DrugBank knowledgebase for 2024. Nucleic Acids Res 52:D1265–D1275",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Dolciami D, Villasclaras-Fernandez E, Kannas C et al (2022) canSAR chemistry registration and standardization pipeline. J Cheminform 14:28",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Gingrich PW, Chitsazi R, Biswas A et al (2025) canSAR 2024-an update to the public drug discovery knowledgebase. Nucleic Acids Res 53:D1287–D1294",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Gaulton A, Bellis LJ, Bento AP et al (2012) ChEMBL: a large-scale bioactivity database for drug discovery. Nucleic Acids Res 40:D1100–D1107",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Bento AP, Gaulton A, Hersey A et al (2014) The ChEMBL bioactivity database: an update. Nucleic Acids Res 42:D1083–D1090",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Gilson MK, Liu T, Baitaluk M et al (2016) BindingDB in 2015: a public database for medicinal chemistry, computational chemistry and systems pharmacology. Nucleic Acids Res 44:D1045–D1053",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. wwPDB consortium (2019) Protein Data Bank: the single global archive for 3D macromolecular structure data. Nucleic Acids Research, 47:D520–D528.",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Sanfelice D, Antolin AA, Crisp A et al (2025) The Chemical Probes Portal - 2024: update on this public resource to support best-practice selection and use of small molecules in biomedical research. Nucleic Acids Res 53:D1663–D1669",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Degtyarenko K, Hastings J, de Matos P, Ennis M (2009) ChEBI: an open bioinformatics and cheminformatics resource. Curr Protoc Bioinf 26:14.9.1-14.9.20",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Ge J, Li S, Weng G, Wang H et al (2025) PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters. Nucleic Acids Res 53:D1510–D1515",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Swain M (2016) MolVS: Molecule Validation and Standardization. Available at https://molvs.readthedocs.io/en/latest/",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Katritzky AR, Hall CD, El-Gendy BE-DM, Draghici B (2010) Tautomerism in drug discovery. J Comput Aided Mol Des 24:475–484",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Bauer M, Harris RK, Rao RC et al (1998) NMR study of desmotropy in Irbesartan, a tetrazole-containing pharmaceutical compound. J Chem Soc Perkin Trans 2 27:475-482 10.1039/A708038G",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Butina D (1999) Unsupervised Data Base Clustering Based on Daylight’s Fingerprint and Tanimoto Similarity: a fast and automated way to cluster small and large data sets. J Chem Inf Comput Sci 39:747–750",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Taylor R (1995) Simulation analysis of experimental design strategies for screening random compounds as potential new drugs and agrochemicals. J Chem Inf Comput Sci 35:59–67",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Jana K, Ganguly B (2018) DFT study to explore the importance of ring size and effect of solvents on the keto-enol tautomerization process of α- and β-cyclodiones. ACS Omega 3:8429–8439",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Martin YC (2009) Let’s not forget tautomers. J Comput Aided Mol Des 23:693–704",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Shapiro SS, Wilk MB (1965) An analysis of variance test for normality. Biometrika 52:591-611",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Anderson TW, Darling DA (1952) Asymptotic theory of certain \"goodness of fit\" criteria based on stochastic processes. Ann Math Stat 1:193–212",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Pearson K (1905) “Dasfehlergesetz und seine verallgemeiner-ungen durch fechner und pearson” A Rejoinder. Biometrika 4(1):169-212.",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Souza ROMA, Miranda LSME (2019) Strategies towards the synthesis of N2-substituted 1,2,3-triazoles. An Acad Bras Cienc 91:e20180751",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Ozimiński WP, Dobrowolski JC, Mazurek AP (2003) DFT studies on tautomerism of C5-substituted 1,2,3-triazoles. J Mol Struct 651–653:697–704",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Albert A, Taylor PJ (1989) The tautomerism of 1,2,3-triazole in aqueous solution. J Chem Soc Perkin Trans 2. 10.1039/p29890001903",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Tukey JW (1977) Exploratory data analysis. Addison-wesley, Reading, MA",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Manikandan S (2011) Measures of central tendency: median and mode. J Pharmacol Pharmacother 2:214–215",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Wahl O, Sander T (2020) Tautobase: an open tautomer database. J Chem Inf Model 60:1085–1089",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Gold V, Loening KL, McNaught AD, Shemi P (2019) The IUPAC Compendium of Chemical Terminology. IUPAC, Research Triangle Park",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Daylight Theory: SMIRKS-A reaction transform language. https://www.daylight.com/dayhtml/doc/theory/theory.smirks.html. Accessed 19 June 2026",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Milletti F, Vulpetti A (2010) Tautomer preference in PDB complexes and its impact on structure-based drug discovery. J Chem Inf Model 50:1062–1074",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Araujo de Oliveira AP, Wegermann CA, Ferreira AMDC (2024) Keto-enol tautomerism in the development of new drugs. Front Chem Bio 3:1400642. 10.3389/fchbi.2024.1400642",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Minkin VI, Garnovskii AD, Elguero J et al (2000) The tautomerism of heterocycles: five-membered rings with two or more heteroatoms. Advances in heterocyclic chemistry. Elsevier, pp 157–323",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Katritzky AR, Karelson M, Harris PA (1991) Prototropic tautomerism of heteroaromatic compounds. Heterocycles 32:329-369",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Brandstetter H, Grams F, Glitz D et al (2001) The 1.8-Å crystal structure of a matrix metalloproteinase 8-barbiturate inhibitor complex reveals a previously unobserved mechanism for collagenase substrate recognition. J Biol Chem 276:17405–17412",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Yan X, Day P, Hollis T et al (1998) Recognition and interaction of small rings with the ricin A-chain binding site. Proteins 31:33–41",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Wieder M, Fass J, Chodera JD (2021) Fitting quantum machine learning potentials to experimental free energy data: predicting tautomer ratios in solution. Chem Sci 12:11364–11381",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Todeschini R, Consonni V, Xiang H et al (2012) Similarity coefficients for binary chemoinformatics data: overview and extended comparison using simulated and real data sets. J Chem Inf Model 52:2884–2901",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Bajusz D, Rácz A, Héberger K (2015) Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations? J Cheminform 7:20",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Morgan HL (1965) The generation of a unique machine description for chemical structures-a technique developed at Chemical Abstracts Service. J Chem Doc 5:107–113",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50:742–754",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Hawkins PCD (2017) Conformation generation: the state of the art. J Chem Inf Model 57:1747–1756",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Bursch M, Mewes J-M, Hansen A, Grimme S (2022) Best-practice DFT protocols for basic molecular computational. Angew. Chem. Int. Ed. 134:e202205735 10.1002/ange.202205735",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Ritchie TJ, Macdonald SJF (2009) The impact of aromatic ring count on compound developability–are too many aromatic rings a liability in drug design? Drug Discov Today 14:1011–1020",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Riniker S, Landrum GA (2015) Better informed distance geometry: using what we know to improve conformation generation. J Chem Inf Model 55:2562–2574",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Friedrich N-O, Meyder A, de Bruyn Kops C et al (2017) High-quality dataset of protein-bound ligand conformations and its application to benchmarking conformer ensemble generators. J Chem Inf Model 57:529–539",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Friedrich N-O, de Bruyn Kops C, Flachsenberg F et al (2017) Benchmarking commercial conformer ensemble generators. J Chem Inf Model 57:2719–2728",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Halgren TA (1996) Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. J Comput Chem 17:490–519",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Reyes Romero A, Ruiz-Moreno AJ, Groves MR et al (2020) Benchmark of generic shapes for macrocycles. J Chem Inf Model 60:6298–6313",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Garcia Jimenez D, Poongavanam V, Kihlberg J (2023) Macrocycles in drug discovery─learning from the past for the future. J Med Chem 66:5377–5396",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Chan L, Hutchison GR, Morris GM (2021) Understanding ring puckering in small molecules and cyclic peptides. J Chem Inf Model 61:743–755",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Bannwarth C, Caldeweyher E, Ehlert S et al (2021) Extended tight-binding quantum chemistry methods. WIREs Comput Mol Sci 11:e1493 10.1002/wcms.1493",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Bochevarov AD, Harder E, Hughes TF et al (2013) Jaguar: a high-performance quantum chemistry software program with strengths in life and materials sciences. Int J Quantum Chem 113:2110–2142",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Neese F (2012) The ORCA program system. Wiley Interdiscip Rev Comput Mol Sci 2:73–78",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Neese F (2022) Software update: the ORCA program system—version 5.0. WIREs Comput Mol Sci 12:e1606. 10.1002/wcms.1606",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Nagy PI (2013) Theoretical calculations on the conformational/tautomeric equilibria for small molecules in solution. Biochem & Pharmacol S4:001",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Bannwarth C, Ehlert S, Grimme S (2019) GFN2-xTB-an accurate and broadly parametrized self-consistent tight-binding quantum chemical method with multipole electrostatics and density-dependent dispersion contributions. J Chem Theory Comput 15:1652–1671",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Grimme S, Antony J, Ehrlich S, Krieg H (2010) A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu. J Chem Phys 132:154104",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Grossman EF, Daramola DA, Botte GG (2021) Comparing B3LYP and B97 dispersion-corrected functionals for studying adsorption and vibrational spectra in nitrogen reduction. ChemistryOpen 10:316–326",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Riplinger C, Neese F (2013) An efficient and near linear scaling pair natural orbital based local coupled cluster method. J Chem Phys 138:034106",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Kendall RA, Dunning TH Jr, Harrison RJ (1992) Electron affinities of the first-row atoms revisited. Systematic basis sets and wave functions. J Chem Phys 96:6796–6806",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Liakos DG, Sparta M, Kesharwani MK et al (2015) Exploring the accuracy limits of local pair natural orbital coupled-cluster theory. J Chem Theory Comput 11:1525–1539",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Mallick S, Roy B, Kumar P (2020) A comparison of DLPNO-CCSD(T) and CCSD(T) method for the determination of the energetics of hydrogen atom transfer reactions. Comput Theor Chem 1187:112934",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Jean-Charles A, Nicholls A, Sharp K et al (1991) Electrostatic contributions to solvation energies: comparison of free energy perturbation and continuum calculations. J Am Chem Soc 113:1454–1455",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. Haynes WM (2016) CRC Handbook of Chemistry and Physics. CRC Press",
+   "doi": ""
+  },
+  {
+   "id": "CR73",
+   "text": "73. Seabold S and Perktold J (2010) Statsmodels: Econometric and Modeling with Python. 9th Python in Science Conference, Austin, 28 June-3 July, 2010, 57-61.",
+   "doi": ""
+  },
+  {
+   "id": "CR74",
+   "text": "74. Warr WA (2010) Tautomerism in chemical information management systems. J Comput Aided Mol Des 24:575–586",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1267_CR1",
+   "doi": "10.1186/s13321-024-00814-3",
+   "author": "K Mansouri",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Mansouri K, Moreira-Filho JT, Lowe CN et al (2024) Free and open-source QSAR-ready workflow for automated standardization of chemical structures in support of QSAR modeling. J Cheminform 16:19"
+  },
+  {
+   "n": 2,
+   "key": "1267_CR2",
+   "doi": "10.1186/s13321-020-00456-1",
+   "author": "AP Bento",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bento AP, Hersey A, Félix E et al (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12:51"
+  },
+  {
+   "n": 3,
+   "key": "1267_CR3",
+   "doi": "10.1021/acs.jcim.9b01080",
+   "author": "DK Dhaked",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Dhaked DK, Ihlenfeldt W-D, Patel H et al (2020) Toward a comprehensive treatment of tautomerism in chemoinformatics including in InChI V2. J Chem Inf Model 60:1253–1275"
+  },
+  {
+   "n": 4,
+   "key": "1267_CR4",
+   "doi": "10.1093/nar/gkae1059",
+   "author": "S Kim",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Kim S, Chen J, Cheng T et al (2025) PubChem 2025 update. Nucleic Acids Res 53:D1516–D1525"
+  },
+  {
+   "n": 5,
+   "key": "1267_CR5",
+   "doi": "10.1080/17460441.2024.2379873",
+   "author": "DK Dhaked",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Dhaked DK, Nicklaus MC (2024) What impact does tautomerism have on drug discovery and development? Expert Opin Drug Discov 19:1011–1016"
+  },
+  {
+   "n": 6,
+   "key": "1267_CR6",
+   "doi": "10.1021/acs.jcim.4c00700",
+   "author": "DK Dhaked",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Dhaked DK, Nicklaus MC (2024) Tautomeric conflicts in forty small-molecule databases. J Chem Inf Model 64:7409–7421"
+  },
+  {
+   "n": 7,
+   "key": "1267_CR7",
+   "doi": "10.1021/acs.jcim.6b00338",
+   "author": "L Guasch",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Guasch L, Yapamudiyansel W, Peach ML et al (2016) Experimental and chemoinformatics study of tautomerism in a database of commercially available screening samples. J Chem Inf Model 56:2149–2161"
+  },
+  {
+   "n": 8,
+   "key": "1267_CR8",
+   "doi": "10.1016/j.ddtec.2018.06.006",
+   "author": "YC Martin",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Martin YC (2018) Experimental and pKa prediction aspects of tautomerism of drug-like molecules. Drug Discov Today Technol 27:59–64"
+  },
+  {
+   "n": 9,
+   "key": "1267_CR9",
+   "doi": "10.1021/ci800340j",
+   "author": "F Milletti",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Milletti F, Storchi L, Sforna G et al (2009) Tautomer enumeration and stability prediction for virtual screening on large chemical databases. J Chem Inf Model 49:68–75"
+  },
+  {
+   "n": 10,
+   "key": "1267_CR10",
+   "doi": "10.1093/nar/gkad976",
+   "author": "C Knox",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Knox C, Wilson M, Klinger CM et al (2024) DrugBank 6.0: the DrugBank knowledgebase for 2024. Nucleic Acids Res 52:D1265–D1275"
+  },
+  {
+   "n": 11,
+   "key": "1267_CR11",
+   "doi": "10.1186/s13321-022-00606-7",
+   "author": "D Dolciami",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Dolciami D, Villasclaras-Fernandez E, Kannas C et al (2022) canSAR chemistry registration and standardization pipeline. J Cheminform 14:28"
+  },
+  {
+   "n": 12,
+   "key": "1267_CR12",
+   "doi": "10.1093/nar/gkae1050",
+   "author": "PW Gingrich",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Gingrich PW, Chitsazi R, Biswas A et al (2025) canSAR 2024-an update to the public drug discovery knowledgebase. Nucleic Acids Res 53:D1287–D1294"
+  },
+  {
+   "n": 13,
+   "key": "1267_CR13",
+   "doi": "10.1093/nar/gkr777",
+   "author": "A Gaulton",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Gaulton A, Bellis LJ, Bento AP et al (2012) ChEMBL: a large-scale bioactivity database for drug discovery. Nucleic Acids Res 40:D1100–D1107"
+  },
+  {
+   "n": 14,
+   "key": "1267_CR14",
+   "doi": "10.1093/nar/gkt1031",
+   "author": "AP Bento",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Bento AP, Gaulton A, Hersey A et al (2014) The ChEMBL bioactivity database: an update. Nucleic Acids Res 42:D1083–D1090"
+  },
+  {
+   "n": 15,
+   "key": "1267_CR15",
+   "doi": "10.1093/nar/gkv1072",
+   "author": "MK Gilson",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Gilson MK, Liu T, Baitaluk M et al (2016) BindingDB in 2015: a public database for medicinal chemistry, computational chemistry and systems pharmacology. Nucleic Acids Res 44:D1045–D1053"
+  },
+  {
+   "n": 16,
+   "key": "1267_CR16",
+   "doi": "10.1093/nar/gky949",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "wwPDB consortium (2019) Protein Data Bank: the single global archive for 3D macromolecular structure data. Nucleic Acids Research, 47:D520–D528."
+  },
+  {
+   "n": 17,
+   "key": "1267_CR17",
+   "doi": "10.1093/nar/gkae1062",
+   "author": "D Sanfelice",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Sanfelice D, Antolin AA, Crisp A et al (2025) The Chemical Probes Portal - 2024: update on this public resource to support best-practice selection and use of small molecules in biomedical research. Nucleic Acids Res 53:D1663–D1669"
+  },
+  {
+   "n": 18,
+   "key": "1267_CR18",
+   "doi": "10.1002/0471250953.bi1409s26",
+   "author": "K Degtyarenko",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Degtyarenko K, Hastings J, de Matos P, Ennis M (2009) ChEBI: an open bioinformatics and cheminformatics resource. Curr Protoc Bioinf 26:14.9.1-14.9.20"
+  },
+  {
+   "n": 19,
+   "key": "1267_CR19",
+   "doi": "10.1093/nar/gkae768",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ge J, Li S, Weng G, Wang H et al (2025) PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters. Nucleic Acids Res 53:D1510–D1515"
+  },
+  {
+   "n": 20,
+   "key": "1267_CR20",
+   "doi": "",
+   "author": "M Swain",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Swain M (2016) MolVS: Molecule Validation and Standardization. Available at https://molvs.readthedocs.io/en/latest/"
+  },
+  {
+   "n": 21,
+   "key": "1267_CR21",
+   "doi": "10.1007/s10822-010-9359-z",
+   "author": "AR Katritzky",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Katritzky AR, Hall CD, El-Gendy BE-DM, Draghici B (2010) Tautomerism in drug discovery. J Comput Aided Mol Des 24:475–484"
+  },
+  {
+   "n": 22,
+   "key": "1267_CR22",
+   "doi": "10.1039/a708038g",
+   "author": "M Bauer",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Bauer M, Harris RK, Rao RC et al (1998) NMR study of desmotropy in Irbesartan, a tetrazole-containing pharmaceutical compound. J Chem Soc Perkin Trans 2 27:475-482 https://doi.org/10.1039/A708038G"
+  },
+  {
+   "n": 23,
+   "key": "1267_CR23",
+   "doi": "10.1021/ci9803381",
+   "author": "D Butina",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Butina D (1999) Unsupervised Data Base Clustering Based on Daylight’s Fingerprint and Tanimoto Similarity: a fast and automated way to cluster small and large data sets. J Chem Inf Comput Sci 39:747–750"
+  },
+  {
+   "n": 24,
+   "key": "1267_CR24",
+   "doi": "10.1021/ci00023a009",
+   "author": "R Taylor",
+   "year": "1995",
+   "title": "",
+   "unstructured": "Taylor R (1995) Simulation analysis of experimental design strategies for screening random compounds as potential new drugs and agrochemicals. J Chem Inf Comput Sci 35:59–67"
+  },
+  {
+   "n": 25,
+   "key": "1267_CR25",
+   "doi": "10.1021/acsomega.8b01008",
+   "author": "K Jana",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Jana K, Ganguly B (2018) DFT study to explore the importance of ring size and effect of solvents on the keto-enol tautomerization process of α- and β-cyclodiones. ACS Omega 3:8429–8439"
+  },
+  {
+   "n": 26,
+   "key": "1267_CR26",
+   "doi": "10.1007/s10822-009-9303-2",
+   "author": "YC Martin",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Martin YC (2009) Let’s not forget tautomers. J Comput Aided Mol Des 23:693–704"
+  },
+  {
+   "n": 27,
+   "key": "1267_CR27",
+   "doi": "10.1093/biomet/52.3-4.591",
+   "author": "SS Shapiro",
+   "year": "1965",
+   "title": "",
+   "unstructured": "Shapiro SS, Wilk MB (1965) An analysis of variance test for normality. Biometrika 52:591-611"
+  },
+  {
+   "n": 28,
+   "key": "1267_CR28",
+   "doi": "10.1214/aoms/1177729437",
+   "author": "TW Anderson",
+   "year": "1952",
+   "title": "",
+   "unstructured": "Anderson TW, Darling DA (1952) Asymptotic theory of certain \"goodness of fit\" criteria based on stochastic processes. Ann Math Stat 1:193–212"
+  },
+  {
+   "n": 29,
+   "key": "1267_CR29",
+   "doi": "10.1093/biomet/4.1-2.169",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Pearson K (1905) “Dasfehlergesetz und seine verallgemeiner-ungen durch fechner und pearson” A Rejoinder. Biometrika 4(1):169-212."
+  },
+  {
+   "n": 30,
+   "key": "1267_CR30",
+   "doi": "10.1590/0001-3765201820180751",
+   "author": "ROMADE Souza",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Souza ROMA, Miranda LSME (2019) Strategies towards the synthesis of N2-substituted 1,2,3-triazoles. An Acad Bras Cienc 91:e20180751"
+  },
+  {
+   "n": 31,
+   "key": "1267_CR31",
+   "doi": "10.1016/s0022-2860(03)00120-0",
+   "author": "WP Ozimiński",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Ozimiński WP, Dobrowolski JC, Mazurek AP (2003) DFT studies on tautomerism of C5-substituted 1,2,3-triazoles. J Mol Struct 651–653:697–704"
+  },
+  {
+   "n": 32,
+   "key": "1267_CR32",
+   "doi": "10.1039/p29890001903",
+   "author": "A Albert",
+   "year": "1989",
+   "title": "",
+   "unstructured": "Albert A, Taylor PJ (1989) The tautomerism of 1,2,3-triazole in aqueous solution. J Chem Soc Perkin Trans 2. https://doi.org/10.1039/p29890001903"
+  },
+  {
+   "n": 33,
+   "key": "1267_CR33",
+   "doi": "",
+   "author": "JW Tukey",
+   "year": "1977",
+   "title": "Exploratory data analysis",
+   "unstructured": "Tukey JW (1977) Exploratory data analysis. Addison-wesley, Reading, MA"
+  },
+  {
+   "n": 34,
+   "key": "1267_CR34",
+   "doi": "10.4103/0976-500x.83300",
+   "author": "S Manikandan",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Manikandan S (2011) Measures of central tendency: median and mode. J Pharmacol Pharmacother 2:214–215"
+  },
+  {
+   "n": 35,
+   "key": "1267_CR35",
+   "doi": "10.1021/acs.jcim.0c00035",
+   "author": "O Wahl",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Wahl O, Sander T (2020) Tautobase: an open tautomer database. J Chem Inf Model 60:1085–1089"
+  },
+  {
+   "n": 36,
+   "key": "1267_CR36",
+   "doi": "",
+   "author": "V Gold",
+   "year": "2019",
+   "title": "The IUPAC Compendium of Chemical Terminology",
+   "unstructured": "Gold V, Loening KL, McNaught AD, Shemi P (2019) The IUPAC Compendium of Chemical Terminology. IUPAC, Research Triangle Park"
+  },
+  {
+   "n": 37,
+   "key": "1267_CR37",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Daylight Theory: SMIRKS-A reaction transform language. https://www.daylight.com/dayhtml/doc/theory/theory.smirks.html. Accessed 19 June 2026"
+  },
+  {
+   "n": 38,
+   "key": "1267_CR38",
+   "doi": "10.1021/ci900501c",
+   "author": "F Milletti",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Milletti F, Vulpetti A (2010) Tautomer preference in PDB complexes and its impact on structure-based drug discovery. J Chem Inf Model 50:1062–1074"
+  },
+  {
+   "n": 39,
+   "key": "1267_CR39",
+   "doi": "10.3389/fchbi.2024.1400642",
+   "author": "AP Araujo de Oliveira",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Araujo de Oliveira AP, Wegermann CA, Ferreira AMDC (2024) Keto-enol tautomerism in the development of new drugs. Front Chem Bio 3:1400642. https://doi.org/10.3389/fchbi.2024.1400642"
+  },
+  {
+   "n": 40,
+   "key": "1267_CR40",
+   "doi": "",
+   "author": "VI Minkin",
+   "year": "2000",
+   "title": "Advances in heterocyclic chemistry",
+   "unstructured": "Minkin VI, Garnovskii AD, Elguero J et al (2000) The tautomerism of heterocycles: five-membered rings with two or more heteroatoms. Advances in heterocyclic chemistry. Elsevier, pp 157–323"
+  },
+  {
+   "n": 41,
+   "key": "1267_CR41",
+   "doi": "10.3987/rev-90-421",
+   "author": "AR Katritzky",
+   "year": "1991",
+   "title": "",
+   "unstructured": "Katritzky AR, Karelson M, Harris PA (1991) Prototropic tautomerism of heteroaromatic compounds. Heterocycles 32:329-369"
+  },
+  {
+   "n": 42,
+   "key": "1267_CR42",
+   "doi": "10.1074/jbc.m007475200",
+   "author": "H Brandstetter",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Brandstetter H, Grams F, Glitz D et al (2001) The 1.8-Å crystal structure of a matrix metalloproteinase 8-barbiturate inhibitor complex reveals a previously unobserved mechanism for collagenase substrate recognition. J Biol Chem 276:17405–17412"
+  },
+  {
+   "n": 43,
+   "key": "1267_CR43",
+   "doi": "10.1002/(sici)1097-0134(19980401)31:1<33::aid-prot4>3.0.co;2-i",
+   "author": "X Yan",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Yan X, Day P, Hollis T et al (1998) Recognition and interaction of small rings with the ricin A-chain binding site. Proteins 31:33–41"
+  },
+  {
+   "n": 44,
+   "key": "1267_CR44",
+   "doi": "10.1039/d1sc01185e",
+   "author": "M Wieder",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Wieder M, Fass J, Chodera JD (2021) Fitting quantum machine learning potentials to experimental free energy data: predicting tautomer ratios in solution. Chem Sci 12:11364–11381"
+  },
+  {
+   "n": 45,
+   "key": "1267_CR45",
+   "doi": "10.1021/ci300261r",
+   "author": "R Todeschini",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Todeschini R, Consonni V, Xiang H et al (2012) Similarity coefficients for binary chemoinformatics data: overview and extended comparison using simulated and real data sets. J Chem Inf Model 52:2884–2901"
+  },
+  {
+   "n": 46,
+   "key": "1267_CR46",
+   "doi": "10.1186/s13321-015-0069-3",
+   "author": "D Bajusz",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Bajusz D, Rácz A, Héberger K (2015) Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations? J Cheminform 7:20"
+  },
+  {
+   "n": 47,
+   "key": "1267_CR47",
+   "doi": "10.1021/c160017a018",
+   "author": "HL Morgan",
+   "year": "1965",
+   "title": "",
+   "unstructured": "Morgan HL (1965) The generation of a unique machine description for chemical structures-a technique developed at Chemical Abstracts Service. J Chem Doc 5:107–113"
+  },
+  {
+   "n": 48,
+   "key": "1267_CR48",
+   "doi": "10.1021/ci100050t",
+   "author": "D Rogers",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50:742–754"
+  },
+  {
+   "n": 49,
+   "key": "1267_CR49",
+   "doi": "10.1021/acs.jcim.7b00221",
+   "author": "PCD Hawkins",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Hawkins PCD (2017) Conformation generation: the state of the art. J Chem Inf Model 57:1747–1756"
+  },
+  {
+   "n": 50,
+   "key": "1267_CR50",
+   "doi": "10.1002/ange.202205735",
+   "author": "M Bursch",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Bursch M, Mewes J-M, Hansen A, Grimme S (2022) Best-practice DFT protocols for basic molecular computational. Angew. Chem. Int. Ed. 134:e202205735 https://doi.org/10.1002/ange.202205735"
+  },
+  {
+   "n": 51,
+   "key": "1267_CR51",
+   "doi": "10.1016/j.drudis.2009.07.014",
+   "author": "TJ Ritchie",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Ritchie TJ, Macdonald SJF (2009) The impact of aromatic ring count on compound developability–are too many aromatic rings a liability in drug design? Drug Discov Today 14:1011–1020"
+  },
+  {
+   "n": 52,
+   "key": "1267_CR52",
+   "doi": "10.1021/acs.jcim.5b00654",
+   "author": "S Riniker",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Riniker S, Landrum GA (2015) Better informed distance geometry: using what we know to improve conformation generation. J Chem Inf Model 55:2562–2574"
+  },
+  {
+   "n": 53,
+   "key": "1267_CR53",
+   "doi": "10.1021/acs.jcim.6b00613",
+   "author": "N-O Friedrich",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Friedrich N-O, Meyder A, de Bruyn Kops C et al (2017) High-quality dataset of protein-bound ligand conformations and its application to benchmarking conformer ensemble generators. J Chem Inf Model 57:529–539"
+  },
+  {
+   "n": 54,
+   "key": "1267_CR54",
+   "doi": "10.1021/acs.jcim.7b00505",
+   "author": "N-O Friedrich",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Friedrich N-O, de Bruyn Kops C, Flachsenberg F et al (2017) Benchmarking commercial conformer ensemble generators. J Chem Inf Model 57:2719–2728"
+  },
+  {
+   "n": 55,
+   "key": "1267_CR55",
+   "doi": "10.1002/(sici)1096-987x(199604)17:5/6<490::aid-jcc1>3.0.co;2-p",
+   "author": "TA Halgren",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Halgren TA (1996) Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. J Comput Chem 17:490–519"
+  },
+  {
+   "n": 56,
+   "key": "1267_CR56",
+   "doi": "10.1021/acs.jcim.0c01038",
+   "author": "A Reyes Romero",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Reyes Romero A, Ruiz-Moreno AJ, Groves MR et al (2020) Benchmark of generic shapes for macrocycles. J Chem Inf Model 60:6298–6313"
+  },
+  {
+   "n": 57,
+   "key": "1267_CR57",
+   "doi": "10.1021/acs.jmedchem.3c00134",
+   "author": "D Garcia Jimenez",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Garcia Jimenez D, Poongavanam V, Kihlberg J (2023) Macrocycles in drug discovery─learning from the past for the future. J Med Chem 66:5377–5396"
+  },
+  {
+   "n": 58,
+   "key": "1267_CR58",
+   "doi": "10.1021/acs.jcim.0c01144",
+   "author": "L Chan",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Chan L, Hutchison GR, Morris GM (2021) Understanding ring puckering in small molecules and cyclic peptides. J Chem Inf Model 61:743–755"
+  },
+  {
+   "n": 59,
+   "key": "1267_CR59",
+   "doi": "10.1002/wcms.1493",
+   "author": "C Bannwarth",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Bannwarth C, Caldeweyher E, Ehlert S et al (2021) Extended tight-binding quantum chemistry methods. WIREs Comput Mol Sci 11:e1493 https://doi.org/10.1002/wcms.1493"
+  },
+  {
+   "n": 60,
+   "key": "1267_CR60",
+   "doi": "10.1002/qua.24481",
+   "author": "AD Bochevarov",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Bochevarov AD, Harder E, Hughes TF et al (2013) Jaguar: a high-performance quantum chemistry software program with strengths in life and materials sciences. Int J Quantum Chem 113:2110–2142"
+  },
+  {
+   "n": 61,
+   "key": "1267_CR61",
+   "doi": "10.1002/wcms.81",
+   "author": "F Neese",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Neese F (2012) The ORCA program system. Wiley Interdiscip Rev Comput Mol Sci 2:73–78"
+  },
+  {
+   "n": 62,
+   "key": "1267_CR62",
+   "doi": "10.1002/wcms.1606",
+   "author": "F Neese",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Neese F (2022) Software update: the ORCA program system—version 5.0. WIREs Comput Mol Sci 12:e1606. https://doi.org/10.1002/wcms.1606"
+  },
+  {
+   "n": 63,
+   "key": "1267_CR63",
+   "doi": "10.4172/2167-0501.s4-001",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nagy PI (2013) Theoretical calculations on the conformational/tautomeric equilibria for small molecules in solution. Biochem & Pharmacol S4:001"
+  },
+  {
+   "n": 64,
+   "key": "1267_CR64",
+   "doi": "10.1021/acs.jctc.8b01176",
+   "author": "C Bannwarth",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Bannwarth C, Ehlert S, Grimme S (2019) GFN2-xTB-an accurate and broadly parametrized self-consistent tight-binding quantum chemical method with multipole electrostatics and density-dependent dispersion contributions. J Chem Theory Comput 15:1652–1671"
+  },
+  {
+   "n": 65,
+   "key": "1267_CR65",
+   "doi": "10.1063/1.3382344",
+   "author": "S Grimme",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Grimme S, Antony J, Ehrlich S, Krieg H (2010) A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu. J Chem Phys 132:154104"
+  },
+  {
+   "n": 66,
+   "key": "1267_CR66",
+   "doi": "10.1002/open.202000158",
+   "author": "EF Grossman",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Grossman EF, Daramola DA, Botte GG (2021) Comparing B3LYP and B97 dispersion-corrected functionals for studying adsorption and vibrational spectra in nitrogen reduction. ChemistryOpen 10:316–326"
+  },
+  {
+   "n": 67,
+   "key": "1267_CR67",
+   "doi": "10.1063/1.4773581",
+   "author": "C Riplinger",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Riplinger C, Neese F (2013) An efficient and near linear scaling pair natural orbital based local coupled cluster method. J Chem Phys 138:034106"
+  },
+  {
+   "n": 68,
+   "key": "1267_CR68",
+   "doi": "10.1063/1.462569",
+   "author": "RA Kendall",
+   "year": "1992",
+   "title": "",
+   "unstructured": "Kendall RA, Dunning TH Jr, Harrison RJ (1992) Electron affinities of the first-row atoms revisited. Systematic basis sets and wave functions. J Chem Phys 96:6796–6806"
+  },
+  {
+   "n": 69,
+   "key": "1267_CR69",
+   "doi": "10.1021/ct501129s",
+   "author": "DG Liakos",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Liakos DG, Sparta M, Kesharwani MK et al (2015) Exploring the accuracy limits of local pair natural orbital coupled-cluster theory. J Chem Theory Comput 11:1525–1539"
+  },
+  {
+   "n": 70,
+   "key": "1267_CR70",
+   "doi": "10.1016/j.comptc.2020.112934",
+   "author": "S Mallick",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Mallick S, Roy B, Kumar P (2020) A comparison of DLPNO-CCSD(T) and CCSD(T) method for the determination of the energetics of hydrogen atom transfer reactions. Comput Theor Chem 1187:112934"
+  },
+  {
+   "n": 71,
+   "key": "1267_CR71",
+   "doi": "10.1021/ja00004a079",
+   "author": "A Jean-Charles",
+   "year": "1991",
+   "title": "",
+   "unstructured": "Jean-Charles A, Nicholls A, Sharp K et al (1991) Electrostatic contributions to solvation energies: comparison of free energy perturbation and continuum calculations. J Am Chem Soc 113:1454–1455"
+  },
+  {
+   "n": 72,
+   "key": "1267_CR72",
+   "doi": "10.1201/9781315380476",
+   "author": "WM Haynes",
+   "year": "2016",
+   "title": "CRC Handbook of Chemistry and Physics",
+   "unstructured": "Haynes WM (2016) CRC Handbook of Chemistry and Physics. CRC Press"
+  },
+  {
+   "n": 73,
+   "key": "1267_CR73",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Seabold S and Perktold J (2010) Statsmodels: Econometric and Modeling with Python. 9th Python in Science Conference, Austin, 28 June-3 July, 2010, 57-61."
+  },
+  {
+   "n": 74,
+   "key": "1267_CR74",
+   "doi": "10.1007/s10822-010-9345-5",
+   "author": "WA Warr",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Warr WA (2010) Tautomerism in chemical information management systems. J Comput Aided Mol Des 24:575–586"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2092157292",
+   "doi": "10.1063/1.3382344",
+   "title": "A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stefan Grimme",
+    "Jens Antony",
+    "Stephan Ehrlich",
+    "Helge Krieg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2168745915",
+   "doi": "10.1093/biomet/52.3-4.591",
+   "title": "An Analysis of Variance Test for Normality (Complete Samples)",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Samuel S. Shapiro",
+    "M. B. Wilk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993077801",
+   "doi": "10.1063/1.462569",
+   "title": "Electron affinities of the first-row atoms revisited. Systematic basis sets and wave functions",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rick A. Kendall",
+    "Thom H. Dunning",
+    "Robert J. Harrison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2067718414",
+   "doi": "10.1002/wcms.81",
+   "title": "The ORCA program system",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Frank Neese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988037271",
+   "doi": "10.1021/ci100050t",
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David O. Williams Rogers",
+    "Mathew Hahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147421370",
+   "doi": "10.1002/(sici)1096-987x(199604)17:5/6<490::aid-jcc1>3.0.co;2-p",
+   "title": "Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas A. Halgren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911997094",
+   "doi": "10.1021/acs.jctc.8b01176",
+   "title": "GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christoph Bannwarth",
+    "Sebastian Ehlert",
+    "Stefan Grimme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096541451",
+   "doi": "10.1093/nar/gkr777",
+   "title": "ChEMBL: a large-scale bioactivity database for drug discovery",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anna Gaulton",
+    "Louisa J. Bellis",
+    "A. Patrícia Bento",
+    "Jon K. Chambers",
+    "Mark Davies",
+    "Anne Hersey",
+    "Yvonne Light",
+    "Shaun McGlinchey",
+    "David Michalovich",
+    "Bissan Al‐Lazikani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973429805",
+   "doi": "10.1214/aoms/1177729437",
+   "title": "Asymptotic Theory of Certain \"Goodness of Fit\" Criteria Based on Stochastic Processes",
+   "year": 1952,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "T. W. Anderson",
+    "Donald A. Darling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078511427",
+   "doi": "10.1063/1.4773581",
+   "title": "An efficient and near linear scaling pair natural orbital based local coupled cluster method",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christoph Riplinger",
+    "Frank Neese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044834685",
+   "doi": "10.1021/c160017a018",
+   "title": "The Generation of a Unique Machine Description for Chemical Structures-A Technique Developed at Chemical Abstracts Service.",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "H. L. Morgan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151697120",
+   "doi": "10.1186/s13321-015-0069-3",
+   "title": "Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations?",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dávid Bajusz",
+    "Anita Rácz",
+    "Károly Héberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000815209",
+   "doi": "10.1002/qua.24481",
+   "title": "Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Arteum D. Bochevarov",
+    "Edward D. Harder",
+    "Thomas F. Hughes",
+    "Jeremy R. Greenwood",
+    "Dale A. Braden",
+    "Dean M. Philipp",
+    "David Rinaldo",
+    "Mathew D. Halls",
+    "Jing Zhang",
+    "Richard A. Friesner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2204695023",
+   "doi": "10.1093/nar/gkv1072",
+   "title": "BindingDB in 2015: A public database for medicinal chemistry, computational chemistry and systems pharmacology",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael K. Gilson",
+    "Tiqing Liu",
+    "Michael Baitaluk",
+    "George Nicola",
+    "Linda Hwang",
+    "Jenny P C Chong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975875968",
+   "doi": "10.1093/nar/gkt1031",
+   "title": "The ChEMBL bioactivity database: an update",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "A. Patrícia Bento",
+    "Anna Gaulton",
+    "Anne Hersey",
+    "Louisa J. Bellis",
+    "Jon K. Chambers",
+    "Mark Davies",
+    "Felix Alexander Krüger",
+    "Yvonne Light",
+    "Lora Mak",
+    "Shaun McGlinchey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1835740130",
+   "doi": "10.1007/978-3-540-78246-9_38",
+   "title": "KNIME: The Konstanz Information Miner",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael R. Berthold",
+    "Nicolas Cebron",
+    "Fabian Dill",
+    "Thomas R. Gabriel",
+    "Tobias Kötter",
+    "Thorsten Meinl",
+    "Peter Ohl",
+    "Christoph Sieb",
+    "Kilian Thiel",
+    "Bernd Wiswedel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2898210859",
+   "doi": "10.1093/nar/gky949",
+   "title": "Protein Data Bank: the single global archive for 3D macromolecular structure data",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephen Kevin Burley",
+    "Helen Miriam Berman",
+    "Charmi Bhikadiya",
+    "Chunxiao Bi",
+    "Li Chen",
+    "Luigi Di Costanzo",
+    "Cole H. Christie",
+    "José M. Duarte",
+    "Shuchismita Dutta",
+    "Zukang Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2244785476",
+   "doi": "10.1021/acs.jcim.5b00654",
+   "title": "Better Informed Distance Geometry: Using What We Know To Improve Conformation Generation",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sereina Riniker",
+    "Gregory A. Landrum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169303530",
+   "doi": "10.1016/j.drudis.2009.07.014",
+   "title": "The impact of aromatic ring count on compound developability – are too many aromatic rings a liability in drug design?",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Timothy J. Ritchie",
+    "Simon J. F. Macdonald"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976774792",
+   "doi": "10.1021/ct501129s",
+   "title": "Exploring the Accuracy Limits of Local Pair Natural Orbital Coupled-Cluster Theory",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dimitrios G. Liakos",
+    "Manuel Sparta",
+    "Manoj K. Kesharwani",
+    "Jan M. L. Martin",
+    "Frank Neese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984994707",
+   "doi": "10.1021/ci9803381",
+   "title": "Unsupervised Data Base Clustering Based on Daylight's Fingerprint and Tanimoto Similarity: A Fast and Automated Way To Cluster Small and Large Data Sets",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Darko Butina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2726184500",
+   "doi": "10.1021/acs.jcim.7b00221",
+   "title": "Conformation Generation: The State of the Art",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul C. D. Hawkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971844251",
+   "doi": "10.1093/biomet/4.1-2.169",
+   "title": "\"DAS FEHLERGESETZ UND SEINE VERALLGEMEINER-UNGEN DURCH FECHNER UND PEARSON.\" A REJOINDER",
+   "year": 1905,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Karl Pearson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981496511",
+   "doi": "10.4103/0976-500x.83300",
+   "title": "Measures of central tendency: Median and mode",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "S Manikandan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050226017",
+   "doi": "10.1007/s10822-009-9303-2",
+   "title": "Let’s not forget tautomers",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yvonne Connolly Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2064576005",
+   "doi": "10.1021/ci300261r",
+   "title": "Similarity Coefficients for Binary Chemoinformatics Data: Overview and Extended Comparison Using Simulated and Real Data Sets",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roberto Todeschini",
+    "Viviana Consonni",
+    "Hua Xiang",
+    "John D. Holliday",
+    "Massimo Buscema",
+    "Peter Willett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056070858",
+   "doi": "10.1021/ja00004a079",
+   "title": "Electrostatic contributions to solvation energies: comparison of free energy perturbation and continuum calculations",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Arald Jean-Charles",
+    "Anthony O. Nicholls",
+    "Kim A. Sharp",
+    "Barry H. Honig",
+    "Anna Tempczyk",
+    "Thomas F. Hendrickson",
+    "W. Clark Still"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2038080389",
+   "doi": "10.1007/s10822-010-9359-z",
+   "title": "Tautomerism in drug discovery",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alan R. Katritzky",
+    "C. Dennis Hall",
+    "Bahaa Elgendy",
+    "Bogdan Draghici"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2761273232",
+   "doi": "10.1021/acs.jcim.7b00505",
+   "title": "Benchmarking Commercial Conformer Ensemble Generators",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nils‐Ole Friedrich",
+    "Christina de Bruyn Kops",
+    "Florian Flachsenberg",
+    "Kai Sommer",
+    "Matthias Rarey",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951122586",
+   "doi": "10.3987/rev-90-421",
+   "title": "Prototropic Tautomerism of Heteroaromatic Compounds",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alan R. Katritzky",
+    "Mati M. Karelson",
+    "Philip A. Harris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2063140507",
+   "doi": "10.1021/ci800340j",
+   "title": "Tautomer Enumeration and Stability Prediction for Virtual Screening on Large Chemical Databases",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesca Milletti",
+    "Loriano Storchi",
+    "Gianluca Sforna",
+    "Simon Cross",
+    "Gabriele Cruciani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2046344452",
+   "doi": "10.1021/ci00023a009",
+   "title": "Simulation Analysis of Experimental Design Strategies for Screening Random Compounds as Potential New Drugs and Agrochemicals",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robin Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2587816047",
+   "doi": "10.1021/acs.jcim.6b00613",
+   "title": "High-Quality Dataset of Protein-Bound Ligand Conformations and Its Application to Benchmarking Conformer Ensemble Generators",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nils‐Ole Friedrich",
+    "Agnes Meyder",
+    "Christina de Bruyn Kops",
+    "Kai Sommer",
+    "Florian Flachsenberg",
+    "Matthias Rarey",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130243725",
+   "doi": "10.1074/jbc.m007475200",
+   "title": "The 1.8-Å Crystal Structure of a Matrix Metalloproteinase 8-Barbiturate Inhibitor Complex Reveals a Previously Unobserved Mechanism for Collagenase Substrate Recognition",
+   "year": 2001,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hans Brandstetter",
+    "Frank Grams",
+    "Dagmar Glitz",
+    "Anja Lang",
+    "Robert Huber",
+    "Wolfram Bode",
+    "Hans‐Willi Krell",
+    "Richard Alan Engh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093226833",
+   "doi": "10.1021/ci900501c",
+   "title": "Tautomer Preference in PDB Complexes and its Impact on Structure-Based Drug Discovery",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesca Milletti",
+    "Anna Vulpetti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016455326",
+   "doi": "10.1007/s10822-010-9346-4",
+   "title": "Tautomerism in large databases",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Markus Sitzmann",
+    "Wolf‐Dietrich Ihlenfeldt",
+    "Marc C. Nicklaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105259203",
+   "doi": "10.1039/p29890001903",
+   "title": "The tautomerism of 1,2,3-triazole in aqueous solution",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adrien Albert",
+    "Peter J. Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1480017700",
+   "doi": "10.1002/0471250953.bi1409s26",
+   "title": "ChEBI: An Open Bioinformatics and Cheminformatics Resource",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kirill N. Degtyarenko",
+    "Janna Hastings",
+    "Paula de Matos",
+    "Marcus Ennis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2523800160",
+   "doi": "10.1021/acs.jcim.6b00338",
+   "title": "Experimental and Chemoinformatics Study of Tautomerism in a Database of Commercially Available Screening Samples",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Laura Guasch",
+    "Waruna Yapamudiyansel",
+    "Megan L. Peach",
+    "James A. Kelley",
+    "Joseph J. Barchi",
+    "Marc C. Nicklaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2029348969",
+   "doi": "10.1039/a708038g",
+   "title": "NMR study of desmotropy in Irbesartan, a tetrazole-containing pharmaceutical compound",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michel Bauer",
+    "Robin Kingsley Harris",
+    "Renée C. Rao",
+    "David C. Apperley",
+    "Charles A. Rodger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076056618",
+   "doi": "10.1002/minf.201200133",
+   "title": "Ambit‐Tautomer: An Open Source Tool for Tautomer Generation",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nikolay T. Kochev",
+    "Vesselina Paskaleva",
+    "Nina Jeliazkova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983283443",
+   "doi": "10.1007/s10822-010-9338-4",
+   "title": "Tautomerism in chemical information management systems",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wendy A. Warr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2811350820",
+   "doi": "10.1016/j.ddtec.2018.06.006",
+   "title": "Experimental and pK prediction aspects of tautomerism of drug-like molecules",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yvonne Connolly Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2886123805",
+   "doi": "10.1021/acsomega.8b01008",
+   "title": "DFT Study To Explore the Importance of Ring Size and Effect of Solvents on the Keto–Enol Tautomerization Process of α- and β-Cyclodiones",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kalyanashis Jana",
+    "Bishwajit Ganguly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1970374144",
+   "doi": "10.1016/s0022-2860(03)00120-0",
+   "title": "DFT studies on tautomerism of C5-substituted 1,2,3-triazoles",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wojciech Piotr Oziminski",
+    "Ján Cz. Dobrowolski",
+    "Aleksander Paweł Mazurek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171325428",
+   "doi": "10.1002/(sici)1097-0134(19980401)31:1<33::aid-prot4>3.0.co;2-i",
+   "title": "Recognition and interaction of small rings with the ricin A-chain binding site",
+   "year": 1998,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xinjian Yan",
+    "Philip Day",
+    "Thomas Hollis",
+    "Arthur F. Monzingo",
+    "Elisabeth Schelp",
+    "Jon D. Robertus",
+    "G. W. A. Milne",
+    "Shaomeng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913951631",
+   "doi": "10.1590/0001-3765201820180751",
+   "title": "Strategies Towards the Synthesis of N2-Substituted 1,2,3-Triazoles",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rodrigo O. M. A. de Souza",
+    "Leandro S. M. Miranda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033042254",
+   "doi": "10.1007/s10822-010-9345-5",
+   "title": "Annular tautomerism: experimental observations and quantum mechanics calculations",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Aurora J. Cruz Cabeza",
+    "Adrian Schreyer",
+    "William R. Pitt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2246595627",
+   "doi": "10.1038/nchembio1115-887c",
+   "title": "Erratum: Corrigendum: The promise and peril of chemical probes",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "C.H. Arrowsmith",
+    "James E. Audia",
+    "Christopher P. Austin",
+    "Jonathan B. Baell",
+    "Jonathan Bennett",
+    "Julian Blagg",
+    "C. Bountra",
+    "Paul E. Brennan",
+    "Peter J. Brown",
+    "Mark E. Bunnage"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1501125229",
+   "doi": "10.1002/chin.201522320",
+   "title": "ChemInform Abstract: Theoretical Calculations on the Conformational/Tautomeric Equilibria for Small Molecules in Solution",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "ChemInform"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220694746",
+   "doi": "10.1002/wcms.1606",
+   "title": "Software update: The ORCA program system—Version 5.0",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Frank Neese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964344211",
+   "doi": "10.1201/9781315380476",
+   "title": "CRC Handbook of Chemistry and Physics",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "W.M. Haynes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388615774",
+   "doi": "10.1093/nar/gkad976",
+   "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Craig Knox",
+    "Mike Wilson",
+    "Christen M. Klinger",
+    "Mark Franklin",
+    "Eponine Oler",
+    "Alex Wilson",
+    "Allison Pon",
+    "Jordan Cox",
+    "Na Eun Chin",
+    "Seth Strawbridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404511389",
+   "doi": "10.1093/nar/gkae1059",
+   "title": "PubChem 2025 update",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunghwan Kim",
+    "Jie Chen",
+    "Tiejun Cheng",
+    "Asta Gindulytė",
+    "Jia He",
+    "Siqian He",
+    "Qingliang Li",
+    "Benjamin A. Shoemaker",
+    "Paul A Thiessen",
+    "Bo Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048565185",
+   "doi": "10.1002/wcms.1493",
+   "title": "Extended tight‐binding quantum chemistry methods",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christoph Bannwarth",
+    "Eike Caldeweyher",
+    "Sebastian Ehlert",
+    "Andreas Hansen",
+    "Philipp Pracht",
+    "Jakob Seibert",
+    "Sebastian Spicher",
+    "Stefan Grimme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295779282",
+   "doi": "10.1002/anie.202205735",
+   "title": "Best‐Practice DFT Protocols for Basic Molecular Computational Chemistry**",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Markus Bursch",
+    "Jan‐Michael Mewes",
+    "Andreas Hansen",
+    "Stefan Grimme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3082081167",
+   "doi": "10.1186/s13321-020-00456-1",
+   "title": "An open source chemical structure curation pipeline using RDKit",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "A. Patrícia Bento",
+    "Anne Hersey",
+    "Eloy Félix",
+    "Gregory A. Landrum",
+    "Anna Gaulton",
+    "Francis L. Atkinson",
+    "Louisa J. Bellis",
+    "Marleen De Veij",
+    "Andrew R. Leach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362601182",
+   "doi": "10.1021/acs.jmedchem.3c00134",
+   "title": "Macrocycles in Drug Discovery─Learning from the Past for the Future",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Diego García Jiménez",
+    "Vasanthanathan Poongavanam",
+    "Jan O. Kihlberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295780932",
+   "doi": "10.1002/ange.202205735",
+   "title": "Best‐Practice DFT Protocols for Basic Molecular Computational Chemistry**",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Markus Bursch",
+    "Jan‐Michael Mewes",
+    "Andreas Hansen",
+    "Stefan Grimme"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402170913",
+   "doi": "10.1093/nar/gkae768",
+   "title": "PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jingxuan Ge",
+    "Shimeng Li",
+    "Gaoqi Weng",
+    "Huating Wang",
+    "Meijing Fang",
+    "Huiyong Sun",
+    "Yafeng Deng",
+    "Chang‐Yu Hsieh",
+    "Dan Li",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391962651",
+   "doi": "10.1186/s13321-024-00814-3",
+   "title": "Free and open-source QSAR-ready workflow for automated standardization of chemical structures in support of QSAR modeling",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kamel Mansouri",
+    "José Teófilo Moreira‐Filho",
+    "Charles N. Lowe",
+    "Nathaniel Charest",
+    "Todd M. Martin",
+    "Valery Tkachenko",
+    "Richard Judson",
+    "Mike Conway",
+    "Nicole Kleinstreuer",
+    "Antony John Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952038875",
+   "doi": "10.1016/s0065-2725(00)76005-3",
+   "title": "The Tautomerism of Heterocycles: Five-membered Rings with Two or More Heteroatoms",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vladimir Isaakovich Minkin",
+    "Alexander D. Garnovskii",
+    "José Elguero",
+    "Alan R. Katritzky",
+    "Olga V. Denisko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041922912",
+   "doi": "10.1016/j.comptc.2020.112934",
+   "title": "A comparison of DLPNO-CCSD(T) and CCSD(T) method for the determination of the energetics of hydrogen atom transfer reactions",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Subhasish Mallick",
+    "Bonasree Roy",
+    "Pradeep Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126254990",
+   "doi": "10.1021/acs.jcim.0c01144",
+   "title": "Understanding Ring Puckering in Small Molecules and Cyclic Peptides",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lucian Chan",
+    "Geoffrey Hutchison",
+    "Garrett M. Morris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185173202",
+   "doi": "10.1039/d1sc01185e",
+   "title": "Fitting quantum machine learning potentials to experimental free energy data: predicting tautomer ratios in solution",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marcus Wieder",
+    "Josh Fass",
+    "John D. Chodera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310239597",
+   "doi": "10.1093/nar/gkac1004",
+   "title": "canSAR: update to the cancer translational research and drug discovery knowledgebase",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrizio Di Micco",
+    "Albert A. Antolín",
+    "Costas Mitsopoulos",
+    "Eloy D. Villasclaras-Fernández",
+    "Domenico Sanfelice",
+    "Daniela Dolciami",
+    "Pradeep Ramagiri",
+    "Ioan L Mica",
+    "Joseph E Tym",
+    "Philip W Gingrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399177759",
+   "doi": "10.3389/fchbi.2024.1400642",
+   "title": "Keto-enol tautomerism in the development of new drugs",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ana Paula Araujo de Oliveira",
+    "Camila Anchau Wegermann",
+    "Ana Maria da Costa Ferreira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404511382",
+   "doi": "10.1093/nar/gkae1062",
+   "title": "The Chemical Probes Portal – 2024: update on this public resource to support best-practice selection and use of small molecules in biomedical research",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Domenico Sanfelice",
+    "Albert A. Antolín",
+    "Alisa Crisp",
+    "Yi Chen",
+    "Benjamin R. Bellenie",
+    "Paul E. Brennan",
+    "A.M. Edwards",
+    "Susanne Müller",
+    "Bissan Al‐Lazikani",
+    "Paul Workman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404328681",
+   "doi": "10.1093/nar/gkae1050",
+   "title": "canSAR 2024—an update to the public drug discovery knowledgebase",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Phillip W. Gingrich",
+    "Rezvan Chitsazi",
+    "Ansuman Biswas",
+    "Chunjie Jiang",
+    "Li Zhao",
+    "Joseph E Tym",
+    "Kevin M Brammer",
+    "Jun Li",
+    "Zhigang Shu",
+    "David S. Maxwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002554271",
+   "doi": "10.1021/acs.jcim.0c00035",
+   "title": "Tautobase: An Open Tautomer Database",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oya Wahl",
+    "Thomas Sander"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281698562",
+   "doi": "10.1186/s13321-022-00606-7",
+   "title": "canSAR chemistry registration and standardization pipeline",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniela Dolciami",
+    "Eloy D. Villasclaras-Fernández",
+    "Christos C. Kannas",
+    "Mirco Meniconi",
+    "Bissan Al‐Lazikani",
+    "Albert A. Antolín"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3006394635",
+   "doi": "10.1021/acs.jcim.9b01080",
+   "title": "Toward a Comprehensive Treatment of Tautomerism in Chemoinformatics Including in InChI V2",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Devendra Kumar Dhaked",
+    "Wolf Dietrich Ihlenfeldt",
+    "Hitesh Patel",
+    "Victorien Delannée",
+    "Marc C. Nicklaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400745240",
+   "doi": "10.1080/17460441.2024.2379873",
+   "title": "What impact does tautomerism have on drug discovery and development?",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Devendra Kumar Dhaked",
+    "Marc C. Nicklaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402776060",
+   "doi": "10.1021/acs.jcim.4c00700",
+   "title": "Tautomeric Conflicts in Forty Small-Molecule Databases",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Devendra Kumar Dhaked",
+    "Marc C. Nicklaus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118457863",
+   "doi": "10.1002/open.202000158",
+   "title": "Comparing B3LYP and B97 Dispersion‐corrected Functionals for Studying Adsorption and Vibrational Spectra in Nitrogen Reduction",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Esther F. Grossman",
+    "Damilola A. Daramola",
+    "Gerardine G. Botte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110275404",
+   "doi": "10.1021/acs.jcim.0c01038",
+   "title": "Benchmark of Generic Shapes for Macrocycles",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Atilio Reyes Romero",
+    "Angel Jonathan Ruiz-Moreno",
+    "Matthew R. Groves",
+    "Marco Antonio Velasco-Velázquez",
+    "Alexander S. S. Dömling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953069729",
+   "doi": "10.4172/2167-0501.s4-001",
+   "title": "Theoretical Calculations on the Conformational/Tautomeric Equilibria for Small Molecules in Solution",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Peter Nagy"
+   ]
+  }
+ ]
+}

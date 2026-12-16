@@ -1,0 +1,913 @@
+{
+ "doi": "10.34133/icomputing.0422",
+ "key": "10.34133_icomputing.0422",
+ "field": "computer-science",
+ "journal": "Intelligent Computing",
+ "title": "Obstacle-Aware Distributed Coverage for Multiagent Systems",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Junxiao Xue",
+  "Chang Li",
+  "Jia Tian",
+  "Mingchuang Zhang",
+  "严迪英"
+ ],
+ "openalex_id": "https://openalex.org/W7203482643",
+ "publisher": "American Association for the Advancement of Science (AAAS)",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7203482643.pdf",
+ "words": 12245,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "e_1_3_3_2_2",
+   "doi": "",
+   "author": "Olcay E",
+   "year": "2022",
+   "title": "Spontaneous area coverage and mapping of restricted zones with multiple mobile agents",
+   "unstructured": "Olcay E, Zhai Y. Spontaneous area coverage and mapping of restricted zones with multiple mobile agents. IFAC Pap. 2022;55(13):240–245."
+  },
+  {
+   "n": 2,
+   "key": "e_1_3_3_3_2",
+   "doi": "10.1016/j.swevo.2022.101171",
+   "author": "Tran VP",
+   "year": "2022",
+   "title": "Frontier-led swarming: Robust multi-robot coverage of unknown environments",
+   "unstructured": "Tran VP, Garratt MA, Kasmarik K, Anavatti SG, Abpeikar S. Frontier-led swarming: Robust multi-robot coverage of unknown environments. Swarm Evol Comput. 2022;75: Article 101171."
+  },
+  {
+   "n": 3,
+   "key": "e_1_3_3_4_2",
+   "doi": "10.1609/icaps.v27i1.13816",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Salman H Ayvali E Choset H. Multi-agent ergodic coverage with obstacle avoidance. Paper presented at: ICAPS 2017. Proceedings of the International Conference on Automated Planning and Scheduling; 2017 Jun 18–23; Pittsburgh PA USA. Vol. 27 p. 242–249."
+  },
+  {
+   "n": 4,
+   "key": "e_1_3_3_5_2",
+   "doi": "10.1109/tsmc.2022.3230666",
+   "author": "Gao X",
+   "year": "2023",
+   "title": "Improved deep deterministic policy gradient for dynamic obstacle avoidance of mobile robot",
+   "unstructured": "Gao X, Yan L, Li Z, Wang G, Chen IM. Improved deep deterministic policy gradient for dynamic obstacle avoidance of mobile robot. IEEE Trans Syst Man Cybern Syst. 2023;53(6):3675–3682."
+  },
+  {
+   "n": 5,
+   "key": "e_1_3_3_6_2",
+   "doi": "10.1109/tra.2004.824698",
+   "author": "Cortes J",
+   "year": "2004",
+   "title": "Coverage control for mobile sensing networks",
+   "unstructured": "Cortes J, Martinez S, Karatas T, Bullo F. Coverage control for mobile sensing networks. IEEE Trans Robot Autom. 2004;20(2):243–255."
+  },
+  {
+   "n": 6,
+   "key": "e_1_3_3_7_2",
+   "doi": "10.1109/tro.2011.2174493",
+   "author": "Smith SL",
+   "year": "2012",
+   "title": "Persistent robotic tasks: Monitoring and sweeping in changing environments",
+   "unstructured": "Smith SL, Schwager M, Rus D. Persistent robotic tasks: Monitoring and sweeping in changing environments. IEEE Trans Robot. 2012;28(2):410–426."
+  },
+  {
+   "n": 7,
+   "key": "e_1_3_3_8_2",
+   "doi": "10.1109/tsmc.2019.2944010",
+   "author": "Savkin AV",
+   "year": "2021",
+   "title": "Range-based reactive deployment of autonomous drones for optimal coverage in disaster areas",
+   "unstructured": "Savkin AV, Huang H. Range-based reactive deployment of autonomous drones for optimal coverage in disaster areas. IEEE Trans Syst Man Cybern Syst. 2021;51(7):4606–4610."
+  },
+  {
+   "n": 8,
+   "key": "e_1_3_3_9_2",
+   "doi": "10.3390/electronics11060853",
+   "author": "Zhao Q",
+   "year": "2022",
+   "title": "Coverage optimization of wireless sensor networks using combinations of PSO and chaos optimization",
+   "unstructured": "Zhao Q, Li C, Zhu D, Xie C. Coverage optimization of wireless sensor networks using combinations of PSO and chaos optimization. Electronics. 2022;11(6):853."
+  },
+  {
+   "n": 9,
+   "key": "e_1_3_3_10_2",
+   "doi": "10.1016/j.adhoc.2021.102660",
+   "author": "Chowdhury A",
+   "year": "2021",
+   "title": "Energy-efficient coverage optimization in wireless sensor networks based on Voronoi-Glowworm Swarm Optimization-K-means algorithm",
+   "unstructured": "Chowdhury A, De D. Energy-efficient coverage optimization in wireless sensor networks based on Voronoi-Glowworm Swarm Optimization-K-means algorithm. Ad Hoc Netw. 2021;122: Article 102660."
+  },
+  {
+   "n": 10,
+   "key": "e_1_3_3_11_2",
+   "doi": "10.3390/drones6040096",
+   "author": "Munawar HS",
+   "year": "2022",
+   "title": "Disaster region coverage using drones: Maximum area coverage and minimum resource utilisation",
+   "unstructured": "Munawar HS, Hammad AWA, Waller ST. Disaster region coverage using drones: Maximum area coverage and minimum resource utilisation. Drones. 2022;6(4):96."
+  },
+  {
+   "n": 11,
+   "key": "e_1_3_3_12_2",
+   "doi": "10.1017/s0263574718000292",
+   "author": "Azpurua H",
+   "year": "2018",
+   "title": "Multi-robot coverage path planning using hexagonal segmentation for geophysical surveys",
+   "unstructured": "Azpurua H, Freitas GM, Macharet DG, Campos MFM. Multi-robot coverage path planning using hexagonal segmentation for geophysical surveys. Robotica. 2018;36(8):1144–1166."
+  },
+  {
+   "n": 12,
+   "key": "e_1_3_3_13_2",
+   "doi": "10.1109/tsmc.2023.3327432",
+   "author": "Esposito M",
+   "year": "2024",
+   "title": "Optimizing fault-tolerant quality-guaranteed sensor deployments for UAV localization in critical areas via computational geometry",
+   "unstructured": "Esposito M, Mancini T, Tronci E. Optimizing fault-tolerant quality-guaranteed sensor deployments for UAV localization in critical areas via computational geometry. IEEE Trans Syst Man Cybern Syst. 2024;54(3):1515–1526."
+  },
+  {
+   "n": 13,
+   "key": "e_1_3_3_14_2",
+   "doi": "10.1109/tsmc.2021.3049580",
+   "author": "Sun C",
+   "year": "2022",
+   "title": "Toward refined Nash equilibria for the SET KCOVER problem via a memorial mixed-response algorithm",
+   "unstructured": "Sun C, Wang X, Qiu H, Sun W, Zhou Q. Toward refined Nash equilibria for the SET KCOVER problem via a memorial mixed-response algorithm. IEEE Trans Syst Man Cybern Syst. 2022;52(4):2313–2323."
+  },
+  {
+   "n": 14,
+   "key": "e_1_3_3_15_2",
+   "doi": "10.1109/tmech.2019.2963439",
+   "author": "Chen Y",
+   "year": "2020",
+   "title": "Active SLAM for mobile robots with area coverage and obstacle avoidance",
+   "unstructured": "Chen Y, Huang S, Fitch R. Active SLAM for mobile robots with area coverage and obstacle avoidance. IEEE/ASME Trans Mechatron. 2020;25(3):1182–1192."
+  },
+  {
+   "n": 15,
+   "key": "e_1_3_3_16_2",
+   "doi": "10.1016/j.jnca.2011.11.016",
+   "author": "Zhu C",
+   "year": "2012",
+   "title": "A survey on coverage and connectivity issues in wireless sensor networks",
+   "unstructured": "Zhu C, Zheng C, Shu L, Han G. A survey on coverage and connectivity issues in wireless sensor networks. J Netw Comput Appl. 2012;35(2):619–632."
+  },
+  {
+   "n": 16,
+   "key": "e_1_3_3_17_2",
+   "doi": "10.1109/tac.2011.2163989",
+   "author": "Falcon R",
+   "year": "2011",
+   "title": "Carrier-based focused coverage formation in wireless sensor and robot networks",
+   "unstructured": "Falcon R, Li X, Nayak A. Carrier-based focused coverage formation in wireless sensor and robot networks. IEEE Trans Autom Control. 2011;56(10):2406–2417."
+  },
+  {
+   "n": 17,
+   "key": "e_1_3_3_18_2",
+   "doi": "10.1109/jas.2023.123087",
+   "author": "Tran VP",
+   "year": "2023",
+   "title": "Dynamic frontier-led swarming: Multirobot repeated coverage in dynamic environments",
+   "unstructured": "Tran VP, Garratt MA, Kasmarik K, Anavatti SG. Dynamic frontier-led swarming: Multirobot repeated coverage in dynamic environments. IEEE/CAA J Autom Sin. 2023;10(3):646–661."
+  },
+  {
+   "n": 18,
+   "key": "e_1_3_3_19_2",
+   "doi": "10.1109/tsmc.2022.3205695",
+   "author": "Xu Y",
+   "year": "2023",
+   "title": "Path planning optimization with multiple pesticide and power loading bases using several unmanned aerial systems on segmented agricultural fields",
+   "unstructured": "Xu Y, Han Y, Sun Z, Gu W, Jin Y, Xue X, Lan Y. Path planning optimization with multiple pesticide and power loading bases using several unmanned aerial systems on segmented agricultural fields. IEEE Trans Syst Man Cybern Syst. 2023;53(3):1882–1894."
+  },
+  {
+   "n": 19,
+   "key": "e_1_3_3_20_2",
+   "doi": "10.1109/tsmc.2023.3285264",
+   "author": "Cao M",
+   "year": "2023",
+   "title": "Distributed control of multirobot sweep coverage over a region with unknown workload distribution",
+   "unstructured": "Cao M, Cao K, Li X, Xie L. Distributed control of multirobot sweep coverage over a region with unknown workload distribution. IEEE Trans Syst Man Cybern Syst. 2023;53(10):6503–6515."
+  },
+  {
+   "n": 20,
+   "key": "e_1_3_3_21_2",
+   "doi": "10.1109/tsmc.2018.2815988",
+   "author": "Pham HX",
+   "year": "2020",
+   "title": "A distributed control framework of multiple unmanned aerial vehicles for dynamic wildfire tracking",
+   "unstructured": "Pham HX, La HM, Feil-Seifer D, Deans MC. A distributed control framework of multiple unmanned aerial vehicles for dynamic wildfire tracking. IEEE Trans Syst Man Cybern Syst. 2020;50(4):1537–1548."
+  },
+  {
+   "n": 21,
+   "key": "e_1_3_3_22_2",
+   "doi": "10.1109/tsmc.2015.2398834",
+   "author": "Santoso F",
+   "year": "2015",
+   "title": "A new framework for rapid wireless tracking verifications based on optimized trajectories in received signal strength measurements",
+   "unstructured": "Santoso F. A new framework for rapid wireless tracking verifications based on optimized trajectories in received signal strength measurements. IEEE Trans Syst Man Cybern Syst. 2015;45(11):1424–1436."
+  },
+  {
+   "n": 22,
+   "key": "e_1_3_3_23_2",
+   "doi": "10.1109/tsmc.2021.3128186",
+   "author": "Zhai C",
+   "year": "2022",
+   "title": "Design and assessment of sweep coverage algorithms for multiagent systems with online learning strategies",
+   "unstructured": "Zhai C, Zhang HT, Xiao G, Chen MZQ. Design and assessment of sweep coverage algorithms for multiagent systems with online learning strategies. IEEE Trans Syst Man Cybern Syst. 2022;52(9):5494–5505."
+  },
+  {
+   "n": 23,
+   "key": "e_1_3_3_24_2",
+   "doi": "10.1109/tsmc.2023.3240023",
+   "author": "Papaioannou S",
+   "year": "2023",
+   "title": "Distributed search planning in 3-d environments with a dynamically varying number of agents",
+   "unstructured": "Papaioannou S, Kolios P, Theocharides T, Panayiotou CG, Polycarpou MM. Distributed search planning in 3-d environments with a dynamically varying number of agents. IEEE Trans Syst Man Cybern Syst. 2023;53(7):4117–4130."
+  },
+  {
+   "n": 24,
+   "key": "e_1_3_3_25_2",
+   "doi": "",
+   "author": "Wang Q",
+   "year": "2020",
+   "title": "Distributed optimal consensus control algorithm for continuous-time multi-agent systems",
+   "unstructured": "Wang Q, Duan Z, Wang J. Distributed optimal consensus control algorithm for continuous-time multi-agent systems. IEEE Trans Circuits Syst II Express Briefs. 2020;67(1):102–106."
+  },
+  {
+   "n": 25,
+   "key": "e_1_3_3_26_2",
+   "doi": "10.1109/tcyb.2020.3004635",
+   "author": "Li Z",
+   "year": "2022",
+   "title": "Distributed generalized Nash equilibrium seeking and its application to femtocell networks",
+   "unstructured": "Li Z, Li Z, Ding Z. Distributed generalized Nash equilibrium seeking and its application to femtocell networks. IEEE Trans Cybern. 2022;52(4):2505–2517."
+  },
+  {
+   "n": 26,
+   "key": "e_1_3_3_27_2",
+   "doi": "10.1016/j.oceaneng.2022.113166",
+   "author": "Pan C",
+   "year": "2023",
+   "title": "Data-driven distributed formation control of under-actuated unmanned surface vehicles with collision avoidance via model-based deep reinforcement learning",
+   "unstructured": "Pan C, Peng Z, Liu L, Wang D. Data-driven distributed formation control of under-actuated unmanned surface vehicles with collision avoidance via model-based deep reinforcement learning. Ocean Eng. 2023;267: Article 113166."
+  },
+  {
+   "n": 27,
+   "key": "e_1_3_3_28_2",
+   "doi": "10.1109/tro.2026.3661719",
+   "author": "Shen Z",
+   "year": "2026",
+   "title": "C∗: A coverage path planning algorithm for unknown environments using rapidly covering graphs",
+   "unstructured": "Shen Z, Wilson JP, Gupta S. C∗: A coverage path planning algorithm for unknown environments using rapidly covering graphs. IEEE Trans Robot. 2026;42:1233–1253."
+  },
+  {
+   "n": 28,
+   "key": "e_1_3_3_29_2",
+   "doi": "10.1016/j.sysconle.2025.106296",
+   "author": "Liu Z",
+   "year": "2026",
+   "title": "Connectivity-aware coverage control with time-varying projection in non-convex environments",
+   "unstructured": "Liu Z, Zhai C. Connectivity-aware coverage control with time-varying projection in non-convex environments. Syst Control Lett. 2026;207: Article 106296."
+  },
+  {
+   "n": 29,
+   "key": "e_1_3_3_30_2",
+   "doi": "10.1109/access.2025.3559424",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "e_1_3_3_31_2",
+   "doi": "10.1109/tii.2016.2519913",
+   "author": "Ganganath N",
+   "year": "2016",
+   "title": "Distributed antiflocking algorithms for dynamic coverage of mobile sensor networks",
+   "unstructured": "Ganganath N, Cheng CT, Tse CK. Distributed antiflocking algorithms for dynamic coverage of mobile sensor networks. IEEE Trans Industr Inform. 2016;12(5):1795–1805."
+  },
+  {
+   "n": 31,
+   "key": "e_1_3_3_32_2",
+   "doi": "",
+   "author": "Xu K",
+   "year": "2026",
+   "title": "Resilient fuzzy adaptive control of fractional-order multi-agent systems under input constraints and cyber attacks",
+   "unstructured": "Xu K, Sadaf F, Niazi AUK, Samman FMA, Almazah MMA, Smerat A. Resilient fuzzy adaptive control of fractional-order multi-agent systems under input constraints and cyber attacks. Iran J Sci Technol Trans Electr Eng. 2026."
+  },
+  {
+   "n": 32,
+   "key": "e_1_3_3_33_2",
+   "doi": "10.1016/j.rineng.2026.109906",
+   "author": "Alsinai A",
+   "year": "2026",
+   "title": "Finite-time adaptive super-twisting sliding mode control of nonlinear off-road electric vehicles with terrain-induced disturbances",
+   "unstructured": "Alsinai A, Niazi AUK, Arooj R, Smerat A, Zaky AA. Finite-time adaptive super-twisting sliding mode control of nonlinear off-road electric vehicles with terrain-induced disturbances. Results Eng. 2026;29: Article 109906."
+  },
+  {
+   "n": 33,
+   "key": "e_1_3_3_34_2",
+   "doi": "10.7717/peerj-cs.3527",
+   "author": "Khan A",
+   "year": "2026",
+   "title": "Sliding mode control of multi-agent systems with switching topologies and input constraints via interval type-2 fuzzy neural network",
+   "unstructured": "Khan A, Alhazmi M, Rauf HT, Almazah MMA, Niazi AUK, Albasheir N, Smerat A. Sliding mode control of multi-agent systems with switching topologies and input constraints via interval type-2 fuzzy neural network. PeerJ Comput Sci. 2026;12: Article e3527."
+  },
+  {
+   "n": 34,
+   "key": "e_1_3_3_35_2",
+   "doi": "10.3390/s20082180",
+   "author": "Kolar P",
+   "year": "2020",
+   "title": "Survey of datafusion techniques for laser and vision based sensor integration for autonomous navigation",
+   "unstructured": "Kolar P, Benavidez P, Jamshidi M. Survey of datafusion techniques for laser and vision based sensor integration for autonomous navigation. Sensors. 2020;20(8):2180."
+  },
+  {
+   "n": 35,
+   "key": "e_1_3_3_36_2",
+   "doi": "10.1007/s12555-021-0462-9",
+   "author": "Kim J",
+   "year": "2022",
+   "title": "Improvement of dynamic window approach using reinforcement learning in dynamic environments",
+   "unstructured": "Kim J, Yang GH. Improvement of dynamic window approach using reinforcement learning in dynamic environments. Int J Control Autom Syst. 2022;20(9):2983–2992."
+  },
+  {
+   "n": 36,
+   "key": "e_1_3_3_37_2",
+   "doi": "10.3389/fenrg.2024.1363293",
+   "author": "Yan W",
+   "year": "2024",
+   "title": "Optimization of multi-vehicle obstacle avoidance based on improved artificial potential field method with PID control",
+   "unstructured": "Yan W, Wu X, Liang G. Optimization of multi-vehicle obstacle avoidance based on improved artificial potential field method with PID control. Front Energy Res. 2024;12:1363293."
+  },
+  {
+   "n": 37,
+   "key": "e_1_3_3_38_2",
+   "doi": "10.1109/sii52469.2022.9708755",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Matsuura H Nonaka K Sekiguchi K. Model predictive obstacle avoidance control for an electric wheelchair in indoor environments using artificial potential field method. Paper presented at: SII 2022. 2022 IEEE/SICE International Symposium on System Integration (SII); 2022 Jan 9–12; Narvik Norway. p. 19–24."
+  },
+  {
+   "n": 38,
+   "key": "e_1_3_3_39_2",
+   "doi": "10.1016/j.robot.2019.103261",
+   "author": "McGuire KN",
+   "year": "2019",
+   "title": "A comparative study of bug algorithms for robot navigation",
+   "unstructured": "McGuire KN, de Croon GCHE, Tuyls K. A comparative study of bug algorithms for robot navigation. Robot Auton Syst. 2019;121: Article 103261."
+  },
+  {
+   "n": 39,
+   "key": "e_1_3_3_40_2",
+   "doi": "10.1109/ais.2010.5547036",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Miao YQ Khamis A Kamel MS. Applying anti-flocking model in mobile surveillance systems. Paper presented at: AIS 2010. 2010 International Conference on Autonomous and Intelligent Systems AIS 2010; 2010 Jun 21–23; Povoa de Varzim Portugal. p. 1–6."
+  },
+  {
+   "n": 40,
+   "key": "e_1_3_3_41_2",
+   "doi": "10.1109/tac.2005.864190",
+   "author": "Olfati-Saber R",
+   "year": "2006",
+   "title": "Flocking for multi-agent dynamic systems: Algorithms and theory",
+   "unstructured": "Olfati-Saber R. Flocking for multi-agent dynamic systems: Algorithms and theory. IEEE Trans Autom Control. 2006;51(3):401–420."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2105850748",
+   "doi": "10.1109/tac.2005.864190",
+   "title": "Flocking for Multi-Agent Dynamic Systems: Algorithms and Theory",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Reza Olfati‐Saber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2167485994",
+   "doi": "10.1109/tra.2004.824698",
+   "title": "Coverage Control for Mobile Sensing Networks",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jorge Cortés",
+    "Sonia Martínez",
+    "T. Karatas",
+    "Francesco Bullo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2391320618",
+   "doi": "10.1016/j.jnca.2011.11.016",
+   "title": "A survey on coverage and connectivity issues in wireless sensor networks",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chuan Zheng Zhu",
+    "Chunlin Zheng",
+    "Lei Shu",
+    "Guangjie Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415019460",
+   "doi": "10.1109/tro.2026.3661719",
+   "title": "C$^{*}$: A Coverage Path Planning Algorithm for Unknown Environments Using Rapidly Covering Graphs",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zongyuan Shen",
+    "James P. Wilson",
+    "Shalabh Gupta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047083748",
+   "doi": "10.1109/tro.2011.2174493",
+   "title": "Persistent Robotic Tasks: Monitoring and Sweeping in Changing Environments",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stephen L. Smith",
+    "Mac Schwager",
+    "Daniela L. Rus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2790633185",
+   "doi": "10.1109/tsmc.2018.2815988",
+   "title": "A Distributed Control Framework of Multiple Unmanned Aerial Vehicles for Dynamic Wildfire Tracking",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Huy Xuan Pham",
+    "Hung Manh La",
+    "David Feil-Seifer",
+    "Matthew C. Deans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2885490016",
+   "doi": "10.1016/j.robot.2019.103261",
+   "title": "A comparative study of bug algorithms for robot navigation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kimberly McGuire",
+    "Guido de Croon",
+    "Karl Tuyls"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2997494682",
+   "doi": "10.1109/tmech.2019.2963439",
+   "title": "Active SLAM for Mobile Robots With Area Coverage and Obstacle Avoidance",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yongbo Chen",
+    "Shoudong Huang",
+    "Robert C. Fitch Jr."
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3016260777",
+   "doi": "10.3390/s20082180",
+   "title": "Survey of Datafusion Techniques for Laser and Vision Based Sensor Integration for Autonomous Navigation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Prasanna Kolar",
+    "Patrick J. Benavidez",
+    "Mo M. Jamshidi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197871769",
+   "doi": "10.1016/j.adhoc.2021.102660",
+   "title": "Energy-efficient coverage optimization in wireless sensor networks based on Voronoi-Glowworm Swarm Optimization-K-means algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Aparajita Chowdhury",
+    "Debashis De"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313590748",
+   "doi": "10.1109/tsmc.2022.3230666",
+   "title": "Improved Deep Deterministic Policy Gradient for Dynamic Obstacle Avoidance of Mobile Robot",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiaoshan Gao",
+    "Liang Yan",
+    "Zhijun Li",
+    "Gang Wang",
+    "I‐Ming Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7134108343",
+   "doi": "10.1016/j.rineng.2026.109906",
+   "title": "Finite-time adaptive super-twisting sliding mode control of nonlinear off-road electric vehicles with terrain-induced disturbances",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ammar Alsinai",
+    "Azmat Ullah Khan Niazi",
+    "Rohma Arooj",
+    "Aseel Smerat",
+    "Alaa A. Zaky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7127609153",
+   "doi": "10.7717/peerj-cs.3527",
+   "title": "Sliding mode control of multi-agent systems with switching topologies and input constraints via Interval Type-2 fuzzy neural network",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Asad Khan",
+    "Muflih Alhazmi",
+    "Hafiza Tabinda Rauf",
+    "Mohammed M. A. Almazah",
+    "Azmat Ullah Khan Niazi",
+    "Nafisa A. Albasheir",
+    "Aseel Smerat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2915378797",
+   "doi": "10.1109/tcsii.2019.2900758",
+   "title": "Distributed Optimal Consensus Control Algorithm for Continuous-Time Multi-Agent Systems",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qishao Wang",
+    "Zhisheng Duan",
+    "Jingyao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220853137",
+   "doi": "10.3390/electronics11060853",
+   "title": "Coverage Optimization of Wireless Sensor Networks Using Combinations of PSO and Chaos Optimization",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qiang Zhao",
+    "Changwei Li",
+    "Dong Zhu",
+    "Chunli Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311431031",
+   "doi": "10.1016/j.oceaneng.2022.113166",
+   "title": "Data-driven distributed formation control of under-actuated unmanned surface vehicles with collision avoidance via model-based deep reinforcement learning",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chao Pan",
+    "Zhouhua Peng",
+    "Lu Liu",
+    "Dan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292322538",
+   "doi": "10.1007/s12555-021-0462-9",
+   "title": "Improvement of Dynamic Window Approach Using Reinforcement Learning in Dynamic Environments",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinseok Kim",
+    "Gi‐Hun Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294537038",
+   "doi": "10.1016/j.swevo.2022.101171",
+   "title": "Frontier-led swarming: Robust multi-robot coverage of unknown environments",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vu Phi Tran",
+    "Matthew Garratt",
+    "Kathryn Kasmarik",
+    "Sreenatha Gopalarao Anavatti",
+    "Shadi Abpeikar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4322731405",
+   "doi": "10.1109/jas.2023.123087",
+   "title": "Dynamic Frontier-Led Swarming: Multi-Robot Repeated Coverage in Dynamic Environments",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vu Phi Tran",
+    "Matthew Garratt",
+    "Kathryn Kasmarik",
+    "Sreenatha Gopalarao Anavatti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2800786248",
+   "doi": "10.1017/s0263574718000292",
+   "title": "Multi-robot coverage path planning using hexagonal segmentation for geophysical surveys",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Héctor Azpúrua",
+    "Gustavo Freitas",
+    "Douglas Guimarães Macharet",
+    "Mário F. M. Campos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224031990",
+   "doi": "10.3390/drones6040096",
+   "title": "Disaster Region Coverage Using Drones: Maximum Area Coverage and Minimum Resource Utilisation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hafiz Suliman Munawar",
+    "Ahmed W. A. Hammad",
+    "Steven Travis Waller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2344819369",
+   "doi": "10.1109/tii.2016.2519913",
+   "title": "Distributed Antiflocking Algorithms for Dynamic Coverage of Mobile Sensor Networks",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nuwan Ganganath",
+    "Chi‐Tsun Cheng",
+    "Chi Kong Tse"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3044414915",
+   "doi": "10.1109/tcyb.2020.3004635",
+   "title": "Distributed Generalized Nash Equilibrium Seeking and Its Application to Femtocell Networks",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhongguo Li",
+    "Zhenghong Li",
+    "Zhengtao Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320713326",
+   "doi": "10.1109/tsmc.2023.3240023",
+   "title": "Distributed Search Planning in 3-D Environments With a Dynamically Varying Number of Agents",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Savvas Papaioannou",
+    "Panayiotis Kolios",
+    "Theocharis Theocharides",
+    "Christos G. Panayiotou",
+    "Marios M. Polycarpou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979915142",
+   "doi": "10.1109/tsmc.2019.2944010",
+   "title": "Range-Based Reactive Deployment of Autonomous Drones for Optimal Coverage in Disaster Areas",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andrey V. Savkin",
+    "Hailong Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313177001",
+   "doi": "10.1109/tsmc.2022.3205695",
+   "title": "Path Planning Optimization With Multiple Pesticide and Power Loading Bases Using Several Unmanned Aerial Systems on Segmented Agricultural Fields",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Xu",
+    "Yuxing Han",
+    "Zhu Sun",
+    "Wei Gu",
+    "Yongkui Jin",
+    "Xinyu Xue",
+    "Yubin Lan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042097059",
+   "doi": "10.1109/ais.2010.5547036",
+   "title": "Applying anti-flocking model in mobile surveillance systems",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yun-Qian Miao",
+    "Alaa M. Khamis",
+    "Mohamed S. Kamel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160118395",
+   "doi": "10.1109/tac.2011.2163989",
+   "title": "Carrier-Based Focused Coverage Formation in Wireless Sensor and Robot Networks",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rafael Falcón",
+    "Xu Li",
+    "Amiya R. Nayak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409326017",
+   "doi": "10.1109/access.2025.3559424",
+   "title": "Multi-Layered Distributed Control for Collective Movement and Coverage of Robot Swarms in Unknown Structured Environments",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pham Duy Hung",
+    "Trung Dung Ngo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2052729484",
+   "doi": "10.1109/tsmc.2015.2398834",
+   "title": "A New Framework for Rapid Wireless Tracking Verifications Based on Optimized Trajectories in Received Signal Strength Measurements",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fendy Santoso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2759569768",
+   "doi": "10.1609/icaps.v27i1.13816",
+   "title": "Multi-Agent Ergodic Coverage with Obstacle Avoidance",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hadi Salman",
+    "Elif Ayvali",
+    "Howie Choset"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216540532",
+   "doi": "10.1109/tsmc.2021.3128186",
+   "title": "Design and Assessment of Sweep Coverage Algorithms for Multiagent Systems With Online Learning Strategies",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chao Zhai",
+    "Hai‐Tao Zhang",
+    "Gaoxi Xiao",
+    "Michael Z. Q. Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382567948",
+   "doi": "10.1109/tsmc.2023.3285264",
+   "title": "Distributed Control of Multirobot Sweep Coverage Over a Region With Unknown Workload Distribution",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Muqing Cao",
+    "Kun Cao",
+    "Xiuxian Li",
+    "Lihua Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388756472",
+   "doi": "10.1109/tsmc.2023.3327432",
+   "title": "Optimizing Fault-Tolerant Quality-Guaranteed Sensor Deployments for UAV Localization in Critical Areas via Computational Geometry",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marco Esposito",
+    "Toni Mancini",
+    "Enrico Tronci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391967869",
+   "doi": "10.3389/fenrg.2024.1363293",
+   "title": "Optimization of multi-vehicle obstacle avoidance based on improved artificial potential field method with PID control",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Weigang Yan",
+    "Xi Wu",
+    "Guanghong Liang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121987059",
+   "doi": "10.1109/tsmc.2021.3049580",
+   "title": "Toward Refined Nash Equilibria for the SET K-COVER Problem via a Memorial Mixed-Response Algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Changhao Sun",
+    "Xiaochu Wang",
+    "Huaxin Qiu",
+    "Wei Sun",
+    "Qingrui Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221058296",
+   "doi": "10.1109/sii52469.2022.9708755",
+   "title": "Model Predictive Obstacle Avoidance Control for an Electric Wheelchair in Indoor Environments Using Artificial Potential Field Method",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hibiki Matsuura",
+    "Kenichiro Nonaka",
+    "Kazuma Sekiguchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416772875",
+   "doi": "10.1016/j.sysconle.2025.106296",
+   "title": "Connectivity-aware coverage control with time-varying projection in non-convex environments",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ziqi Liu",
+    "Chao Zhai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289399036",
+   "doi": "10.1016/j.ifacol.2022.07.266",
+   "title": "Spontaneous Area Coverage and Mapping of Restricted Zones with Multiple Mobile Agents",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ertug Olcay",
+    "Yixing Zhai"
+   ]
+  }
+ ]
+}

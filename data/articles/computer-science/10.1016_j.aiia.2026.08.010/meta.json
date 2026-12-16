@@ -1,0 +1,766 @@
+{
+ "doi": "10.1016/j.aiia.2026.08.010",
+ "key": "10.1016_j.aiia.2026.08.010",
+ "field": "computer-science",
+ "journal": "Artificial Intelligence in Agriculture",
+ "title": "GeoSphere-DETR: RGB-D citrus fruit detection in cluttered orchards via geometry-gated fusion and geometry-aware confidence recalibration",
+ "publication_date": "2026-08-01",
+ "authors": [
+  "Shiyu Liu",
+  "Yiannis G. Ampatzidis",
+  "Daeun Choi",
+  "Won Woong Lee"
+ ],
+ "openalex_id": "https://openalex.org/W7204043369",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7204043369.pdf",
+ "words": 11781,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.aiia.2026.08.010_bb0005",
+   "doi": "10.3390/s23083810",
+   "author": "Abeyrathna",
+   "year": "2023",
+   "title": "Recognition and counting of apples in a dynamic state using a 3D camera and deep learning algorithms for robotic harvesting systems",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.aiia.2026.08.010_bb0010",
+   "doi": "",
+   "author": "Bradski",
+   "year": "2000",
+   "title": "The opencv library",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.aiia.2026.08.010_bb0015",
+   "doi": "10.1016/j.compag.2025.111355",
+   "author": "Cao",
+   "year": "2026",
+   "title": "GLS-YOLOv8n: a lightweight ‘Guiqi’ mango detection model via RGB-depth-thermal image fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.aiia.2026.08.010_bb0020",
+   "doi": "",
+   "author": "Carion",
+   "year": "2020",
+   "title": "End-to-end object detection with transformers",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.aiia.2026.08.010_bb0025",
+   "doi": "10.1016/j.compag.2017.05.019",
+   "author": "Dorj",
+   "year": "2017",
+   "title": "An yield estimation in citrus orchards via fruit detection and counting using image processing",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.aiia.2026.08.010_bb0030",
+   "doi": "",
+   "author": "Einecke",
+   "year": "2014",
+   "title": "Detection of camera artifacts from camera images",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.aiia.2026.08.010_bb0035",
+   "doi": "",
+   "author": "Girshick",
+   "year": "2014",
+   "title": "Rich feature hierarchies for accurate object detection and semantic segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.aiia.2026.08.010_bb0040",
+   "doi": "",
+   "author": "Kaukab",
+   "year": "2024",
+   "title": "Improving real-time apple fruit detection: multi-modal data and depth fusion with non-targeted background removal",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.aiia.2026.08.010_bb0045",
+   "doi": "",
+   "author": "Lin",
+   "year": "2014",
+   "title": "Microsoft coco: Common objects in context",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.aiia.2026.08.010_bb0050",
+   "doi": "10.1007/s11119-019-09654-w",
+   "author": "Lin",
+   "year": "2020",
+   "title": "Color-, depth-, and shape-based 3D fruit detection",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.aiia.2026.08.010_bb0156",
+   "doi": "10.1016/j.compag.2026.111797",
+   "author": "Liu",
+   "year": "2026",
+   "title": "Agrosense v2: An AI-enabled system for precision orchard sensing and tree-level monitoring",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.aiia.2026.08.010_bb0055",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "Grounding dino: Marrying dino with grounded pre-training for open-set object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.aiia.2026.08.010_bb0060",
+   "doi": "10.3389/fnbot.2024.1518878",
+   "author": "Mao",
+   "year": "2025",
+   "title": "A scalable multi-modal learning fruit detection algorithm for dynamic environments",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.aiia.2026.08.010_bb0065",
+   "doi": "",
+   "author": "Mukhametzyanov",
+   "year": "2024",
+   "title": "Changing the global production and trade of citrus fruits",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.aiia.2026.08.010_bb0070",
+   "doi": "10.1016/j.compag.2021.106556",
+   "author": "Partel",
+   "year": "2021",
+   "title": "Smart tree crop sprayer utilizing sensor fusion and artificial intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.aiia.2026.08.010_bb0075",
+   "doi": "10.1016/s1566-2535(03)00035-6",
+   "author": "Petrović",
+   "year": "2003",
+   "title": "Sensor noise effects on signal-level image fusion performance",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.aiia.2026.08.010_bb0080",
+   "doi": "",
+   "author": "Redmon",
+   "year": "2016",
+   "title": "You only look once: unified, real-time object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.aiia.2026.08.010_bb0085",
+   "doi": "",
+   "author": "Riegler",
+   "year": "2017",
+   "title": "Octnetfusion: Learning depth fusion from data",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.aiia.2026.08.010_bb0090",
+   "doi": "10.1016/j.compag.2023.107741",
+   "author": "Rong",
+   "year": "2023",
+   "title": "Tomato cluster detection and counting using improved YOLOv5 based on RGB-D fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.aiia.2026.08.010_bb0095",
+   "doi": "10.1007/s11263-007-0090-8",
+   "author": "Russell",
+   "year": "2008",
+   "title": "LabelMe: a database and web-based tool for image annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.aiia.2026.08.010_bb0100",
+   "doi": "10.1007/s11831-020-09518-x",
+   "author": "Singh",
+   "year": "2021",
+   "title": "Review of various image fusion algorithms and image fusion performance metric",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.aiia.2026.08.010_bb0105",
+   "doi": "10.3390/f15060939",
+   "author": "Su",
+   "year": "2024",
+   "title": "Real-time estimation of tree position, tree height, and tree diameter at breast height point, using smartphones based on monocular SLAM",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.aiia.2026.08.010_bb0110",
+   "doi": "10.1016/j.compag.2022.107034",
+   "author": "Sun",
+   "year": "2022",
+   "title": "Noise-tolerant RGB-D feature fusion network for outdoor fruit detection",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.aiia.2026.08.010_bb0115",
+   "doi": "10.1007/s11119-023-10009-9",
+   "author": "Tang",
+   "year": "2023",
+   "title": "Optimization strategies of fruit detection to overcome the challenge of unstructured background in field orchard environment: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.aiia.2026.08.010_bb0120",
+   "doi": "10.1016/j.atech.2022.100077",
+   "author": "Vijayakumar",
+   "year": "2023",
+   "title": "Tree-level citrus yield prediction utilizing ground and aerial machine vision and machine learning",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.aiia.2026.08.010_bb0125",
+   "doi": "",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Improved RT-DETR and its application to fruit ripeness detection",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.aiia.2026.08.010_bb0130",
+   "doi": "10.3390/agronomy13061625",
+   "author": "Xiao",
+   "year": "2023",
+   "title": "Fruit detection and recognition based on deep learning for automatic harvesting: an overview and review",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.aiia.2026.08.010_bb0135",
+   "doi": "10.1109/access.2025.3605887",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "PG-DETR: a lightweight and efficient detection transformer for early stage pomegranate fruit detection",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.aiia.2026.08.010_bb0140",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "Da-detr: domain adaptive detection transformer with information fusion",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.aiia.2026.08.010_bb0145",
+   "doi": "",
+   "author": "Zhao",
+   "year": "2024",
+   "title": "Detrs beat yolos on real-time object detection",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.aiia.2026.08.010_bb0150",
+   "doi": "10.1016/j.compag.2025.111170",
+   "author": "Zheng",
+   "year": "2026",
+   "title": "Realtime multi-RGBD SLAM framework for 3D reconstruction and phenotyping in large-scale apple orchards",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.aiia.2026.08.010_bb0155",
+   "doi": "10.1007/s11119-025-10268-8",
+   "author": "Zhou",
+   "year": "2025",
+   "title": "Agrosense: accelerating precision orchard management through an AI-enabled monitoring system",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1483870316",
+   "doi": "10.1109/cvpr.2016.91",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joseph Redmon",
+    "Santosh Divvala",
+    "Ross Girshick",
+    "Ali Farhadi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102605133",
+   "doi": "10.1109/cvpr.2014.81",
+   "title": "Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ross Girshick",
+    "Jeff Donahue",
+    "Trevor Darrell",
+    "Jitendra Malik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030520226",
+   "doi": "10.1007/978-3-030-58452-8_13",
+   "title": "End-to-End Object Detection with Transformers",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Carion",
+    "Francisco Massa",
+    "Gabriel Synnaeve",
+    "Nicolas Usunier",
+    "Alexander Kirillov",
+    "Sergey Zagoruyko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210232381",
+   "doi": "",
+   "title": "The OpenCV library",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary R. Bradski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402754006",
+   "doi": "10.1109/cvpr52733.2024.01605",
+   "title": "DETRs Beat YOLOs on Real-time Object Detection",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Y. Zhao",
+    "Wenyu Lv",
+    "Shangliang Xu",
+    "Jinman Wei",
+    "Guanzhong Wang",
+    "Qingqing Dang",
+    "Yi Liu",
+    "Jie Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404612908",
+   "doi": "10.1007/978-3-031-72970-6_3",
+   "title": "Grounding DINO: Marrying DINO with Grounded Pre-training for Open-Set Object Detection",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shilong Liu",
+    "Zhaoyang Zeng",
+    "Tianhe Ren",
+    "Feng Li",
+    "Hao Zhang",
+    "Jie Yang",
+    "Qing Jiang",
+    "Chunyuan Li",
+    "Jianwei Yang",
+    "Hang Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110764733",
+   "doi": "10.1007/s11263-007-0090-8",
+   "title": "LabelMe: A Database and Web-Based Tool for Image Annotation",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bryan Christopher Russell",
+    "Antonio B. Torralba",
+    "Kevin P. Murphy",
+    "William T. Freeman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2625680238",
+   "doi": "10.1016/j.compag.2017.05.019",
+   "title": "An yield estimation in citrus orchards via fruit detection and counting using image processing",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ulzii-Orshikh Dorj",
+    "Malrey Lee",
+    "Sang-Seok Yun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381165959",
+   "doi": "10.3390/agronomy13061625",
+   "title": "Fruit Detection and Recognition Based on Deep Learning for Automatic Harvesting: An Overview and Review",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Feng Xiao",
+    "Haibin Wang",
+    "Yueqin Xu",
+    "Ruiqing Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4353029161",
+   "doi": "10.1007/s11119-023-10009-9",
+   "title": "Optimization strategies of fruit detection to overcome the challenge of unstructured background in field orchard environment: a review",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yunchao Tang",
+    "Jiajun Qiu",
+    "Yunqi Zhang",
+    "Dongxiao Wu",
+    "Yuhong Cao",
+    "Kexin Zhao",
+    "Lixue Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386071764",
+   "doi": "10.1109/cvpr52729.2023.02278",
+   "title": "DA-DETR: Domain Adaptive Detection Transformer with Information Fusion",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jingyi Zhang",
+    "Jiaxing Huang",
+    "Zhipeng Luo",
+    "Gongjie Zhang",
+    "Xiaoqin Zhang",
+    "Shijian Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323050444",
+   "doi": "10.1016/j.compag.2023.107741",
+   "title": "Tomato cluster detection and counting using improved YOLOv5 based on RGB-D fusion",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiacheng Rong",
+    "Hui Zhou",
+    "Fan Zhang",
+    "Ting Yuan",
+    "Pengbo Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408004476",
+   "doi": "10.3389/fpls.2025.1423682",
+   "title": "Improved RT-DETR and its application to fruit ripeness detection",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mengyang Wu",
+    "Ya Qiu",
+    "Wenying Wang",
+    "Xuelin Su",
+    "Yuhao Cao",
+    "Yun Bai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7155489304",
+   "doi": "10.1016/j.compag.2026.111797",
+   "title": "Agrosense v2: An AI-enabled system for precision orchard sensing and tree-level monitoring",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shiyu Liu",
+    "Yiannis G. Ampatzidis",
+    "Hengyue Guan",
+    "Wenhao Liu",
+    "Congliang Zhou",
+    "Daeun Choi",
+    "Won Woong Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2925449641",
+   "doi": "10.1007/s11119-019-09654-w",
+   "title": "Color-, depth-, and shape-based 3D fruit detection",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guichao Lin",
+    "Yunchao Tang",
+    "Xiangjun Zou",
+    "Juntao Xiong",
+    "方雅媚 Yamei Fang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216900205",
+   "doi": "10.1016/j.compag.2021.106556",
+   "title": "Smart tree crop sprayer utilizing sensor fusion and artificial intelligence",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Victor Partel",
+    "Lucas Fideles Costa",
+    "Yiannis G. Ampatzidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4363647945",
+   "doi": "10.3390/s23083810",
+   "title": "Recognition and Counting of Apples in a Dynamic State Using a 3D Camera and Deep Learning Algorithms for Robotic Harvesting Systems",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R. M. Rasika D. Abeyrathna",
+    "Victor Massaki Nakaguchi",
+    "Arkar Minn",
+    "Tofael Ahamed"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392307771",
+   "doi": "10.1007/978-3-031-51272-8_4",
+   "title": "Changing the Global Production and Trade of Citrus Fruits",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Мухаметзянов Рафаил Рувинович",
+    "Брусенко Снежанна Владимировна",
+    "Хежев Ахмед Мухабович",
+    "Eldar Magomedovich Kelemetov",
+    "S S Kirillova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417523307",
+   "doi": "10.1016/j.compag.2025.111355",
+   "title": "GLS-YOLOv8n: a lightweight ‘Guiqi’ mango detection model via RGB-depth-thermal image fusion",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Weihua Cao",
+    "Zhao Zhang",
+    "Zeping Wang",
+    "Ailin Wei",
+    "Qianfu Chen",
+    "Cannayen Igathinathane",
+    "Fu Zhang",
+    "Mahmoud Abdelhamid",
+    "Dapeng Ye",
+    "Yiannis G. Ampatzidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281720400",
+   "doi": "10.1016/j.atech.2022.100077",
+   "title": "Tree-level citrus yield prediction utilizing ground and aerial machine vision and machine learning",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vinay Vijayakumar",
+    "Yiannis G. Ampatzidis",
+    "Lucas Fideles Costa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129675108",
+   "doi": "10.1007/s11831-020-09518-x",
+   "title": "Review of Various Image Fusion Algorithms and Image Fusion Performance Metric",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Simrandeep Singh",
+    "Nitin Mittal",
+    "Harbinder Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280489518",
+   "doi": "10.1016/j.compag.2022.107034",
+   "title": "Noise-tolerant RGB-D feature fusion network for outdoor fruit detection",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qixin Sun",
+    "Xiujuan Chai",
+    "Zhikang Zeng",
+    "Guomin Zhou",
+    "Tan Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399715580",
+   "doi": "10.1016/j.ecoinf.2024.102691",
+   "title": "Improving real-time apple fruit detection: Multi-modal data and depth fusion with non-targeted background removal",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shaghaf Kaukab",
+    "Komal",
+    "Bhupendra M Ghodki",
+    "Hena Ray",
+    "Yogesh Bhaskar Kalnar",
+    "Kairam Narsaiah",
+    "Jaskaran S. Brar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412668731",
+   "doi": "10.1007/s11119-025-10268-8",
+   "title": "Agrosense: Accelerating precision orchard management through an AI-enabled monitoring system",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Congliang Zhou",
+    "Yiannis G. Ampatzidis",
+    "Hengyue Guan",
+    "Shiyu Liu",
+    "Wenhao Liu",
+    "Antônio de Oliveira Costa Neto",
+    "Sanju Kunwar",
+    "Özgur Batuman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057959421",
+   "doi": "10.1016/s1566-2535(03)00035-6",
+   "title": "Sensor noise effects on signal-level image fusion performance",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vladimir S. Petrovic",
+    "Costas S. Xydeas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399283526",
+   "doi": "10.3390/f15060939",
+   "title": "Real-Time Estimation of Tree Position, Tree Height, and Tree Diameter at Breast Height Point, Using Smartphones Based on Monocular SLAM",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jueying Su",
+    "Yongxiang Fan",
+    "Abdul Mannan",
+    "Shan Wang",
+    "Long Lin",
+    "Zhongke Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407261988",
+   "doi": "10.3389/fnbot.2024.1518878",
+   "title": "A scalable multi-modal learning fruit detection algorithm for dynamic environments",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liang Mao",
+    "Zihao Guo",
+    "Mingzhe Liu",
+    "Yu Li",
+    "Linlin Wang",
+    "Jie Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413978030",
+   "doi": "10.1109/access.2025.3605887",
+   "title": "PG-DETR: A Lightweight and Efficient Detection Transformer for Early Stage Pomegranate Fruit Detection",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaorong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022456424",
+   "doi": "10.1109/itsc.2014.6957756",
+   "title": "Detection of camera artifacts from camera images",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nils Einecke",
+    "Harsh K. Gandhi",
+    "Joerg Deigmoeller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949130266",
+   "doi": "10.48550/arxiv.1704.01047",
+   "title": "OctNetFusion: Learning Depth Fusion from Data",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gernot Riegler",
+    "Ali Osman Ulusoy",
+    "Horst Bischof",
+    "Andreas Geiger"
+   ]
+  }
+ ]
+}

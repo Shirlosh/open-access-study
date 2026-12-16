@@ -1,0 +1,729 @@
+{
+ "doi": "10.26599/cvm.2026.9450552",
+ "key": "10.26599_cvm.2026.9450552",
+ "field": "computer-science",
+ "journal": "Computational Visual Media",
+ "title": "Efficient Monte Carlo Rendering of Implicit-Shaped Volumetric Emitters",
+ "publication_date": "2026-08-01",
+ "authors": [
+  "Jiawei Huang",
+  "Shaokun Zheng",
+  "Kun Xu",
+  "Yoshifumi Kitamura",
+  "Jiaping Wang"
+ ],
+ "openalex_id": "https://openalex.org/W7172265343",
+ "publisher": "Tsinghua University Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7172265343.pdf",
+ "words": 7941,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "",
+   "author": "Yariv",
+   "year": "2021",
+   "title": "Volume rendering of neural implicit surfaces",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.1109/cvpr.2019.00459",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Advances in neural information processing systems",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.48550/arxiv.2006.09661",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "10.1109/cvpr42600.2020.00133",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "10.26599/cvm.2025.9450493",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "10.1145/218380.218500",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "10.1111/cgf.12946",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "10.1111/cgf.12151",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "10.1145/1507149.1507152",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "",
+   "author": "Villemin",
+   "year": "2013",
+   "title": "Practical illumination from flames",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.1111/cgf.13228",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.26599/cvm.2025.9450360",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.1007/s41095-023-0372-2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "",
+   "author": "Veach",
+   "year": "1997",
+   "title": "Robust Monte Carlo methods for light transport simulation",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.1111/cgf.12681",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "10.1145/3386569.3392408",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "10.1145/3658132",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "10.1007/s41095-023-0361-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "10.1111/cgf.14051",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "10.1145/2897824.2925895",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "10.1145/3450626.3459798",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "10.1145/1073204.1073318",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "10.1145/3233305",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "",
+   "author": "Moreau",
+   "year": "2022",
+   "title": "Dynamic many-light sampling for real-time ray tracing",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.1145/3386569.3392481",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.1111/cgf.14378",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "10.1145/3528223.3530158",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.1145/3550454.3555463",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.1007/s003710050084",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "",
+   "author": "Andersson",
+   "year": "2021",
+   "title": "Visualizing errors in rendered high dynamic range images",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3036234074",
+   "doi": "10.48550/arxiv.2006.09661",
+   "title": "Implicit Neural Representations with Periodic Activation Functions",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Vincent Sitzmann",
+    "Julien Martel",
+    "Alexander W. Bergman",
+    "David B. Lindell",
+    "Gordon Wetzstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904383797",
+   "doi": "10.1109/cvpr.2019.00459",
+   "title": "Occupancy Networks: Learning 3D Reconstruction in Function Space",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lars Mescheder",
+    "Michael Oechsle",
+    "Michael Niemeyer",
+    "Sebastian Nowozin",
+    "Andreas Geiger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177292376",
+   "doi": "10.48550/arxiv.2106.12052",
+   "title": "Volume Rendering of Neural Implicit Surfaces",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Lior Yariv",
+    "Jiatao Gu",
+    "Yoni Kasten",
+    "Yaron Lipman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142380402",
+   "doi": "",
+   "title": "Robust Monte Carlo methods for light transport simulation",
+   "year": 1997,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leonidas Guibas",
+    "Eric Veach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993244675",
+   "doi": "10.1007/s003710050084",
+   "title": "Sphere tracing: a geometric method for the antialiased ray tracing of implicit surfaces",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John C. Hart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166103081",
+   "doi": "10.1145/1507149.1507152",
+   "title": "GigaVoxels: ray-guided streaming for efficient and detailed voxel rendering",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cyril Crassin",
+    "Fabrice Neyret",
+    "Sylvain Lefèbvre",
+    "Elmar Eisemann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034964128",
+   "doi": "10.1109/cvpr42600.2020.00133",
+   "title": "SDFDiff: Differentiable Rendering of Signed Distance Fields for 3D Shape Optimization",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yue Jiang",
+    "Dantong Ji",
+    "Zhizhong Han",
+    "Matthias Zwicker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3086190093",
+   "doi": "10.1145/3386569.3392481",
+   "title": "Spatiotemporal reservoir resampling for real-time ray tracing with dynamic direct lighting",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benedikt Bitterli",
+    "Chris Wyman",
+    "Matt Pharr",
+    "Peter S. Shirley",
+    "Aaron Eliot Lefohn",
+    "Wojciech Jarosz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1974568352",
+   "doi": "10.1145/1073204.1073318",
+   "title": "Lightcuts: a scalable approach to illumination",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bruce Walter",
+    "Sebastían Fernández",
+    "Adam Arbree",
+    "Kavita Bala",
+    "Michael Donikian",
+    "Donald P. Greenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3184240065",
+   "doi": "10.1111/cgf.14378",
+   "title": "ReSTIR GI: Path Resampling for Real‐Time Path Tracing",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Y. Ouyang",
+    "S. Liu",
+    "Markus Kettunen",
+    "Matt Pharr",
+    "Jacopo Pantaleoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286611306",
+   "doi": "10.1145/3528223.3530158",
+   "title": "Generalized resampled importance sampling: foundations of ReSTIR",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daqi Lin",
+    "Markus Kettunen",
+    "Benedikt Bitterli",
+    "Jacopo Pantaleoni",
+    "Cem Yuksel",
+    "Chris Wyman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2473283942",
+   "doi": "10.1145/2897824.2925895",
+   "title": "Real-time polygonal-light shading with linearly transformed cosines",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eric Heitz",
+    "Jonathan Dupuy",
+    "Stephen Hill",
+    "David Neubelt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1613038574",
+   "doi": "10.1111/cgf.12681",
+   "title": "Manifold Next Event Estimation",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Johannes Hanika",
+    "Marc Droske",
+    "Luca Fascione"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095362571",
+   "doi": "10.1145/3386569.3392408",
+   "title": "Specular manifold sampling for rendering high-frequency caustics and glints",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tizian Zeltner",
+    "Iliyan Georgiev",
+    "Wenzel Jakob"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413822464",
+   "doi": "10.26599/cvm.2025.9450493",
+   "title": "NeuS-PIR: Learning Relightable Neural Surface Using Pre-Integrated Rendering",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shi Mao",
+    "Chenming Wu",
+    "Zhelun Shen",
+    "Yifan Wang",
+    "Dayan Wu",
+    "Liangjun Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1965668201",
+   "doi": "10.1145/218380.218500",
+   "title": "Stratified sampling of spherical triangles",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James R. Arvo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888102725",
+   "doi": "10.1145/3233305",
+   "title": "Importance Sampling of Many Lights with Adaptive Tree Splitting",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alejandro Conty Estevez",
+    "Christopher Kulla"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311805697",
+   "doi": "10.1145/3550454.3555463",
+   "title": "LuisaRender: A High-Performance Rendering Framework with Layered and Unified Interfaces on Stream Architectures",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shaokun Zheng",
+    "Zhiqian Zhou",
+    "Xin Chen",
+    "Difei Yan",
+    "Chuyan Zhang",
+    "Yuefeng Geng",
+    "Yan Gu",
+    "Kun Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3191375248",
+   "doi": "10.2312/egs.20211015",
+   "title": "Visualizing Errors in Rendered High Dynamic Range Images",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pontus Andersson",
+    "Jim Nilsson",
+    "Peter S. Shirley",
+    "Tomas Akenine‐Möller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3183623804",
+   "doi": "10.1145/3450626.3459798",
+   "title": "Neural complex luminaires: representation and rendering",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Junqiu Zhu",
+    "Yaoyi Bai",
+    "Zilin Xu",
+    "Steve Bako",
+    "Edgar Velázquez‐Armendáriz",
+    "Lu Wang",
+    "Pradeep Sen",
+    "Miloš Hašan",
+    "Ling‐Qi Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087137114",
+   "doi": "10.1111/cgf.12151",
+   "title": "An Area‐Preserving Parametrization for Spherical Rectangles",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carlos Ureña",
+    "Marcos Fajardo",
+    "Alan King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036883119",
+   "doi": "10.1111/cgf.14051",
+   "title": "Practical Product Path Guiding Using Linearly Transformed Cosines",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stavros Diolatzis",
+    "Adrien Gruson",
+    "Wenzel Jakob",
+    "Derek Nowrouzezahrai",
+    "George Drettakis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400822420",
+   "doi": "10.1145/3658132",
+   "title": "Specular Polynomials",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhimin Fan",
+    "Jie Jassic Guo",
+    "Yiming Wang",
+    "Tianyu Xiao",
+    "Hao Zhang",
+    "Chenxi Zhou",
+    "Zhenyu Chen",
+    "Pengpei Hong",
+    "Yanwen Guo",
+    "Ling‐Qi Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407938688",
+   "doi": "10.26599/cvm.2025.9450360",
+   "title": "A Biophysical-Based Skin Model for Heterogeneous Volume Rendering",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Qi Wang",
+    "Fujun Luan",
+    "Yuxin Dai",
+    "Yuchi Huo",
+    "Hujun Bao",
+    "Rui Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2501619121",
+   "doi": "10.1111/cgf.12946",
+   "title": "Solid Angle Sampling of Disk and Cylinder Lights",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Manuel N. Gamito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403309238",
+   "doi": "10.1007/s41095-023-0361-5",
+   "title": "Adaptive sampling and reconstruction for gradient-domain rendering",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yuzhi Liang",
+    "Tao Liu",
+    "Yuchi Huo",
+    "Rui Wang",
+    "Hujun Bao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2724173886",
+   "doi": "10.1111/cgf.13228",
+   "title": "Line Integration for Rendering Heterogeneous Emissive Volumes",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Florian Simon",
+    "Johannes Hanika",
+    "Tobias Zirr",
+    "Carsten Dachsbacher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2183714375",
+   "doi": "",
+   "title": "Practical Illumination from Flames",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ryusuke Villemin",
+    "Christophe Hery",
+    "Pixar Animation Studios"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403163163",
+   "doi": "10.1007/s41095-023-0372-2",
+   "title": "Efficient participating media rendering with differentiable regularization",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenshi Wu",
+    "Beibei Wang",
+    "Miloš Hašan",
+    "Lei Zhang",
+    "Zhong Jin",
+    "Ling‐Qi Yan"
+   ]
+  }
+ ]
+}

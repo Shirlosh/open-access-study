@@ -23,7 +23,8 @@ python toolkit/skills/extract-review-prompts/scripts/prepare_article.py <doi>
 
 It creates `data/articles/<field>/<key>/` with the full text (`source.xml|pdf|html`), `text.md` (plain text; PDF pages are marked `<!-- page N -->`) and `meta.json` (article details and its reference list with DOIs).
 
-- It gets the full text through each publisher's official route for scripts (`scripts/fetch_fulltext.py`): Europe PMC, the Elsevier API (`ELSEVIER_API_KEY` in `.env`), the Wiley TDM API (`WILEY_TDM_TOKEN`), the publisher's text-mining links in Crossref, then open-access PDF links. It identifies itself honestly and never pretends to be a browser.
+- It gets the full text through official routes for scripts (`scripts/fetch_fulltext.py`), in this order: Europe PMC XML; OpenAlex's cached PDF (`content.openalex.org`, `OPENALEX_API_KEY`, $0.01 per file); the Elsevier API (`ELSEVIER_API_KEY`, plus `ELSEVIER_INSTTOKEN` off the BIU network); the Wiley TDM API (`WILEY_TDM_TOKEN`); the Springer Nature Open Access API (`SPRINGER_API_KEY`, JATS XML); the publisher's text-mining links in Crossref; then open-access PDF links. It identifies itself honestly and never pretends to be a browser.
+- To prepare every selected article at once, run `prepare_article.py --all`. It skips articles already done and writes `data/articles/manual/manual-downloads.csv`: the articles still without full text, with a link and the folder to save each PDF in.
 - If it prints `text: missing`, it lists every route it tried and why each failed. Stop and tell the user: a missing key goes in `.env` (the user creates it; never ask for it in chat), otherwise the user saves the PDF in that folder as `source.pdf`. Then run Step 1 again. Never try to get around a publisher's block.
 - If `text.md` looks broken, read `source.pdf` directly with the Read tool.
 

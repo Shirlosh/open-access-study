@@ -1,0 +1,1169 @@
+{
+ "doi": "10.1186/s13321-026-01306-2",
+ "key": "10.1186_s13321-026-01306-2",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Anyone Can Dock: an online molecular docking tool for everyone",
+ "publication_date": "2026-09-23",
+ "authors": [
+  "Kowit Hengphasatporn",
+  "Thanthapatra Bunchuay",
+  "Lian Duan",
+  "Yasuteru Shigeta"
+ ],
+ "openalex_id": "https://openalex.org/W7214065004",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13821892",
+ "words": 7169,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Kuntz ID, Blaney JM, Oatley SJ, Langridge R, Ferrin TE (1982) A geometric approach to macromolecule-ligand interactions. J Mol Biol 161(2):269–288",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Todsaporn D, Sanachai K, Aonbangkhen C, Geronikaki A, Kartsev V, Lichitsky B, Komogortsev A, Maitarad P, Rungrotmongkol T (2025) Exploring novel furochochicine derivatives as promising JAK2 inhibitors in HeLa cells: integrating docking, QSAR-ML, MD simulations, and experiments. Comput Struct Biotechnol J 27:3625–3639",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Todsaporn D, Sanachai K, Aonbangkhen C, Poo-Arporn RP, Kartsev V, Pukhov S, Afanasyeva S, Geronikaki A, Rungrotmongkol T (2025) Identification of novel JAK2 inhibitors from amino derivatives of epoxyalantolactone: in silico and in vitro studies. Int J Mol Sci. 10.3390/ijms27010329",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Nutho B, Wilasluck P, Deetanya P, Wangkanont K, Arsakhant P, Saeeng R, Rungrotmongkol T (2022) Discovery of C-12 dithiocarbamate andrographolide analogues as inhibitors of SARS-CoV-2 main protease: in vitro and in silico studies. Comput Struct Biotechnol J 20:2784–2797",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Kerdsiri J, Hengphasatporn K, Pitaksuteepong T, Nuengchamnong N, Suroengrit A, Chupinidsakulwong P, Shigeta Y, Bhattarakosol P, Boonyasuppayakorn S, Waranuch N (2025) In silico and bioassay-guided identification of potential anti-SARS-CoV-2 tentative candidate compounds from Andrographis paniculata extract. Comput Struct Biotechnol J 27:5479–5492",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Trott O, Olson AJ (2010) Autodock vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization and multithreading. J Comput Chem 31(2):455–461",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Friesner RA, Banks JL, Murphy RB, Halgren TA, Klicic JJ, Mainz DT, Repasky MP, Knoll EH, Shelley M, Perry JK et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47(7):1739–1749",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Jones G, Willett P, Glen RC, Leach AR, Taylor R (1997) Development and validation of a genetic algorithm for flexible docking. J Mol Biol 267(3):727–748",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. McNutt AT, Francoeur P, Aggarwal R, Masuda T, Meli R, Ragoza M, Sunseri J, Koes DR (2021) GNINA 1.0: molecular docking with deep learning. J Cheminform 13(1):43",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Dallakyan S, Olson AJ (2015) Small-molecule library screening by docking with PyRx. Methods Mol Biol 1263:243–250",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Hsu K-C, Chen Y-F, Lin S-R, Yang J-M (2011) iGEMDOCK: a graphical environment of enhancing GEMDOCK using pharmacological interactions and post-screening analysis. BMC Bioinformatics 12(Suppl 1):S33–S33",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Yang J-M, Chen C-C (2004) GEMDOCK: a generic evolutionary method for molecular docking. Proteins Struct Funct Bioinform 55(2):288–304",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Tang S, Ding J, Zhu X, Wang Z, Zhao H, Wu J (2024) Vina-GPU 2.1: towards further optimizing docking speed and precision of AutoDock Vina and its derivatives. IEEE-ACM Trans Comput Biol Bioinform 21(6):2382–2393",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) Autodock vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61(8):3891–3898",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Hakkennes MLA, Buda F, Bonnet S (2023) MetalDock: an open access docking tool for easy and reproducible docking of metal complexes. J Chem Inf Model 63(24):7816–7825",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Kochnev Y, Hellemann E, Cassidy KC, Durrant JD (2020) Webina: an open-source library and web app that runs AutoDock Vina entirely in the web browser. Bioinformatics 36(16):4513–4515",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Tao A, Huang Y, Shinohara Y, Caylor ML, Pashikanti S, Xu D (2019) EzCADD: a rapid 2D/3D visualization-enabled web modeling environment for democratizing computer-aided drug design. J Chem Inf Model 59(1):18–24",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Liu H, Yan X, Fang H, Ge H, Hou X (2026) WeMol: a cloud-based and zero-code platform for AI-driven molecular design and simulation. J Chem Inf Model 66(4):2369–2381",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Hengphasatporn K, Duan L, Harada R, Shigeta Y (2026) DFDD: a cloud-ready tool for distance-guided fully dynamic docking in host-guest complexation. J Chem Inf Model 66(4):1955–1963",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Bisong E (2019) Google Colaboratory. In: Bisong E (ed) Building machine learning and deep learning models on Google Cloud Platform: a comprehensive guide for beginners. Apress, Berkeley, pp 59–64",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Bakan A, Meireles LM, Bahar I (2011) ProDy: protein dynamics inferred from theory and experiments. Bioinformatics 27(11):1575–1577",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD (2019) Dimorphite-DL: an open-source program for enumerating the ionization states of drug-like small molecules. J Cheminform 11(1):14",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Bento AP, Hersey A, Félix E, Landrum G, Gaulton A, Atkinson F, Bellis LJ, De Veij M, Leach AR (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12(1):51",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Halgren TA (1996) Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. J Comput Chem 17(5–6):490–519",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Santos-Martins D, He Y, Eberhardt J, Sharma P, Bruciaferri N, Holcomb M, Llanos MA, Hansel-Harris A, Barkdull AP, Tillack AF et al (2025) Meeko: molecule parametrization and software interoperability for docking and beyond. J Chem Inf Model 65(24):13045–13050",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Sipos-Szabó L, Bajusz D, Balogh GrT, Keserű GrM (2026) Benchmarking pKa prediction algorithms against an extensive, public data set. J Chem Inf Model 66(8):4607–4619",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Zheng JW, Lafontant-Joseph O, Green WH (2026) Digitized dataset of aqueous acid dissociation constants. RSC Adv 16(23):21397–21412",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Koebel MR, Schmadeke G, Posner RG, Sirimulla S (2016) AutoDock VinaXB: implementation of XBSF, new empirical halogen bond scoring function, into AutoDock Vina. J Cheminform 8(1):27",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Rego N, Koes D (2015) 3Dmol.js: molecular visualization with WebGL. Bioinformatics 31(8):1322",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Stierand K, Rarey M (2010) PoseView -- molecular interaction patterns at a glance. J Cheminform 2(1):P50",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Swanson K, Walther P, Leitz J, Mukherjee S, Wu JC, Shivnaraine RV, Zou J (2024) ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries. Bioinformatics 40(7):btae416",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE (2000) The Protein Data Bank. Nucleic Acids Res 28(1):235–242",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Kim S, Thiessen PA, Bolton EE, Chen J, Fu G, Gindulyte A, Han L, He J, He S, Shoemaker BA et al (2016) PubChem substance and compound databases. Nucleic Acids Res 44(D1):D1202–D1213",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Stamos J, Sliwkowski MX, Eigenbrot C (2002) Structure of the epidermal growth factor receptor kinase domain alone and in complex with a 4-anilinoquinazoline inhibitor. J Biol Chem 277(48):46265–46272",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Pinard MA, Boone CD, Rife BD, Supuran CT, McKenna R (2013) Structural study of interaction between brinzolamide and dorzolamide inhibition of human carbonic anhydrases. Bioorg Med Chem 21(22):7210–7215",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Su M, Yang Q, Du Y, Feng G, Liu Z, Li Y, Wang R (2018) Comparative assessment of scoring functions: the CASF-2016 update. J Chem Inf Model 59(2):895–913",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1306_CR1",
+   "doi": "10.1016/0022-2836(82)90153-x",
+   "author": "ID Kuntz",
+   "year": "1982",
+   "title": "",
+   "unstructured": "Kuntz ID, Blaney JM, Oatley SJ, Langridge R, Ferrin TE (1982) A geometric approach to macromolecule-ligand interactions. J Mol Biol 161(2):269–288"
+  },
+  {
+   "n": 2,
+   "key": "1306_CR2",
+   "doi": "10.1016/j.csbj.2025.08.007",
+   "author": "D Todsaporn",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Todsaporn D, Sanachai K, Aonbangkhen C, Geronikaki A, Kartsev V, Lichitsky B, Komogortsev A, Maitarad P, Rungrotmongkol T (2025) Exploring novel furochochicine derivatives as promising JAK2 inhibitors in HeLa cells: integrating docking, QSAR-ML, MD simulations, and experiments. Comput Struct Biotechnol J 27:3625–3639"
+  },
+  {
+   "n": 3,
+   "key": "1306_CR3",
+   "doi": "10.3390/ijms27010329",
+   "author": "D Todsaporn",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Todsaporn D, Sanachai K, Aonbangkhen C, Poo-Arporn RP, Kartsev V, Pukhov S, Afanasyeva S, Geronikaki A, Rungrotmongkol T (2025) Identification of novel JAK2 inhibitors from amino derivatives of epoxyalantolactone: in silico and in vitro studies. Int J Mol Sci. https://doi.org/10.3390/ijms27010329"
+  },
+  {
+   "n": 4,
+   "key": "1306_CR4",
+   "doi": "10.1016/j.csbj.2022.05.053",
+   "author": "B Nutho",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Nutho B, Wilasluck P, Deetanya P, Wangkanont K, Arsakhant P, Saeeng R, Rungrotmongkol T (2022) Discovery of C-12 dithiocarbamate andrographolide analogues as inhibitors of SARS-CoV-2 main protease: in vitro and in silico studies. Comput Struct Biotechnol J 20:2784–2797"
+  },
+  {
+   "n": 5,
+   "key": "1306_CR5",
+   "doi": "10.1016/j.csbj.2025.11.050",
+   "author": "J Kerdsiri",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Kerdsiri J, Hengphasatporn K, Pitaksuteepong T, Nuengchamnong N, Suroengrit A, Chupinidsakulwong P, Shigeta Y, Bhattarakosol P, Boonyasuppayakorn S, Waranuch N (2025) In silico and bioassay-guided identification of potential anti-SARS-CoV-2 tentative candidate compounds from Andrographis paniculata extract. Comput Struct Biotechnol J 27:5479–5492"
+  },
+  {
+   "n": 6,
+   "key": "1306_CR6",
+   "doi": "10.1002/jcc.21334",
+   "author": "O Trott",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Trott O, Olson AJ (2010) Autodock vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization and multithreading. J Comput Chem 31(2):455–461"
+  },
+  {
+   "n": 7,
+   "key": "1306_CR7",
+   "doi": "10.1021/jm0306430",
+   "author": "RA Friesner",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Friesner RA, Banks JL, Murphy RB, Halgren TA, Klicic JJ, Mainz DT, Repasky MP, Knoll EH, Shelley M, Perry JK et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47(7):1739–1749"
+  },
+  {
+   "n": 8,
+   "key": "1306_CR8",
+   "doi": "10.1006/jmbi.1996.0897",
+   "author": "G Jones",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Jones G, Willett P, Glen RC, Leach AR, Taylor R (1997) Development and validation of a genetic algorithm for flexible docking. J Mol Biol 267(3):727–748"
+  },
+  {
+   "n": 9,
+   "key": "1306_CR9",
+   "doi": "10.1186/s13321-021-00522-2",
+   "author": "AT McNutt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "McNutt AT, Francoeur P, Aggarwal R, Masuda T, Meli R, Ragoza M, Sunseri J, Koes DR (2021) GNINA 1.0: molecular docking with deep learning. J Cheminform 13(1):43"
+  },
+  {
+   "n": 10,
+   "key": "1306_CR10",
+   "doi": "10.1007/978-1-4939-2269-7_19",
+   "author": "S Dallakyan",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Dallakyan S, Olson AJ (2015) Small-molecule library screening by docking with PyRx. Methods Mol Biol 1263:243–250"
+  },
+  {
+   "n": 11,
+   "key": "1306_CR11",
+   "doi": "10.1186/1471-2105-12-s1-s33",
+   "author": "K-C Hsu",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Hsu K-C, Chen Y-F, Lin S-R, Yang J-M (2011) iGEMDOCK: a graphical environment of enhancing GEMDOCK using pharmacological interactions and post-screening analysis. BMC Bioinformatics 12(Suppl 1):S33–S33"
+  },
+  {
+   "n": 12,
+   "key": "1306_CR12",
+   "doi": "10.1002/prot.20035",
+   "author": "J-M Yang",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Yang J-M, Chen C-C (2004) GEMDOCK: a generic evolutionary method for molecular docking. Proteins Struct Funct Bioinform 55(2):288–304"
+  },
+  {
+   "n": 13,
+   "key": "1306_CR13",
+   "doi": "10.1109/tcbb.2024.3467127",
+   "author": "S Tang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Tang S, Ding J, Zhu X, Wang Z, Zhao H, Wu J (2024) Vina-GPU 2.1: towards further optimizing docking speed and precision of AutoDock Vina and its derivatives. IEEE-ACM Trans Comput Biol Bioinform 21(6):2382–2393"
+  },
+  {
+   "n": 14,
+   "key": "1306_CR14",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "author": "J Eberhardt",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Eberhardt J, Santos-Martins D, Tillack AF, Forli S (2021) Autodock vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 61(8):3891–3898"
+  },
+  {
+   "n": 15,
+   "key": "1306_CR15",
+   "doi": "10.1021/acs.jcim.3c01582",
+   "author": "MLA Hakkennes",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Hakkennes MLA, Buda F, Bonnet S (2023) MetalDock: an open access docking tool for easy and reproducible docking of metal complexes. J Chem Inf Model 63(24):7816–7825"
+  },
+  {
+   "n": 16,
+   "key": "1306_CR16",
+   "doi": "10.1093/bioinformatics/btaa579",
+   "author": "Y Kochnev",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kochnev Y, Hellemann E, Cassidy KC, Durrant JD (2020) Webina: an open-source library and web app that runs AutoDock Vina entirely in the web browser. Bioinformatics 36(16):4513–4515"
+  },
+  {
+   "n": 17,
+   "key": "1306_CR17",
+   "doi": "10.1021/acs.jcim.8b00633",
+   "author": "A Tao",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Tao A, Huang Y, Shinohara Y, Caylor ML, Pashikanti S, Xu D (2019) EzCADD: a rapid 2D/3D visualization-enabled web modeling environment for democratizing computer-aided drug design. J Chem Inf Model 59(1):18–24"
+  },
+  {
+   "n": 18,
+   "key": "1306_CR18",
+   "doi": "10.1021/acs.jcim.6c00014",
+   "author": "H Liu",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Liu H, Yan X, Fang H, Ge H, Hou X (2026) WeMol: a cloud-based and zero-code platform for AI-driven molecular design and simulation. J Chem Inf Model 66(4):2369–2381"
+  },
+  {
+   "n": 19,
+   "key": "1306_CR19",
+   "doi": "10.1021/acs.jcim.5c02852",
+   "author": "K Hengphasatporn",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Hengphasatporn K, Duan L, Harada R, Shigeta Y (2026) DFDD: a cloud-ready tool for distance-guided fully dynamic docking in host-guest complexation. J Chem Inf Model 66(4):1955–1963"
+  },
+  {
+   "n": 20,
+   "key": "1306_CR20",
+   "doi": "10.1007/978-1-4842-4470-8_7",
+   "author": "E Bisong",
+   "year": "2019",
+   "title": "Building machine learning and deep learning models on Google Cloud Platform: a comprehensive guide for beginners",
+   "unstructured": "Bisong E (2019) Google Colaboratory. In: Bisong E (ed) Building machine learning and deep learning models on Google Cloud Platform: a comprehensive guide for beginners. Apress, Berkeley, pp 59–64"
+  },
+  {
+   "n": 21,
+   "key": "1306_CR21",
+   "doi": "10.1093/bioinformatics/btr168",
+   "author": "A Bakan",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Bakan A, Meireles LM, Bahar I (2011) ProDy: protein dynamics inferred from theory and experiments. Bioinformatics 27(11):1575–1577"
+  },
+  {
+   "n": 22,
+   "key": "1306_CR22",
+   "doi": "10.1186/s13321-019-0336-9",
+   "author": "PJ Ropp",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD (2019) Dimorphite-DL: an open-source program for enumerating the ionization states of drug-like small molecules. J Cheminform 11(1):14"
+  },
+  {
+   "n": 23,
+   "key": "1306_CR23",
+   "doi": "10.1186/s13321-020-00456-1",
+   "author": "AP Bento",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bento AP, Hersey A, Félix E, Landrum G, Gaulton A, Atkinson F, Bellis LJ, De Veij M, Leach AR (2020) An open source chemical structure curation pipeline using RDKit. J Cheminform 12(1):51"
+  },
+  {
+   "n": 24,
+   "key": "1306_CR24",
+   "doi": "10.1002/(sici)1096-987x(199604)17:5/6<490::aid-jcc1>3.0.co;2-p",
+   "author": "TA Halgren",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Halgren TA (1996) Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. J Comput Chem 17(5–6):490–519"
+  },
+  {
+   "n": 25,
+   "key": "1306_CR25",
+   "doi": "10.1021/acs.jcim.5c02271",
+   "author": "D Santos-Martins",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Santos-Martins D, He Y, Eberhardt J, Sharma P, Bruciaferri N, Holcomb M, Llanos MA, Hansel-Harris A, Barkdull AP, Tillack AF et al (2025) Meeko: molecule parametrization and software interoperability for docking and beyond. J Chem Inf Model 65(24):13045–13050"
+  },
+  {
+   "n": 26,
+   "key": "1306_CR26",
+   "doi": "10.1021/acs.jcim.6c00107",
+   "author": "L Sipos-Szabó",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Sipos-Szabó L, Bajusz D, Balogh GrT, Keserű GrM (2026) Benchmarking pKa prediction algorithms against an extensive, public data set. J Chem Inf Model 66(8):4607–4619"
+  },
+  {
+   "n": 27,
+   "key": "1306_CR27",
+   "doi": "10.1039/d6ra02418a",
+   "author": "JW Zheng",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Zheng JW, Lafontant-Joseph O, Green WH (2026) Digitized dataset of aqueous acid dissociation constants. RSC Adv 16(23):21397–21412"
+  },
+  {
+   "n": 28,
+   "key": "1306_CR28",
+   "doi": "10.1186/s13321-016-0139-1",
+   "author": "MR Koebel",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Koebel MR, Schmadeke G, Posner RG, Sirimulla S (2016) AutoDock VinaXB: implementation of XBSF, new empirical halogen bond scoring function, into AutoDock Vina. J Cheminform 8(1):27"
+  },
+  {
+   "n": 29,
+   "key": "1306_CR29",
+   "doi": "10.1093/bioinformatics/btu829",
+   "author": "N Rego",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Rego N, Koes D (2015) 3Dmol.js: molecular visualization with WebGL. Bioinformatics 31(8):1322"
+  },
+  {
+   "n": 30,
+   "key": "1306_CR30",
+   "doi": "10.1186/1758-2946-2-s1-p50",
+   "author": "K Stierand",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Stierand K, Rarey M (2010) PoseView -- molecular interaction patterns at a glance. J Cheminform 2(1):P50"
+  },
+  {
+   "n": 31,
+   "key": "1306_CR31",
+   "doi": "10.1093/bioinformatics/btae416",
+   "author": "K Swanson",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Swanson K, Walther P, Leitz J, Mukherjee S, Wu JC, Shivnaraine RV, Zou J (2024) ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries. Bioinformatics 40(7):btae416"
+  },
+  {
+   "n": 32,
+   "key": "1306_CR32",
+   "doi": "10.1093/nar/28.1.235",
+   "author": "HM Berman",
+   "year": "2000",
+   "title": "",
+   "unstructured": "Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE (2000) The Protein Data Bank. Nucleic Acids Res 28(1):235–242"
+  },
+  {
+   "n": 33,
+   "key": "1306_CR33",
+   "doi": "10.1093/nar/gkv951",
+   "author": "S Kim",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Kim S, Thiessen PA, Bolton EE, Chen J, Fu G, Gindulyte A, Han L, He J, He S, Shoemaker BA et al (2016) PubChem substance and compound databases. Nucleic Acids Res 44(D1):D1202–D1213"
+  },
+  {
+   "n": 34,
+   "key": "1306_CR34",
+   "doi": "10.1074/jbc.m207135200",
+   "author": "J Stamos",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Stamos J, Sliwkowski MX, Eigenbrot C (2002) Structure of the epidermal growth factor receptor kinase domain alone and in complex with a 4-anilinoquinazoline inhibitor. J Biol Chem 277(48):46265–46272"
+  },
+  {
+   "n": 35,
+   "key": "1306_CR35",
+   "doi": "10.1016/j.bmc.2013.08.033",
+   "author": "MA Pinard",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Pinard MA, Boone CD, Rife BD, Supuran CT, McKenna R (2013) Structural study of interaction between brinzolamide and dorzolamide inhibition of human carbonic anhydrases. Bioorg Med Chem 21(22):7210–7215"
+  },
+  {
+   "n": 36,
+   "key": "1306_CR36",
+   "doi": "10.1021/acs.jcim.8b00545",
+   "author": "M Su",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Su M, Yang Q, Du Y, Feng G, Liu Z, Li Y, Wang R (2018) Comparative assessment of scoring functions: the CASF-2016 update. J Chem Inf Model 59(2):895–913"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2130479394",
+   "doi": "10.1093/nar/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helen Miriam Berman",
+    "J Westbrook",
+    "Z Feng",
+    "G Gilliland",
+    "Talapady N. Bhat",
+    "H Weissig",
+    "I N Shindyalov",
+    "P E Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134967712",
+   "doi": "10.1002/jcc.21334",
+   "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oleg Trott",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985588649",
+   "doi": "10.1021/jm0306430",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Jay L. Banks",
+    "Robert B. Murphy",
+    "Thomas A. Halgren",
+    "Jasna J. Klicic",
+    "Daniel T. Mainz",
+    "Matthew P. Repasky",
+    "Eric H. Knoll",
+    "Mee Y. Shelley",
+    "Jason K. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168436232",
+   "doi": "10.1021/acs.jcim.1c00203",
+   "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jérôme Eberhardt",
+    "Diogo Santos‐Martins",
+    "Andreas F. Tillack",
+    "Stefano Forli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050456292",
+   "doi": "10.1006/jmbi.1996.0897",
+   "title": "Development and validation of a genetic algorithm for flexible docking 1 1Edited by F. E. Cohen",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gareth Jones",
+    "Peter Willett",
+    "Robert Charles Glen",
+    "Andrew R. Leach",
+    "Robin Taylor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147421370",
+   "doi": "10.1002/(sici)1096-987x(199604)17:5/6<490::aid-jcc1>3.0.co;2-p",
+   "title": "Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas A. Halgren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2177317049",
+   "doi": "10.1093/nar/gkv951",
+   "title": "PubChem Substance and Compound databases",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunghwan Kim",
+    "Paul A Thiessen",
+    "Evan Bolton",
+    "Jie Chen",
+    "Gang Fu",
+    "Asta Gindulytė",
+    "Lianyi Han",
+    "Jane He",
+    "Siqian He",
+    "Benjamin A. Shoemaker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1887624773",
+   "doi": "10.1007/978-1-4939-2269-7_19",
+   "title": "Small-Molecule Library Screening by Docking with PyRx",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sargis Dallakyan",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2067455153",
+   "doi": "10.1016/0022-2836(82)90153-x",
+   "title": "A geometric approach to macromolecule-ligand interactions",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Irwin D. Kuntz",
+    "Jeffrey M. Blaney",
+    "Stuart J. Oatley",
+    "Robert Langridge",
+    "Thomas E. Ferrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4282913408",
+   "doi": "10.1093/nar/gkac394",
+   "title": "CB-Dock2: improved protein–ligand blind docking by integrating cavity detection, docking and homologous template fitting",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Liu",
+    "Xiaocong Yang",
+    "Jianhong Gan",
+    "Shuang Chen",
+    "Zhi‐Xiong Jim Xiao",
+    "Yang Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133051701",
+   "doi": "10.1074/jbc.m207135200",
+   "title": "Structure of the Epidermal Growth Factor Receptor Kinase Domain Alone and in Complex with a 4-Anilinoquinazoline Inhibitor",
+   "year": 2002,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jennifer L. Stamos",
+    "Mark X. Sliwkowski",
+    "Charles W. Eigenbrot Jr."
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2123681603",
+   "doi": "10.1093/bioinformatics/btr168",
+   "title": "ProDy: Protein Dynamics Inferred from Theory and Experiments",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ahmet Bakan",
+    "Lidio Meireles",
+    "İvet Bahar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168430821",
+   "doi": "10.1186/s13321-021-00522-2",
+   "title": "GNINA 1.0: molecular docking with deep learning",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrew T. McNutt",
+    "Paul G. Francoeur",
+    "Rishal Aggarwal",
+    "Tomohide Masuda",
+    "Rocco Meli",
+    "Matthew Ragoza",
+    "Jocelyn Sunseri",
+    "David Ryan Koes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2244785476",
+   "doi": "10.1021/acs.jcim.5b00654",
+   "title": "Better Informed Distance Geometry: Using What We Know To Improve Conformation Generation",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sereina Riniker",
+    "Gregory A. Landrum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3082081167",
+   "doi": "10.1186/s13321-020-00456-1",
+   "title": "An open source chemical structure curation pipeline using RDKit",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "A. Patrícia Bento",
+    "Anne Hersey",
+    "Eloy Félix",
+    "Gregory A. Landrum",
+    "Anna Gaulton",
+    "Francis L. Atkinson",
+    "Louisa J. Bellis",
+    "Marleen De Veij",
+    "Andrew R. Leach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902812092",
+   "doi": "10.1021/acs.jcim.8b00545",
+   "title": "Comparative Assessment of Scoring Functions: The CASF-2016 Update",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minyi Su",
+    "Qifan Yang",
+    "Yu Du",
+    "Guoqin Feng",
+    "Zhihai Liu",
+    "Yan Li",
+    "Renxiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229658977",
+   "doi": "10.1007/978-1-4842-4470-8_7",
+   "title": "Google Colaboratory",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ekaba Bisong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396519787",
+   "doi": "10.1093/nar/gkae300",
+   "title": "SwissDock 2024: major enhancements for small-molecule docking with Attracting Cavities and AutoDock Vina",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marine Bugnon",
+    "Ute F. Röhrig",
+    "Mathilde Goullieux",
+    "Marta A. S. Perez",
+    "Antoine Daina",
+    "Olivier Alain Michielin",
+    "Vincent Zoete"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2126714395",
+   "doi": "10.1002/prot.20035",
+   "title": "GEMDOCK: A generic evolutionary method for molecular docking",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinn‐Moon Yang",
+    "Chun‐Chen Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399940463",
+   "doi": "10.1093/bioinformatics/btae416",
+   "title": "ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kyle Swanson",
+    "Parker Walther",
+    "Jeremy Leitz",
+    "Souhrid Mukherjee",
+    "Joseph C. Wu",
+    "Rabindra V. Shivnaraine",
+    "James Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152233061",
+   "doi": "10.1186/1471-2105-12-s1-s33",
+   "title": "iGEMDOCK: a graphical environment of enhancing GEMDOCK using pharmacological interactions and post-screening analysis",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kai‐Cheng Hsu",
+    "Yen‐Fu Chen",
+    "Shen-Rong Lin",
+    "Jinn‐Moon Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140047797",
+   "doi": "10.1093/bioinformatics/btu829",
+   "title": "3Dmol.js: molecular visualization with WebGL",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nicholas B. Rego",
+    "David Ryan Koes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367049529",
+   "doi": "10.1021/acs.jctc.2c01145",
+   "title": "Uni-Dock: GPU-Accelerated Docking Enables Ultralarge Virtual Screening",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuejiang Yu",
+    "Chun Cai",
+    "Jiayue Wang",
+    "Zonghua Bo",
+    "Zhengdan Zhu",
+    "Hang Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417250662",
+   "doi": "10.1021/acs.jcim.5c02271",
+   "title": "Meeko: Molecule Parametrization and Software Interoperability for Docking and Beyond",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Diogo Santos‐Martins",
+    "Yiran He",
+    "Jérôme Eberhardt",
+    "Parnika Sharma",
+    "Niccolò Bruciaferri",
+    "Matthew Holcomb",
+    "Manuel A. Llanos",
+    "Althea Hansel-Harris",
+    "Allison Pearl Barkdull",
+    "Andreas F. Tillack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128471261",
+   "doi": "10.1021/acs.jcim.6c00014",
+   "title": "WeMol: A Cloud-Based and Zero-Code Platform for AI-Driven Molecular Design and Simulation",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haihan Liu",
+    "Xiaoli Yan",
+    "Hao Fang",
+    "Hu Ge",
+    "Xuben Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128195516",
+   "doi": "10.1021/acs.jcim.5c02852",
+   "title": "DFDD: A Cloud-Ready Tool for Distance-Guided Fully Dynamic Docking in Host–Guest Complexation",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kowit Hengphasatporn",
+    "Lian Duan",
+    "Ryuhei HARADA",
+    "Yasuteru Shigeta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2408522200",
+   "doi": "10.1186/s13321-016-0139-1",
+   "title": "AutoDock VinaXB: implementation of XBSF, new empirical halogen bond scoring function, into AutoDock Vina",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mathew R. Koebel",
+    "Grant Schmadeke",
+    "Richard G. Posner",
+    "Suman Sirimulla"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036674808",
+   "doi": "10.1093/bioinformatics/btaa579",
+   "title": "Webina: an open-source library and web app that runs AutoDock Vina entirely in the web browser",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuri Kochnev",
+    "Erich Hellemann",
+    "Kevin C. Cassidy",
+    "Jacob D. Durrant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2920724574",
+   "doi": "10.1186/s13321-019-0336-9",
+   "title": "Dimorphite-DL: an open-source program for enumerating the ionization states of drug-like small molecules",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick J. Ropp",
+    "Jesse C. Kaminsky",
+    "Sara Yablonski",
+    "Jacob D. Durrant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402829784",
+   "doi": "10.1109/tcbb.2024.3467127",
+   "title": "Vina-GPU 2.1: Towards Further Optimizing Docking Speed and Precision of AutoDock Vina and Its Derivatives",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shidi Tang",
+    "Ji Ding",
+    "Xiangyu Zhu",
+    "Zheng Wang",
+    "Haitao Zhao",
+    "Jiansheng Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7151081315",
+   "doi": "10.1021/acs.jcim.6c00107",
+   "title": "Benchmarking p K a Prediction Algorithms against an Extensive, Public Data Set",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Levente Sipos-Szabó",
+    "Dávid Bajusz",
+    "György Tibor Balogh",
+    "György Miklós Keserű"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7155495211",
+   "doi": "10.1039/d6ra02418a",
+   "title": "Digitized dataset of aqueous acid dissociation constants",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Wenyuan Zheng",
+    "Olivier Lafontant-Joseph",
+    "William H. Green"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166709648",
+   "doi": "10.1016/j.bmc.2013.08.033",
+   "title": "Structural study of interaction between brinzolamide and dorzolamide inhibition of human carbonic anhydrases",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Melissa A. Pinard",
+    "Christopher D. Boone",
+    "Brittany Rife Magalis",
+    "Claudiu Trandafir Supuran",
+    "ROBERT V. McKENNA"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2059371854",
+   "doi": "10.1186/1758-2946-2-s1-p50",
+   "title": "PoseView -- molecular interaction patterns at a glance",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katrin Stierand",
+    "Matthias Rarey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2900318991",
+   "doi": "10.1021/acs.jcim.8b00633",
+   "title": "ezCADD: A Rapid 2D/3D Visualization-Enabled Web Modeling Environment for Democratizing Computer-Aided Drug Design",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aoxiang Tao",
+    "Yuying Huang",
+    "Yasuhiro Shinohara",
+    "Matthew L. Caylor",
+    "Srinath Pashikanti",
+    "Dong Qing Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389301770",
+   "doi": "10.1021/acs.jcim.3c01582",
+   "title": "MetalDock: An Open Access Docking Tool for Easy and Reproducible Docking of Metal Complexes",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Matthijs L. A. Hakkennes",
+    "Francesco Buda",
+    "Sylvestre Bonnet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398782923",
+   "doi": "10.1093/nar/gkae406",
+   "title": "MolModa: accessible and secure molecular docking in a web browser",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuri Kochnev",
+    "Mayar Ahmed",
+    "Alex M. Maldonado",
+    "Jacob D. Durrant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110651821",
+   "doi": "10.3390/ijms21249548",
+   "title": "DockingApp RF: A State-of-the-Art Novel Scoring Function for Molecular Docking in a User-Friendly Interface to AutoDock Vina",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gabriele Macari",
+    "Daniele Toti",
+    "Andrea Pasquadibisceglie",
+    "Fabio Polticelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413118507",
+   "doi": "10.1016/j.csbj.2025.08.007",
+   "title": "Exploring novel furochochicine derivatives as promising JAK2 inhibitors in HeLa cells: Integrating docking, QSAR-ML, MD simulations, and experiments",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Duangjai Todsaporn",
+    "Kamonpan Sanachai",
+    "Chanat Aonbangkhen",
+    "Athina A. Geronikaki",
+    "Victor G. Kartsev",
+    "Boris V. Lichitsky",
+    "Andrey Nikolaevich Komogortsev",
+    "Phornphimon Maitarad",
+    "Thanyada Rungrotmongkol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416552657",
+   "doi": "10.1016/j.csbj.2025.11.050",
+   "title": "In silico and bioassay-guided identification of potential anti-SARS-CoV-2 tentative candidate compounds from Andrographis paniculata extract",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeerakit Kerdsiri",
+    "Kowit Hengphasatporn",
+    "Tasana Pitaksuteepong",
+    "Nitra Nuengchamnong",
+    "Aphinya Suroengrit",
+    "Phumbodin Chupinidsakulwong",
+    "Yasuteru Shigeta",
+    "Parvapan Bhattarakosol",
+    "Siwaporn Boonyasuppayakorn",
+    "Neti Waranuch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281647593",
+   "doi": "10.1016/j.csbj.2022.05.053",
+   "title": "Discovery of C-12 dithiocarbamate andrographolide analogues as inhibitors of SARS-CoV-2 main protease: In vitro and in silico studies",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bodee Nutho",
+    "Patcharin Wilasluck",
+    "Peerapon Deetanya",
+    "Kittikhun Wangkanont",
+    "Patcharee Arsakhant",
+    "Rungnapha Saeeng",
+    "Thanyada Rungrotmongkol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117479848",
+   "doi": "10.3390/ijms27010329",
+   "title": "Identification of Novel JAK2 Inhibitors from Amino Derivatives of Epoxyalantolactone: In Silico and In Vitro Studies",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Duangjai Todsaporn",
+    "Kamonpan Sanachai",
+    "Chanat Aonbangkhen",
+    "Rungtiva P. Poo-arporn",
+    "Victor G. Kartsev",
+    "S. A. Pukhov",
+    "Svetlana Afanasyeva",
+    "Athina A. Geronikaki",
+    "Thanyada Rungrotmongkol"
+   ]
+  }
+ ]
+}

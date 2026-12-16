@@ -1,0 +1,1859 @@
+{
+ "doi": "10.1016/j.xplc.2026.102078",
+ "key": "10.1016_j.xplc.2026.102078",
+ "field": "biology",
+ "journal": "Plant Communications",
+ "title": "iCUT&Tag-based pan-fruit epigenomic profiling identifies recurrent H3K9 acetylation enrichment during fleshy fruit ripening",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Jingyu Wang",
+  "Tianhua Peng",
+  "Chi Zhang",
+  "Ying Gao",
+  "Hongyu Wu",
+  "Chunyan Wei",
+  "Xueying Guan",
+  "Bo Zhang"
+ ],
+ "openalex_id": "https://openalex.org/W7204867699",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 13898,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.xplc.2026.102078_bib1",
+   "doi": "10.1093/jxb/erf072",
+   "author": "Alexander",
+   "year": "2002",
+   "title": "Ethylene biosynthesis and action in tomato: a model for climacteric fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.xplc.2026.102078_bib2",
+   "doi": "10.1016/j.pbi.2021.102042",
+   "author": "Brumos",
+   "year": "2021",
+   "title": "Gene regulation in climacteric fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.xplc.2026.102078_bib3",
+   "doi": "10.1016/j.xplc.2025.101314",
+   "author": "Cai",
+   "year": "2025",
+   "title": "Tonoplast sugar transporters coordinately regulate tomato fruit development and quality",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.xplc.2026.102078_bib4",
+   "doi": "10.1111/tpj.15200",
+   "author": "Cao",
+   "year": "2021",
+   "title": "Transcriptional and epigenetic analysis reveals that NAC transcription factors regulate fruit ester biosynthesis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.xplc.2026.102078_bib5",
+   "doi": "10.1105/tpc.20.00474",
+   "author": "Castillejo",
+   "year": "2020",
+   "title": "Allelic variation of MYB10 is the major force controlling natural variation in skin and flesh color in strawberry (Fragaria spp.) fruit",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.xplc.2026.102078_bib6",
+   "doi": "10.1093/bioinformatics/bty560",
+   "author": "Chen",
+   "year": "2018",
+   "title": "fastp: an ultra-fast all-in-one FASTQ preprocessor",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.xplc.2026.102078_bib7",
+   "doi": "10.1073/pnas.1016071107",
+   "author": "Creyghton",
+   "year": "2010",
+   "title": "Histone H3K27ac separates active from poised enhancers and predicts developmental state",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.xplc.2026.102078_bib8",
+   "doi": "10.1093/plcell/koac025",
+   "author": "Deng",
+   "year": "2022",
+   "title": "SlERF.F12 modulates the transition to ripening in tomato fruit by recruiting the co-repressor TOPLESS and histone deacetylases to repress key ripening genes",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.xplc.2026.102078_bib70",
+   "doi": "10.1038/s41467-021-23675-y",
+   "author": "Dorrity",
+   "year": "2021",
+   "title": "The regulatory landscape of Arabidopsis thaliana roots at single-cell resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.xplc.2026.102078_bib9",
+   "doi": "10.1038/nmeth.1906",
+   "author": "Ernst",
+   "year": "2012",
+   "title": "ChromHMM: automating chromatin-state discovery and characterization",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.xplc.2026.102078_bib10",
+   "doi": "10.1111/j.1399-3054.1962.tb07994.x",
+   "author": "Fadeel",
+   "year": "1962",
+   "title": "Location and properties of chloroplasts and pigment determination in roots",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.xplc.2026.102078_bib11",
+   "doi": "10.1016/j.molp.2021.01.001",
+   "author": "Farmer",
+   "year": "2021",
+   "title": "Single-nucleus RNA and ATAC sequencing reveals the impact of chromatin accessibility on gene expression in Arabidopsis roots at the single-cell level",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.xplc.2026.102078_bib12",
+   "doi": "10.1038/s41438-018-0111-5",
+   "author": "Gao",
+   "year": "2018",
+   "title": "A NAC transcription factor, NOR-like1, is a new positive regulator of tomato fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.xplc.2026.102078_bib13",
+   "doi": "10.1093/jxb/eraa131",
+   "author": "Gao",
+   "year": "2020",
+   "title": "Re-evaluation of the nor mutation and the role of the NAC-NOR transcription factor in tomato fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.xplc.2026.102078_bib14",
+   "doi": "10.1111/nph.18301",
+   "author": "Gao",
+   "year": "2022",
+   "title": "The role and interaction between transcription factor NAC-NOR and DNA demethylase SlDML2 in the biosynthesis of tomato fruit volatiles",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.xplc.2026.102078_bib15",
+   "doi": "10.1105/tpc.019158",
+   "author": "Giovannoni",
+   "year": "2004",
+   "title": "Genetic regulation of fruit development and ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.xplc.2026.102078_bib16",
+   "doi": "10.1146/annurev-arplant-042916-040906",
+   "author": "Giovannoni",
+   "year": "2017",
+   "title": "The epigenome and transcriptional dynamics of fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.xplc.2026.102078_bib71",
+   "doi": "10.1073/pnas.85.19.7089",
+   "author": "Giuliano",
+   "year": "1988",
+   "title": "An evolutionarily conserved protein binding sequence upstream of a plant light-regulated gene",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.xplc.2026.102078_bib17",
+   "doi": "10.1073/pnas.2503732122",
+   "author": "He",
+   "year": "2025",
+   "title": "SlPLT6 controls ripening initiation and quality traits through modulation of histone acetylation and methylation in tomato",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.xplc.2026.102078_bib18",
+   "doi": "10.3389/fpls.2021.809619",
+   "author": "Hu",
+   "year": "2021",
+   "title": "Transcription factor CitERF16 is involved in citrus fruit sucrose accumulation by activating CitSWEET11d",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.xplc.2026.102078_bib19",
+   "doi": "10.1093/plphys/kiac016",
+   "author": "Hu",
+   "year": "2022",
+   "title": "Ethylene response factor MdERF4 and histone deacetylase MdHDA19 suppress apple fruit ripening through histone deacetylation of ripening-related genes",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.xplc.2026.102078_bib20",
+   "doi": "10.1093/plphys/kiae195",
+   "author": "Jia",
+   "year": "2024",
+   "title": "Key transcription factors regulate fruit ripening and metabolite accumulation in tomato",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.xplc.2026.102078_bib21",
+   "doi": "10.1104/pp.111.177311",
+   "author": "Jia",
+   "year": "2011",
+   "title": "Abscisic acid plays an important role in the regulation of strawberry fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.xplc.2026.102078_bib22",
+   "doi": "10.1111/nph.18040",
+   "author": "Jia",
+   "year": "2022",
+   "title": "SnRK2 subfamily I protein kinases regulate ethylene biosynthesis by phosphorylating HB transcription factors to induce ACO1 expression in apple",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.xplc.2026.102078_bib23",
+   "doi": "10.1038/s41467-019-09982-5",
+   "author": "Kaya-Okur",
+   "year": "2019",
+   "title": "CUT&Tag for efficient epigenomic profiling of small samples and single cells",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.xplc.2026.102078_bib24",
+   "doi": "10.1038/s41596-020-0373-x",
+   "author": "Kaya-Okur",
+   "year": "2020",
+   "title": "Efficient low-cost chromatin profiling with CUT&Tag",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.xplc.2026.102078_bib25",
+   "doi": "10.1038/s41587-019-0201-4",
+   "author": "Kim",
+   "year": "2019",
+   "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.xplc.2026.102078_bib26",
+   "doi": "10.1038/nmeth.1923",
+   "author": "Langmead",
+   "year": "2012",
+   "title": "Fast gapped-read alignment with Bowtie 2",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.xplc.2026.102078_bib27",
+   "doi": "10.1093/mp/ssu044",
+   "author": "Lei",
+   "year": "2014",
+   "title": "CRISPR-P: a web tool for synthetic single-guide RNA design of CRISPR-system in plants",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.xplc.2026.102078_bib28",
+   "doi": "10.1093/jxb/eru204",
+   "author": "Leng",
+   "year": "2014",
+   "title": "The role of abscisic acid in fruit ripening and responses to abiotic stress",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.xplc.2026.102078_bib29",
+   "doi": "",
+   "author": "Li",
+   "year": "2023",
+   "title": "Abscisic acid mediated strawberry receptacle ripening involves the interplay of multiple phytohormone signaling networks",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.xplc.2026.102078_bib30",
+   "doi": "10.1093/plphys/kiac498",
+   "author": "Li",
+   "year": "2023",
+   "title": "Phosphorylation of MdCYTOKININ RESPONSE FACTOR4 suppresses ethylene biosynthesis during apple fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.xplc.2026.102078_bib31",
+   "doi": "10.1093/plcell/koad210",
+   "author": "Li",
+   "year": "2023",
+   "title": "Deciphering the regulatory network of the NAC transcription factor FvRIF, a key regulator of strawberry (Fragaria vesca) fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.xplc.2026.102078_bib32",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "Alternative splicing underpins the ALMT9 transporter function for vacuolar malic acid accumulation in apple",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.xplc.2026.102078_bib33",
+   "doi": "10.1093/bioinformatics/btp352",
+   "author": "Li",
+   "year": "2009",
+   "title": "The Sequence Alignment/Map format and SAMtools",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.xplc.2026.102078_bib34",
+   "doi": "10.1111/nph.16362",
+   "author": "Li",
+   "year": "2020",
+   "title": "Roles of RIN and ethylene in tomato fruit ripening and ripening-associated traits",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.xplc.2026.102078_bib35",
+   "doi": "10.1093/bioinformatics/btt656",
+   "author": "Liao",
+   "year": "2014",
+   "title": "featureCounts: an efficient general purpose program for assigning sequence reads to genomic features",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.xplc.2026.102078_bib36",
+   "doi": "10.1073/pnas.1812575115",
+   "author": "Liao",
+   "year": "2018",
+   "title": "Interlinked regulatory loops of ABA catabolism and biosynthesis coordinate fruit growth and ripening in woodland strawberry",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.xplc.2026.102078_bib37",
+   "doi": "10.1186/1471-2229-10-50",
+   "author": "Lin-Wang",
+   "year": "2010",
+   "title": "An R2R3 MYB transcription factor associated with regulation of the anthocyanin biosynthetic pathway in Rosaceae",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.xplc.2026.102078_bib38",
+   "doi": "10.1038/nprot.2006.59",
+   "author": "Lisec",
+   "year": "2006",
+   "title": "Gas chromatography mass spectrometry-based metabolite profiling in plants",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.xplc.2026.102078_bib39",
+   "doi": "10.1111/tpj.70062",
+   "author": "Liu",
+   "year": "2025",
+   "title": "SlMYB1R1-SlSWEET12c module synergistically promotes sugar accumulation in tomato fruits",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.xplc.2026.102078_bib40",
+   "doi": "",
+   "author": "Liu",
+   "year": "2022",
+   "title": "The interaction between CitMYB52 and CitbHLH2 negatively regulates citrate accumulation by activating CitALMT in citrus fruit",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.xplc.2026.102078_bib41",
+   "doi": "10.1007/978-1-4939-0512-6_4",
+   "author": "Liu",
+   "year": "2014",
+   "title": "Use model-based analysis of ChIP-seq (MACS) to analyze short reads generated by sequencing protein-DNA interactions in embryonic stem cells",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.xplc.2026.102078_bib42",
+   "doi": "10.1111/pbi.13328",
+   "author": "Liu",
+   "year": "2020",
+   "title": "SlGRAS4 mediates a novel regulatory pathway promoting chilling tolerance in tomato",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.xplc.2026.102078_bib43",
+   "doi": "10.1186/s13059-014-0550-8",
+   "author": "Love",
+   "year": "2014",
+   "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.xplc.2026.102078_bib44",
+   "doi": "10.1038/s41477-018-0249-z",
+   "author": "Lü",
+   "year": "2018",
+   "title": "Genome encode analyses reveal the basis of convergent evolution of fleshy fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.xplc.2026.102078_bib45",
+   "doi": "10.1016/j.molp.2015.04.007",
+   "author": "Ma",
+   "year": "2015",
+   "title": "A robust CRISPR/Cas9 system for convenient, high-efficiency multiplex genome editing in monocot and dicot plants",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.xplc.2026.102078_bib46",
+   "doi": "10.1093/plcell/koab070",
+   "author": "Martín-Pizarro",
+   "year": "2021",
+   "title": "The NAC transcription factor FaRIF controls fruit ripening in strawberry",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.xplc.2026.102078_bib47",
+   "doi": "10.1104/pp.105.073783",
+   "author": "Nakano",
+   "year": "2006",
+   "title": "Genome-wide analysis of the ERF gene family in Arabidopsis and rice",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.xplc.2026.102078_bib48",
+   "doi": "10.1093/plcell/koad077",
+   "author": "Ni",
+   "year": "2023",
+   "title": "The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit anthocyanin biosynthesis in pear",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.xplc.2026.102078_bib49",
+   "doi": "10.1093/jxb/erad271",
+   "author": "Perotti",
+   "year": "2023",
+   "title": "Non-climacteric fruit development and ripening regulation: 'the phytohormones show'",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.xplc.2026.102078_bib50",
+   "doi": "10.1038/nature09692",
+   "author": "Rada-Iglesias",
+   "year": "2011",
+   "title": "A unique chromatin signature uncovers early developmental enhancers in humans",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.xplc.2026.102078_bib51",
+   "doi": "10.1093/nar/gkw257",
+   "author": "Ramírez",
+   "year": "2016",
+   "title": "deepTools2: a next generation web server for deep-sequencing data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.xplc.2026.102078_bib52",
+   "doi": "10.1146/annurev-arplant-050312-120057",
+   "author": "Seymour",
+   "year": "2013",
+   "title": "Fruit development and ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.xplc.2026.102078_bib53",
+   "doi": "10.1111/tpj.15148",
+   "author": "Sharma",
+   "year": "2021",
+   "title": "Mutations in tomato 1-aminocyclopropane carboxylic acid synthase2 uncover its role in development beside fruit ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.xplc.2026.102078_bib54",
+   "doi": "10.1073/pnas.1118018109",
+   "author": "Shiroguchi",
+   "year": "2012",
+   "title": "Digital RNA sequencing minimizes sequence-dependent bias and amplification noise with optimized single-molecule barcodes",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.xplc.2026.102078_bib55",
+   "doi": "10.1111/j.1558-5646.2008.00450.x",
+   "author": "Stern",
+   "year": "2008",
+   "title": "The loci of evolution: how predictable is genetic evolution?",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.xplc.2026.102078_bib56",
+   "doi": "10.1111/pbi.14219",
+   "author": "Sun",
+   "year": "2024",
+   "title": "The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates abscisic acid-mediated carotenoid biosynthesis in citrus (Citrus spp.)",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.xplc.2026.102078_bib57",
+   "doi": "10.1007/s11105-012-0490-y",
+   "author": "Tan",
+   "year": "2013",
+   "title": "Apple 1-aminocyclopropane-1-carboxylic acid synthase genes, MdACS1 and MdACS3a, are expressed in different systems of ethylene biosynthesis",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.xplc.2026.102078_bib58",
+   "doi": "10.1186/s13007-020-00664-8",
+   "author": "Tao",
+   "year": "2020",
+   "title": "Efficient chromatin profiling of H3K4me3 modification in cotton using CUT&Tag",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.xplc.2026.102078_bib59",
+   "doi": "10.1111/pbi.14029",
+   "author": "Tao",
+   "year": "2023",
+   "title": "Biotinylated Tn5 transposase-mediated CUT&Tag efficiently profiles transcription factor-DNA interactions in plants",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.xplc.2026.102078_bib60",
+   "doi": "10.1111/pbi.70478",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Overexpression of tonoplast transporter FvMATE51 simultaneously increases fruit size and sugar accumulation in strawberry",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.xplc.2026.102078_bib61",
+   "doi": "10.1038/nrg3095",
+   "author": "Wittkopp",
+   "year": "2011",
+   "title": "Cis-regulatory elements: molecular mechanisms and evolutionary processes underlying divergence",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.xplc.2026.102078_bib62",
+   "doi": "10.1111/jipb.13354",
+   "author": "Wu",
+   "year": "2022",
+   "title": "A cost-effective tsCUT&Tag method for profiling transcription factor binding landscape",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.xplc.2026.102078_bib63",
+   "doi": "",
+   "author": "Xu",
+   "year": "2021",
+   "title": "To mock or not: a comprehensive comparison of mock IP and DNA input for ChIP-seq. Nucleic. Acids",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.xplc.2026.102078_bib64",
+   "doi": "10.1016/j.jgg.2025.06.001",
+   "author": "Yang",
+   "year": "2025",
+   "title": "The mechanistic insights into fruit ripening: integrating phytohormones, transcription factors, and epigenetic modification",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.xplc.2026.102078_bib65",
+   "doi": "10.1093/bioinformatics/btv145",
+   "author": "Yu",
+   "year": "2015",
+   "title": "ChIPseeker: an R/Bioconductor package for ChIP peak annotation, comparison and visualization",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.xplc.2026.102078_bib66",
+   "doi": "10.1038/s41477-024-01743-7",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "aChIP is an efficient and sensitive ChIP-seq technique for economically important plant organs",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.xplc.2026.102078_bib67",
+   "doi": "10.1111/pbi.13382",
+   "author": "Zhang",
+   "year": "2020",
+   "title": "The strawberry transcription factor FaRAV1 positively regulates anthocyanin accumulation by activation of FaMYB10 and anthocyanin pathway genes",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.xplc.2026.102078_bib68",
+   "doi": "10.1038/nbt.2462",
+   "author": "Zhong",
+   "year": "2013",
+   "title": "Single-base resolution methylomes of tomato fruit development reveal epigenome modifications associated with ripening",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.xplc.2026.102078_bib69",
+   "doi": "10.1111/nph.20125",
+   "author": "Zhu",
+   "year": "2024",
+   "title": "A simple, robust, cost-effective, and low-input ChIP-seq method for profiling histone modifications and Pol II in plants",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2179438025",
+   "doi": "10.1186/s13059-014-0550-8",
+   "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael I. Love",
+    "Wolfgang K. Huber",
+    "Simon Anders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108234281",
+   "doi": "10.1093/bioinformatics/btp352",
+   "title": "The Sequence Alignment/Map format and SAMtools",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Heng Li",
+    "Bob Handsaker",
+    "Alec Wysoker",
+    "Tim J. Fennell",
+    "Jue Ruan",
+    "Nils Homer",
+    "Gábor Marth",
+    "Gonçalo Rocha Abecasis",
+    "Richard Michael Durbin",
+    "1000 Genome Project Data Processing Subgroup"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170551349",
+   "doi": "10.1038/nmeth.1923",
+   "title": "Fast gapped-read alignment with Bowtie 2",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ben Langmead",
+    "Steven L. Salzberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951912016",
+   "doi": "10.1093/bioinformatics/bty560",
+   "title": "fastp: an ultra-fast all-in-one FASTQ preprocessor",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shifu Chen",
+    "Yanqing Zhou",
+    "Yaru Chen",
+    "Jia Gu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2138207763",
+   "doi": "10.1093/bioinformatics/btt656",
+   "title": "featureCounts: an efficient general purpose program for assigning sequence reads to genomic features",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yang Liao",
+    "Gordon K. Smyth",
+    "Wei Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2964849163",
+   "doi": "10.1038/s41587-019-0201-4",
+   "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daehwan Kim",
+    "Joseph M. Paggi",
+    "Chanhee Park",
+    "Christopher G. Bennett",
+    "Steven L. Salzberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2341539131",
+   "doi": "10.1093/nar/gkw257",
+   "title": "deepTools2: a next generation web server for deep-sequencing data analysis",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fidel Ramírez",
+    "Devon Patrick Ryan",
+    "Björn Andreas Grüning",
+    "Vivek Bhardwaj",
+    "Fabian Kilpert",
+    "Andreas S. Richter",
+    "Steffen Heyne",
+    "Friederike Dündar",
+    "Thomas Manke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981030303",
+   "doi": "10.1073/pnas.1016071107",
+   "title": "Histone H3K27ac separates active from poised enhancers and predicts developmental state",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Menno P. Creyghton",
+    "Albert W. Cheng",
+    "G. Grant Welstead",
+    "Tristan Kooistra",
+    "Bryce W. Carey",
+    "Eveline J. Steine",
+    "Jacob H. Hanna",
+    "Michael A. Lodato",
+    "Garrett Michael Frampton",
+    "Phillip A. Sharp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170830174",
+   "doi": "10.1093/bioinformatics/btv145",
+   "title": "ChIPseeker: an R/Bioconductor package for ChIP peak annotation, comparison and visualization",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guangchuang Yu",
+    "Li-Gen Wang",
+    "Qing‐Yu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1598350571",
+   "doi": "10.1038/nmeth.1906",
+   "title": "ChromHMM: automating chromatin-state discovery and characterization",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jason Ernst",
+    "M Kellis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154746182",
+   "doi": "10.1038/nature09692",
+   "title": "A unique chromatin signature uncovers early developmental enhancers in humans",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Álvaro Rada-Iglesias",
+    "Ruchi Bajpai",
+    "Tomek Swigut",
+    "Samantha A. Brugmann",
+    "Ryan A. Flynn",
+    "Joanna Wysocka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982802227",
+   "doi": "10.1016/j.molp.2015.04.007",
+   "title": "A Robust CRISPR/Cas9 System for Convenient, High-Efficiency Multiplex Genome Editing in Monocot and Dicot Plants",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xingliang Ma",
+    "Qunyu Zhang",
+    "Qinlong Zhu",
+    "Wei Liu",
+    "Yan Chen",
+    "Rong Qiu",
+    "Bin Wang",
+    "Zhongfang Yang",
+    "Heying Li",
+    "Yu‐Ru Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155421142",
+   "doi": "10.1104/pp.105.073783",
+   "title": "Genome-Wide Analysis of the ERF Gene Family in Arabidopsis and Rice",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Toshitsugu Nakano",
+    "Kaoru Suzuki",
+    "Tatsuhito Fujimura",
+    "Hideaki Shinshi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2006317824",
+   "doi": "10.1038/nprot.2006.59",
+   "title": "Gas chromatography mass spectrometry–based metabolite profiling in plants",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jan Lisec",
+    "Nicolas Schauer",
+    "Joachim Kopka",
+    "Lothar Willmitzer",
+    "Alisdair Robert Fernie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2920191405",
+   "doi": "10.1038/s41467-019-09982-5",
+   "title": "CUT&Tag for efficient epigenomic profiling of small samples and single cells",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hatice S Kaya-Okur",
+    "Steven J. Wu",
+    "Christine A. Codomo",
+    "Erica S. Pledger",
+    "Terri D. Bryson",
+    "Jorja G. Henikoff",
+    "Kami Ahmad",
+    "Steven Henikoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096963672",
+   "doi": "10.1105/tpc.019158",
+   "title": "Genetic Regulation of Fruit Development and Ripening",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "James J. Giovannoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2089806726",
+   "doi": "10.1038/nrg3095",
+   "title": "Cis-regulatory elements: molecular mechanisms and evolutionary processes underlying divergence",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patricia Jean Wittkopp",
+    "Gizem Kalay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145402998",
+   "doi": "10.1093/jxb/erf072",
+   "title": "Ethylene biosynthesis and action in tomato: a model for climacteric fruit ripening",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "L. Alexander",
+    "Don Grierson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999348612",
+   "doi": "10.1038/nbt.2462",
+   "title": "Single-base resolution methylomes of tomato fruit development reveal epigenome modifications associated with ripening",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Silin Zhong",
+    "Zhangjun Fei",
+    "Yun-Ru Chen",
+    "Yi Zheng",
+    "Mingyun Huang",
+    "Julia Vrebalov",
+    "Ryan P. McQuinn",
+    "Nigel E. Gapper",
+    "Liu B",
+    "Jenny Xiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1892406518",
+   "doi": "10.1093/mp/ssu044",
+   "title": "CRISPR-P: A Web Tool for Synthetic Single-Guide RNA Design of CRISPR-System in Plants",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lei Yang",
+    "Li Lü",
+    "Haiyang Liu",
+    "Sen Li",
+    "Xing Feng",
+    "Ling‐Ling Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094005099",
+   "doi": "10.1111/j.1558-5646.2008.00450.x",
+   "title": "THE LOCI OF EVOLUTION: HOW PREDICTABLE IS GENETIC EVOLUTION?",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David L. Stern",
+    "Virginie Courtier‐Orgogozo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161980680",
+   "doi": "10.1104/pp.111.177311",
+   "title": "Abscisic Acid Plays an Important Role in the Regulation of Strawberry Fruit Ripening",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Haifeng Jia",
+    "Yemao Chai",
+    "Chunli Li",
+    "Dong Lu",
+    "Jingjing Luo",
+    "Ling Qin",
+    "Yuanyue Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2366714364",
+   "doi": "10.1146/annurev-arplant-050312-120057",
+   "title": "Fruit Development and Ripening",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Graham B. Seymour",
+    "Lars Østergaard",
+    "Natalie H. Chapman",
+    "Sandra Knapp",
+    "Cathie R. Martin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1525083131",
+   "doi": "10.1186/1471-2229-10-50",
+   "title": "An R2R3 MYB transcription factor associated with regulation of the anthocyanin biosynthetic pathway in Rosaceae",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kui Lin‐Wang",
+    "Karen M. Bolitho",
+    "Karryn T. Grafton",
+    "Anne J. Kortstee",
+    "Sakuntala Karunairetnam",
+    "Tony K. McGhie",
+    "Richard V. Espley",
+    "Roger P. Hellens",
+    "Andrew C. Allan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071948806",
+   "doi": "10.1073/pnas.85.19.7089",
+   "title": "An evolutionarily conserved protein binding sequence upstream of a plant light-regulated gene.",
+   "year": 1988,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giovanni Giuliano",
+    "Eran Pichersky",
+    "Vedpal Singh Malik",
+    "Michael Paul Timko",
+    "Pablo A. Scolnik",
+    "Anthony R. Cashmore"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2557156875",
+   "doi": "10.1146/annurev-arplant-042916-040906",
+   "title": "The Epigenome and Transcriptional Dynamics of Fruit Ripening",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James J. Giovannoni",
+    "Cuong Nguyen",
+    "Betsy Ampopho",
+    "Silin Zhong",
+    "Zhangjun Fei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084082246",
+   "doi": "10.1038/s41596-020-0373-x",
+   "title": "Efficient low-cost chromatin profiling with CUT&Tag",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hatice S Kaya-Okur",
+    "Derek H. Janssens",
+    "Jorja G. Henikoff",
+    "Kami Ahmad",
+    "Steven Henikoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890303416",
+   "doi": "10.1038/s41477-018-0249-z",
+   "title": "Genome encode analyses reveal the basis of convergent evolution of fleshy fruit ripening",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peitao Lü",
+    "Yu Sheng",
+    "Ning Zhu",
+    "Yun-Ru Chen",
+    "Biyan Zhou",
+    "Yu Pan",
+    "David T.W. Tzeng",
+    "João Paulo Fabi",
+    "Jason Argyris",
+    "Jordi García-Más"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104558127",
+   "doi": "10.1093/jxb/eru204",
+   "title": "The role of abscisic acid in fruit ripening and responses to abiotic stress",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ping Leng",
+    "Bing Yuan",
+    "Yang‐Dong Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119669192",
+   "doi": "10.1016/j.molp.2021.01.001",
+   "title": "Single-nucleus RNA and ATAC sequencing reveals the impact of chromatin accessibility on gene expression in Arabidopsis roots at the single-cell level",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrew D Farmer",
+    "Sandra Thibivilliers",
+    "Kook Hui Ryu",
+    "John Schiefelbein",
+    "Marc Libault"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2037780745",
+   "doi": "10.1073/pnas.1118018109",
+   "title": "Digital RNA sequencing minimizes sequence-dependent bias and amplification noise with optimized single-molecule barcodes",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Katsuyuki Shiroguchi",
+    "Tony Z. Jia",
+    "Peter A. Sims",
+    "Xiaoliang Sunney Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2905611270",
+   "doi": "10.1038/s41438-018-0111-5",
+   "title": "A NAC transcription factor, NOR-like1, is a new positive regulator of tomato fruit ripening",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ying Gao",
+    "Wei Wei",
+    "Xiaodan Zhao",
+    "Xiaoli Tan",
+    "Zhongqi Fan",
+    "Yiping Zhang",
+    "Jing Yuan",
+    "Lanhuan Meng",
+    "Benzhong Zhu",
+    "Hongliang Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2403341971",
+   "doi": "10.1007/978-1-4939-0512-6_4",
+   "title": "Use Model-Based Analysis of ChIP-Seq (MACS) to Analyze Short Reads Generated by Sequencing Protein–DNA Interactions in Embryonic Stem Cells",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3089568541",
+   "doi": "10.1105/tpc.20.00474",
+   "title": "Allelic Variation of MYB10 Is the Major Force Controlling Natural Variation in Skin and Flesh Color in Strawberry (Fragaria spp.) Fruit",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cristina Castillejo",
+    "Veronika Waurich",
+    "Henning Wagner",
+    "Rubén Ramos",
+    "Nicolás Oiza",
+    "Pilar Muñoz",
+    "Juan Carlos Triviño",
+    "Julie C. Caruana",
+    "Zhongchi Liu",
+    "Nicolás Cobo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3019648101",
+   "doi": "10.1093/jxb/eraa131",
+   "title": "Re-evaluation of the nor mutation and the role of the NAC-NOR transcription factor in tomato fruit ripening",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ying Gao",
+    "Wei Wei",
+    "Zhongqi Fan",
+    "Xiaodan Zhao",
+    "Yiping Zhang",
+    "Jing Yuan",
+    "Benzhong Zhu",
+    "Hongliang Zhu",
+    "Wei Shan",
+    "Jianye Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901951321",
+   "doi": "10.1073/pnas.1812575115",
+   "title": "Interlinked regulatory loops of ABA catabolism and biosynthesis coordinate fruit growth and ripening in woodland strawberry",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiong Liao",
+    "Mengsi Li",
+    "Bin Liu",
+    "Miaoling Yan",
+    "Xiaomin Yu",
+    "Hailing Zi",
+    "Renyi Liu",
+    "Chizuko Yamamuro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131907886",
+   "doi": "10.1093/plcell/koab070",
+   "title": "The NAC transcription factor FaRIF controls fruit ripening in strawberry",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Carmen Martín‐Pizarro",
+    "José Gabriel Vallarino",
+    "Sonia Osorio",
+    "Victoriano Meco",
+    "María Urrutia",
+    "Jérémy Pillet",
+    "Ana Casañal",
+    "Catharina Merchante",
+    "Iraida Amaya",
+    "Lothar Willmitzer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2992843112",
+   "doi": "10.1111/nph.16362",
+   "title": "Roles of RIN and ethylene in tomato fruit ripening and ripening‐associated traits",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shan Li",
+    "Benzhong Zhu",
+    "Julien Pirrello",
+    "Changjie Xu",
+    "Bo Zhang",
+    "Mondher Bouzayen",
+    "Kunsong Chen",
+    "Donald Scott Grierson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210592512",
+   "doi": "10.1093/plcell/koac025",
+   "title": "SlERF.F12 modulates the transition to ripening in tomato fruit by recruiting the co-repressor TOPLESS and histone deacetylases to repress key ripening genes",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Heng Deng",
+    "Yao Chen",
+    "Ziyu Liu",
+    "Zhaoqiao Liu",
+    "Peng Shu",
+    "Ruochen Wang",
+    "Yanwei Hao",
+    "Dan Su",
+    "Julien Pirrello",
+    "Yongsheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166204775",
+   "doi": "10.1038/s41467-021-23675-y",
+   "title": "The regulatory landscape of Arabidopsis thaliana roots at single-cell resolution",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael W. Dorrity",
+    "Cristina M Alexandre",
+    "Morgan O. Hamm",
+    "Anna-Lena B.G. Vigil",
+    "Stanley Fields",
+    "Christine Queitsch",
+    "Josh T. Cuperus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3132439997",
+   "doi": "10.1111/tpj.15200",
+   "title": "Transcriptional and epigenetic analysis reveals that NAC transcription factors regulate fruit flavor ester biosynthesis",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiangmei Cao",
+    "Chunyan Weı",
+    "Wenyi Duan",
+    "Ying Gao",
+    "Jian‐fei Kuang",
+    "Mingchun Liu",
+    "Kunsong Chen",
+    "Harry J. Klee",
+    "Bo Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058154224",
+   "doi": "10.1111/j.1399-3054.1962.tb07994.x",
+   "title": "Location and Properties of Chloroplasts and Pigment Determination in Roots",
+   "year": 1962,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "A. A. Fadeel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013583108",
+   "doi": "10.1111/pbi.13382",
+   "title": "The strawberry transcription factor FaRAV1 positively regulates anthocyanin accumulation by activation of FaMYB10 and anthocyanin pathway genes",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zuying Zhang",
+    "Yanna Shi",
+    "Yuchen Ma",
+    "Xiaofang Yang",
+    "Xue-ren Yin",
+    "Yuanyuan Zhang",
+    "Yuwei Xiao",
+    "Wenli Liu",
+    "Yunduan Li",
+    "Shaojia Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3161252955",
+   "doi": "10.1016/j.pbi.2021.102042",
+   "title": "Gene regulation in climacteric fruit ripening",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Javier Brumós"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999040300",
+   "doi": "10.1111/pbi.13328",
+   "title": "SlGRAS4 mediates a novel regulatory pathway promoting chilling tolerance in tomato",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yudong Liu",
+    "Yuan Shi",
+    "Ning Zhu",
+    "Silin Zhong",
+    "Mondher Bouzayen",
+    "Zhengguo Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3082172607",
+   "doi": "10.1186/s13007-020-00664-8",
+   "title": "Efficient chromatin profiling of H3K4me3 modification in cotton using CUT&Tag",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoyuan Tao",
+    "Shouli Feng",
+    "Ting Zhao",
+    "Xueying Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015815155",
+   "doi": "10.1007/s11105-012-0490-y",
+   "title": "Apple 1-Aminocyclopropane-1-Carboxylic Acid Synthase Genes, MdACS1 and MdACS3a, are Expressed in Different Systems of Ethylene Biosynthesis",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongmei Tan",
+    "Tianzhong Li",
+    "Aide Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3116198603",
+   "doi": "10.1111/tpj.15148",
+   "title": "Mutations in tomato 1‐aminocyclopropane carboxylic acid synthase2 uncover its role in development beside fruit ripening",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kapil Sharma",
+    "S. Dutta Gupta",
+    "Supriya Sarma",
+    "Meenakshi Rai",
+    "Yellamaraju Sreelakshmi",
+    "Rameshwar Prasad Sharma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200433293",
+   "doi": "10.3389/fpls.2021.809619",
+   "title": "Transcription Factor CitERF16 Is Involved in Citrus Fruit Sucrose Accumulation by Activating CitSWEET11d",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaobo Hu",
+    "Shaojia Li",
+    "Xia‐hui Lin",
+    "Heting Fang",
+    "Yanna Shi",
+    "Donald Scott Grierson",
+    "Kunsong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3115732429",
+   "doi": "10.1093/nar/gkaa1155",
+   "title": "To mock or not: a comprehensive comparison of mock IP and DNA input for ChIP-seq",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinrui Xu",
+    "Michelle M. Kudron",
+    "Alec Victorsen",
+    "Jiahao Gao",
+    "Haneen Ammouri",
+    "Fábio C. P. Navarro",
+    "Louis Gevirtzman",
+    "R Waterston",
+    "Kevin P. White",
+    "V Reinke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324129213",
+   "doi": "10.1093/plcell/koad077",
+   "title": "The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit anthocyanin biosynthesis in pear",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Junbei Ni",
+    "Simai Wang",
+    "Wenjie Yu",
+    "Yifei Liao",
+    "Pan Chen",
+    "Manman Zhang",
+    "Ruiyan Tao",
+    "Wei Jia",
+    "Yuhao Gao",
+    "Dongsheng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384400766",
+   "doi": "10.1093/jxb/erad271",
+   "title": "Non-climacteric fruit development and ripening regulation: ‘the phytohormones show’",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "María Florencia Perotti",
+    "David Posé",
+    "Carmen Martín‐Pizarro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393441317",
+   "doi": "10.1093/plphys/kiae195",
+   "title": "Key transcription factors regulate fruit ripening and metabolite accumulation in tomato",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Huimin Jia",
+    "Yaping Xu",
+    "Yuanwei Deng",
+    "Yinhuan Xie",
+    "Zhongshan Gao",
+    "Zhaobo Lang",
+    "Qingfeng Niu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385340873",
+   "doi": "10.1093/plcell/koad210",
+   "title": "Deciphering the regulatory network of the NAC transcription factor FvRIF, a key regulator of strawberry (Fragaria vesca) fruit ripening",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaojing Li",
+    "Carmen Martín‐Pizarro",
+    "Leilei Zhou",
+    "Bingzhu Hou",
+    "Yuying Wang",
+    "Yuanyue Shen",
+    "Bingbing Li",
+    "David Posé",
+    "Guozheng Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281967101",
+   "doi": "10.1111/nph.18301",
+   "title": "The role and interaction between transcription factor NAC‐NOR and DNA demethylase SlDML2 in the biosynthesis of tomato fruit flavor volatiles",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ying Gao",
+    "Yujing Lin",
+    "Min Xu",
+    "Hanxiao Bian",
+    "Chi Zhang",
+    "Jingyu Wang",
+    "Hanqing Wang",
+    "Yaping Xu",
+    "Qingfeng Niu",
+    "Jinhua Zuo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210716586",
+   "doi": "10.1093/plphys/kiac016",
+   "title": "Ethylene response factor MdERF4 and histone deacetylase MdHDA19 suppress apple fruit ripening through histone deacetylation of ripening-related genes",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yanan Hu",
+    "Zhenyun Han",
+    "Ting Wang",
+    "Hua Li",
+    "Qiqi Li",
+    "Shuai Wang",
+    "Ji Tian",
+    "Yi Wang",
+    "Xinzhong Zhang",
+    "Xuefeng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388230765",
+   "doi": "10.1111/pbi.14219",
+   "title": "The transcriptional regulatory module CsHB5‐CsbZIP44 positively regulates abscisic acid‐mediated carotenoid biosynthesis in citrus (Citrus spp.)",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Quan Sun",
+    "Zhengchen He",
+    "Ranran Wei",
+    "Yin Zhang",
+    "Junli Ye",
+    "Lijun Chai",
+    "Zongzhou Xie",
+    "Wen‐Wu Guo",
+    "Juan Xu",
+    "Yunjiang Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411666000",
+   "doi": "10.1016/j.jgg.2025.06.001",
+   "title": "The mechanistic insights into fruit ripening: integrating phytohormones, transcription factors, and epigenetic modification",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chengpeng Yang",
+    "Shiyu Ying",
+    "Beibei Tang",
+    "Chuying Yu",
+    "Yikui Wang",
+    "Mengbo Wu",
+    "Mingchun Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213194439",
+   "doi": "10.1111/nph.18040",
+   "title": "SnRK2 subfamily I protein kinases regulate ethylene biosynthesis by phosphorylating HB transcription factors to induce ACO1 expression in apple",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Meiru Jia",
+    "Xingliang Li",
+    "Wei Wang",
+    "Tianyu Li",
+    "Zhengrong Dai",
+    "Yating Chen",
+    "Kaikai Zhang",
+    "Haocheng Zhu",
+    "Wenwen Mao",
+    "Qianqian Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393091526",
+   "doi": "10.1002/advs.202310159",
+   "title": "Alternative Splicing Underpins the ALMT9 Transporter Function for Vacuolar Malic Acid Accumulation in Apple",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunlong Li",
+    "Srinivasan Krishnan",
+    "Mengxia Zhang",
+    "Da‐Gang Hu",
+    "Dong Meng",
+    "Janin Riedelsberger",
+    "Laura E. Dougherty",
+    "Kenong Xu",
+    "Miguel A. Piñeros",
+    "Lailiang Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407861188",
+   "doi": "10.1111/tpj.70062",
+   "title": "SlMYB1R1‐SlSWEET12c module synergistically promotes sugar accumulation in tomato fruits",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hui Liu",
+    "Jia‐Qi Zhang",
+    "Rong‐Rong Zhang",
+    "Chen Chen",
+    "Jian‐Ping Tao",
+    "Jinsong Xiong",
+    "Ai‐Sheng Xiong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408173786",
+   "doi": "10.1016/j.xplc.2025.101314",
+   "title": "Tonoplast sugar transporters coordinately regulate tomato fruit development and quality",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hexu Cai",
+    "Mengyao Liang",
+    "Xu Qin",
+    "Rongrong Dong",
+    "Xiaotian Wang",
+    "Haijing Wang",
+    "Shuai Sun",
+    "Xia Cui",
+    "Wencai Yang",
+    "Ren Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294126842",
+   "doi": "10.1111/jipb.13354",
+   "title": "A cost‐effective tsCUT&Tag method for profiling transcription factor binding landscape",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leiming Wu",
+    "Zi Wei Luo",
+    "Yanni Shi",
+    "Yizhe Jiang",
+    "Ruonan Li",
+    "Xinxin Miao",
+    "Fang� Yang",
+    "Qing Li",
+    "Han Qing Zhao",
+    "Jiquan Xue"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307303127",
+   "doi": "10.1093/plphys/kiac498",
+   "title": "Phosphorylation of MdCYTOKININ RESPONSE FACTOR4 suppresses ethylene biosynthesis during apple fruit ripening",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tong Li",
+    "Zhi Liu",
+    "Tianxing Lv",
+    "Yaxiu Xu",
+    "Yun Wei",
+    "Weiting Liu",
+    "Yajing Wei",
+    "Li Liu",
+    "Aide Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226315391",
+   "doi": "10.3389/fpls.2022.848869",
+   "title": "The Interaction Between CitMYB52 and CitbHLH2 Negatively Regulates Citrate Accumulation by Activating CitALMT in Citrus Fruit",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shengchao Liu",
+    "Xincheng Liu",
+    "Bangrui Gou",
+    "Dengliang Wang",
+    "Chunrong Liu",
+    "Jun Sun",
+    "Xue-ren Yin",
+    "Donald Scott Grierson",
+    "Shaojia Li",
+    "Kunsong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401798156",
+   "doi": "10.1038/s41477-024-01743-7",
+   "title": "aChIP is an efficient and sensitive ChIP-seq technique for economically important plant organs",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qing Zhang",
+    "Wen-Ying Zhong",
+    "Guangfeng Zhu",
+    "Lulu Cheng",
+    "Caijun Yin",
+    "Li Deng",
+    "Yang Yang",
+    "Zhengjing Zhang",
+    "Jinxiong Shen",
+    "Tingdong Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320711708",
+   "doi": "10.1111/pbi.14029",
+   "title": "Biotinylated Tn5 transposase‐mediated CUT &Tag efficiently profiles transcription factor‐DNA interactions in plants",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoyuan Tao",
+    "Xueying Guan",
+    "Gaojie Hong",
+    "Yuqing He",
+    "Sujuan Li",
+    "Shouli Feng",
+    "Jian Wang",
+    "Guang Chen",
+    "Fei Xu",
+    "Jiawei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411178517",
+   "doi": "10.1073/pnas.2503732122",
+   "title": "SlPLT6 controls ripening initiation and quality traits through modulation of histone acetylation and methylation in tomato",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiaoqing He",
+    "Yi Can Wu",
+    "Peng Shu",
+    "Yanpeng Yin",
+    "Heng Deng",
+    "Shiyu Ying",
+    "Mengbo Wu",
+    "Panpan Zhao",
+    "Tengbo Huang",
+    "Julien Pirrello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417519820",
+   "doi": "10.1111/pbi.70478",
+   "title": "Overexpression of Tonoplast Transporter FvMATE51 Simultaneously Increases Fruit Size and Sugar Accumulation in Strawberry",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Keru Wang",
+    "Chi Zhang",
+    "Kang Cheng",
+    "Jinying Liu",
+    "Yuying Wang",
+    "Tong Chen",
+    "Guangtong Gao",
+    "Guozheng Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318473723",
+   "doi": "10.3389/fpls.2023.1117156",
+   "title": "Abscisic acid mediated strawberry receptacle ripening involves the interplay of multiple phytohormone signaling networks",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Baijun Li",
+    "Yanna Shi",
+    "Haoran Jia",
+    "Xiaofang Yang",
+    "Yun-Fan Sun",
+    "Jiao Lu",
+    "James J. Giovannoni",
+    "Guihua Jiang",
+    "Jocelyn K. C. Rose",
+    "Kunsong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402555113",
+   "doi": "10.1111/nph.20125",
+   "title": "A simple, robust, cost‐effective, and low‐input ChIP ‐seq method for profiling histone modifications and Pol II in plants",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Danling Zhu",
+    "Yi Wen",
+    "Yifang Tan",
+    "Xi Xian Chen",
+    "Zhe Wu"
+   ]
+  }
+ ]
+}

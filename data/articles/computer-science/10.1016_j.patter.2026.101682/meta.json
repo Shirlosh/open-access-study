@@ -1,0 +1,852 @@
+{
+ "doi": "10.1016/j.patter.2026.101682",
+ "key": "10.1016_j.patter.2026.101682",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "Limitations of genomic language models for realistic sequence generation",
+ "publication_date": "2026-09-29",
+ "authors": [
+  "Alexandros Tzanakakis",
+  "Ioannis Mouratidis",
+  "Ilias Georgakopoulos‐Soares"
+ ],
+ "openalex_id": "https://openalex.org/W7214726783",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7214726783.pdf",
+ "words": 7633,
+ "fulltext_tried": [
+  "Europe PMC: Europe PMC PMC12871140 has almost no body text",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101682_bib1",
+   "doi": "",
+   "author": "Minaee",
+   "year": "2024",
+   "title": "Large language models: a survey",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101682_bib2",
+   "doi": "10.1016/j.tig.2024.11.013",
+   "author": "Benegas",
+   "year": "2025",
+   "title": "Genomic language models: opportunities and challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101682_bib3",
+   "doi": "10.1038/s41586-026-10176-5",
+   "author": "Brixi",
+   "year": "2026",
+   "title": "Genome modelling and design across all domains of life with Evo 2",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101682_bib4",
+   "doi": "10.1038/s41467-024-53759-4",
+   "author": "Shao",
+   "year": "2024",
+   "title": "A long-context language model for deciphering and generating bacteriophage genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101682_bib5",
+   "doi": "10.1371/journal.pcbi.1012975",
+   "author": "Pannu",
+   "year": "2025",
+   "title": "Dual-use capabilities of concern of biological AI models",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101682_bib6",
+   "doi": "10.1186/s12859-024-05869-5",
+   "author": "Sanabria",
+   "year": "2024",
+   "title": "Distinguishing word identity and sequence context in DNA language models",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101682_bib7",
+   "doi": "10.1038/s41746-025-01603-4",
+   "author": "Consens",
+   "year": "2025",
+   "title": "Genomic language models could transform medicine but not yet",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101682_bib8",
+   "doi": "",
+   "author": "Mathur",
+   "year": "2026",
+   "title": "Benchmarking DNA foundation models: biological blind spots in Evo2 variant-effect prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101682_bib9",
+   "doi": "",
+   "author": "Ratcliff",
+   "year": "2024",
+   "title": "Transformer model generated bacteriophage genomes are compositionally distinct from natural sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101682_bib10",
+   "doi": "10.1186/gb-2009-10-10-r108",
+   "author": "Chor",
+   "year": "2009",
+   "title": "Genomic DNA k-mer spectra: models and modalities",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101682_bib11",
+   "doi": "10.1093/nar/18.8.2163",
+   "author": "Jeffrey",
+   "year": "1990",
+   "title": "Chaos game representation of gene structure",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101682_bib12",
+   "doi": "10.1371/journal.pone.0001022",
+   "author": "Acquisti",
+   "year": "2007",
+   "title": "Nullomers: really a matter of natural selection?",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101682_bib13",
+   "doi": "10.1371/journal.pone.0164540",
+   "author": "Vergni",
+   "year": "2016",
+   "title": "Nullomers and High Order Nullomers in Genomic Sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101682_bib14",
+   "doi": "10.1186/s13059-021-02459-z",
+   "author": "Georgakopoulos-Soares",
+   "year": "2021",
+   "title": "Absent from DNA and protein: genomic characterization of nullomers and nullpeptides across functional categories and evolution",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101682_bib15",
+   "doi": "10.1093/nar/gkab139",
+   "author": "Koulouras",
+   "year": "2021",
+   "title": "Significant non-existence of sequences in genomes and proteomes",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101682_bib16",
+   "doi": "10.1038/s41576-022-00539-9",
+   "author": "Wang",
+   "year": "2023",
+   "title": "Dynamic alternative DNA structures in biology and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101682_bib17",
+   "doi": "10.1093/nar/gkag084",
+   "author": "Bochalis",
+   "year": "2026",
+   "title": "Non-B DNA structures and their contributions to genetic diversity, aging, and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101682_bib18",
+   "doi": "10.1038/s41592-021-01252-x",
+   "author": "Avsec",
+   "year": "2021",
+   "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101682_bib19",
+   "doi": "",
+   "author": "Hsieh",
+   "year": "2024",
+   "title": "RULER: what's the real context size of your long-context language models?",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101682_bib20",
+   "doi": "10.1126/science.aec2657",
+   "author": "King",
+   "year": "2026",
+   "title": "Generative design of bacteriophages with genome language models",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101682_bib21",
+   "doi": "10.1016/j.copbio.2020.11.003",
+   "author": "Lenneman",
+   "year": "2021",
+   "title": "Enhancing phage therapy through synthetic biology and genome engineering",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101682_bib22",
+   "doi": "",
+   "author": "Yin",
+   "year": "2025",
+   "title": "Iterative deep learning design of human enhancers exploits condensed sequence grammar to achieve cell-type specificity",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101682_bib23",
+   "doi": "10.1038/s42256-025-01007-9",
+   "author": "Consens",
+   "year": "2025",
+   "title": "Transformers and genome language models",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101682_bib24",
+   "doi": "",
+   "author": "Javed",
+   "year": "2025",
+   "title": "A multi-modal transformer for cell type-agnostic regulatory predictions",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101682_bib25",
+   "doi": "10.1093/nar/gkv1189",
+   "author": "O’Leary",
+   "year": "2016",
+   "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101682_bib26",
+   "doi": "10.1093/nar/gkt1030",
+   "author": "Benson",
+   "year": "2014",
+   "title": "GenBank",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101682_bib27",
+   "doi": "10.1093/bioinformatics/btx304",
+   "author": "Kokot",
+   "year": "2017",
+   "title": "KMC 3: counting and manipulating k-mer statistics",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101682_bib28",
+   "doi": "",
+   "author": "Wang",
+   "year": "2025",
+   "title": "ZSeeker: an optimized algorithm for Z-DNA detection in genomic sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101682_bib29",
+   "doi": "10.1093/nar/gkw006",
+   "author": "Bedrat",
+   "year": "2016",
+   "title": "Re-evaluation of G-quadruplex propensity with G4Hunter",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101682_bib30",
+   "doi": "10.1093/nar/gkq1170",
+   "author": "Cer",
+   "year": "2011",
+   "title": "Non-B DB: a database of predicted non-B DNA-forming motifs in mammalian genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101682_bib31",
+   "doi": "10.1093/bioinformatics/btr064",
+   "author": "Grant",
+   "year": "2011",
+   "title": "FIMO: scanning for occurrences of a given motif",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101682_bib32",
+   "doi": "10.1093/nar/gkaf1209",
+   "author": "Ovek Baydar",
+   "year": "2026",
+   "title": "JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101682_bib33",
+   "doi": "",
+   "author": "Tzanakakis",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101682_bib34",
+   "doi": "",
+   "author": "Tzanakakis",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101682_bib35",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Németh, V. (2025). Evo 2 Apptainer. Zenodo. https://doi.org/10.5281/zenodo.15194473."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2173732482",
+   "doi": "10.1093/nar/gkv1189",
+   "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nuala A. O’Leary",
+    "Matt W. Wright",
+    "James Rodney Brister",
+    "Stacy A. Ciufo",
+    "Diana E. Haddad",
+    "Richard McVeigh",
+    "Bhanu Rajput",
+    "Barbara Robbertse",
+    "Brian J. Smith-White",
+    "Danso Ako-adjei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140952049",
+   "doi": "10.1093/bioinformatics/btr064",
+   "title": "FIMO: scanning for occurrences of a given motif",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Charles E. Grant",
+    "Timothy L. Bailey",
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391766565",
+   "doi": "10.48550/arxiv.2402.06196",
+   "title": "Large Language Models: A Survey",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shervin Minaee",
+    "Tomáš Mikolov",
+    "Narjes Nikzad-Khasmakhi",
+    "Meysam Asgari-Chenaghlu",
+    "Richard Socher",
+    "Xavier Amatriain",
+    "Jianfeng Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394778349",
+   "doi": "10.52202/087200-0102",
+   "title": "RULER: What’s the Real Context Size of Your Long-Context Language Models?",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cheng-Ping Hsieh",
+    "Simeng Sun",
+    "Samuel Kriman",
+    "Shantanu Acharya",
+    "Dima Rekesh",
+    "Fei Jia",
+    "Boris Ginsburg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203588026",
+   "doi": "10.1038/s41592-021-01252-x",
+   "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Žiga Avsec",
+    "Vikram Agarwal",
+    "Daniel Visentin",
+    "Joseph R. Ledsam",
+    "Agnieszka Grabska‐Barwińska",
+    "Kyle R. Taylor",
+    "Yannis Assael",
+    "John Jumper",
+    "Pushmeet Kohli",
+    "David R. Kelley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2583363792",
+   "doi": "10.1093/bioinformatics/btx304",
+   "title": "KMC 3: counting and manipulating k -mer statistics",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marek Kokot",
+    "Maciej Długosz",
+    "Sebastian Deorowicz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129103781",
+   "doi": "10.1093/nar/18.8.2163",
+   "title": "Chaos game representation of gene structure",
+   "year": 1990,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "H. Joel Jeffrey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133517058",
+   "doi": "10.1038/s41586-026-10176-5",
+   "title": "Genome modelling and design across all domains of life with Evo 2",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Garyk Brixi",
+    "Matthew G. Durrant",
+    "Jerome Ku",
+    "Mohsen Naghipourfar",
+    "Michael Poli",
+    "Gwanggyu Sun",
+    "Greg Brockman",
+    "Daniel Chang",
+    "Alison Fanton",
+    "Gabriel A. Gonzalez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2290989326",
+   "doi": "10.1093/nar/gkw006",
+   "title": "Re-evaluation of G-quadruplex propensity with G4Hunter",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amina Bedrat",
+    "Laurent Lacroix",
+    "Jean‐Louis Mergny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4247927165",
+   "doi": "10.1093/nar/gkt1030",
+   "title": "GenBank",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "D. A. Benson",
+    "Karen Clark",
+    "Ilene Karsch‐Mizrachi",
+    "David J. Lipman",
+    "James Ostell",
+    "Eric W Sayers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416889480",
+   "doi": "10.1093/nar/gkaf1209",
+   "title": "JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Damla Ovek",
+    "Ieva Rauluševičiūtė",
+    "Dina Ruud Aronsen",
+    "Romain Blanc‐Mathieu",
+    "Ine Bonthuis",
+    "Herman De Beukelaer",
+    "Katalin Ferenc",
+    "Alice Jegou",
+    "Vipin Kumar",
+    "Roza Berhanu Lemma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112990061",
+   "doi": "10.1016/j.copbio.2020.11.003",
+   "title": "Enhancing phage therapy through synthetic biology and genome engineering",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bryan R. Lenneman",
+    "Jonas Fernbach",
+    "Martin J. Loessner",
+    "Timothy K. Lu",
+    "Samuel Kilcher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307744067",
+   "doi": "10.1038/s41576-022-00539-9",
+   "title": "Dynamic alternative DNA structures in biology and disease",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guliang Wang",
+    "Karen M. Vásquez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408387458",
+   "doi": "10.1038/s42256-025-01007-9",
+   "title": "Transformers and genome language models",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Micaela Elisa Consens",
+    "Cameron Dufault",
+    "Michael Wainberg",
+    "Duncan Forster",
+    "Mehran Karimzadeh",
+    "Hani Goodarzi",
+    "Fabian Joachim Theis",
+    "Alan M Moses",
+    "Bo Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401103147",
+   "doi": "10.1016/j.tig.2024.11.013",
+   "title": "Genomic language models: opportunities and challenges",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gonzalo Benegas",
+    "Chengzhong Ye",
+    "Carlos Albors",
+    "Jianan Canal Li",
+    "Yun S. Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7197051316",
+   "doi": "10.1126/science.aec2657",
+   "title": "Generative design of bacteriophages with genome language models",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "S. B. King",
+    "Claudia L. Driscoll",
+    "David B. Li",
+    "Daniel Guo",
+    "Aditi T. Merchant",
+    "Garyk Brixi",
+    "Max E. Wilkinson",
+    "Brian Hie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403921247",
+   "doi": "10.1038/s41467-024-53759-4",
+   "title": "A long-context language model for deciphering and generating bacteriophage genomes",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bin Shao",
+    "Jiawei Yan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410204437",
+   "doi": "10.1371/journal.pcbi.1012975",
+   "title": "Dual-use capabilities of concern of biological AI models",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jaspreet Pannu",
+    "Doni Bloomfield",
+    "Robert MacKnight",
+    "Moritz S. Hanke",
+    "Alex W Zhu",
+    "Gabe Gomes",
+    "Anita J. Cicero",
+    "Thomas V. Inglesby"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411025191",
+   "doi": "10.1016/j.cels.2025.101302",
+   "title": "Iterative deep learning design of human enhancers exploits condensed sequence grammar to achieve cell-type specificity",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christopher Yin",
+    "Sebastian M. Castillo-Hair",
+    "Gun Woo Byeon",
+    "Peter A. Bromley",
+    "Wouter R. A. Meuleman",
+    "Georg Seelig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128477782",
+   "doi": "10.1093/nar/gkag084",
+   "title": "Non-B DNA structures and their contributions to genetic diversity, aging, and disease",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eleftherios Bochalis",
+    "Irene Dereki",
+    "Guliang Wang",
+    "Argyro Sgourou",
+    "Karen M. Vásquez",
+    "Ilias Georgakopoulos‐Soares"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097160089",
+   "doi": "10.1186/gb-2009-10-10-r108",
+   "title": "Genomic DNA k-mer spectra: models and modalities",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benny Chor",
+    "D. Horn",
+    "Nick Goldman",
+    "Yaron Y. Levy",
+    "Tim Massingham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392864582",
+   "doi": "10.1186/s12859-024-05732-7",
+   "title": "NeuronBridge: an intuitive web application for neuronal morphology search across large data sets",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jody Clements",
+    "Cristian Goina",
+    "Philip M. Hubbard",
+    "Takashi Kawase",
+    "Donald J. Olbris",
+    "Hideo Otsuna",
+    "Robert Svirskas",
+    "Konrad Rokicki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406958956",
+   "doi": "10.1016/j.xgen.2025.100762",
+   "title": "A multi-modal transformer for cell type-agnostic regulatory predictions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nauman M. Javed",
+    "Thomas Weingarten",
+    "Arijit Sehanobish",
+    "Adam Roberts",
+    "Avinava Dubey",
+    "Krzysztof Choromański",
+    "B Bernstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409574103",
+   "doi": "10.1038/s41746-025-01603-4",
+   "title": "Genomic language models could transform medicine but not yet",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Micaela Elisa Consens",
+    "Ben Li",
+    "Anna R. Poetsch",
+    "Stephen Gilbert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410875509",
+   "doi": "10.1093/bib/bbaf240",
+   "title": "ZSeeker: an optimized algorithm for Z-DNA detection in genomic sequences",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guliang Wang",
+    "Ioannis Mouratidis",
+    "Kimonas Provatas",
+    "Nikol Chantzi",
+    "Michail Patsakis",
+    "Ilias Georgakopoulos‐Soares",
+    "Karen M. Vásquez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7135067115",
+   "doi": "10.64898/2026.03.10.710786",
+   "title": "Benchmarking DNA Foundation Models: Biological Blind Spots in Evo2 Variant-Effect Prediction",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vihaan Mathur",
+    "Ravi Sachidanandam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2111705979",
+   "doi": "10.1093/nar/gkq1170",
+   "title": "Non-B DB: a database of predicted non-B DNA-forming motifs in mammalian genomes",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Regina Z. Cer",
+    "Kevin H Bruce",
+    "Uma S. Mudunuri",
+    "Ming Yi",
+    "Natalia Volfovsky",
+    "Brian T. Luke",
+    "Albino Bacolla",
+    "Jack Collins",
+    "Robert M. Stephens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402520149",
+   "doi": "10.1186/s12859-024-05869-5",
+   "title": "Distinguishing word identity and sequence context in DNA language models",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Melissa Sanabria",
+    "Jonas Hirsch",
+    "Anna R. Poetsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3193943505",
+   "doi": "10.1186/s13059-021-02459-z",
+   "title": "Absent from DNA and protein: genomic characterization of nullomers and nullpeptides across functional categories and evolution",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Ofer Yizhar‐Barnea",
+    "Ioannis Mouratidis",
+    "Martin Hemberg",
+    "Nadav Ahituv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135811164",
+   "doi": "10.1093/nar/gkab139",
+   "title": "Significant non-existence of sequences in genomes and proteomes",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Grigorios Koulouras",
+    "Martin C. Frith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018650627",
+   "doi": "10.1371/journal.pone.0001022",
+   "title": "Nullomers: Really a Matter of Natural Selection?",
+   "year": 2007,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Claudia Acquisti",
+    "George H. Poste",
+    "David Curtiss",
+    "Sudhir Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2559317808",
+   "doi": "10.1371/journal.pone.0164540",
+   "title": "Nullomers and High Order Nullomers in Genomic Sequences",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Vergni",
+    "Daniele Santoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402607688",
+   "doi": "10.1093/nargab/lqae129",
+   "title": "Transformer model generated bacteriophage genomes are compositionally distinct from natural sequences",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeremy D. Ratcliff"
+   ]
+  }
+ ]
+}

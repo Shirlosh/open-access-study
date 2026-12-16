@@ -1,0 +1,673 @@
+{
+ "doi": "10.7494/opmath.202606241",
+ "key": "10.7494_opmath.202606241",
+ "field": "mathematics",
+ "journal": "Opuscula Mathematica",
+ "title": "Topological sensitivity analysis for the narrow escape problem",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Ayadi Aya",
+  "Maatoug Hassine"
+ ],
+ "openalex_id": "https://openalex.org/W7172321032",
+ "publisher": "AGH University Press",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.opuscula.agh.edu.pl/vol46/4/art/opuscula_math_4620.pdf",
+ "words": 8418,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1",
+   "doi": "10.1007/978-3-662-03282-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D.R. Adams, L.I. Hedberg, Function Spaces and Potential Theory, Springer, Berlin, 1996."
+  },
+  {
+   "n": 2,
+   "key": "2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R.A. Adams, J.J.F. Fournier, Sobolev Spaces, Academic Press, Amsterdam, 2003."
+  },
+  {
+   "n": 3,
+   "key": "3",
+   "doi": "10.1093/oso/9780199205219.001.0001",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Allaire, Numerical Analysis and Optimization: An Introduction to Mathematical Modeling and Numerical Simulation, Oxford University Press, 2007."
+  },
+  {
+   "n": 4,
+   "key": "4",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Banach, Théorie des opérations linéaires, PWN, Warszawa, 1932."
+  },
+  {
+   "n": 5,
+   "key": "5",
+   "doi": "10.1002/mma.6799",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. BenSalah, M. Hassine, Inverse source problem for a diffusion equation involving the fractional spectral Laplacian, Math. Methods Appl. Sci. 44 (2021), 917-936."
+  },
+  {
+   "n": 6,
+   "key": "6",
+   "doi": "10.1007/s11587-021-00632-x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. BenSalah, M. Hassine, Inverse source problem for a space-time fractional diffusion equation, Ricerche Mat. 73 (2024), 681-713."
+  },
+  {
+   "n": 7,
+   "key": "7",
+   "doi": "10.1007/978-0-387-70914-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, Springer, 2010."
+  },
+  {
+   "n": 8,
+   "key": "8",
+   "doi": "10.3233/asy-201635",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N. Chorfi, E. Ghezaiel, M. Hassine, Topological asymptotic analysis for a tumor identification problem, Asymptot. Anal. 123 (2020), 317-333."
+  },
+  {
+   "n": 9,
+   "key": "9",
+   "doi": "10.1007/978-3-642-02460-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Choulli, Une introduction aux problèmes inverses elliptiques et paraboliques, Springer, Berlin, 2009."
+  },
+  {
+   "n": 10,
+   "key": "10",
+   "doi": "10.1007/978-1-4612-5208-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.L. Doob, Classical Potential Theory and Its Probabilistic Counterpart, Springer, Berlin, 1984."
+  },
+  {
+   "n": 11,
+   "key": "11",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. Ghezaiel, M. Hassine, Topological sensitivity analysis based method for solving a geometry reconstruction problem, Appl. Math. E-Notes 19 (2019), 179-188."
+  },
+  {
+   "n": 12,
+   "key": "12",
+   "doi": "10.1016/j.matcom.2019.09.022",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. Ghezaiel, M. Hassine, Topological sensitivity analysis for the transient heat problem and applications, Math. Comput. Simulation 169 (2020), 26-50."
+  },
+  {
+   "n": 13,
+   "key": "13",
+   "doi": "10.1007/s00245-020-09667-2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. Ghezaiel, M. Hassine, Topological asymptotic expansion for a thermal problem, Appl. Math. Optim. 84 (2021), 955-995."
+  },
+  {
+   "n": 14,
+   "key": "14",
+   "doi": "10.1007/978-3-642-61798-0",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Gilbarg, N.S. Trudinger, Elliptic Partial Differential Equations of Second Order, Springer, Berlin, 2015."
+  },
+  {
+   "n": 15,
+   "key": "15",
+   "doi": "10.1137/1.9781611972030",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Grisvard, Elliptic Problems in Nonsmooth Domains, SIAM, Philadelphia, 2011."
+  },
+  {
+   "n": 16,
+   "key": "16",
+   "doi": "10.3233/asy-221807",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hassine, S. Chaouch, Topological asymptotic expansion for the full Navier-Stokes equations, Asymptot. Anal. 133 (2022), 91-121."
+  },
+  {
+   "n": 17,
+   "key": "17",
+   "doi": "10.3233/asy-231855",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hassine, M. Ouni, Topological sensitivity analysis for the 3D nonlinear Navier-Stokes equations, Asymptot. Anal. 135 (2023), 277-304."
+  },
+  {
+   "n": 18,
+   "key": "18",
+   "doi": "10.1186/2190-8567-1-10",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Holcman, Z. Schuss, Diffusion laws in dendritic spines, J. Math. Neurosci. 1 (2011), Art. 10."
+  },
+  {
+   "n": 19,
+   "key": "19",
+   "doi": "10.1515/crll.1860.57.1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H.L.F. von Helmholtz, Theorie der Luftschwingungen in Röhren mit offenen Enden, J. Reine Angew. Math. 57 (1860), 1-72."
+  },
+  {
+   "n": 20,
+   "key": "20",
+   "doi": "10.1007/s10955-004-5712-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Holcman, Z. Schuss, Escape through a small opening: receptor trafficking in a synaptic membrane, J. Stat. Phys. 117 (2004), 191-230."
+  },
+  {
+   "n": 21,
+   "key": "21",
+   "doi": "10.1529/biophysj.106.081935",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Holcman, A. Triller, Modeling synaptic dynamics and receptor trafficking, Biophys. J. 91 (2006), 2405-2415."
+  },
+  {
+   "n": 22,
+   "key": "22",
+   "doi": "10.3934/dcdss.2022029",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hrizi, M. BenSalah, M. Hassine, Determination of the initial density in nonlocal diffusion from final time measurements, Discrete Contin. Dyn. Syst. Ser. S 15 (2022), 1469-1498."
+  },
+  {
+   "n": 23,
+   "key": "23",
+   "doi": "10.1080/00036811.2019.1623393",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hrizi, M. Hassine, Reconstruction of contact regions in semiconductor transistors using Dirichlet-Neumann cost functional approach, Appl. Anal. 100 (2019), 893-922."
+  },
+  {
+   "n": 24,
+   "key": "24",
+   "doi": "10.1515/jiip-2020-0143",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hrizi, M. Hassine, A.A. Novotny, Imaging of mass distributions from partial domain measurement, J. Inverse Ill-Posed Probl. 30 (2022), 713-727."
+  },
+  {
+   "n": 25,
+   "key": "25",
+   "doi": "10.1007/s13540-022-00127-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Hrizi, M. Hassine, A.A. Novotny, Reconstruction of pointwise sources in a time-fractional diffusion equation, Fract. Calc. Appl. Anal. 26 (2023), 193-219."
+  },
+  {
+   "n": 26,
+   "key": "26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.D. Jackson, Classical Electrodynamics, John Wiley & Sons, New York, 1998."
+  },
+  {
+   "n": 27,
+   "key": "27",
+   "doi": "10.1007/978-3-642-65183-0",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N.S. Landkof, Foundations of Modern Potential Theory, Springer-Verlag, Berlin, 1972."
+  },
+  {
+   "n": 28,
+   "key": "28",
+   "doi": "10.5802/aif.111",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.-L. Lions, E. Magenes, Problèmes aux limites non homogènes et applications, Dunod, Paris, 1968."
+  },
+  {
+   "n": 29,
+   "key": "29",
+   "doi": "10.1016/j.jmaa.2022.126648",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Malek, M. Hassine, M. Hrizi, Singular geometry perturbation based method for shape-topology optimization in unsteady Stokes flow, J. Math. Anal. Appl. 517 (2023), 126648."
+  },
+  {
+   "n": 30,
+   "key": "30",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.-C. Nédélec, Acoustic and Electromagnetic Equations: Integral Representations for Harmonic Problems, Springer, Berlin, 2001."
+  },
+  {
+   "n": 31,
+   "key": "31",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.W.S. Rayleigh, The Theory of Sound, vol. 2, 2nd ed., Dover, New York, 1945."
+  },
+  {
+   "n": 32,
+   "key": "32",
+   "doi": "10.1007/s00446-016-0271-1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Roux, Méthodes numériques déterministes, Master Thesis, Université Pierre et Marie Curie, 2014."
+  },
+  {
+   "n": 33,
+   "key": "33",
+   "doi": "10.1073/pnas.0706599104",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Z. Schuss, A. Singer, D. Holcman, The narrow escape problem for diffusion in cellular microdomains, Proc. Natl. Acad. Sci. USA 104 (2007), 16098-16103."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1866311589",
+   "doi": "10.1007/978-3-642-61798-0",
+   "title": "Elliptic Partial Differential Equations of Second Order",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Gilbarg",
+    "Neil S. Trudinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1545761024",
+   "doi": "10.1007/978-0-387-70914-7",
+   "title": "Functional Analysis, Sobolev Spaces and Partial Differential Equations",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haïm Brézis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1522699118",
+   "doi": "10.1007/978-3-642-65183-0",
+   "title": "Foundations of Modern Potential Theory",
+   "year": 1972,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "N. S. Landkof"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1586623601",
+   "doi": "10.1137/1.9781611972030",
+   "title": "Elliptic Problems in Nonsmooth Domains",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pierre Grisvard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025453278",
+   "doi": "",
+   "title": "Théorie des opérations linéaires",
+   "year": 1932,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stefan Banach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W177735991",
+   "doi": "10.1007/978-1-4757-4393-7",
+   "title": "Acoustic and Electromagnetic Equations",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean-Claude Nédélec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1480253648",
+   "doi": "10.1007/978-3-662-03282-4",
+   "title": "Function Spaces and Potential Theory",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Adams",
+    "Lars Inge Hedberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4231127934",
+   "doi": "10.1007/978-1-4612-5208-5",
+   "title": "Classical Potential Theory and Its Probabilistic Counterpart",
+   "year": 1984,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. L. Doob"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048212809",
+   "doi": "10.1073/pnas.0706599104",
+   "title": "The narrow escape problem for diffusion in cellular microdomains",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Z. Schuss",
+    "Amit Singer",
+    "David Holcman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003843469",
+   "doi": "10.1515/crll.1860.57.1",
+   "title": "Theorie der Luftschwingungen in Röhren mit offenen Enden.",
+   "year": 1860,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hermann von Helmholtz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388311457",
+   "doi": "10.1093/oso/9780199205219.001.0001",
+   "title": "Numerical Analysis And Optimization: An introduction to mathematical modelling and numerical simulation",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Grégoire Allaire"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W572368993",
+   "doi": "10.1007/978-3-642-02460-3",
+   "title": "Une introduction aux problèmes inverses elliptiques et paraboliques",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mourad Choulli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2046088240",
+   "doi": "10.1007/s10955-004-5712-8",
+   "title": "Escape Through a Small Opening: Receptor Trafficking in a Synaptic Membrane",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Holcman",
+    "Z. Schuss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024867873",
+   "doi": "10.5802/aif.111",
+   "title": "Problèmes aux limites non homogènes. II",
+   "year": 1961,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "J. L. Lions",
+    "Enrico Magenes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2059297003",
+   "doi": "10.1529/biophysj.106.081935",
+   "title": "Modeling Synaptic Dynamics Driven by Receptor Lateral Diffusion",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David Holcman",
+    "Antoine Triller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140435774",
+   "doi": "10.1186/2190-8567-1-10",
+   "title": "Diffusion laws in dendritic spines",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David Holcman",
+    "Z. Schuss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2338820189",
+   "doi": "10.1007/s00446-016-0271-1",
+   "title": "Formal verification of mobile robot protocols",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Béatrice Bérard",
+    "Pascal Lafourcade",
+    "Laure Millet",
+    "Maria Potop-Butucaru",
+    "Yann Thierry-Mieg",
+    "Sébastien Tixeuil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3047500352",
+   "doi": "10.1002/mma.6799",
+   "title": "Inverse source problem for a diffusion equation involving the fractional spectral Laplacian",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohamed BenSalah",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3193350528",
+   "doi": "10.1007/s11587-021-00632-x",
+   "title": "Inverse source problem for a space-time fractional diffusion equation",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohamed BenSaleh",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947370755",
+   "doi": "10.1080/00036811.2019.1623393",
+   "title": "Reconstruction of contact regions in semiconductor transistors using Dirichlet-Neumann cost functional approach",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mourad Hrizi",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313556775",
+   "doi": "10.1007/s13540-022-00127-y",
+   "title": "Reconstruction of pointwise sources in a time-fractional diffusion equation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mourad Hrizi",
+    "Maatoug Hassine",
+    "Antônio André Novotny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293571836",
+   "doi": "10.1016/j.jmaa.2022.126648",
+   "title": "Singular geometry perturbation based method for shape-topology optimization in unsteady Stokes flow",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rakia Malek",
+    "Maatoug Hassine",
+    "Mourad Hrizi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011349503",
+   "doi": "10.1007/s00245-020-09667-2",
+   "title": "Topological Asymptotic Expansion for a Thermal Problem",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Emna Ghezaiel",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2977819336",
+   "doi": "10.1016/j.matcom.2019.09.022",
+   "title": "Topological sensitivity analysis based method for solving a geometry reconstruction problem",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Emna Ghezaiel",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213438288",
+   "doi": "10.3934/dcdss.2022029",
+   "title": "Determination of the initial density in nonlocal diffusion from final time measurements",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mourad Hrizi",
+    "Mohamed BenSalah",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385789872",
+   "doi": "10.3233/asy-231855",
+   "title": "Topological sensitivity analysis for the 3D nonlinear Navier–Stokes equations",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maatoug Hassine",
+    "Marwa Ouni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3092702226",
+   "doi": "10.3233/asy-201635",
+   "title": "Topological asymptotic analysis for tumor identification problem",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nejmeddine Chorfi",
+    "Emna Ghezaiel",
+    "Maatoug Hassine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4298109978",
+   "doi": "10.3233/asy-221807",
+   "title": "Topological asymptotic expansion for the full Navier–Stokes equations",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maatoug Hassine",
+    "Sana Chaouch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220690710",
+   "doi": "10.1515/jiip-2020-0143",
+   "title": "Imaging of mass distributions from partial domain measurement",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mourad Hrizi",
+    "Antônio André Novotny",
+    "Maatoug Hassine"
+   ]
+  }
+ ]
+}

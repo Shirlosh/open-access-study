@@ -1,0 +1,1451 @@
+{
+ "doi": "10.1186/s13321-026-01311-5",
+ "key": "10.1186_s13321-026-01311-5",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "ncAA-RepDistill: a chemistry-native SMILES representation for permeability prediction and local edit ranking of non-canonical cyclic peptides",
+ "publication_date": "2026-09-22",
+ "authors": [
+  "Qiule Yu",
+  "Zhixing Zhang",
+  "Xiang Li",
+  "Weihua Li",
+  "Guixia Liu",
+  "Yun Tang"
+ ],
+ "openalex_id": "https://openalex.org/W7213977454",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13821833",
+ "words": 9903,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Ding Y, Ting JP, Liu J, Al-Azzam S, Pandya P, Afshar S (2020) Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics. Amino Acids 52:1207–1226",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Rezai T, Yu B, Millhauser GL, Jacobson MP, Lokey RS (2006) Testing the conformational hypothesis of passive membrane permeability using synthetic cyclic peptide diastereomers. J Am Chem Soc 128:2510–2511",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Rezai T, Bock JE, Zhou MV, Kalyanaraman C, Lokey RS, Jacobson MP (2006) Conformational flexibility, internal hydrogen bonding, and passive membrane permeability: successful in silico prediction of the relative permeabilities of cyclic peptides. J Am Chem Soc 128:14073–14080",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. White TR, Renzelman CM, Rand AC, Rezai T, McEwen CM, Gelev VM, Turner RA, Linington RG, Leung SSF, Kalgutkar AS et al (2011) On-resin N-methylation of cyclic peptides for discovery of orally bioavailable scaffolds. Nat Chem Biol 7:810–817",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Oeller M, Kang RJD, Bolt HL, Gomes dos Santos AL, Weinmann AL, Nikitidis A, Zlatoidsky P, Su W, Czechtizky W, De Maria L et al (2023) Sequence-based prediction of the intrinsic solubility of peptides containing non-natural amino acids. Nat Commun 14:7475",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Li J, Yanagisawa K, Sugita M, Fujie T, Ohue M, Akiyama Y (2023) CycPeptMPDB: a comprehensive database of membrane permeability of cyclic peptides. J Chem Inf Model 63:2240–2250",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Fernández-Díaz R, Ochoa R, Hoang TL, Lopez V, Shields DC (2025) How to build machine learning models able to extrapolate from standard to modified peptides. J Cheminform 17:185",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Zhang T, Li H, Xi H, Stanton RV, Rotstein SH (2012) HELM: a hierarchical notation language for complex biomolecule structure representation. J Chem Inf Model 52:2796–2806",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Fox T, Bieler M, Haebel P, Ochoa R, Peters S, Weber A (2022) BILN: a human-readable line notation for complex peptides. J Chem Inf Model 62:3942–3947",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Milchevskiy YV, Kravatskaya GI, Kravatsky YV (2024) AAindexNC: estimating the physicochemical properties of non-canonical amino acids, including those derived from the PDB and PDBeChem databank. Int J Mol Sci 25:12555",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Gfeller D, Michielin O, Zoete V (2012) SwissSidechain: a molecular and structural database of non-natural sidechains. Nucleic Acids Res 41:D327–D332",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Ochoa R, Brown JB, Fox T (2023) PyPept: a python library to generate atomistic 2D and 3D representations of peptides. J Cheminform 15:79",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Feller AL, Wilke CO (2025) P2smi: a toolkit enabling SMILES generation and property analysis for noncanonical and cyclized peptides. J Open Source Softw 10:8319",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Garzon Otero D, Akbari O, Mandapati A, Bilodeau C (2026) PepFoundry: a pipeline for building machine-learning ready representations of nonstandard peptides containing cycles, non-natural residues, polymer units, and more. J Chem Inf Model 66:1264–1273",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, Smetanin N, Verkuil R, Kabeli O, Shmueli Y et al (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379:1123–1130",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Elnaggar A, Heinzinger M, Dallago C, Rehawi G, Wang Y, Jones L, Gibbs T, Feher T, Angerer C, Steinegger M et al (2022) ProtTrans: toward understanding the language of life through self-supervised learning. IEEE Trans Pattern Anal Mach Intell 44:7112–7127",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Chithrananda S, Grand G, Ramsundar B. ChemBERTa: large-scale self-supervised pretraining for molecular property prediction . arXiv 2020.",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Wang L, Wang S, Yang H, Li S, Wang X, Zhou Y, Tian S, Liu L, Bai F (2024) Conformational space profiling enhances generic molecular representation for AI‐powered ligand‐based drug discovery. Adv Sci 11:2403998",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Zhou G, Gao Z, Ding Q, Zheng H, Xu H, Wei Z, Zhang L, Ke G. Uni-Mol: a universal 3D molecular representation learning framework . ChemRxiv 2023.",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Zhang R, Wu H, Liu C, Yang Q, Xiu Y, Li K, Chen N, Wang Y, Wang Y, Gao X, Zhou F (2025) PepLand: a large-scale pre-trained peptide representation model for a comprehensive landscape of both canonical and non-canonical amino acids. Brief Bioinform 26:bbaf367",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Feller AL, Wilke CO (2025) Peptide-aware chemical language model successfully predicts membrane diffusion of cyclic peptides. J Chem Inf Model 65:571–579",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. He Y, Song X, Wan H, Zhao X (2025) Amphgt: expanding prediction of antimicrobial activity in peptides containing non-canonical amino acids using multi-view constrained heterogeneous graph transformer. BMC Biol 23:184",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Cao S, Zhu C, Mao Q, Guo J, Zhu N, Duan H (2025) Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3. Brief Bioinform 26:bbaf488",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Li Q, Daumiller D, Zuo F, Marcotte H, Pan-Hammarström Q, Bryant P. RareFold: Structure prediction and design of proteins with noncanonical amino acids. openRxiv 2025.",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Bell EW, Brown BP, Meiler J (2025) Fakerotlib: expedient noncanonical amino acid parametrization in Rosetta. J Chem Inf Model 65:8397–8404",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Zhang Q, Jiang L, Niu Y, Li Y, Chen W, Cheng J, Ding H, Chen B, Liu K, Cao J et al (2025) Machine learning-guided evolution of pyrrolysyl-tRNA synthetase for improved incorporation efficiency of diverse noncanonical amino acids. Nat Commun 16:6648",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Cao Z, Cao S, Wang L, Wang Z, Mao Q, Guo J, Duan H (2025) HighFold-MeD: a Rosetta distillation model to accelerate structure prediction of cyclic peptides with backbone N-methylation and D-amino acids. J Cheminform 17:167",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Ross J, Belgodere B, Chenthamarakshan V, Padhi I, Mroueh Y, Das P (2022) Large-scale chemical language representations capture molecular structure and properties. Nat Mach Intell 4:1256–1264",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Comeau C, Ries B, Stadelmann T, Tremblay J, Poulet S, Fröhlich U, Côté J, Boudreault PL, Derbali RM, Sarret P et al (2021) Modulation of the passive permeability of semipeptidic macrocycles: N- and C-methylations fine-tune conformation and properties. J Med Chem 64:5365–5383",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Suzek BE, Wang Y, Huang H, McGarvey PB, Wu CH (2014) Uniref clusters: a comprehensive and scalable alternative for improving sequence similarity searches. Bioinformatics 31:926–932",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. UniProt C (2023) Uniprot: the universal protein knowledgebase in 2023. Nucleic Acids Res 51:D523–D531",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Steinegger M, Söding J (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol 35:1026–1028",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Singh S, Chaudhary K, Dhanda SK, Bhalla S, Usmani SS, Gautam A, Tuknait A, Agrawal P, Mathur D, Raghava GPS (2015) SATPdb: a database of structurally annotated therapeutic peptides. Nucleic Acids Res 44:D1119–D1126",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Usmani SS, Bedi G, Samuel JS, Singh S, Kalra S, Kumar P, Ahuja AA, Sharma M, Gautam A, Raghava GPS (2017) THPdb: database of FDA-approved peptide and protein therapeutics. PLoS ONE 12:e0181748",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Gautam A, Singh H, Tyagi A, Chaudhary K, Kumar R, Kapoor P, Raghava GPS (2012) CPPsite: a curated database of cell penetrating peptides. Database (Oxford) 2012:bas015",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Liu L, Yang L, Cao S, Gao Z, Yang B, Zhang G, Zhu R, Wu D (2024) CyclicPepedia: a knowledge base of natural and synthetic cyclic peptides. Brief Bioinform 25:bbae190",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Shi G, Kang X, Dong F, Liu Y, Zhu N, Hu Y, Xu H, Lao X, Zheng H (2021) DRAMP 3.0: an enhanced comprehensive data repository of antimicrobial peptides. Nucleic Acids Res 50:D488–D496",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Pirtskhalava M, Gabrielian A, Cruz P, Griggs HL, Squires RB, Hurt DE, Grigolava M, Chubinidze M, Gogoladze G, Vishnepolsky B et al (2016) DBAASP vol 2: an enhanced database of structure and antimicrobial/cytotoxic activity of natural and synthetic peptides. Nucleic Acids Res 44:D1104-D1112",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Kaas Q, Yu R, Jin AH, Dutertre S, Craik DJ (2011) ConoServer: updated content, knowledge, and discovery tools in the conopeptide database. Nucleic Acids Res 40:D325–D330",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Gautam A, Chaudhary K, Singh S, Joshi A, Anand P, Tuknait A, Mathur D, Varshney GC, Raghava GPS (2013) Hemolytik: a database of experimentally determined hemolytic and non-hemolytic peptides. Nucleic Acids Res 42:D444–D449",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Kaur D, Arora A, Patiyal S, Raghava GPS (2023) Hmrbase2: a comprehensive database of hormones and their receptors. Hormones 22:359–366",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Kumar R, Chaudhary K, Sharma M, Nagpal G, Chauhan JS, Singh S, Gautam A, Raghava GPS (2014) AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides. Nucleic Acids Res 43:D956–D962",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Heller SR, McNaught A, Pletnev I, Stein S, Tchekhovskoi D (2015) InChI, the IUPAC international chemical identifier. J Cheminform 7:23",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser L, Polosukhin I. Attention is all you need. arXiv 2017.",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Bjerrum E. SMILES enumeration as data augmentation for neural network modeling of molecules. arXiv 2017.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Arús-Pous J, Johansson SV, Prykhodko O, Bjerrum EJ, Tyrchan C, Reymond JL, Chen H, Engkvist O (2019) Randomized SMILES strings improve the quality of molecular generative models. J Cheminform 11:71",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1311_CR1",
+   "doi": "10.1007/s00726-020-02890-9",
+   "author": "Y Ding",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Ding Y, Ting JP, Liu J, Al-Azzam S, Pandya P, Afshar S (2020) Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics. Amino Acids 52:1207–1226"
+  },
+  {
+   "n": 2,
+   "key": "1311_CR2",
+   "doi": "10.1021/ja0563455",
+   "author": "T Rezai",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Rezai T, Yu B, Millhauser GL, Jacobson MP, Lokey RS (2006) Testing the conformational hypothesis of passive membrane permeability using synthetic cyclic peptide diastereomers. J Am Chem Soc 128:2510–2511"
+  },
+  {
+   "n": 3,
+   "key": "1311_CR3",
+   "doi": "10.1021/ja063076p",
+   "author": "T Rezai",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Rezai T, Bock JE, Zhou MV, Kalyanaraman C, Lokey RS, Jacobson MP (2006) Conformational flexibility, internal hydrogen bonding, and passive membrane permeability: successful in silico prediction of the relative permeabilities of cyclic peptides. J Am Chem Soc 128:14073–14080"
+  },
+  {
+   "n": 4,
+   "key": "1311_CR4",
+   "doi": "10.1038/nchembio.664",
+   "author": "TR White",
+   "year": "2011",
+   "title": "",
+   "unstructured": "White TR, Renzelman CM, Rand AC, Rezai T, McEwen CM, Gelev VM, Turner RA, Linington RG, Leung SSF, Kalgutkar AS et al (2011) On-resin N-methylation of cyclic peptides for discovery of orally bioavailable scaffolds. Nat Chem Biol 7:810–817"
+  },
+  {
+   "n": 5,
+   "key": "1311_CR5",
+   "doi": "10.1038/s41467-023-42940-w",
+   "author": "M Oeller",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Oeller M, Kang RJD, Bolt HL, Gomes dos Santos AL, Weinmann AL, Nikitidis A, Zlatoidsky P, Su W, Czechtizky W, De Maria L et al (2023) Sequence-based prediction of the intrinsic solubility of peptides containing non-natural amino acids. Nat Commun 14:7475"
+  },
+  {
+   "n": 6,
+   "key": "1311_CR6",
+   "doi": "10.1021/acs.jcim.2c01573",
+   "author": "J Li",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Li J, Yanagisawa K, Sugita M, Fujie T, Ohue M, Akiyama Y (2023) CycPeptMPDB: a comprehensive database of membrane permeability of cyclic peptides. J Chem Inf Model 63:2240–2250"
+  },
+  {
+   "n": 7,
+   "key": "1311_CR7",
+   "doi": "10.1186/s13321-025-01115-z",
+   "author": "R Fernández-Díaz",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Fernández-Díaz R, Ochoa R, Hoang TL, Lopez V, Shields DC (2025) How to build machine learning models able to extrapolate from standard to modified peptides. J Cheminform 17:185"
+  },
+  {
+   "n": 8,
+   "key": "1311_CR8",
+   "doi": "10.1021/ci3001925",
+   "author": "T Zhang",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Zhang T, Li H, Xi H, Stanton RV, Rotstein SH (2012) HELM: a hierarchical notation language for complex biomolecule structure representation. J Chem Inf Model 52:2796–2806"
+  },
+  {
+   "n": 9,
+   "key": "1311_CR9",
+   "doi": "10.1021/acs.jcim.2c00703",
+   "author": "T Fox",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Fox T, Bieler M, Haebel P, Ochoa R, Peters S, Weber A (2022) BILN: a human-readable line notation for complex peptides. J Chem Inf Model 62:3942–3947"
+  },
+  {
+   "n": 10,
+   "key": "1311_CR10",
+   "doi": "10.3390/ijms252312555",
+   "author": "YV Milchevskiy",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Milchevskiy YV, Kravatskaya GI, Kravatsky YV (2024) AAindexNC: estimating the physicochemical properties of non-canonical amino acids, including those derived from the PDB and PDBeChem databank. Int J Mol Sci 25:12555"
+  },
+  {
+   "n": 11,
+   "key": "1311_CR11",
+   "doi": "10.1093/nar/gks991",
+   "author": "D Gfeller",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Gfeller D, Michielin O, Zoete V (2012) SwissSidechain: a molecular and structural database of non-natural sidechains. Nucleic Acids Res 41:D327–D332"
+  },
+  {
+   "n": 12,
+   "key": "1311_CR12",
+   "doi": "10.1186/s13321-023-00748-2",
+   "author": "R Ochoa",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ochoa R, Brown JB, Fox T (2023) PyPept: a python library to generate atomistic 2D and 3D representations of peptides. J Cheminform 15:79"
+  },
+  {
+   "n": 13,
+   "key": "1311_CR13",
+   "doi": "10.21105/joss.08319",
+   "author": "AL Feller",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Feller AL, Wilke CO (2025) P2smi: a toolkit enabling SMILES generation and property analysis for noncanonical and cyclized peptides. J Open Source Softw 10:8319"
+  },
+  {
+   "n": 14,
+   "key": "1311_CR14",
+   "doi": "10.1021/acs.jcim.5c02629",
+   "author": "D Garzon Otero",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Garzon Otero D, Akbari O, Mandapati A, Bilodeau C (2026) PepFoundry: a pipeline for building machine-learning ready representations of nonstandard peptides containing cycles, non-natural residues, polymer units, and more. J Chem Inf Model 66:1264–1273"
+  },
+  {
+   "n": 15,
+   "key": "1311_CR15",
+   "doi": "10.1126/science.ade2574",
+   "author": "Z Lin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, Smetanin N, Verkuil R, Kabeli O, Shmueli Y et al (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379:1123–1130"
+  },
+  {
+   "n": 16,
+   "key": "1311_CR16",
+   "doi": "10.1109/tpami.2021.3095381",
+   "author": "A Elnaggar",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Elnaggar A, Heinzinger M, Dallago C, Rehawi G, Wang Y, Jones L, Gibbs T, Feher T, Angerer C, Steinegger M et al (2022) ProtTrans: toward understanding the language of life through self-supervised learning. IEEE Trans Pattern Anal Mach Intell 44:7112–7127"
+  },
+  {
+   "n": 17,
+   "key": "1311_CR17",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chithrananda S, Grand G, Ramsundar B. ChemBERTa: large-scale self-supervised pretraining for molecular property prediction. arXiv 2020."
+  },
+  {
+   "n": 18,
+   "key": "1311_CR18",
+   "doi": "10.1002/advs.202403998",
+   "author": "L Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wang L, Wang S, Yang H, Li S, Wang X, Zhou Y, Tian S, Liu L, Bai F (2024) Conformational space profiling enhances generic molecular representation for AI‐powered ligand‐based drug discovery. Adv Sci 11:2403998"
+  },
+  {
+   "n": 19,
+   "key": "1311_CR19",
+   "doi": "10.26434/chemrxiv-2022-jjm0j-v4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhou G, Gao Z, Ding Q, Zheng H, Xu H, Wei Z, Zhang L, Ke G. Uni-Mol: a universal 3D molecular representation learning framework. ChemRxiv 2023."
+  },
+  {
+   "n": 20,
+   "key": "1311_CR20",
+   "doi": "10.1093/bib/bbaf367",
+   "author": "R Zhang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhang R, Wu H, Liu C, Yang Q, Xiu Y, Li K, Chen N, Wang Y, Wang Y, Gao X, Zhou F (2025) PepLand: a large-scale pre-trained peptide representation model for a comprehensive landscape of both canonical and non-canonical amino acids. Brief Bioinform 26:bbaf367"
+  },
+  {
+   "n": 21,
+   "key": "1311_CR21",
+   "doi": "10.1021/acs.jcim.4c01441",
+   "author": "AL Feller",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Feller AL, Wilke CO (2025) Peptide-aware chemical language model successfully predicts membrane diffusion of cyclic peptides. J Chem Inf Model 65:571–579"
+  },
+  {
+   "n": 22,
+   "key": "1311_CR22",
+   "doi": "10.1186/s12915-025-02253-4",
+   "author": "Y He",
+   "year": "2025",
+   "title": "",
+   "unstructured": "He Y, Song X, Wan H, Zhao X (2025) Amphgt: expanding prediction of antimicrobial activity in peptides containing non-canonical amino acids using multi-view constrained heterogeneous graph transformer. BMC Biol 23:184"
+  },
+  {
+   "n": 23,
+   "key": "1311_CR23",
+   "doi": "10.1093/bib/bbaf488",
+   "author": "S Cao",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Cao S, Zhu C, Mao Q, Guo J, Zhu N, Duan H (2025) Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3. Brief Bioinform 26:bbaf488"
+  },
+  {
+   "n": 24,
+   "key": "1311_CR24",
+   "doi": "10.1101/2025.05.19.654846",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Li Q, Daumiller D, Zuo F, Marcotte H, Pan-Hammarström Q, Bryant P. RareFold: Structure prediction and design of proteins with noncanonical amino acids. openRxiv 2025."
+  },
+  {
+   "n": 25,
+   "key": "1311_CR25",
+   "doi": "10.1021/acs.jcim.5c01030",
+   "author": "EW Bell",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Bell EW, Brown BP, Meiler J (2025) Fakerotlib: expedient noncanonical amino acid parametrization in Rosetta. J Chem Inf Model 65:8397–8404"
+  },
+  {
+   "n": 26,
+   "key": "1311_CR26",
+   "doi": "10.1038/s41467-025-61952-2",
+   "author": "Q Zhang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhang Q, Jiang L, Niu Y, Li Y, Chen W, Cheng J, Ding H, Chen B, Liu K, Cao J et al (2025) Machine learning-guided evolution of pyrrolysyl-tRNA synthetase for improved incorporation efficiency of diverse noncanonical amino acids. Nat Commun 16:6648"
+  },
+  {
+   "n": 27,
+   "key": "1311_CR27",
+   "doi": "10.1186/s13321-025-01111-3",
+   "author": "Z Cao",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Cao Z, Cao S, Wang L, Wang Z, Mao Q, Guo J, Duan H (2025) HighFold-MeD: a Rosetta distillation model to accelerate structure prediction of cyclic peptides with backbone N-methylation and D-amino acids. J Cheminform 17:167"
+  },
+  {
+   "n": 28,
+   "key": "1311_CR28",
+   "doi": "10.1038/s42256-022-00580-7",
+   "author": "J Ross",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Ross J, Belgodere B, Chenthamarakshan V, Padhi I, Mroueh Y, Das P (2022) Large-scale chemical language representations capture molecular structure and properties. Nat Mach Intell 4:1256–1264"
+  },
+  {
+   "n": 29,
+   "key": "1311_CR29",
+   "doi": "10.1021/acs.jmedchem.0c02036",
+   "author": "C Comeau",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Comeau C, Ries B, Stadelmann T, Tremblay J, Poulet S, Fröhlich U, Côté J, Boudreault PL, Derbali RM, Sarret P et al (2021) Modulation of the passive permeability of semipeptidic macrocycles: N- and C-methylations fine-tune conformation and properties. J Med Chem 64:5365–5383"
+  },
+  {
+   "n": 30,
+   "key": "1311_CR30",
+   "doi": "10.1093/bioinformatics/btu739",
+   "author": "BE Suzek",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Suzek BE, Wang Y, Huang H, McGarvey PB, Wu CH (2014) Uniref clusters: a comprehensive and scalable alternative for improving sequence similarity searches. Bioinformatics 31:926–932"
+  },
+  {
+   "n": 31,
+   "key": "1311_CR31",
+   "doi": "10.1093/nar/gkac1052",
+   "author": "UniProt C",
+   "year": "2023",
+   "title": "",
+   "unstructured": "UniProt C (2023) Uniprot: the universal protein knowledgebase in 2023. Nucleic Acids Res 51:D523–D531"
+  },
+  {
+   "n": 32,
+   "key": "1311_CR32",
+   "doi": "10.1038/nbt.3988",
+   "author": "M Steinegger",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Steinegger M, Söding J (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol 35:1026–1028"
+  },
+  {
+   "n": 33,
+   "key": "1311_CR33",
+   "doi": "10.1093/nar/gkv1114",
+   "author": "S Singh",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Singh S, Chaudhary K, Dhanda SK, Bhalla S, Usmani SS, Gautam A, Tuknait A, Agrawal P, Mathur D, Raghava GPS (2015) SATPdb: a database of structurally annotated therapeutic peptides. Nucleic Acids Res 44:D1119–D1126"
+  },
+  {
+   "n": 34,
+   "key": "1311_CR34",
+   "doi": "10.1371/journal.pone.0181748",
+   "author": "SS Usmani",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Usmani SS, Bedi G, Samuel JS, Singh S, Kalra S, Kumar P, Ahuja AA, Sharma M, Gautam A, Raghava GPS (2017) THPdb: database of FDA-approved peptide and protein therapeutics. PLoS ONE 12:e0181748"
+  },
+  {
+   "n": 35,
+   "key": "1311_CR35",
+   "doi": "10.1093/database/bas015",
+   "author": "A Gautam",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Gautam A, Singh H, Tyagi A, Chaudhary K, Kumar R, Kapoor P, Raghava GPS (2012) CPPsite: a curated database of cell penetrating peptides. Database (Oxford) 2012:bas015"
+  },
+  {
+   "n": 36,
+   "key": "1311_CR36",
+   "doi": "10.1093/bib/bbae190",
+   "author": "L Liu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Liu L, Yang L, Cao S, Gao Z, Yang B, Zhang G, Zhu R, Wu D (2024) CyclicPepedia: a knowledge base of natural and synthetic cyclic peptides. Brief Bioinform 25:bbae190"
+  },
+  {
+   "n": 37,
+   "key": "1311_CR37",
+   "doi": "10.1093/nar/gkab651",
+   "author": "G Shi",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Shi G, Kang X, Dong F, Liu Y, Zhu N, Hu Y, Xu H, Lao X, Zheng H (2021) DRAMP 3.0: an enhanced comprehensive data repository of antimicrobial peptides. Nucleic Acids Res 50:D488–D496"
+  },
+  {
+   "n": 38,
+   "key": "1311_CR38",
+   "doi": "10.1093/nar/gkw243",
+   "author": "M Pirtskhalava",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Pirtskhalava M, Gabrielian A, Cruz P, Griggs HL, Squires RB, Hurt DE, Grigolava M, Chubinidze M, Gogoladze G, Vishnepolsky B et al (2016) DBAASP vol 2: an enhanced database of structure and antimicrobial/cytotoxic activity of natural and synthetic peptides. Nucleic Acids Res 44:D1104-D1112"
+  },
+  {
+   "n": 39,
+   "key": "1311_CR39",
+   "doi": "10.1093/nar/gkr886",
+   "author": "Q Kaas",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Kaas Q, Yu R, Jin AH, Dutertre S, Craik DJ (2011) ConoServer: updated content, knowledge, and discovery tools in the conopeptide database. Nucleic Acids Res 40:D325–D330"
+  },
+  {
+   "n": 40,
+   "key": "1311_CR40",
+   "doi": "10.1093/nar/gkt1008",
+   "author": "A Gautam",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Gautam A, Chaudhary K, Singh S, Joshi A, Anand P, Tuknait A, Mathur D, Varshney GC, Raghava GPS (2013) Hemolytik: a database of experimentally determined hemolytic and non-hemolytic peptides. Nucleic Acids Res 42:D444–D449"
+  },
+  {
+   "n": 41,
+   "key": "1311_CR41",
+   "doi": "10.1007/s42000-023-00455-5",
+   "author": "D Kaur",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kaur D, Arora A, Patiyal S, Raghava GPS (2023) Hmrbase2: a comprehensive database of hormones and their receptors. Hormones 22:359–366"
+  },
+  {
+   "n": 42,
+   "key": "1311_CR42",
+   "doi": "10.1093/nar/gku1141",
+   "author": "R Kumar",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Kumar R, Chaudhary K, Sharma M, Nagpal G, Chauhan JS, Singh S, Gautam A, Raghava GPS (2014) AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides. Nucleic Acids Res 43:D956–D962"
+  },
+  {
+   "n": 43,
+   "key": "1311_CR43",
+   "doi": "10.1186/s13321-015-0068-4",
+   "author": "SR Heller",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Heller SR, McNaught A, Pletnev I, Stein S, Tchekhovskoi D (2015) InChI, the IUPAC international chemical identifier. J Cheminform 7:23"
+  },
+  {
+   "n": 44,
+   "key": "1311_CR44",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser L, Polosukhin I. Attention is all you need. arXiv 2017."
+  },
+  {
+   "n": 45,
+   "key": "1311_CR45",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bjerrum E. SMILES enumeration as data augmentation for neural network modeling of molecules. arXiv 2017."
+  },
+  {
+   "n": 46,
+   "key": "1311_CR46",
+   "doi": "10.1186/s13321-019-0393-0",
+   "author": "J Arús-Pous",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Arús-Pous J, Johansson SV, Prykhodko O, Bjerrum EJ, Tyrchan C, Reymond JL, Chen H, Engkvist O (2019) Randomized SMILES strings improve the quality of molecular generative models. J Cheminform 11:71"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "Niki Jitendra Parmar",
+    "Jakob Uszkoreit",
+    "Llion Jones",
+    "Aidan N. Gomez",
+    "Łukasz Kaiser",
+    "Illia Polosukhin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309506674",
+   "doi": "10.1093/nar/gkac1052",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alex G. Bateman",
+    "Maria Jesus Martin",
+    "Sandra E. Orchard",
+    "Michele Magrane",
+    "Shadab Ahmad",
+    "Emanuele Alpi",
+    "Emily Bowler-Barnett",
+    "Ramona Britto",
+    "Hema Bye‐A‐Jee",
+    "Austra Cukura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327550249",
+   "doi": "10.1126/science.ade2574",
+   "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zeming Lin",
+    "Halil Akin",
+    "Roshan Rao",
+    "Brian Hie",
+    "Zhongkai Zhu",
+    "Wenting Lu",
+    "Nikita Smetanin",
+    "Robert Verkuil",
+    "Ori Kabeli",
+    "Yaniv Shmueli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950954328",
+   "doi": "10.1038/nbt.3988",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Steinegger",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177500196",
+   "doi": "10.1109/tpami.2021.3095381",
+   "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ahmed Elnaggar",
+    "Michael Heinzinger",
+    "Christian Dallago",
+    "Ghalia Rehawi",
+    "Yu Wang",
+    "Llion Jones",
+    "Tom Gibbs",
+    "T. Fehér",
+    "Christoph M. Angerer",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102461176",
+   "doi": "10.1093/bioinformatics/btu739",
+   "title": "UniRef clusters: a comprehensive and scalable alternative for improving sequence similarity searches",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Barış Ethem Süzek",
+    "Yuqi Wang",
+    "Hongzhan Huang",
+    "Peter B. McGarvey",
+    "Cathy H. Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093934881",
+   "doi": "10.48550/arxiv.2010.09885",
+   "title": "ChemBERTa: Large-Scale Self-Supervised Pretraining for Molecular Property Prediction",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Seyone Chithrananda",
+    "Gabriel Grand",
+    "Bharath Ramsundar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1508604947",
+   "doi": "10.1186/s13321-015-0068-4",
+   "title": "InChI, the IUPAC International Chemical Identifier",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephen R. Heller",
+    "Alan D. Mcnaught",
+    "И. В. Плетнев",
+    "Stephen E. Stein",
+    "Dmitrii V. Tchekhovskoi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313485929",
+   "doi": "10.1038/s42256-022-00580-7",
+   "title": "Large-scale chemical language representations capture molecular structure and properties",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jerret Ross",
+    "Brian M. Belgodere",
+    "Vijil Chenthamarakshan",
+    "Inkit Padhi",
+    "Youssef Mroueh",
+    "Payel Das"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323304388",
+   "doi": "10.26434/chemrxiv-2022-jjm0j-v4",
+   "title": "Uni-Mol: A Universal 3D Molecular Representation Learning Framework",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gengmo Zhou",
+    "Zhifeng Gao",
+    "Qiankun Ding",
+    "Hang Zheng",
+    "Hongteng Xu",
+    "Zhewei Wei",
+    "Linfeng Zhang",
+    "Guolin Ke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045093121",
+   "doi": "10.1021/ja0563455",
+   "title": "Testing the Conformational Hypothesis of Passive Membrane Permeability Using Synthetic Cyclic Peptide Diastereomers",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Taha Rezai",
+    "Bin Yu",
+    "Glenn L. Millhauser",
+    "Matthew P. Jacobson",
+    "R. Scott Lokey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2604296437",
+   "doi": "10.48550/arxiv.1703.07076",
+   "title": "SMILES Enumeration as Data Augmentation for Neural Network Modeling of Molecules",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Esben Jannik Bjerrum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2739980134",
+   "doi": "10.1371/journal.pone.0181748",
+   "title": "THPdb: Database of FDA-approved peptide and protein therapeutics",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Salman Sadullah Usmani",
+    "Gursimran Bedi",
+    "Jesse S. Samuel",
+    "Sandeep Singh",
+    "Sourav Kalra",
+    "Pawan Kumar",
+    "Anjuman Arora Ahuja",
+    "Meenu Sharma",
+    "Ankur Gautam",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2136359146",
+   "doi": "10.1021/ja063076p",
+   "title": "Conformational Flexibility, Internal Hydrogen Bonding, and Passive Membrane Permeability: Successful in Silico Prediction of the Relative Permeabilities of Cyclic Peptides",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Taha Rezai",
+    "Jonathan E. Bock",
+    "Mai V. Zhou",
+    "Chakrapani Kalyanaraman",
+    "R. Scott Lokey",
+    "Matthew P. Jacobson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050991123",
+   "doi": "10.1038/nchembio.664",
+   "title": "On-resin N-methylation of cyclic peptides for discovery of orally bioavailable scaffolds",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tina R. White",
+    "Chad M. Renzelman",
+    "Arthur C Rand",
+    "Taha Rezai",
+    "Cayla M. McEwen",
+    "Vladimir Gelev",
+    "Rushia A. Turner",
+    "Roger G. Linington",
+    "Siegfried S. F. Leung",
+    "Amit S.S. Kalgutkar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2989615256",
+   "doi": "10.1186/s13321-019-0393-0",
+   "title": "Randomized SMILES strings improve the quality of molecular generative models",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Josep Arús‐Pous",
+    "Simon Johansson",
+    "Oleksii Prykhodko",
+    "Esben Jannik Bjerrum",
+    "Christian Tyrchan",
+    "Jean‐Louis Reymond",
+    "Hongming Chen",
+    "Ola Engkvist"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163545771",
+   "doi": "10.1093/nar/gkr886",
+   "title": "ConoServer: updated content, knowledge, and discovery tools in the conopeptide database",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Quentin Kaas",
+    "Rilei Yu",
+    "Aihua H. Jin",
+    "Sébastien Dutertre",
+    "David J. Craik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3188372451",
+   "doi": "10.1093/nar/gkab651",
+   "title": "DRAMP 3.0: an enhanced comprehensive data repository of antimicrobial peptides",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guobang Shi",
+    "Xinyue Kang",
+    "Fanyi Dong",
+    "Yanchao Liu",
+    "Ning Zhu",
+    "Yuxuan Hu",
+    "Hanmei Xu",
+    "Xingzhen Lao",
+    "Heng Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1931581539",
+   "doi": "10.1093/nar/gkv1114",
+   "title": "SATPdb: a database of structurally annotated therapeutic peptides",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sandeep Singh",
+    "Kumardeep Chaudhary",
+    "Sandeep Kumar Dhanda",
+    "Sherry Bhalla",
+    "Salman Sadullah Usmani",
+    "Ankur Gautam",
+    "Abhishek Tuknait",
+    "Piyush Agrawal",
+    "Deepika Dayal Mathur",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087613416",
+   "doi": "10.1007/s00726-020-02890-9",
+   "title": "Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yun Ding",
+    "Joey Paolo Ting",
+    "Jinsha Liu",
+    "Shams Al-Azzam",
+    "Priyanka Pandya",
+    "Sepideh Afshar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327694659",
+   "doi": "10.1021/acs.jcim.2c01573",
+   "title": "CycPeptMPDB: A Comprehensive Database of Membrane Permeability of Cyclic Peptides",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jianan Li",
+    "Keisuke Yanagisawa",
+    "Masatake Sugita",
+    "Takuya Fujie",
+    "Masahito Ohue",
+    "Yutaka Akiyama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406182978",
+   "doi": "10.1021/acs.jcim.4c01441",
+   "title": "Peptide-Aware Chemical Language Model Successfully Predicts Membrane Diffusion of Cyclic Peptides",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron L. Feller",
+    "Claus O. Wilke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2222575139",
+   "doi": "10.1093/nar/gkv1174",
+   "title": "DBAASP v.2: an enhanced database of structure and antimicrobial/cytotoxic activity of natural and synthetic peptides",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Malak Pirtskhalava",
+    "Andrei E. Gabrielian",
+    "Phillip Cruz",
+    "Hannah L. Griggs",
+    "R. Burke Squires",
+    "Darrell E. Hurt",
+    "Maia Grigolava",
+    "Mindia Chubinidze",
+    "George Gogoladze",
+    "Boris Vishnepolsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104817695",
+   "doi": "10.1093/nar/gku1141",
+   "title": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ravi Kumar",
+    "Kumardeep Chaudhary",
+    "Minakshi Sharma",
+    "Gandharva Nagpal",
+    "Jagat Singh Chauhan",
+    "Sandeep Singh",
+    "Ankur Gautam",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2077799814",
+   "doi": "10.1093/database/bas015",
+   "title": "CPPsite: a curated database of cell penetrating peptides",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ankur Gautam",
+    "Harinder Singh",
+    "Atul Kumar Tyagi",
+    "Kumardeep Chaudhary",
+    "Rahul Kumar",
+    "Pallavi Kapoor",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2080614447",
+   "doi": "10.1093/nar/gkt1008",
+   "title": "Hemolytik: a database of experimentally determined hemolytic and non-hemolytic peptides",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ankur Gautam",
+    "Kumardeep Chaudhary",
+    "Sandeep Singh",
+    "Anshika Joshi",
+    "Priya Anand",
+    "Abhishek Tuknait",
+    "Deepika Dayal Mathur",
+    "Grish Chandra Varshney",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072953968",
+   "doi": "10.1093/nar/gks991",
+   "title": "SwissSidechain: a molecular and structural database of non-natural sidechains",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Gfeller",
+    "Olivier Alain Michielin",
+    "Vincent Zoete"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396229594",
+   "doi": "10.1093/bib/bbae190",
+   "title": "CyclicPepedia: a knowledge base of natural and synthetic cyclic peptides",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei Liu",
+    "Liu Yang",
+    "Suqi Cao",
+    "Zhigang Gao",
+    "Bin Yang",
+    "Guoqing Zhang",
+    "Ruixin Zhu",
+    "Dingfeng Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412825742",
+   "doi": "10.1093/bib/bbaf367",
+   "title": "PepLand: a large-scale pre-trained peptide representation model for a comprehensive landscape of both canonical and non-canonical amino acids",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ruochi Zhang",
+    "Haoran Wu",
+    "Chang Liu",
+    "Qian Yang",
+    "Yuting Xiu",
+    "Kewei Li",
+    "Ningning Chen",
+    "Yu Wang",
+    "Yan Wang",
+    "Xin Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410700952",
+   "doi": "10.1101/2025.05.19.654846",
+   "title": "RareFold: Structure Prediction and Design of Proteins with Noncanonical Amino Acids",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qiuzhen Li",
+    "Diandra Daumiller",
+    "Fanglei Zuo",
+    "Harold Marcotte",
+    "Qiang Pan-Hammarström",
+    "Patrick Bryant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414382530",
+   "doi": "10.1093/bib/bbaf488",
+   "title": "Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sen Cao",
+    "Cheng Zhu",
+    "Qingyi Mao",
+    "Jingjing Guo",
+    "Ning Zhu",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7123655141",
+   "doi": "10.1021/acs.jcim.5c02629",
+   "title": "PepFoundry: A Pipeline for Building Machine-Learning Ready Representations of Nonstandard Peptides Containing Cycles, Non-natural Residues, Polymer Units, and More",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "D. Otero",
+    "Omid Akbari",
+    "Aneesh Mandapati",
+    "Camille Bilodeau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083224653",
+   "doi": "10.1021/ci3001925",
+   "title": "HELM: A Hierarchical Notation Language for Complex Biomolecule Structure Representation",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tianhong Zhang",
+    "Hongli Li",
+    "Hualin Simon Xi",
+    "Robert V. Stanton",
+    "Sergio H. Rotstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388750755",
+   "doi": "10.1038/s41467-023-42940-w",
+   "title": "Sequence-based prediction of the intrinsic solubility of peptides containing non-natural amino acids",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marc Oeller",
+    "Ryan J. D. Kang",
+    "Hannah L. Bolt",
+    "Ana L. Gomes dos Santos",
+    "Annika Langborg Weinmann",
+    "Antonios Nikitidis",
+    "Pavol Zlatoidský",
+    "Wu Su",
+    "Werngard Czechtizky",
+    "Leonardo De Maria"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402007131",
+   "doi": "10.1002/advs.202403998",
+   "title": "Conformational Space Profiling Enhances Generic Molecular Representation for AI‐Powered Ligand‐Based Drug Discovery",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lin Wang",
+    "Shihang Wang",
+    "Hao Yang",
+    "Shiwei Li",
+    "Xinyu Wang",
+    "Yongqi Zhou",
+    "Siyuan Tian",
+    "Lu Liu",
+    "Fang Bai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411857860",
+   "doi": "10.1186/s12915-025-02253-4",
+   "title": "AmpHGT: expanding prediction of antimicrobial activity in peptides containing non-canonical amino acids using multi-view constrained heterogeneous graph transformer",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongcheng He",
+    "Xu Song",
+    "Hongping Wan",
+    "Xinghong Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412521318",
+   "doi": "10.1038/s41467-025-61952-2",
+   "title": "Machine learning-guided evolution of pyrrolysyl-tRNA synthetase for improved incorporation efficiency of diverse noncanonical amino acids",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qunfeng Zhang",
+    "Ling Jiang",
+    "Yadan Niu",
+    "Yujie Li",
+    "Wanyi Chen",
+    "Jingxi Cheng",
+    "Haote Ding",
+    "Binbin Chen",
+    "Ke Liu",
+    "Jiawen Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4236867679",
+   "doi": "10.1093/nar/gkw243",
+   "title": "DBAASP v.2: an enhanced database of structure and antimicrobial/cytotoxic activity of natural and synthetic peptides",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Malak Pirtskhalava",
+    "Andrei E. Gabrielian",
+    "Phillip Cruz",
+    "Hannah L. Griggs",
+    "R. Burke Squires",
+    "Darrell E. Hurt",
+    "Maia Grigolava",
+    "Mindia Chubinidze",
+    "George Gogoladze",
+    "Boris Vishnepolsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416756970",
+   "doi": "10.1186/s13321-025-01115-z",
+   "title": "How to build machine learning models able to extrapolate from standard to modified peptides",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Raúl Fernández-Díaz",
+    "Rodrigo Ochoa",
+    "Thanh Lam Hoang",
+    "Vanessa López",
+    "Denis C. Shields"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386636681",
+   "doi": "10.1186/s13321-023-00748-2",
+   "title": "pyPept: a python library to generate atomistic 2D and 3D representations of peptides",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rodrigo Ochoa",
+    "J. B. Brown",
+    "Thomas Fox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379928157",
+   "doi": "10.1007/s42000-023-00455-5",
+   "title": "Hmrbase2: a comprehensive database of hormones and their receptors",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dashleen Kaur",
+    "Akanksha Arora",
+    "Sumeet Patiyal",
+    "Gajendra P. S. Raghava"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292361108",
+   "doi": "10.1021/acs.jcim.2c00703",
+   "title": "BILN: A Human-Readable Line Notation for Complex Peptides",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas Fox",
+    "Michael Bieler",
+    "Peter Haebel",
+    "Rodrigo Ochoa",
+    "Stefan Peters",
+    "Alexander Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417149203",
+   "doi": "10.21105/joss.08319",
+   "title": "p2smi: A toolkit enabling SMILES generation and property analysis for noncanonical and cyclized peptides",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Aaron L. Feller",
+    "Claus O. Wilke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413108932",
+   "doi": "10.1021/acs.jcim.5c01030",
+   "title": "FakeRotLib: Expedient Noncanonical Amino Acid Parametrization in Rosetta",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eric W. Bell",
+    "Benjamin P. Brown",
+    "Jens Meiler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416071068",
+   "doi": "10.1186/s13321-025-01111-3",
+   "title": "HighFold-MeD: a Rosetta distillation model to accelerate structure prediction of cyclic peptides with backbone N-methylation and d-amino acids",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhigang Cao",
+    "Sen Cao",
+    "Linghong Wang",
+    "Zhiguo Wang",
+    "Qingyi Mao",
+    "Jingjing Guo",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137751499",
+   "doi": "10.1021/acs.jmedchem.0c02036",
+   "title": "Modulation of the Passive Permeability of Semipeptidic Macrocycles: N- and C-Methylations Fine-Tune Conformation and Properties",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christian Comeau",
+    "Benjamin Ries",
+    "Thomas Stadelmann",
+    "Jacob Tremblay",
+    "Sylvain Poulet",
+    "Ulrike Froehlich",
+    "Jérôme Côté",
+    "Pierre‐Luc Boudreault",
+    "Rabeb Mouna Derbali",
+    "Philippe Sarret"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404610954",
+   "doi": "10.3390/ijms252312555",
+   "title": "AAindexNC: Estimating the Physicochemical Properties of Non-Canonical Amino Acids, Including Those Derived from the PDB and PDBeChem Databank",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yury V. Milchevskiy",
+    "Galina I. Kravatskaya",
+    "Yuri V. Kravatsky"
+   ]
+  }
+ ]
+}

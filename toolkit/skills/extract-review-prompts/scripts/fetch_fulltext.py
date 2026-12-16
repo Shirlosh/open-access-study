@@ -3,13 +3,17 @@
 Publishers block ordinary scripted downloads (403), even for open-access articles,
 but most offer a text-and-data-mining (TDM) route. This module tries, in order:
 
-  1. Europe PMC (free, no key) - life-science articles with a PMC copy
-  2. the publisher's own TDM API, when we have one for that publisher:
+  1. Europe PMC (free, no key) - life-science articles with a PMC copy; structured XML,
+     so it stays before the paid PDF route
+  2. OpenAlex content (content.openalex.org) - OpenAlex's own cached OA PDF;
+     OPENALEX_API_KEY, $0.01 per file; covers most of our selected articles
+  3. the publisher's own TDM API, when we have one for that publisher:
        Elsevier  -> ELSEVIER_API_KEY in .env (free, https://dev.elsevier.com)
        Wiley     -> WILEY_TDM_TOKEN in .env (free for researchers, Wiley TDM page)
-  3. the text-mining links the publisher registers in Crossref (XML first, then PDF)
-  4. the open-access PDF links in OpenAlex
-  5. other PDF links in Crossref, only for CC-licensed open-access articles
+       Springer  -> SPRINGER_API_KEY in .env (free, https://dev.springernature.com; OA articles only)
+  4. the text-mining links the publisher registers in Crossref (XML first, then PDF)
+  5. the open-access PDF links in OpenAlex
+  6. other PDF links in Crossref, only for CC-licensed open-access articles
 
 Keys are read from the environment (.env, loaded by the caller). They are never printed.
 
@@ -31,7 +35,7 @@ import urllib.request
 # An honest identity: say what we are. Never pretend to be a browser.
 UA = "ai-open-access-study/1.0 (academic text-mining research script)"
 
-ELSEVIER_MEMBER, WILEY_MEMBER = "78", "311"
+ELSEVIER_MEMBER, WILEY_MEMBER, SPRINGER_MEMBER = "78", "311", "297"
 
 
 def _get(url, headers=None, timeout=60):
@@ -45,7 +49,7 @@ def _get(url, headers=None, timeout=60):
                 time.sleep(3 * (i + 1))
                 continue
             return e.code, b"", ""
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, OSError):  # OSError covers socket.timeout on Python 3.9
             if i == 2:
                 return 0, b"", ""
             time.sleep(3)
@@ -61,6 +65,25 @@ def _is_jats(b):
 
 # ---------- routes ----------
 
+def openalex_content(doi, work):
+    """OpenAlex's own cached copy of the OA PDF (content.openalex.org). Costs $0.01 per file
+    from the OPENALEX_API_KEY budget; served by OpenAlex, so publisher bot blocks don't apply."""
+    wid = ((work or {}).get("id") or "").rsplit("/", 1)[-1]
+    if not wid:
+        return None, "no OpenAlex id"
+    if not ((work or {}).get("has_content") or {}).get("pdf"):
+        return None, "OpenAlex has no cached PDF"
+    key = os.environ.get("OPENALEX_API_KEY")
+    if not key:
+        return None, "needs OPENALEX_API_KEY in .env"
+    st, b, _ = _get(f"https://content.openalex.org/works/{wid}.pdf?api_key={urllib.parse.quote(key)}", timeout=120)
+    if st == 200 and _is_pdf(b):
+        return ("pdf", b, f"OpenAlex content {wid}.pdf"), "ok"
+    if st in (402, 429):
+        return None, f"HTTP {st} (OpenAlex daily budget used up? run again later)"
+    return None, f"HTTP {st}" + (" (not a PDF)" if st == 200 else "")
+
+
 def europepmc(doi, work):
     pmcid = ((work or {}).get("ids") or {}).get("pmcid")
     if not pmcid:
@@ -68,6 +91,9 @@ def europepmc(doi, work):
     pmc = "PMC" + pmcid.rstrip("/").rsplit("/", 1)[-1].replace("PMC", "")
     st, b, _ = _get(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmc}/fullTextXML")
     if st == 200 and _is_jats(b):
+        body = b[b.find(b"<body"):b.find(b"</body>")]
+        if len(body.split()) < 1500:  # abstract-only or partial record: try the next route
+            return None, f"Europe PMC {pmc} has almost no body text"
         return ("jats", b, f"Europe PMC {pmc}"), "ok"
     return None, f"HTTP {st}"
 
@@ -100,6 +126,22 @@ def wiley(doi, work, member):
     if st == 200 and _is_pdf(b):
         return ("pdf", b, "Wiley TDM API"), "ok"
     return None, f"Wiley TDM API HTTP {st}"
+
+
+def springer_oa(doi, work, member):
+    """Springer Nature Open Access API: JATS XML of their OA articles (BMC, SpringerOpen, Nature OA)."""
+    if member != SPRINGER_MEMBER:
+        return None, "not Springer Nature"
+    key = os.environ.get("SPRINGER_API_KEY")
+    if not key:
+        return None, "needs SPRINGER_API_KEY in .env (free key from https://dev.springernature.com)"
+    st, b, _ = _get("https://api.springernature.com/openaccess/jats?" + urllib.parse.urlencode({"q": f"doi:{doi}", "api_key": key}))
+    if st != 200:
+        return None, f"Springer OA API HTTP {st}" + (" (key not accepted)" if st in (401, 403) else "")
+    i, j = b.find(b"<article"), b.rfind(b"</article>")
+    if i >= 0 and j > i and _is_jats(b[i:j + 10]):
+        return ("jats", b[i:j + 10], "Springer Nature Open Access API"), "ok"
+    return None, "Springer OA API has no full text for this DOI"
 
 
 def crossref_tdm(doi, work, member, links):
@@ -165,8 +207,10 @@ def fetch(doi, work=None):
     """Try every route in order; return (result or None, publisher, tried)."""
     member, publisher, links = crossref_info(doi)
     routes = [("Europe PMC", lambda: europepmc(doi, work)),
+              ("OpenAlex content", lambda: openalex_content(doi, work)),
               ("Elsevier API", lambda: elsevier(doi, work, member)),
               ("Wiley TDM", lambda: wiley(doi, work, member)),
+              ("Springer OA API", lambda: springer_oa(doi, work, member)),
               ("Crossref TDM links", lambda: crossref_tdm(doi, work, member, links)),
               ("OpenAlex OA PDF", lambda: openalex_pdf(doi, work)),
               ("Crossref PDF link (CC OA)", lambda: crossref_oa_pdf(doi, work, member, links))]

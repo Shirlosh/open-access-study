@@ -1,0 +1,1643 @@
+{
+ "doi": "10.26599/cvm.2025.9450483",
+ "key": "10.26599_cvm.2025.9450483",
+ "field": "computer-science",
+ "journal": "Computational Visual Media",
+ "title": "StyTips: Towards High-Quality, Efficient, and Controllable Style Transfer via Transformer Filtering Prompts",
+ "publication_date": "2026-08-03",
+ "authors": [
+  "Ying Hu",
+  "Chenyi Zhuang",
+  "Pan Gao",
+  "Chuan Yan",
+  "Jie Qin"
+ ],
+ "openalex_id": "https://openalex.org/W7172274809",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 12689,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "10.1109/tcsvt.2021.3078560",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.1609/aaai.v38i7.28529",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "10.1109/cvpr.2016.265",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.1145/383259.383296",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "10.48550/arxiv.1603.08155",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "",
+   "author": "Chen",
+   "year": "2016",
+   "title": "Fast patch-based style transfer of arbitrary style",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "10.1109/cvpr.2017.437",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "10.5244/c.31.114",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "",
+   "author": "Seo",
+   "year": "2016",
+   "title": "Real-time style transfer for video",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "10.1109/cvpr.2017.745",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "10.1145/3451270",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.1109/iccv.2017.167",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.1609/aaai.v34i04.5862",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.1109/cvpr.2018.00858",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "",
+   "author": "Xu",
+   "year": "2018",
+   "title": "Learning from multi-domain artistic images for arbitrary style transfer",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.1109/tcsvt.2023.3300906",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "10.1504/ijcsyse.2019.098418",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "",
+   "author": "Li",
+   "year": "2017",
+   "title": "Advances in neural information processing systems",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "",
+   "author": "Risser",
+   "year": "2017",
+   "title": "Stable and controllable neural texture synthesis and style transfer using histogram losses",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "10.1109/cvpr52688.2022.00787",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "10.24963/ijcai.2017/310",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "10.1109/cvpr46437.2021.00926",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "10.1109/cvpr46437.2021.00092",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "10.1109/cvpr52688.2022.01104",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "10.1109/cvpr52729.2023.01755",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.1109/cvpr52688.2022.01042",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.1109/cvpr52729.2023.00978",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "",
+   "author": "Kwon",
+   "year": "2022",
+   "title": "Diffusion-based image translation using disentangled style and content representation",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.1109/cvpr52733.2024.00840",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.1007/978-3-030-01219-9_28",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "10.1109/iccv.2019.00913",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "ref32",
+   "doi": "10.1109/wacv51458.2022.00303",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "ref33",
+   "doi": "10.1109/tip.2022.3149237",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "ref34",
+   "doi": "10.1109/tip.2020.2969081",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "ref35",
+   "doi": "10.1145/3394171.3414015",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "ref36",
+   "doi": "10.1109/iccv48922.2021.00658",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "ref37",
+   "doi": "10.1109/cvpr.2019.00156",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "ref38",
+   "doi": "10.1109/cvpr52729.2023.00576",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "ref39",
+   "doi": "",
+   "author": "Chen",
+   "year": "2021",
+   "title": "Artistic style transfer with internal-external learning and contrastive learning",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "ref40",
+   "doi": "10.1145/3605548",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "ref41",
+   "doi": "10.1145/3422622",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "ref42",
+   "doi": "",
+   "author": "Mirza",
+   "year": "2014",
+   "title": "Conditional generative adversarial nets",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "ref43",
+   "doi": "10.1109/cvpr.2017.632",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "ref44",
+   "doi": "10.1109/iccv.2017.244",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "ref45",
+   "doi": "10.1109/cvpr.2018.00916",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "ref46",
+   "doi": "10.1109/cvpr.2019.00453",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "ref47",
+   "doi": "10.1007/s11263-024-02168-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "ref48",
+   "doi": "10.1007/978-3-031-73202-7_25",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "ref49",
+   "doi": "",
+   "author": "Baranchuk",
+   "year": "2021",
+   "title": "Label-efficient semantic segmentation with diffusion models",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "ref50",
+   "doi": "10.1109/cvpr52729.2023.00582",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "ref51",
+   "doi": "",
+   "author": "Couairon",
+   "year": "2022",
+   "title": "DiffEdit: Diffusion-based semantic image editing with mask guidance",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "ref52",
+   "doi": "10.1109/iccv51070.2023.02078",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "ref53",
+   "doi": "10.1109/cvpr52733.2024.00823",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "ref54",
+   "doi": "10.1109/cvpr52733.2024.00662",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "ref55",
+   "doi": "10.48550/arxiv.1706.03762",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "ref56",
+   "doi": "",
+   "author": "Han",
+   "year": "2021",
+   "title": "Advances in neural information processing systems",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "ref57",
+   "doi": "",
+   "author": "Kitaev",
+   "year": "2020",
+   "title": "Reformer: The efficient transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "ref58",
+   "doi": "",
+   "author": "Parmar",
+   "year": "2018",
+   "title": "Image transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "ref59",
+   "doi": "",
+   "author": "Dosovitskiy",
+   "year": "2020",
+   "title": "An image is worth 16×16 words: Transformers for image recognition at scale",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "ref60",
+   "doi": "10.1109/iccv48922.2021.00986",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "ref61",
+   "doi": "10.1109/cvpr52688.2022.01170",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "ref62",
+   "doi": "10.18653/v1/2021.emnlp-main.243",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "ref63",
+   "doi": "10.1007/978-3-031-19827-4_41",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "ref64",
+   "doi": "10.1109/cvpr.2019.00603",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "ref65",
+   "doi": "10.1007/978-3-319-10602-1_48",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "ref66",
+   "doi": "10.2308/iace-50038",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "ref67",
+   "doi": "",
+   "author": "Krawetz",
+   "year": "2013",
+   "title": "The Hacker Factor Blog",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "ref68",
+   "doi": "10.1109/cvpr.2017.296",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "ref69",
+   "doi": "10.1145/3450525",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "ref70",
+   "doi": "10.1109/cvpr.2017.36",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "Niki Jitendra Parmar",
+    "Jakob Uszkoreit",
+    "Llion Jones",
+    "Aidan N. Gomez",
+    "Łukasz Kaiser",
+    "Illia Polosukhin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094502228",
+   "doi": "10.48550/arxiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1861492603",
+   "doi": "10.1007/978-3-319-10602-1_48",
+   "title": "Microsoft COCO: Common Objects in Context",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tsung-Yi Lin",
+    "Michael Maire",
+    "Serge Belongie",
+    "James H. Hays",
+    "Pietro Perona",
+    "Deva Ramanan",
+    "Piotr Dollár",
+    "C. Lawrence Zitnick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138516171",
+   "doi": "10.1109/iccv48922.2021.00986",
+   "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ze Liu",
+    "Yutong Lin",
+    "Yue Cao",
+    "Han Hu",
+    "Yixuan Wei",
+    "Zheng Zhang",
+    "Stephen Ching-Feng Lin",
+    "Baining Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962793481",
+   "doi": "10.1109/iccv.2017.244",
+   "title": "Unpaired Image-to-Image Translation Using Cycle-Consistent Adversarial Networks",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jun-Yan Zhu",
+    "Taesung Park",
+    "Phillip Isola",
+    "Alexei A. Efros"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2552465644",
+   "doi": "10.1109/cvpr.2017.632",
+   "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Phillip Isola",
+    "Jun-Yan Zhu",
+    "Tinghui Zhou",
+    "Alexei A. Efros"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096831136",
+   "doi": "10.1145/3422622",
+   "title": "Generative adversarial networks",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ian Goodfellow",
+    "Jean Pouget-Abadie",
+    "Mehdi Mirza",
+    "Bing Xu",
+    "David Warde-Farley",
+    "Sherjil Ozair",
+    "Aaron C. Courville",
+    "Yoshua Bengio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125389028",
+   "doi": "10.48550/arxiv.1411.1784",
+   "title": "Conditional Generative Adversarial Nets",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mehdi Mirza",
+    "Simon Osindero"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2331128040",
+   "doi": "10.1007/978-3-319-46475-6_43",
+   "title": "Perceptual Losses for Real-Time Style Transfer and Super-Resolution",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Justin Johnson",
+    "Alexandre Alahi",
+    "Li Fei-Fei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904367110",
+   "doi": "10.1109/tpami.2020.2970919",
+   "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tero Karras",
+    "Samuli Laine",
+    "Timo Aila"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2475287302",
+   "doi": "10.1109/cvpr.2016.265",
+   "title": "Image Style Transfer Using Convolutional Neural Networks",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leon A. Gatys",
+    "Alexander S. Ecker",
+    "Matthias Bethge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152956381",
+   "doi": "10.18653/v1/2021.emnlp-main.243",
+   "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Brian Lester",
+    "Rami Al‐Rfou",
+    "Noah Constant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2603777577",
+   "doi": "10.1109/iccv.2017.167",
+   "title": "Arbitrary Style Transfer in Real-Time with Adaptive Instance Normalization",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xun Huang",
+    "Serge Belongie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768626898",
+   "doi": "10.1109/cvpr.2018.00916",
+   "title": "StarGAN: Unified Generative Adversarial Networks for Multi-domain Image-to-Image Translation",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yunjey Choi",
+    "Minje Choi",
+    "Munyoung Kim",
+    "Jung-Woo Ha",
+    "Sunghun Kim",
+    "Jaegul Choo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312349930",
+   "doi": "10.1109/cvpr52688.2022.01170",
+   "title": "Swin Transformer V2: Scaling Up Capacity and Resolution",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ze Liu",
+    "Han Hu",
+    "Yutong Lin",
+    "Zhuliang Yao",
+    "Zhenda Xie",
+    "Yixuan Wei",
+    "Jia Ning",
+    "Yue Cao",
+    "Zheng Zhang",
+    "Li Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2994673210",
+   "doi": "10.48550/arxiv.2001.04451",
+   "title": "Reformer: The Efficient Transformer",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nikita Kitaev",
+    "Łukasz Kaiser",
+    "Anselm Levskaya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225747866",
+   "doi": "10.1007/978-3-031-19827-4_41",
+   "title": "Visual Prompt Tuning",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Menglin Jia",
+    "Luming Tang",
+    "Bor-Chun Chen",
+    "Claire Cardie",
+    "Serge Belongie",
+    "Bharath Hariharan",
+    "Ser-Nam Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999360130",
+   "doi": "10.1145/383259.383296",
+   "title": "Image quilting for texture synthesis and transfer",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexei A. Efros",
+    "William T. Freeman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295224299",
+   "doi": "10.48550/arxiv.1802.05751",
+   "title": "Image Transformer",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Niki Jitendra Parmar",
+    "Ashish Vaswani",
+    "Jakob Uszkoreit",
+    "Łukasz Kaiser",
+    "Noam Shazeer",
+    "Alexander Ku",
+    "Dustin Tran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2572730214",
+   "doi": "10.1109/cvpr.2017.437",
+   "title": "Improved Texture Networks: Maximizing Quality and Diversity in Feed-Forward Stylization and Texture Synthesis",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dmitry Ulyanov",
+    "Andrea Vedaldi",
+    "Victor Lempitsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200632170",
+   "doi": "10.48550/arxiv.2112.03126",
+   "title": "Label-Efficient Semantic Segmentation with Diffusion Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dmitry Baranchuk",
+    "Ivan Rubachev",
+    "Andrey Voynov",
+    "Valentin Khrulkov",
+    "Artem Babenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902904812",
+   "doi": "10.1109/cvpr.2019.00603",
+   "title": "Arbitrary Style Transfer With Style-Attentional Networks",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dae Young Park",
+    "Kwang Hee Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2583638424",
+   "doi": "10.24963/ijcai.2017/310",
+   "title": "Demystifying Neural Style Transfer",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yanghao Li",
+    "Naiyan Wang",
+    "Jiaying Liu",
+    "Xiaodi Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202767484",
+   "doi": "10.1109/iccv48922.2021.00658",
+   "title": "AdaAttN: Revisit Attention Mechanism in Arbitrary Neural Style Transfer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Songhua Liu",
+    "Tianwei Lin",
+    "Dongliang He",
+    "Fu Li",
+    "Meiling Wang",
+    "Xin Shane Li",
+    "Zhengxing Sun",
+    "Qian Li",
+    "Errui Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2604737827",
+   "doi": "10.1109/cvpr.2017.296",
+   "title": "StyleBank: An Explicit Representation for Neural Image Style Transfer",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dongdong Chen",
+    "Lu Yuan",
+    "Jing Liao",
+    "Nenghai Yu",
+    "Gang Hua"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2989045104",
+   "doi": "10.1109/iccv.2019.00913",
+   "title": "Photorealistic Style Transfer via Wavelet Transforms",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jaejun Yoo",
+    "Youngjung Uh",
+    "Sanghyuk Chun",
+    "Byeongkyu Kang",
+    "Jung-Woo Ha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963683323",
+   "doi": "10.1007/978-3-030-01219-9_28",
+   "title": "A Closed-Form Solution to Photorealistic Image Stylization",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yijun Li",
+    "Ming-Yu Liu",
+    "Xueting Li",
+    "Ming–Hsuan Yang",
+    "Jan Kautz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2564755245",
+   "doi": "10.48550/arxiv.1612.04337",
+   "title": "Fast Patch-based Style Transfer of Arbitrary Style",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tian Qi Chen",
+    "Mark Schmidt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312365264",
+   "doi": "10.1109/cvpr52688.2022.00787",
+   "title": "Exact Feature Distribution Matching for Arbitrary Style Transfer and Domain Generalization",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yabin Zhang",
+    "Minghan Li",
+    "Ruihuang Li",
+    "Kui Jia",
+    "Lei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177457352",
+   "doi": "10.1109/cvpr46437.2021.00092",
+   "title": "ArtFlow: Unbiased Image Style Transfer via Reversible Neural Flows",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jie An",
+    "Siyu Huang",
+    "Yibing Song",
+    "Dejing Dou",
+    "Wei Liu",
+    "Jiebo Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2620076854",
+   "doi": "10.5244/c.31.114",
+   "title": "Exploring the structure of a real-time, arbitrary neural artistic stylization network",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Golnaz Ghiasi",
+    "Honglak Lee",
+    "Manjunath Kudlur",
+    "Vincent Dumoulin",
+    "Jonathon Shlens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592533706",
+   "doi": "10.1109/cvpr.2017.36",
+   "title": "Diversified Texture Synthesis with Feed-Forward Networks",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yijun Li",
+    "Fang Chen",
+    "Jimei Yang",
+    "Zhaowen Wang",
+    "Xin Biao Lu",
+    "Ming–Hsuan Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2585235684",
+   "doi": "10.48550/arxiv.1701.08893",
+   "title": "Stable and Controllable Neural Texture Synthesis and Style Transfer Using Histogram Losses",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eric Risser",
+    "Pierre Wilmot",
+    "Connelly Barnes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3213331968",
+   "doi": "",
+   "title": "Artistic Style Transfer with Internal-external Learning and Contrastive Learning",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Haibo Chen",
+    "Lei Zhao",
+    "Zhizhong Wang",
+    "Huiming Zhang",
+    "Zhiwen Zuo",
+    "Ailin Li",
+    "Wei Xing",
+    "Dongming Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2740546229",
+   "doi": "10.1109/cvpr.2017.745",
+   "title": "Real-Time Neural Style Transfer for Videos",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haozhi Huang",
+    "Hao Wang",
+    "Wenhan Luo",
+    "Lin Ma",
+    "Wenhao Jiang",
+    "Xiaolong Zhu",
+    "Zhifeng Li",
+    "Wei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093370337",
+   "doi": "10.1145/3394171.3414015",
+   "title": "Arbitrary Style Transfer via Multi-Adaptation Network",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yingying Deng",
+    "Fan Tang",
+    "Weiming Dong",
+    "Wen Bang Sun",
+    "Feiyue Huang",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4300979859",
+   "doi": "10.48550/arxiv.2209.15264",
+   "title": "Diffusion-based Image Translation using Disentangled Style and Content Representation",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gihyun Kwon",
+    "Jong Chul Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998341422",
+   "doi": "10.1609/aaai.v34i04.5862",
+   "title": "Dynamic Instance Normalization for Arbitrary Style Transfer",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yongcheng Jing",
+    "Xiao Liu",
+    "Yukang Ding",
+    "Xinchao Wang",
+    "Errui Ding",
+    "Mingli Song",
+    "Shilei Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963095605",
+   "doi": "10.1109/cvpr.2019.00156",
+   "title": "Attention-Aware Multi-Stroke Style Transfer",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuan Yao",
+    "Jianqiang Ren",
+    "Xuansong Xie",
+    "Weidong Liu",
+    "Yong‐Jin Liu",
+    "Jun Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125879936",
+   "doi": "10.2308/iace-50038",
+   "title": "Wiki Art Gallery, Inc.: A Case for Critical Thinking",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fred Phillips",
+    "Brandy Mackintosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2798520250",
+   "doi": "10.1109/cvpr.2018.00858",
+   "title": "Arbitrary Style Transfer with Deep Feature Reshuffle",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shuyang Gu",
+    "Congliang Chen",
+    "Jing Liao",
+    "Lu Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138007610",
+   "doi": "10.1109/cvpr46437.2021.00926",
+   "title": "In the light of feature distributions: moment matching for Neural Style Transfer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nikolai Kalischek",
+    "Jan Dirk Wegner",
+    "Konrad Schindler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3209554182",
+   "doi": "10.1109/wacv51458.2022.00303",
+   "title": "PhotoWCT2: Compact Autoencoder for Photorealistic Style Transfer Resulting from Blockwise Training and Skip Connections of High-Frequency Residuals",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tai-Yin Chiu",
+    "Danna Gurari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003414974",
+   "doi": "10.1109/tip.2020.2969081",
+   "title": "A Unified Framework for Generalizable Style Transfer: Style and Content Separation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yexun Zhang",
+    "Ya Zhang",
+    "Wenbin Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211083527",
+   "doi": "10.1109/tip.2022.3149237",
+   "title": "Semantic Context-Aware Image Style Transfer",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yi-Sheng Liao",
+    "Chun-Rong Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922269139",
+   "doi": "10.1504/ijcsyse.2019.098418",
+   "title": "Image style transfer using convolutional neural networks based on transfer learning",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Varun Gupta",
+    "Rajat Sadana",
+    "Swastikaa Moudgil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999160947",
+   "doi": "10.2312/exp.20191073",
+   "title": "Learning from Multi-domain Artistic Images for Arbitrary Style Transfer",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xu, Zheng",
+    "Michael J. Wilber",
+    "Fang Chen",
+    "Aaron Hertzmann",
+    "Hailin Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3183258422",
+   "doi": "10.1145/3450525",
+   "title": "Distribution Aligned Multimodal and Multi-domain Image Stylization",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Minxuan Lin",
+    "Fan Tang",
+    "Weiming Dong",
+    "Xiao Li",
+    "Changsheng Xu",
+    "Chongyang Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3163493158",
+   "doi": "10.1109/tcsvt.2021.3078560",
+   "title": "Wallpaper Texture Generation and Style Transfer Based on Multi-Label Semantics",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ying Gao",
+    "Xiaohan Feng",
+    "Tiange Zhang",
+    "Eric Rigall",
+    "Huiyu Zhou",
+    "Lin Qi",
+    "Junyu Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3158173379",
+   "doi": "10.1145/3451270",
+   "title": "FaceBlit: Instant Real-time Example-based Style Transfer to Facial Videos",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Aneta Texler",
+    "Ondřej Texler",
+    "Michal Kučera",
+    "Menglei Chai",
+    "Daniel Sýkora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312933868",
+   "doi": "10.1109/cvpr52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robin Rombach",
+    "Andreas Blattmann",
+    "Dominik Lorenz",
+    "Patrick Esser",
+    "Björn Ommer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386057725",
+   "doi": "10.1109/cvpr52729.2023.00582",
+   "title": "Imagic: Text-Based Real Image Editing with Diffusion Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bahjat Kawar",
+    "Shiran Zada",
+    "Oran Lang",
+    "Omer Tov",
+    "Huiwen Chang",
+    "Tali Dekel",
+    "Inbar Mosseri",
+    "Michal Irani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400524387",
+   "doi": "10.1007/s11263-024-02168-7",
+   "title": "Exploiting Diffusion Prior for Real-World Image Super-Resolution",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jianyi Wang",
+    "Zongsheng Yue",
+    "Shangchen Zhou",
+    "Kelvin C. K. Chan",
+    "Chen Change Loy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404533930",
+   "doi": "10.1007/978-3-031-73202-7_25",
+   "title": "DiffBIR: Toward Blind Image Restoration with Generative Diffusion Prior",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xinqi Lin",
+    "Jingwen He",
+    "Ziyan Chen",
+    "Zhaoyang Lyu",
+    "Bo Dai",
+    "Fanghua Yu",
+    "Yu Qiao",
+    "Wanli Ouyang",
+    "Chao Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318203092",
+   "doi": "10.48550/arxiv.2210.11427",
+   "title": "DiffEdit: Diffusion-based semantic image editing with mask guidance",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Guillaume Couairon",
+    "Jakob Jozef Verbeek",
+    "Holger Schwenk",
+    "Matthieu Cord"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313029666",
+   "doi": "10.1109/cvpr52688.2022.01104",
+   "title": "StyTr 2: Image Style Transfer with Transformers",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yingying Deng",
+    "Fan Tang",
+    "Weiming Dong",
+    "Chongyang Ma",
+    "Xingjia Pan",
+    "Lei Wang",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386071613",
+   "doi": "10.1109/cvpr52729.2023.00978",
+   "title": "Inversion-based Style Transfer with Diffusion Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuxin Zhang",
+    "Nisha Huang",
+    "Fan Tang",
+    "Haibin Huang",
+    "Chongyang Ma",
+    "Weiming Dong",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402667886",
+   "doi": "10.1109/cvpr52733.2024.00840",
+   "title": "Style Injection in Diffusion: A Training-Free Approach for Adapting Large-Scale Diffusion Models for Style Transfer",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jiwoo Chung",
+    "Sangeek Hyun",
+    "Jae‐Pil Heo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386065395",
+   "doi": "10.1109/cvpr52729.2023.01755",
+   "title": "CAP-VSTNet: Content Affinity Preserved Versatile Style Transfer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Linfeng Wen",
+    "Chengying Gao",
+    "Changqing Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402703083",
+   "doi": "10.1109/cvpr52733.2024.00662",
+   "title": "Z*: Zero-shot Style Transfer via Attention Reweighting",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yingying Deng",
+    "Xiangyu He",
+    "Fan Tang",
+    "Weiming Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393156269",
+   "doi": "10.1609/aaai.v38i7.28529",
+   "title": "S2WAT: Image Style Transfer via Hierarchical Vision Transformer Using Strips Window Attention",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chiyu Zhang",
+    "Xiaogang Xu",
+    "Lei Wang",
+    "Zaiyan Dai",
+    "Jun Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402753498",
+   "doi": "10.1109/cvpr52733.2024.00823",
+   "title": "ArtAdapter: Text-to-Image Style Transfer using Multi-Level Style Encoder and Explicit Adaptation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dar-Yen Chen",
+    "Hamish Tennent",
+    "Ching-Wen Hsu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872351",
+   "doi": "10.1109/iccv51070.2023.02078",
+   "title": "General Image-to-Image Translation with One-Shot Image Guidance",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bin Cheng",
+    "Zuhao Liu",
+    "Yunbo Peng",
+    "Yue Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386076136",
+   "doi": "10.1109/cvpr52729.2023.00576",
+   "title": "QuantArt: Quantizing Image Style Transfer Towards High Visual Fidelity",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Siyu Huang",
+    "Jie An",
+    "Donglai Wei",
+    "Jiebo Luo",
+    "Hanspeter Pfister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381334907",
+   "doi": "10.1145/3605548",
+   "title": "A Unified Arbitrary Style Transfer Framework via Adaptive Contrastive Learning",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuxin Zhang",
+    "Fan Tang",
+    "Weiming Dong",
+    "Haibin Huang",
+    "Chongyang Ma",
+    "Tong‐Yee Lee",
+    "Changsheng Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385453363",
+   "doi": "10.1109/tcsvt.2023.3300906",
+   "title": "InfoStyler: Disentanglement Information Bottleneck for Artistic Style Transfer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yueming Lyu",
+    "Yue Jiang",
+    "Bo Peng",
+    "Jing Dong"
+   ]
+  }
+ ]
+}

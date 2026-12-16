@@ -1,0 +1,767 @@
+{
+ "doi": "10.34133/icomputing.1796",
+ "key": "10.34133_icomputing.1796",
+ "field": "computer-science",
+ "journal": "Intelligent Computing",
+ "title": "A dual-stage complexity-aware transformer for robust mitotic figure classification in histopathology",
+ "publication_date": "2026-11-25",
+ "authors": [
+  "Jesús García-Salmerón",
+  "Pilar González‐Férez",
+  "Gregorio Bernabé",
+  "José Manuel García"
+ ],
+ "openalex_id": "https://openalex.org/W7240068999",
+ "publisher": "American Association for the Advancement of Science (AAAS)",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7240068999.pdf",
+ "words": 10038,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2194775991",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaiming He",
+    "Xiangyu Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094502228",
+   "doi": "10.48550/arxiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135367836",
+   "doi": "10.48550/arxiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alec Radford",
+    "Jong Wook Kim",
+    "Chris Hallacy",
+    "Ramesh, Aditya",
+    "Gabriel Goh",
+    "Sandhini Agarwal",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Pamela Mishkin",
+    "Jack Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138516171",
+   "doi": "10.1109/iccv48922.2021.00986",
+   "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ze Liu",
+    "Yutong Lin",
+    "Yue Cao",
+    "Han Hu",
+    "Yixuan Wei",
+    "Zheng Zhang",
+    "Stephen Ching-Feng Lin",
+    "Baining Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393935425",
+   "doi": "10.3322/caac.21834",
+   "title": "Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Freddie Bray",
+    "Mathieu Laversanne",
+    "Hyuna Sung",
+    "Jacques Ferlay",
+    "Rebecca L. Siegel",
+    "Isabelle Soerjomataram",
+    "Ahmedin Jemal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963351448",
+   "doi": "10.1109/iccv.2017.324",
+   "title": "Focal Loss for Dense Object Detection",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tsung-Yi Lin",
+    "Priya Goyal",
+    "Ross Girshick",
+    "Kaiming He",
+    "Piotr Dollár"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2183341477",
+   "doi": "10.1109/cvpr.2016.308",
+   "title": "Rethinking the Inception Architecture for Computer Vision",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christian Szegedy",
+    "Vincent Vanhoucke",
+    "Sergey Ioffe",
+    "Jon Shlens",
+    "Zbigniew Wojna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884585870",
+   "doi": "10.1007/978-3-030-01234-2_1",
+   "title": "CBAM: Convolutional Block Attention Module",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sanghyun Woo",
+    "Jongchan Park",
+    "Joon‐Young Lee",
+    "In So Kweon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366208220",
+   "doi": "10.48550/arxiv.2304.07193",
+   "title": "DINOv2: Learning Robust Visual Features without Supervision",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Maxime Oquab",
+    "Timothée Darcet",
+    "Théo Moutakanni",
+    "Huy V. Vo",
+    "Marc Szafraniec",
+    "Vasil Khalidov",
+    "Pierre Fernandez",
+    "Daniel Haziza",
+    "Francisco Massa",
+    "Alaaeldin El-Nouby"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034552520",
+   "doi": "10.1109/cvpr42600.2020.01155",
+   "title": "ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qilong Wang",
+    "Banggu Wu",
+    "Pengfei Zhu",
+    "Peihua Li",
+    "Wangmeng Zuo",
+    "Qinghua Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3145444543",
+   "doi": "10.48550/arxiv.2104.00298",
+   "title": "EfficientNetV2: Smaller Models and Faster Training",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Mingxing Tan",
+    "Quoc Viet Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386076493",
+   "doi": "10.1109/cvpr52729.2023.01548",
+   "title": "ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sanghyun Woo",
+    "Shoubhik Debnath",
+    "Ronghang Hu",
+    "Xinlei Chen",
+    "Zhuang Liu",
+    "In So Kweon",
+    "Saining Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962743139",
+   "doi": "10.48550/arxiv.1711.02257",
+   "title": "GradNorm: Gradient Normalization for Adaptive Loss Balancing in Deep Multitask Networks",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chen Zhao",
+    "Vijay Badrinarayanan",
+    "Chen‐Yu Lee",
+    "Andrew Rabinovich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387225729",
+   "doi": "10.48550/arxiv.2309.16588",
+   "title": "Vision Transformers Need Registers",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Timothée Darcet",
+    "Maxime Oquab",
+    "Julien Mairal",
+    "Piotr Bojanowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096655658",
+   "doi": "10.1109/access.2020.3031549",
+   "title": "Contrastive Representation Learning: A Framework and Review",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Phúc H. Le Khac",
+    "Graham F. Healy",
+    "Alan F. Smeaton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969278648",
+   "doi": "10.1016/j.media.2019.101544",
+   "title": "Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David Tellez",
+    "Geert J. S. Litjens",
+    "Péter Bándi",
+    "Wouter Bulten",
+    "John‐Melle Bokhorst",
+    "Francesco Ciompi",
+    "Jeroen A. W. M. van der Laak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2179237675",
+   "doi": "10.1016/j.molcel.2015.11.006",
+   "title": "Targeting Mitosis in Cancer: Emerging Strategies",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Carmen Dominguez‐Brauer",
+    "Kelsie L. Thu",
+    "Jacqueline M. Mason",
+    "Heiko Blaser",
+    "Mark Robert Bray",
+    "Tak W. Mak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202033766",
+   "doi": "10.1109/iccv48922.2021.00125",
+   "title": "Better Aggregation in Test-Time Augmentation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Divya Shanmugam",
+    "Davis W. Blalock",
+    "Guha Balakrishnan",
+    "John V. Guttag"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309915768",
+   "doi": "10.1016/j.media.2022.102699",
+   "title": "Mitosis domain generalization in histopathology images — The MIDOG challenge",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marc Aubreville",
+    "Nikolas Stathonikos",
+    "Christof Bertram",
+    "Robert Klopfleisch",
+    "Natalie D. ter Hoeve",
+    "Francesco Ciompi",
+    "Frauke Wilm",
+    "Christian Marzahl",
+    "Taryn Donovan",
+    "Andreas Maier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386366404",
+   "doi": "10.1016/j.inffus.2023.101997",
+   "title": "Stain normalization methods for histopathology image analysis: A comprehensive review and experimental comparison",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Md Ziaul Hoque",
+    "Anja Keskinarkaus",
+    "Pia Nyberg",
+    "Tapio Seppänen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3217153199",
+   "doi": "10.3390/rs13234779",
+   "title": "An Improved Swin Transformer-Based Model for Remote Sensing Object Detection and Instance Segmentation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiangkai Xu",
+    "Zhejun Feng",
+    "Changqing C. Cao",
+    "Mengyuan Li",
+    "Jin Yi Wu",
+    "Zengyan Wu",
+    "Yajie Shang",
+    "Shubing Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296941367",
+   "doi": "10.1038/s43856-022-00186-5",
+   "title": "TIAToolbox as an end-to-end library for advanced tissue image analytics",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johnathan Pocock",
+    "Simon Graham",
+    "Quoc Dang Vu",
+    "Mostafa Jahanifar",
+    "Srijay Deshpande",
+    "Giorgos Hadjigeorghiou",
+    "Adam Shephard",
+    "Raja Muhammad Saad Bashir",
+    "Mohsin Bilal",
+    "Wenqi Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367052490",
+   "doi": "10.3390/drones7050287",
+   "title": "A Comprehensive Survey of Transformers for Computer Vision",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sonain Jamil",
+    "Md. Jalil Piran",
+    "Oh‐Jin Kwon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409506678",
+   "doi": "10.1145/3724391",
+   "title": "Domain Generalization in Computational Pathology: Survey and Guidelines",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mostafa Jahanifar",
+    "Manahil Raza",
+    "Kesi Xu",
+    "Trinh Thi Le Vuong",
+    "Robert Jewsbury",
+    "Adam Shephard",
+    "Neda Zamani Tajeddin",
+    "Jin Tae Kwak",
+    "Shan E Ahmed Raza",
+    "Fayyaz Minhas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385232268",
+   "doi": "10.1038/s41597-023-02327-4",
+   "title": "A comprehensive multi-domain dataset for mitotic figure detection",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marc Aubreville",
+    "Frauke Wilm",
+    "Nikolas Stathonikos",
+    "Katharina Breininger",
+    "Taryn Donovan",
+    "Samir Jabari",
+    "Mitko Veta",
+    "Jonathan Ganz",
+    "Jonas Ammeling",
+    "P. J. van Diest"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393098163",
+   "doi": "10.1016/j.media.2024.103155",
+   "title": "Domain generalization across tumor types, laboratories, and species — Insights from the 2022 edition of the Mitosis Domain Generalization Challenge",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marc Aubreville",
+    "Nikolas Stathonikos",
+    "Taryn Donovan",
+    "Robert Klopfleisch",
+    "Jonas Ammeling",
+    "Jonathan Ganz",
+    "Frauke Wilm",
+    "Mitko Veta",
+    "Samir Jabari",
+    "Markus Eckstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2440906091",
+   "doi": "10.1016/j.tvjl.2016.06.003",
+   "title": "Canine cutaneous mast cell tumors: A combined clinical and pathologic approach to diagnosis, prognosis, and treatment selection",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dodd G. Sledge",
+    "Joshua D. Webster",
+    "Matti Kiupel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138200812",
+   "doi": "10.1038/s41598-021-85652-1",
+   "title": "A multi-phase deep CNN based mitosis detection framework for breast cancer histopathological images",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anabia Sohail",
+    "Asifullah Khan",
+    "Noorul Wahab",
+    "Aneela Zameer",
+    "Saranjam Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205638705",
+   "doi": "10.1007/978-3-030-92185-9_46",
+   "title": "Understanding Test-Time Augmentation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Masanari Kimura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396680671",
+   "doi": "10.1109/access.2024.3397667",
+   "title": "SwinCNN: An Integrated Swin Transformer and CNN for Improved Breast Cancer Grade Classification",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "V. Sreelekshmi",
+    "Keechilat Pavithran",
+    "Jyothisha J. Nair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392349941",
+   "doi": "10.1016/j.media.2024.103132",
+   "title": "Mitosis detection, fast and slow: Robust and efficient detection of mitotic figures",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mostafa Jahanifar",
+    "Adam Shephard",
+    "Neda Zamani Tajeddin",
+    "Simon Graham",
+    "Shan E Ahmed Raza",
+    "Fayyaz Minhas",
+    "Nasir Rajpoot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2989722562",
+   "doi": "10.1038/s41597-019-0290-4",
+   "title": "A large-scale dataset for mitotic figure assessment on whole slide images of canine cutaneous mast cell tumor",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christof Bertram",
+    "Marc Aubreville",
+    "Christian Marzahl",
+    "Andreas Maier",
+    "Robert Klopfleisch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107461600",
+   "doi": "10.1038/s41597-020-00756-z",
+   "title": "A completely annotated whole slide image dataset of canine breast cancer to aid human breast cancer research",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marc Aubreville",
+    "Christof Bertram",
+    "Taryn Donovan",
+    "Christian Marzahl",
+    "Andreas Maier",
+    "Robert Klopfleisch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391263289",
+   "doi": "10.3390/rs16030483",
+   "title": "LPST-Det: Local-Perception-Enhanced Swin Transformer for SAR Ship Detection",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhigang Yang",
+    "Xiangyu Xia",
+    "Yiming Liu",
+    "Guiwei Wen",
+    "Wei Emma Zhang",
+    "Limin Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405566765",
+   "doi": "10.1038/s42003-024-07398-6",
+   "title": "A deep learning framework deploying segment anything to detect pan-cancer mitotic figures from haematoxylin and eosin-stained slides",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhuoyan Shen",
+    "Mikaël Simard",
+    "Douglas H. Brand",
+    "Vanghelita Andrei",
+    "Ali Al Khader",
+    "Fatine Oumlil",
+    "Katherine E. Trevers",
+    "Thomas Butters",
+    "Simon Haefliger",
+    "Eleanna Kara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403154320",
+   "doi": "10.1016/j.media.2024.103360",
+   "title": "A survey on cell nuclei instance segmentation and classification: Leveraging context and attention",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "João D. Nunes",
+    "Diana Montezuma",
+    "Domingos Oliveira",
+    "Tânia Pereira",
+    "Jaime S. Cardoso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281729352",
+   "doi": "10.1007/s00521-022-07441-9",
+   "title": "MITNET: a novel dataset and a two-stage deep learning approach for mitosis recognition in whole slide images of breast cancer tissue",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sercan Çayır",
+    "Gizem Solmaz",
+    "Hüseyin Kusetoğulları",
+    "Fatma Tokat",
+    "Engin Bozaba",
+    "Sencer Karakaya",
+    "Leonardo O. Iheme",
+    "Eren Tekin",
+    "Çisem Yazıcı",
+    "Gülşah Özsoy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286355566",
+   "doi": "10.4236/jct.2022.137041",
+   "title": "Detection and Classification of Lung Cancer Cells Using Swin Transformer",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuru Chen",
+    "Jing Qi Feng",
+    "Juan Liu",
+    "Baochuan Pang",
+    "Dehua Cao",
+    "Cheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405898844",
+   "doi": "10.1038/s41598-024-83636-5",
+   "title": "Wheat disease recognition method based on the SC-ConvNeXt network model",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianliang Dong",
+    "Xiao Ma",
+    "Bin Huang",
+    "Wenyu Zhong",
+    "Qingan Han",
+    "Qinghai Wu",
+    "You Xi Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7126160316",
+   "doi": "10.1155/acis/4540418",
+   "title": "A Comparative Analysis of Machine Learning and Deep Learning Approaches for Multiclass Nucleus Classification in Histological Images",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Luis Sánchez-Torres",
+    "Jesús García-Salmerón",
+    "Pilar González‐Férez",
+    "Gregorio Bernabé",
+    "José Manuel García"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406571976",
+   "doi": "10.1016/j.geoen.2025.213680",
+   "title": "An improved Swin transformer for sandstone micro-image classification",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fengcai Huo",
+    "Hongjiang Lib",
+    "Hongli Dong",
+    "Weijian Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7113289880",
+   "doi": "",
+   "title": "Cell-DETR: Efficient cell detection and classification in WSIs with transformers",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pina Benages, Òscar",
+    "Dorca, Eduard",
+    "Vilaplana Besler, Verónica"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408091621",
+   "doi": "10.1016/j.artmed.2025.103097",
+   "title": "Rethinking mitosis detection: Towards diverse data and feature representation for better domain generalization",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jiatai Lin",
+    "Hao Wang",
+    "Danyi Li",
+    "Jing Wang",
+    "Bingchao Zhao",
+    "Zhenwei Shi",
+    "Changhong Liang",
+    "Guoqiang Han",
+    "Li Liang",
+    "Zaiyi Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409774499",
+   "doi": "10.1007/978-3-031-87873-2_8",
+   "title": "Validating RetinaNet for the Object Detection-Based Mitosis Detection in the MIDOG Challenge",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jesús García-Salmerón",
+    "José Manuel García",
+    "Gregorio Bernabé",
+    "Pilar González‐Férez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411161765",
+   "doi": "10.1515/jib-2024-0049",
+   "title": "Automated mitosis detection in stained histopathological images using Faster R-CNN and stain techniques",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jesús García-Salmerón",
+    "José Manuel García",
+    "Gregorio Bernabé",
+    "Pilar González‐Férez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220691094",
+   "doi": "10.1093/bioinformatics/btac167",
+   "title": "Context-aware learning for cancer cell nucleus recognition in pathology images",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tian Bai",
+    "Jiayu Xu",
+    "Zhenting Zhang",
+    "Shuyu Guo",
+    "Xiao Luo"
+   ]
+  }
+ ]
+}

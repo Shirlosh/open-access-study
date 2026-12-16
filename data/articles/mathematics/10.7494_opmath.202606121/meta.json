@@ -1,0 +1,826 @@
+{
+ "doi": "10.7494/opmath.202606121",
+ "key": "10.7494_opmath.202606121",
+ "field": "mathematics",
+ "journal": "Opuscula Mathematica",
+ "title": "Nonlinear hybrid second-order neutral delay differential equation with mixed sign terms: Oscillation via symmetry transform",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Ganesh Purushothaman",
+  "Pandarinathan Nandakumar",
+  "George E. Chatzarakis",
+  "E. Thandapani"
+ ],
+ "openalex_id": "https://openalex.org/W7172305254",
+ "publisher": "AGH University Press",
+ "fulltext": "pdf",
+ "fulltext_source": "https://www.opuscula.agh.edu.pl/vol46/4/art/opuscula_math_4624.pdf",
+ "words": 4643,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1",
+   "doi": "10.3390/sym15020452",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Abdelnasen, O. Moaz, C. Cesarano, S. Askar, E.M. Elbbasy, Oscillation test for second-order differential equations with several delays, Symmetry 15 (2023), 452-462."
+  },
+  {
+   "n": 2,
+   "key": "2",
+   "doi": "10.1201/9780203025741",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R.P. Agarwal, M. Bohner, W.T. Li, Nonoscillation and Oscillation: Theory of Functional Differential Equations, Marcel Dekker, New York, 2004."
+  },
+  {
+   "n": 3,
+   "key": "3",
+   "doi": "10.1007/978-94-017-2515-6_4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R.P. Agarwal, S.R. Grace, D. O’Regan, Oscillation Theory for Second-order Linear, Halflinear, Superlinear and Sublinear Dynamic Equations, Kluwer Acad. Publ., Dordrecht, Netherlands, 2002."
+  },
+  {
+   "n": 4,
+   "key": "4",
+   "doi": "10.3934/math.2025031",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A.M. Alomain, A. Muhib, Some new oscillation results for second order differential equations with neutral term, AIMS Mathematics 10 (2025), 694-704."
+  },
+  {
+   "n": 5,
+   "key": "5",
+   "doi": "10.7494/opmath.2019.39.6.753",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Baculikova, Oscillatory criteria for second order differential equations with several sublinear neutral terms, Opuscula Math. 39 (2019), 753-763."
+  },
+  {
+   "n": 6,
+   "key": "6",
+   "doi": "10.3390/math12060910",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Baculikova, Property (A) and oscillation of higher-order trinomial differential equations with retarded and advanced arguments, Mathematics 12 (2024), 1-11."
+  },
+  {
+   "n": 7,
+   "key": "7",
+   "doi": "10.2478/s12175-012-0087-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Baculikova, T. Li, J. Dzurina, Oscillation theorems for second order superlinear neutral differential equations, Math. Slovaca 63 (2013), 123-134."
+  },
+  {
+   "n": 8,
+   "key": "8",
+   "doi": "10.1155/2010/564068",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Bai, L. Liu, New oscillation criteria for second-order neutral delay differential equations with positive and negative coefficients, Abstr. Appl. Anal. 2010 (2010), 1-11."
+  },
+  {
+   "n": 9,
+   "key": "9",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D.D. Bainov, D.P. Mishev, Oscillation Theory for Neutral Differential Equations with Delay, Adam Hilger, Bristol, 1991."
+  },
+  {
+   "n": 10,
+   "key": "10",
+   "doi": "10.1063/1.3050672",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Bellman, K.L. Cooke, Differential-Difference Equations, Academic Press, New York, USA, 1963."
+  },
+  {
+   "n": 11,
+   "key": "11",
+   "doi": "10.14232/ejqtde.2017.1.60",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Bohner, S.R. Grace, I. Jadlovska, Oscillation criteria for second order neutral delay differential equations, Electron. J. Qual. Theory Differ. Equ. 60 (2017), 1-12."
+  },
+  {
+   "n": 12,
+   "key": "12",
+   "doi": "10.1186/s13660-021-02595-x",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Bohner, R. Srinivasan, E. Thandapani, Oscillation of second order damped noncanonical differential equations with superlinear neutral term, J. Inequal. Spec. Funct. 12 (2021), 44-53."
+  },
+  {
+   "n": 13,
+   "key": "13",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Bohner, B. Sudha, K. Thangavelu, E. Thandapani, Oscillation criteria for second-order differential equations with superlinear neutral term, Nonlinear Stud. 26 (2019), 425-434."
+  },
+  {
+   "n": 14,
+   "key": "14",
+   "doi": "10.1007/s11425-016-0070-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X. Deng, Q. Wang, Z. Zhou, Oscillation criteria for second-order neutral dynamic equations of Emden-Fowler type with positive and negative coefficients on time scales, Sci. China Math. 60 (2017), 113-13."
+  },
+  {
+   "n": 15,
+   "key": "15",
+   "doi": "10.1016/j.aml.2024.109058",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Dzurina, Oscillation of second order trinomial differential equations with retarded and advanced arguments, Appl. Math. Lett. 153 (2024), 109058."
+  },
+  {
+   "n": 16,
+   "key": "16",
+   "doi": "10.1002/mana.201800196",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Dzurina, S.R. Grace, I. Jadlovska, T. Li, Oscillation criteria for second order Emden-Fowler delay differential equations with a sublinear neutral term, Math. Nach. 2020 (2020), 910-922."
+  },
+  {
+   "n": 17,
+   "key": "17",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Dzurina, E. Thandapani, B. Baculikova, C. Dharuman, N. Prabaharan, Oscillation of second order nonlinear differential equations with several sublinear neutral terms, Nonlinear Dyn. Syst. Theory 19 (2019), 124-132."
+  },
+  {
+   "n": 18,
+   "key": "18",
+   "doi": "10.1093/oso/9780198535829.001.0001",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "I. Goyri, G. Ladas, Oscillation Theory of Delay Differential Equations with Applications, Clarendon Press, Oxford, UK, 1991."
+  },
+  {
+   "n": 19,
+   "key": "19",
+   "doi": "10.1002/mma.8650",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S.R. Grace, G.N. Chhatria, Oscillation of higher order nonlinear dynamic equations with a nonlinear neutral term, Math. Meth. Appl. Sci. 46 (2023), 2373-2388."
+  },
+  {
+   "n": 20,
+   "key": "20",
+   "doi": "10.1007/s12591-023-00674-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S.R. Grace, G.N. Chhatria, New oscillation criteria for higher order nonlinear dynamic equations, Differ. Equ. Dyn. Syst. 34 (2026), 169-179."
+  },
+  {
+   "n": 21,
+   "key": "21",
+   "doi": "10.3390/axioms11060281",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Guo, Q. Huang, H. Tian, Nonoscillation and oscillation criteria for a class of second-order nonlinear neutral delay differential equations with positive and negative coefficients, Axioms 281 (2022), 1-11."
+  },
+  {
+   "n": 22,
+   "key": "22",
+   "doi": "10.1007/978-1-4612-9892-2_3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J.K. Hale, Theory of Functional Differential Equations, Springer, New York, 1977."
+  },
+  {
+   "n": 23,
+   "key": "23",
+   "doi": "10.2969/jmsj/03330509",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Kusano, M. Naito, Comparison theorems for functional differential equations with deviating arguments, J. Math. Soc. Japan. 33 (1981), 509-533."
+  },
+  {
+   "n": 24,
+   "key": "24",
+   "doi": "10.32917/hmj/1206127717",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Kusano, J. Wang, Oscillation properties of half-linear functional differential equations of the second order, Hiroshima Math. J. 25 (1995), 371-385."
+  },
+  {
+   "n": 25,
+   "key": "25",
+   "doi": "10.1007/s00605-017-1039-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Li, Y.V. Rogovchenko, Oscillation criteria for second order superlinear Emden-Fowler neutral differential equations, Monatsh. Math. 18 (2017), 489-500."
+  },
+  {
+   "n": 26,
+   "key": "26",
+   "doi": "10.1155/2021/6665103",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. Moaaz, A. Muhib, S. Owyed, E.E. Mahmoud, Second-order neutral differential equations: improved criteria for testing the oscillation, J. Math. 2021 (2021), 1-7."
+  },
+  {
+   "n": 27,
+   "key": "27",
+   "doi": "10.3390/sym16070931",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Nabih, A. Al-Jaser, O. Moaaz, Neutral Emden-Fowler differential equations of second order: oscillation criteria of Coles type, Symmetry 16 (2024), 931."
+  },
+  {
+   "n": 28,
+   "key": "28",
+   "doi": "10.1016/j.jmaa.2006.09.016",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. Ocalan, Oscillation of neutral differential equations with positive and negative coefficients, J. Math. Anal. Appl. 331 (2007), 644-654."
+  },
+  {
+   "n": 29,
+   "key": "29",
+   "doi": "10.1007/s40840-021-01185-w",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. Ozdemir, A. Kilic, Oscillation of second order functional differential equations with superlinear neutral terms, Bull. Malays. Math. Sci. Soc. 45 (2022), 83-99."
+  },
+  {
+   "n": 30,
+   "key": "30",
+   "doi": "10.1007/s00574-021-00276-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Ruggieri, S.S. Santra, A. Scapellato, Oscillatory behaviour of second-order neutral differential equations, Bull. Braz. Math. Soc. 53 (2022), 665-675."
+  },
+  {
+   "n": 31,
+   "key": "31",
+   "doi": "10.55730/1300-0098.3317",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Shi, Z. Han, Oscillation of second order mixed functional differential equations with sublinear and superlinear neutral terms, Turk. J. Math. 46 (2022), 3045-3056."
+  },
+  {
+   "n": 32,
+   "key": "32",
+   "doi": "10.1515/jaa.2009.281",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Shoukaku, Oscillation of solutions of second order neutral differential equations with positive and negative coefficients, J. Appl. Anal. 15 (2009), 281-298."
+  },
+  {
+   "n": 33,
+   "key": "33",
+   "doi": "10.15672/hujms.779452",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Shoukaku, Oscillation criteria of second-order differential equation with positive and negative coefficients, Hacette. J. Math. Stat. 51 (2022), 970-980."
+  },
+  {
+   "n": 34,
+   "key": "34",
+   "doi": "10.1016/s0076-5392(08)62266-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C.A. Swansan, Comparison and Oscillation Theory of Linear Differential Equations, Academic Press, New York, 1968."
+  },
+  {
+   "n": 35,
+   "key": "35",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "E. Thandapani, V. Muthulakshmi, J.R. Graef, Oscillation criteria for second-order nonlinear neutral delay differential equations with positive and negative coefficients, Int. J. Pure Appl. Math. 70 (2011), 261-274."
+  },
+  {
+   "n": 36,
+   "key": "36",
+   "doi": "10.3390/math13142243",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Zafer, T. Candan, Z.N. Gurkan, Equivalence transformation for neutral differential equations: oscillation of solutions, Mathematics 13 (2025), 1-11."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2079871064",
+   "doi": "10.1007/978-1-4612-9892-2",
+   "title": "Theory of Functional Differential Equations",
+   "year": 1977,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jack K. Hale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388215494",
+   "doi": "10.1093/oso/9780198535829.001.0001",
+   "title": "Oscillation Theory of Delay Differential Equations: With Applications",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "István Győri",
+    "Gerasimos Ladas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293087381",
+   "doi": "10.1063/1.3050672",
+   "title": "Differential‐Difference Equations",
+   "year": 1963,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Gillis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028461452",
+   "doi": "10.1016/s0076-5392(08)x6131-4",
+   "title": "Comparison and Oscillation Theory of Linear Differential Equations",
+   "year": 1968,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": []
+  },
+  {
+   "openalex_id": "https://openalex.org/W607066590",
+   "doi": "10.1007/978-94-017-2515-6",
+   "title": "Oscillation Theory for Second Order Linear, Half-Linear, Superlinear and Sublinear Dynamic Equations",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ravi P. Agarwal",
+    "Said Rezk Grace",
+    "Donal O’Regan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1432937839",
+   "doi": "10.1201/9780203025741",
+   "title": "Nonoscillation and Oscillation Theory for Functional Differential Equations",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ravi P. Agarwal",
+    "Martin Böhner",
+    "Wan‐Tong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2027059491",
+   "doi": "",
+   "title": "Oscillation theory for neutral differential equations with delay",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Д. Д. Байнов",
+    "Dimitar P. Mishev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012487426",
+   "doi": "10.1002/mana.201800196",
+   "title": "Oscillation criteria for second‐order Emden–Fowler delay differential equations with a sublinear neutral term",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jozef Džurina",
+    "Said Rezk Grace",
+    "Irena Jadlovská",
+    "Tongxing Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2606796707",
+   "doi": "10.1007/s00605-017-1039-9",
+   "title": "Oscillation criteria for second-order superlinear Emden–Fowler neutral differential equations",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tongxing Li",
+    "Yuri V. Rogovchenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964240948",
+   "doi": "10.2969/jmsj/03330509",
+   "title": "Comparison theorems for functional differential equations with deviating arguments",
+   "year": 1981,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "T. Kusano",
+    "Manabu Naito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2751107753",
+   "doi": "10.14232/ejqtde.2017.1.60",
+   "title": "Oscillation criteria for second-order neutral delay differential equations",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Martin Böhner",
+    "Said Rezk Grace",
+    "Irena Jadlovská"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W108990525",
+   "doi": "10.1007/978-1-4612-9892-2_3",
+   "title": "Retarded functional differential equations: basic theory",
+   "year": 1977,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jack K. Hale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135392168",
+   "doi": "10.1155/2021/6665103",
+   "title": "Second-Order Neutral Differential Equations: Improved Criteria for Testing the Oscillation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Osama Moaaz",
+    "Ali Muhib",
+    "Saud Owyed",
+    "Emad E. Mahmoud",
+    "Aml Abdelnaser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406329263",
+   "doi": "10.3934/math.2025031",
+   "title": "Some new oscillation results for second-order differential equations with neutral term",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Abdullah Mohammed Alomair",
+    "Ali Muhib"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060244699",
+   "doi": "10.2478/s12175-012-0087-9",
+   "title": "Oscillation theorems for second-order superlinear neutral differential equations",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Blanka Baculíková",
+    "Tongxing Li",
+    "Jozef Džurina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005078035",
+   "doi": "10.1016/j.jmaa.2006.09.016",
+   "title": "Oscillation of neutral differential equation with positive and negative coefficients",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Özkan Öcalan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047704777",
+   "doi": "10.1016/j.amc.2008.12.075",
+   "title": "Oscillation criteria for a class of second-order neutral delay differential equations",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Başak Karpuz",
+    "Jelena V. Manojlovic",
+    "Özkan Öcalan",
+    "Yutaka Shoukaku"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392547728",
+   "doi": "10.1016/j.aml.2024.109058",
+   "title": "Oscillation of second-order trinomial differential equations with retarded and advanced arguments",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jozef Džurina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412161606",
+   "doi": "10.3390/math13142243",
+   "title": "Equivalence Transformation for Neutral Differential Equations: Oscillation of Solutions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ağacık Zafer",
+    "T. Candan",
+    "Zeynep Nilhan Gürkan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1626098495",
+   "doi": "10.32917/hmj/1206127717",
+   "title": "Oscillation properties of half-linear functional-differential equations of the second order",
+   "year": 1995,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Takaŝi Kusano",
+    "Jingfa Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295034984",
+   "doi": "10.1002/mma.8650",
+   "title": "Oscillation of higher order nonlinear dynamic equations with a nonlinear neutral term",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Said Rezk Grace",
+    "G. N. Chhatria"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164603292",
+   "doi": "10.1186/s13660-021-02595-x",
+   "title": "On oscillation of second-order noncanonical neutral differential equations",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ali Muhib"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392632071",
+   "doi": "10.1007/s12591-023-00674-7",
+   "title": "New Oscillation Criteria for Higher Order Nonlinear Dynamic Equations",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Said Rezk Grace",
+    "G. N. Chhatria"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2268359792",
+   "doi": "",
+   "title": "OSCILLATION CRITERIA FOR SECOND ORDER NONLINEAR NEUTRAL DELAY DIFFERENTIAL EQUATIONS WITH POSITIVE AND NEGATIVE COEFFICIENTS",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "E. Thandapani",
+    "Velu Muthulakshmi",
+    "John R. Graef"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2530172778",
+   "doi": "10.1007/s11425-016-0070-y",
+   "title": "Oscillation criteria for second order neutral dynamic equations of Emden-Fowler type with positive and negative coefficients on time scales",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xun-Huan Deng",
+    "Qi‐Ru Wang",
+    "Zhan Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319598506",
+   "doi": "10.3390/sym15020452",
+   "title": "Oscillation Test for Second-Order Differential Equations with Several Delays",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aml Abdelnaser",
+    "Osama Moaaz",
+    "Clemente Cesarano",
+    "Sameh Askar",
+    "Elmetwally Mohammed Elabbasy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199364157",
+   "doi": "10.1007/s00574-021-00276-3",
+   "title": "Oscillatory Behavior of Second-Order Neutral Differential Equations",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marianna Ruggieri",
+    "Shyam Sundar Santra",
+    "Andrea Scapellato"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2989764033",
+   "doi": "10.7494/opmath.2019.39.6.753",
+   "title": "Oscillatory criteria for second order differential equations with several sublinear neutral terms",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Blanka Baculíková"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393002977",
+   "doi": "10.3390/math12060910",
+   "title": "Property (A) and Oscillation of Higher-Order Trinomial Differential Equations with Retarded and Advanced Arguments",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Blanka Baculíková"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400939886",
+   "doi": "10.3390/sym16070931",
+   "title": "Neutral Emden–Fowler Differential Equation of Second Order: Oscillation Criteria of Coles Type",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amany Nabih",
+    "Asma Al-Jaser",
+    "Osama Moaaz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295074175",
+   "doi": "10.55730/1300-0098.3317",
+   "title": "Oscillation of second order mixed functional differential equations with sublinear and superlinear neutral terms",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "SHAN SHI",
+    "Zhenlai Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198700674",
+   "doi": "10.1007/s40840-021-01185-w",
+   "title": "Oscillation of Second-Order Functional Differential Equations with Superlinear Neutral Terms",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Orhan Özdemir",
+    "Ayla Kılıç"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2036051248",
+   "doi": "10.1155/2010/564068",
+   "title": "New Oscillation Criteria for Second‐Order Neutral Delay Differential Equations with Positive and Negative Coefficients",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuzhen Bai",
+    "Lihua Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2144549372",
+   "doi": "10.1515/jaa.2009.281",
+   "title": "Oscillation of Solutions of Second Order Neutral Differential Equations with Positive and Negative Coefficients",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yutaka Shoukaku"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220853111",
+   "doi": "10.15672/hujms.779452",
+   "title": "Oscillation criteria of second order differential equations with positive and negative coefficients",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yutaka Shoukaku"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281871158",
+   "doi": "10.3390/axioms11060281",
+   "title": "Nonoscillation and Oscillation Criteria for a Class of Second-Order Nonlinear Neutral Delay Differential Equations with Positive and Negative Coefficients",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rongrong Guo",
+    "Qingdao Huang",
+    "Haifeng Tian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2313485001",
+   "doi": "10.1007/s11766-998-0019-1",
+   "title": "Oscillation of forced neutral differential equations with positive and negative coefficients",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Youshan",
+    "Guozhu Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4252592337",
+   "doi": "10.1016/s0076-5392(08)62266-3",
+   "title": "Chapter 5 Partial Differential Equations",
+   "year": 1968,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": []
+  },
+  {
+   "openalex_id": "https://openalex.org/W4251237865",
+   "doi": "10.1007/978-94-017-2515-6_4",
+   "title": "Oscillation Theory for Superlinear Differential Equations",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ravi P. Agarwal",
+    "Said Rezk Grace",
+    "Donal O’Regan"
+   ]
+  }
+ ]
+}

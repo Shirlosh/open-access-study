@@ -1,0 +1,1212 @@
+{
+ "doi": "10.2196/95039",
+ "key": "10.2196_95039",
+ "field": "education",
+ "journal": "JMIR Medical Education",
+ "title": "Scaffolded AI-Supported Problem-Based Learning for Medical Interns: Exploratory Retrospectively Registered Randomized Controlled Evaluation With a Voluntary Feasibility Follow-Up",
+ "publication_date": "2026-09-03",
+ "authors": [
+  "Zhengqi Zhao",
+  "Baijing Wu",
+  "Shuyuan Tian",
+  "Haigen Hu",
+  "Pengyi Hao"
+ ],
+ "openalex_id": "https://openalex.org/W7207606687",
+ "publisher": "JMIR Publications Inc.",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13541230",
+ "words": 7909,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "1. Hmelo-Silver CE Problem-based learning: what and how do students learn? Educ Psychol Rev Sep 2004 16 3 235 266 doi 10.1023/B:EDPR.0000034022.16470.f3",
+   "doi": "10.1023/b:edpr.0000034022.16470.f3"
+  },
+  {
+   "id": "R2",
+   "text": "2. Dineen M Lazarus MD Stephens GC Uncertainty experienced by newly qualified doctors during the transition to internship Med Educ Oct 2025 59 10 1079 1093 doi 10.1111/medu.15692 Medline 40156179 PMC12438018",
+   "doi": "10.1111/medu.15692"
+  },
+  {
+   "id": "R3",
+   "text": "3. Yang W Li H Su A Ding L Application of problem based learning (PBL) and case based learning (CBL) in the teaching of international classification of diseases encoding Sci Rep Sep 14 2023 13 1 15220 doi 10.1038/s41598-023-42175-1 Medline 37709817 PMC10502146",
+   "doi": "10.1038/s41598-023-42175-1"
+  },
+  {
+   "id": "R4",
+   "text": "4. Dochy F Segers M Van den Bossche P Gijbels D Effects of problem-based learning: a meta-analysis Learn Instr Oct 2003 13 5 533 568 doi 10.1016/S0959-4752(02)00025-7",
+   "doi": "10.1016/s0959-4752(02)00025-7"
+  },
+  {
+   "id": "R5",
+   "text": "5. Schmidt HG Rotgans JI Yew EHJ The process of problem-based learning: what works and why Med Educ Aug 2011 45 8 792 806 doi 10.1111/j.1365-2923.2011.04035.x Medline 21752076",
+   "doi": "10.1111/j.1365-2923.2011.04035.x"
+  },
+  {
+   "id": "R6",
+   "text": "6. Dolmans DHJM Gijselaers WH Moust JHC de Grave WS Wolfhagen IHAP van der Vleuten CPM Trends in research on the tutor in problem-based learning: conclusions and implications for educational practice and research Med Teach Mar 2002 24 2 173 180 doi 10.1080/01421590220125277 Medline 12098437",
+   "doi": "10.1080/01421590220125277"
+  },
+  {
+   "id": "R7",
+   "text": "7. Jones NL Peiffer AM Lambros A et al Developing a problem-based learning (PBL) curriculum for professionalism and scientific integrity training for biomedical graduate students J Med Ethics Oct 2010 36 10 614 619 doi 10.1136/jme.2009.035220 Medline 20797979 PMC3809997",
+   "doi": "10.1136/jme.2009.035220"
+  },
+  {
+   "id": "R8",
+   "text": "8. Monrouxe LV Rees CE The socialisation of mistreatment in the healthcare workplace: moving beyond narrative content to analyse educator data as discourse Med Educ Oct 2023 57 10 882 885 doi 10.1111/medu.15122 Medline 37183307",
+   "doi": "10.1111/medu.15122"
+  },
+  {
+   "id": "R9",
+   "text": "9. Farquhar S Kossen J Kuhn L Gal Y Detecting hallucinations in large language models using semantic entropy Nature Jun 2024 630 8017 625 630 doi 10.1038/s41586-024-07421-0 Medline 38898292 PMC11186750",
+   "doi": "10.1038/s41586-024-07421-0"
+  },
+  {
+   "id": "R10",
+   "text": "10. Thesen T Park SH A generative AI teaching assistant for personalized learning in medical education NPJ Digit Med Nov 4 2025 8 1 627 doi 10.1038/s41746-025-02022-1 Medline 41188616 PMC12586633",
+   "doi": "10.1038/s41746-025-02022-1"
+  },
+  {
+   "id": "R11",
+   "text": "11. Shalong W Yi Z Bin Z et al Enhancing self-directed learning with custom GPT AI facilitation among medical students: a randomized controlled trial Med Teach 07 2025 47 7 1126 1133 doi 10.1080/0142159X.2024.2413023 Medline 39425996",
+   "doi": "10.1080/0142159x.2024.2413023"
+  },
+  {
+   "id": "R12",
+   "text": "12. Nguyen NP Tran P Bridging the mentorship divide: how large language models could reshape medical workforce equity NPJ Digit Med 01 9 2026 9 1 29 doi 10.1038/s41746-025-02167-z Medline 41513946 PMC12789459",
+   "doi": "10.1038/s41746-025-02167-z"
+  },
+  {
+   "id": "R13",
+   "text": "13. Holderried F Stegemann-Philipps C Herrmann-Werner A et al A language model-powered simulated patient with automated feedback for history taking: prospective study JMIR Med Educ Aug 16 2024 10 1 e59213 doi 10.2196/59213 Medline 39150749 PMC11364946",
+   "doi": "10.2196/59213"
+  },
+  {
+   "id": "R14",
+   "text": "14. Xu X Liu S Zhu L et al Development and evaluation of a retrieval-augmented large language model framework for enhancing endodontic education Int J Med Inform Nov 2025 203 106006 doi 10.1016/j.ijmedinf.2025.106006 Medline 40479778",
+   "doi": "10.1016/j.ijmedinf.2025.106006"
+  },
+  {
+   "id": "R15",
+   "text": "15. Wang R Liu C Yi F Reconfiguring tutor-peer roles to foster critical thinking in medical PBL assisted by tutor-managed ChatGPT Med Educ Aug 2026 60 8 894 907 doi 10.1111/medu.70100 Medline 41308655 PMC13350563",
+   "doi": "10.1111/medu.70100"
+  },
+  {
+   "id": "R16",
+   "text": "16. Hui Z Zewu Z Jiao H Yu C Application of ChatGPT-assisted problem-based learning teaching method in clinical medical education BMC Med Educ 01 11 2025 25 1 50 doi 10.1186/s12909-024-06321-1 Medline 39799356 PMC11724493",
+   "doi": "10.1186/s12909-024-06321-1"
+  },
+  {
+   "id": "R17",
+   "text": "17. Barrows HS Problem‐based learning in medicine and beyond: a brief overview New Dir Teach Learn Dec 1996 1996 68 3 12 doi 10.1002/tl.37219966804",
+   "doi": "10.1002/tl.37219966804"
+  },
+  {
+   "id": "R18",
+   "text": "18. Basil M Ahmed W Hajeomar R Strawbridge J Lynch M Mukhalalati B A scoping review of the use of generative artificial intelligence tools in health profession education BMC Med Educ 01 23 2026 26 1 291 doi 10.1186/s12909-025-08527-3 Medline 41578287 PMC12911342",
+   "doi": "10.1186/s12909-025-08527-3"
+  },
+  {
+   "id": "R19",
+   "text": "19. Pangastuti D Widiasih N Soemantri D Piloting a constructive feedback model for problem-based learning in medical education Korean J Med Educ Jun 2022 34 2 131 143 doi 10.3946/kjme.2022.225 Medline 35676880 PMC9178263",
+   "doi": "10.3946/kjme.2022.225"
+  },
+  {
+   "id": "R20",
+   "text": "20. Izquierdo-Condoy JS Arias-Intriago M Tello-De-la-Torre A Busch F Ortiz-Prado E Generative artificial intelligence in medical education: enhancing critical thinking or undermining cognitive autonomy? J Med Internet Res Nov 3 2025 27 e76340 doi 10.2196/76340 Medline 41183320 PMC12624298",
+   "doi": "10.2196/76340"
+  },
+  {
+   "id": "R21",
+   "text": "21. Vogel F Wecker C Kollar I Fischer F Socio-cognitive scaffolding with computer-supported collaboration scripts: a meta-analysis Educ Psychol Rev Sep 2017 29 3 477 511 doi 10.1007/s10648-016-9361-7",
+   "doi": "10.1007/s10648-016-9361-7"
+  },
+  {
+   "id": "R22",
+   "text": "22. Kreijns K Kirschner PA Jochems W Identifying the pitfalls for social interaction in computer-supported collaborative learning environments: a review of the research Comput Human Behav 05 2003 19 3 335 353 doi 10.1016/S0747-5632(02)00057-2",
+   "doi": "10.1016/s0747-5632(02)00057-2"
+  },
+  {
+   "id": "R23",
+   "text": "23. Kassab SE Hamdy H Mamede S Schmidt H Influence of tutor interventions and group process on medical students’ engagement in problem-based learning Med Educ Nov 2024 58 11 1315 1323 doi 10.1111/medu.15387 Medline 38563548",
+   "doi": "10.1111/medu.15387"
+  },
+  {
+   "id": "R24",
+   "text": "24. Belland BR Kim C Hannafin MJ A framework for designing scaffolds that improve motivation and cognition Educ Psychol Oct 2013 48 4 243 270 doi 10.1080/00461520.2013.838920 Medline 24273351 PMC3827669",
+   "doi": "10.1080/00461520.2013.838920"
+  },
+  {
+   "id": "R25",
+   "text": "25. Yao S Zhao J Yu D et al ReAct: synergizing reasoning and acting in language models Presented at 11th International Conference on Learning Representations, ICLR 2023 May 1-5, 2023 Kigali, Rwanda URL https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models/ Accessed 18-08-2026",
+   "doi": ""
+  },
+  {
+   "id": "R26",
+   "text": "26. Wu Q Bansal G Zhang J et al AutoGen: enabling next-gen LLM applications via multi-agent conversation Presented at First Conference on Language Modeling (COLM 2024) Oct 7-9, 2024 Philadelphia, Pennsylvania, United States URL https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/ Accessed 18-08-2026",
+   "doi": ""
+  },
+  {
+   "id": "R27",
+   "text": "27. Alibaba cloud model studio Alibaba Cloud URL https://www.alibabacloud.com/help/en/model-studio/ Accessed 01-07-2026",
+   "doi": ""
+  },
+  {
+   "id": "R28",
+   "text": "28. Ekelund K O’Regan S Dieckmann P Østergaard D Watterson L Evaluation of the simulation based training quality assurance tool (SBT-QA10) as a measure of learners’ perceptions during the action phase of simulation BMC Med Educ 05 1 2023 23 1 290 doi 10.1186/s12909-023-04273-6 Medline 37127593 PMC10152736",
+   "doi": "10.1186/s12909-023-04273-6"
+  },
+  {
+   "id": "R29",
+   "text": "29. Yamamoto A Koda M Ogawa H et al Enhancing medical interview skills through AI-simulated patient interactions: nonrandomized controlled trial JMIR Med Educ Sep 23 2024 10 1 e58753 doi 10.2196/58753 Medline 39312284 PMC11459107",
+   "doi": "10.2196/58753"
+  },
+  {
+   "id": "R30",
+   "text": "30. Arpaci I Kuşci I Gibreel O The role of personality traits in predicting educational use of generative AI in higher education Sci Rep Aug 19 2025 15 1 30440 doi 10.1038/s41598-025-16339-0 Medline 40830409 PMC12365013",
+   "doi": "10.1038/s41598-025-16339-0"
+  },
+  {
+   "id": "R31",
+   "text": "31. Arpaci I Gibreel O Al-Sharafi MA A hybrid SEM-ANN approach to predicting generative AI use in higher education through knowledge management Comput Hum Behav Rep 05 2026 22 101044 doi 10.1016/j.chbr.2026.101044",
+   "doi": "10.1016/j.chbr.2026.101044"
+  },
+  {
+   "id": "R32",
+   "text": "32. Sweller J van Merrienboer JJG Paas FGWC Cognitive architecture and instructional design Educ Psychol Rev Sep 1998 10 3 251 296 doi 10.1023/A:1022193728205",
+   "doi": "10.1023/a:1022193728205"
+  },
+  {
+   "id": "R33",
+   "text": "33. Paas F Renkl A Sweller J Cognitive load theory and instructional design: recent developments Educ Psychol 01 1 2003 38 1 1 4 doi 10.1207/S15326985EP3801_1",
+   "doi": "10.1207/s15326985ep3801_1"
+  },
+  {
+   "id": "R34",
+   "text": "34. de Jong T Cognitive load theory, educational research, and instructional design: some food for thought Instr Sci Mar 2010 38 2 105 134 doi 10.1007/s11251-009-9110-0",
+   "doi": "10.1007/s11251-009-9110-0"
+  },
+  {
+   "id": "R35",
+   "text": "35. Vygotsky LS Cole M John-Steiner V Scribner S Souberman E Mind in Society: The Development of Higher Psychological Processes Harvard University Press 1978 doi 10.2307/j.ctvjf9vz4",
+   "doi": "10.2307/j.ctvjf9vz4"
+  },
+  {
+   "id": "R36",
+   "text": "36. Barry Issenberg S Mcgaghie WC Petrusa ER Lee Gordon D Scalese RJ Features and uses of high-fidelity medical simulations that lead to effective learning: a BEME systematic review Med Teach 01 2005 27 1 10 28 doi 10.1080/01421590500046924 Medline 16147767",
+   "doi": "10.1080/01421590500046924"
+  },
+  {
+   "id": "R37",
+   "text": "37. Motola I Devine LA Chung HS Sullivan JE Issenberg SB Simulation in healthcare education: a best evidence practical guide. AMEE Guide No. 82 Med Teach Oct 2013 35 10 e1511 30 doi 10.3109/0142159X.2013.818632 Medline 23941678",
+   "doi": "10.3109/0142159x.2013.818632"
+  },
+  {
+   "id": "R38",
+   "text": "38. Zamecnik A Villa-Torrano C Kovanović V et al The cohesion of small groups in technology-mediated learning environments: a systematic literature review Educ Res Rev Feb 2022 35 100427 doi 10.1016/j.edurev.2021.100427",
+   "doi": "10.1016/j.edurev.2021.100427"
+  },
+  {
+   "id": "R39",
+   "text": "39. Elendu C Amaechi DC Okatta AU et al The impact of simulation-based training in medical education: a review Medicine (Baltimore) 07 5 2024 103 27 e38813 doi 10.1097/MD.0000000000038813 Medline 38968472 PMC11224887",
+   "doi": "10.1097/md.0000000000038813"
+  },
+  {
+   "id": "R40",
+   "text": "40. Quennelle S Malekzadeh-Milani S Garcelon N et al Active learning for extracting rare adverse events from electronic health records: a study in pediatric cardiology Int J Med Inform Mar 2025 195 105761 doi 10.1016/j.ijmedinf.2024.105761 Medline 39689449",
+   "doi": "10.1016/j.ijmedinf.2024.105761"
+  },
+  {
+   "id": "R41",
+   "text": "41. López-Úbeda P Martín-Noguerol T Luna A Integrating semantic retrieval and chain-of-thought reasoning in small language models for SNOMED CT normalization Int J Med Inform 05 2026 211 106340 doi 10.1016/j.ijmedinf.2026.106340 Medline 41678976",
+   "doi": "10.1016/j.ijmedinf.2026.106340"
+  },
+  {
+   "id": "R42",
+   "text": "42. Elhilali A Ngo ASH Reichenpfader D Denecke K Large language model-based patient simulation to foster communication skills in health care professionals: user-centered development and usability study JMIR Med Educ Dec 12 2025 11 e81271 doi 10.2196/81271 Medline 41385781 PMC12743234",
+   "doi": "10.2196/81271"
+  },
+  {
+   "id": "R43",
+   "text": "43. Harden RM Gleeson FA Assessment of clinical competence using an objective structured clinical examination (OSCE) Med Educ 01 1979 13 1 41 54 doi 10.1111/j.1365-2923.1979.tb00918.x Medline 763183",
+   "doi": "10.1111/j.1365-2923.1979.tb00918.x"
+  },
+  {
+   "id": "R44",
+   "text": "44. MAPLE-CR GitHub 2026 URL https://github.com/eMoLii/PBL Accessed 09-03-2026",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "R1",
+   "doi": "10.1023/b:edpr.0000034022.16470.f3",
+   "author": "Hmelo-Silver",
+   "year": "",
+   "title": "Problem-based learning: what and how do students learn?",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "R2",
+   "doi": "10.1111/medu.15692",
+   "author": "Dineen",
+   "year": "",
+   "title": "Uncertainty experienced by newly qualified doctors during the transition to internship",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "R3",
+   "doi": "10.1038/s41598-023-42175-1",
+   "author": "Yang",
+   "year": "",
+   "title": "Application of problem based learning (PBL) and case based learning (CBL) in the teaching of international classification of diseases encoding",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "R4",
+   "doi": "10.1016/s0959-4752(02)00025-7",
+   "author": "Dochy",
+   "year": "",
+   "title": "Effects of problem-based learning: a meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "R5",
+   "doi": "10.1111/j.1365-2923.2011.04035.x",
+   "author": "Schmidt",
+   "year": "",
+   "title": "The process of problem-based learning: what works and why",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "R6",
+   "doi": "10.1080/01421590220125277",
+   "author": "Dolmans",
+   "year": "",
+   "title": "Trends in research on the tutor in problem-based learning: conclusions and implications for educational practice and research",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "R7",
+   "doi": "10.1136/jme.2009.035220",
+   "author": "Jones",
+   "year": "",
+   "title": "Developing a problem-based learning (PBL) curriculum for professionalism and scientific integrity training for biomedical graduate students",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "R8",
+   "doi": "10.1111/medu.15122",
+   "author": "Monrouxe",
+   "year": "",
+   "title": "The socialisation of mistreatment in the healthcare workplace: moving beyond narrative content to analyse educator data as discourse",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "R9",
+   "doi": "10.1038/s41586-024-07421-0",
+   "author": "Farquhar",
+   "year": "",
+   "title": "Detecting hallucinations in large language models using semantic entropy",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "R10",
+   "doi": "10.1038/s41746-025-02022-1",
+   "author": "Thesen",
+   "year": "",
+   "title": "A generative AI teaching assistant for personalized learning in medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "R11",
+   "doi": "10.1080/0142159x.2024.2413023",
+   "author": "Shalong",
+   "year": "",
+   "title": "Enhancing self-directed learning with custom GPT AI facilitation among medical students: a randomized controlled trial",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "R12",
+   "doi": "10.1038/s41746-025-02167-z",
+   "author": "Nguyen",
+   "year": "",
+   "title": "Bridging the mentorship divide: how large language models could reshape medical workforce equity",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "R13",
+   "doi": "10.2196/59213",
+   "author": "Holderried",
+   "year": "",
+   "title": "A language model-powered simulated patient with automated feedback for history taking: prospective study",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "R14",
+   "doi": "10.1016/j.ijmedinf.2025.106006",
+   "author": "Xu",
+   "year": "",
+   "title": "Development and evaluation of a retrieval-augmented large language model framework for enhancing endodontic education",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "R15",
+   "doi": "10.1111/medu.70100",
+   "author": "Wang",
+   "year": "",
+   "title": "Reconfiguring tutor-peer roles to foster critical thinking in medical PBL assisted by tutor-managed ChatGPT",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "R16",
+   "doi": "10.1186/s12909-024-06321-1",
+   "author": "Hui",
+   "year": "",
+   "title": "Application of ChatGPT-assisted problem-based learning teaching method in clinical medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "R17",
+   "doi": "10.1002/tl.37219966804",
+   "author": "Barrows",
+   "year": "",
+   "title": "Problem‐based learning in medicine and beyond: a brief overview",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "R18",
+   "doi": "10.1186/s12909-025-08527-3",
+   "author": "Basil",
+   "year": "",
+   "title": "A scoping review of the use of generative artificial intelligence tools in health profession education",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "R19",
+   "doi": "10.3946/kjme.2022.225",
+   "author": "Pangastuti",
+   "year": "",
+   "title": "Piloting a constructive feedback model for problem-based learning in medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "R20",
+   "doi": "10.2196/76340",
+   "author": "Izquierdo-Condoy",
+   "year": "",
+   "title": "Generative artificial intelligence in medical education: enhancing critical thinking or undermining cognitive autonomy?",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "R21",
+   "doi": "10.1007/s10648-016-9361-7",
+   "author": "Vogel",
+   "year": "",
+   "title": "Socio-cognitive scaffolding with computer-supported collaboration scripts: a meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "R22",
+   "doi": "10.1016/s0747-5632(02)00057-2",
+   "author": "Kreijns",
+   "year": "",
+   "title": "Identifying the pitfalls for social interaction in computer-supported collaborative learning environments: a review of the research",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "R23",
+   "doi": "10.1111/medu.15387",
+   "author": "Kassab",
+   "year": "",
+   "title": "Influence of tutor interventions and group process on medical students’ engagement in problem-based learning",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "R24",
+   "doi": "10.1080/00461520.2013.838920",
+   "author": "Belland",
+   "year": "",
+   "title": "A framework for designing scaffolds that improve motivation and cognition",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "R25",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yao S Zhao J Yu D et al. ReAct: synergizing reasoning and acting in language models. Presented at: 11th International Conference on Learning Representations, ICLR 2023; May 1-5, 2023; Kigali, Rwanda. URL: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models/ [Accessed 18-08-2026]"
+  },
+  {
+   "n": 26,
+   "key": "R26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wu Q Bansal G Zhang J et al. AutoGen: enabling next-gen LLM applications via multi-agent conversation. Presented at: First Conference on Language Modeling (COLM 2024); Oct 7-9, 2024; Philadelphia, Pennsylvania, United States. URL: https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/ [Accessed 18-08-2026]"
+  },
+  {
+   "n": 27,
+   "key": "R27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Alibaba cloud model studio. Alibaba Cloud. URL: https://www.alibabacloud.com/help/en/model-studio/ [Accessed 01-07-2026]"
+  },
+  {
+   "n": 28,
+   "key": "R28",
+   "doi": "10.1186/s12909-023-04273-6",
+   "author": "Ekelund",
+   "year": "",
+   "title": "Evaluation of the simulation based training quality assurance tool (SBT-QA10) as a measure of learners’ perceptions during the action phase of simulation",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "R29",
+   "doi": "10.2196/58753",
+   "author": "Yamamoto",
+   "year": "",
+   "title": "Enhancing medical interview skills through AI-simulated patient interactions: nonrandomized controlled trial",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "R30",
+   "doi": "10.1038/s41598-025-16339-0",
+   "author": "Arpaci",
+   "year": "",
+   "title": "The role of personality traits in predicting educational use of generative AI in higher education",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "R31",
+   "doi": "10.1016/j.chbr.2026.101044",
+   "author": "Arpaci",
+   "year": "",
+   "title": "A hybrid SEM-ANN approach to predicting generative AI use in higher education through knowledge management",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "R32",
+   "doi": "10.1023/a:1022193728205",
+   "author": "Sweller",
+   "year": "",
+   "title": "Cognitive architecture and instructional design",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "R33",
+   "doi": "10.1207/s15326985ep3801_1",
+   "author": "Paas",
+   "year": "",
+   "title": "Cognitive load theory and instructional design: recent developments",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "R34",
+   "doi": "10.1007/s11251-009-9110-0",
+   "author": "de Jong",
+   "year": "",
+   "title": "Cognitive load theory, educational research, and instructional design: some food for thought",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "R35",
+   "doi": "10.2307/j.ctvjf9vz4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Vygotsky LS Cole M John-Steiner V Scribner S Souberman E . Mind in Society: The Development of Higher Psychological Processes. Harvard University Press; 1978. [doi: 10.2307/j.ctvjf9vz4]"
+  },
+  {
+   "n": 36,
+   "key": "R36",
+   "doi": "10.1080/01421590500046924",
+   "author": "Barry Issenberg",
+   "year": "",
+   "title": "Features and uses of high-fidelity medical simulations that lead to effective learning: a BEME systematic review",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "R37",
+   "doi": "10.3109/0142159x.2013.818632",
+   "author": "Motola",
+   "year": "",
+   "title": "Simulation in healthcare education: a best evidence practical guide. AMEE Guide No. 82",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "R38",
+   "doi": "10.1016/j.edurev.2021.100427",
+   "author": "Zamecnik",
+   "year": "",
+   "title": "The cohesion of small groups in technology-mediated learning environments: a systematic literature review",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "R39",
+   "doi": "10.1097/md.0000000000038813",
+   "author": "Elendu",
+   "year": "",
+   "title": "The impact of simulation-based training in medical education: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "R40",
+   "doi": "10.1016/j.ijmedinf.2024.105761",
+   "author": "Quennelle",
+   "year": "",
+   "title": "Active learning for extracting rare adverse events from electronic health records: a study in pediatric cardiology",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "R41",
+   "doi": "10.1016/j.ijmedinf.2026.106340",
+   "author": "López-Úbeda",
+   "year": "",
+   "title": "Integrating semantic retrieval and chain-of-thought reasoning in small language models for SNOMED CT normalization",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "R42",
+   "doi": "10.2196/81271",
+   "author": "Elhilali",
+   "year": "",
+   "title": "Large language model-based patient simulation to foster communication skills in health care professionals: user-centered development and usability study",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "R43",
+   "doi": "10.1111/j.1365-2923.1979.tb00918.x",
+   "author": "Harden",
+   "year": "",
+   "title": "Assessment of clinical competence using an objective structured clinical examination (OSCE)",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "R44",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "MAPLE-CR. GitHub. 2026. URL: https://github.com/eMoLii/PBL [Accessed 09-03-2026]"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2101338329",
+   "doi": "10.1023/b:edpr.0000034022.16470.f3",
+   "title": "Problem-Based Learning: What and How Do Students Learn?",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cindy E. Hmelo‐Silver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096036274",
+   "doi": "10.1023/a:1022193728205",
+   "title": "Cognitive Architecture and Instructional Design",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Sweller",
+    "Jeroen J. G. van Merriënboer",
+    "Fred G. W. C. Paas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4235114045",
+   "doi": "10.2307/j.ctvjf9vz4",
+   "title": "Mind in Society: Development of Higher Psychological Processes",
+   "year": 1980,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "L. S. VYGOTSKY"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162661914",
+   "doi": "10.1080/01421590500046924",
+   "title": "Features and uses of high-fidelity medical simulations that lead to effective learning: a BEME systematic review",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saul Barry Issenberg",
+    "William C. McGaghie",
+    "Emil R. Petrusa Jr.",
+    "David Lee Gordon",
+    "Ross J. Scalese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2046036800",
+   "doi": "10.1207/s15326985ep3801_1",
+   "title": "Cognitive Load Theory and Instructional Design: Recent Developments",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fred G. W. C. Paas",
+    "Alexander Renkl",
+    "John Sweller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977644847",
+   "doi": "10.1002/tl.37219966804",
+   "title": "Problem‐based learning in medicine and beyond: A brief overview",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Howard S. Barrows"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399803256",
+   "doi": "10.1038/s41586-024-07421-0",
+   "title": "Detecting hallucinations in large language models using semantic entropy",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sebastian Farquhar",
+    "Jannik Kossen",
+    "Lorenz Kuhn",
+    "Yarin Gal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133907116",
+   "doi": "10.1016/s0959-4752(02)00025-7",
+   "title": "Effects of problem-based learning: a meta-analysis",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Filip J. R. C. Dochy",
+    "Mien S. R. Segers",
+    "Piet Van den Bossche",
+    "David Gijbels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2116543886",
+   "doi": "10.1016/s0747-5632(02)00057-2",
+   "title": "Identifying the pitfalls for social interaction in computer-supported collaborative learning environments: a review of the research",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Karel Kreijns",
+    "Paul A. Kirschner",
+    "Wim M. G. Jochems"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145114078",
+   "doi": "10.1007/s11251-009-9110-0",
+   "title": "Cognitive load theory, educational research, and instructional design: some food for thought",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ton de Jong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135003856",
+   "doi": "10.3109/0142159x.2013.818632",
+   "title": "Simulation in healthcare education: A best evidence practical guide. AMEE Guide No. 82",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ivette Motola",
+    "Luke Devine",
+    "Hyun Soo Chung",
+    "John E. Sullivan",
+    "Saul Barry Issenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400348041",
+   "doi": "10.1097/md.0000000000038813",
+   "title": "The impact of simulation-based training in medical education: A review",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chukwuka Elendu",
+    "Dependable C. Amaechi",
+    "Alexander U. Okatta",
+    "Emmanuel C. Amaechi",
+    "Tochi C. Elendu",
+    "Chiamaka P. Ezeh",
+    "Ijeoma D. Elendu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057006818",
+   "doi": "10.1111/j.1365-2923.1979.tb00918.x",
+   "title": "Assessment of clinical competence using an objective structured clinical examination (OSCE)",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ronald M. Harden",
+    "Fergus Gleeson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161702425",
+   "doi": "10.1111/j.1365-2923.2011.04035.x",
+   "title": "The process of problem‐based learning: what works and why",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Henk G. Schmidt",
+    "Jerome I. Rotgans",
+    "Elaine H. J. Yew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968732144",
+   "doi": "10.1080/00461520.2013.838920",
+   "title": "A Framework for Designing Scaffolds That Improve Motivation and Cognition",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Brian R. Belland",
+    "ChanMin Kim",
+    "Michael J. Hannafin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2305855202",
+   "doi": "10.1007/s10648-016-9361-7",
+   "title": "Socio-Cognitive Scaffolding with Computer-Supported Collaboration Scripts: a Meta-Analysis",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Freydis Vogel",
+    "Christof Wecker",
+    "Ingo Kollar",
+    "Frank Fischer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400079353",
+   "doi": "10.2196/59213",
+   "title": "A Language Model–Powered Simulated Patient With Automated Feedback for History Taking: Prospective Study",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Friederike Holderried",
+    "Christian Stegemann–Philipps",
+    "Anne Herrmann‐Werner",
+    "Teresa Festl Wietek",
+    "Martin Holderried",
+    "Carsten Eickhoff",
+    "Moritz Mahling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406274252",
+   "doi": "10.1186/s12909-024-06321-1",
+   "title": "Application of ChatGPT-assisted problem-based learning teaching method in clinical medical education",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hui Zeng",
+    "Zhu Zewu",
+    "Jiao Hu",
+    "Yu Cui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414436578",
+   "doi": "10.2196/76340",
+   "title": "Generative Artificial Intelligence in Medical Education: Enhancing Critical Thinking or Undermining Cognitive Autonomy?",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juan S. Izquierdo‐Condoy",
+    "Marlon Arias-Intriago",
+    "Andrea Tello-De-la-Torre",
+    "Felix Busch",
+    "Esteban Ortiz‐Prado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401610634",
+   "doi": "10.2196/58753",
+   "title": "Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Akira Yamamoto",
+    "Masahide Koda",
+    "Hiroko Ogawa",
+    "Tomoko Miyoshi",
+    "Yoshinobu Maeda",
+    "Fumio Otsuka",
+    "Hideo Ino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415849485",
+   "doi": "10.1038/s41746-025-02022-1",
+   "title": "A generative AI teaching assistant for personalized learning in medical education",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas Thesen",
+    "Soo Hwan Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413324974",
+   "doi": "10.1038/s41598-025-16339-0",
+   "title": "The role of personality traits in predicting educational use of generative AI in higher education",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "İbrahim Arpacı",
+    "İsmail Kuşci",
+    "Omer Gibreel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416837703",
+   "doi": "10.2196/81271",
+   "title": "Large Language Model–Based Patient Simulation to Foster Communication Skills in Health Care Professionals: User-Centered Development and Usability Study",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ahmed Elhilali",
+    "Andy Suy-Huor Ngo",
+    "Daniel Reichenpfader",
+    "Kerstin Denecke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125475051",
+   "doi": "10.1186/s12909-025-08527-3",
+   "title": "A scoping review of the use of generative artificial intelligence tools in health profession education",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mounyah Basil",
+    "Waad Ahmed",
+    "Reem Hajeomar",
+    "Judith Strawbridge",
+    "Matthew R. Lynch",
+    "Banan Mukhalalati"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7147718720",
+   "doi": "10.1016/j.chbr.2026.101044",
+   "title": "A hybrid SEM-ANN approach to predicting generative AI use in higher education through knowledge management",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "İbrahim Arpacı",
+    "Omer Gibreel",
+    "Mohammed Abdullah Al-Sharafi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141549094",
+   "doi": "10.1080/01421590220125277",
+   "title": "Trends in research on the tutor in problem-based learning: conclusions and implications for educational practice and research",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Diana H. J. M. Dolmans",
+    "Wim Gijselaers",
+    "Jos H. C. Moust",
+    "Willem S. de Grave",
+    "Ineke H. A. P. Wolfhagen",
+    "Cees P. M. van der Vleuten"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403561329",
+   "doi": "10.1080/0142159x.2024.2413023",
+   "title": "Enhancing self-directed learning with custom GPT AI facilitation among medical students: A randomized controlled trial",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shalong Wang",
+    "Zuo Yi",
+    "Zou Bin",
+    "Liu Ganglei",
+    "Zhou Jin-yu",
+    "Zheng Yanwen",
+    "Zhang Zequn",
+    "Yuan Lianwen",
+    "Ren Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386744972",
+   "doi": "10.1038/s41598-023-42175-1",
+   "title": "Application of problem based learning (PBL) and case based learning (CBL) in the teaching of international classification of diseases encoding",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wanjun Yang",
+    "Hui Li",
+    "Aonan Su",
+    "Liping Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410979824",
+   "doi": "10.1016/j.ijmedinf.2025.106006",
+   "title": "Development and evaluation of a retrieval-augmented large language model framework for enhancing endodontic education",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiaowei Xu",
+    "Siyi Liu",
+    "Lin Zhu",
+    "Yunzi Long",
+    "Zeng Yin",
+    "Xudong Lü",
+    "Jiao Li",
+    "Yanmei Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408991106",
+   "doi": "10.1111/medu.15692",
+   "title": "Uncertainty experienced by newly qualified doctors during the transition to internship",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Molly Dineen",
+    "Michelle Denise Lazarus",
+    "Georgina Caitlin Stephens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119500985",
+   "doi": "10.1038/s41746-025-02167-z",
+   "title": "Bridging the mentorship divide: how large language models could reshape medical workforce equity",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nghia Phu Nguyen",
+    "Phillip Tran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128477013",
+   "doi": "10.1016/j.ijmedinf.2026.106340",
+   "title": "Integrating semantic retrieval and chain-of-thought reasoning in small language models for SNOMED CT normalization",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pilar López Úbeda",
+    "Teodoro Martín‐Noguerol",
+    "Antonio Luna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393410003",
+   "doi": "10.1111/medu.15387",
+   "title": "Influence of tutor interventions and group process on medical students' engagement in problem‐based learning",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Salah Eldin Kassab",
+    "Hossam Hamdy",
+    "Sílvia Mamede",
+    "Henk G. Schmidt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200220700",
+   "doi": "10.1016/j.edurev.2021.100427",
+   "title": "The cohesion of small groups in technology-mediated learning environments: A systematic literature review",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew Zamecnik",
+    "Cristina Villa-Torrano",
+    "Vitomir Kovanović",
+    "Georg Großmann",
+    "Srécko Joksimovíc",
+    "Yannis A. Dimitriadis",
+    "Abelardo Pardo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416754969",
+   "doi": "10.1111/medu.70100",
+   "title": "Reconfiguring tutor–peer roles to foster critical thinking in medical PBL assisted by tutor‐managed chatGPT",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rong Wang",
+    "Chuanyong Liu",
+    "Fan Yi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130874220",
+   "doi": "10.1136/jme.2009.035220",
+   "title": "Developing a problem-based learning (PBL) curriculum for professionalism and scientific integrity training for biomedical graduate students",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nancy L Jones",
+    "Ann M. Peiffer",
+    "Ann Lambros",
+    "Martin Guthold",
+    "A. Daniel Johnson",
+    "Michael Tytell",
+    "April E. Ronca",
+    "J. Charles Eldridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281678674",
+   "doi": "10.3946/kjme.2022.225",
+   "title": "Piloting a constructive feedback model for problem-based learning in medical education",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dwiretno Pangastuti",
+    "Natalia Widiasih Raharjanti",
+    "Diantha Soemantri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367624540",
+   "doi": "10.1186/s12909-023-04273-6",
+   "title": "Evaluation of the simulation based training quality assurance tool (SBT-QA10) as a measure of learners’ perceptions during the action phase of simulation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kim Ekelund",
+    "Stephanie O’Regan",
+    "Peter Dieckmann",
+    "Doris Østergaard",
+    "Leonie M. Watterson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376564261",
+   "doi": "10.1111/medu.15122",
+   "title": "The socialisation of mistreatment in the healthcare workplace: Moving beyond narrative content to analyse educator data as discourse",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lynn Valerie Monrouxe",
+    "Charlotte E. Rees"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405316931",
+   "doi": "10.1016/j.ijmedinf.2024.105761",
+   "title": "Active learning for extracting rare adverse events from electronic health records: A study in pediatric cardiology",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sophie Quennelle",
+    "Sophie Guiti Malekzadeh-Milani",
+    "Nicolas Garcelon",
+    "Hassan Faour",
+    "Anita Burgun",
+    "Carole Faviez",
+    "Rosy Tsopra",
+    "Damien Bonnet",
+    "Antoine Neuraz"
+   ]
+  }
+ ]
+}

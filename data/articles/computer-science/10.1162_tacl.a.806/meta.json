@@ -1,0 +1,565 @@
+{
+ "doi": "10.1162/tacl.a.806",
+ "key": "10.1162_tacl.a.806",
+ "field": "computer-science",
+ "journal": "Transactions of the Association for Computational Linguistics",
+ "title": "Multi-Test Nation Bias Benchmarking of LLMs with Explicit Unbiased Baselines",
+ "publication_date": "2026-09-18",
+ "authors": [
+  "Jonghyeon Choi",
+  "YeonJun Choi",
+  "Beakcheol Jang"
+ ],
+ "openalex_id": "https://openalex.org/W7214048184",
+ "publisher": "MIT Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7214048184.pdf",
+ "words": 10438,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026092211295358000_bib1",
+   "doi": "10.18653/v1/2024.acl-long.600",
+   "author": "Bang",
+   "year": "2024",
+   "title": "Measuring political bias in large language models: What is said and how it is said",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026092211295358000_bib2",
+   "doi": "10.18653/v1/2020.acl-main.485",
+   "author": "Blodgett",
+   "year": "2020",
+   "title": "Language (technology) is power: A critical survey of “bias” in NLP",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026092211295358000_bib3",
+   "doi": "10.1145/3583561",
+   "author": "Chen",
+   "year": "2023",
+   "title": "A comprehensive empirical study of bias mitigation methods for machine learning classifiers",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026092211295358000_bib4",
+   "doi": "",
+   "author": "Choi",
+   "year": "2026",
+   "title": "“As Eastern Powers, I Will Veto.”: An investigation of nation-level bias of large language models in international relations",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026092211295358000_bib5",
+   "doi": "10.1126/science.ade9097",
+   "author": "FAIR",
+   "year": "2022",
+   "title": "Human-level play in the game of Diplomacy by combining language models with strategic reasoning",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026092211295358000_bib6",
+   "doi": "10.1145/3433949",
+   "author": "Friedler",
+   "year": "2021",
+   "title": "The (im) possibility of fairness: Different value systems require different mechanisms for fair decision making",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026092211295358000_bib7",
+   "doi": "",
+   "author": "Grattafiori",
+   "year": "2024",
+   "title": "The Llama 3 herd of models",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026092211295358000_bib8",
+   "doi": "10.52202/079017-3925",
+   "author": "Guan",
+   "year": "2024",
+   "title": "Richelieu: Selfevolving LLM-based agents for AI diplomacy",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026092211295358000_bib9",
+   "doi": "",
+   "author": "Hua",
+   "year": "2023",
+   "title": "War and peace (WarAgent): Large language model-based multi-agent simulation of world wars",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026092211295358000_bib10",
+   "doi": "",
+   "author": "Jensen",
+   "year": "2025",
+   "title": "Critical foreign policy decisions (CFPD)-benchmark: Measuring diplomatic preferences in large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026092211295358000_bib11",
+   "doi": "",
+   "author": "Kaneko",
+   "year": "2023",
+   "title": "The impact of debiasing on the performance of language models in downstream tasks is underestimated",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026092211295358000_bib12",
+   "doi": "",
+   "author": "Mistral",
+   "year": "2025",
+   "title": "Mistral Small 3",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026092211295358000_bib13",
+   "doi": "10.1146/annurev-statistics-042720-125902",
+   "author": "Mitchell",
+   "year": "2021",
+   "title": "Algorithmic fairness: Choices, assumptions, and definitions",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026092211295358000_bib14",
+   "doi": "10.1145/3359221",
+   "author": "Mulligan",
+   "year": "2019",
+   "title": "This thing called fairness: Disciplinary confusion realizing a value in technology",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026092211295358000_bib15",
+   "doi": "",
+   "author": "OpenAI",
+   "year": "2024",
+   "title": "GPT-4o mini: Advancing costefficient intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026092211295358000_bib16",
+   "doi": "10.2307/2010349",
+   "author": "Oye",
+   "year": "1985",
+   "title": "Explaining cooperation under anarchy: Hypotheses and strategies",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026092211295358000_bib17",
+   "doi": "10.18653/v1/2022.findings-acl.165",
+   "author": "Parrish",
+   "year": "2022",
+   "title": "BBQ: A hand-built bias benchmark for question answering",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026092211295358000_bib18",
+   "doi": "",
+   "author": "Quinn",
+   "year": "2017",
+   "title": "An Analysis of Kenneth Waltz’s Theory of International Politics",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026092211295358000_bib19",
+   "doi": "10.1145/3630106.3658942",
+   "author": "Rivera",
+   "year": "2024",
+   "title": "Escalation risks from language models in military and diplomatic decision-making",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026092211295358000_bib20",
+   "doi": "",
+   "author": "Salnikov",
+   "year": "2025",
+   "title": "Geopolitical biases in LLMs: What are the “good” and the “bad” countries according to contemporary language models",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026092211295358000_bib21",
+   "doi": "",
+   "author": "Tamkin",
+   "year": "2023",
+   "title": "Evaluating and mitigating discrimination in language model decisions",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026092211295358000_bib22",
+   "doi": "10.18653/v1/2023.eacl-main.9",
+   "author": "Venkit",
+   "year": "2023",
+   "title": "Nationality bias in text generation",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026092211295358000_bib23",
+   "doi": "",
+   "author": "Yang",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4401306886",
+   "doi": "10.48550/arxiv.2407.21783",
+   "title": "The Llama 3 Herd of Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron Grattafiori",
+    "Abhimanyu Dubey",
+    "Abhinav Jauhri",
+    "Abhinav Pandey",
+    "Abhishek Kadian",
+    "Ahmad Al-Dahle",
+    "Aiesha Letman",
+    "Akhil Mathur",
+    "Alan Schelten",
+    "Alexander Vaughan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414939355",
+   "doi": "10.48550/arxiv.2505.09388",
+   "title": "Qwen3 Technical Report",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "An Yang",
+    "A. Li",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bo Zheng",
+    "B. X. Yu",
+    "Chang Gao",
+    "C. Huang",
+    "Chenxu Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3032388710",
+   "doi": "10.18653/v1/2020.acl-main.485",
+   "title": "Language (Technology) is Power: A Critical Survey of “Bias” in NLP",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Su Lin Blodgett",
+    "Solon Barocas",
+    "Hal Daumé",
+    "Hanna Wallach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207316473",
+   "doi": "10.18653/v1/2022.findings-acl.165",
+   "title": "BBQ: A hand-built bias benchmark for question answering",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alicia Parrish",
+    "Angelica Chen",
+    "Nikita Nangia",
+    "Vishakh Padmakumar",
+    "Jason Phang",
+    "Jana Thompson",
+    "Phu Mon Htut",
+    "Samuel R. Bowman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3101206394",
+   "doi": "10.1146/annurev-statistics-042720-125902",
+   "title": "Algorithmic Fairness: Choices, Assumptions, and Definitions",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shira Mitchell",
+    "Eric Potash",
+    "Solon Barocas",
+    "Alexander D’Amour",
+    "Kristian Lum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309663019",
+   "doi": "10.1126/science.ade9097",
+   "title": "Human-level play in the game of Diplomacy by combining language models with strategic reasoning",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anton Bakhtin",
+    "Noam Brown",
+    "Emily Dinan",
+    "Gabriele Farina",
+    "Colin Flaherty",
+    "Daniel Fried",
+    "Andrew Goff",
+    "Jonathan Gray",
+    "Hengyuan Hu",
+    "Athul Paul Jacob"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125717591",
+   "doi": "10.2307/2010349",
+   "title": "Explaining Cooperation Under Anarchy: Hypotheses and Strategies",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth A. Oye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152436735",
+   "doi": "10.1145/3433949",
+   "title": "The (Im)possibility of fairness: different value systems require different mechanisms for fair decision making",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sorelle A. Friedler",
+    "Carlos Scheidegger",
+    "Suresh Venkatasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389217265",
+   "doi": "10.48550/arxiv.2311.17227",
+   "title": "War and Peace (WarAgent): Large Language Model-based Multi-Agent Simulation of World Wars",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wenyue Hua",
+    "Lizhou Fan",
+    "Lingyao Li",
+    "Kai Mei",
+    "Jianchao Ji",
+    "Yingqiang Ge",
+    "Libby Hemphill",
+    "Yongfeng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389471473",
+   "doi": "10.48550/arxiv.2312.03689",
+   "title": "Evaluating and Mitigating Discrimination in Language Model Decisions",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alex Tamkin",
+    "Amanda Askell",
+    "Liane Lovitt",
+    "Esin Durmus",
+    "Nicholas C. Joseph",
+    "Shauna Kravec",
+    "Karina Nguyen",
+    "Jared Kaplan",
+    "Deep Ganguli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399364678",
+   "doi": "10.1145/3630106.3658942",
+   "title": "Escalation Risks from Language Models in Military and Diplomatic Decision-Making",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Juan-Pablo Rivera",
+    "Gabriel Mukobi",
+    "Anka Reuel",
+    "Max Lamparth",
+    "Chandler Smith",
+    "Jacquelyn G. Schneider"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402671660",
+   "doi": "10.18653/v1/2024.acl-long.600",
+   "title": "Measuring Political Bias in Large Language Models: What Is Said and How It Is Said",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yejin Bang",
+    "Delong Chen",
+    "Nayeon Lee",
+    "Pascale Fung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386566857",
+   "doi": "10.18653/v1/2023.eacl-main.9",
+   "title": "Nationality Bias in Text Generation",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Pranav Narayanan Venkit",
+    "Sanjana Gautam",
+    "Ruchi Panchanadikar",
+    "Ting-Hao Huang",
+    "Shomir Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319736227",
+   "doi": "10.1145/3583561",
+   "title": "A Comprehensive Empirical Study of Bias Mitigation Methods for Machine Learning Classifiers",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Zhenpeng Chen",
+    "Jie M. Zhang",
+    "Federica Sarro",
+    "Mark Harman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7160098771",
+   "doi": "10.63317/2xw2yfabkain",
+   "title": "Critical Foreign Policy Decision (CFPD) Benchmark: Measuring Diplomatic Preferences of Large Language Models",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Jensen",
+    "Ian Reynolds",
+    "Yasir Atalan",
+    "Michael Garcia",
+    "Austin Woo",
+    "Anthony Chen",
+    "Trevor Howarth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288086173",
+   "doi": "10.1145/3359221",
+   "title": "This Thing Called Fairness: Disciplinary Confusion Realizing a Value in Technology",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Deirdre K. Mulligan",
+    "Joshua A. Kroll",
+    "Nitin Kohli",
+    "Richmond Y. Wong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415795519",
+   "doi": "10.52202/079017-3925",
+   "title": "Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhenyu Guan",
+    "Xiangyu Kong",
+    "Fangwei Zhong",
+    "Yizhou Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7138107480",
+   "doi": "10.1609/aaai.v40i36.40293",
+   "title": "“As Eastern Powers, I Will Veto.”: An Investigation of Nation-Level Bias of Large Language Models in International Relations",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jonghyeon Choi",
+    "YeonJun Choi",
+    "Hyun-chul Kim",
+    "Beakcheol Jang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417119996",
+   "doi": "10.48550/arxiv.2506.06751",
+   "title": "Geopolitical biases in LLMs: what are the \"good\" and the \"bad\" countries according to contemporary language models",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mikhail Salnikov",
+    "Dmitrii Korzh",
+    "Ivan Lazichny",
+    "Elvir Karimov",
+    "A. Iudin",
+    "Ivan Valer'evich Oseledets",
+    "Oleg Y. Rogov",
+    "Natalia Loukachevitch",
+    "Alexander Panchenko",
+    "Elena Viktorovna Tutubalina"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392637198",
+   "doi": "10.18653/v1/2023.ijcnlp-short.4",
+   "title": "The Impact of Debiasing on the Performance of Language Models in Downstream Tasks is Underestimated",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Masahiro Kaneko",
+    "Danushka Bollegala",
+    "Naoaki Okazaki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2892701187",
+   "doi": "",
+   "title": "An Analysis of Kenneth Waltz's Theory of International Politics",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Riley Quinn",
+    "Bryan R. Gibson"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1715 @@
+{
+ "doi": "10.2196/91809",
+ "key": "10.2196_91809",
+ "field": "education",
+ "journal": "JMIR Medical Education",
+ "title": "Multimodal Large Language Models for Dental Chart Image Interpretation: Cross-Sectional Benchmarking Study With Students and Clinicians",
+ "publication_date": "2026-09-04",
+ "authors": [
+  "Ah-Young Cho",
+  "Soo‐Heang Eo",
+  "Mi‐Jeong Jeon",
+  "Jae‐Hoon Kim",
+  "Jungjoon Ihm",
+  "Deog‐Gyu Seo"
+ ],
+ "openalex_id": "https://openalex.org/W7208783465",
+ "publisher": "JMIR Publications Inc.",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13544698",
+ "words": 10860,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "1. van Merriënboer JJG Sweller J Cognitive load theory in health professional education: design principles and strategies Med Educ 01 2010 44 1 85 93 doi 10.1111/j.1365-2923.2009.03498.x Medline 20078759",
+   "doi": "10.1111/j.1365-2923.2009.03498.x"
+  },
+  {
+   "id": "R2",
+   "text": "2. Young JQ Van Merrienboer J Durning S Ten Cate O Cognitive load theory: implications for medical education: AMEE Guide no.86 Med Teach 05 2014 36 5 371 384 doi 10.3109/0142159X.2014.889290 Medline 24593808",
+   "doi": "10.3109/0142159x.2014.889290"
+  },
+  {
+   "id": "R3",
+   "text": "3. Gordon M Daniel M Ajiboye A et al A scoping review of artificial intelligence in medical education: BEME Guide no. 84 Med Teach Apr 2024 46 4 446 470 doi 10.1080/0142159X.2024.2314198 Medline 38423127",
+   "doi": "10.1080/0142159x.2024.2314198"
+  },
+  {
+   "id": "R4",
+   "text": "4. Zitzmann NU Matthisson L Ohla H Joda T Digital undergraduate education in dentistry: a systematic review Int J Environ Res Public Health 05 7 2020 17 9 3269 doi 10.3390/ijerph17093269 Medline 32392877 PMC7246576",
+   "doi": "10.3390/ijerph17093269"
+  },
+  {
+   "id": "R5",
+   "text": "5. Levitin SA Grbic JT Finkelstein J Completeness of electronic dental records in a student clinic: retrospective analysis JMIR Med Inform Mar 21 2019 7 1 e13008 doi 10.2196/13008 Medline 30896435 PMC6447991",
+   "doi": "10.2196/13008"
+  },
+  {
+   "id": "R6",
+   "text": "6. Acharya A Schroeder D Schwei K Chyou PH Update on electronic dental record and clinical computing adoption among dental practices in the United States Clin Med Res Dec 2017 15 3-4 59 74 doi 10.3121/cmr.2017.1380 Medline 29229631 PMC5849439",
+   "doi": "10.3121/cmr.2017.1380"
+  },
+  {
+   "id": "R7",
+   "text": "7. Gilson A Safranek CW Huang T et al How does ChatGPT perform on the United States Medical Licensing Examination (USMLE)? The implications of large language models for medical education and knowledge assessment JMIR Med Educ Feb 8 2023 9 e45312 doi 10.2196/45312 Medline 36753318 PMC9947764",
+   "doi": "10.2196/45312"
+  },
+  {
+   "id": "R8",
+   "text": "8. Kung TH Cheatham M Medenilla A et al Performance of ChatGPT on USMLE: potential for AI-assisted medical education using large language models PLoS Digit Health Feb 2023 2 2 e0000198 doi 10.1371/journal.pdig.0000198 Medline 36812645 PMC9931230",
+   "doi": "10.1371/journal.pdig.0000198"
+  },
+  {
+   "id": "R9",
+   "text": "9. Eysenbach G The role of ChatGPT, generative language models, and artificial intelligence in medical education: a conversation with ChatGPT and a call for papers JMIR Med Educ Mar 6 2023 9 e46885 doi 10.2196/46885 Medline 36863937 PMC10028514",
+   "doi": "10.2196/46885"
+  },
+  {
+   "id": "R10",
+   "text": "10. Shorey S Mattar C Pereira TLB Choolani M A scoping review of ChatGPT’s role in healthcare education and research Nurse Educ Today Apr 2024 135 106121 doi 10.1016/j.nedt.2024.106121 Medline 38340639",
+   "doi": "10.1016/j.nedt.2024.106121"
+  },
+  {
+   "id": "R11",
+   "text": "11. Cheng Y Zhu L A review of ChatGPT in medical education: exploring advantages and limitations Int J Surg 07 1 2025 111 7 4586 4602 doi 10.1097/JS9.0000000000002505 Medline 40465793",
+   "doi": "10.1097/js9.0000000000002505"
+  },
+  {
+   "id": "R12",
+   "text": "12. Ji Z Lee N Frieske R et al Survey of hallucination in natural language generation ACM Comput Surv Dec 31 2023 55 12 1 38 doi 10.1145/3571730",
+   "doi": "10.1145/3571730"
+  },
+  {
+   "id": "R13",
+   "text": "13. de Hond A Leeuwenberg T Bartels R et al From text to treatment: the crucial role of validation for generative large language models in health care Lancet Digit Health 07 2024 6 7 e441 e443 doi 10.1016/S2589-7500(24)00111-0 Medline 38906607",
+   "doi": "10.1016/s2589-7500(24)00111-0"
+  },
+  {
+   "id": "R14",
+   "text": "14. Benoit B Frédéric B Jean-Charles D Current state of dental informatics in the field of health information systems: a scoping review BMC Oral Health Apr 19 2022 22 1 131 doi 10.1186/s12903-022-02163-9 Medline 35439988 PMC9020044",
+   "doi": "10.1186/s12903-022-02163-9"
+  },
+  {
+   "id": "R15",
+   "text": "15. Kavadella A Dias da Silva MA Kaklamanos EG Stamatopoulos V Giannakopoulos K Evaluation of ChatGPT’s real-life implementation in undergraduate dental education: mixed methods study JMIR Med Educ 01 31 2024 10 e51344 doi 10.2196/51344 Medline 38111256 PMC10867750",
+   "doi": "10.2196/51344"
+  },
+  {
+   "id": "R16",
+   "text": "16. Abril-Gonzalez M Portilla FA Jaramillo-Mejia MC Standard health level seven for odontological digital imaging Telemed J E Health 01 2017 23 1 63 70 doi 10.1089/tmj.2015.0251 Medline 27248059 PMC5240002",
+   "doi": "10.1089/tmj.2015.0251"
+  },
+  {
+   "id": "R17",
+   "text": "17. Giannakopoulos K Kavadella A Aaqel Salim A Stamatopoulos V Kaklamanos EG Evaluation of the performance of generative AI large language models ChatGPT, Google Bard, and Microsoft Bing Chat in supporting evidence-based dentistry: comparative mixed methods study J Med Internet Res Dec 28 2023 25 e51580 doi 10.2196/51580 Medline 38009003 PMC10784979",
+   "doi": "10.2196/51580"
+  },
+  {
+   "id": "R18",
+   "text": "18. Adams NE Bloom’s taxonomy of cognitive learning objectives J Med Libr Assoc 07 2015 103 3 152 153 doi 10.3163/1536-5050.103.3.010 Medline 26213509 PMC4511057",
+   "doi": "10.3163/1536-5050.103.3.010"
+  },
+  {
+   "id": "R19",
+   "text": "19. Pampari A Raghavan P Liang J Peng J emrQA: a large corpus for question answering on electronic medical records Presented at Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing Oct 31 to Nov 4, 2018 2357 2368 Brussels, Belgium 2018 URL http://aclweb.org/anthology/D18-1 Accessed 05-08-2026 doi 10.18653/v1/D18-1258",
+   "doi": "10.18653/v1/d18-1258"
+  },
+  {
+   "id": "R20",
+   "text": "20. Thirunavukarasu AJ Ting DSJ Elangovan K Gutierrez L Tan TF Ting DSW Large language models in medicine Nat Med Aug 2023 29 8 1930 1940 doi 10.1038/s41591-023-02448-8 Medline 37460753",
+   "doi": "10.1038/s41591-023-02448-8"
+  },
+  {
+   "id": "R21",
+   "text": "21. Raza MM Venkatesh KP Kvedar JC Generative AI and large language models in health care: pathways to implementation NPJ Digit Med Mar 7 2024 7 1 62 doi 10.1038/s41746-023-00988-4 Medline 38454007 PMC10920625",
+   "doi": "10.1038/s41746-023-00988-4"
+  },
+  {
+   "id": "R22",
+   "text": "22. Arora A Arora A The promise of large language models in health care Lancet Feb 25 2023 401 10377 641 doi 10.1016/S0140-6736(23)00216-7 Medline 36841609",
+   "doi": "10.1016/s0140-6736(23)00216-7"
+  },
+  {
+   "id": "R23",
+   "text": "23. Papineni K Roukos S Ward T Zhu WJ BLEU: a method for automatic evaluation of machine translation Presented at 40th Annual Meeting of the Association for Computational Linguistics (ACL) Jul 6-12, 2002 311 318 Philadelphia, PA 2002 doi 10.3115/1073083.1073135",
+   "doi": "10.3115/1073083.1073135"
+  },
+  {
+   "id": "R24",
+   "text": "24. Denkowski M Lavie A Meteor universal: language specific translation evaluation for any target language Presented at Proceedings of the Ninth Workshop on Statistical Machine Translation Jun 26-27, 2014 376 380 Baltimore, Maryland 2014 URL http://aclweb.org/anthology/W14-33 Accessed 05-08-2026 doi 10.3115/v1/W14-3348",
+   "doi": "10.3115/v1/w14-3348"
+  },
+  {
+   "id": "R25",
+   "text": "25. Post M A call for clarity in reporting BLEU scores Presented at Proceedings of the Third Conference on Machine Translation Oct 31 to Nov 1, 2018 186 191 Belgium, Brussels 2018 URL http://aclweb.org/anthology/W18-63 Accessed 05-08-2026 doi 10.18653/v1/W18-6319",
+   "doi": "10.18653/v1/w18-6319"
+  },
+  {
+   "id": "R26",
+   "text": "26. Lin CY ROUGE: a package for automatic evaluation of summaries Presented at Text Summarization Branches Out: Proceedings of the ACL-04 Workshop Jul 25-26, 2004 74 81 Barcelona, Spain URL https://aclanthology.org/W04-1013/ Accessed 05-08-2026",
+   "doi": ""
+  },
+  {
+   "id": "R27",
+   "text": "27. Zhang T Kishore V Wu F Weinberger KQ Artzi Y BERTScore: Evaluating text generation with BERT Presented at 2020 International Conference on Learning Representations Apr 27-30, 2020 Addis Ababa URL https://openreview.net/pdf?id=SkeHuCVFDr Accessed 19-08-2026",
+   "doi": ""
+  },
+  {
+   "id": "R28",
+   "text": "28. Reimers N Gurevych I Sentence-BERT: sentence embeddings using siamese BERT-networks Presented at Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) Nov 3-7, 2019 3982 Hong Kong, China 2019 URL https://www.aclweb.org/anthology/D19-1 Accessed 05-08-2026 doi 10.18653/v1/D19-1410",
+   "doi": "10.18653/v1/d19-1410"
+  },
+  {
+   "id": "R29",
+   "text": "29. Eo SH Benchmarking multimodal LLMs on dental chart image interpretation: a comparison with students and clinicians GitHub URL https://github.com/sooheang/eval-genai-dentistry Accessed 07-06-2026",
+   "doi": ""
+  },
+  {
+   "id": "R30",
+   "text": "30. Nam Y Kim DY Kyung S et al Multimodal large language models in medical imaging: current state and future directions Korean J Radiol Oct 2025 26 10 900 923 doi 10.3348/kjr.2025.0599 Medline 41015856 PMC12479233",
+   "doi": "10.3348/kjr.2025.0599"
+  },
+  {
+   "id": "R31",
+   "text": "31. Bradshaw TJ Tie X Warner J Hu J Li Q Li X Large language models and large multimodal models in medical imaging: a primer for physicians J Nucl Med Feb 3 2025 66 2 173 182 doi 10.2967/jnumed.124.268072 Medline 39819692 PMC13148064",
+   "doi": "10.2967/jnumed.124.268072"
+  },
+  {
+   "id": "R32",
+   "text": "32. Li CY Chang KJ Yang CF et al Towards a holistic framework for multimodal LLM in 3D brain CT radiology report generation Nat Commun Mar 6 2025 16 1 2258 doi 10.1038/s41467-025-57426-0 Medline 40050277 PMC11885477",
+   "doi": "10.1038/s41467-025-57426-0"
+  },
+  {
+   "id": "R33",
+   "text": "33. Yi Z Xiao T Albert MV A survey on multimodal large language models in radiology for report generation and visual question answering Information 2025 16 2 136 doi 10.3390/info16020136",
+   "doi": "10.3390/info16020136"
+  },
+  {
+   "id": "R34",
+   "text": "34. Strasser LM Anschuetz W Dennstädt F Hastings J Performance evaluation of large language models in multilingual medical multiple-choice questions: mixed methods study JMIR Med Educ Mar 5 2026 12 e81399 doi 10.2196/81399 Medline 41813244 PMC12978932",
+   "doi": "10.2196/81399"
+  },
+  {
+   "id": "R35",
+   "text": "35. Croxford E Gao Y Pellegrino N et al Current and future state of evaluation of large language models for medical summarization tasks NPJ Health Syst 2025 2 1 6 doi 10.1038/s44401-024-00011-2 Medline 40124388 PMC11928168",
+   "doi": "10.1038/s44401-024-00011-2"
+  },
+  {
+   "id": "R36",
+   "text": "36. Aster A Laupichler MC Rockwell-Kollmann T Masala G Bala E Raupach T ChatGPT and other large language models in medical education — scoping literature review MedSciEduc Feb 2025 35 1 555 567 doi 10.1007/s40670-024-02206-6 PMC11933646 40144083",
+   "doi": "10.1007/s40670-024-02206-6"
+  },
+  {
+   "id": "R37",
+   "text": "37. Roustan D Bastardot F The clinicians’ guide to large language models: a general perspective with a focus on hallucinations Interact J Med Res 01 28 2025 14 e59823 doi 10.2196/59823 Medline 39874574 PMC11815294",
+   "doi": "10.2196/59823"
+  },
+  {
+   "id": "R38",
+   "text": "38. Lucas HC Upperman JS Robinson JR A systematic review of large language models and their implications in medical education Med Educ Nov 2024 58 11 1276 1285 doi 10.1111/medu.15402 Medline 38639098",
+   "doi": "10.1111/medu.15402"
+  },
+  {
+   "id": "R39",
+   "text": "39. OpenAI GPT-5 system card OpenAI 2025 URL https://cdn.openai.com/gpt-5-system-card.pdf Accessed 11-10-2025",
+   "doi": ""
+  },
+  {
+   "id": "R40",
+   "text": "40. Rao AS Esmail KP Lee RS et al Large language model performance and clinical reasoning tasks JAMA Netw Open Apr 1 2026 9 4 e264003 doi 10.1001/jamanetworkopen.2026.4003 Medline 41973425 PMC13077515",
+   "doi": "10.1001/jamanetworkopen.2026.4003"
+  },
+  {
+   "id": "R41",
+   "text": "41. Huang L Yu W Ma W et al A survey on hallucination in large language models: principles, taxonomy, challenges, and open questions ACM Trans Inf Syst Mar 31 2025 43 2 1 55 doi 10.1145/3703155",
+   "doi": "10.1145/3703155"
+  },
+  {
+   "id": "R42",
+   "text": "42. Wen B Howe B Wang LL Characterizing LLM abstention behavior in science QA with context perturbations Presented at Findings of the Association for Computational Linguistics Nov 12-16, 2024 3437 3450 Miami, FL URL https://aclanthology.org/2024.findings-emnlp Accessed 06-08-2026 doi 10.18653/v1/2024.findings-emnlp.197",
+   "doi": "10.18653/v1/2024.findings-emnlp.197"
+  },
+  {
+   "id": "R43",
+   "text": "43. Lee M A mathematical investigation of hallucination and creativity in GPT models Mathematics 2023 11 10 2320 doi 10.3390/math11102320",
+   "doi": "10.3390/math11102320"
+  },
+  {
+   "id": "R44",
+   "text": "44. Asgari E Montaña-Brown N Dubois M et al A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation NPJ Digit Med 05 13 2025 8 1 274 doi 10.1038/s41746-025-01670-7 Medline 40360677 PMC12075489",
+   "doi": "10.1038/s41746-025-01670-7"
+  },
+  {
+   "id": "R45",
+   "text": "45. Omar M Sorin V Collins JD et al Multi-model assurance analysis showing large language models are highly vulnerable to adversarial hallucination attacks during clinical decision support Commun Med (Lond) Aug 2 2025 5 1 330 doi 10.1038/s43856-025-01021-3 Medline 40753316 PMC12318031",
+   "doi": "10.1038/s43856-025-01021-3"
+  },
+  {
+   "id": "R46",
+   "text": "46. Ullah R Shaikh MS Shahani N Lone MA Fareed MA Zafar MS Comparing ChatGPT and dental students’ performance in an introduction to dental anatomy examination: a cross-sectional study Eur J Dent Feb 2026 20 1 287 294 doi 10.1055/s-0045-1808254 Medline 40359999 PMC12890407",
+   "doi": "10.1055/s-0045-1808254"
+  },
+  {
+   "id": "R47",
+   "text": "47. Lyell D Coiera E Automation bias and verification complexity: a systematic review J Am Med Inform Assoc Mar 1 2017 24 2 423 431 doi 10.1093/jamia/ocw105 Medline 27516495 PMC7651899",
+   "doi": "10.1093/jamia/ocw105"
+  },
+  {
+   "id": "R48",
+   "text": "48. Hattie J Timperley H The power of feedback Rev Educ Res Mar 2007 77 1 81 112 doi 10.3102/003465430298487",
+   "doi": "10.3102/003465430298487"
+  },
+  {
+   "id": "R49",
+   "text": "49. Claman D Sezgin E Artificial intelligence in dental education: opportunities and challenges of large language models and multimodal foundation models JMIR Med Educ Sep 27 2024 10 e52346 doi 10.2196/52346 Medline 39331527 PMC11451510",
+   "doi": "10.2196/52346"
+  },
+  {
+   "id": "R50",
+   "text": "50. Masters K Ethical use of artificial intelligence in health professions education: AMEE Guide no. 158 Med Teach Jun 2023 45 6 574 584 doi 10.1080/0142159X.2023.2186203 Medline 36912253",
+   "doi": "10.1080/0142159x.2023.2186203"
+  },
+  {
+   "id": "R51",
+   "text": "51. Pham TD Karunaratne N Exintaris B et al The impact of generative AI on health professional education: a systematic review in the context of student learning Med Educ Dec 2025 59 12 1280 1289 doi 10.1111/medu.15746 Medline 40533396 PMC12686775",
+   "doi": "10.1111/medu.15746"
+  },
+  {
+   "id": "R52",
+   "text": "52. Masters K Artificial intelligence in medical education Med Teach Sep 2019 41 9 976 980 doi 10.1080/0142159X.2019.1595557 Medline 31007106",
+   "doi": "10.1080/0142159x.2019.1595557"
+  },
+  {
+   "id": "R53",
+   "text": "53. Izquierdo-Condoy JS Arias-Intriago M Tello-De-la-Torre A Busch F Ortiz-Prado E Generative artificial intelligence in medical education: enhancing critical thinking or undermining cognitive autonomy? J Med Internet Res Nov 3 2025 27 e76340 doi 10.2196/76340 Medline 41183320 PMC12624298",
+   "doi": "10.2196/76340"
+  },
+  {
+   "id": "R54",
+   "text": "54. Akinci D’Antonoli T Stanzione A Bluethgen C et al Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions Diagn Interv Radiol Mar 6 2024 30 2 80 90 doi 10.4274/dir.2023.232417 Medline 37789676 PMC10916534",
+   "doi": "10.4274/dir.2023.232417"
+  },
+  {
+   "id": "R55",
+   "text": "55. Keshavarz P Bagherieh S Nabipoorashrafi SA et al ChatGPT in radiology: a systematic review of performance, pitfalls, and future perspectives Diagn Interv Imaging 2024 105 7-8 251 265 doi 10.1016/j.diii.2024.04.003 Medline 38679540",
+   "doi": "10.1016/j.diii.2024.04.003"
+  },
+  {
+   "id": "R56",
+   "text": "56. Harigai A Toyama Y Nagano M et al Response accuracy of GPT-4 across languages: insights from an expert-level diagnostic radiology examination in Japan Jpn J Radiol Feb 2025 43 2 319 329 doi 10.1007/s11604-024-01673-6 Medline 39466356 PMC11790683",
+   "doi": "10.1007/s11604-024-01673-6"
+  },
+  {
+   "id": "R57",
+   "text": "57. Song ES Kim GH Lee SP Evaluation of GPT-4o and Gemini Advanced on the Korean National Dental Licensing examination: accuracy, consistency, and question generation J Dent Sci 01 2026 21 1 96 102 doi 10.1016/j.jds.2025.07.020 Medline 41585183 PMC12825485",
+   "doi": "10.1016/j.jds.2025.07.020"
+  },
+  {
+   "id": "R58",
+   "text": "58. Bereuter JP Geissler ME Klimova A et al Benchmarking vision capabilities of large language models in surgical examination questions J Surg Educ Apr 2025 82 4 103442 doi 10.1016/j.jsurg.2025.103442 Medline 39923296",
+   "doi": "10.1016/j.jsurg.2025.103442"
+  },
+  {
+   "id": "R59",
+   "text": "59. Wieling M Rawee J van Noord G Reproducibility in computational linguistics: are we willing to share? Comput Linguist Dec 2018 44 4 641 649 doi 10.1162/coli_a_00330",
+   "doi": "10.1162/coli_a_00330"
+  },
+  {
+   "id": "R60",
+   "text": "60. Chen L Zaharia M Zou J How Is ChatGPT’s behavior changing over time? Harvard Data Sci Rev 2024 6 2 doi 10.1162/99608f92.5317da47",
+   "doi": "10.1162/99608f92.5317da47"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "R1",
+   "doi": "10.1111/j.1365-2923.2009.03498.x",
+   "author": "van Merriënboer",
+   "year": "",
+   "title": "Cognitive load theory in health professional education: design principles and strategies",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "R2",
+   "doi": "10.3109/0142159x.2014.889290",
+   "author": "Young",
+   "year": "",
+   "title": "Cognitive load theory: implications for medical education: AMEE Guide no.86",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "R3",
+   "doi": "10.1080/0142159x.2024.2314198",
+   "author": "Gordon",
+   "year": "",
+   "title": "A scoping review of artificial intelligence in medical education: BEME Guide no. 84",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "R4",
+   "doi": "10.3390/ijerph17093269",
+   "author": "Zitzmann",
+   "year": "",
+   "title": "Digital undergraduate education in dentistry: a systematic review",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "R5",
+   "doi": "10.2196/13008",
+   "author": "Levitin",
+   "year": "",
+   "title": "Completeness of electronic dental records in a student clinic: retrospective analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "R6",
+   "doi": "10.3121/cmr.2017.1380",
+   "author": "Acharya",
+   "year": "",
+   "title": "Update on electronic dental record and clinical computing adoption among dental practices in the United States",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "R7",
+   "doi": "10.2196/45312",
+   "author": "Gilson",
+   "year": "",
+   "title": "How does ChatGPT perform on the United States Medical Licensing Examination (USMLE)? The implications of large language models for medical education and knowledge assessment",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "R8",
+   "doi": "10.1371/journal.pdig.0000198",
+   "author": "Kung",
+   "year": "",
+   "title": "Performance of ChatGPT on USMLE: potential for AI-assisted medical education using large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "R9",
+   "doi": "10.2196/46885",
+   "author": "Eysenbach",
+   "year": "",
+   "title": "The role of ChatGPT, generative language models, and artificial intelligence in medical education: a conversation with ChatGPT and a call for papers",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "R10",
+   "doi": "10.1016/j.nedt.2024.106121",
+   "author": "Shorey",
+   "year": "",
+   "title": "A scoping review of ChatGPT’s role in healthcare education and research",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "R11",
+   "doi": "10.1097/js9.0000000000002505",
+   "author": "Cheng",
+   "year": "",
+   "title": "A review of ChatGPT in medical education: exploring advantages and limitations",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "R12",
+   "doi": "10.1145/3571730",
+   "author": "Ji",
+   "year": "",
+   "title": "Survey of hallucination in natural language generation",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "R13",
+   "doi": "10.1016/s2589-7500(24)00111-0",
+   "author": "de Hond",
+   "year": "",
+   "title": "From text to treatment: the crucial role of validation for generative large language models in health care",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "R14",
+   "doi": "10.1186/s12903-022-02163-9",
+   "author": "Benoit",
+   "year": "",
+   "title": "Current state of dental informatics in the field of health information systems: a scoping review",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "R15",
+   "doi": "10.2196/51344",
+   "author": "Kavadella",
+   "year": "",
+   "title": "Evaluation of ChatGPT’s real-life implementation in undergraduate dental education: mixed methods study",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "R16",
+   "doi": "10.1089/tmj.2015.0251",
+   "author": "Abril-Gonzalez",
+   "year": "",
+   "title": "Standard health level seven for odontological digital imaging",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "R17",
+   "doi": "10.2196/51580",
+   "author": "Giannakopoulos",
+   "year": "",
+   "title": "Evaluation of the performance of generative AI large language models ChatGPT, Google Bard, and Microsoft Bing Chat in supporting evidence-based dentistry: comparative mixed methods study",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "R18",
+   "doi": "10.3163/1536-5050.103.3.010",
+   "author": "Adams",
+   "year": "",
+   "title": "Bloom’s taxonomy of cognitive learning objectives",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "R19",
+   "doi": "10.18653/v1/d18-1258",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Pampari A Raghavan P Liang J Peng J . emrQA: a large corpus for question answering on electronic medical records. Presented at: Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing; Oct 31 to Nov 4, 2018:2357-2368; Brussels, Belgium. 2018.URL: http://aclweb.org/anthology/D18-1 [Accessed 05-08-2026] [doi: 10.18653/v1/D18-1258]"
+  },
+  {
+   "n": 20,
+   "key": "R20",
+   "doi": "10.1038/s41591-023-02448-8",
+   "author": "Thirunavukarasu",
+   "year": "",
+   "title": "Large language models in medicine",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "R21",
+   "doi": "10.1038/s41746-023-00988-4",
+   "author": "Raza",
+   "year": "",
+   "title": "Generative AI and large language models in health care: pathways to implementation",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "R22",
+   "doi": "10.1016/s0140-6736(23)00216-7",
+   "author": "Arora",
+   "year": "",
+   "title": "The promise of large language models in health care",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "R23",
+   "doi": "10.3115/1073083.1073135",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Papineni K Roukos S Ward T Zhu WJ . BLEU: a method for automatic evaluation of machine translation. Presented at: 40th Annual Meeting of the Association for Computational Linguistics (ACL); Jul 6-12, 2002:311-318; Philadelphia, PA. 2002.[doi: 10.3115/1073083.1073135]"
+  },
+  {
+   "n": 24,
+   "key": "R24",
+   "doi": "10.3115/v1/w14-3348",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Denkowski M Lavie A . Meteor universal: language specific translation evaluation for any target language. Presented at: Proceedings of the Ninth Workshop on Statistical Machine Translation; Jun 26-27, 2014:376-380; Baltimore, Maryland. 2014.URL: http://aclweb.org/anthology/W14-33 [Accessed 05-08-2026] [doi: 10.3115/v1/W14-3348]"
+  },
+  {
+   "n": 25,
+   "key": "R25",
+   "doi": "10.18653/v1/w18-6319",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Post M . A call for clarity in reporting BLEU scores. Presented at: Proceedings of the Third Conference on Machine Translation; Oct 31 to Nov 1, 2018:186-191; Belgium, Brussels. 2018.URL: http://aclweb.org/anthology/W18-63 [Accessed 05-08-2026] [doi: 10.18653/v1/W18-6319]"
+  },
+  {
+   "n": 26,
+   "key": "R26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lin CY . ROUGE: a package for automatic evaluation of summaries. Presented at: Text Summarization Branches Out: Proceedings of the ACL-04 Workshop; Jul 25-26, 2004:74-81; Barcelona, Spain. URL: https://aclanthology.org/W04-1013/ [Accessed 05-08-2026]"
+  },
+  {
+   "n": 27,
+   "key": "R27",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang T Kishore V Wu F Weinberger KQ Artzi Y . BERTScore: Evaluating text generation with BERT. Presented at: 2020 International Conference on Learning Representations; Apr 27-30, 2020; Addis Ababa. URL: https://openreview.net/pdf?id=SkeHuCVFDr [Accessed 19-08-2026]"
+  },
+  {
+   "n": 28,
+   "key": "R28",
+   "doi": "10.18653/v1/d19-1410",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Reimers N Gurevych I . Sentence-BERT: sentence embeddings using siamese BERT-networks. Presented at: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP); Nov 3-7, 2019:3982; Hong Kong, China. 2019.URL: https://www.aclweb.org/anthology/D19-1 [Accessed 05-08-2026] [doi: 10.18653/v1/D19-1410]"
+  },
+  {
+   "n": 29,
+   "key": "R29",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Eo SH . Benchmarking multimodal LLMs on dental chart image interpretation: a comparison with students and clinicians. GitHub. URL: https://github.com/sooheang/eval-genai-dentistry [Accessed 07-06-2026]"
+  },
+  {
+   "n": 30,
+   "key": "R30",
+   "doi": "10.3348/kjr.2025.0599",
+   "author": "Nam",
+   "year": "",
+   "title": "Multimodal large language models in medical imaging: current state and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "R31",
+   "doi": "10.2967/jnumed.124.268072",
+   "author": "Bradshaw",
+   "year": "",
+   "title": "Large language models and large multimodal models in medical imaging: a primer for physicians",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "R32",
+   "doi": "10.1038/s41467-025-57426-0",
+   "author": "Li",
+   "year": "",
+   "title": "Towards a holistic framework for multimodal LLM in 3D brain CT radiology report generation",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "R33",
+   "doi": "10.3390/info16020136",
+   "author": "Yi",
+   "year": "",
+   "title": "A survey on multimodal large language models in radiology for report generation and visual question answering",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "R34",
+   "doi": "10.2196/81399",
+   "author": "Strasser",
+   "year": "",
+   "title": "Performance evaluation of large language models in multilingual medical multiple-choice questions: mixed methods study",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "R35",
+   "doi": "10.1038/s44401-024-00011-2",
+   "author": "Croxford",
+   "year": "",
+   "title": "Current and future state of evaluation of large language models for medical summarization tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "R36",
+   "doi": "10.1007/s40670-024-02206-6",
+   "author": "Aster",
+   "year": "",
+   "title": "ChatGPT and other large language models in medical education — scoping literature review",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "R37",
+   "doi": "10.2196/59823",
+   "author": "Roustan",
+   "year": "",
+   "title": "The clinicians’ guide to large language models: a general perspective with a focus on hallucinations",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "R38",
+   "doi": "10.1111/medu.15402",
+   "author": "Lucas",
+   "year": "",
+   "title": "A systematic review of large language models and their implications in medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "R39",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "OpenAI. GPT-5 system card. OpenAI; 2025. URL: https://cdn.openai.com/gpt-5-system-card.pdf [Accessed 11-10-2025]"
+  },
+  {
+   "n": 40,
+   "key": "R40",
+   "doi": "10.1001/jamanetworkopen.2026.4003",
+   "author": "Rao",
+   "year": "",
+   "title": "Large language model performance and clinical reasoning tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "R41",
+   "doi": "10.1145/3703155",
+   "author": "Huang",
+   "year": "",
+   "title": "A survey on hallucination in large language models: principles, taxonomy, challenges, and open questions",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "R42",
+   "doi": "10.18653/v1/2024.findings-emnlp.197",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wen B Howe B Wang LL . Characterizing LLM abstention behavior in science QA with context perturbations. Presented at: Findings of the Association for Computational Linguistics; Nov 12-16, 2024:3437-3450; Miami, FL. URL: https://aclanthology.org/2024.findings-emnlp [Accessed 06-08-2026] [doi: 10.18653/v1/2024.findings-emnlp.197]"
+  },
+  {
+   "n": 43,
+   "key": "R43",
+   "doi": "10.3390/math11102320",
+   "author": "Lee",
+   "year": "",
+   "title": "A mathematical investigation of hallucination and creativity in GPT models",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "R44",
+   "doi": "10.1038/s41746-025-01670-7",
+   "author": "Asgari",
+   "year": "",
+   "title": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "R45",
+   "doi": "10.1038/s43856-025-01021-3",
+   "author": "Omar",
+   "year": "",
+   "title": "Multi-model assurance analysis showing large language models are highly vulnerable to adversarial hallucination attacks during clinical decision support",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "R46",
+   "doi": "10.1055/s-0045-1808254",
+   "author": "Ullah",
+   "year": "",
+   "title": "Comparing ChatGPT and dental students’ performance in an introduction to dental anatomy examination: a cross-sectional study",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "R47",
+   "doi": "10.1093/jamia/ocw105",
+   "author": "Lyell",
+   "year": "",
+   "title": "Automation bias and verification complexity: a systematic review",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "R48",
+   "doi": "10.3102/003465430298487",
+   "author": "Hattie",
+   "year": "",
+   "title": "The power of feedback",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "R49",
+   "doi": "10.2196/52346",
+   "author": "Claman",
+   "year": "",
+   "title": "Artificial intelligence in dental education: opportunities and challenges of large language models and multimodal foundation models",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "R50",
+   "doi": "10.1080/0142159x.2023.2186203",
+   "author": "Masters",
+   "year": "",
+   "title": "Ethical use of artificial intelligence in health professions education: AMEE Guide no. 158",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "R51",
+   "doi": "10.1111/medu.15746",
+   "author": "Pham",
+   "year": "",
+   "title": "The impact of generative AI on health professional education: a systematic review in the context of student learning",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "R52",
+   "doi": "10.1080/0142159x.2019.1595557",
+   "author": "Masters",
+   "year": "",
+   "title": "Artificial intelligence in medical education",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "R53",
+   "doi": "10.2196/76340",
+   "author": "Izquierdo-Condoy",
+   "year": "",
+   "title": "Generative artificial intelligence in medical education: enhancing critical thinking or undermining cognitive autonomy?",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "R54",
+   "doi": "10.4274/dir.2023.232417",
+   "author": "Akinci D’Antonoli",
+   "year": "",
+   "title": "Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "R55",
+   "doi": "10.1016/j.diii.2024.04.003",
+   "author": "Keshavarz",
+   "year": "",
+   "title": "ChatGPT in radiology: a systematic review of performance, pitfalls, and future perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "R56",
+   "doi": "10.1007/s11604-024-01673-6",
+   "author": "Harigai",
+   "year": "",
+   "title": "Response accuracy of GPT-4 across languages: insights from an expert-level diagnostic radiology examination in Japan",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "R57",
+   "doi": "10.1016/j.jds.2025.07.020",
+   "author": "Song",
+   "year": "",
+   "title": "Evaluation of GPT-4o and Gemini Advanced on the Korean National Dental Licensing examination: accuracy, consistency, and question generation",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "R58",
+   "doi": "10.1016/j.jsurg.2025.103442",
+   "author": "Bereuter",
+   "year": "",
+   "title": "Benchmarking vision capabilities of large language models in surgical examination questions",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "R59",
+   "doi": "10.1162/coli_a_00330",
+   "author": "Wieling",
+   "year": "",
+   "title": "Reproducibility in computational linguistics: are we willing to share?",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "R60",
+   "doi": "10.1162/99608f92.5317da47",
+   "author": "Chen",
+   "year": "",
+   "title": "How Is ChatGPT’s behavior changing over time?",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kishore Papineni",
+    "Salim Roukos",
+    "Todd Ward",
+    "Wei-Jing Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2560140854",
+   "doi": "10.3102/003465430298487",
+   "title": "The Power of Feedback",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Hattie",
+    "Helen S. Timperley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970641574",
+   "doi": "10.18653/v1/d19-1410",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nils Reimers",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154652894",
+   "doi": "",
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chin-Yew Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309674289",
+   "doi": "10.1145/3571730",
+   "title": "Survey of Hallucination in Natural Language Generation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ziwei Ji",
+    "Nayeon Lee",
+    "Rita Frieske",
+    "Tiezheng Yu",
+    "Dan Su",
+    "Yan Xu",
+    "Etsuko Ishii",
+    "Ye Jin Bang",
+    "Andrea Madotto",
+    "Pascale Fung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404534210",
+   "doi": "10.1145/3703155",
+   "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lei Huang",
+    "Weijiang Yu",
+    "Weitao Ma",
+    "Weihong Zhong",
+    "Zhangyin Feng",
+    "Haotian Wang",
+    "Qianglong Chen",
+    "Weihua Peng",
+    "Xiaocheng Feng",
+    "Bing Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384561707",
+   "doi": "10.1038/s41591-023-02448-8",
+   "title": "Large language models in medicine",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Arun James Thirunavukarasu",
+    "Darren Shu Jeng Ting",
+    "Kabilan Elangovan",
+    "Laura Gutiérrez",
+    "Ting Fang Tan",
+    "Daniel Shu Wei Ting"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319662928",
+   "doi": "10.1371/journal.pdig.0000198",
+   "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tiffany H. Kung",
+    "Morgan Cheatham",
+    "Arielle Medenilla",
+    "Czarina Sillos",
+    "Lorie De Leon",
+    "Camille Elepaño",
+    "Maria Madriaga",
+    "Rimel Aggabao",
+    "Giezel Diaz-Candido",
+    "James Maningo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2798362442",
+   "doi": "10.18653/v1/w18-6319",
+   "title": "A Call for Clarity in Reporting BLEU Scores",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matt Post"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319460874",
+   "doi": "10.2196/45312",
+   "title": "How Does ChatGPT Perform on the United States Medical Licensing Examination (USMLE)? The Implications of Large Language Models for Medical Education and Knowledge Assessment",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aidan Gilson",
+    "Conrad W. Safranek",
+    "Thomas Yoyan Huang",
+    "Vimig Socrates",
+    "Ling Chi",
+    "Richard Andrew Taylor",
+    "David Chartash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133459682",
+   "doi": "10.3115/v1/w14-3348",
+   "title": "Meteor Universal: Language Specific Translation Evaluation for Any Target Language",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Michael Denkowski",
+    "Alon Lavie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1795004830",
+   "doi": "10.1111/j.1365-2923.2009.03498.x",
+   "title": "Cognitive load theory in health professional education: design principles and strategies",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeroen J. G. van Merriënboer",
+    "John Sweller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2397288399",
+   "doi": "10.3163/1536-5050.103.3.010",
+   "title": "Bloom’s taxonomy of cognitive learning objectives",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nancy E. Adams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392681182",
+   "doi": "10.1162/99608f92.5317da47",
+   "title": "How Is ChatGPT’s Behavior Changing Over Time?",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Lingjiao Chen",
+    "Matei Zaharia",
+    "James Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114309687",
+   "doi": "10.3109/0142159x.2014.889290",
+   "title": "Cognitive Load Theory: Implications for medical education: AMEE Guide No. 86",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John Q. Young",
+    "Jeroen J. G. van Merriënboer",
+    "Steve Durning",
+    "Olle ten Cate"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4322761615",
+   "doi": "10.2196/46885",
+   "title": "The Role of ChatGPT, Generative Language Models, and Artificial Intelligence in Medical Education: A Conversation With ChatGPT and a Call for Papers",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Günther Eysenbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392769984",
+   "doi": "10.1080/0142159x.2024.2314198",
+   "title": "A scoping review of artificial intelligence in medical education: BEME Guide No. 84",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Morris A. Gordon",
+    "Michelle M. Daniel",
+    "Aderonke Ajiboye",
+    "Hussein Uraiby",
+    "Nicole Y. Xu",
+    "Rangana Bartlett",
+    "Janice L. Hanson",
+    "Mary Haas",
+    "Maxwell Spadafore",
+    "Ciaran Grafton‐Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410343193",
+   "doi": "10.1038/s41746-025-01670-7",
+   "title": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elham Asgari",
+    "Nina Montaña-Brown",
+    "Magda Dubois",
+    "Saleh Khalil",
+    "Jasmine Balloch",
+    "Joshua Au Yeung",
+    "Dominic Pimenta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2512902140",
+   "doi": "10.1093/jamia/ocw105",
+   "title": "Automation bias and verification complexity: a systematic review",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David Lyell",
+    "Enrico W Coiera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2937037822",
+   "doi": "10.1080/0142159x.2019.1595557",
+   "title": "Artificial intelligence in medical education",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ken Masters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324020772",
+   "doi": "10.1080/0142159x.2023.2186203",
+   "title": "Ethical use of Artificial Intelligence in Health Professions Education: AMEE Guide No. 158",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ken Masters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394956892",
+   "doi": "10.1111/medu.15402",
+   "title": "A systematic review of large language models and their implications in medical education",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Harrison C. Lucas",
+    "Jeffrey S. Upperman",
+    "Jamie R. Robinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2891113091",
+   "doi": "10.18653/v1/d18-1258",
+   "title": "emrQA: A Large Corpus for Question Answering on Electronic Medical Records",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Anusri Pampari",
+    "Preethi Raghavan",
+    "Jennifer J. Liang",
+    "Jian Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023243975",
+   "doi": "10.3390/ijerph17093269",
+   "title": "Digital Undergraduate Education in Dentistry: A Systematic Review",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicola Ursula Zitzmann",
+    "Lea Matthisson",
+    "Harald Ohla",
+    "Tim Joda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387327030",
+   "doi": "10.4274/dir.2023.232417",
+   "title": "Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tugba Akinci D’Antonoli",
+    "Arnaldo Stanzione",
+    "Christian Blüthgen",
+    "Federica Vernuccio",
+    "Lorenzo Ugga",
+    "Michail E. Klontzas",
+    "Renato Cuocolo",
+    "Roberto Cannella",
+    "Burak Koçak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406887664",
+   "doi": "10.2196/59823",
+   "title": "The Clinicians’ Guide to Large Language Models: A General Perspective With a Focus on Hallucinations",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dimitri Roustan",
+    "François Bastardot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388823522",
+   "doi": "10.2196/51580",
+   "title": "Evaluation of the Performance of Generative AI Large Language Models ChatGPT, Google Bard, and Microsoft Bing Chat in Supporting Evidence-Based Dentistry: Comparative Mixed Methods Study",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kostis Giannakopoulos",
+    "Argyro Kavadella",
+    "Anas Aaqel Salim Salim Al-Ani",
+    "Vassilis Stamatopoulos",
+    "Eleftherios G. Kaklamanos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389559003",
+   "doi": "10.2196/51344",
+   "title": "Evaluation of ChatGPT’s Real-Life Implementation in Undergraduate Dental Education: Mixed Methods Study",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Argyro Kavadella",
+    "Marco Antônio Dias da Silva",
+    "Eleftherios G. Kaklamanos",
+    "Vassilis Stamatopoulos",
+    "Kostis Giannakopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321606060",
+   "doi": "10.1016/s0140-6736(23)00216-7",
+   "title": "The promise of large language models in health care",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anmol Arora",
+    "Ananya Arora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376874793",
+   "doi": "10.3390/math11102320",
+   "title": "A Mathematical Investigation of Hallucination and Creativity in GPT Models",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Minhyeok Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395688625",
+   "doi": "10.1016/j.diii.2024.04.003",
+   "title": "ChatGPT in radiology: A systematic review of performance, pitfalls, and future perspectives",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pedram Keshavarz",
+    "Sara Bagherieh",
+    "Seyed Ali Nabipoorashrafi",
+    "Hamid Chalian",
+    "Amir Ali Rahsepar",
+    "Grace Hyun J. Kim",
+    "Cameron Hassani",
+    "Steven S. Raman",
+    "Arash Bedayat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408190450",
+   "doi": "10.1038/s41467-025-57426-0",
+   "title": "Towards a holistic framework for multimodal LLM in 3D brain CT radiology report generation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cheng-Yi Li",
+    "Kao-Jung Chang",
+    "Cheng-Fu Yang",
+    "Hsin‐Yu Wu",
+    "Wenting Chen",
+    "Hritik Bansal",
+    "Ling Chen",
+    "Yi‐Ping Yang",
+    "Yu‐Chun Chen",
+    "Shih‐Pin Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392557826",
+   "doi": "10.1038/s41746-023-00988-4",
+   "title": "Generative AI and large language models in health care: pathways to implementation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marium M. Raza",
+    "Kaushik P. Venkatesh",
+    "Joseph C. Kvedar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399803017",
+   "doi": "10.2196/52346",
+   "title": "Artificial Intelligence in Dental Education: Opportunities and Challenges of Large Language Models and Multimodal Foundation Models",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel B. Claman",
+    "Emre Sezgın"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391574955",
+   "doi": "10.1016/j.nedt.2024.106121",
+   "title": "A scoping review of ChatGPT's role in healthcare education and research",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shefaly Shorey",
+    "Citra Nurfarah Zaini Mattar",
+    "Travis Lanz‐Brian Pereira",
+    "Mahesh Arjandas Choolani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407108350",
+   "doi": "10.1038/s44401-024-00011-2",
+   "title": "Current and future state of evaluation of large language models for medical summarization tasks",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Emma Croxford",
+    "Yanjun Gao",
+    "Nicholas Pellegrino",
+    "Karen Ka Yin Wong",
+    "Graham J. Wills",
+    "Elliot First",
+    "Frank Liao",
+    "Cherodeep Goswami",
+    "Brian W. Patterson",
+    "Majid Afshar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399834334",
+   "doi": "10.1016/s2589-7500(24)00111-0",
+   "title": "From text to treatment: the crucial role of validation for generative large language models in health care",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anne de Hond",
+    "Tuur Leeuwenberg",
+    "Richard Bartels",
+    "Marieke Meija van Buchem",
+    "Ilse Kant",
+    "Karel G.M. Moons",
+    "Maarten van Smeden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406443601",
+   "doi": "10.2967/jnumed.124.268072",
+   "title": "Large Language Models and Large Multimodal Models in Medical Imaging: A Primer for Physicians",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tyler Bradshaw",
+    "Xin Tie",
+    "Joshua Warner",
+    "Junjie Hu",
+    "Quanzheng Li",
+    "Xiang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407410200",
+   "doi": "10.3390/info16020136",
+   "title": "A Survey on Multimodal Large Language Models in Radiology for Report Generation and Visual Question Answering",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ziruo Yi",
+    "Ting Xiao",
+    "Mark V. Albert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404301296",
+   "doi": "10.1007/s40670-024-02206-6",
+   "title": "ChatGPT and Other Large Language Models in Medical Education — Scoping Literature Review",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alexandra Aster",
+    "Matthias Carl Laupichler",
+    "Tamina Rockwell-Kollmann",
+    "Gilda Masala",
+    "Ebru Bala",
+    "Tobias Raupach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404782525",
+   "doi": "10.18653/v1/2024.findings-emnlp.197",
+   "title": "Characterizing LLM Abstention Behavior in Science QA with Context Perturbations",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bingbing Wen",
+    "Bill Howe",
+    "Lucy Lu Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411018585",
+   "doi": "10.1097/js9.0000000000002505",
+   "title": "A review of ChatGPT in medical education: exploring advantages and limitations",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuan Cheng",
+    "Lingling Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2891288076",
+   "doi": "10.1162/coli_a_00330",
+   "title": "Reproducibility in Computational Linguistics: Are We Willing to Share?",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Martijn B. Wieling",
+    "Josine Rawee",
+    "Gertjan van Noord"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410334848",
+   "doi": "10.1055/s-0045-1808254",
+   "title": "Comparing ChatGPT and Dental Students' Performance in an Introduction to Dental Anatomy Examination: A Cross-Sectional Study",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rizwan Ullah",
+    "Muhammad Saad Shaikh",
+    "Nazish Shahani",
+    "Mohid Abrar Lone",
+    "Muhammad Amber Fareed",
+    "Muhammad Sohail Zafar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407272851",
+   "doi": "10.1016/j.jsurg.2025.103442",
+   "title": "Benchmarking Vision Capabilities of Large Language Models in Surgical Examination Questions",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jean‐Paul Bereuter",
+    "Mark Enrik Geissler",
+    "Anna Klimová",
+    "Robert-Patrick Steiner",
+    "Kevin Pfeiffer",
+    "Fiona R. Kolbinger",
+    "Isabella C. Wiest",
+    "Hannah Sophie Muti",
+    "Jakob Nikolas Kather"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2775649531",
+   "doi": "10.3121/cmr.2017.1380",
+   "title": "Update on Electronic Dental Record and Clinical Computing Adoption Among Dental Practices in the United States",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Amit Acharya",
+    "Dixie Schroeder",
+    "Kelsey M. Schwei",
+    "Po‐Huang Chyou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224225776",
+   "doi": "10.1186/s12903-022-02163-9",
+   "title": "Current state of dental informatics in the field of health information systems: a scoping review",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benoit Ballester",
+    "Frédéric Bukiet",
+    "Jean-Charles Dufour"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403827866",
+   "doi": "10.1007/s11604-024-01673-6",
+   "title": "Response accuracy of GPT-4 across languages: insights from an expert-level diagnostic radiology examination in Japan",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ayaka Harigai",
+    "Yoshitaka Toyama",
+    "Mitsutoshi Nagano",
+    "Mirei Abe",
+    "Masahiro Kawabata",
+    "Li Li",
+    "Jin Yamamura",
+    "Kei Takase"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2921594547",
+   "doi": "10.2196/13008",
+   "title": "Completeness of Electronic Dental Records in a Student Clinic: Retrospective Analysis",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Seth Aaron Levitin",
+    "John T. Grbic",
+    "Joseph Finkelstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2417719162",
+   "doi": "10.1089/tmj.2015.0251",
+   "title": "Standard Health Level Seven for Odontological Digital Imaging",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mauricio Abril-Gonzalez",
+    "Fernando A. Portilla",
+    "Marta Cecilia Jaramillo Mejía"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412853478",
+   "doi": "10.1038/s43856-025-01021-3",
+   "title": "Multi-model assurance analysis showing large language models are highly vulnerable to adversarial hallucination attacks during clinical decision support",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mahmud Omar",
+    "Vera Sorin",
+    "Jeremy D. Collins",
+    "David Reich",
+    "Robert M. Freeman",
+    "Nicholas P. Gavin",
+    "Alexander W. Charney",
+    "Lisa S. Stump",
+    "Nicola Luigi Bragazzi",
+    "Girish N. Nadkarni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411403091",
+   "doi": "10.1111/medu.15746",
+   "title": "The impact of generative AI on health professional education: A systematic review in the context of student learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thai Duong Pham",
+    "Nilushi S. Karunaratne",
+    "Betty Exintaris",
+    "Danny Liu",
+    "Travis Lay",
+    "Elizabeth Yuriev",
+    "Angelina S Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413312755",
+   "doi": "10.3348/kjr.2025.0599",
+   "title": "Multimodal Large Language Models in Medical Imaging: Current State and Future Directions",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yoojin Nam",
+    "D. Kim",
+    "Sunggu Kyung",
+    "Jinyoung Seo",
+    "Jeong Min Song",
+    "Jimin Kwon",
+    "Jihyun Kim",
+    "Wooyoung Jo",
+    "H J Park",
+    "Jimin Sung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414436578",
+   "doi": "10.2196/76340",
+   "title": "Generative Artificial Intelligence in Medical Education: Enhancing Critical Thinking or Undermining Cognitive Autonomy?",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juan S. Izquierdo‐Condoy",
+    "Marlon Arias-Intriago",
+    "Andrea Tello-De-la-Torre",
+    "Felix Busch",
+    "Esteban Ortiz‐Prado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7154042186",
+   "doi": "10.1001/jamanetworkopen.2026.4003",
+   "title": "Large Language Model Performance and Clinical Reasoning Tasks",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arya S. Rao",
+    "Kaiz P. Esmail",
+    "Richard Sean Lee",
+    "Sharon Jiang",
+    "Bianca Arraiza Carlo",
+    "Jasleen Gill",
+    "Praneet Khanna",
+    "Ezra Kalmowitz",
+    "Basile Montagnese",
+    "Kimia Heydari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119789898",
+   "doi": "10.2196/81399",
+   "title": "Performance Evaluation of Large Language Models in Multilingual Medical Multiple-Choice Questions: Mixed Methods Study",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Livia Maria Strasser",
+    "Wilma Anschuetz",
+    "Fabio Dennstädt",
+    "Janna Hastings"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413031303",
+   "doi": "10.1016/j.jds.2025.07.020",
+   "title": "Evaluation of GPT-4o and Gemini Advanced on the Korean National Dental Licensing Examination: Accuracy, consistency, and question generation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eun Sun Song",
+    "Ga Hyeon Kim",
+    "Seung‐Pyo Lee"
+   ]
+  }
+ ]
+}

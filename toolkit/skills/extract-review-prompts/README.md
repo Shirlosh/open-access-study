@@ -27,7 +27,7 @@ The first version wrote 5 long research questions per article (`test/v1-question
 
 | Step | Who | What |
 |---|---|---|
-| 1. Prepare | script `prepare_article.py` | Downloads the full text (Europe PMC XML, else open-access PDF, else publisher web page), makes `text.md`, and gets the reference list with DOIs from Crossref and OpenAlex. If nothing can be downloaded, the PDF is added by hand. |
+| 1. Prepare | script `prepare_article.py` | Downloads the full text (Europe PMC XML, else OpenAlex's cached PDF, else publisher APIs and open-access links, else publisher web page; `--all` does every selected article and writes the manual-download list), makes `text.md`, and gets the reference list with DOIs from Crossref and OpenAlex. If nothing can be downloaded, the PDF is added by hand. |
 | 2. Read | Claude | Reads only the parts that review earlier work: Introduction, Background, Literature review, Related work, Theoretical framework, Hypothesis development. |
 | 3. Topics | Claude | Lists the topics in order, one simple idea each (split even when ideas share citations), drops gap/aim/contribution and topics without citations; keeps at most 10. |
 | 4. Write | Claude | Writes each topic as a short plain phrase and marks it descriptive or theoretical. |
@@ -84,7 +84,8 @@ Papers cited without a DOI (books, reports) are kept in the file but left out of
 | File | Contents |
 |---|---|
 | `SKILL.md` | Steps Claude follows |
-| `scripts/prepare_article.py` | Full text and references for one or more DOIs |
+| `scripts/prepare_article.py` | Full text and references for one or more DOIs, or `--all` |
+| `scripts/fetch_fulltext.py` | The download routes, tried in order (run alone with a DOI to see which route works) |
 | `scripts/finalize_prompts.py` | DOI resolution, rule checks, saving |
 | `scripts/build_checker.py`, `scripts/checker_template.html` | Prompts checker page (click a topic to highlight its sentences); see `test/README.md` |
 | `scripts/make_word_table.py` | Word table of results: `python .../make_word_table.py <results_dir> <out.docx>` (heading text is set for the pilot) |

@@ -1,0 +1,892 @@
+{
+ "doi": "10.1515/ans-2023-0249",
+ "key": "10.1515_ans-2023-0249",
+ "field": "mathematics",
+ "journal": "ADVANCED NONLINEAR STUDIES",
+ "title": "A Liouville-type theorem for m -Laplacian equations with conormal boundary condition in the half space",
+ "publication_date": "2026-11-20",
+ "authors": [
+  "Bao Yu",
+  "Yang Zhou"
+ ],
+ "openalex_id": "https://openalex.org/W7237340078",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 13146,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_001",
+   "doi": "10.1002/cpa.3160340406",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Gidas and J. Spruck, “Global and local behavior of positive solutions of nonlinear elliptic equations,” Commun. Pure Appl. Math., vol. 34, no. 4, pp. 525–598, 1981, https://doi.org/10.1002/cpa.3160340406."
+  },
+  {
+   "n": 2,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_002",
+   "doi": "10.4310/jdg/1214430407",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Obata, “The conjectures on conformal transformations of Riemannian manifolds,” J. Differ. Geom., vol. 6, pp. 247–258, 1971."
+  },
+  {
+   "n": 3,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_003",
+   "doi": "10.1007/bf01221125",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Gidas, W.-M. Ni, and L. Nirenberg, “Symmetry and related properties via the maximum principle,” Commun. Math. Phys., vol. 68, no. 3, pp. 209–243, 1979, https://doi.org/10.1007/bf01221125."
+  },
+  {
+   "n": 4,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_004",
+   "doi": "10.1002/cpa.3160420304",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. A. Caffarelli, B. Gidas, and J. Spruck, “Asymptotic symmetry and local behavior of semilinear elliptic equations with critical Sobolev growth,” Commun. Pure Appl. Math., vol. 42, no. 3, pp. 271–297, 1989, https://doi.org/10.1002/cpa.3160420304."
+  },
+  {
+   "n": 5,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_005",
+   "doi": "10.1215/s0012-7094-91-06325-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "W. Chen and C. Li, “Classification of solutions of some nonlinear elliptic equations,” Duke Math. J., vol. 63, no. 3, pp. 615–622, 1991, https://doi.org/10.1215/s0012-7094-91-06325-8."
+  },
+  {
+   "n": 6,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_006",
+   "doi": "10.1007/bf02392645",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Serrin and H. Zou, “Cauchy-Liouville and universal boundedness theorems for quasilinear elliptic equations and inequalities,” Acta Math., vol. 189, no. 1, pp. 79–142, 2002, https://doi.org/10.1007/bf02392645."
+  },
+  {
+   "n": 7,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_007",
+   "doi": "10.1515/forum-2014-0173",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Lei, “Qualitative properties of positive solutions of quasilinear equations with Hardy terms,” Forum Math., vol. 29, no. 5, pp. 1177–1198, 2017, https://doi.org/10.1515/forum-2014-0173."
+  },
+  {
+   "n": 8,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_008",
+   "doi": "10.1016/j.aim.2014.08.004",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. Damascelli, S. Merchán, L. Montoro, and B. Sciunzi, “Radial symmetry and applications for a problem involving the −Δp(⋅) operator and critical nonlinearity in RN${\\mathbb{R}}^{N}$,” Adv. Math., vol. 265, pp. 313–335, 2014."
+  },
+  {
+   "n": 9,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_009",
+   "doi": "10.1016/j.jde.2015.08.041",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Vétois, “A priori estimates and application to the symmetry of solutions for critical p-Laplace equations,” J. Differ. Equ., vol. 260, no. 1, pp. 149–161, 2016, https://doi.org/10.1016/j.jde.2015.08.041."
+  },
+  {
+   "n": 10,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_010",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Sciunzi, “Classification of positive D1,p(RN)${D}^{1,p}\\left({\\mathbb{R}}^{N}\\right)$-solutions to the critical p-Laplace equation in RN${\\mathbb{R}}^{N}$,” Adv. Math., vol. 291, pp. 12–23, 2016."
+  },
+  {
+   "n": 11,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_011",
+   "doi": "10.1007/s00039-020-00535-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Ciraolo, A. Figalli, and A. Roncoroni, “Symmetry results for critical anisotropic p-Laplacian equations in convex cones,” Geom. Funct. Anal., vol. 30, no. 3, pp. 770–803, 2020, https://doi.org/10.1007/s00039-020-00535-3."
+  },
+  {
+   "n": 12,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_012",
+   "doi": "10.1016/j.aim.2023.109331",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Catino, D. D. Monticelli, and A. Roncoroni, “On the critical p-Laplace equation,” Adv. Math., vol. 433, 2023, Art. no. 109331, https://doi.org/10.1016/j.aim.2023.109331."
+  },
+  {
+   "n": 13,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_013",
+   "doi": "10.1007/s00208-025-03141-6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Q. Ou, “On the classification of entire solutions to the critical p-Laplace equation,” Math. Ann., vol. 392, no. 2, pp. 1711–1729, 2025, https://doi.org/10.1007/s00208-025-03141-6."
+  },
+  {
+   "n": 14,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_014",
+   "doi": "10.1515/ans-2023-0129",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Vétois, “A note on the classification of positive solutions to the critical p-Laplace equation in Rn${\\mathbb{R}}^{n}$,” Adv. Nonlinear Stud., vol. 24, no. 3, pp. 543–552, 2024."
+  },
+  {
+   "n": 15,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_015",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L. Sun and Y. Wang, “Critical quasilinear equations on Riemannian manifolds,” arXiv:2502.08495, 2025."
+  },
+  {
+   "n": 16,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_016",
+   "doi": "10.1007/s00208-023-02709-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. Lin and X.-N. Ma, “Liouville type theorem for a class quasilinear p-Laplace type equation on the sphere,” Math. Ann., vol. 389, no. 3, pp. 2273–2287, 2024, https://doi.org/10.1007/s00208-023-02709-4."
+  },
+  {
+   "n": 17,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_017",
+   "doi": "10.1016/j.aim.2022.108851",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X.-N. Ma and Q. Ou, “A Liouville theorem for a class semilinear elliptic equations on the Heisenberg group,” Adv. Math., vol. 413, 2023, Art. no. 108851, https://doi.org/10.1016/j.aim.2022.108851."
+  },
+  {
+   "n": 18,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_018",
+   "doi": "10.1016/j.bulsci.2025.103747",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "X.-N. Ma and W. Wu, “Liouville theorem for elliptic equations with a source reaction term involving the product of the function and its gradient in Rn${\\mathbb{R}}^{n}$,” Bull. Sci. Math., vol. 206, 2026, Art. no. 103747."
+  },
+  {
+   "n": 19,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_019",
+   "doi": "10.4171/jems/1729",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Ciraolo, A. Farina, and C. C. Polvara, “Classification results, rigidity theorems and semilinear PDEs on Riemannian manifolds: A P-function approach,” J. Eur. Math. Soc., early access, https://doi.org/10.4171/JEMS/1729."
+  },
+  {
+   "n": 20,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_020",
+   "doi": "10.1515/ans-2023-0220",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Q. Ou, “Classification results of Liouville equations and rigidity of Riemannian surfaces,” Adv. Nonlinear Stud., vol. 26, no. 2, pp. 670–676, 2026, https://doi.org/10.1515/ans-2023-0220."
+  },
+  {
+   "n": 21,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_021",
+   "doi": "10.2422/2036-2145.202311_016",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Flynn and J. Vétois, “Liouville-type result for the CR Yamabe equation in the Heisenberg group,” Ann. Sc. Norm. Super. Pisa Cl. Sci., Ser. 5, vol. 27, no. 3, pp. 1839–1855, 2026, https://doi.org/10.2422/2036-2145.202311_016."
+  },
+  {
+   "n": 22,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_022",
+   "doi": "10.1016/j.jfa.2026.111575",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Ciraolo and M. Gatti, “On the stability of the critical p-Laplace equation,” J. Funct. Anal., vol. 291, no. 7, 2026, Art. no. 111575, https://doi.org/10.1016/j.jfa.2026.111575."
+  },
+  {
+   "n": 23,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_023",
+   "doi": "10.1016/0022-1236(85)90020-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Brezis and E. H. Lieb, “Sobolev inequalities with remainder terms,” J. Funct. Anal., vol. 62, no. 1, pp. 73–86, 1985, https://doi.org/10.1016/0022-1236(85)90020-5."
+  },
+  {
+   "n": 24,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_024",
+   "doi": "10.1016/j.na.2005.05.069",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Nazaret, “Best constant in Sobolev trace inequalities on the half-space,” Nonlinear Anal., vol. 65, no. 10, pp. 1977–1985, 2006, https://doi.org/10.1016/j.na.2005.05.069."
+  },
+  {
+   "n": 25,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_025",
+   "doi": "10.4171/jems/453",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Brendle and S.-Y. S. Chen, “An existence theorem for the Yamabe problem on manifolds with boundary,” J. Eur. Math. Soc., vol. 16, no. 5, pp. 991–1016, 2014, https://doi.org/10.4171/jems/453."
+  },
+  {
+   "n": 26,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_026",
+   "doi": "10.4310/jdg/1214447805",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. F. Escobar, “The Yamabe problem on manifolds with boundary,” J. Differ. Geom., vol. 35, no. 1, pp. 21–84, 1992, https://doi.org/10.4310/jdg/1214447805."
+  },
+  {
+   "n": 27,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_027",
+   "doi": "10.1002/cpa.3160430703",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. F. Escobar, “Uniqueness theorems on conformal deformation of metrics, Sobolev inequalities, and an eigenvalue estimate,” Commun. Pure Appl. Math., vol. 43, no. 7, pp. 857–883, 1990, https://doi.org/10.1002/cpa.3160430703."
+  },
+  {
+   "n": 28,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_028",
+   "doi": "10.1215/s0012-7094-95-08016-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Y. Li and M. Zhu, “Uniqueness theorems through the method of moving spheres,” Duke Math. J., vol. 80, no. 2, pp. 383–417, 1995, https://doi.org/10.1215/s0012-7094-95-08016-8."
+  },
+  {
+   "n": 29,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_029",
+   "doi": "10.1006/jmaa.1998.5958",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Chipot, M. Chlebík, M. Fila, and I. Shafrir, “Existence of positive solutions of a semilinear elliptic equation in R+n${\\mathbb{R}}_{+}^{n}$ with a nonlinear boundary condition,” J. Math. Anal. Appl., vol. 223, no. 2, pp. 429–471, 1998."
+  },
+  {
+   "n": 30,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_030",
+   "doi": "10.1007/bf02786551",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Y. Li and L. Zhang, “Liouville-type theorems and Harnack-type inequalities for semilinear elliptic equations,” J. Anal. Math., vol. 90, pp. 27–87, 2003, https://doi.org/10.1007/bf02786551."
+  },
+  {
+   "n": 31,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_031",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Y. Zhou, “Classification theorem for positive critical points of Sobolev trace inequality,” arXiv:2402.17602, 2024."
+  },
+  {
+   "n": 32,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_032",
+   "doi": "10.1515/ans-2013-0413",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Lu and J. Zhu, “Liouville-type theorems for fully nonlinear elliptic equations and systems in half spaces,” Adv. Nonlinear Stud., vol. 13, no. 4, pp. 979–1001, 2013, https://doi.org/10.1515/ans-2013-0413."
+  },
+  {
+   "n": 33,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_033",
+   "doi": "10.2140/pjm.2011.253.455",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Lu and J. Zhu, “Axial symmetry and regularity of solutions to an integral equation in a half-space,” Pacific J. Math., vol. 253, no. 2, pp. 455–473, 2011, https://doi.org/10.2140/pjm.2011.253.455."
+  },
+  {
+   "n": 34,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_034",
+   "doi": "10.1016/j.na.2018.10.002",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. Marino and P. Winkert, “Moser iteration applied to elliptic equations with critical growth on the boundary,” Nonlinear Anal., vol. 180, pp. 154–169, 2019, https://doi.org/10.1016/j.na.2018.10.002."
+  },
+  {
+   "n": 35,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_035",
+   "doi": "10.1016/0362-546x(88)90053-3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. M. Lieberman, “Boundary regularity for solutions of degenerate elliptic equations,” Nonlinear Anal., vol. 12, no. 11, pp. 1203–1219, 1988, https://doi.org/10.1016/0362-546x(88)90053-3."
+  },
+  {
+   "n": 36,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_036",
+   "doi": "10.1016/j.na.2026.114266",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. A. Antonini, “Local and global C1,β-regularity for uniformly elliptic quasilinear equations of p-Laplace and Orlicz-Laplace type,” arXiv:2601.07140, 2026."
+  },
+  {
+   "n": 37,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_037",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Heinonen, T. Kilpeläinen, and O. Martio, Nonlinear Potential Theory of Degenerate Elliptic Equations, Mineola, NY, USA, Dover Publications, 2006."
+  },
+  {
+   "n": 38,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_038",
+   "doi": "10.1016/0022-1236(70)90024-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. Serrin, “On the strong maximum principle for quasilinear second order differential inequalities,” J. Funct. Anal., vol. 5, no. 2, pp. 184–193, 1970, https://doi.org/10.1016/0022-1236(70)90024-8."
+  },
+  {
+   "n": 39,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_039",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Dacorogna, Direct Methods in the Calculus of Variations, Ser. Applied Mathematical Sciences, vol. 78, 2nd ed., New York, NY, USA, Springer, 2008."
+  },
+  {
+   "n": 40,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_040",
+   "doi": "10.1007/s00030-009-0054-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Winkert, “L∞-estimates for nonlinear elliptic Neumann boundary value problems,” NoDEA Nonlinear Differ. Equ. Appl., vol. 17, no. 3, pp. 289–302, 2010, https://doi.org/10.1007/s00030-009-0054-5."
+  },
+  {
+   "n": 41,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_041",
+   "doi": "10.1080/03605309108820761",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. M. Lieberman, “The natural generalization of the natural conditions of Ladyzhenskaya and Ural’tseva for elliptic equations,” Commun. Partial Differ. Equ., vol. 16, nos. 2–3, pp. 311–361, 1991, https://doi.org/10.1080/03605309108820761."
+  },
+  {
+   "n": 42,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_042",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. A. Ladyzhenskaya and N. N. Ural’tseva, Linear and Quasilinear Elliptic Equations, Ser. Mathematics in Science and Engineering, vol. 46, New York, NY, USA, Academic Press, 1968."
+  },
+  {
+   "n": 43,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_043",
+   "doi": "10.1142/8679",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. M. Lieberman, Oblique Derivative Problems for Elliptic Equations, Singapore, World Scientific, 2013."
+  },
+  {
+   "n": 44,
+   "key": "2026112104590082612_j_ans-2023-0249_ref_044",
+   "doi": "10.1007/s00205-017-1171-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. Avelin, T. Kuusi, and G. Mingione, “Nonlinear Calderón-Zygmund theory in the limiting case,” Arch. Ration. Mech. Anal., vol. 227, no. 2, pp. 663–714, 2018, https://doi.org/10.1007/s00205-017-1171-7."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1982357817",
+   "doi": "10.1007/bf01221125",
+   "title": "Symmetry and related properties via the maximum principle",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Basilis Gidas",
+    "Wei‐Ming Ni",
+    "Louis Nirenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2075709627",
+   "doi": "10.1002/cpa.3160340406",
+   "title": "Global and local behavior of positive solutions of nonlinear elliptic equations",
+   "year": 1981,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Basilis Gidas",
+    "Joel Spruck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097775664",
+   "doi": "10.1002/cpa.3160420304",
+   "title": "Asymptotic symmetry and local behavior of semilinear elliptic equations with critical sobolev growth",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Luis A. Caffarelli",
+    "Basilis Gidas",
+    "Joel Spruck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985093954",
+   "doi": "10.1016/0362-546x(88)90053-3",
+   "title": "Boundary regularity for solutions of degenerate elliptic equations",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary M. Lieberman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1949063937",
+   "doi": "10.1215/s0012-7094-91-06325-8",
+   "title": "Classification of solutions of some nonlinear elliptic equations",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenxiong Chen",
+    "Congming Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2022238895",
+   "doi": "10.1080/03605309108820761",
+   "title": "The natural generalizationj of the natural conditions of ladyzhenskaya and uralľtseva for elliptic equations",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary M. Lieberman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1489930528",
+   "doi": "10.4310/jdg/1214430407",
+   "title": "The conjectures on conformal transformations of Riemannian manifolds",
+   "year": 1971,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Morio Obata"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993604235",
+   "doi": "10.1215/s0012-7094-95-08016-8",
+   "title": "Uniqueness theorems through the method of moving spheres",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yanyan Li",
+    "Meijun Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408914365",
+   "doi": "10.1007/s00208-025-03141-6",
+   "title": "On the classification of entire solutions to the critical p-Laplace equation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qianzhong Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7123840486",
+   "doi": "10.1016/j.na.2026.114266",
+   "title": "Local and global C1,β-regularity for uniformly elliptic quasilinear equations of p-Laplace and Orlicz-Laplace type",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Carlo Alberto Antonini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415084679",
+   "doi": "10.1016/j.jfa.2026.111575",
+   "title": "On the stability of the critical p-Laplace equation",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giulio Ciraolo",
+    "Michele Gatti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061688023",
+   "doi": "10.1007/bf02392645",
+   "title": "Cauchy-Liouville and universal boundedness theorems for quasilinear elliptic equations and inequalities",
+   "year": 2002,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "James B Serrin",
+    "Henghui Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1596214814",
+   "doi": "10.4310/jdg/1214447805",
+   "title": "The Yamabe problem on manifolds with boundary",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "José F. Escobar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043314766",
+   "doi": "10.1007/bf02786551",
+   "title": "Liouville-type theorems and harnack-type inequalities for semilinear elliptic equations",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yanyan Li",
+    "Lei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212992529",
+   "doi": "10.1016/0022-1236(85)90020-5",
+   "title": "Sobolev inequalities with remainder terms",
+   "year": 1985,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Haïm Brézis",
+    "Élliott H. Lieb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074427892",
+   "doi": "10.1002/cpa.3160430703",
+   "title": "Uniqueness theorems on conformal deformation of metrics, sobolev inequalities, and an eigenvalue estimate",
+   "year": 1990,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "José F. Escobar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W639223989",
+   "doi": "10.1142/8679",
+   "title": "Oblique Derivative Problems for Elliptic Equations",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary M. Lieberman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W612797451",
+   "doi": "10.1016/j.aim.2015.12.028",
+   "title": "Classification of positive D 1, p (R N) -solutions to the critical p-Laplace equation in R N",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Berardino Sciunzi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947981396",
+   "doi": "10.1007/s00039-020-00535-3",
+   "title": "Symmetry results for critical anisotropic p-Laplacian equations in convex cones",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Giulio Ciraolo",
+    "Alessio Figalli",
+    "Alberto Roncoroni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2755712064",
+   "doi": "10.1007/s00205-017-1171-7",
+   "title": "Nonlinear Calderón–Zygmund Theory in the Limiting Case",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benny Avelin",
+    "Tuomo Kuusi",
+    "Giuseppe Mingione"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387300356",
+   "doi": "10.1016/j.aim.2023.109331",
+   "title": "On the critical p-Laplace equation",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giovanni Catino",
+    "Dario Daniele Monticelli",
+    "Alberto Roncoroni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407570510",
+   "doi": "10.48550/arxiv.2502.08495",
+   "title": "Critical quasilinear equations on Riemannian manifolds",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Linlin Sun",
+    "Youde Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415092515",
+   "doi": "10.4171/jems/1729",
+   "title": "Classification results, rigidity theorems and semilinear PDEs on Riemannian manifolds: A $P$-function approach",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Giulio Ciraolo",
+    "Alberto Farina",
+    "Camilla Chiara Polvara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161168497",
+   "doi": "10.1515/ans-2023-0220",
+   "title": "Classification results of Liouville equations and rigidity of Riemannian surfaces",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qianzhong Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963594507",
+   "doi": "10.4171/jems/453",
+   "title": "An existence theorem for the Yamabe problem on manifolds with boundary",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Simon Brendle",
+    "Szu-yu Sophie Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1862161059",
+   "doi": "10.1016/j.aim.2014.08.004",
+   "title": "Radial symmetry and applications for a problem involving the − Δ p (⋅) operator and critical nonlinearity in R N",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lucio Damascelli",
+    "Susana Merchán",
+    "Luigi Montoro",
+    "Berardino Sciunzi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313562217",
+   "doi": "10.1016/j.aim.2022.108851",
+   "title": "A Liouville theorem for a class semilinear elliptic equations on the Heisenberg group",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xi‐Nan Ma",
+    "Qianzhong Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393316824",
+   "doi": "10.1515/ans-2023-0129",
+   "title": "A note on the classification of positive solutions to the critical p -Laplace equation in R n ${\\mathbb{R}}^{n}$",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jérôme Vétois"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047535860",
+   "doi": "10.1016/0022-1236(70)90024-8",
+   "title": "On the strong maximum principle for quasilinear second order differential inequalities",
+   "year": 1970,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "James B Serrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799125839",
+   "doi": "10.1016/j.na.2018.10.002",
+   "title": "Moser iteration applied to elliptic equations with critical growth on the boundary",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Greta Marino",
+    "Patrick Winkert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388555697",
+   "doi": "10.1016/j.bulsci.2025.103747",
+   "title": "Liouville theorem for elliptic equations with a source reaction term involving the product of the function and its gradient in R n",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xi‐Nan Ma",
+    "Wangzhe Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2314729742",
+   "doi": "10.1006/jmaa.1998.5958",
+   "title": "Existence of Positive Solutions of a Semilinear Elliptic Equation in Rn+with a Nonlinear Boundary Condition",
+   "year": 1998,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michel Marie Chipot",
+    "Miroslav Chlebík",
+    "Марек Фила",
+    "Itai Shafrir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994535855",
+   "doi": "10.1016/j.na.2005.05.069",
+   "title": "Best constant in Sobolev trace inequalities on the half-space",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bruno Nazaret"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999852828",
+   "doi": "10.1007/s00030-009-0054-5",
+   "title": "L ∞-Estimates for nonlinear elliptic Neumann boundary value problems",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patrick Winkert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150265583",
+   "doi": "10.2140/pjm.2011.253.455",
+   "title": "Axial symmetry and regularity of solutions to an integral equation in a half-space",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Guozhen Lu",
+    "Jiuyi Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403486464",
+   "doi": "10.2422/2036-2145.202311_016",
+   "title": "Liouville-type result for the CR Yamabe equation in the Heisenberg group",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua Flynn",
+    "Jérôme Vétois"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392341773",
+   "doi": "10.48550/arxiv.2402.17602",
+   "title": "Classification Theorem For Positive Critical Points Of Sobolev Trace Inequality",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386091056",
+   "doi": "10.1007/s00208-023-02709-4",
+   "title": "Liouville type theorem for a class quasilinear p-Laplace type equation on the sphere",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daowen Lin",
+    "Xi‐Nan Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2187385070",
+   "doi": "10.1515/ans-2013-0413",
+   "title": "Liouville-type Theorems for Fully Nonlinear Elliptic Equations and Systems in Half Spaces",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guozhen Lu",
+    "Jiuyi Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962834597",
+   "doi": "10.1515/forum-2014-0173",
+   "title": "Qualitative properties of positive solutions of quasilinear equations with Hardy terms",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yutian Lei"
+   ]
+  }
+ ]
+}

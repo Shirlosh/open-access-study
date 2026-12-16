@@ -1,0 +1,2753 @@
+{
+ "doi": "10.1038/s44271-026-00519-3",
+ "key": "10.1038_s44271-026-00519-3",
+ "field": "psychology",
+ "journal": "Communications Psychology",
+ "title": "Pupil dilation indicates arousal-related mediation of perceptual belief updating across auditory domains",
+ "publication_date": "2026-08-25",
+ "authors": [
+  "Roman Fleischmann",
+  "David Meijer",
+  "Burcu Bayram",
+  "Valentin Pellegrini",
+  "Ulrich Pomper",
+  "Michelle J. Spierings",
+  "Robert Baumgartner"
+ ],
+ "openalex_id": "https://openalex.org/W7204159742",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13852260",
+ "words": 15291,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Knill, D. C. & Pouget, A. The Bayesian brain: the role of uncertainty in neural coding and computation. Trends Neurosci . 27 , 712–719 (2004).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Pouget, A., Beck, J. M., Ma, W. J. & Latham, P. E. Probabilistic brains: knowns and unknowns. Nat. Neurosci. 16 , 1170–1178 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Yon, D. Prediction and learning: understanding uncertainty. Curr. Biol. 31 , R23–R25 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Yon, D. & Frith, C. D. Precision and the Bayesian brain. Curr. Biol. 31 , R1026–R1032 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Clark, A. Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behav. Brain Sci. 36 , 181–204 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. de Lange, F. P., Heilbron, M. & Kok, P. How do expectations shape perception? Trends Cogn. Sci. 22 , 764–779 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Körding, K. P. & Wolpert, D. M. Bayesian integration in sensorimotor learning. Nature 427 , 244–247 (2004).",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Nassar, M. R., Wilson, R. C., Heasly, B. & Gold, J. I. An approximately Bayesian delta-rule model explains the dynamics of belief updating in a changing environment. J. Neurosci. 30 , 12366–12378 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Shams, L., Ma, W. J. & Beierholm, U. Sound-induced flash illusion as an optimal percept. NeuroReport 16 , 1923–1927 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Summerfield, C. & de Lange, F. P. Expectation in perceptual decision making: neural and computational mechanisms. Nat. Rev. Neurosci. 15 , 745–756 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Gold, J. I. & Stocker, A. A. Visual decision-making in an uncertain and dynamic world. Annu. Rev. Vis. Sci. 3 , 227–250 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Stocker, A. A. & Simoncelli, E. P. Noise characteristics and prior expectations in human visual speed perception. Nat. Neurosci. 9 , 578–585 (2006).",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Barascud, N., Pearce, M. T., Griffiths, T. D., Friston, K. J. & Chait, M. Brain responses in humans reveal ideal observer-like sensitivity to complex acoustic patterns. Proc. Natl. Acad. Sci. USA 113 , E616–E625 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Filipowicz, A. L., Glaze, C. M., Kable, J. W. & Gold, J. I. Pupil diameter encodes the idiosyncratic, cognitive complexity of belief updating. eLife 9 , e57872 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Krishnamurthy, K., Nassar, M. R., Sarode, S. & Gold, J. I. Arousalrelated adjustments of perceptual biases optimize perception in dynamic environments. Nat. Hum. Behav. 1 , 6 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Meyniel, F. Brain dynamics for confidence-weighted learning. PLoS Comput. Biol. 16 , e1007935 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Sedley, W. et al. Neural signatures of perceptual inference. eLife 5 , e11476 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Meijer, D., Barumerli, R. & Baumgartner, R.Howrelevant is the prior? Bayesian causal inference for dynamic perception in volatile environments. eLife 14 , 10.7554/eLife.105385.1 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Modirshanechi, A., Brea, J. & Gerstner, W. A taxonomy of surprise definitions. J. Math. Psychol . 110 , 102712 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Aston-Jones, G. & Cohen, J. D. Adaptive gain and the role of the locus coeruleus-norepinephrine system in optimal performance. J. Comp. Neurol . 493 , 99–110 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Lee, T.-H. et al. Arousal increases neural gain via the locus coeruleus–noradrenaline system in younger adults but not in older adults. Nat. Hum. Behav. 2 , 356–366 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Mather, M. The affective neuroscience of aging. Annu. Rev. Psychol. 67 , 213–238 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Mather, M. & Sutherland, M. R. Arousal-biased competition in perception and memory. Perspect. Psychol. Sci. 6 , 114–133 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Bouret, S. & Sara, S. J. Network reset: a simplified overarching theory of locus coeruleus noradrenaline function. Trends Neurosci . 28 , 574–582 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Nassar, M. R. et al. Rational regulation of learning dynamics by pupil-linked arousal systems. Nat. Neurosci. 15 , 7 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Grujic, N., Polania, R. & Burdakov, D. Neurobehavioral meaning of pupil size. Neuron 112 , 3381–3395 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Lawson, R. P., Bisby, J., Nord, C. L., Burgess, N. & Rees, G. The computational, pharmacological, and physiological determinants of sensory learning under uncertainty. Curr. Biol. 31 , 163–172.e4 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Nassar, M. R. Toward a computational role for locus coeruleus/norepinephrine arousal systems. Curr. Opin. Behav. Sci. 59 , 101407 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. O’Reilly, J. X. Making predictions in a changing world—inference, uncertainty, and learning. Front. Neurosci . 7 , 10.3389/fnins.2013.00105 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Strauch, C., Wang, C.-A., Einhäuser, W., der Stigchel, S. V. & Naber, M. Pupillometry as an integrated readout of distinct attentional networks. Trends Neurosci 45 , 635–647 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Alamia, A., VanRullen, R., Pasqualotto, E., Mouraux, A. & Zenon, A. Pupil-linked arousal responds to unconscious surprisal. J. Neurosci. 39 , 5369–5376 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Visalli, A., Capizzi, M., Ambrosini, E., Kopp, B. & Vallesi, A. P3-like signatures of temporal predictions: a computationalEEGstudy. Exp. Brain Res. 241 , 1919–1930 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Visalli, A., Capizzi, M., Ambrosini, E., Kopp, B. & Vallesi, A. Electroencephalographic correlates of temporal Bayesian belief updating and surprise. NeuroImage 231 , 117867 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Visalli, A., Capizzi, M., Ambrosini, E., Mazzonetto, I. & Vallesi, A. Bayesian modeling of temporal expectations in the human brain. NeuroImage 202 , 116097 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Kolossa, A., Kopp, B. & Fingscheidt, T. A computational analysis of the neural bases of Bayesian inference. NeuroImage 106 , 222–237 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Southwell, R. & Chait, M. Enhanced deviant responses in patterned relative to random sound sequences. Cortex 109 , 92–103 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Skerritt-Davis, B. & Elhilali, M. Neural encoding of auditory statistics. J. Neurosci . 41 , 6726–6739 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Guttman, S. E., Gilroy, L. A. & Blake, R. Hearing what the eyes see: auditory encoding of visual temporal sequences. Psychol. Sci. 16 , 228–235 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. King, A. J. Visual influences on auditory spatial learning. Philos. Trans. R. Soc. B Biol. Sci. 364 , 331–339 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Michalka, S. W., Kong, L., Rosen, M. L., Shinn-Cunningham, B. G. & Somers, D. C. Short-term memory for space and time flexibly recruit complementary sensory-biased frontal lobe attention networks. Neuron 87 , 882–892 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Stauffer, C. C., Haldemann, J., Troche, S. J. & Rammsayer, T. H. Auditory and visual temporal sensitivity: evidence for a hierarchical structure of modality-specific and modality-independent levels of temporal information processing. Psychol. Res. 76 , 20–31 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Eimer, M. Multisensory integration: how visual experience shapes spatial perception. Curr. Biol. 14 , R115–R117 (2004).",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Repp, B. H. & Penel, A. Auditory dominance in temporal processing: New evidence from synchronization with simultaneous visual and auditory sequences. J. Exp. Psychol. Hum. Percept. Perform . 28 , 1085–1099 (2002).",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Fleischmann, R., Meijer, D., Pomper, U., Spierings, M. & Baumgartner, R. Is the pupil-linked arousal system mediating adaptive perceptual belief updating in spatially and temporally dynamic environments? 10.17605/OSF.IO/Q42E6 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Ma, W. J. Bayesian decision models: a primer. Neuron 104 , 164–175 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Faisal, A. A., Selen, L. P. J. & Wolpert, D. M. Noise in the nervous system. Nat. Rev. Neurosci. 9 , 292–303 (2008).",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Li, T., Marble, H., Chen, T., Razmi, N. & Nassar, M. R. Fluctuations in arousal reflect latent state transitions that facilitate behavioral optimization. Preprint at bioRxiv 10.1101/2025.02.06.636887 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Greenhouse-Tucknott, A., Foucault, C., Buot, A. & Meyniel, F. Pupil dynamics reflect uncertainty-driven adjustments of probability learning. Preprint at bioRxiv 10.64898/2026.02.26.708148 (2026).",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. World Medical Association. World Medical Association Declaration of Helsinki: ethical principles for medical research involving human participants. JAMA 333 , 71–74 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. M. Kleiner, D. Brainard, and D. Pelli. What’s new in Psychtoolbox-3? 2007. https://pure.mpg.de/rest/items/item_1790332/component/file_3136265/content accessed 2025.",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Brainard, D. H. The psychophysics toolbox. Spat. Vis. 10 , 433–436 (1997).",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Kontsevich, L. L. & Tyler, C. W. Bayesian adaptive estimation of psychometric slope and threshold. Vis. Res. 39 , 2729–2737 (1999).",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Prins, N. The adaptive Psi method and the lapse rate. J. Vis . 12 , 322 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Prins, N. The psi-marginal adaptive method: How to give nuisance parameters the attention they deserve (no more, no less). J. Vis. 13 , 3 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Stevenson-Hoare, J. O., Freeman, T. C. A. & Culling, J. F. The pinna enhances angular discrimination in the frontal hemifield. J. Acoust. Soc. Am . 152 , 2140–2149 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Majdak, P., Balazs, P. & Laback, B. Multiple exponential sweep method for fast measurement of head-related transfer functions. J. Audio Eng. Soc., 55 , 623–637 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Pulkki, V. Virtual sound source positioning using vector base amplitude panning. J. Audio Eng. Soc 45 , 456–466 (1997).",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Ziegelwanger, H. & Majdak, P. Modeling the direction-continuous time-of-arrival in head-related transfer functions. J. Acoust. Soc. Am . 135 , 1278–1293 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. McLachlan, G., Majdak, P., Reijniers, J., Mihocic, M. & Peremans, H. Dynamic spectral cues do not affect human sound localization during small head movements. Front. Neurosci. 17 , 10.3389/fnins.2023.1027827 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Braren, H. S. & Fels, J. “A high-resolution head-related transfer function data set and 3D-scan ofKEMAR.” 10.18154/RWTH-2020-11307 (RWTH Aachen University, 2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Relaño-Iborra, H. & Bækgaard, P. PUPILS pipeline: A flexible Matlab toolbox for eyetracking and pupillometry data processing. Preprint at https://arxiv.org/abs/2011.05118 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Denison, R. N., Parker, J. A. & Carrasco, M. Modeling pupil responses to rapid sequential events. Behav. Res. Methods 52 , 1991–2007 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Hoeks, B. & Levelt, W. J. M. Pupillary dilation as a measure of attention: a quantitative system analysis. Behav. Res. Methods Instrum. Comput. 25 , 16–26 (1993).",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Itti, L. & Baldi, P. Bayesian surprise attracts human attention. Vis. Res 49 , 1295–1306 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Colizoli, O., van Leeuwen, T., Rutar, D. & Bekkering, H. “Pupil dilation offers a time-window on prediction error,” eLife 14, 10.7554/eLife.105287.1 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Shirama, A., Nobukawa, S. & Sumiyoshi, T. Eye pupils mirror information divergence in approximate inference. Sci. Rep. 14 , 30808 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Zénon, A. Eye pupil signals information gain. Proc. Biol. Sci. 286 , 20191593 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Oostenveld, R., Fries, P., Maris, E. & Schoffelen, J.-M. FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. Comput. Intell. Neurosci . 2011 , e156869 10.1155/2011/156869 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Bates, D., Mächler, M., Bolker, B. & Walker, S. Fitting linear mixedeffects models using lme4. J. Stat. Softw , 67 , 1–48 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. R Core Team. R: A language and environment for statistical computing (R Foundation for Statistical Computing, Vienna, Austria, 2021). https://www.R-project.org/",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Brauer, M. & Curtin, J. J. Linear mixed-effects models and the analysis of nonindependent data: A unified framework to analyze categorical and continuous independent variables that vary withinsubjects and/or within-items. Psychol. Methods 23 , 389–411 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. Wagenmakers, E.-J. A practical solution to the pervasive problems ofp values. Psychon. Bull. Rev. 14 , 779–804 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR73",
+   "text": "73. Jeffreys, H. Theory of Probability 3rd edn (Oxford University Press, 1939).",
+   "doi": ""
+  },
+  {
+   "id": "CR74",
+   "text": "74. Preuschoff, K., ’t Hart, B. M. & Einhauser, W. Pupil dilation signals surprise: evidence for noradrenaline’s role in decision making. Front. Neurosci . 5 , 10.3389/fnins.2011.00115 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR75",
+   "text": "75. Mathot, S. Pupillometry: psychology, physiology, and function. J. Cogn. 1 , 1 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR76",
+   "text": "76. Gingras, B., Marin, M. M., Puig-Waldmüller, E.&Fitch, W. T. The eye is listening: music-induced arousal and individual differences predict pupillary responses. Front. Hum. Neurosci. 9, 10.3389/fnhum.2015.00619 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR77",
+   "text": "77. de Gee, J. W., Correa, C. M. C., Weaver, M., Donner, T. H. & van Gaal, S. Pupil dilation and the slow wave ERP reflect surprise about choice outcome resulting from intrinsic variability in decision confidence. Cereb. Cortex 31 , 3565–3578 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR78",
+   "text": "78. de Gee, J. W., Knapen, T. & Donner, T. H. Decision-related pupil dilation reflects upcoming choice and individual bias. Proc. Natl. Acad. Sci. USA 111 , E618–E625 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR79",
+   "text": "79. Joshi, S., Li, Y., Kalwani, R. M. & Gold, J. I. Relationships between pupil diameter and neuronal activity in the Locus Coeruleus, Colliculi, and Cingulate Cortex. Neuron 89 , 221–234 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR80",
+   "text": "80. Aston-Jones, G. & Cohen, J. D. An integrative theory of locus coeruleus-norepinephrine function: adaptive gain and optimal performance. Annu. Rev. Neurosci. 28 , 403–450 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR81",
+   "text": "81. Gilzenrat, M. S., Nieuwenhuis, S., Jepma, M. & Cohen, J. D. Pupil diameter tracks changes in control state predicted by the adaptive gain theory of locus coeruleus function. Cogn. Affect. Behav. Neurosci. 10 , 252–269 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR82",
+   "text": "82. Jepma, M. & Nieuwenhuis, S. Pupil diameter predicts changes in the exploration–exploitation trade-off: evidence for the adaptive gain theory. J. Cogn. Neurosci . 23 , 1587–1596 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR83",
+   "text": "83. Aggelopoulos, N. C. Perceptual inference. Neurosci. Biobehav. Rev. 55 , 375–392 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR84",
+   "text": "84. Noppeney, U. Perceptual inference, learning, and attention in a multisensory world. Annu. Rev. Neurosci. 44 , 449–473 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR85",
+   "text": "85. Yu, L. Q., Wilson, R. C. & Nassar, M. R. Adaptive learning is structure learning in time. Neurosci. Biobehav. Rev. 128 , 270–281 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR86",
+   "text": "86. Friston, K. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11 , 127–138 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR87",
+   "text": "87. Friston, K. The history of the future of the Bayesian brain. NeuroImage 62 , 1230–1233 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR88",
+   "text": "88. Friston, K. A theory of cortical responses. Philos. Trans. R. Soc. Lond. B Biol. Sci. 360 , 815–836 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR89",
+   "text": "89. Maness, E. B. et al. Role of the locus coeruleus and basal forebrain in arousal and attention. Brain Res. Bull. 188 , 47 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR90",
+   "text": "90. Mather, M. & Harley, C. W. The Locus Coeruleus: essential for maintaining cognitive function and the aging brain. Trends Cogn. Sci. 20 , 214–226 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR91",
+   "text": "91. de Gee, J. W. et al. Dynamic modulation of decision biases by brainstem arousal systems. eLife 6 , e23232 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR92",
+   "text": "92. Liu, Y., Rodenkirch, C., Moskowitz, N., Schriver, B. & Wang, Q. Dynamic lateralization of pupil dilation evoked by locus coeruleus activation results from sympathetic, not parasympathetic, contributions. Cell Rep . 20 , 3099–3112 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR93",
+   "text": "93. Eldar, E., Cohen, J. D. & Niv, Y. The effects of neural gain on attention and learning. Nat. Neurosci. 16 , 1146–1153 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR94",
+   "text": "94. Jerčić, P., Sennersten, C. & Lindley, C. Modeling cognitive load and physiological arousal through pupil diameter and heart rate. Multimed. Tools Appl. 79 , 3145–3159 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR95",
+   "text": "95. Zekveld, A. A., Heslenfeld, D. J., Johnsrude, I. S., Versfeld, N. J. & Kramer, S. E. The eye as a window to the listening brain: neural correlates of pupil size as a measure of cognitive listening load. NeuroImage 101 , 76–86 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR96",
+   "text": "96. Reimer, J. et al. Pupil fluctuations track rapid changes in adrenergic and cholinergic activity in cortex. Nat. Commun. 7 , 13289 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR97",
+   "text": "97. Cazettes, F., Reato, D., Morais, J. P., Renart, A. & Mainen, Z. F. Phasic activation of dorsal raphe serotonergic neurons increases pupil size. Curr. Biol. 31 , 192–197.e4 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR98",
+   "text": "98. Grujic, N., Tesmer, A., Bracey, E., Peleg-Raibstein, D. & Burdakov, D. Control and coding of pupil size by hypothalamic orexin neurons. Nat. Neurosci. 26 , 1160–1164 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR99",
+   "text": "99. Marble, H., Li, T. & Nassar, M. R. Arousal optimizes behavior by promoting latent state transitions. Proc. Cogn. Comput. Neurosci . (CCN 2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR100",
+   "text": "100. Razmi, N. & Nassar, M. R. Adaptive learning through temporal dynamics of state representation. J. Neurosci. 42 , 2524–2538 (2022).",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "519_CR1",
+   "doi": "10.1016/j.tins.2004.10.007",
+   "author": "DC Knill",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Knill, D. C. & Pouget, A. The Bayesian brain: the role of uncertainty in neural coding and computation. Trends Neurosci. 27, 712–719 (2004)."
+  },
+  {
+   "n": 2,
+   "key": "519_CR2",
+   "doi": "10.1038/nn.3495",
+   "author": "A Pouget",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Pouget, A., Beck, J. M., Ma, W. J. & Latham, P. E. Probabilistic brains: knowns and unknowns. Nat. Neurosci. 16, 1170–1178 (2013)."
+  },
+  {
+   "n": 3,
+   "key": "519_CR3",
+   "doi": "10.1016/j.cub.2020.10.052",
+   "author": "D Yon",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Yon, D. Prediction and learning: understanding uncertainty. Curr. Biol. 31, R23–R25 (2021)."
+  },
+  {
+   "n": 4,
+   "key": "519_CR4",
+   "doi": "10.1016/j.cub.2021.07.044",
+   "author": "D Yon",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Yon, D. & Frith, C. D. Precision and the Bayesian brain. Curr. Biol. 31, R1026–R1032 (2021)."
+  },
+  {
+   "n": 5,
+   "key": "519_CR5",
+   "doi": "10.1017/s0140525x12000477",
+   "author": "A Clark",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Clark, A. Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behav. Brain Sci. 36, 181–204 (2013)."
+  },
+  {
+   "n": 6,
+   "key": "519_CR6",
+   "doi": "10.1016/j.tics.2018.06.002",
+   "author": "FP de Lange",
+   "year": "2018",
+   "title": "",
+   "unstructured": "de Lange, F. P., Heilbron, M. & Kok, P. How do expectations shape perception? Trends Cogn. Sci. 22, 764–779 (2018)."
+  },
+  {
+   "n": 7,
+   "key": "519_CR7",
+   "doi": "10.1038/nature02169",
+   "author": "KP Körding",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Körding, K. P. & Wolpert, D. M. Bayesian integration in sensorimotor learning. Nature 427, 244–247 (2004)."
+  },
+  {
+   "n": 8,
+   "key": "519_CR8",
+   "doi": "10.1523/jneurosci.0822-10.2010",
+   "author": "MR Nassar",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Nassar, M. R., Wilson, R. C., Heasly, B. & Gold, J. I. An approximately Bayesian delta-rule model explains the dynamics of belief updating in a changing environment. J. Neurosci. 30, 12366–12378 (2010)."
+  },
+  {
+   "n": 9,
+   "key": "519_CR9",
+   "doi": "10.1097/01.wnr.0000187634.68504.bb",
+   "author": "L Shams",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Shams, L., Ma, W. J. & Beierholm, U. Sound-induced flash illusion as an optimal percept. NeuroReport 16, 1923–1927 (2005)."
+  },
+  {
+   "n": 10,
+   "key": "519_CR10",
+   "doi": "10.1038/nrn3838",
+   "author": "C Summerfield",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Summerfield, C. & de Lange, F. P. Expectation in perceptual decision making: neural and computational mechanisms. Nat. Rev. Neurosci. 15, 745–756 (2014)."
+  },
+  {
+   "n": 11,
+   "key": "519_CR11",
+   "doi": "10.1146/annurev-vision-111815-114511",
+   "author": "JI Gold",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Gold, J. I. & Stocker, A. A. Visual decision-making in an uncertain and dynamic world. Annu. Rev. Vis. Sci. 3, 227–250 (2017)."
+  },
+  {
+   "n": 12,
+   "key": "519_CR12",
+   "doi": "10.1038/nn1669",
+   "author": "AA Stocker",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Stocker, A. A. & Simoncelli, E. P. Noise characteristics and prior expectations in human visual speed perception. Nat. Neurosci. 9, 578–585 (2006)."
+  },
+  {
+   "n": 13,
+   "key": "519_CR13",
+   "doi": "10.1073/pnas.1508523113",
+   "author": "N Barascud",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Barascud, N., Pearce, M. T., Griffiths, T. D., Friston, K. J. & Chait, M. Brain responses in humans reveal ideal observer-like sensitivity to complex acoustic patterns. Proc. Natl. Acad. Sci. USA 113, E616–E625 (2016)."
+  },
+  {
+   "n": 14,
+   "key": "519_CR14",
+   "doi": "10.7554/elife.57872",
+   "author": "AL Filipowicz",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Filipowicz, A. L., Glaze, C. M., Kable, J. W. & Gold, J. I. Pupil diameter encodes the idiosyncratic, cognitive complexity of belief updating. eLife 9, e57872 (2020)."
+  },
+  {
+   "n": 15,
+   "key": "519_CR15",
+   "doi": "10.1038/s41562-017-0107",
+   "author": "K Krishnamurthy",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Krishnamurthy, K., Nassar, M. R., Sarode, S. & Gold, J. I. Arousalrelated adjustments of perceptual biases optimize perception in dynamic environments. Nat. Hum. Behav. 1, 6 (2017)."
+  },
+  {
+   "n": 16,
+   "key": "519_CR16",
+   "doi": "10.1371/journal.pcbi.1007935",
+   "author": "F Meyniel",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Meyniel, F. Brain dynamics for confidence-weighted learning. PLoS Comput. Biol. 16, e1007935 (2020)."
+  },
+  {
+   "n": 17,
+   "key": "519_CR17",
+   "doi": "10.7554/elife.11476",
+   "author": "W Sedley",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Sedley, W. et al. Neural signatures of perceptual inference. eLife 5, e11476 (2016)."
+  },
+  {
+   "n": 18,
+   "key": "519_CR18",
+   "doi": "10.7554/elife.105385.1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Meijer, D., Barumerli, R. & Baumgartner, R.Howrelevant is the prior? Bayesian causal inference for dynamic perception in volatile environments. eLife 14, https://doi.org/10.7554/eLife.105385.1 (2025)."
+  },
+  {
+   "n": 19,
+   "key": "519_CR19",
+   "doi": "10.1016/j.jmp.2022.102712",
+   "author": "A Modirshanechi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Modirshanechi, A., Brea, J. & Gerstner, W. A taxonomy of surprise definitions. J. Math. Psychol. 110, 102712 (2022)."
+  },
+  {
+   "n": 20,
+   "key": "519_CR20",
+   "doi": "10.1002/cne.20723",
+   "author": "G Aston-Jones",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Aston-Jones, G. & Cohen, J. D. Adaptive gain and the role of the locus coeruleus-norepinephrine system in optimal performance. J. Comp. Neurol. 493, 99–110 (2005)."
+  },
+  {
+   "n": 21,
+   "key": "519_CR21",
+   "doi": "10.1038/s41562-018-0344-1",
+   "author": "T-H Lee",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Lee, T.-H. et al. Arousal increases neural gain via the locus coeruleus–noradrenaline system in younger adults but not in older adults. Nat. Hum. Behav. 2, 356–366 (2018)."
+  },
+  {
+   "n": 22,
+   "key": "519_CR22",
+   "doi": "10.1146/annurev-psych-122414-033540",
+   "author": "M Mather",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Mather, M. The affective neuroscience of aging. Annu. Rev. Psychol. 67, 213–238 (2016)."
+  },
+  {
+   "n": 23,
+   "key": "519_CR23",
+   "doi": "10.1177/1745691611400234",
+   "author": "M Mather",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Mather, M. & Sutherland, M. R. Arousal-biased competition in perception and memory. Perspect. Psychol. Sci. 6, 114–133 (2011)."
+  },
+  {
+   "n": 24,
+   "key": "519_CR24",
+   "doi": "10.1016/j.tins.2005.09.002",
+   "author": "S Bouret",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Bouret, S. & Sara, S. J. Network reset: a simplified overarching theory of locus coeruleus noradrenaline function. Trends Neurosci. 28, 574–582 (2005)."
+  },
+  {
+   "n": 25,
+   "key": "519_CR25",
+   "doi": "10.1038/nn.3015",
+   "author": "MR Nassar",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Nassar, M. R. et al. Rational regulation of learning dynamics by pupil-linked arousal systems. Nat. Neurosci. 15, 7 (2012)."
+  },
+  {
+   "n": 26,
+   "key": "519_CR26",
+   "doi": "10.1016/j.neuron.2024.05.029",
+   "author": "N Grujic",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Grujic, N., Polania, R. & Burdakov, D. Neurobehavioral meaning of pupil size. Neuron 112, 3381–3395 (2024)."
+  },
+  {
+   "n": 27,
+   "key": "519_CR27",
+   "doi": "10.1016/j.cub.2020.10.043",
+   "author": "RP Lawson",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Lawson, R. P., Bisby, J., Nord, C. L., Burgess, N. & Rees, G. The computational, pharmacological, and physiological determinants of sensory learning under uncertainty. Curr. Biol. 31, 163–172.e4 (2021)."
+  },
+  {
+   "n": 28,
+   "key": "519_CR28",
+   "doi": "10.1016/j.cobeha.2024.101407",
+   "author": "MR Nassar",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Nassar, M. R. Toward a computational role for locus coeruleus/norepinephrine arousal systems. Curr. Opin. Behav. Sci. 59, 101407 (2024)."
+  },
+  {
+   "n": 29,
+   "key": "519_CR29",
+   "doi": "10.3389/fnins.2013.00105",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O’Reilly, J. X. Making predictions in a changing world—inference, uncertainty, and learning. Front. Neurosci. 7, https://doi.org/10.3389/fnins.2013.00105 (2013)."
+  },
+  {
+   "n": 30,
+   "key": "519_CR30",
+   "doi": "10.1016/j.tins.2022.05.003",
+   "author": "C Strauch",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Strauch, C., Wang, C.-A., Einhäuser, W., der Stigchel, S. V. & Naber, M. Pupillometry as an integrated readout of distinct attentional networks. Trends Neurosci 45, 635–647 (2022)."
+  },
+  {
+   "n": 31,
+   "key": "519_CR31",
+   "doi": "10.1523/jneurosci.3010-18.2019",
+   "author": "A Alamia",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Alamia, A., VanRullen, R., Pasqualotto, E., Mouraux, A. & Zenon, A. Pupil-linked arousal responds to unconscious surprisal. J. Neurosci. 39, 5369–5376 (2019)."
+  },
+  {
+   "n": 32,
+   "key": "519_CR32",
+   "doi": "10.1007/s00221-023-06656-z",
+   "author": "A Visalli",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Visalli, A., Capizzi, M., Ambrosini, E., Kopp, B. & Vallesi, A. P3-like signatures of temporal predictions: a computationalEEGstudy. Exp. Brain Res. 241, 1919–1930 (2023)."
+  },
+  {
+   "n": 33,
+   "key": "519_CR33",
+   "doi": "10.1016/j.neuroimage.2021.117867",
+   "author": "A Visalli",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Visalli, A., Capizzi, M., Ambrosini, E., Kopp, B. & Vallesi, A. Electroencephalographic correlates of temporal Bayesian belief updating and surprise. NeuroImage 231, 117867 (2021)."
+  },
+  {
+   "n": 34,
+   "key": "519_CR34",
+   "doi": "10.1016/j.neuroimage.2019.116097",
+   "author": "A Visalli",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Visalli, A., Capizzi, M., Ambrosini, E., Mazzonetto, I. & Vallesi, A. Bayesian modeling of temporal expectations in the human brain. NeuroImage 202, 116097 (2019)."
+  },
+  {
+   "n": 35,
+   "key": "519_CR35",
+   "doi": "10.1016/j.neuroimage.2014.11.007",
+   "author": "A Kolossa",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Kolossa, A., Kopp, B. & Fingscheidt, T. A computational analysis of the neural bases of Bayesian inference. NeuroImage 106, 222–237 (2015)."
+  },
+  {
+   "n": 36,
+   "key": "519_CR36",
+   "doi": "10.1016/j.cortex.2018.08.032",
+   "author": "R Southwell",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Southwell, R. & Chait, M. Enhanced deviant responses in patterned relative to random sound sequences. Cortex 109, 92–103 (2018)."
+  },
+  {
+   "n": 37,
+   "key": "519_CR37",
+   "doi": "10.1523/jneurosci.1887-20.2021",
+   "author": "B Skerritt-Davis",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Skerritt-Davis, B. & Elhilali, M. Neural encoding of auditory statistics. J. Neurosci. 41, 6726–6739 (2021)."
+  },
+  {
+   "n": 38,
+   "key": "519_CR38",
+   "doi": "10.1111/j.0956-7976.2005.00808.x",
+   "author": "SE Guttman",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Guttman, S. E., Gilroy, L. A. & Blake, R. Hearing what the eyes see: auditory encoding of visual temporal sequences. Psychol. Sci. 16, 228–235 (2005)."
+  },
+  {
+   "n": 39,
+   "key": "519_CR39",
+   "doi": "10.1098/rstb.2008.0230",
+   "author": "AJ King",
+   "year": "2009",
+   "title": "",
+   "unstructured": "King, A. J. Visual influences on auditory spatial learning. Philos. Trans. R. Soc. B Biol. Sci. 364, 331–339 (2009)."
+  },
+  {
+   "n": 40,
+   "key": "519_CR40",
+   "doi": "10.1016/j.neuron.2015.07.028",
+   "author": "SW Michalka",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Michalka, S. W., Kong, L., Rosen, M. L., Shinn-Cunningham, B. G. & Somers, D. C. Short-term memory for space and time flexibly recruit complementary sensory-biased frontal lobe attention networks. Neuron 87, 882–892 (2015)."
+  },
+  {
+   "n": 41,
+   "key": "519_CR41",
+   "doi": "10.1007/s00426-011-0333-8",
+   "author": "CC Stauffer",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Stauffer, C. C., Haldemann, J., Troche, S. J. & Rammsayer, T. H. Auditory and visual temporal sensitivity: evidence for a hierarchical structure of modality-specific and modality-independent levels of temporal information processing. Psychol. Res. 76, 20–31 (2012)."
+  },
+  {
+   "n": 42,
+   "key": "519_CR42",
+   "doi": "10.1016/j.cub.2004.01.018",
+   "author": "M Eimer",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Eimer, M. Multisensory integration: how visual experience shapes spatial perception. Curr. Biol. 14, R115–R117 (2004)."
+  },
+  {
+   "n": 43,
+   "key": "519_CR43",
+   "doi": "10.1037/0096-1523.28.5.1085",
+   "author": "BH Repp",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Repp, B. H. & Penel, A. Auditory dominance in temporal processing: New evidence from synchronization with simultaneous visual and auditory sequences. J. Exp. Psychol. Hum. Percept. Perform. 28, 1085–1099 (2002)."
+  },
+  {
+   "n": 44,
+   "key": "519_CR44",
+   "doi": "10.17605/osf.io/q42e6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fleischmann, R., Meijer, D., Pomper, U., Spierings, M. & Baumgartner, R. Is the pupil-linked arousal system mediating adaptive perceptual belief updating in spatially and temporally dynamic environments? https://doi.org/10.17605/OSF.IO/Q42E6 (2024)."
+  },
+  {
+   "n": 45,
+   "key": "519_CR45",
+   "doi": "10.1016/j.neuron.2019.09.037",
+   "author": "WJ Ma",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Ma, W. J. Bayesian decision models: a primer. Neuron 104, 164–175 (2019)."
+  },
+  {
+   "n": 46,
+   "key": "519_CR46",
+   "doi": "10.1038/nrn2258",
+   "author": "AA Faisal",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Faisal, A. A., Selen, L. P. J. & Wolpert, D. M. Noise in the nervous system. Nat. Rev. Neurosci. 9, 292–303 (2008)."
+  },
+  {
+   "n": 47,
+   "key": "519_CR47",
+   "doi": "10.1101/2025.02.06.636887",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Li, T., Marble, H., Chen, T., Razmi, N. & Nassar, M. R. Fluctuations in arousal reflect latent state transitions that facilitate behavioral optimization. Preprint at bioRxiv https://doi.org/10.1101/2025.02.06.636887 (2025)."
+  },
+  {
+   "n": 48,
+   "key": "519_CR48",
+   "doi": "10.64898/2026.02.26.708148",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Greenhouse-Tucknott, A., Foucault, C., Buot, A. & Meyniel, F. Pupil dynamics reflect uncertainty-driven adjustments of probability learning. Preprint at bioRxiv https://doi.org/10.64898/2026.02.26.708148 (2026)."
+  },
+  {
+   "n": 49,
+   "key": "519_CR49",
+   "doi": "10.1001/jama.2024.21972",
+   "author": "World Medical Association",
+   "year": "2025",
+   "title": "",
+   "unstructured": "World Medical Association. World Medical Association Declaration of Helsinki: ethical principles for medical research involving human participants. JAMA 333, 71–74 (2025)."
+  },
+  {
+   "n": 50,
+   "key": "519_CR50",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Kleiner, D. Brainard, and D. Pelli. What’s new in Psychtoolbox-3? 2007. https://pure.mpg.de/rest/items/item_1790332/component/file_3136265/content accessed 2025."
+  },
+  {
+   "n": 51,
+   "key": "519_CR51",
+   "doi": "10.1163/156856897x00357",
+   "author": "DH Brainard",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Brainard, D. H. The psychophysics toolbox. Spat. Vis. 10, 433–436 (1997)."
+  },
+  {
+   "n": 52,
+   "key": "519_CR52",
+   "doi": "10.1016/s0042-6989(98)00285-5",
+   "author": "LL Kontsevich",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Kontsevich, L. L. & Tyler, C. W. Bayesian adaptive estimation of psychometric slope and threshold. Vis. Res. 39, 2729–2737 (1999)."
+  },
+  {
+   "n": 53,
+   "key": "519_CR53",
+   "doi": "10.1167/12.9.322",
+   "author": "N Prins",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Prins, N. The adaptive Psi method and the lapse rate. J. Vis. 12, 322 (2012)."
+  },
+  {
+   "n": 54,
+   "key": "519_CR54",
+   "doi": "10.1007/s12650-009-0003-8",
+   "author": "N Prins",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Prins, N. The psi-marginal adaptive method: How to give nuisance parameters the attention they deserve (no more, no less). J. Vis. 13, 3 (2013)."
+  },
+  {
+   "n": 55,
+   "key": "519_CR55",
+   "doi": "10.1121/10.0014599",
+   "author": "JO Stevenson-Hoare",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Stevenson-Hoare, J. O., Freeman, T. C. A. & Culling, J. F. The pinna enhances angular discrimination in the frontal hemifield. J. Acoust. Soc. Am. 152, 2140–2149 (2022)."
+  },
+  {
+   "n": 56,
+   "key": "519_CR56",
+   "doi": "",
+   "author": "P Majdak",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Majdak, P., Balazs, P. & Laback, B. Multiple exponential sweep method for fast measurement of head-related transfer functions. J. Audio Eng. Soc., 55, 623–637 (2007)."
+  },
+  {
+   "n": 57,
+   "key": "519_CR57",
+   "doi": "",
+   "author": "V Pulkki",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Pulkki, V. Virtual sound source positioning using vector base amplitude panning. J. Audio Eng. Soc 45, 456–466 (1997)."
+  },
+  {
+   "n": 58,
+   "key": "519_CR58",
+   "doi": "10.1121/1.4863196",
+   "author": "H Ziegelwanger",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Ziegelwanger, H. & Majdak, P. Modeling the direction-continuous time-of-arrival in head-related transfer functions. J. Acoust. Soc. Am. 135, 1278–1293 (2014)."
+  },
+  {
+   "n": 59,
+   "key": "519_CR59",
+   "doi": "10.3389/fnins.2023.1027827",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "McLachlan, G., Majdak, P., Reijniers, J., Mihocic, M. & Peremans, H. Dynamic spectral cues do not affect human sound localization during small head movements. Front. Neurosci. 17, https://doi.org/10.3389/fnins.2023.1027827 (2023)."
+  },
+  {
+   "n": 60,
+   "key": "519_CR60",
+   "doi": "10.18154/rwth-2020-11307",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Braren, H. S. & Fels, J. “A high-resolution head-related transfer function data set and 3D-scan ofKEMAR.” https://doi.org/10.18154/RWTH-2020-11307 (RWTH Aachen University, 2020)."
+  },
+  {
+   "n": 61,
+   "key": "519_CR61",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Relaño-Iborra, H. & Bækgaard, P. PUPILS pipeline: A flexible Matlab toolbox for eyetracking and pupillometry data processing. Preprint at https://arxiv.org/abs/2011.05118 (2020)."
+  },
+  {
+   "n": 62,
+   "key": "519_CR62",
+   "doi": "10.3758/s13428-020-01368-6",
+   "author": "RN Denison",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Denison, R. N., Parker, J. A. & Carrasco, M. Modeling pupil responses to rapid sequential events. Behav. Res. Methods 52, 1991–2007 (2020)."
+  },
+  {
+   "n": 63,
+   "key": "519_CR63",
+   "doi": "10.3758/bf03204445",
+   "author": "B Hoeks",
+   "year": "1993",
+   "title": "",
+   "unstructured": "Hoeks, B. & Levelt, W. J. M. Pupillary dilation as a measure of attention: a quantitative system analysis. Behav. Res. Methods Instrum. Comput. 25, 16–26 (1993)."
+  },
+  {
+   "n": 64,
+   "key": "519_CR64",
+   "doi": "10.1016/j.visres.2008.09.007",
+   "author": "L Itti",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Itti, L. & Baldi, P. Bayesian surprise attracts human attention. Vis. Res 49, 1295–1306 (2009)."
+  },
+  {
+   "n": 65,
+   "key": "519_CR65",
+   "doi": "10.7554/elife.105287.1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Colizoli, O., van Leeuwen, T., Rutar, D. & Bekkering, H. “Pupil dilation offers a time-window on prediction error,” eLife 14, https://doi.org/10.7554/eLife.105287.1 (2025)."
+  },
+  {
+   "n": 66,
+   "key": "519_CR66",
+   "doi": "10.1038/s41598-024-81111-9",
+   "author": "A Shirama",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Shirama, A., Nobukawa, S. & Sumiyoshi, T. Eye pupils mirror information divergence in approximate inference. Sci. Rep. 14, 30808 (2024)."
+  },
+  {
+   "n": 67,
+   "key": "519_CR67",
+   "doi": "",
+   "author": "A Zénon",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Zénon, A. Eye pupil signals information gain. Proc. Biol. Sci. 286, 20191593 (2019)."
+  },
+  {
+   "n": 68,
+   "key": "519_CR68",
+   "doi": "10.1155/2011/156869",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Oostenveld, R., Fries, P., Maris, E. & Schoffelen, J.-M. FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. Comput. Intell. Neurosci. 2011, e156869 https://doi.org/10.1155/2011/156869 (2010)."
+  },
+  {
+   "n": 69,
+   "key": "519_CR69",
+   "doi": "10.18637/jss.v067.i01",
+   "author": "D Bates",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Bates, D., Mächler, M., Bolker, B. & Walker, S. Fitting linear mixedeffects models using lme4. J. Stat. Softw, 67, 1–48 (2015)."
+  },
+  {
+   "n": 70,
+   "key": "519_CR70",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R Core Team. R: A language and environment for statistical computing (R Foundation for Statistical Computing, Vienna, Austria, 2021). https://www.R-project.org/"
+  },
+  {
+   "n": 71,
+   "key": "519_CR71",
+   "doi": "10.1037/met0000159",
+   "author": "M Brauer",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Brauer, M. & Curtin, J. J. Linear mixed-effects models and the analysis of nonindependent data: A unified framework to analyze categorical and continuous independent variables that vary withinsubjects and/or within-items. Psychol. Methods 23, 389–411 (2018)."
+  },
+  {
+   "n": 72,
+   "key": "519_CR72",
+   "doi": "10.3758/bf03194105",
+   "author": "E-J Wagenmakers",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Wagenmakers, E.-J. A practical solution to the pervasive problems ofp values. Psychon. Bull. Rev. 14, 779–804 (2007)."
+  },
+  {
+   "n": 73,
+   "key": "519_CR73",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jeffreys, H. Theory of Probability 3rd edn (Oxford University Press, 1939)."
+  },
+  {
+   "n": 74,
+   "key": "519_CR74",
+   "doi": "10.3389/fnins.2011.00115",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Preuschoff, K., ’t Hart, B. M. & Einhauser, W. Pupil dilation signals surprise: evidence for noradrenaline’s role in decision making. Front. Neurosci. 5, https://doi.org/10.3389/fnins.2011.00115 (2011)."
+  },
+  {
+   "n": 75,
+   "key": "519_CR75",
+   "doi": "",
+   "author": "S Mathot",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Mathot, S. Pupillometry: psychology, physiology, and function. J. Cogn. 1, 1 (2018)."
+  },
+  {
+   "n": 76,
+   "key": "519_CR76",
+   "doi": "10.3389/fnhum.2015.00619",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gingras, B., Marin, M. M., Puig-Waldmüller, E.&Fitch, W. T. The eye is listening: music-induced arousal and individual differences predict pupillary responses. Front. Hum. Neurosci. 9, https://doi.org/10.3389/fnhum.2015.00619 (2015)."
+  },
+  {
+   "n": 77,
+   "key": "519_CR77",
+   "doi": "10.1093/cercor/bhab032",
+   "author": "JW de Gee",
+   "year": "2021",
+   "title": "",
+   "unstructured": "de Gee, J. W., Correa, C. M. C., Weaver, M., Donner, T. H. & van Gaal, S. Pupil dilation and the slow wave ERP reflect surprise about choice outcome resulting from intrinsic variability in decision confidence. Cereb. Cortex 31, 3565–3578 (2021)."
+  },
+  {
+   "n": 78,
+   "key": "519_CR78",
+   "doi": "10.1073/pnas.1317557111",
+   "author": "JW de Gee",
+   "year": "2014",
+   "title": "",
+   "unstructured": "de Gee, J. W., Knapen, T. & Donner, T. H. Decision-related pupil dilation reflects upcoming choice and individual bias. Proc. Natl. Acad. Sci. USA 111, E618–E625 (2014)."
+  },
+  {
+   "n": 79,
+   "key": "519_CR79",
+   "doi": "10.1016/j.neuron.2015.11.028",
+   "author": "S Joshi",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Joshi, S., Li, Y., Kalwani, R. M. & Gold, J. I. Relationships between pupil diameter and neuronal activity in the Locus Coeruleus, Colliculi, and Cingulate Cortex. Neuron 89, 221–234 (2016)."
+  },
+  {
+   "n": 80,
+   "key": "519_CR80",
+   "doi": "10.1146/annurev.neuro.28.061604.135709",
+   "author": "G Aston-Jones",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Aston-Jones, G. & Cohen, J. D. An integrative theory of locus coeruleus-norepinephrine function: adaptive gain and optimal performance. Annu. Rev. Neurosci. 28, 403–450 (2005)."
+  },
+  {
+   "n": 81,
+   "key": "519_CR81",
+   "doi": "10.3758/cabn.10.2.252",
+   "author": "MS Gilzenrat",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Gilzenrat, M. S., Nieuwenhuis, S., Jepma, M. & Cohen, J. D. Pupil diameter tracks changes in control state predicted by the adaptive gain theory of locus coeruleus function. Cogn. Affect. Behav. Neurosci. 10, 252–269 (2010)."
+  },
+  {
+   "n": 82,
+   "key": "519_CR82",
+   "doi": "10.1162/jocn.2010.21548",
+   "author": "M Jepma",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Jepma, M. & Nieuwenhuis, S. Pupil diameter predicts changes in the exploration–exploitation trade-off: evidence for the adaptive gain theory. J. Cogn. Neurosci. 23, 1587–1596 (2011)."
+  },
+  {
+   "n": 83,
+   "key": "519_CR83",
+   "doi": "10.1016/j.neubiorev.2015.05.001",
+   "author": "NC Aggelopoulos",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Aggelopoulos, N. C. Perceptual inference. Neurosci. Biobehav. Rev. 55, 375–392 (2015)."
+  },
+  {
+   "n": 84,
+   "key": "519_CR84",
+   "doi": "10.1146/annurev-neuro-100120-085519",
+   "author": "U Noppeney",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Noppeney, U. Perceptual inference, learning, and attention in a multisensory world. Annu. Rev. Neurosci. 44, 449–473 (2021)."
+  },
+  {
+   "n": 85,
+   "key": "519_CR85",
+   "doi": "10.1016/j.neubiorev.2021.06.024",
+   "author": "LQ Yu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Yu, L. Q., Wilson, R. C. & Nassar, M. R. Adaptive learning is structure learning in time. Neurosci. Biobehav. Rev. 128, 270–281 (2021)."
+  },
+  {
+   "n": 86,
+   "key": "519_CR86",
+   "doi": "10.1038/nrn2787",
+   "author": "K Friston",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Friston, K. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11, 127–138 (2010)."
+  },
+  {
+   "n": 87,
+   "key": "519_CR87",
+   "doi": "10.1016/j.neuroimage.2011.10.004",
+   "author": "K Friston",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Friston, K. The history of the future of the Bayesian brain. NeuroImage 62, 1230–1233 (2012)."
+  },
+  {
+   "n": 88,
+   "key": "519_CR88",
+   "doi": "10.1098/rstb.2005.1622",
+   "author": "K Friston",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Friston, K. A theory of cortical responses. Philos. Trans. R. Soc. Lond. B Biol. Sci. 360, 815–836 (2005)."
+  },
+  {
+   "n": 89,
+   "key": "519_CR89",
+   "doi": "10.1016/j.brainresbull.2022.07.014",
+   "author": "EB Maness",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Maness, E. B. et al. Role of the locus coeruleus and basal forebrain in arousal and attention. Brain Res. Bull. 188, 47 (2022)."
+  },
+  {
+   "n": 90,
+   "key": "519_CR90",
+   "doi": "10.1016/j.tics.2016.01.001",
+   "author": "M Mather",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Mather, M. & Harley, C. W. The Locus Coeruleus: essential for maintaining cognitive function and the aging brain. Trends Cogn. Sci. 20, 214–226 (2016)."
+  },
+  {
+   "n": 91,
+   "key": "519_CR91",
+   "doi": "10.7554/elife.23232",
+   "author": "JW de Gee",
+   "year": "2017",
+   "title": "",
+   "unstructured": "de Gee, J. W. et al. Dynamic modulation of decision biases by brainstem arousal systems. eLife 6, e23232 (2017)."
+  },
+  {
+   "n": 92,
+   "key": "519_CR92",
+   "doi": "10.1016/j.celrep.2017.08.094",
+   "author": "Y Liu",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Liu, Y., Rodenkirch, C., Moskowitz, N., Schriver, B. & Wang, Q. Dynamic lateralization of pupil dilation evoked by locus coeruleus activation results from sympathetic, not parasympathetic, contributions. Cell Rep. 20, 3099–3112 (2017)."
+  },
+  {
+   "n": 93,
+   "key": "519_CR93",
+   "doi": "10.1038/nn.3428",
+   "author": "E Eldar",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Eldar, E., Cohen, J. D. & Niv, Y. The effects of neural gain on attention and learning. Nat. Neurosci. 16, 1146–1153 (2013)."
+  },
+  {
+   "n": 94,
+   "key": "519_CR94",
+   "doi": "10.1007/s11042-018-6518-z",
+   "author": "P Jerčić",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Jerčić, P., Sennersten, C. & Lindley, C. Modeling cognitive load and physiological arousal through pupil diameter and heart rate. Multimed. Tools Appl. 79, 3145–3159 (2020)."
+  },
+  {
+   "n": 95,
+   "key": "519_CR95",
+   "doi": "10.1016/j.neuroimage.2014.06.069",
+   "author": "AA Zekveld",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Zekveld, A. A., Heslenfeld, D. J., Johnsrude, I. S., Versfeld, N. J. & Kramer, S. E. The eye as a window to the listening brain: neural correlates of pupil size as a measure of cognitive listening load. NeuroImage 101, 76–86 (2014)."
+  },
+  {
+   "n": 96,
+   "key": "519_CR96",
+   "doi": "10.1038/ncomms13289",
+   "author": "J Reimer",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Reimer, J. et al. Pupil fluctuations track rapid changes in adrenergic and cholinergic activity in cortex. Nat. Commun. 7, 13289 (2016)."
+  },
+  {
+   "n": 97,
+   "key": "519_CR97",
+   "doi": "10.1016/j.cub.2020.09.090",
+   "author": "F Cazettes",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Cazettes, F., Reato, D., Morais, J. P., Renart, A. & Mainen, Z. F. Phasic activation of dorsal raphe serotonergic neurons increases pupil size. Curr. Biol. 31, 192–197.e4 (2021)."
+  },
+  {
+   "n": 98,
+   "key": "519_CR98",
+   "doi": "10.1038/s41593-023-01365-w",
+   "author": "N Grujic",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Grujic, N., Tesmer, A., Bracey, E., Peleg-Raibstein, D. & Burdakov, D. Control and coding of pupil size by hypothalamic orexin neurons. Nat. Neurosci. 26, 1160–1164 (2023)."
+  },
+  {
+   "n": 99,
+   "key": "519_CR99",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Marble, H., Li, T. & Nassar, M. R. Arousal optimizes behavior by promoting latent state transitions. Proc. Cogn. Comput. Neurosci. (CCN 2024)."
+  },
+  {
+   "n": 100,
+   "key": "519_CR100",
+   "doi": "10.1523/jneurosci.0387-21.2022",
+   "author": "N Razmi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Razmi, N. & Nassar, M. R. Adaptive learning through temporal dynamics of state representation. J. Neurosci. 42, 2524–2538 (2022)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1951724000",
+   "doi": "10.18637/jss.v067.i01",
+   "title": "Fitting Linear Mixed-Effects Models Using lme4",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Douglas M. Bates",
+    "Martin Maechler",
+    "Benjamin M. Bolker",
+    "Steve Walker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148764920",
+   "doi": "10.1038/nrn2787",
+   "title": "The free-energy principle: a unified brain theory?",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Karl John Friston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166073443",
+   "doi": "10.1155/2011/156869",
+   "title": "FieldTrip: Open Source Software for Advanced Analysis of MEG, EEG, and Invasive Electrophysiological Data",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Robert Oostenveld",
+    "Pascal Fries",
+    "Eric Maris",
+    "Jan‐Mathijs Schoffelen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2153791616",
+   "doi": "10.1017/s0140525x12000477",
+   "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andy Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2127958135",
+   "doi": "10.1098/rstb.2005.1622",
+   "title": "A theory of cortical responses",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Karl John Friston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2115095583",
+   "doi": "10.1146/annurev.neuro.28.061604.135709",
+   "title": "AN INTEGRATIVE THEORY OF LOCUS COERULEUS-NOREPINEPHRINE FUNCTION: Adaptive Gain and Optimal Performance",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary Aston‐Jones",
+    "Jonathan D. Cohen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131215403",
+   "doi": "10.1038/nrn2258",
+   "title": "Noise in the nervous system",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "A. Aldo Faisal",
+    "Luc P. J. Selen",
+    "Daniel M. Wolpert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132003317",
+   "doi": "10.1016/j.tins.2004.10.007",
+   "title": "The Bayesian brain: the role of uncertainty in neural coding and computation",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David C. Knill",
+    "Alexandre Pouget"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017146523",
+   "doi": "10.3758/bf03194105",
+   "title": "A practical solution to the pervasive problems ofp values",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eric‐Jan Wagenmakers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981578159",
+   "doi": "10.1038/nature02169",
+   "title": "Bayesian integration in sensorimotor learning",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Konrad Paul Kording",
+    "Daniel M. Wolpert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096962395",
+   "doi": "10.3389/fnhum.2010.00215",
+   "title": "Attention, Uncertainty, and Free-Energy",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Harriet Feldman",
+    "Karl John Friston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2210396547",
+   "doi": "10.1016/j.neuron.2015.11.028",
+   "title": "Relationships between Pupil Diameter and Neuronal Activity in the Locus Coeruleus, Colliculi, and Cingulate Cortex",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Siddhartha Joshi",
+    "Y. Li",
+    "Rishi M. Kalwani",
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2039546655",
+   "doi": "10.1016/j.visres.2008.09.007",
+   "title": "Bayesian surprise attracts human attention",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Laurent Itti",
+    "Pierre Baldi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1549940068",
+   "doi": "",
+   "title": "Virtual Sound Source Positioning Using Vector Base Amplitude Panning",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ville Pulkki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110745711",
+   "doi": "10.1177/1745691611400234",
+   "title": "Arousal-Biased Competition in Perception and Memory",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mara Mather",
+    "Matthew R. Sutherland"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2002790098",
+   "doi": "10.1038/nrn3838",
+   "title": "Expectation in perceptual decision making: neural and computational mechanisms",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher Summerfield",
+    "Floris P. de Lange"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117104656",
+   "doi": "10.3758/cabn.10.2.252",
+   "title": "Pupil diameter tracks changes in control state predicted by the adaptive gain theory of locus coeruleus function",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mark S. Gilzenrat",
+    "Sander Nieuwenhuis",
+    "Marieke Jepma",
+    "Jonathan D. Cohen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2111968444",
+   "doi": "10.1016/j.tins.2005.09.002",
+   "title": "Network reset: a simplified overarching theory of locus coeruleus noradrenaline function",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sébastien Bouret",
+    "Susan J. Sara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156707826",
+   "doi": "10.1038/nn1669",
+   "title": "Noise characteristics and prior expectations in human visual speed perception",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alan A. Stocker",
+    "Eero P. Simoncelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008497075",
+   "doi": "10.1038/nn.3130",
+   "title": "Rational regulation of learning dynamics by pupil-linked arousal systems",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew R. Nassar",
+    "Katherine M Rumsey",
+    "Robert C. Wilson",
+    "Kinjan H. Parikh",
+    "Benjamin S. Heasly",
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1987227582",
+   "doi": "10.1016/s0042-6989(98)00285-5",
+   "title": "Bayesian adaptive estimation of psychometric slope and threshold",
+   "year": 1999,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Leonid L. Kontsevich",
+    "Christopher W. Tyler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017357931",
+   "doi": "10.1038/nn.3495",
+   "title": "Probabilistic brains: knowns and unknowns",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexandre Pouget",
+    "Jeffrey M. Beck",
+    "Wei Ji Ma",
+    "Peter E. Latham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051315904",
+   "doi": "10.1002/cne.20723",
+   "title": "Adaptive gain and the role of the locus coeruleus–norepinephrine system in optimal performance",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary Aston‐Jones",
+    "Jonathan D. Cohen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105041994",
+   "doi": "10.1523/jneurosci.0822-10.2010",
+   "title": "An Approximately Bayesian Delta-Rule Model Explains the Dynamics of Belief Updating in a Changing Environment",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Matthew R. Nassar",
+    "Robert C. Wilson",
+    "Benjamin S. Heasly",
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159922488",
+   "doi": "10.3389/fnins.2011.00115",
+   "title": "Pupil dilation signals surprise: evidence for noradrenaline’s role in decision making",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kerstin Preuschoff",
+    "Bernard Marius 't Hart",
+    "Wolfgang Einhäuser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129882844",
+   "doi": "10.1162/jocn.2010.21548",
+   "title": "Pupil Diameter Predicts Changes in the Exploration–Exploitation Trade-off: Evidence for the Adaptive Gain Theory",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marieke Jepma",
+    "Sander Nieuwenhuis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2276238108",
+   "doi": "10.1016/j.tics.2016.01.001",
+   "title": "The Locus Coeruleus: Essential for Maintaining Cognitive Function and the Aging Brain",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mara Mather",
+    "Carolyn W. Harley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090305817",
+   "doi": "10.1038/nn.3428",
+   "title": "The effects of neural gain on attention and learning",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Eran Eldar",
+    "Jonathan D. Cohen",
+    "Yael Niv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1978549608",
+   "doi": "10.1016/j.neuroimage.2011.10.004",
+   "title": "The history of the future of the Bayesian brain",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Karl John Friston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2144214580",
+   "doi": "10.1073/pnas.1317557111",
+   "title": "Decision-related pupil dilation reflects upcoming choice and individual bias",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jan Willem de Gee",
+    "Tomas H. J. Knapen",
+    "Tobias H. Donner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009759039",
+   "doi": "10.3758/bf03204445",
+   "title": "Pupillary dilation as a measure of attention: a quantitative system analysis",
+   "year": 1993,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bert Hoeks",
+    "Willem J. M. Levelt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2255122597",
+   "doi": "10.1073/pnas.1508523113",
+   "title": "Brain responses in humans reveal ideal observer-like sensitivity to complex acoustic patterns",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Barascud",
+    "Marcus Thomas Pearce",
+    "Timothy David Griffiths",
+    "Karl John Friston",
+    "Maria Chait"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151634569",
+   "doi": "10.1146/annurev-psych-122414-033540",
+   "title": "The Affective Neuroscience of Aging",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mara Mather"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979700375",
+   "doi": "10.1037/0096-1523.28.5.1085",
+   "title": "Auditory dominance in temporal processing: New evidence from synchronization with simultaneous visual and auditory sequences.",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bruno H. Repp",
+    "Amandine Penel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145171938",
+   "doi": "10.1097/01.wnr.0000187634.68504.bb",
+   "title": "Sound-induced flash illusion as an optimal percept",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ladan Shams",
+    "Wei Ji Ma",
+    "Ulrik Beierholm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137102534",
+   "doi": "10.1111/j.0956-7976.2005.00808.x",
+   "title": "Hearing What the Eyes See: Auditory Encoding of Visual Temporal Sequences",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sharon E. Guttman",
+    "Lee A. Gilroy",
+    "Randolph Blake"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2006053431",
+   "doi": "",
+   "title": "Multiple Exponential Sweep Method for Fast Measurement of Head-Related Transfer Functions",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Piotr Majdak",
+    "Péter Balázs",
+    "Bernhard Laback"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971027948",
+   "doi": "10.1016/j.neuroimage.2014.06.069",
+   "title": "The eye as a window to the listening brain: Neural correlates of pupil size as a measure of cognitive listening load",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Adriana A. Zekveld",
+    "Dirk J. Heslenfeld",
+    "Ingrid S. Johnsrude",
+    "Niek J. Versfeld",
+    "Sophia E. Kramer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1719385757",
+   "doi": "10.1016/j.neuron.2015.07.028",
+   "title": "Short-Term Memory for Space and Time Flexibly Recruit Complementary Sensory-Biased Frontal Lobe Attention Networks",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Samantha Michalka",
+    "Lingqiang Kong",
+    "Maya L. Rosen",
+    "Barbara G. Shinn‐Cunningham",
+    "David C. Somers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078246802",
+   "doi": "10.3389/fnins.2013.00105",
+   "title": "Making predictions in a changing world—inference, uncertainty, and learning",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jill X. O’Reilly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2014189011",
+   "doi": "10.1167/13.7.3",
+   "title": "The psi-marginal adaptive method: How to give nuisance parameters the attention they deserve (no more, no less)",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolaas Prins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990931425",
+   "doi": "10.1016/j.neuroimage.2014.11.007",
+   "title": "A computational analysis of the neural bases of Bayesian inference",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Antonio Kolossa",
+    "Bruno Kopp",
+    "Tim Fingscheidt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140850178",
+   "doi": "10.1098/rstb.2008.0230",
+   "title": "Visual influences on auditory spatial learning",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrew J. King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159295847",
+   "doi": "10.1016/j.cub.2004.01.018",
+   "title": "Multisensory Integration: How Visual Experience Shapes Spatial Perception",
+   "year": 2004,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Martin Eimer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2053666804",
+   "doi": "10.1167/12.6.25",
+   "title": "The psychometric function: The lapse rate revisited",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolaas Prins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162593283",
+   "doi": "10.3389/fnhum.2015.00619",
+   "title": "The Eye is Listening: Music-Induced Arousal and Individual Differences Predict Pupillary Responses",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bruno Gingras",
+    "Manuela M. Marin",
+    "Estela Puig‐Waldmueller",
+    "W. Tecumseh Fitch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2082764500",
+   "doi": "10.1007/s00426-011-0333-8",
+   "title": "Auditory and visual temporal sensitivity: evidence for a hierarchical structure of modality-specific and modality-independent levels of temporal information processing",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Corinne C. Stauffer",
+    "Judith Haldemann",
+    "Stefan Johannes Troche",
+    "Thomas H Rammsayer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073059991",
+   "doi": "10.1121/1.4863196",
+   "title": "Modeling the direction-continuous time-of-arrival in head-related transfer functions",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Harald Ziegelwanger",
+    "Piotr Majdak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084228771",
+   "doi": "10.1007/s12650-009-0003-8",
+   "title": "DNS study of swirling intensity effect on flow pattern of a circular jet",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhijun Zhou",
+    "Yu Lv",
+    "Pei He",
+    "Junhu Zhou",
+    "Kefa Cen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060351760",
+   "doi": "10.1038/nn.3015",
+   "title": "How to get on the right track",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel M. Suter",
+    "Peter J. Hollenbeck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294214781",
+   "doi": "10.1163/156856897x00357",
+   "title": "The Psychophysics Toolbox",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David H. Brainard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2923742357",
+   "doi": "",
+   "title": "What's new in Psychtoolbox-3?",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mario Kleiner",
+    "David H. Brainard",
+    "Denis G. Pelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403560518",
+   "doi": "10.1001/jama.2024.21972",
+   "title": "World Medical Association Declaration of Helsinki: Ethical Principles for Medical Research Involving Human Participants",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "World Medical Association"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788657169",
+   "doi": "10.5334/joc.18",
+   "title": "Pupillometry: Psychology, Physiology, and Function",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sebastiaan Mathôt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810203257",
+   "doi": "10.1016/j.tics.2018.06.002",
+   "title": "How Do Expectations Shape Perception?",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Floris P. de Lange",
+    "Micha Heilbron",
+    "Peter Kok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2551360963",
+   "doi": "10.1038/ncomms13289",
+   "title": "Pupil fluctuations track rapid changes in adrenergic and cholinergic activity in cortex",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jacob Reimer",
+    "Matthew J. McGinley",
+    "Yang Liu",
+    "Charles Rodenkirch",
+    "Qi Wang",
+    "David A. McCormick",
+    "Andreas Savas Tolias"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2463330366",
+   "doi": "10.1016/j.neubiorev.2016.06.022",
+   "title": "Active inference and learning",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Karl John Friston",
+    "Thomas H. B. FitzGerald",
+    "Francesco Rigoli",
+    "Philipp Schwartenbeck",
+    "John Philip O’Doherty",
+    "Giovanni Pezzulo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2770772476",
+   "doi": "10.1037/met0000159",
+   "title": "Linear mixed-effects models and the analysis of nonindependent data: A unified framework to analyze categorical and continuous independent variables that vary within-subjects and/or within-items.",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Markus Bräuer",
+    "John Joseph Curtin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2604427212",
+   "doi": "10.7554/elife.23232",
+   "title": "Dynamic modulation of decision biases by brainstem arousal systems",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jan Willem de Gee",
+    "Olympia Colizoli",
+    "Niels A Kloosterman",
+    "Tomas H. J. Knapen",
+    "Sander Nieuwenhuis",
+    "Tobias H. Donner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281615287",
+   "doi": "10.1016/j.tins.2022.05.003",
+   "title": "Pupillometry as an integrated readout of distinct attentional networks",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christoph Strauch",
+    "Chin‐An Wang",
+    "Wolfgang Einhäuser",
+    "Stefan Van der Stigchel",
+    "Marnix Naber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2758014172",
+   "doi": "10.1016/j.celrep.2017.08.094",
+   "title": "Dynamic Lateralization of Pupil Dilation Evoked by Locus Coeruleus Activation Results from Sympathetic, Not Parasympathetic, Contributions",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Liu",
+    "Charles Rodenkirch",
+    "Nicole Moskowitz",
+    "Brian J. Schriver",
+    "Qi Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3200044554",
+   "doi": "10.1016/j.cub.2021.07.044",
+   "title": "Precision and the Bayesian brain",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel Yon",
+    "Chris Frith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400002444",
+   "doi": "10.1016/j.neuron.2024.05.029",
+   "title": "Neurobehavioral meaning of pupil size",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nikola Grujic",
+    "Rafael Polanía",
+    "Denis Burdakov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2304117857",
+   "doi": "10.7554/elife.11476",
+   "title": "Neural signatures of perceptual inference",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William Sedley",
+    "Phillip E. Gander",
+    "Sukhbinder Kumar",
+    "Christopher K. Kovach",
+    "Hiroyuki Oya",
+    "Hiroto Kawasaki",
+    "Matthew A. Howard",
+    "Timothy David Griffiths"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3156218045",
+   "doi": "10.1146/annurev-neuro-100120-085519",
+   "title": "Perceptual Inference, Learning, and Attention in a Multisensory World",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Uta Noppeney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2801667518",
+   "doi": "10.1038/s41562-018-0344-1",
+   "title": "Arousal increases neural gain via the locus coeruleus–noradrenaline system in younger adults but not in older adults",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tae‐Ho Lee",
+    "Steven G. Greening",
+    "Taiji Ueno",
+    "David Clewett",
+    "Allison Ponzio",
+    "Michiko Sakaki",
+    "Mara Mather"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105079918",
+   "doi": "10.1016/j.cub.2020.09.090",
+   "title": "Phasic Activation of Dorsal Raphe Serotonergic Neurons Increases Pupil Size",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fanny Cazettes",
+    "Davide Reato",
+    "João P. Morais",
+    "Alfonso Renart",
+    "Zachary F. Mainen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2611597219",
+   "doi": "10.1038/s41562-017-0107",
+   "title": "Arousal-related adjustments of perceptual biases optimize perception in dynamic environments",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kamesh Krishnamurthy",
+    "Matthew R. Nassar",
+    "Shilpa Sarode",
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2980227137",
+   "doi": "10.1016/j.neuron.2019.09.037",
+   "title": "Bayesian Decision Models: A Primer",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Wei Ji Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2973861512",
+   "doi": "10.1098/rspb.2019.1593",
+   "title": "Eye pupil signals information gain",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alexandre Zénon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286638073",
+   "doi": "10.1016/j.brainresbull.2022.07.014",
+   "title": "Role of the locus coeruleus and basal forebrain in arousal and attention",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eden B. Maness",
+    "Joshua A. Burk",
+    "James Timothy McKenna",
+    "Felipe L. Schiffino",
+    "Robert E. Strecker",
+    "John G. McCoy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295135114",
+   "doi": "10.1016/j.jmp.2022.102712",
+   "title": "A taxonomy of surprise definitions",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alireza Modirshanechi",
+    "Johanni Brea",
+    "Wulfram Gerstner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381248736",
+   "doi": "10.1038/s41593-023-01365-w",
+   "title": "Control and coding of pupil size by hypothalamic orexin neurons",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nikola Grujic",
+    "Alexander Lee Tesmer",
+    "Edward F. Bracey",
+    "Daria Peleg‐Raibstein",
+    "Denis Burdakov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3103351842",
+   "doi": "10.1016/j.cub.2020.10.043",
+   "title": "The Computational, Pharmacological, and Physiological Determinants of Sensory Learning under Uncertainty",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rebecca P Lawson",
+    "James A. Bisby",
+    "Camilla L. Nord",
+    "Neil Burgess",
+    "Geraint E. Rees"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735882816",
+   "doi": "10.1146/annurev-vision-111815-114511",
+   "title": "Visual Decision-Making in an Uncertain and Dynamic World",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joshua I. Gold",
+    "Alan A. Stocker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944471591",
+   "doi": "10.1523/jneurosci.3010-18.2019",
+   "title": "Pupil-Linked Arousal Responds to Unconscious Surprisal",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrea Alamia",
+    "Rufin VanRullen",
+    "Emanuele Pasqualotto",
+    "André Mouraux",
+    "Alexandre Zénon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951789606",
+   "doi": "10.1016/j.cortex.2018.08.032",
+   "title": "Enhanced deviant responses in patterned relative to random sound sequences",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rosy V. Southwell",
+    "Maria Chait"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890128731",
+   "doi": "10.1007/s11042-018-6518-z",
+   "title": "Modeling cognitive load and physiological arousal through pupil diameter and heart rate",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Petar Jerčić",
+    "Charlotte C. Sennersten",
+    "Craig A. Lindley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211188782",
+   "doi": "10.1016/j.neubiorev.2015.05.001",
+   "title": "Perceptual inference",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nikolaos C. Aggelopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027224152",
+   "doi": "10.7554/elife.57872",
+   "title": "Pupil diameter encodes the idiosyncratic, cognitive complexity of belief updating",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alexandre L. S. Filipowicz",
+    "Christopher M. Glaze",
+    "Joseph W. Kable",
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3162107397",
+   "doi": "10.1016/j.neubiorev.2021.06.024",
+   "title": "Adaptive learning is structure learning in time",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Linda Q. Yu",
+    "Robert C. Wilson",
+    "Matthew R. Nassar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399861357",
+   "doi": "10.1016/j.cobeha.2024.101407",
+   "title": "Toward a computational role for locus coeruleus/norepinephrine arousal systems",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matthew R. Nassar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972762426",
+   "doi": "10.1371/journal.pcbi.1007935",
+   "title": "Brain dynamics for confidence-weighted learning",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Florent Meyniel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969131569",
+   "doi": "10.1016/j.neuroimage.2019.116097",
+   "title": "Bayesian modeling of temporal expectations in the human brain",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Antonino Visalli",
+    "Mariagrazia Capizzi",
+    "Ettore Ambrosini",
+    "Ilaria Mazzonetto",
+    "Antonino Vallesi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009847953",
+   "doi": "10.3758/s13428-020-01368-6",
+   "title": "Modeling pupil responses to rapid sequential events",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rachel N. Denison",
+    "Jacob A. Parker",
+    "Marisa Carrasco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152290392",
+   "doi": "10.1093/cercor/bhab032",
+   "title": "Pupil Dilation and the Slow Wave ERP Reflect Surprise about Choice Outcome Resulting from Intrinsic Variability in Decision Confidence",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jan Willem de Gee",
+    "Camile Maria Costa Corrêa",
+    "Matthew Weaver",
+    "Tobias H. Donner",
+    "Simon van Gaal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131690889",
+   "doi": "10.1016/j.neuroimage.2021.117867",
+   "title": "Electroencephalographic correlates of temporal Bayesian belief updating and surprise",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonino Visalli",
+    "Mariagrazia Capizzi",
+    "Ettore Ambrosini",
+    "Bruno Kopp",
+    "Antonino Vallesi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226217897",
+   "doi": "10.1523/jneurosci.0387-21.2022",
+   "title": "Adaptive Learning through Temporal Dynamics of State Representation",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Niloufar Razmi",
+    "Matthew R. Nassar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319161201",
+   "doi": "10.3389/fnins.2023.1027827",
+   "title": "Dynamic spectral cues do not affect human sound localization during small head movements",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Glen McLachlan",
+    "Piotr Majdak",
+    "Jonas Reijniers",
+    "Michael Mihocic",
+    "Herbert Peremans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381855657",
+   "doi": "10.1007/s00221-023-06656-z",
+   "title": "P3-like signatures of temporal predictions: a computational EEG study",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Antonino Visalli",
+    "Mariagrazia Capizzi",
+    "Ettore Ambrosini",
+    "Bruno Kopp",
+    "Antonino Vallesi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3139522399",
+   "doi": "10.18154/rwth-2020-11307",
+   "title": "A High-Resolution Head-Related Transfer Function Data Set and 3D-Scan of KEMAR",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hark Braren",
+    "Janina Fels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4304991028",
+   "doi": "10.1121/10.0014599",
+   "title": "The pinna enhances angular discrimination in the frontal hemifield",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joshua O Stevenson‐Hoare",
+    "Tom C. A. Freeman",
+    "John F. Culling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3101341013",
+   "doi": "10.48550/arxiv.2011.05118",
+   "title": "PUPILS pipeline: A flexible Matlab toolbox for eyetracking and pupillometry data processing",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helia Relaño-Iborra",
+    "Per Bækgaard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3173362140",
+   "doi": "10.1523/jneurosci.1887-20.2021",
+   "title": "Neural Encoding of Auditory Statistics",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Skerritt-Davis",
+    "Mounya Elhilali"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4240211137",
+   "doi": "10.1167/12.9.322",
+   "title": "The Adaptive Psi Method and the Lapse Rate",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "N. Prins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119123751",
+   "doi": "10.1016/j.cub.2020.10.052",
+   "title": "Prediction and Learning: Understanding Uncertainty",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel Yon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403855652",
+   "doi": "10.7554/elife.105385",
+   "title": "How relevant is the prior? Bayesian causal inference for dynamic perception in volatile environments",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Meijer",
+    "Roberto Barumerli",
+    "Robert Baumgartner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405843581",
+   "doi": "10.1038/s41598-024-81111-9",
+   "title": "Eye pupils mirror information divergence in approximate inference",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aya Shirama",
+    "Sou Nobukawa",
+    "Tomiki Sumiyoshi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2316537423",
+   "doi": "10.3389/conf.fnins.2010.03.00043",
+   "title": "Pupillometric evidence for a role of locus coeruleus in dynamic belief updating",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joshua I. Gold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119543993",
+   "doi": "10.7554/elife.105287.3",
+   "title": "Pupil dilation offers a time-window on prediction error",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Olympia Colizoli",
+    "Tessa Marije van Leeuwen",
+    "Danaja Rutar",
+    "Harold Bekkering"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7172535780",
+   "doi": "10.1038/s41562-026-02533-1",
+   "title": "Fluctuations in arousal reflect latent state transitions that facilitate behavioural optimization",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tiantian Li",
+    "Harrison Marble",
+    "Timothy Chen",
+    "Niloufar Razmi",
+    "Matthew R. Nassar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7132836853",
+   "doi": "10.1371/journal.pcbi.1014064",
+   "title": "Pupil dynamics reflect uncertainty-driven adjustments of probability learning",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aaron Greenhouse‐Tucknott",
+    "Cédric Foucault",
+    "Anne Buot",
+    "Florent Meyniel"
+   ]
+  }
+ ]
+}

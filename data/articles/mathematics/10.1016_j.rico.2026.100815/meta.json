@@ -1,0 +1,1361 @@
+{
+ "doi": "10.1016/j.rico.2026.100815",
+ "key": "10.1016_j.rico.2026.100815",
+ "field": "mathematics",
+ "journal": "Results in Control and Optimization",
+ "title": "An Improved Harris Hawks Optimizer (IHHO) with Adaptive Hill Climbing and Elite Mutation for Global Optimization",
+ "publication_date": "2026-09-10",
+ "authors": [
+  "Rabie Mosaad Rabie",
+  "Alaa Mokhtar",
+  "Mohamed Solomon",
+  "Iftikhar Ali Hussein",
+  "Hijaz Ahmad",
+  "Hamiden Abd El-Wahed Khalifa",
+  "Waleed Mohammed Abdelfattah"
+ ],
+ "openalex_id": "https://openalex.org/W7212117372",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 17043,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.rico.2026.100815_bib0001",
+   "doi": "",
+   "author": "Khanduja",
+   "year": "2021",
+   "title": "Recent Advances and Application of Metaheuristic Algorithms: A Survey (2014–2020)",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.rico.2026.100815_bib0002",
+   "doi": "10.1007/s00500-019-04106-z",
+   "author": "El-Gendy",
+   "year": "2020",
+   "title": "Applying hybrid genetic–PSO technique for tuning an adaptive PID controller used in a chemical process",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.rico.2026.100815_bib0003",
+   "doi": "10.1016/j.eswa.2013.05.041",
+   "author": "Cuevas",
+   "year": "2013",
+   "title": "A swarm optimization algorithm inspired in the behavior of the social-spider",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.rico.2026.100815_bib0004",
+   "doi": "10.1016/j.cie.2019.106040",
+   "author": "Dokeroglu",
+   "year": "2019",
+   "title": "A survey on new generation metaheuristic algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.rico.2026.100815_bib0005",
+   "doi": "10.1109/access.2021.3060940",
+   "author": "Balaha",
+   "year": "2021",
+   "title": "Automatic Exam Correction Framework (AECF) for the MCQs, Essays, and Equations Matching",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.rico.2026.100815_bib0006",
+   "doi": "10.1016/j.compstruc.2020.106395",
+   "author": "Ficarella",
+   "year": "2021",
+   "title": "Comparison of three novel hybrid metaheuristic algorithms for structural optimization problems",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.rico.2026.100815_bib0007",
+   "doi": "",
+   "author": "Mok",
+   "year": "2022",
+   "title": "Fast and optimal tuning of fractional order PID controller for AVR system based on memorizable-smoothed functional algorithm. Engineering Science and Technology, an",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.rico.2026.100815_bib0008",
+   "doi": "10.1080/03772063.2022.2152879",
+   "author": "Mok",
+   "year": "2024",
+   "title": "Smoothed Functional Algorithm with Norm-limited Update Vector for Identification of Continuous-time Fractional-order Hammerstein Models",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.rico.2026.100815_bib0009",
+   "doi": "",
+   "author": "Ahmad",
+   "year": "2018",
+   "title": "Using normalized simultaneous perturbation stochastic approximation for stable convergence in model-free control scheme",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.rico.2026.100815_bib0010",
+   "doi": "10.1080/03772063.2019.1656556",
+   "author": "Ghazali",
+   "year": "2022",
+   "title": "Adaptive Safe Experimentation Dynamics for Data-Driven Neuroendocrine-PID Control of MIMO Systems",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.rico.2026.100815_bib0011",
+   "doi": "",
+   "author": "Holland",
+   "year": "1992",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.rico.2026.100815_bib0012",
+   "doi": "",
+   "author": "Eberhart",
+   "year": "1995",
+   "title": "A new optimizer using particle swarm theory. MHS’95",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.rico.2026.100815_bib0013",
+   "doi": "10.1023/a:1008202821328",
+   "author": "Storn",
+   "year": "1997",
+   "title": "Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.rico.2026.100815_bib0014",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Dorigo M. Optimization, Learning and Natural Algorithms, 1992."
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.rico.2026.100815_bib0015",
+   "doi": "10.1016/j.advengsoft.2013.12.007",
+   "author": "Mirjalili",
+   "year": "2014",
+   "title": "Grey Wolf Optimizer",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.rico.2026.100815_bib0016",
+   "doi": "10.1016/j.advengsoft.2016.01.008",
+   "author": "Mirjalili",
+   "year": "2016",
+   "title": "The Whale Optimization Algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.rico.2026.100815_bib0017",
+   "doi": "10.1016/j.future.2019.02.028",
+   "author": "Heidari",
+   "year": "2019",
+   "title": "Harris hawks optimization: Algorithm and applications",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.rico.2026.100815_bib0018",
+   "doi": "10.1016/j.eswa.2020.113377",
+   "author": "Faramarzi",
+   "year": "2020",
+   "title": "Marine Predators Algorithm: A nature-inspired metaheuristic",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.rico.2026.100815_bib0019",
+   "doi": "10.1007/s42979-019-0050-8",
+   "author": "Lones",
+   "year": "2020",
+   "title": "Mitigating Metaphors: A Comprehensible Guide to Recent Nature-Inspired Algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.rico.2026.100815_bib0020",
+   "doi": "10.1016/j.jocs.2020.101104",
+   "author": "Yang",
+   "year": "2020",
+   "title": "Nature-inspired optimization algorithms: Challenges and open problems",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.rico.2026.100815_bib0021",
+   "doi": "10.1007/s11047-020-09824-0",
+   "author": "Stegherr",
+   "year": "2022",
+   "title": "Classifying Metaheuristics: Towards a unified multi-level classification system",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.rico.2026.100815_bib0022",
+   "doi": "10.1016/j.advengsoft.2015.01.010",
+   "author": "Mirjalili",
+   "year": "2015",
+   "title": "The Ant Lion Optimizer",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.rico.2026.100815_bib0023",
+   "doi": "10.1016/j.knosys.2026.115833",
+   "author": "Rishakan",
+   "year": "2026",
+   "title": "Resultant vector strategy: A new strategy for improved performance of metaheuristic algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.rico.2026.100815_bib0024",
+   "doi": "10.1007/s12065-020-00479-5",
+   "author": "Mohammadzadeh",
+   "year": "2021",
+   "title": "Improved chaotic binary grey wolf optimization algorithm for workflow scheduling in green cloud computing",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.rico.2026.100815_bib0025",
+   "doi": "10.32604/cmes.2025.073808",
+   "author": "Gharehchopogh",
+   "year": "2026",
+   "title": "Several Improved Models of the Mountain Gazelle Optimizer for Solving Optimization Problems",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.rico.2026.100815_bib0026",
+   "doi": "10.1002/cpe.6310",
+   "author": "Gharehchopogh",
+   "year": "2021",
+   "title": "A modified farmland fertility algorithm for solving constrained engineering problems",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.rico.2026.100815_bib0027",
+   "doi": "10.1007/s44196-025-00968-4",
+   "author": "Anka",
+   "year": "2025",
+   "title": "Advances in Mountain Gazelle Optimizer: A Comprehensive Study on its Classification and Applications",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.rico.2026.100815_bib0028",
+   "doi": "10.17485/ijst/2015/v8i3/59570",
+   "author": "Gharehchopogh",
+   "year": "2015",
+   "title": "A New Approach in Bloggers Classification with Hybrid of K-Nearest Neighbor and Artificial Neural Network Algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.rico.2026.100815_bib0029",
+   "doi": "10.1016/j.compeleceng.2024.109514",
+   "author": "Rahmani",
+   "year": "2024",
+   "title": "A novel offloading strategy for multi-user optimization in blockchain-enabled Mobile Edge Computing networks for improved Internet of Things performance",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.rico.2026.100815_bib0030",
+   "doi": "10.1109/4235.585893",
+   "author": "Wolpert",
+   "year": "1997",
+   "title": "No free lunch theorems for optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.rico.2026.100815_bib0031",
+   "doi": "10.1016/j.asoc.2019.106018",
+   "author": "Kamboj",
+   "year": "2020",
+   "title": "An intensify Harris Hawks optimizer for numerical and engineering optimization problems",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.rico.2026.100815_bib0032",
+   "doi": "10.33142/mes.v6i1.13224",
+   "author": "Chong",
+   "year": "2024",
+   "title": "An Improved Harris Hawk Optimization Algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.rico.2026.100815_bib0033",
+   "doi": "10.1016/j.eswa.2020.113510",
+   "author": "Gupta",
+   "year": "2020",
+   "title": "Opposition-based learning Harris hawks optimization with advanced transition rules: principles and analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.rico.2026.100815_bib0034",
+   "doi": "10.1007/s00521-024-09603-3",
+   "author": "Akl",
+   "year": "2024",
+   "title": "IHHO: an improved Harris Hawks optimization algorithm for solving engineering problems",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.rico.2026.100815_bib0035",
+   "doi": "",
+   "author": "Mosaad Rabie",
+   "year": "2024",
+   "title": "A Modified Harris Hawks Algorithm to Solving Optimization Problems",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.rico.2026.100815_bib0036",
+   "doi": "10.1007/s11042-020-10467-7",
+   "author": "Naik",
+   "year": "2021",
+   "title": "A leader Harris hawks optimization for 2-D Masi entropy-based multilevel image thresholding",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.rico.2026.100815_bib0037",
+   "doi": "10.1007/s13042-021-01326-4",
+   "author": "Hussien",
+   "year": "2022",
+   "title": "A self-adaptive Harris Hawks optimization algorithm with opposition-based learning and chaotic local search strategy for global optimization and feature selection",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.rico.2026.100815_bib0038",
+   "doi": "",
+   "author": "Song",
+   "year": "2022",
+   "title": "Modified Harris Hawks Optimization Algorithm with Exploration Factor and Random Walk Strategy",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.rico.2026.100815_bib0039",
+   "doi": "10.1109/access.2020.3006473",
+   "author": "Sihwail",
+   "year": "2020",
+   "title": "Improved Harris Hawks Optimization Using Elite Opposition-Based Learning and Novel Search Mechanism for Feature Selection",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.rico.2026.100815_bib0040",
+   "doi": "10.1016/j.future.2020.04.008",
+   "author": "Chen",
+   "year": "2020",
+   "title": "Multi-population differential evolution-assisted Harris hawks optimization: Framework and case studies",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.rico.2026.100815_bib0041",
+   "doi": "10.1016/j.enconman.2020.112660",
+   "author": "Ridha",
+   "year": "2020",
+   "title": "Boosted mutation-based Harris hawks optimizer for parameters identification of single-diode solar cell models",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.rico.2026.100815_bib0042",
+   "doi": "10.1038/s41598-023-49754-2",
+   "author": "Tu",
+   "year": "2023",
+   "title": "A hybrid algorithm of grey wolf optimizer and harris hawks optimization for solving global optimization problems with improved convergence performance",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.rico.2026.100815_bib0043",
+   "doi": "10.1007/s10462-020-09860-3",
+   "author": "Abdel-Basset",
+   "year": "2021",
+   "title": "A hybrid Harris Hawks optimization algorithm with simulated annealing for feature selection",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.rico.2026.100815_bib0044",
+   "doi": "10.1109/access.2019.2914101",
+   "author": "Amiri Golilarz",
+   "year": "2019",
+   "title": "Satellite Image De-Noising With Harris Hawks Meta Heuristic Optimization Algorithm and Improved Adaptive Generalized Gaussian Distribution Threshold Function",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.rico.2026.100815_bib0045",
+   "doi": "10.1038/s41598-020-71502-z",
+   "author": "Houssein",
+   "year": "2020",
+   "title": "Hybrid Harris hawks optimization with cuckoo search for drug design and discovery in chemoinformatics",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.rico.2026.100815_bib0046",
+   "doi": "10.1016/j.eswa.2021.114778",
+   "author": "Hussain",
+   "year": "2021",
+   "title": "An efficient hybrid sine-cosine Harris hawks optimization for low and high-dimensional feature selection",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.rico.2026.100815_bib0047",
+   "doi": "10.1016/j.cie.2021.107250",
+   "author": "Abualigah",
+   "year": "2021",
+   "title": "Aquila Optimizer: A novel meta-heuristic optimization algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.rico.2026.100815_bib0048",
+   "doi": "10.1007/s00521-015-1870-7",
+   "author": "Mirjalili",
+   "year": "2016",
+   "title": "Multi-Verse Optimizer: a nature-inspired algorithm for global optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.rico.2026.100815_bib0049",
+   "doi": "10.1109/access.2022.3153493",
+   "author": "Ayyarao Tummala",
+   "year": "2022",
+   "title": "War Strategy Optimization Algorithm: A New Effective Metaheuristic Algorithm for Global Optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.rico.2026.100815_bib0050",
+   "doi": "",
+   "author": "Thaher",
+   "year": "2020",
+   "title": "Binary Harris Hawks Optimizer for High-Dimensional, Low Sample Size Feature Selection",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.rico.2026.100815_bib0051",
+   "doi": "10.1016/j.rineng.2024.102506",
+   "author": "Suid",
+   "year": "2024",
+   "title": "Continuous-time Hammerstein model identification utilizing hybridization of Augmented Sine Cosine Algorithm and Game-Theoretic approach",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.rico.2026.100815_bib0052",
+   "doi": "10.1016/j.ijleo.2023.171465",
+   "author": "Krishnan",
+   "year": "2023",
+   "title": "Parameter identification of solar cells using improved Archimedes Optimization Algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.rico.2026.100815_bib0053",
+   "doi": "10.1016/j.rico.2023.100352",
+   "author": "Nanyan",
+   "year": "2024",
+   "title": "Optimal PID controller for the DC-DC buck converter using the improved sine cosine algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.rico.2026.100815_bib0054",
+   "doi": "",
+   "author": "Arora",
+   "year": "2011",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.rico.2026.100815_bib0055",
+   "doi": "10.1115/1.2919393",
+   "author": "Kannan",
+   "year": "1994",
+   "title": "An Augmented Lagrange Multiplier Based Method for Mixed Integer Discrete Continuous Optimization and Its Applications to Mechanical Design",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.rico.2026.100815_bib0056",
+   "doi": "10.1007/s00366-020-00951-x",
+   "author": "Sattar",
+   "year": "2021",
+   "title": "A smart metaheuristic algorithm for solving engineering problems",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.rico.2026.100815_bib0057",
+   "doi": "10.1016/s0166-3615(99)00046-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Coello C. Use of a self-adaptive penalty approach for engineering optimization problems 2000;41:113–27."
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.rico.2026.100815_bib0058",
+   "doi": "10.1007/978-3-7091-1565-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kaveh A. Optimal Analysis of Structures by Concepts of Symmetry and Regularity. Vienna: Springer Vienna; 2013. https://doi.org/10.1007/978-3-7091-1565-7."
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.rico.2026.100815_bib0059",
+   "doi": "10.1016/j.mechmachtheory.2009.10.010",
+   "author": "Savsani",
+   "year": "2010",
+   "title": "Optimal weight design of a gear train using particle swarm optimization and simulated annealing algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.rico.2026.100815_bib0060",
+   "doi": "10.1080/03052150108940941",
+   "author": "Ray",
+   "year": "2001",
+   "title": "ENGINEERING DESIGN OPTIMIZATION USING A SWARM WITH AN INTELLIGENT INFORMATION SHARING AMONG INDIVIDUALS",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.rico.2026.100815_bib0061",
+   "doi": "10.1186/s12859-017-1486-2",
+   "author": "Eisinga",
+   "year": "2017",
+   "title": "Exact p-values for pairwise comparison of Friedman rank sums, with application to comparing classifiers",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.rico.2026.100815_bib0062",
+   "doi": "10.1080/0952813x.2013.782347",
+   "author": "Gogna",
+   "year": "2013",
+   "title": "Metaheuristics: review and application",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1595159159",
+   "doi": "10.1023/a:1008202821328",
+   "title": "Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rainer Storn",
+    "Kenneth V. Price"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061438946",
+   "doi": "10.1016/j.advengsoft.2013.12.007",
+   "title": "Grey Wolf Optimizer",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Seyedali Mirjalili",
+    "Seyed Mohammad Mirjalili",
+    "Andrew Lewis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151554678",
+   "doi": "10.1109/4235.585893",
+   "title": "No free lunch theorems for optimization",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David H. Wolpert",
+    "William G. Macready"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2290883490",
+   "doi": "10.1016/j.advengsoft.2016.01.008",
+   "title": "The Whale Optimization Algorithm",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seyedali Mirjalili",
+    "Andrew Lewis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2919979744",
+   "doi": "10.1016/j.future.2019.02.028",
+   "title": "Harris hawks optimization: Algorithm and applications",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ali Asghar Heidari",
+    "Seyedali Mirjalili",
+    "Hossam Faris",
+    "Ibrahim Aljarah",
+    "Majdi M. Mafarja",
+    "Huiling Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1492640216",
+   "doi": "",
+   "title": "Optimization, Learning and Natural Algorithms",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marco Dorigo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001979953",
+   "doi": "10.1016/j.advengsoft.2015.01.010",
+   "title": "The Ant Lion Optimizer",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seyedali Mirjalili"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031183907",
+   "doi": "10.1007/s00521-015-1870-7",
+   "title": "Multi-Verse Optimizer: a nature-inspired algorithm for global optimization",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seyedali Mirjalili",
+    "Seyed Mohammad Mirjalili",
+    "Abdolreza Hatamlou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011104345",
+   "doi": "10.1016/j.eswa.2020.113377",
+   "title": "Marine Predators Algorithm: A nature-inspired metaheuristic",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Afshin Faramarzi",
+    "Mohammad Heidarinejad",
+    "Seyedali Mirjalili",
+    "Amir H. Gandomi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3139484821",
+   "doi": "10.1016/j.cie.2021.107250",
+   "title": "Aquila Optimizer: A novel meta-heuristic optimization algorithm",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laith Abualigah",
+    "Dalia Yousri",
+    "Mohamed Abd Elaziz",
+    "Ahmed A. Ewees",
+    "Mohammed A. A. Al‐qaness",
+    "Amir H. Gandomi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2007351764",
+   "doi": "10.1016/s0166-3615(99)00046-9",
+   "title": "Use of a self-adaptive penalty approach for engineering optimization problems",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carlos A. Coello Coello"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972093761",
+   "doi": "10.1016/j.cie.2019.106040",
+   "title": "A survey on new generation metaheuristic algorithms",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tansel Dökeroğlu",
+    "Ender Sevinç",
+    "Tayfun Küçükyılmaz",
+    "Ahmet Coşar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2039577332",
+   "doi": "10.1115/1.2919393",
+   "title": "An Augmented Lagrange Multiplier Based Method for Mixed Integer Discrete Continuous Optimization and Its Applications to Mechanical Design",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "B. K. Kannan",
+    "Steven N. Kramer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060621627",
+   "doi": "10.1016/j.eswa.2013.05.041",
+   "title": "A swarm optimization algorithm inspired in the behavior of the social-spider",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erik Cuevas",
+    "Miguel Cienfuegos",
+    "Daniel Zaldívar",
+    "Marco Pérez‐Cisneros"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009947049",
+   "doi": "10.1016/j.jocs.2020.101104",
+   "title": "Nature-inspired optimization algorithms: Challenges and open problems",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xin‐She Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214638371",
+   "doi": "10.1109/access.2022.3153493",
+   "title": "War Strategy Optimization Algorithm: A New Effective Metaheuristic Algorithm for Global Optimization",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tummala. S. L. V. Ayyarao",
+    "Ramakrishna S S Nuvvula",
+    "Rajvikram Madurai Elavarasan",
+    "Nishanth Polumahanthi",
+    "M. Rambabu",
+    "Gaurav Saini",
+    "Baseem Khan",
+    "Bilal Alataş"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1974336701",
+   "doi": "10.1080/0952813x.2013.782347",
+   "title": "Metaheuristics: review and application",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anupriya Gogna",
+    "Akash Tayal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015353830",
+   "doi": "10.1016/j.future.2020.04.008",
+   "title": "Multi-population differential evolution-assisted Harris hawks optimization: Framework and case studies",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hao Chen",
+    "Ali Asghar Heidari",
+    "Huiling Chen",
+    "Mingjing Wang",
+    "Zhifang Pan",
+    "Amir H. Gandomi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2996850699",
+   "doi": "10.1016/j.asoc.2019.106018",
+   "title": "An intensify Harris Hawks optimizer for numerical and engineering optimization problems",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vikram Kumar Kamboj",
+    "Ayani Nandi",
+    "Ashutosh Bhadoria",
+    "Shivani Sehgal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034644205",
+   "doi": "10.1007/s10462-020-09860-3",
+   "title": "A hybrid Harris Hawks optimization algorithm with simulated annealing for feature selection",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohamed Abdel-Basset",
+    "Weiping Ding",
+    "Doaa El-Shahat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135435311",
+   "doi": "10.1016/j.eswa.2021.114778",
+   "title": "An efficient hybrid sine-cosine Harris hawks optimization for low and high-dimensional feature selection",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kashif Hussain",
+    "Nabil Neggaz",
+    "William Zhu",
+    "Essam Halim Houssein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2002713790",
+   "doi": "10.1080/03052150108940941",
+   "title": "ENGINEERING DESIGN OPTIMIZATION USING A SWARM WITH AN INTELLIGENT INFORMATION SHARING AMONG INDIVIDUALS",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tapabrata Ray",
+    "PANKAJ SAINI"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975593599",
+   "doi": "10.1016/j.mechmachtheory.2009.10.010",
+   "title": "Optimal weight design of a gear train using particle swarm optimization and simulated annealing algorithms",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vimal J. Savsani",
+    "R. Venkata Rao",
+    "Dipak P. Vakharia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2581151820",
+   "doi": "10.1186/s12859-017-1486-2",
+   "title": "Exact p-values for pairwise comparison of Friedman rank sums, with application to comparing classifiers",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rob Eisinga",
+    "Tom Heskes",
+    "Ben J. Pelzer",
+    "Manfred te Grotenhuis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009325618",
+   "doi": "10.1016/j.enconman.2020.112660",
+   "title": "Boosted mutation-based Harris hawks optimizer for parameters identification of single-diode solar cell models",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hussein Mohammed Ridha",
+    "Ali Asghar Heidari",
+    "Mingjing Wang",
+    "Huiling Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2486248253",
+   "doi": "10.1007/978-3-7091-1565-7",
+   "title": "Optimal Analysis of Structures by Concepts of Symmetry and Regularity",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ali Kaveh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2983505720",
+   "doi": "10.1007/978-981-32-9990-0_12",
+   "title": "Binary Harris Hawks Optimizer for High-Dimensional, Low Sample Size Feature Selection",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thaer Thaher",
+    "Ali Asghar Heidari",
+    "Majdi M. Mafarja",
+    "Jin Song Dong",
+    "Seyedali Mirjalili"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3155128983",
+   "doi": "10.1007/s13042-021-01326-4",
+   "title": "A self-adaptive Harris Hawks optimization algorithm with opposition-based learning and chaotic local search strategy for global optimization and feature selection",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Abdelazim G. Hussien",
+    "Mohammed A. Amin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3039665270",
+   "doi": "10.1109/access.2020.3006473",
+   "title": "Improved Harris Hawks Optimization Using Elite Opposition-Based Learning and Novel Search Mechanism for Feature Selection",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rami Sihwail",
+    "Khairuddin Omar",
+    "Khairul Akram Zainol Ariffin",
+    "Mohammad Tubishat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3024166030",
+   "doi": "10.1016/j.eswa.2020.113510",
+   "title": "Opposition-based learning Harris hawks optimization with advanced transition rules: principles and analysis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shubham Gupta",
+    "Kusum Deep",
+    "Ali Asghar Heidari",
+    "Hossein Moayedi",
+    "Mingjing Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129133175",
+   "doi": "10.1007/s11042-020-10467-7",
+   "title": "A leader Harris hawks optimization for 2-D Masi entropy-based multilevel image thresholding",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Manoj Kumar Naik",
+    "Rutuparna Panda",
+    "Aneesh Wunnava",
+    "Bibekananda Jena",
+    "Ajith Abraham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3081925433",
+   "doi": "10.1038/s41598-020-71502-z",
+   "title": "Hybrid Harris hawks optimization with cuckoo search for drug design and discovery in chemoinformatics",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Essam Halim Houssein",
+    "Mosa E. Hosney",
+    "Mohamed Elhoseny",
+    "Diego A. Oliva",
+    "Waleed M. Mohamed",
+    "M. Hassaballah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307927311",
+   "doi": "10.1016/j.jestch.2022.101264",
+   "title": "Fast and optimal tuning of fractional order PID controller for AVR system based on memorizable-smoothed functional algorithm",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "RenHao Mok",
+    "Mohd Ashraf Ahmad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389079919",
+   "doi": "10.1016/j.rico.2023.100352",
+   "title": "Optimal PID controller for the DC-DC buck converter using the improved sine cosine algorithm",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Norsyahidatul Farah Nanyan",
+    "Mohd Ashraf Ahmad",
+    "Baran Hekimoğlu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2991340219",
+   "doi": "10.1007/s42979-019-0050-8",
+   "title": "Mitigating Metaphors: A Comprehensible Guide to Recent Nature-Inspired Algorithms",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael A. Lones"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112455820",
+   "doi": "10.1007/s11047-020-09824-0",
+   "title": "Classifying Metaheuristics: Towards a unified multi-level classification system",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Helena Stegherr",
+    "Michael Heider",
+    "Jörg Hähner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005327438",
+   "doi": "10.1007/s00366-020-00951-x",
+   "title": "A smart metaheuristic algorithm for solving engineering problems",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dunia Sattar",
+    "Ramzy Salim Ali"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2942852324",
+   "doi": "10.1109/access.2019.2914101",
+   "title": "Satellite Image De-Noising With Harris Hawks Meta Heuristic Optimization Algorithm and Improved Adaptive Generalized Gaussian Distribution Threshold Function",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Noorbakhsh Amiri Golilarz",
+    "Hui Gao",
+    "Hasan Demirel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3092567562",
+   "doi": "10.1007/978-981-15-7571-6_10",
+   "title": "Recent Advances and Application of Metaheuristic Algorithms: A Survey (2014–2020)",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Neha Khanduja",
+    "Bharat Bhushan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3085897256",
+   "doi": "10.1007/s12065-020-00479-5",
+   "title": "Improved chaotic binary grey wolf optimization algorithm for workflow scheduling in green cloud computing",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ali Mohammadzadeh",
+    "Mohammad Masdari",
+    "Farhad Soleimanian Gharehchopogh",
+    "Ahmad Jafarian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2974675431",
+   "doi": "10.1080/03772063.2019.1656556",
+   "title": "Adaptive Safe Experimentation Dynamics for Data-Driven Neuroendocrine-PID Control of MIMO Systems",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohd Riduwan Ghazali",
+    "Mohd Ashraf Ahmad",
+    "Raja Mohd Taufika bin Raja Ismail"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166790192",
+   "doi": "10.1002/cpe.6310",
+   "title": "A modified farmland fertility algorithm for solving constrained engineering problems",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Farhad Soleimanian Gharehchopogh",
+    "Behnam Farnad",
+    "Ali Alizadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131335651",
+   "doi": "10.1109/access.2021.3060940",
+   "title": "Automatic Exam Correction Framework (AECF) for the MCQs, Essays, and Equations Matching",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hossam Magdy Balaha",
+    "Mahmoud M. Saafan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225160142",
+   "doi": "10.1155/2022/4673665",
+   "title": "Modified Harris Hawks Optimization Algorithm with Exploration Factor and Random Walk Strategy",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Meijia Song",
+    "Heming Jia",
+    "Laith Abualigah",
+    "Qingxin Liu",
+    "Zhixing Lin",
+    "Di Wu",
+    "Maryam Muti Altalhi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084300814",
+   "doi": "10.17485/ijst/2015/v8i3/59570",
+   "title": "A New Approach in Bloggers Classification with Hybrid of K-Nearest Neighbor and Artificial Neural Network Algorithms",
+   "year": 2015,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Farhad Soleimanian Gharehchopogh",
+    "Seyyed Reza Khaze",
+    "Isa Maleki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387676015",
+   "doi": "10.1016/j.ijleo.2023.171465",
+   "title": "Parameter identification of solar cells using improved Archimedes Optimization Algorithm",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Harvin Krishnan",
+    "Muhammad Shafiqul Islam",
+    "Mohd Ashraf Ahmad",
+    "Muhammad Ikram Mohd Rashid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947499939",
+   "doi": "10.1007/s00500-019-04106-z",
+   "title": "Applying hybrid genetic–PSO technique for tuning an adaptive PID controller used in a chemical process",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eman M. El-Gendy",
+    "Mahmoud M. Saafan",
+    "Mohamed S. Elksas",
+    "Sabry F. Saraya",
+    "Fayez F. G. Areed"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108450975",
+   "doi": "10.1016/j.compstruc.2020.106395",
+   "title": "Comparison of three novel hybrid metaheuristic algorithms for structural optimization problems",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Elisa Ficarella",
+    "Luciano Lamberti",
+    "Sadik Ozgur Degertekin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313418603",
+   "doi": "10.1080/03772063.2022.2152879",
+   "title": "Smoothed Functional Algorithm with Norm-limited Update Vector for Identification of Continuous-time Fractional-order Hammerstein Models",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "RenHao Mok",
+    "Mohd Ashraf Ahmad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810961412",
+   "doi": "10.1109/icasi.2018.8394422",
+   "title": "Using normalized simultaneous perturbation stochastic approximation for stable convergence in model-free control scheme",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohd Ashraf Ahmad",
+    "Nik Mohd Zaitul Akmal Mustapha",
+    "Ahmad Nor Kasruddin Nasir",
+    "Mohd Zaidi Mohd Tumari",
+    "Raja Mohd Taufika Raja Ismail",
+    "Zuwairie Ibrahim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401409230",
+   "doi": "10.1016/j.compeleceng.2024.109514",
+   "title": "A novel offloading strategy for multi-user optimization in blockchain-enabled Mobile Edge Computing networks for improved Internet of Things performance",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Amir Masoud Rahmani",
+    "Jawad Tanveer",
+    "Farhad Soleimanian Gharehchopogh",
+    "Shakiba Rajabi",
+    "Mehdi Hosseinzadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414852432",
+   "doi": "10.1007/s44196-025-00968-4",
+   "title": "Advances in Mountain Gazelle Optimizer: A Comprehensive Study on its Classification and Applications",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ferzat Anka",
+    "Farhad Soleimanian Gharehchopogh",
+    "Ghanshyam G. Tejani",
+    "Seyed Jalaleddin Mousavirad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139971640",
+   "doi": "10.1016/j.knosys.2026.115833",
+   "title": "Resultant vector strategy: A new strategy for improved performance of metaheuristic algorithm",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Keyvan Fattahi Rishakan",
+    "Farhad Soleimanian Gharehchopogh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117109568",
+   "doi": "10.32604/cmes.2025.073808",
+   "title": "Several Improved Models of the Mountain Gazelle Optimizer for Solving Optimization Problems",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Farhad Soleimanian Gharehchopogh",
+    "Keyvan Fattahi Rishakan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394988871",
+   "doi": "10.1007/s00521-024-09603-3",
+   "title": "IHHO: an improved Harris Hawks optimization algorithm for solving engineering problems",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dalia T. Akl",
+    "Mahmoud M. Saafan",
+    "Amira Y. Haikal",
+    "Eman M. El-Gendy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390048324",
+   "doi": "10.1038/s41598-023-49754-2",
+   "title": "A hybrid algorithm of grey wolf optimizer and harris hawks optimization for solving global optimization problems with improved convergence performance",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Binbin Tu",
+    "Fei Wang",
+    "Yan Huo",
+    "Xiaotian Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400519795",
+   "doi": "10.1016/j.rineng.2024.102506",
+   "title": "Continuous-time Hammerstein model identification utilizing hybridization of Augmented Sine Cosine Algorithm and Game-Theoretic approach",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohd Helmi Suid",
+    "Mohd Ashraf Ahmad",
+    "Ahmad Nor Kasruddin Nasir",
+    "Mohd Riduwan Ghazali",
+    "Julakha Jahan Jui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401637793",
+   "doi": "10.33142/mes.v6i1.13224",
+   "title": "An Improved Harris Hawk Optimization Algorithm",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "GuangYa Chong",
+    "Yongliang YUAN"
+   ]
+  }
+ ]
+}

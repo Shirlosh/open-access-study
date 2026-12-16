@@ -1,0 +1,1718 @@
+{
+ "doi": "10.1186/s12943-026-02781-9",
+ "key": "10.1186_s12943-026-02781-9",
+ "field": "biology",
+ "journal": "Molecular Cancer",
+ "title": "Genotype-driven tumor ecosystems drive immune evasion and immunotherapy resistance in melanoma",
+ "publication_date": "2026-09-17",
+ "authors": [
+  "Milad Ibrahim",
+  "Irineu Illa-Bochaca",
+  "Tara Muijlwijk",
+  "Ines Delclaux",
+  "Katherine S. Ventre",
+  "George Jour",
+  "Paola Angulo Salgado",
+  "Shi Qiu",
+  "Agrima Dutt",
+  "Amanda W. Lund",
+  "Iman Osman",
+  "Markus Schöber"
+ ],
+ "openalex_id": "https://openalex.org/W7213398792",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13613828",
+ "words": 9726,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Pardoll DM. The blockade of immune checkpoints in cancer immunotherapy. Nat Rev Cancer. 2012;12(4):252–64.",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Ribas A, Wolchok JD. Cancer immunotherapy using checkpoint blockade. Science. 2018;359(6382):1350–5.",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Shain AH, Yeh I, Kovalyshyn I, Sriharan A, Talevich E, Gagnon A, et al. The Genetic Evolution of Melanoma from Precursor Lesions. N Engl J Med. 2015;373(20):1926–36.",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Schiantarelli J, Benamar M, Park J, Sax HE, Oliveira G, Bosma-Moody A, et al. Genomic mediators of acquired resistance to immunotherapy in metastatic melanoma. Cancer Cell. 2025;43(2):308–. – 16.e6.",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Eroglu Z, Zaretsky JM, Hu-Lieskovan S, Kim DW, Algazi A, Johnson DB, et al. High response rate to PD-1 blockade in desmoplastic melanomas. Nature. 2018;553(7688):347–50.",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Curti BD, Faries MB. Recent Advances in the Treatment of Melanoma. N Engl J Med. 2021;384(23):2229–40.",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Tasdogan A, Sullivan RJ, Katalinic A, Lebbe C, Whitaker D, Puig S, et al. Cutaneous melanoma. Nat Reviews Disease Primers. 2025;11(1):23.",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Jour G, Illa-Bochaca I, Ibrahim M, Donnelly D, Zhu K, Miera EV, et al. Genomic and Transcriptomic Analyses of NF1-Mutant Melanoma Identify Potential Targeted Approach for Treatment. J Invest Dermatol. 2023;143(3):444–. – 55.e8.",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Cirenajwis H, Lauss M, Ekedahl H, Torngren T, Kvist A, Saal LH, et al. NF1-mutated melanoma tumors harbor distinct clinical and biological characteristics. Mol Oncol. 2017;11(4):438–51.",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Ibrahim M, Illa-Bochaca I, Jour G, Vega-Saenz de Miera E, Fracasso J, Ruggles K, et al. NF1 Loss Promotes EGFR Activation and Confers Sensitivity to EGFR Inhibition in NF1-Mutant Melanoma. Cancer Res. 2025;85(17):3348–64.",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Nissan MH, Pratilas CA, Jones AM, Ramirez R, Won H, Liu C, et al. Loss of NF1 in cutaneous melanoma is associated with RAS activation and MEK dependence. Cancer Res. 2014;74(8):2340–50.",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Maertens O, Johnson B, Hollstein P, Frederick DT, Cooper ZA, Messiaen L, et al. Elucidating distinct roles for NF1 in melanomagenesis. Cancer Discov. 2013;3(3):338–49.",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Cancer Genome Atlas N. Genomic Classification of Cutaneous Melanoma. Cell. 2015;161(7):1681–96.",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Thielmann CM, Chorti E, Matull J, Murali R, Zaremba A, Lodde G, et al. NF1-mutated melanomas reveal distinct clinical characteristics depending on tumour origin and respond favourably to immune checkpoint inhibitors. Eur J Cancer. 2021;159:113–24.",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Hao Y, Stuart T, Kowalski MH, Choudhary S, Hoffman P, Hartman A, et al. Dictionary learning for integrative, multimodal and scalable single-cell analysis. Nat Biotechnol. 2024;42(2):293–304.",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Korsunsky I, Millard N, Fan J, Slowikowski K, Zhang F, Wei K, et al. Fast, sensitive and accurate integration of single-cell data with Harmony. Nat Methods. 2019;16(12):1289–96.",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Kassambara A. ggpubr:‘ggplot2’based publication ready plots. R package version. 2018:2. https://cir.nii.ac.jp/crid/1370869855128041364 .",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Chen X, Güttel S. Fast and exact fixed-radius neighbor search based on sorting. PeerJ Comput Sci. 2024;10:e1929.",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Hartigan JA, Wong MA. A K-Means Clustering Algorithm. J Royal Stat Soc Ser C: Appl Stat. 2018;28(1):100–8.",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Jin S, Guerrero-Juarez CF, Zhang L, Chang I, Ramos R, Kuan C-H, et al. Inference and analysis of cell-cell communication using CellChat. Nat Commun. 2021;12(1):1088.",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Wickham, H. ggplot2: Elegant Graphics for Data Analysis. New York: Springer-Verlag; 2016. ISBN 978-3-319-24277-4.",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Zingg D, Arenas-Ramirez N, Sahin D, Rosalia RA, Antunes AT, Haeusel J, et al. The Histone Methyltransferase Ezh2 Controls Mechanisms of Adaptive Resistance to Tumor Immunotherapy. Cell Rep. 2017;20(4):854–67.",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Ibrahim M, Illa-Bochaca I, Fa’ak F, Monson KR, Ferguson R, Lyu C, Vega-Saenz de Miera, Johannet P, Chou M, Mastroianni J, Darvishian F, Kirchhoff T, Zhong J, Krogsgaard M, & Osman I. Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes. Cancers. 2024;16(1):18. https://www.mdpi.com/2072-6694/16/1/18 .",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Ibrahim M, Illa-Bochaca I, Fa’ak F, Monson KR, Ferguson R, Lyu C, et al. Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes. Cancers. 2024;16(1):18.",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Tsoi J, Robert L, Paraiso K, Galvan C, Sheu KM, Lay J, et al. Multi-stage Differentiation Defines Melanoma Subtypes with Differential Vulnerability to Drug-Induced Iron-Dependent Oxidative Stress. Cancer Cell. 2018;33(5):890–e9045.",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. van der Maten M, Reijnen C, Pijnenborg JMA, & Zegers MM. L1 Cell Adhesion Molecule in Cancer, a Systematic Review on Domain-Specific Functions. International Journal of Molecular Sciences. 2019;20(17):4180. https://www.mdpi.com/1422-0067/20/17/4180 .",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Hou W. Role of TGFβ-activated cancer-associated fibroblasts in the resistance to checkpoint blockade immunotherapy. Front Oncol. 2025;15:1602452.",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Quaranta V, Rainer C, Nielsen SR, Raymant ML, Ahmed MS, Engle DD, et al. Macrophage-Derived Granulin Drives Resistance to Immune Checkpoint Inhibition in Metastatic Pancreatic Cancer. Cancer Res. 2018;78(15):4253–69.",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Saleh R, Elkord E. Treg-mediated acquired resistance to immune checkpoint inhibitors. Cancer Lett. 2019;457:168–79.",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Newman AM, Liu CL, Green MR, Gentles AJ, Feng W, Xu Y, et al. Robust enumeration of cell subsets from tissue expression profiles. Nat Methods. 2015;12(5):453–7.",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Tirosh I, Izar B, Prakadan SM, Wadsworth MH 2nd, Treacy D, Trombetta JJ, et al. Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016;352(6282):189–96.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Espinosa-Carrasco G, Chiu E, Scrivo A, Zumbo P, Dave A, Betel D, et al. Intratumoral immune triads are required for immunotherapy-mediated elimination of solid tumors. Cancer Cell. 2024;42(7):1202–e168.",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Hazini A, Fisher K, & Seymour L. Deregulation of HLA-I in cancer and its central importance for immunotherapy. J Immunother Cancer. 2021;9(8). 10.1136/jitc-2021-002899.",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Accolla RS, Ramia E, Tedeschi A, Forlani G, CIITA-Driven MHC. Class II Expressing Tumor Cells as Antigen Presenting Cell Performers: Toward the Construction of an Optimal Anti-tumor Vaccine. Front Immunol. 2019;10:1806.",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Mantel I, Sadiq BA, Blander JM. Spotlight on TAP and its vital role in antigen presentation and cross-presentation. Mol Immunol. 2022;142:105–19.",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Hsieh CH, Jian CZ, Lin LI, Low GS, Ou PY, Hsu C, & Ou DL. Potential Role of CXCL13/CXCR5 Signaling in Immune Checkpoint Inhibitor Treatment in Cancer. Cancers (Basel). 2022;14(2). 10.3390/cancers14020294.",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Seitz S, Dreyer TF, Stange C, Steiger K, Bräuer R, Scheutz L, et al. CXCL9 inhibits tumour growth and drives anti-PD-L1 therapy in ovarian cancer. Br J Cancer. 2022;126(10):1470–80.",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Oughtred R, Rust J, Chang C, Breitkreutz BJ, Stark C, Willems A, et al. The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions. Protein Sci. 2021;30(1):187–200.",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Avraham R, Yarden Y. Feedback regulation of EGFR signalling: decision making by early and delayed loops. Nat Rev Mol Cell Biol. 2011;12(2):104–17.",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Li Z, Yang Z, Passaniti A, Lapidus RG, Liu X, Cullen KJ, et al. A positive feedback loop involving EGFR/Akt/mTORC1 and IKK/NF-kB regulates head and neck squamous cell carcinoma proliferation. Oncotarget. 2016;7(22):31892–906.",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Zingg D, Debbache J, Schaefer SM, Tuncer E, Frommel SC, Cheng P, et al. The epigenetic modifier EZH2 controls melanoma growth and metastasis through silencing of distinct tumour suppressors. Nat Commun. 2015;6:6051. 10.1038/ncomms7051.",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Solca F, Dahl G, Zoephel A, Bader G, Sanderson M, Klein C, et al. Target binding properties and cellular activity of afatinib (BIBW 2992), an irreversible ErbB family blocker. J Pharmacol Exp Ther. 2012;343(2):342–50.",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Bauman Y, Drayman N, Ben-Nun-Shaul O, Vitenstein A, Yamin R, Ophir Y, et al. Downregulation of the stress-induced ligand ULBP1 following SV40 infection confers viral evasion from NK cell cytotoxicity. Oncotarget. 2016;7(13):15369–15381. 10.18632/oncotarget.8085.",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Berry D, Moldoveanu D, Rajkumar S, Lajoie M, Lin T, Tchelougou D, et al. The NF1 tumor suppressor regulates PD-L1 and immune evasion in melanoma. Cell Rep. 2025;44(3):115365.",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Sahai E, Astsaturov I, Cukierman E, DeNardo DG, Egeblad M, Evans RM, et al. A framework for advancing our understanding of cancer-associated fibroblasts. Nat Rev Cancer. 2020;20(3):174–86.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Fasano M, Della Corte CM, Viscardi G, Di Liello R, Paragliola F, Sparano F, et al. Head and neck cancer: the role of anti-EGFR agents in the era of immunotherapy. Ther Adv Med Oncol. 2021;13:1758835920949418.",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Santaniello A, Napolitano F, Servetto A, De Placido P, Silvestris N, Bianco C, et al. Tumour Microenvironment and Immune Evasion in EGFR Addicted NSCLC: Hurdles and Possibilities. Cancers (Basel). 2019;11(10):1419. 10.3390/cancers11101419.",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Wang X, Semba T, Manyam GC, Wang J, Shao S, Bertucci F, et al. EGFR is a master switch between immunosuppressive and immunoactive tumor microenvironment in inflammatory breast cancer. Sci Adv. 2022;8(50):eabn7983.",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Passarelli A, Mannavola F, Stucci LS, Tucci M, Silvestris F. Immune system and melanoma biology: a balance between immunosurveillance and immune escape. Oncotarget. 2017;8(62):106132–42.",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Kim H, Kim SH, Kim MJ, Kim SJ, Park SJ, Chung JS, et al. EGFR inhibitors enhanced the susceptibility to NK cell-mediated lysis of lung cancer cells. J Immunother. 2011;34(4):372–81.",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Sacco AG, Chen R, Worden FP, Wong DJL, Adkins D, Swiecicki P, et al. Pembrolizumab plus cetuximab in patients with recurrent or metastatic head and neck squamous cell carcinoma: an open-label, multi-arm, non-randomised, multicentre, phase 2 trial. Lancet Oncol. 2021;22(6):883–92.",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Wisinski KB, Flamand Y, Wilson MA, Luke JJ, Tawbi HA, Hong F, et al. Trametinib in Patients With NF1-, GNAQ-, or GNA11-Mutant Tumors: Results From the NCI-MATCH ECOG-ACRIN Trial (EAY131) Subprotocols S1 and S2. JCO Precis Oncol. 2023;7:e2200421.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2781_CR1",
+   "doi": "10.1038/nrc3239",
+   "author": "DM Pardoll",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Pardoll DM. The blockade of immune checkpoints in cancer immunotherapy. Nat Rev Cancer. 2012;12(4):252–64."
+  },
+  {
+   "n": 2,
+   "key": "2781_CR2",
+   "doi": "10.1126/science.aar4060",
+   "author": "A Ribas",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Ribas A, Wolchok JD. Cancer immunotherapy using checkpoint blockade. Science. 2018;359(6382):1350–5."
+  },
+  {
+   "n": 3,
+   "key": "2781_CR3",
+   "doi": "10.1056/nejmoa1502583",
+   "author": "AH Shain",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Shain AH, Yeh I, Kovalyshyn I, Sriharan A, Talevich E, Gagnon A, et al. The Genetic Evolution of Melanoma from Precursor Lesions. N Engl J Med. 2015;373(20):1926–36."
+  },
+  {
+   "n": 4,
+   "key": "2781_CR4",
+   "doi": "10.1016/j.ccell.2025.01.009",
+   "author": "J Schiantarelli",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Schiantarelli J, Benamar M, Park J, Sax HE, Oliveira G, Bosma-Moody A, et al. Genomic mediators of acquired resistance to immunotherapy in metastatic melanoma. Cancer Cell. 2025;43(2):308–. – 16.e6."
+  },
+  {
+   "n": 5,
+   "key": "2781_CR5",
+   "doi": "10.1038/nature25187",
+   "author": "Z Eroglu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Eroglu Z, Zaretsky JM, Hu-Lieskovan S, Kim DW, Algazi A, Johnson DB, et al. High response rate to PD-1 blockade in desmoplastic melanomas. Nature. 2018;553(7688):347–50."
+  },
+  {
+   "n": 6,
+   "key": "2781_CR6",
+   "doi": "10.1056/nejmra2034861",
+   "author": "BD Curti",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Curti BD, Faries MB. Recent Advances in the Treatment of Melanoma. N Engl J Med. 2021;384(23):2229–40."
+  },
+  {
+   "n": 7,
+   "key": "2781_CR7",
+   "doi": "10.1038/s41572-025-00603-8",
+   "author": "A Tasdogan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Tasdogan A, Sullivan RJ, Katalinic A, Lebbe C, Whitaker D, Puig S, et al. Cutaneous melanoma. Nat Reviews Disease Primers. 2025;11(1):23."
+  },
+  {
+   "n": 8,
+   "key": "2781_CR8",
+   "doi": "10.1016/j.jid.2022.07.022",
+   "author": "G Jour",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Jour G, Illa-Bochaca I, Ibrahim M, Donnelly D, Zhu K, Miera EV, et al. Genomic and Transcriptomic Analyses of NF1-Mutant Melanoma Identify Potential Targeted Approach for Treatment. J Invest Dermatol. 2023;143(3):444–. – 55.e8."
+  },
+  {
+   "n": 9,
+   "key": "2781_CR9",
+   "doi": "10.1002/1878-0261.12050",
+   "author": "H Cirenajwis",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Cirenajwis H, Lauss M, Ekedahl H, Torngren T, Kvist A, Saal LH, et al. NF1-mutated melanoma tumors harbor distinct clinical and biological characteristics. Mol Oncol. 2017;11(4):438–51."
+  },
+  {
+   "n": 10,
+   "key": "2781_CR10",
+   "doi": "10.1158/0008-5472.can-24-3904",
+   "author": "M Ibrahim",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ibrahim M, Illa-Bochaca I, Jour G, Vega-Saenz de Miera E, Fracasso J, Ruggles K, et al. NF1 Loss Promotes EGFR Activation and Confers Sensitivity to EGFR Inhibition in NF1-Mutant Melanoma. Cancer Res. 2025;85(17):3348–64."
+  },
+  {
+   "n": 11,
+   "key": "2781_CR11",
+   "doi": "10.1158/0008-5472.can-13-2625",
+   "author": "MH Nissan",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Nissan MH, Pratilas CA, Jones AM, Ramirez R, Won H, Liu C, et al. Loss of NF1 in cutaneous melanoma is associated with RAS activation and MEK dependence. Cancer Res. 2014;74(8):2340–50."
+  },
+  {
+   "n": 12,
+   "key": "2781_CR12",
+   "doi": "10.1158/2159-8290.cd-12-0313",
+   "author": "O Maertens",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Maertens O, Johnson B, Hollstein P, Frederick DT, Cooper ZA, Messiaen L, et al. Elucidating distinct roles for NF1 in melanomagenesis. Cancer Discov. 2013;3(3):338–49."
+  },
+  {
+   "n": 13,
+   "key": "2781_CR13",
+   "doi": "10.1016/j.cell.2015.05.044",
+   "author": "Cancer Genome Atlas N",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Cancer Genome Atlas N. Genomic Classification of Cutaneous Melanoma. Cell. 2015;161(7):1681–96."
+  },
+  {
+   "n": 14,
+   "key": "2781_CR14",
+   "doi": "10.1016/j.ejca.2021.09.035",
+   "author": "CM Thielmann",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Thielmann CM, Chorti E, Matull J, Murali R, Zaremba A, Lodde G, et al. NF1-mutated melanomas reveal distinct clinical characteristics depending on tumour origin and respond favourably to immune checkpoint inhibitors. Eur J Cancer. 2021;159:113–24."
+  },
+  {
+   "n": 15,
+   "key": "2781_CR15",
+   "doi": "10.1038/s41587-023-01767-y",
+   "author": "Y Hao",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Hao Y, Stuart T, Kowalski MH, Choudhary S, Hoffman P, Hartman A, et al. Dictionary learning for integrative, multimodal and scalable single-cell analysis. Nat Biotechnol. 2024;42(2):293–304."
+  },
+  {
+   "n": 16,
+   "key": "2781_CR16",
+   "doi": "10.1038/s41592-019-0619-0",
+   "author": "I Korsunsky",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Korsunsky I, Millard N, Fan J, Slowikowski K, Zhang F, Wei K, et al. Fast, sensitive and accurate integration of single-cell data with Harmony. Nat Methods. 2019;16(12):1289–96."
+  },
+  {
+   "n": 17,
+   "key": "2781_CR17",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kassambara A. ggpubr:‘ggplot2’based publication ready plots. R package version. 2018:2. https://cir.nii.ac.jp/crid/1370869855128041364."
+  },
+  {
+   "n": 18,
+   "key": "2781_CR18",
+   "doi": "10.7717/peerj-cs.1929",
+   "author": "X Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chen X, Güttel S. Fast and exact fixed-radius neighbor search based on sorting. PeerJ Comput Sci. 2024;10:e1929."
+  },
+  {
+   "n": 19,
+   "key": "2781_CR19",
+   "doi": "",
+   "author": "JA Hartigan",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Hartigan JA, Wong MA. A K-Means Clustering Algorithm. J Royal Stat Soc Ser C: Appl Stat. 2018;28(1):100–8."
+  },
+  {
+   "n": 20,
+   "key": "2781_CR20",
+   "doi": "10.1038/s41467-021-21246-9",
+   "author": "S Jin",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jin S, Guerrero-Juarez CF, Zhang L, Chang I, Ramos R, Kuan C-H, et al. Inference and analysis of cell-cell communication using CellChat. Nat Commun. 2021;12(1):1088."
+  },
+  {
+   "n": 21,
+   "key": "2781_CR21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wickham, H. ggplot2: Elegant Graphics for Data Analysis. New York: Springer-Verlag; 2016. ISBN 978-3-319-24277-4."
+  },
+  {
+   "n": 22,
+   "key": "2781_CR22",
+   "doi": "10.1016/j.celrep.2017.07.007",
+   "author": "D Zingg",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Zingg D, Arenas-Ramirez N, Sahin D, Rosalia RA, Antunes AT, Haeusel J, et al. The Histone Methyltransferase Ezh2 Controls Mechanisms of Adaptive Resistance to Tumor Immunotherapy. Cell Rep. 2017;20(4):854–67."
+  },
+  {
+   "n": 23,
+   "key": "2781_CR23",
+   "doi": "10.3390/cancers16010018",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ibrahim M, Illa-Bochaca I, Fa’ak F, Monson KR, Ferguson R, Lyu C, Vega-Saenz de Miera, Johannet P, Chou M, Mastroianni J, Darvishian F, Kirchhoff T, Zhong J, Krogsgaard M, & Osman I. Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes. Cancers. 2024;16(1):18. https://www.mdpi.com/2072-6694/16/1/18."
+  },
+  {
+   "n": 24,
+   "key": "2781_CR24",
+   "doi": "10.3390/cancers16010018",
+   "author": "M Ibrahim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ibrahim M, Illa-Bochaca I, Fa’ak F, Monson KR, Ferguson R, Lyu C, et al. Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes. Cancers. 2024;16(1):18."
+  },
+  {
+   "n": 25,
+   "key": "2781_CR25",
+   "doi": "10.1016/j.ccell.2018.03.017",
+   "author": "J Tsoi",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Tsoi J, Robert L, Paraiso K, Galvan C, Sheu KM, Lay J, et al. Multi-stage Differentiation Defines Melanoma Subtypes with Differential Vulnerability to Drug-Induced Iron-Dependent Oxidative Stress. Cancer Cell. 2018;33(5):890–e9045."
+  },
+  {
+   "n": 26,
+   "key": "2781_CR26",
+   "doi": "10.3390/ijms20174180",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "van der Maten M, Reijnen C, Pijnenborg JMA, & Zegers MM. L1 Cell Adhesion Molecule in Cancer, a Systematic Review on Domain-Specific Functions. International Journal of Molecular Sciences. 2019;20(17):4180. https://www.mdpi.com/1422-0067/20/17/4180."
+  },
+  {
+   "n": 27,
+   "key": "2781_CR27",
+   "doi": "10.3389/fonc.2025.1602452",
+   "author": "W Hou",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Hou W. Role of TGFβ-activated cancer-associated fibroblasts in the resistance to checkpoint blockade immunotherapy. Front Oncol. 2025;15:1602452."
+  },
+  {
+   "n": 28,
+   "key": "2781_CR28",
+   "doi": "10.1158/0008-5472.can-17-3876",
+   "author": "V Quaranta",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Quaranta V, Rainer C, Nielsen SR, Raymant ML, Ahmed MS, Engle DD, et al. Macrophage-Derived Granulin Drives Resistance to Immune Checkpoint Inhibition in Metastatic Pancreatic Cancer. Cancer Res. 2018;78(15):4253–69."
+  },
+  {
+   "n": 29,
+   "key": "2781_CR29",
+   "doi": "10.1016/j.canlet.2019.05.003",
+   "author": "R Saleh",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Saleh R, Elkord E. Treg-mediated acquired resistance to immune checkpoint inhibitors. Cancer Lett. 2019;457:168–79."
+  },
+  {
+   "n": 30,
+   "key": "2781_CR30",
+   "doi": "10.1038/nmeth.3337",
+   "author": "AM Newman",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Newman AM, Liu CL, Green MR, Gentles AJ, Feng W, Xu Y, et al. Robust enumeration of cell subsets from tissue expression profiles. Nat Methods. 2015;12(5):453–7."
+  },
+  {
+   "n": 31,
+   "key": "2781_CR31",
+   "doi": "10.1126/science.aad0501",
+   "author": "I Tirosh",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Tirosh I, Izar B, Prakadan SM, Wadsworth MH 2nd, Treacy D, Trombetta JJ, et al. Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016;352(6282):189–96."
+  },
+  {
+   "n": 32,
+   "key": "2781_CR32",
+   "doi": "10.1016/j.ccell.2024.05.025",
+   "author": "G Espinosa-Carrasco",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Espinosa-Carrasco G, Chiu E, Scrivo A, Zumbo P, Dave A, Betel D, et al. Intratumoral immune triads are required for immunotherapy-mediated elimination of solid tumors. Cancer Cell. 2024;42(7):1202–e168."
+  },
+  {
+   "n": 33,
+   "key": "2781_CR33",
+   "doi": "10.1136/jitc-2021-002899",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hazini A, Fisher K, & Seymour L. Deregulation of HLA-I in cancer and its central importance for immunotherapy. J Immunother Cancer. 2021;9(8). https://doi.org/10.1136/jitc-2021-002899."
+  },
+  {
+   "n": 34,
+   "key": "2781_CR34",
+   "doi": "10.3389/fimmu.2019.01806",
+   "author": "RS Accolla",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Accolla RS, Ramia E, Tedeschi A, Forlani G, CIITA-Driven MHC. Class II Expressing Tumor Cells as Antigen Presenting Cell Performers: Toward the Construction of an Optimal Anti-tumor Vaccine. Front Immunol. 2019;10:1806."
+  },
+  {
+   "n": 35,
+   "key": "2781_CR35",
+   "doi": "10.1016/j.molimm.2021.12.013",
+   "author": "I Mantel",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Mantel I, Sadiq BA, Blander JM. Spotlight on TAP and its vital role in antigen presentation and cross-presentation. Mol Immunol. 2022;142:105–19."
+  },
+  {
+   "n": 36,
+   "key": "2781_CR36",
+   "doi": "10.3390/cancers14020294",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hsieh CH, Jian CZ, Lin LI, Low GS, Ou PY, Hsu C, & Ou DL. Potential Role of CXCL13/CXCR5 Signaling in Immune Checkpoint Inhibitor Treatment in Cancer. Cancers (Basel). 2022;14(2). https://doi.org/10.3390/cancers14020294."
+  },
+  {
+   "n": 37,
+   "key": "2781_CR37",
+   "doi": "10.1038/s41416-022-01763-0",
+   "author": "S Seitz",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Seitz S, Dreyer TF, Stange C, Steiger K, Bräuer R, Scheutz L, et al. CXCL9 inhibits tumour growth and drives anti-PD-L1 therapy in ovarian cancer. Br J Cancer. 2022;126(10):1470–80."
+  },
+  {
+   "n": 38,
+   "key": "2781_CR38",
+   "doi": "10.1002/pro.3978",
+   "author": "R Oughtred",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Oughtred R, Rust J, Chang C, Breitkreutz BJ, Stark C, Willems A, et al. The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions. Protein Sci. 2021;30(1):187–200."
+  },
+  {
+   "n": 39,
+   "key": "2781_CR39",
+   "doi": "10.1038/nrm3048",
+   "author": "R Avraham",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Avraham R, Yarden Y. Feedback regulation of EGFR signalling: decision making by early and delayed loops. Nat Rev Mol Cell Biol. 2011;12(2):104–17."
+  },
+  {
+   "n": 40,
+   "key": "2781_CR40",
+   "doi": "10.18632/oncotarget.7441",
+   "author": "Z Li",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Li Z, Yang Z, Passaniti A, Lapidus RG, Liu X, Cullen KJ, et al. A positive feedback loop involving EGFR/Akt/mTORC1 and IKK/NF-kB regulates head and neck squamous cell carcinoma proliferation. Oncotarget. 2016;7(22):31892–906."
+  },
+  {
+   "n": 41,
+   "key": "2781_CR41",
+   "doi": "10.1038/ncomms7051",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zingg D, Debbache J, Schaefer SM, Tuncer E, Frommel SC, Cheng P, et al. The epigenetic modifier EZH2 controls melanoma growth and metastasis through silencing of distinct tumour suppressors. Nat Commun. 2015;6:6051. https://doi.org/10.1038/ncomms7051."
+  },
+  {
+   "n": 42,
+   "key": "2781_CR42",
+   "doi": "10.1124/jpet.112.197756",
+   "author": "F Solca",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Solca F, Dahl G, Zoephel A, Bader G, Sanderson M, Klein C, et al. Target binding properties and cellular activity of afatinib (BIBW 2992), an irreversible ErbB family blocker. J Pharmacol Exp Ther. 2012;343(2):342–50."
+  },
+  {
+   "n": 43,
+   "key": "2781_CR43",
+   "doi": "10.18632/oncotarget.8085",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bauman Y, Drayman N, Ben-Nun-Shaul O, Vitenstein A, Yamin R, Ophir Y, et al. Downregulation of the stress-induced ligand ULBP1 following SV40 infection confers viral evasion from NK cell cytotoxicity. Oncotarget. 2016;7(13):15369–15381. https://doi.org/10.18632/oncotarget.8085."
+  },
+  {
+   "n": 44,
+   "key": "2781_CR44",
+   "doi": "10.1016/j.celrep.2025.115365",
+   "author": "D Berry",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Berry D, Moldoveanu D, Rajkumar S, Lajoie M, Lin T, Tchelougou D, et al. The NF1 tumor suppressor regulates PD-L1 and immune evasion in melanoma. Cell Rep. 2025;44(3):115365."
+  },
+  {
+   "n": 45,
+   "key": "2781_CR45",
+   "doi": "10.1038/s41568-019-0238-1",
+   "author": "E Sahai",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Sahai E, Astsaturov I, Cukierman E, DeNardo DG, Egeblad M, Evans RM, et al. A framework for advancing our understanding of cancer-associated fibroblasts. Nat Rev Cancer. 2020;20(3):174–86."
+  },
+  {
+   "n": 46,
+   "key": "2781_CR46",
+   "doi": "10.1177/1758835920949418",
+   "author": "M Fasano",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Fasano M, Della Corte CM, Viscardi G, Di Liello R, Paragliola F, Sparano F, et al. Head and neck cancer: the role of anti-EGFR agents in the era of immunotherapy. Ther Adv Med Oncol. 2021;13:1758835920949418."
+  },
+  {
+   "n": 47,
+   "key": "2781_CR47",
+   "doi": "10.3390/cancers11101419",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Santaniello A, Napolitano F, Servetto A, De Placido P, Silvestris N, Bianco C, et al. Tumour Microenvironment and Immune Evasion in EGFR Addicted NSCLC: Hurdles and Possibilities. Cancers (Basel). 2019;11(10):1419. https://doi.org/10.3390/cancers11101419."
+  },
+  {
+   "n": 48,
+   "key": "2781_CR48",
+   "doi": "10.1126/sciadv.abn7983",
+   "author": "X Wang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Wang X, Semba T, Manyam GC, Wang J, Shao S, Bertucci F, et al. EGFR is a master switch between immunosuppressive and immunoactive tumor microenvironment in inflammatory breast cancer. Sci Adv. 2022;8(50):eabn7983."
+  },
+  {
+   "n": 49,
+   "key": "2781_CR49",
+   "doi": "10.18632/oncotarget.22190",
+   "author": "A Passarelli",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Passarelli A, Mannavola F, Stucci LS, Tucci M, Silvestris F. Immune system and melanoma biology: a balance between immunosurveillance and immune escape. Oncotarget. 2017;8(62):106132–42."
+  },
+  {
+   "n": 50,
+   "key": "2781_CR50",
+   "doi": "10.1097/cji.0b013e31821b724a",
+   "author": "H Kim",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Kim H, Kim SH, Kim MJ, Kim SJ, Park SJ, Chung JS, et al. EGFR inhibitors enhanced the susceptibility to NK cell-mediated lysis of lung cancer cells. J Immunother. 2011;34(4):372–81."
+  },
+  {
+   "n": 51,
+   "key": "2781_CR51",
+   "doi": "10.1016/s1470-2045(21)00136-4",
+   "author": "AG Sacco",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sacco AG, Chen R, Worden FP, Wong DJL, Adkins D, Swiecicki P, et al. Pembrolizumab plus cetuximab in patients with recurrent or metastatic head and neck squamous cell carcinoma: an open-label, multi-arm, non-randomised, multicentre, phase 2 trial. Lancet Oncol. 2021;22(6):883–92."
+  },
+  {
+   "n": 52,
+   "key": "2781_CR52",
+   "doi": "10.1200/po.22.00421",
+   "author": "KB Wisinski",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Wisinski KB, Flamand Y, Wilson MA, Luke JJ, Tawbi HA, Hong F, et al. Trametinib in Patients With NF1-, GNAQ-, or GNA11-Mutant Tumors: Results From the NCI-MATCH ECOG-ACRIN Trial (EAY131) Subprotocols S1 and S2. JCO Precis Oncol. 2023;7:e2200421."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1977556410",
+   "doi": "10.2307/2346830",
+   "title": "Algorithm AS 136: A K-Means Clustering Algorithm",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John A. Hartigan",
+    "M. Anthony Wong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2066671159",
+   "doi": "10.1038/nrc3239",
+   "title": "The blockade of immune checkpoints in cancer immunotherapy",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Drew M. Pardoll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4242289937",
+   "doi": "10.1007/978-3-319-24277-4_9",
+   "title": "Data Analysis",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hadley Wickham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985987855",
+   "doi": "10.1038/nmeth.3337",
+   "title": "Robust enumeration of cell subsets from tissue expression profiles",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron M. Newman",
+    "Chih Long Liu",
+    "Michael R. Green",
+    "Andrew J. Gentles",
+    "Weiguo Feng",
+    "Yue Xu",
+    "Chuong D. Hoang",
+    "Maximilian Diehn",
+    "Ash A. Alizadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984472267",
+   "doi": "10.1038/s41592-019-0619-0",
+   "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ilya Korsunsky",
+    "Nghia Millard",
+    "Jean Fan",
+    "Kamil Slowikowski",
+    "Fan Zhang",
+    "Kevin Wei",
+    "Yuriy Baglaenko",
+    "Michael B. Brenner",
+    "Po‐Ru Loh",
+    "Soumya Raychaudhuri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3132661792",
+   "doi": "10.1038/s41467-021-21246-9",
+   "title": "Inference and analysis of cell-cell communication using CellChat",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Suoqin Jin",
+    "Christian Fernando Guerrero‐Juarez",
+    "Lihua Zhang",
+    "Ivan Chang",
+    "Raúl Ramos",
+    "Chen‐Hsiang Kuan",
+    "Peggy S. Myung",
+    "Maksim V. Plikus",
+    "Qing Hua Nie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791483720",
+   "doi": "10.1126/science.aar4060",
+   "title": "Cancer immunotherapy using checkpoint blockade",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Antoni Ribas",
+    "Jedd D. Wolchok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378212544",
+   "doi": "10.1038/s41587-023-01767-y",
+   "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Tim Stuart",
+    "Madeline H. Kowalski",
+    "Saket Choudhary",
+    "Paul Hoffman",
+    "Austin Hartman",
+    "Avi Srivastava",
+    "Gesmira Molla",
+    "Shaista Madad",
+    "Carlos Fernandez‐Granda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2332292689",
+   "doi": "10.1126/science.aad0501",
+   "title": "Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Itay Tirosh",
+    "Benjamin Izar",
+    "Sanjay M. Prakadan",
+    "Marc H. Wadsworth",
+    "Daniel J. Treacy",
+    "John J. Trombetta",
+    "Asaf Rotem",
+    "Christopher Rodman",
+    "Christine Guo Lian",
+    "Gëorge F. Murphy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003058300",
+   "doi": "10.1038/s41568-019-0238-1",
+   "title": "A framework for advancing our understanding of cancer-associated fibroblasts",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Erik A. Sahai",
+    "Igor A. Astsaturov",
+    "Edna Cukierman",
+    "David G. DeNardo",
+    "Mikala Egeblad",
+    "Ronald M. Evans",
+    "Douglas T. Fearon",
+    "Florian R. Greten",
+    "Sunil R. Hingorani",
+    "Tony R. Hunter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1950829641",
+   "doi": "10.1016/j.cell.2015.05.044",
+   "title": "Genomic Classification of Cutaneous Melanoma",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rehan Akbani",
+    "Kadir Caner Akdemir",
+    "Bülent Arman Aksoy",
+    "Monique Albert",
+    "Adrian Ally",
+    "Samirkumar B. Amin",
+    "Harindra Arachchi",
+    "Arshi Arora",
+    "J. Todd Auman",
+    "Brenda Ayala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093053585",
+   "doi": "10.1002/pro.3978",
+   "title": "The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rose Oughtred",
+    "Jennifer Rust",
+    "Christie Chang",
+    "Bobby‐Joe Breitkreutz",
+    "Chris Stark",
+    "Andrew R. Willems",
+    "Lorrie Boucher",
+    "Genie C. Leung",
+    "Nadine K. Kolas",
+    "Frederick Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2220812108",
+   "doi": "10.1056/nejmoa1502583",
+   "title": "The Genetic Evolution of Melanoma from Precursor Lesions",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alan Hunter Shain",
+    "Iwei Yeh",
+    "Ivanka Kovalyshyn",
+    "Aravindhan Sriharan",
+    "Eric Talevich",
+    "Alexander Gagnon",
+    "Reinhard Dummer",
+    "Jeffrey P. North",
+    "Laura Beth Pincus",
+    "Beth S. Ruben"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2797906965",
+   "doi": "10.1016/j.ccell.2018.03.017",
+   "title": "Multi-stage Differentiation Defines Melanoma Subtypes with Differential Vulnerability to Drug-Induced Iron-Dependent Oxidative Stress",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jennifer Tsoi",
+    "Lídia Robert",
+    "Kim H.T. Paraiso",
+    "C. Galvan",
+    "Katherine M. Sheu",
+    "Johnson Lay",
+    "Deborah J. L. Wong",
+    "Mohammad S. Atefi",
+    "Roksana Shirazi",
+    "Xiaoyan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2138851777",
+   "doi": "10.1124/jpet.112.197756",
+   "title": "Target Binding Properties and Cellular Activity of Afatinib (BIBW 2992), an Irreversible ErbB Family Blocker",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Flavio Solca",
+    "G. Dahl",
+    "Andreas Zoephel",
+    "Gerd Bader",
+    "Michael P. Sanderson",
+    "Christian Klein",
+    "Oliver Kraemer",
+    "Frank Himmelsbach",
+    "Eric E. J. Haaksma",
+    "Guenther R. Adolf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2182664595",
+   "doi": "10.1038/nm.3984",
+   "title": "Pan-cancer analysis of the extent and consequences of intratumor heterogeneity",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Noemi Andor",
+    "Trevor A. Graham",
+    "Marnix Jansen",
+    "Li Charlie Xia",
+    "Athena C. Aktipis",
+    "Claudia Katharina Petritsch",
+    "Hanlee P. Ji",
+    "Carlo C. Maley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011033752",
+   "doi": "10.1038/nrm3048",
+   "title": "Feedback regulation of EGFR signalling: decision making by early and delayed loops",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roi Avraham",
+    "Yosef Yarden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2786753426",
+   "doi": "10.1038/s41419-017-0061-0",
+   "title": "Defining the role of the tumor vasculature in antitumor immunity and immunotherapy",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marco B.E. Schaaf",
+    "Abhishek Dinkarnath Garg",
+    "Patrizia Agostinis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172878008",
+   "doi": "10.1056/nejmra2034861",
+   "title": "Recent Advances in the Treatment of Melanoma",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brendan D. Curti",
+    "Mark B. Faries"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164992866",
+   "doi": "10.1158/0008-5472.can-13-2625",
+   "title": "Loss of NF1 in Cutaneous Melanoma Is Associated with RAS Activation and MEK Dependence",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Moriah H. Nissan",
+    "Christine A. Pratilas",
+    "Alexis M. Jones",
+    "Ricardo J. Ramirez",
+    "Helen H. Won",
+    "Cailian Liu",
+    "Shakuntala Tiwari",
+    "Li Kong",
+    "Aphrothiti J. Hanrahan",
+    "Zhan Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1969485334",
+   "doi": "10.1038/ncomms7051",
+   "title": "The epigenetic modifier EZH2 controls melanoma growth and metastasis through silencing of distinct tumour suppressors",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Zingg",
+    "Julien Debbache",
+    "Simon M. Schaefer",
+    "Eylül Tuncer",
+    "Sandra C. Frommel",
+    "Phil Fang Cheng",
+    "Natalia Arenas-Ramirez",
+    "Jessica Häusel",
+    "Yudong Zhang",
+    "Mario Bonalli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2784063247",
+   "doi": "10.1038/nature25187",
+   "title": "High response rate to PD-1 blockade in desmoplastic melanomas",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zeynep Eroglu",
+    "Jesse Meir Zaretsky",
+    "Siwen Hu‐Lieskovan",
+    "Dae Won Kim",
+    "Alain Patrick Algazi",
+    "Douglas Buckner Johnson",
+    "Elizabeth Liniker",
+    "Benjamin Y. Kong",
+    "Rodrigo Ramella Munhoz",
+    "Suthee Rapisuwon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2737220388",
+   "doi": "10.1016/j.celrep.2017.07.007",
+   "title": "The Histone Methyltransferase Ezh2 Controls Mechanisms of Adaptive Resistance to Tumor Immunotherapy",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Zingg",
+    "Natalia Arenas-Ramirez",
+    "Dilara Şahin",
+    "Rodney Alexander Rosalia",
+    "Ana T. Antunes",
+    "Jessica Häusel",
+    "Lukas Sommer",
+    "Onur Boyman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133403796",
+   "doi": "10.1158/2159-8290.cd-12-0313",
+   "title": "Elucidating Distinct Roles for NF1 in Melanomagenesis",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ophélia Maertens",
+    "Bryan W. Johnson",
+    "Pablo E. Hollstein",
+    "Dennie Tompers Frederick",
+    "Zachary Aaron Cooper",
+    "Ludwine M. Messiaen",
+    "Roderick Terry Bronson",
+    "Martin McMahon",
+    "Scott R. Granter",
+    "Keith T. Flaherty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766512176",
+   "doi": "10.18632/oncotarget.22190",
+   "title": "Immune system and melanoma biology: a balance between immunosurveillance and immune escape",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anna Maria Passarelli",
+    "Francesco Mannavola",
+    "Luigia Stefania Stucci",
+    "Marco Tucci",
+    "Francesco Silvestris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3160114067",
+   "doi": "10.1016/s1470-2045(21)00136-4",
+   "title": "Pembrolizumab plus cetuximab in patients with recurrent or metastatic head and neck squamous cell carcinoma: an open-label, multi-arm, non-randomised, multicentre, phase 2 trial",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Assuntina Gesualda Sacco",
+    "Ruifeng Chen",
+    "Francis Paul Worden",
+    "Deborah Jean Lee Wong",
+    "Douglas R. Adkins",
+    "Paul Loren Swiecicki",
+    "Wanxing Chai‐Ho",
+    "Peter J. Oppelt",
+    "Debanjali Ghosh",
+    "Julie Bykowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399854979",
+   "doi": "10.1016/j.ccell.2024.05.025",
+   "title": "Intratumoral immune triads are required for immunotherapy-mediated elimination of solid tumors",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gabriel Espinosa-Carrasco",
+    "Edison Y. Chiu",
+    "Aurora Scrivo",
+    "Paul Zumbo",
+    "Asim Dave",
+    "Doron Betel",
+    "Sung Wook Kang",
+    "Hee-Jin Jang",
+    "Matthew David Hellmann",
+    "Bryan M. Burt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944786442",
+   "doi": "10.1016/j.canlet.2019.05.003",
+   "title": "Treg-mediated acquired resistance to immune checkpoint inhibitors",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Reem Saleh",
+    "Eyad Elkord"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3187696798",
+   "doi": "10.1136/jitc-2021-002899",
+   "title": "Deregulation of HLA-I in cancer and its central importance for immunotherapy",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ahmet Hazini",
+    "Kerry Fisher",
+    "Leonard William Seymour"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281641667",
+   "doi": "10.3390/ijms23126489",
+   "title": "EGFR-Mutated Non-Small Cell Lung Cancer and Resistance to Immunotherapy: Role of the Tumor Microenvironment",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Clelia Madeddu",
+    "Clelia Donisi",
+    "Nicole Liscia",
+    "Eleonora Lai",
+    "Mario Scartozzi",
+    "Antonio Macciò"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401995829",
+   "doi": "10.1016/j.ccell.2024.08.005",
+   "title": "Cancer cell states: Lessons from ten years of single-cell RNA-sequencing of human tumors",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Itay Tirosh",
+    "Mario L. Suvà"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2784959510",
+   "doi": "10.1158/0008-5472.can-17-3876",
+   "title": "Macrophage-Derived Granulin Drives Resistance to Immune Checkpoint Inhibition in Metastatic Pancreatic Cancer",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Valeria Quaranta",
+    "Carolyn Rainer",
+    "Sebastian Rune Nielsen",
+    "Meirion Raymant",
+    "Muhammad S. Ahmed",
+    "Dannielle D. Engle",
+    "Arthur Taylor",
+    "Trish Murray",
+    "Fiona Campbell",
+    "Daniel H. Palmer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2594897444",
+   "doi": "10.1002/1878-0261.12050",
+   "title": "NF 1‐mutated melanoma tumors harbor distinct clinical and biological characteristics",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Helena Cirenajwis",
+    "Martin Lauss",
+    "Henrik Ekedahl",
+    "Therese Törngren",
+    "Anders Kvist",
+    "Lao H. Saal",
+    "Hakan Lars Olsson",
+    "Johan Staaf",
+    "Ana Carneiro",
+    "Christian Ingvar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135518874",
+   "doi": "10.1177/1758835920949418",
+   "title": "Head and neck cancer: the role of anti-EGFR agents in the era of immunotherapy",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Morena Fasano",
+    "Carminia Maria Della Corte",
+    "Giuseppe Viscardi",
+    "Raimondo Di Liello",
+    "Fernando Paragliola",
+    "Francesca Sparano",
+    "Maria Lucia Iacovino",
+    "Anna Castrichino",
+    "Francesca Doria",
+    "Antonello Sica"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200241301",
+   "doi": "10.1016/j.molimm.2021.12.013",
+   "title": "Spotlight on TAP and its vital role in antigen presentation and cross-presentation",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ian Mantel",
+    "Barzan A. Sadiq",
+    "Julie Magarian Blander"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220724757",
+   "doi": "10.1038/s41416-022-01763-0",
+   "title": "CXCL9 inhibits tumour growth and drives anti-PD-L1 therapy in ovarian cancer",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stefanie Seitz",
+    "Tobias F. Dreyer",
+    "Christoph Stange",
+    "Katja Steiger",
+    "Rosalinde Bräuer",
+    "Leandra Scheutz",
+    "Gabriele Multhoff",
+    "Wilko Weichert",
+    "Marion B. Kiechle",
+    "Viktor Magdolen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2959625518",
+   "doi": "10.3389/fimmu.2019.01806",
+   "title": "CIITA-Driven MHC Class II Expressing Tumor Cells as Antigen Presenting Cell Performers: Toward the Construction of an Optimal Anti-tumor Vaccine",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roberto Sergio Accolla",
+    "Elise Ramia",
+    "Alessandra Tedeschi",
+    "Greta Forlani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313308037",
+   "doi": "10.1126/sciadv.abn7983",
+   "title": "EGFR is a master switch between immunosuppressive and immunoactive tumor microenvironment in inflammatory breast cancer",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoping Wang",
+    "Takashi Semba",
+    "Ganiraju C. Manyam",
+    "Jing Wang",
+    "Shan H. Shao",
+    "François Bertucci",
+    "Pascal Finetti",
+    "Savitri Krishnamurthy",
+    "Lan Thi Hanh Phi",
+    "Troy Pearson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206468380",
+   "doi": "10.3390/cancers14020294",
+   "title": "Potential Role of CXCL13/CXCR5 Signaling in Immune Checkpoint Inhibitor Treatment in Cancer",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ching-Hung Hsieh",
+    "Cheng-Zhe Jian",
+    "Liang‐In Lin",
+    "Guan-Sian Low",
+    "Ping-Yun Ou",
+    "Chiun Hsu",
+    "Da‐Liang Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2288576450",
+   "doi": "10.18632/oncotarget.7441",
+   "title": "A positive feedback loop involving EGFR/Akt/mTORC1 and IKK/NF-κB regulates head and neck squamous cell carcinoma proliferation",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhipeng Li",
+    "Zejia Yang",
+    "Antonino Passaniti",
+    "Rena G. Lapidus",
+    "Xuefeng Liu",
+    "Kevin J. Cullen",
+    "Han C. Dan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970591810",
+   "doi": "10.3390/ijms20174180",
+   "title": "L1 Cell Adhesion Molecule in Cancer, a Systematic Review on Domain-Specific Functions",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miriam van der Maten",
+    "Casper Reijnen",
+    "Johanna M. A. Pijnenborg",
+    "Mirjam M. Zegers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297541642",
+   "doi": "10.3389/fimmu.2022.955063",
+   "title": "Innate immune checkpoint inhibitor resistance is associated with melanoma sub-types exhibiting invasive and de-differentiated gene expression signatures",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sultana Mehbuba Hossain",
+    "Grégory Gimenez",
+    "Peter A. Stockwell",
+    "Peter Tsai",
+    "Cristin Gregor Print",
+    "Janusz Ryś",
+    "Bożena Cybulska-Stopa",
+    "Magdalena Ratajska",
+    "Agnieszka Harazin-Lechowska",
+    "Suzan N. Almomani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2032998398",
+   "doi": "10.1097/cji.0b013e31821b724a",
+   "title": "EGFR Inhibitors Enhanced the Susceptibility to NK Cell-mediated Lysis of Lung Cancer Cells",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hyun‐Su Kim",
+    "Sun-Hee Kim",
+    "Mi‐Ju Kim",
+    "Sojung Kim",
+    "Soo-Jung Park",
+    "Joo-Seop Chung",
+    "Jae Ho Bae",
+    "Chi‐Dug Kang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2977234328",
+   "doi": "10.3390/cancers11101419",
+   "title": "Tumour Microenvironment and Immune Evasion in EGFR Addicted NSCLC: Hurdles and Possibilities",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Santaniello",
+    "Fabiana Napolitano",
+    "Alberto Servetto",
+    "Pietro De Placido",
+    "Nicola Silvestris",
+    "Cataldo Bianco",
+    "Luigi Formisano",
+    "Roberto Bianco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212960658",
+   "doi": "10.1016/j.ejca.2021.09.035",
+   "title": "NF1-mutated melanomas reveal distinct clinical characteristics depending on tumour origin and respond favourably to immune checkpoint inhibitors",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carl Maximilian Thielmann",
+    "Eleftheria Chorti",
+    "Johanna Matull",
+    "Rajmohan Murali",
+    "Anne Zaremba",
+    "Georg Christian Lodde",
+    "Philipp Jansen",
+    "Luisa Richter",
+    "Julia Kretz",
+    "Inga Möller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4365458232",
+   "doi": "10.1200/po.22.00421",
+   "title": "Trametinib in Patients With NF1-, GNAQ-, or GNA11-Mutant Tumors: Results From the NCI-MATCH ECOG-ACRIN Trial (EAY131) Subprotocols S1 and S2",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kari Braun Wisinski",
+    "Yael Flamand",
+    "Melissa Ann Wilson",
+    "Jason J. Luke",
+    "Hussein A. Tawbi",
+    "Fangxin Hong",
+    "Edith Peterson Mitchell",
+    "James A. Zwiebel",
+    "Helen Chen",
+    "Robert J. Gray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393316954",
+   "doi": "10.7717/peerj-cs.1929",
+   "title": "Fast and exact fixed-radius neighbor search based on sorting",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinye Chen",
+    "Stefan Güttel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2333125323",
+   "doi": "10.18632/oncotarget.8085",
+   "title": "Downregulation of the stress-induced ligand ULBP1 following SV40 infection confers viral evasion from NK cell cytotoxicity",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yoav Bauman",
+    "Nir Drayman",
+    "Orly Ben-nun-Shaul",
+    "Alon Vitenshtein",
+    "Rachel Yamin",
+    "Yael Ophir",
+    "Ariella Oppenheim",
+    "Ofer Mandelboim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292212641",
+   "doi": "10.1016/j.jid.2022.07.022",
+   "title": "Genomic and Transcriptomic Analyses of NF1-Mutant Melanoma Identify Potential Targeted Approach for Treatment",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "George Jour",
+    "Irineu Illa-Bochaca",
+    "Milad Ibrahim",
+    "Douglas MacArthur Donnelly",
+    "Kelsey Zhu",
+    "Eleazar Vega‐Saenz de Miera",
+    "Varshini Vasudevaraja",
+    "Valeria Mezzano",
+    "Sitharam Ramswami",
+    "Yu-Hsin Yeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389977726",
+   "doi": "10.3390/cancers16010018",
+   "title": "Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Milad Ibrahim",
+    "Irineu Illa-Bochaca",
+    "Faisal Fa’ak",
+    "Kelsey R. Monson",
+    "Robert Ferguson",
+    "Chen Lyu",
+    "Eleazar Vega‐Saenz de Miera",
+    "Paul M. Johannet",
+    "Margaret M. Chou",
+    "Justin Mastroianni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409152771",
+   "doi": "10.1038/s41572-025-00603-8",
+   "title": "Cutaneous melanoma",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alpaslan Tasdogan",
+    "Ryan Joseph Sullivan",
+    "Alexander Katalinic",
+    "Célèste Lebbé",
+    "Dagmar Whitaker",
+    "Susana Puig",
+    "Lonneke Veronique van de Poll-Franse",
+    "Daniela Massi",
+    "Dirk Schadendorf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410572138",
+   "doi": "10.3389/fonc.2025.1602452",
+   "title": "Role of TGFβ-activated cancer-associated fibroblasts in the resistance to checkpoint blockade immunotherapy",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Weibin Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407315183",
+   "doi": "10.1016/j.ccell.2025.01.009",
+   "title": "Genomic mediators of acquired resistance to immunotherapy in metastatic melanoma",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Julia Schiantarelli",
+    "Mouadh Benamar",
+    "Jihye Park",
+    "Haley E. Sax",
+    "Giacomo Oliveira",
+    "Alice Bosma-Moody",
+    "Katie Marie Campbell",
+    "David Liu",
+    "Douglas Buckner Johnson",
+    "Scott J. Rodig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408072614",
+   "doi": "10.1016/j.celrep.2025.115365",
+   "title": "The NF1 tumor suppressor regulates PD-L1 and immune evasion in melanoma",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Diana Berry",
+    "Dan Moldoveanu",
+    "Shivshankari Rajkumar",
+    "Mathieu Lajoie",
+    "Tiffany Lin",
+    "Daméhan Tchelougou",
+    "Samridhi Sakthivel",
+    "Itai Sharon",
+    "Antoine Bernard",
+    "Sandy Pelletier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411164117",
+   "doi": "10.1158/0008-5472.can-24-3904",
+   "title": "NF1 Loss Promotes EGFR Activation and Confers Sensitivity to EGFR Inhibition in NF1 -Mutant Melanoma",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Milad Ibrahim",
+    "Irineu Illa-Bochaca",
+    "George Jour",
+    "Eleazar Vega‐Saenz de Miera",
+    "Joseph L. Fracasso",
+    "Kelly V. Ruggles",
+    "Iman Osman",
+    "Markus Schöber"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,785 @@
+{
+ "doi": "10.1016/j.xcrp.2026.103488",
+ "key": "10.1016_j.xcrp.2026.103488",
+ "field": "physics",
+ "journal": "Cell Reports Physical Science",
+ "title": "Molecular dynamics simulation and machine learning predict NMR shift distributions and dynamics in amorphous drug materials",
+ "publication_date": "2026-08-01",
+ "authors": [
+  "Jamie L. Guest",
+  "馥嘉 樊",
+  "Caitlin L. Evans",
+  "Mark R. Wilson",
+  "Paul Hodgkinson"
+ ],
+ "openalex_id": "https://openalex.org/W7202345469",
+ "fulltext": "pdf",
+ "fulltext_source": "file saved by hand",
+ "words": 4934,
+ "fulltext_tried": [],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.xcrp.2026.103488_bib1",
+   "doi": "",
+   "author": "",
+   "year": "2016",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.xcrp.2026.103488_bib2",
+   "doi": "10.1016/j.ijpharm.2012.04.066",
+   "author": "Laitinen",
+   "year": "2013",
+   "title": "Emerging trends in the stabilization of amorphous drugs",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.xcrp.2026.103488_bib3",
+   "doi": "10.1023/a:1007516718048",
+   "author": "Hancock",
+   "year": "2000",
+   "title": "What is the true solubility advantage for amorphous pharmaceuticals?",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.xcrp.2026.103488_bib4",
+   "doi": "10.1016/s0169-409x(01)00098-9",
+   "author": "Yu",
+   "year": "2001",
+   "title": "Amorphous pharmaceutical solids: preparation, characterization and stabilization",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.xcrp.2026.103488_bib5",
+   "doi": "10.1021/jacs.5c07977",
+   "author": "Screen",
+   "year": "2025",
+   "title": "Crystallizing the uncrystallizable: Insights from extensive screening of PROTACs",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.xcrp.2026.103488_bib6",
+   "doi": "10.1021/acs.jpcb.1c01739",
+   "author": "Ediger",
+   "year": "2021",
+   "title": "Glass dynamics deep in the energy landscape",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.xcrp.2026.103488_bib7",
+   "doi": "10.1007/bf01323572",
+   "author": "Fujara",
+   "year": "1992",
+   "title": "Translational and rotational diffusion in supercooled orthoterphenyl close to the glass transition",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.xcrp.2026.103488_bib8",
+   "doi": "10.1016/s0079-6565(01)00036-x",
+   "author": "Böhmer",
+   "year": "2001",
+   "title": "Dynamics of supercooled liquids and glassy solids",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.xcrp.2026.103488_bib9",
+   "doi": "10.3390/ijms23095118",
+   "author": "Becher",
+   "year": "2022",
+   "title": "NMR relaxometry accessing the relaxation spectrum in molecular glass formers",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.xcrp.2026.103488_bib10",
+   "doi": "10.1016/j.pnmrs.2020.03.001",
+   "author": "Hodgkinson",
+   "year": "2020",
+   "title": "NMR crystallography of molecular organics",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.xcrp.2026.103488_bib11",
+   "doi": "",
+   "author": "",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.xcrp.2026.103488_bib12",
+   "doi": "10.1038/s41467-023-40853-2",
+   "author": "Cordova",
+   "year": "2023",
+   "title": "Atomic-level structure determination of amorphous molecular solids by NMR",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.xcrp.2026.103488_bib13",
+   "doi": "10.1039/d4fd00097h",
+   "author": "Guest",
+   "year": "2025",
+   "title": "The essential synergy of MD simulation and NMR in understanding amorphous drug forms",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.xcrp.2026.103488_bib14",
+   "doi": "10.1039/d4fd90056a",
+   "author": "Ashbrook",
+   "year": "2025",
+   "title": "Generating models that describe complex disorder: general discussion",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.xcrp.2026.103488_bib15",
+   "doi": "10.1021/acs.molpharmaceut.5b00646",
+   "author": "Skotnicki",
+   "year": "2016",
+   "title": "Characterization of two distinct amorphous forms of valsartan by solid-state NMR",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.xcrp.2026.103488_bib16",
+   "doi": "10.1103/physrevlett.20.1227",
+   "author": "Resing",
+   "year": "1968",
+   "title": "Self-diffusion in the molecular crystal adamantane; comparison of NMR and plastic-flow methods",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.xcrp.2026.103488_bib17",
+   "doi": "10.1016/j.ssnmr.2022.101783",
+   "author": "Skotnicki",
+   "year": "2022",
+   "title": "Characterization of crystalline and amorphous forms of irbesartan by multi-nuclear solid-state NMR",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.xcrp.2026.103488_bib18",
+   "doi": "10.1103/physics.4.42",
+   "author": "Berthier",
+   "year": "2011",
+   "title": "Dynamic heterogeneity in amorphous materials",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.xcrp.2026.103488_bib19",
+   "doi": "10.1038/s41467-018-05371-6",
+   "author": "Hallett",
+   "year": "2018",
+   "title": "Local structure in deeply supercooled liquids exhibits growing lengthscales and dynamical correlations",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.xcrp.2026.103488_bib20",
+   "doi": "10.1063/5.0253991",
+   "author": "Zaccone",
+   "year": "2025",
+   "title": "Fragility and thermal expansion control crystal melting and the glass transition",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.xcrp.2026.103488_bib21",
+   "doi": "10.1021/acs.jpclett.5c03072",
+   "author": "Pyda",
+   "year": "2026",
+   "title": "Heat capacity signature resembling the glass transition in crystalline solids: Challenging the classical view of melting",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.xcrp.2026.103488_bib22",
+   "doi": "10.1063/5.0196232",
+   "author": "Žugec",
+   "year": "2024",
+   "title": "Global machine learning potentials for molecular crystals",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.xcrp.2026.103488_bib23",
+   "doi": "10.1021/acs.chemrev.1c00107",
+   "author": "Keith",
+   "year": "2021",
+   "title": "Combining machine learning and computational chemistry for predictive insights into chemical systems",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.xcrp.2026.103488_bib24",
+   "doi": "10.1039/d3sc02802j",
+   "author": "Martins",
+   "year": "2023",
+   "title": "Unveiling polyamorphism and polyamorphic interconversions in pharmaceuticals: the peculiar case of hydrochlorothiazide",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.xcrp.2026.103488_bib25",
+   "doi": "10.1021/ct400617g",
+   "author": "Wassenaar",
+   "year": "2014",
+   "title": "Going backward: A flexible geometric approach to reverse transformation from coarse grained to atomistic models",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.xcrp.2026.103488_bib26",
+   "doi": "10.1063/5.0123431",
+   "author": "Svaneborg",
+   "year": "2023",
+   "title": "Multiscale equilibration of highly entangled isotropic model polymer melts",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.xcrp.2026.103488_bib27",
+   "doi": "10.1063/1.1628670",
+   "author": "Auhl",
+   "year": "2003",
+   "title": "Equilibration of long chain polymer melts in computer simulations",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.xcrp.2026.103488_bib28",
+   "doi": "10.1021/ma981745g",
+   "author": "Mavrantzas",
+   "year": "1999",
+   "title": "End-bridging Monte Carlo: a fast algorithm for atomistic simulation of condensed phases of long polymer chains",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.xcrp.2026.103488_bib29",
+   "doi": "10.1103/physrevlett.88.105503",
+   "author": "Karayiannis",
+   "year": "2002",
+   "title": "A novel Monte Carlo scheme for the rapid equilibration of atomistic model polymer systems of precisely defined molecular architecture",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.xcrp.2026.103488_bib30",
+   "doi": "10.1063/5.0020514",
+   "author": "Bernetti",
+   "year": "2020",
+   "title": "Pressure control using stochastic cell rescaling",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.xcrp.2026.103488_bib31",
+   "doi": "10.1063/1.328693",
+   "author": "Parrinello",
+   "year": "1981",
+   "title": "Polymorphic transitions in single crystals: A new molecular dynamics method",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.xcrp.2026.103488_bib32",
+   "doi": "10.1063/1.2357602",
+   "author": "Zorin",
+   "year": "2006",
+   "title": "Origins of linewidth in 1H magic-angle spinning NMR",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.xcrp.2026.103488_bib33",
+   "doi": "10.1006/jmra.1995.1142",
+   "author": "Antzutkin",
+   "year": "1995",
+   "title": "Two-dimensional sideband separation in magic-angle-spinning NMR",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2081693079",
+   "doi": "10.1063/1.328693",
+   "title": "Polymorphic transitions in single crystals: A new molecular dynamics method",
+   "year": 1981,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michele Parrinello",
+    "A. Rahman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994893251",
+   "doi": "10.1016/s0169-409x(01)00098-9",
+   "title": "Amorphous pharmaceutical solids: preparation, characterization and stabilization",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lian Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1590254871",
+   "doi": "10.1023/a:1007516718048",
+   "title": "What is the True Solubility Advantage for Amorphous Pharmaceuticals?",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bruno C. Hancock",
+    "Michael Parks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035076119",
+   "doi": "10.1063/5.0020514",
+   "title": "Pressure control using stochastic cell rescaling",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mattia Bernetti",
+    "Giovanni Bussi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3132956480",
+   "doi": "10.1021/acs.chemrev.1c00107",
+   "title": "Combining Machine Learning and Computational Chemistry for Predictive Insights Into Chemical Systems",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "John A. Keith",
+    "Valentín Vassilev-Galindo",
+    "Bingqing Cheng",
+    "Stefan Chmiela",
+    "Michael Gastegger",
+    "Klaus‐Robert Müller",
+    "Alexandre Tkatchenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020579993",
+   "doi": "10.1021/ct400617g",
+   "title": "Going Backward: A Flexible Geometric Approach to Reverse Transformation from Coarse Grained to Atomistic Models",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tsjerk A. Wassenaar",
+    "Kristýna Pluháčková",
+    "Rainer A. Böckmann",
+    "Siewert J. Marrink",
+    "D. Peter Tieleman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062618849",
+   "doi": "10.1063/1.1628670",
+   "title": "Equilibration of long chain polymer melts in computer simulations",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rolf Auhl",
+    "Ralf Everaers",
+    "Gary S. Grest",
+    "Kurt Kremer",
+    "Steven J. Plimpton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2023984416",
+   "doi": "10.1007/bf01323572",
+   "title": "Translational and rotational diffusion in supercooled orthoterphenyl close to the glass transition",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "F. Fujara",
+    "Burkhard Geil",
+    "Hans Sillescu",
+    "Gerald Fleischer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044829159",
+   "doi": "10.1016/j.ijpharm.2012.04.066",
+   "title": "Emerging trends in the stabilization of amorphous drugs",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Riikka Laitinen",
+    "Korbinian Löbmann",
+    "Clare J. Strachan",
+    "Holger Grohganz",
+    "Thomas Rades"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2021974163",
+   "doi": "10.1016/s0079-6565(01)00036-x",
+   "title": "Dynamics of supercooled liquids and glassy solids",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "R. Böhmer",
+    "Gregor Diezemann",
+    "Gerald Hinze",
+    "Ernst A. Rössler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1987085827",
+   "doi": "10.1006/jmra.1995.1142",
+   "title": "Two-Dimensional Sideband Separation in Magic-Angle-Spinning NMR",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oleg N. Antzutkin",
+    "S. Chandra Shekar",
+    "Malcolm H. Levitt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2012986398",
+   "doi": "10.1021/ma981745g",
+   "title": "End-Bridging Monte Carlo: A Fast Algorithm for Atomistic Simulation of Condensed Phases of Long Polymer Chains",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vlasis George Mavrantzas",
+    "Travis D. Boone",
+    "Evangelia Zervopoulou",
+    "Doros Nicolas Theodorou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995116238",
+   "doi": "10.1103/physrevlett.88.105503",
+   "title": "A Novel Monte Carlo Scheme for the Rapid Equilibration of Atomistic Model Polymer Systems of Precisely Defined Molecular Architecture",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nikos Ch. Karayiannis",
+    "Vlasis George Mavrantzas",
+    "Doros Nicolas Theodorou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016249662",
+   "doi": "10.1103/physics.4.42",
+   "title": "Dynamic Heterogeneity in Amorphous Materials",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ludovic Berthier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011984279",
+   "doi": "10.1016/j.pnmrs.2020.03.001",
+   "title": "NMR crystallography of molecular organics",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Paul Hodgkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386100443",
+   "doi": "10.1038/s41467-023-40853-2",
+   "title": "Atomic-level structure determination of amorphous molecular solids by NMR",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manuel Cordova",
+    "Pinelopi Moutzouri",
+    "Sten O. Nilsson Lill",
+    "A. J. P. Cousen",
+    "Martin Kearns",
+    "Stefan T. Norberg",
+    "Anna Svensk Ankarberg",
+    "James Francis McCabe",
+    "Arthur C. Pinon",
+    "Staffan Schantz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1936186646",
+   "doi": "10.1063/1.2357602",
+   "title": "Origins of linewidth in H1 magic-angle spinning NMR",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vadim Zorin",
+    "Steven P. Brown",
+    "Paul Hodgkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2885247389",
+   "doi": "10.1038/s41467-018-05371-6",
+   "title": "Local structure in deeply supercooled liquids exhibits growing lengthscales and dynamical correlations",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James E. Hallett",
+    "Francesco Turci",
+    "C. Patrick Royall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399851153",
+   "doi": "10.1039/d4fd00097h",
+   "title": "The essential synergy of MD simulation and NMR in understanding amorphous drug forms",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jamie L. Guest",
+    "Esther A. E. Bourne",
+    "Martin A. Screen",
+    "Mark Richard Wilson",
+    "Tran Nghia Pham",
+    "Paul Hodgkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412641881",
+   "doi": "10.1021/jacs.5c07977",
+   "title": "Crystallizing the Uncrystallizable: Insights from Extensive Screening of PROTACs",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Martin A. Screen",
+    "James Francis McCabe",
+    "Sean Askin",
+    "Jamie L. Guest",
+    "Paul Hodgkinson",
+    "Aurora J. Cruz Cabeza",
+    "Toby J. Blundell",
+    "Daniel N. Rainer",
+    "Simon John Coles",
+    "Alexandra Longcake"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2477856765",
+   "doi": "10.1002/9783527652693",
+   "title": "Disordered Pharmaceutical Materials",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gérard Coquerel",
+    "R. Tamura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2295545775",
+   "doi": "10.1021/acs.molpharmaceut.5b00646",
+   "title": "Characterization of Two Distinct Amorphous Forms of Valsartan by Solid-State NMR",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marcin Skotnicki",
+    "David C. Apperley",
+    "Juan A. Aguilar",
+    "Bartłomiej Milanowski",
+    "Marek Pyda",
+    "Paul Hodgkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387145701",
+   "doi": "10.1039/d3sc02802j",
+   "title": "Unveiling polyamorphism and polyamorphic interconversions in pharmaceuticals: the peculiar case of hydrochlorothiazide",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Inês C. B. Martins",
+    "Anders Støttrup Larsen",
+    "Anders Østergaard Madsen",
+    "Olivia Aalling Frederiksen",
+    "Alexandra Correia",
+    "Kirsten M. Ø. Jensen",
+    "Henrik Særkjær Jeppesen",
+    "Thomas Rades"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394853928",
+   "doi": "10.1063/5.0196232",
+   "title": "Global machine learning potentials for molecular crystals",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ivan Žugec",
+    "R. Matthias Geilhufe",
+    "Ivor Lončarić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408502982",
+   "doi": "10.1063/5.0253991",
+   "title": "Fragility and thermal expansion control crystal melting and the glass transition",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alessio Zaccone",
+    "Konrad H. Samwer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3192475854",
+   "doi": "10.1021/acs.jpcb.1c01739",
+   "title": "Glass Dynamics Deep in the Energy Landscape",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M. D. Ediger",
+    "Martin Gruebele",
+    "Vassiliy Lubchenko",
+    "Peter Guy Wolynes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402729929",
+   "doi": "10.1039/9781837673179",
+   "title": "Modern NMR Crystallography: Concepts and Applications",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David L. Bryce"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229071663",
+   "doi": "10.3390/ijms23095118",
+   "title": "NMR Relaxometry Accessing the Relaxation Spectrum in Molecular Glass Formers",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manuel Becher",
+    "Anne Lichtinger",
+    "Rafael Minikejew",
+    "M. Vogel",
+    "Ernst A. Rössler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2082890253",
+   "doi": "10.1103/physrevlett.20.1227",
+   "title": "Self-Diffusion in the Molecular Crystal Adamantane; Comparison of NMR and Plastic-Flow Methods",
+   "year": 1968,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Henry A. Resing",
+    "N. T. Corke",
+    "John Neil Sherwood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213079854",
+   "doi": "10.1016/j.ssnmr.2022.101783",
+   "title": "Characterization of crystalline and amorphous forms of irbesartan by multi-nuclear solid-state NMR",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marcin Skotnicki",
+    "Paul Hodgkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311882199",
+   "doi": "10.1063/5.0123431",
+   "title": "Multiscale equilibration of highly entangled isotropic model polymer melts",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carsten Svaneborg",
+    "Ralf Everaers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117297736",
+   "doi": "10.1021/acs.jpclett.5c03072",
+   "title": "Heat Capacity Signature Resembling the Glass Transition in Crystalline Solids: Challenging the Classical View of Melting",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marek Pyda",
+    "Anna Czerniecka‐Kubicka",
+    "Peggy Cebe",
+    "Marcin Skotnicki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405028276",
+   "doi": "10.1039/d4fd90056a",
+   "title": "Generating models that describe complex disorder: general discussion",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sharon Elizabeth Ashbrook",
+    "Frédéric Blanc",
+    "Steven P. Brown",
+    "Thibault Charpentier",
+    "Martin Dračínský",
+    "Marta Katarzyna Dudek",
+    "Lyndon Emsley",
+    "Christel Gervais",
+    "Andrew L. Goodwin",
+    "Gillian R. Goward"
+   ]
+  }
+ ]
+}

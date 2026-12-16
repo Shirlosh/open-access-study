@@ -1,0 +1,889 @@
+{
+ "doi": "10.1016/j.mcpro.2026.101636",
+ "key": "10.1016_j.mcpro.2026.101636",
+ "field": "biology",
+ "journal": "MOLECULAR & CELLULAR PROTEOMICS",
+ "title": "Fusion Entrapment Enables Unbiased Assessment of False Discovery Rate Control in Cascaded Database Searches",
+ "publication_date": "2026-08-11",
+ "authors": [
+  "Xinpei Yi",
+  "Yan Fu"
+ ],
+ "openalex_id": "https://openalex.org/W7202192928",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13563576",
+ "words": 6032,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Nesvizhskii A.I. A survey of computational methods and error rate estimation procedures for peptide and protein identification in shotgun proteomics J. Proteomics 73 2010 2092 2123 20816881 10.1016/j.jprot.2010.08.009 PMC2956504",
+   "doi": "10.1016/j.jprot.2010.08.009"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Jagtap P. Goslinga J. Kooren J.A. McGowan T. Wroblewski M.S. Seymour S.L. A two-step database search method improves sensitivity in peptide sequence matches for metaproteomics and proteogenomics studies Proteomics 13 2013 1352 1357 23412978 10.1002/pmic.201200352 PMC3633484",
+   "doi": "10.1002/pmic.201200352"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Craig R. Beavis R.C. A method for reducing the time required to match protein sequences with tandem mass spectra Rapid Commun. Mass Spectrom. 17 2003 2310 2316 14558131 10.1002/rcm.1198",
+   "doi": "10.1002/rcm.1198"
+  },
+  {
+   "id": "bib4",
+   "text": "4 Muth T. Behne A. Heyer R. Kohrs F. Benndorf D. Hoffmann M. The MetaProteomeAnalyzer: a powerful open-source software suite for metaproteomics data analysis and interpretation J. Proteome Res. 14 2015 1557 1565 25660940 10.1021/pr501246w",
+   "doi": "10.1021/pr501246w"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Kertesz-Farkas A. Keich U. Noble W.S. Tandem mass spectrum identification via cascaded search J. Proteome Res. 14 2015 3027 3038 26084232 10.1021/pr501173s PMC4533645",
+   "doi": "10.1021/pr501173s"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Noble W.S. Mass spectrometrists should search only for peptides they care about Nat. Methods 12 2015 605 608 26125591 10.1038/nmeth.3450 PMC4711994",
+   "doi": "10.1038/nmeth.3450"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Gupta N. Bandeira N. Keich U. Pevzner P.A. Target-decoy approach and false discovery rate: when things may go wrong J. Am. Soc. Mass Spectrom. 22 2011 1111 1120 21953092 10.1007/s13361-011-0139-3 PMC3220955",
+   "doi": "10.1007/s13361-011-0139-3"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Elias J.E. Gygi S.P. Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry Nat. Methods 4 2007 207 214 17327847 10.1038/nmeth1019",
+   "doi": "10.1038/nmeth1019"
+  },
+  {
+   "id": "bib9",
+   "text": "9 [preprint] He K. Fu Y. Zeng W.-F. Luo L. Chi H. Liu C. A theoretical foundation of the target-decoy search strategy for false discovery rate control in proteomics arXiv. 2015 10.48550/arXiv.1501.00537",
+   "doi": "10.48550/arxiv.1501.00537"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Peng Y. Jain S. Li Y.F. Greguš M. Ivanov A.R. Vitek O. New mixture models for decoy-free false discovery rate estimation in mass spectrometry proteomics Bioinformatics 36 2020 i745 i753 33381824 10.1093/bioinformatics/btaa807 PMC7773488",
+   "doi": "10.1093/bioinformatics/btaa807"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Fu Y. Qian X. Transferred subgroup false discovery rate for rare post-translational modifications detected by mass spectrometry Mol. Cell Proteomics 13 2014 1359 1368 24200586 10.1074/mcp.O113.030189 PMC4014291",
+   "doi": "10.1074/mcp.o113.030189"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Yi X. Gong F. Fu Y. Transfer posterior error probability estimation for peptide identification BMC Bioinformatics 21 2020 173 32366221 10.1186/s12859-020-3485-y PMC7199311",
+   "doi": "10.1186/s12859-020-3485-y"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Yi X. Wang B. An Z. Gong F. Li J. Fu Y. Quality control of single amino acid variations detected by tandem mass spectrometry J. Proteomics 187 2018 144 151 30012419 10.1016/j.jprot.2018.07.004",
+   "doi": "10.1016/j.jprot.2018.07.004"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Bern M. Kil Y.J. Comment on “Unbiased statistical analysis for multi-stage proteomic search strategies.” J. Proteome Res. 10 2011 2123 2127 21288048 10.1021/pr101143m PMC3613568",
+   "doi": "10.1021/pr101143m"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Van Den Bossche T. Armengaud J. Benndorf D. Blakeley-Ruiz J.A. Brauer M. Cheng K. The microbiologist’s guide to metaproteomics iMeta 4 2025 e70031 10.1002/imt2.70031 PMC12130581 40469504",
+   "doi": "10.1002/imt2.70031"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Nalpas N. Hoyles L. Anselm V. Ganief T. Martinez-Gili L. Grau C. An integrated workflow for enhanced taxonomic and functional coverage of the mouse fecal metaproteome Gut Microbes 13 2021 1994836 10.1080/19490976.2021.1994836 PMC8726736 34763597",
+   "doi": "10.1080/19490976.2021.1994836"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Ma J. Zhang J. Wu S. Li D. Zhu Y. He F. Improving the sensitivity of MASCOT search results validation by combining new features with Bayesian nonparametric model Proteomics 10 2010 4293 4300 21086516 10.1002/pmic.200900668",
+   "doi": "10.1002/pmic.200900668"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Granholm V. Noble W.S. Käll L. On using samples of known protein content to assess the statistical calibration of scores assigned to peptide-spectrum matches in shotgun proteomics J. Proteome Res. 10 2011 2671 2678 21391616 10.1021/pr1012619 PMC3268674",
+   "doi": "10.1021/pr1012619"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Wen B. Freestone J. Riffle M. MacCoss M.J. Noble W.S. Keich U. Assessment of false discovery rate control in tandem mass spectrometry analysis using entrapment Nat. Methods 22 2025 1454 1463 40524023 10.1038/s41592-025-02719-x PMC12240826",
+   "doi": "10.1038/s41592-025-02719-x"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Käll L. Canterbury J.D. Weston J. Noble W.S. MacCoss M.J. Semi-supervised learning for peptide identification from shotgun proteomics datasets Nat. Methods 4 2007 923 925 17952086 10.1038/nmeth1113",
+   "doi": "10.1038/nmeth1113"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Zhang J. Xin L. Shan B. Chen W. Xie M. Yuen D. PEAKS DB: de novo sequencing assisted database search for sensitive and accurate peptide identification Mol. Cell Proteomics 11 2012 010587 10.1074/mcp.M111.010587 PMC3322562 22186715",
+   "doi": "10.1074/mcp.m111.010587"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Ivanov M.V. Levitsky L.I. Gorshkov M.V. Adaptation of decoy fusion strategy for existing multi-stage search workflows J. Am. Soc. Mass Spectrom. 27 2016 1579 1582 27349255 10.1007/s13361-016-1436-7",
+   "doi": "10.1007/s13361-016-1436-7"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Solivais A.J. Boekweg H. Smith L.M. Noble W.S. Shortreed M.R. Payne S.H. Improved detection of differentially abundant proteins through FDR-control of peptide-identity-propagation J. Proteome Res. 24 2025 4437 4449 40736352 10.1021/acs.jproteome.5c00065 PMC12488043",
+   "doi": "10.1021/acs.jproteome.5c00065"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Bogdanow B. Ruwolt M. Ruta J. Mühlberg L. Wang C. Zeng W.F. Redesigning error control in cross-linking mass spectrometry enables more robust and sensitive protein-protein interaction studies Mol. Syst. Biol. 21 2025 90 106 39653847 10.1038/s44320-024-00079-w PMC11696718",
+   "doi": "10.1038/s44320-024-00079-w"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Zeng W.-F. Zhou X.X. Willems S. Ammar C. Wahle M. Bludau I. AlphaPeptDeep: a modular deep learning framework to predict peptide properties for proteomics Nat. Commun. 13 2022 7238 36433986 10.1038/s41467-022-34904-3 PMC9700817",
+   "doi": "10.1038/s41467-022-34904-3"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Zhang X. Ning Z. Mayne J. Moore J.I. Li J. Butcher J. MetaPro-IQ: a universal metaproteomic approach to studying human and mouse gut microbiota Microbiome 4 2016 31 27343061 10.1186/s40168-016-0176-z PMC4919841",
+   "doi": "10.1186/s40168-016-0176-z"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Aakko J. Pietilä S. Suomi T. Mahmoudian M. Toivonen R. Kouvonen P. Data-independent acquisition mass spectrometry in metaproteomics of gut microbiota—implementation and computational analysis J. Proteome Res. 19 2020 432 436 31755272 10.1021/acs.jproteome.9b00606",
+   "doi": "10.1021/acs.jproteome.9b00606"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Savitski M.M. Wilhelm M. Hahne H. Kuster B. Bantscheff M. A scalable approach for protein false discovery rate estimation in large proteomic data sets Mol. Cell Proteomics 14 2015 2394 2404 25987413 10.1074/mcp.M114.046995 PMC4563723",
+   "doi": "10.1074/mcp.m114.046995"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Cheng K. Ning Z. Li L. Zhang X. Serrana J.M. Mayne J. MetaLab-MAG: a metaproteomic data analysis platform for genome-level characterization of microbiomes from the metagenome-assembled genomes database J. Proteome Res. 22 2022 387 398 36508259 10.1021/acs.jproteome.2c00554 PMC9903328",
+   "doi": "10.1021/acs.jproteome.2c00554"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.mcpro.2026.101636_bib1",
+   "doi": "10.1016/j.jprot.2010.08.009",
+   "author": "Nesvizhskii",
+   "year": "2010",
+   "title": "A survey of computational methods and error rate estimation procedures for peptide and protein identification in shotgun proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.mcpro.2026.101636_bib2",
+   "doi": "10.1002/pmic.201200352",
+   "author": "Jagtap",
+   "year": "2013",
+   "title": "A two-step database search method improves sensitivity in peptide sequence matches for metaproteomics and proteogenomics studies",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.mcpro.2026.101636_bib3",
+   "doi": "10.1002/rcm.1198",
+   "author": "Craig",
+   "year": "2003",
+   "title": "A method for reducing the time required to match protein sequences with tandem mass spectra",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.mcpro.2026.101636_bib4",
+   "doi": "10.1021/pr501246w",
+   "author": "Muth",
+   "year": "2015",
+   "title": "The MetaProteomeAnalyzer: a powerful open-source software suite for metaproteomics data analysis and interpretation",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.mcpro.2026.101636_bib5",
+   "doi": "10.1021/pr501173s",
+   "author": "Kertesz-Farkas",
+   "year": "2015",
+   "title": "Tandem mass spectrum identification via cascaded search",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.mcpro.2026.101636_bib6",
+   "doi": "10.1038/nmeth.3450",
+   "author": "Noble",
+   "year": "2015",
+   "title": "Mass spectrometrists should search only for peptides they care about",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.mcpro.2026.101636_bib7",
+   "doi": "10.1007/s13361-011-0139-3",
+   "author": "Gupta",
+   "year": "2011",
+   "title": "Target-decoy approach and false discovery rate: when things may go wrong",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.mcpro.2026.101636_bib8",
+   "doi": "10.1038/nmeth1019",
+   "author": "Elias",
+   "year": "2007",
+   "title": "Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.mcpro.2026.101636_bib9",
+   "doi": "",
+   "author": "He",
+   "year": "2015",
+   "title": "A theoretical foundation of the target-decoy search strategy for false discovery rate control in proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.mcpro.2026.101636_bib10",
+   "doi": "10.1093/bioinformatics/btaa807",
+   "author": "Peng",
+   "year": "2020",
+   "title": "New mixture models for decoy-free false discovery rate estimation in mass spectrometry proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.mcpro.2026.101636_bib11",
+   "doi": "10.1074/mcp.o113.030189",
+   "author": "Fu",
+   "year": "2014",
+   "title": "Transferred subgroup false discovery rate for rare post-translational modifications detected by mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.mcpro.2026.101636_bib12",
+   "doi": "10.1186/s12859-020-3485-y",
+   "author": "Yi",
+   "year": "2020",
+   "title": "Transfer posterior error probability estimation for peptide identification",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.mcpro.2026.101636_bib13",
+   "doi": "10.1016/j.jprot.2018.07.004",
+   "author": "Yi",
+   "year": "2018",
+   "title": "Quality control of single amino acid variations detected by tandem mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.mcpro.2026.101636_bib14",
+   "doi": "10.1021/pr101143m",
+   "author": "Bern",
+   "year": "2011",
+   "title": "Comment on “Unbiased statistical analysis for multi-stage proteomic search strategies.”",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.mcpro.2026.101636_bib15",
+   "doi": "10.1002/imt2.70031",
+   "author": "Van Den Bossche",
+   "year": "2025",
+   "title": "The microbiologist’s guide to metaproteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.mcpro.2026.101636_bib16",
+   "doi": "10.1080/19490976.2021.1994836",
+   "author": "Nalpas",
+   "year": "2021",
+   "title": "An integrated workflow for enhanced taxonomic and functional coverage of the mouse fecal metaproteome",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.mcpro.2026.101636_bib17",
+   "doi": "10.1002/pmic.200900668",
+   "author": "Ma",
+   "year": "2010",
+   "title": "Improving the sensitivity of MASCOT search results validation by combining new features with Bayesian nonparametric model",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.mcpro.2026.101636_bib18",
+   "doi": "10.1021/pr1012619",
+   "author": "Granholm",
+   "year": "2011",
+   "title": "On using samples of known protein content to assess the statistical calibration of scores assigned to peptide-spectrum matches in shotgun proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.mcpro.2026.101636_bib19",
+   "doi": "10.1038/s41592-025-02719-x",
+   "author": "Wen",
+   "year": "2025",
+   "title": "Assessment of false discovery rate control in tandem mass spectrometry analysis using entrapment",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.mcpro.2026.101636_bib20",
+   "doi": "10.1038/nmeth1113",
+   "author": "Käll",
+   "year": "2007",
+   "title": "Semi-supervised learning for peptide identification from shotgun proteomics datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.mcpro.2026.101636_bib21",
+   "doi": "10.1074/mcp.m111.010587",
+   "author": "Zhang",
+   "year": "2012",
+   "title": "PEAKS DB: de novo sequencing assisted database search for sensitive and accurate peptide identification",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.mcpro.2026.101636_bib22",
+   "doi": "10.1007/s13361-016-1436-7",
+   "author": "Ivanov",
+   "year": "2016",
+   "title": "Adaptation of decoy fusion strategy for existing multi-stage search workflows",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.mcpro.2026.101636_bib23",
+   "doi": "10.1021/acs.jproteome.5c00065",
+   "author": "Solivais",
+   "year": "2025",
+   "title": "Improved detection of differentially abundant proteins through FDR-control of peptide-identity-propagation",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.mcpro.2026.101636_bib24",
+   "doi": "",
+   "author": "Bogdanow",
+   "year": "2025",
+   "title": "Redesigning error control in cross-linking mass spectrometry enables more robust and sensitive protein-protein interaction studies",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.mcpro.2026.101636_bib25",
+   "doi": "10.1038/s41467-022-34904-3",
+   "author": "Zeng",
+   "year": "2022",
+   "title": "AlphaPeptDeep: a modular deep learning framework to predict peptide properties for proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.mcpro.2026.101636_bib26",
+   "doi": "10.1186/s40168-016-0176-z",
+   "author": "Zhang",
+   "year": "2016",
+   "title": "MetaPro-IQ: a universal metaproteomic approach to studying human and mouse gut microbiota",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.mcpro.2026.101636_bib27",
+   "doi": "10.1021/acs.jproteome.9b00606",
+   "author": "Aakko",
+   "year": "2020",
+   "title": "Data-independent acquisition mass spectrometry in metaproteomics of gut microbiota—implementation and computational analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.mcpro.2026.101636_bib28",
+   "doi": "10.1074/mcp.m114.046995",
+   "author": "Savitski",
+   "year": "2015",
+   "title": "A scalable approach for protein false discovery rate estimation in large proteomic data sets",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.mcpro.2026.101636_bib29",
+   "doi": "10.1021/acs.jproteome.2c00554",
+   "author": "Cheng",
+   "year": "2022",
+   "title": "MetaLab-MAG: a metaproteomic data analysis platform for genome-level characterization of microbiomes from the metagenome-assembled genomes database",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2096057003",
+   "doi": "10.1038/nmeth1019",
+   "title": "Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joshua Eric Elias",
+    "Steven P. Gygi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2053943711",
+   "doi": "10.1038/nmeth1113",
+   "title": "Semi-supervised learning for peptide identification from shotgun proteomics datasets",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lukas Käll",
+    "Jesse D. Canterbury",
+    "Jason Weston",
+    "William Stafford Noble",
+    "Michael J. MacCoss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135078307",
+   "doi": "10.1074/mcp.m111.010587",
+   "title": "PEAKS DB: De Novo Sequencing Assisted Database Search for Sensitive and Accurate Peptide Identification",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jing Zhang",
+    "Lei Xin",
+    "Baozhen Shan",
+    "Weiwu Chen",
+    "Mingjie Xie",
+    "Denis Yuen",
+    "Weiming Zhang",
+    "Zefeng Zhang",
+    "Gilles Lajoie",
+    "Bin Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999751815",
+   "doi": "10.1016/j.jprot.2010.08.009",
+   "title": "A survey of computational methods and error rate estimation procedures for peptide and protein identification in shotgun proteomics",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexey I. Nesvizhskii"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163078532",
+   "doi": "10.1002/rcm.1198",
+   "title": "A method for reducing the time required to match protein sequences with tandem mass spectra",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R. Craig",
+    "Ronald C. Beavis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108508103",
+   "doi": "10.1074/mcp.m114.046995",
+   "title": "A Scalable Approach for Protein False Discovery Rate Estimation in Large Proteomic Data Sets",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mikhail M. Savitski",
+    "Mathias Wilhelm",
+    "Hannes Hahne",
+    "Bernhard Küster",
+    "Marcus Bantscheff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310059354",
+   "doi": "10.1038/s41467-022-34904-3",
+   "title": "AlphaPeptDeep: a modular deep learning framework to predict peptide properties for proteomics",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wen‐Feng Zeng",
+    "Xie‐Xuan Zhou",
+    "Sander Willems",
+    "Constantin Ammar",
+    "Maria Wahle",
+    "Isabell Bludau",
+    "Eugenia Voytik",
+    "Maximilian T. Strauss",
+    "Matthias Mann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410134376",
+   "doi": "10.1002/imt2.70031",
+   "title": "The microbiologist's guide to metaproteomics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tim Van Den Bossche",
+    "Jean Armengaud",
+    "Dirk Benndorf",
+    "J. Alfredo Blakeley‐Ruiz",
+    "Madita Brauer",
+    "Kai Cheng",
+    "Marybeth Creskey",
+    "Daniel Figeys",
+    "Lucia Grenga",
+    "Timothy J. Griffin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411328567",
+   "doi": "10.1038/s41592-025-02719-x",
+   "title": "Assessment of false discovery rate control in tandem mass spectrometry analysis using entrapment",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bo Wen",
+    "Jack Freestone",
+    "Michael E. Riffle",
+    "Michael J. MacCoss",
+    "William Stafford Noble",
+    "Uri Keich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139561888",
+   "doi": "10.1002/pmic.201200352",
+   "title": "A two‐step database search method improves sensitivity in peptide sequence matches for metaproteomics and proteogenomics studies",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pratik Dilip Jagtap",
+    "Jill Goslinga",
+    "Joel A. Kooren",
+    "Thomas F. McGowan",
+    "Matthew S. Wroblewski",
+    "Sean L. Seymour",
+    "Timothy J. Griffin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110768797",
+   "doi": "10.1021/pr501246w",
+   "title": "The MetaProteomeAnalyzer: A Powerful Open-Source Software Suite for Metaproteomics Data Analysis and Interpretation",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thilo Muth",
+    "Alexander Behne",
+    "Robert Heyer",
+    "Fabian Kohrs",
+    "Dirk Benndorf",
+    "Marcus Hoffmann",
+    "Miro Lehtevä",
+    "Udo Reichl",
+    "Lennart Martens",
+    "Erdmann Rapp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2461711360",
+   "doi": "10.1186/s40168-016-0176-z",
+   "title": "MetaPro-IQ: a universal metaproteomic approach to studying human and mouse gut microbiota",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xu Zhang",
+    "Zhibin Ning",
+    "Janice Mayne",
+    "Jasmine I. Moore",
+    "Jennifer S.Y. Li",
+    "James Butcher",
+    "Shelley A. Deeke",
+    "Rui Chen",
+    "Cheng‐Kang Chiang",
+    "Ming Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2099314206",
+   "doi": "10.1007/s13361-011-0139-3",
+   "title": "Target-Decoy Approach and False Discovery Rate: When Things May Go Wrong",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nitin Gupta",
+    "Nuno A. G. Bandeira",
+    "Uri Keich",
+    "Pavel A. Pevzner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2289616942",
+   "doi": "10.1021/pr501173s",
+   "title": "Tandem Mass Spectrum Identification via Cascaded Search",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Attila Kertész‐Farkas",
+    "Uri Keich",
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1553112665",
+   "doi": "10.1038/nmeth.3450",
+   "title": "Mass spectrometrists should search only for peptides they care about",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098354599",
+   "doi": "10.1074/mcp.o113.030189",
+   "title": "Transferred Subgroup False Discovery Rate for Rare Post-translational Modifications Detected by Mass Spectrometry",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yan Fu",
+    "Xiaohong Qian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311201808",
+   "doi": "10.1021/acs.jproteome.2c00554",
+   "title": "MetaLab-MAG: A Metaproteomic Data Analysis Platform for Genome-Level Characterization of Microbiomes from the Metagenome-Assembled Genomes Database",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kai Cheng",
+    "Zhibin Ning",
+    "Leyuan Li",
+    "Xu Zhang",
+    "Joeselle M. Serrana",
+    "Janice Mayne",
+    "Daniel Figeys"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412752310",
+   "doi": "10.1021/acs.jproteome.5c00065",
+   "title": "Improved Detection of Differentially Abundant Proteins through FDR-Control of Peptide-Identity-Propagation",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alexander J. Solivais",
+    "Hannah Boekweg",
+    "Lloyd M. Smith",
+    "William Stafford Noble",
+    "Michael R. Shortreed",
+    "Samuel Payne",
+    "Uri Keich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990869582",
+   "doi": "10.1021/acs.jproteome.9b00606",
+   "title": "Data-Independent Acquisition Mass Spectrometry in Metaproteomics of Gut Microbiota—Implementation and Computational Analysis",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Juhani Aakko",
+    "Sami Pietilä",
+    "Tomi Suomi",
+    "Mehrad Mahmoudian",
+    "Raine K. Toivonen",
+    "Petri Kouvonen",
+    "Anne Rokka",
+    "Arno L. M. Hänninen",
+    "Laura L. Elo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005231034",
+   "doi": "10.1021/pr1012619",
+   "title": "On Using Samples of Known Protein Content to Assess the Statistical Calibration of Scores Assigned to Peptide-Spectrum Matches in Shotgun Proteomics",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Viktor Granholm",
+    "William Stafford Noble",
+    "Lukas Käll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1863512688",
+   "doi": "10.48550/arxiv.1501.00537",
+   "title": "A theoretical foundation of the target-decoy search strategy for false discovery rate control in proteomics",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kun He",
+    "Yan Fu",
+    "Wenfeng Zeng",
+    "Lan E Luo",
+    "Hao Chi",
+    "Liu, Chao",
+    "Lai-Yun Qing",
+    "Rui-Xiang Sun",
+    "Si‐Min He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044377737",
+   "doi": "10.1021/pr101143m",
+   "title": "Comment on “Unbiased Statistical Analysis for Multi-Stage Proteomic Search Strategies”",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marshall W. Bern",
+    "Yong Joo Kil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405196534",
+   "doi": "10.1038/s44320-024-00079-w",
+   "title": "Redesigning error control in cross-linking mass spectrometry enables more robust and sensitive protein-protein interaction studies",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Boris Bogdanow",
+    "Max Ruwolt",
+    "Julia Ruta",
+    "Lars Mühlberg",
+    "Cong Wang",
+    "Wen‐Feng Zeng",
+    "Arne Elofsson",
+    "Fan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026469484",
+   "doi": "10.1002/pmic.200900668",
+   "title": "Improving the sensitivity of MASCOT search results validation by combining new features with Bayesian nonparametric model",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Ma",
+    "Jiyang Zhang",
+    "Songfeng Wu",
+    "Dong Li",
+    "Yunping Zhu",
+    "Fuchu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214141861",
+   "doi": "10.1080/19490976.2021.1994836",
+   "title": "An integrated workflow for enhanced taxonomic and functional coverage of the mouse fecal metaproteome",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Nalpas",
+    "Lesley Hoyles",
+    "Viktoria Anselm",
+    "Tariq A. Ganief",
+    "Laura Martínez-Gili",
+    "C. J. Alejos Grau",
+    "Irina Droste-Borel",
+    "Laëtitia Davidovic",
+    "Xavier Altafaj",
+    "Marc‐Emmanuel Dumas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3114993877",
+   "doi": "10.1093/bioinformatics/btaa807",
+   "title": "New mixture models for decoy-free false discovery rate estimation in mass spectrometry proteomics",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yisu Peng",
+    "Shantanu Jain",
+    "Yong Fuga Li",
+    "Michal Greguš",
+    "Alexander R. Ivanov",
+    "Olga Vitek",
+    "Predrag Radivojac"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884758487",
+   "doi": "10.1016/j.jprot.2018.07.004",
+   "title": "Quality control of single amino acid variations detected by tandem mass spectrometry",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xinpei Yi",
+    "Bo Wang",
+    "Zhiwu An",
+    "Fuzhou Gong",
+    "Jing Li",
+    "Yan Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3022417482",
+   "doi": "10.1186/s12859-020-3485-y",
+   "title": "Transfer posterior error probability estimation for peptide identification",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinpei Yi",
+    "Fuzhou Gong",
+    "Yan Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468898803",
+   "doi": "10.1007/s13361-016-1436-7",
+   "title": "Adaptation of Decoy Fusion Strategy for Existing Multi-Stage Search Workflows",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark V. Ivanov",
+    "Lev I. Levitsky",
+    "Mikhail V. Gorshkov"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,764 @@
+{
+ "doi": "10.1080/13873954.2026.2751753",
+ "key": "10.1080_13873954.2026.2751753",
+ "field": "mathematics",
+ "journal": "MATHEMATICAL AND COMPUTER MODELLING OF DYNAMICAL SYSTEMS",
+ "title": "Reinforcement learning control of a Brayton cycle heat pump: a model-to-implementation study via Software-in-the-Loop",
+ "publication_date": "2026-11-25",
+ "authors": [
+  "Phong Tran",
+  "Fatma Cansu Yücel",
+  "Panagiotis Stathopoulos"
+ ],
+ "openalex_id": "https://openalex.org/W7240057437",
+ "publisher": "Informa UK Limited",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7240057437.pdf",
+ "words": 14114,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "e_1_3_6_2_1",
+   "doi": "10.1016/j.apenergy.2024.123274",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "e_1_3_6_3_1",
+   "doi": "",
+   "author": "Åkesson J",
+   "year": "2008",
+   "title": "Proceedings of the 6th International Modelica Conference",
+   "unstructured": "Åkesson J . 2008. Optimica—an extension of modelica supporting dynamic optimization. In: Proceedings of the 6th International Modelica Conference. 1 The Modelica Association and University of Applied Sciences Bielefeld: Bielefeld."
+  },
+  {
+   "n": 3,
+   "key": "e_1_3_6_4_1",
+   "doi": "10.1007/s12532-018-0139-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "e_1_3_6_5_1",
+   "doi": "10.35833/mpce.2020.000552",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "e_1_3_6_6_1",
+   "doi": "10.1080/13873950500071082",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "e_1_3_6_7_1",
+   "doi": "10.1109/tpami.2024.3457538",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "e_1_3_6_8_1",
+   "doi": "",
+   "author": "Haarnoja T",
+   "year": "2018",
+   "title": "Proceedings of the 35th International Conference on Machine Learning, volume 80 of Proceedings of Machine Learning Research",
+   "unstructured": "Haarnoja T , Zhou A , Abbeel P , Levine S . 2018. Soft actor-critic: off-policy maximum entropy deep reinforcement learning with a stochastic actor. In: Dy Jennifer , Krause Andreas , editors. Proceedings of the 35th International Conference on Machine Learning, volume 80 of Proceedings of Machine Learning Research. PMLR. p 1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html."
+  },
+  {
+   "n": 8,
+   "key": "e_1_3_6_9_1",
+   "doi": "10.1016/j.energy.2023.126913",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "e_1_3_6_10_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Heat Pump Centre. 2023. Iea hpt annex 58. https://heatpumpingtechnologies.org/annex58/"
+  },
+  {
+   "n": 10,
+   "key": "e_1_3_6_11_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "IEA. 2024. World energy outlook 2024. https://www.iea.org/reports/world-energy-outlook-2024"
+  },
+  {
+   "n": 11,
+   "key": "e_1_3_6_12_1",
+   "doi": "10.1016/j.apenergy.2025.126400",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "e_1_3_6_13_1",
+   "doi": "10.1145/3365984.3365985",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "e_1_3_6_14_1",
+   "doi": "10.3390/pr3020471",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "e_1_3_6_15_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Modelon Inc. 2024. Optimica compiler toolkit. https://help.modelon.com/latest/reference/oct/"
+  },
+  {
+   "n": 15,
+   "key": "e_1_3_6_16_1",
+   "doi": "10.1115/gt2022-79399",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "e_1_3_6_17_1",
+   "doi": "10.1115/gt2025-152419",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "e_1_3_6_18_1",
+   "doi": "",
+   "author": "Oehler J",
+   "year": "2021",
+   "title": "13th IEA Heat Pump Conference 2021 (HPC2020) Conference Proceedings",
+   "unstructured": "Oehler J , Gollasch J , Tran AP , Nicke E . 2021. Part load capability of a high temperature heat pump with reversed brayton cycle. In: 13th IEA Heat Pump Conference 2021 (HPC2020) Conference Proceedings. International Energy Agency (IEA): Jeju, South Korea."
+  },
+  {
+   "n": 18,
+   "key": "e_1_3_6_19_1",
+   "doi": "10.1080/13873954.2026.2616725",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "e_1_3_6_20_1",
+   "doi": "10.1115/1.4066706",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "e_1_3_6_21_1",
+   "doi": "10.3384/ecp2181017",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "e_1_3_6_22_1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Raffin A . 2020. RL Baselines3 Zoo. https://github.com/DLR-RM/rl-baselines3-zoo"
+  },
+  {
+   "n": 22,
+   "key": "e_1_3_6_23_1",
+   "doi": "",
+   "author": "Raffin A",
+   "year": "2021",
+   "title": "Stable-Baselines3",
+   "unstructured": "Raffin A , Hill A , Gleave A , Kanervisto A , Ernestus M , Dormann N . 2021. Stable-Baselines3. Reliable Reinforcement Learning Implementations. 22(268):1–8."
+  },
+  {
+   "n": 23,
+   "key": "e_1_3_6_24_1",
+   "doi": "10.1016/j.apenergy.2024.123688",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "e_1_3_6_25_1",
+   "doi": "10.1126/science.aar6404",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "e_1_3_6_26_1",
+   "doi": "",
+   "author": "Sutton RS",
+   "year": "2018",
+   "title": "Adaptive computation and machine learning",
+   "unstructured": "Sutton RS , Barto A . 2018. Reinforcement learning. In: Adaptive computation and machine learning. second edition. The MIT Press."
+  },
+  {
+   "n": 26,
+   "key": "e_1_3_6_27_1",
+   "doi": "10.1146/annurev-control-030323-022510",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "e_1_3_6_28_1",
+   "doi": "10.48550/arxiv.1801.00690",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "e_1_3_6_29_1",
+   "doi": "10.1109/iros.2017.8202133",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "e_1_3_6_30_1",
+   "doi": "10.48550/arxiv.2407.17032",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "e_1_3_6_31_1",
+   "doi": "10.1016/j.applthermaleng.2025.126536",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "e_1_3_6_32_1",
+   "doi": "10.1080/19401493.2013.765506",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "e_1_3_6_33_1",
+   "doi": "10.1016/j.energy.2024.130897",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "e_1_3_6_34_1",
+   "doi": "10.35869/proceedings_egice2024",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "e_1_3_6_35_1",
+   "doi": "10.1016/j.applthermaleng.2025.127947",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "e_1_3_6_36_1",
+   "doi": "10.1109/ssci47803.2020.9308468",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "e_1_3_6_37_1",
+   "doi": "10.1016/j.ecmx.2019.100011",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2781726626",
+   "doi": "10.48550/arxiv.1801.01290",
+   "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tuomas Haarnoja",
+    "Aurick Zhou",
+    "Pieter Abbeel",
+    "Sergey Levine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902907165",
+   "doi": "10.1126/science.aar6404",
+   "title": "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David Silver",
+    "Thomas Hubert",
+    "Julian Schrittwieser",
+    "Ioannis Antonoglou",
+    "Matthew Lai",
+    "Arthur Guez",
+    "Marc Lanctot",
+    "Laurent Sifre",
+    "Dharshan Kumaran",
+    "Thore Graepel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605102758",
+   "doi": "10.1109/iros.2017.8202133",
+   "title": "Domain randomization for transferring deep neural networks from simulation to the real world",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Josh Tobin",
+    "Rachel Fong",
+    "Alex Ray",
+    "Jonas Schneider",
+    "Wojciech Zaremba",
+    "Pieter Abbeel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2842089854",
+   "doi": "10.1007/s12532-018-0139-4",
+   "title": "CasADi: a software framework for nonlinear optimization and optimal control",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joel A.E. Andersson",
+    "Joris Gillis",
+    "Greg Horn",
+    "James B. Rawlings",
+    "Moritz Diehl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216772467",
+   "doi": "",
+   "title": "Stable-Baselines3: Reliable Reinforcement Learning Implementations",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Antonin Raffin",
+    "Ashley Hill",
+    "Adam Gleave",
+    "Anssi Kanervisto",
+    "Maximilian Ernestus",
+    "Noah Dormann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2781585732",
+   "doi": "10.48550/arxiv.1801.00690",
+   "title": "DeepMind Control Suite",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuval Tassa",
+    "Yotam Doron",
+    "Alistair Muldal",
+    "Tom Erez",
+    "Li, Yazhe",
+    "Diego de Las Casas",
+    "David Budden",
+    "Abbas Abdolmaleki",
+    "Josh Merel",
+    "Andrew Lefrancq"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088310808",
+   "doi": "10.1109/ssci47803.2020.9308468",
+   "title": "Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wenshuai Zhao",
+    "Jorge Peña Queralta",
+    "Tomi Westerlund"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2011938518",
+   "doi": "10.1080/19401493.2013.765506",
+   "title": "Modelica Buildings library",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael Wetter",
+    "Wangda Zuo",
+    "Thierry Stephane Nouidui",
+    "Xiufeng Pang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402402057",
+   "doi": "10.1109/tpami.2024.3457538",
+   "title": "A Review of Safe Reinforcement Learning: Methods, Theories, and Applications",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shangding Gu",
+    "Long Yang",
+    "Yali Du",
+    "Guang Chen",
+    "Florian Walter",
+    "Yi-Xiang Wang",
+    "Alois Knoll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108288031",
+   "doi": "10.35833/mpce.2020.000552",
+   "title": "Reinforcement Learning and Its Applications in Modern Power and Energy Systems: A Review",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Di Cao",
+    "Weihao Hu",
+    "Junbo Zhao",
+    "Guozhou Zhang",
+    "Bin Zhang",
+    "Zhou Liu",
+    "Zhe Chen",
+    "Frede Blaabjerg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404738510",
+   "doi": "10.1146/annurev-control-030323-022510",
+   "title": "Deep Reinforcement Learning for Robotics: A Survey of Real-World Successes",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chen Tang",
+    "Ben Abbatematteo",
+    "Jiaheng Hu",
+    "Rohan Chandra",
+    "Roberto Martín-Martín",
+    "Peter Stone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2946735241",
+   "doi": "10.1016/j.ecmx.2019.100011",
+   "title": "Analysis of technologies and potentials for heat pump-based process heat supply above 150 °C",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Zühlsdorf",
+    "Fabian Bühler",
+    "Michael Bantle",
+    "Brian Elmegaard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410221310",
+   "doi": "10.1016/j.apenergy.2025.126400",
+   "title": "A self-optimizing defrost initiation controller for air-source heat pumps: Experimental validation of deep reinforcement learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jonas Klingebiel",
+    "Christoph Höges",
+    "Janik Horst",
+    "Oliver Nießen",
+    "Valerius Venzik",
+    "Christian Vering",
+    "Dirk Müller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020955378",
+   "doi": "10.1080/13873950500071082",
+   "title": "Modelling of thermo-hydraulic power generation processes using Modelica",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesco Casella",
+    "Alberto Leva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395475585",
+   "doi": "10.1016/j.apenergy.2024.123274",
+   "title": "Real-time monitoring and optimization of a large-scale heat pump prone to fouling - towards a digital twin framework",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "José Joaquín Aguilera",
+    "Wiebke Meesenburg",
+    "Wiebke Brix Markussen",
+    "Benjamin Zühlsdorf",
+    "Brian Elmegaard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399762674",
+   "doi": "10.1016/j.apenergy.2024.123688",
+   "title": "Forecast-based and data-driven reinforcement learning for residential heat pump operation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Simon Schmitz",
+    "Karoline Brucke",
+    "Pranay Kasturi",
+    "Esmail Ansari",
+    "Peter Klement"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410056419",
+   "doi": "10.1016/j.applthermaleng.2025.126536",
+   "title": "Dynamic simulation and experimental validation of a high-temperature Brayton heat pump",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anh Phong Tran",
+    "Panagiotis Stathopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128434782",
+   "doi": "10.1080/13873954.2026.2616725",
+   "title": "Robust steady-state initialization of object-oriented advanced thermal power generation system models with application to the case of the SOS-CO 2 cycle",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matteo Luigi De Pascali",
+    "Francesco Casella"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392454750",
+   "doi": "10.1016/j.energy.2024.130897",
+   "title": "Dynamic simulation and experimental validation of a 35 MW heat pump based on a transcritical CO2 cycle",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leonhard Wolscht",
+    "Kai Knobloch",
+    "Emmanuel Jacquemoud",
+    "Philipp Jenny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413466399",
+   "doi": "10.1016/j.applthermaleng.2025.127947",
+   "title": "Design, commissioning and closed-loop operation of a high-temperature Brayton heat pump — CoBra",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fatma Cansu Yücel",
+    "Johannes Oehler",
+    "Maximilian Kriese",
+    "Enrico Jende",
+    "Nico Setzepfand",
+    "Panagiotis Stathopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319345905",
+   "doi": "10.1016/j.energy.2023.126913",
+   "title": "Data-driven heat pump operation strategy using rainbow deep reinforcement learning for significant reduction of electricity cost",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gwangwoo Han",
+    "Hong-Jin Joo",
+    "Hee-Won Lim",
+    "Youngsub An",
+    "Wang-Je Lee",
+    "Kyoungho Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1787503673",
+   "doi": "10.3390/pr3020471",
+   "title": "Dynamic Optimization in JModelica.org",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fredrik Magnusson",
+    "Johan Åkesson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312753576",
+   "doi": "10.1115/gt2022-79399",
+   "title": "Simulation of a Safe Start-Up Maneuver for a Brayton Heat Pump",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Johannes Oehler",
+    "Anh Phong Tran",
+    "Panagiotis Stathopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288086182",
+   "doi": "10.1145/3365984.3365985",
+   "title": "ModelicaGym: applying reinforcement learning to Modelica models",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Oleh Lukianykhin",
+    "Tetiana Bogodorova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413216045",
+   "doi": "10.1115/gt2025-152419",
+   "title": "Experimental Performance Analysis of a 50 kW Brayton Turbomachine Heat Pump Demonstrator",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Johannes Oehler",
+    "Fatma Cansu Yücel",
+    "Panagiotis Stathopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402939450",
+   "doi": "10.1115/1.4066706",
+   "title": "Thermal Load Control in High-Temperature Heat Pumps: A Comparative Study",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Matteo Pettinari",
+    "Guido Francesco Frate",
+    "Lorenzo Ferrari",
+    "Fatma Cansu Yücel",
+    "Anh Phong Tran",
+    "Panagiotis Stathopoulos",
+    "Konstantinos Kyprianidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405648894",
+   "doi": "10.35869/proceedings_egice2024",
+   "title": "Proceedings of the 31st International Workshop on Intelligent Computing in Engineering",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Belen Rivero",
+    "Pedro Arias"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415503666",
+   "doi": "10.3384/ecp2181017",
+   "title": "Safe and Efficient Control of a Brayton Cycle Heat Pump Using Reinforcement Learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anh Phong Tran",
+    "Fatma Cansu Yücel"
+   ]
+  }
+ ]
+}

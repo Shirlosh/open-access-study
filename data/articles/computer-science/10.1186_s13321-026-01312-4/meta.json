@@ -1,0 +1,736 @@
+{
+ "doi": "10.1186/s13321-026-01312-4",
+ "key": "10.1186_s13321-026-01312-4",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "The NERDD microservices platform for deploying machine learning models in drug discovery",
+ "publication_date": "2026-10-06",
+ "authors": [
+  "Steffen Hirte",
+  "Vincent-Alexander Scholz",
+  "Johannes Kirchmair"
+ ],
+ "openalex_id": "https://openalex.org/W7220727390",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13835763",
+ "words": 6113,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Ehrt C Schulze T Graef J ProteinsPlus: a publicly available resource for protein structure mining Nucleic Acids Res 2025 53 W478 W484 10.1093/nar/gkaf377 40326518 PMC12230695 Ehrt C, Schulze T, Graef J et al (2025) ProteinsPlus: a publicly available resource for protein structure mining. Nucleic Acids Res 53:W478–W484. 10.1093/nar/gkaf377 PMC12230695 40326518",
+   "doi": "10.1093/nar/gkaf377"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Daina A Michielin O Zoete V SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules Sci Rep 2017 7 42717 10.1038/srep42717 28256516 PMC5335600 Daina A, Michielin O, Zoete V (2017) SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules. Sci Rep 7:42717. 10.1038/srep42717 PMC5335600 28256516",
+   "doi": "10.1038/srep42717"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Bugnon M Röhrig UF Goullieux M SwissDock 2024: major enhancements for small-molecule docking with attracting cavities and AutoDock Vina Nucleic Acids Res 2024 52 W324 W332 10.1093/nar/gkae300 38686803 PMC11223881 Bugnon M, Röhrig UF, Goullieux M et al (2024) SwissDock 2024: major enhancements for small-molecule docking with attracting cavities and AutoDock Vina. Nucleic Acids Res 52:W324–W332. 10.1093/nar/gkae300 PMC11223881 38686803",
+   "doi": "10.1093/nar/gkae300"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Sushko I Novotarskyi S Körner R Online chemical modeling environment (OCHEM): web platform for data storage, model development and publishing of chemical information J Comput Aided Mol Des 2011 25 533 554 10.1007/s10822-011-9440-2 21660515 PMC3131510 Sushko I, Novotarskyi S, Körner R et al (2011) Online chemical modeling environment (OCHEM): web platform for data storage, model development and publishing of chemical information. J Comput Aided Mol Des 25:533–554. 10.1007/s10822-011-9440-2 PMC3131510 21660515",
+   "doi": "10.1007/s10822-011-9440-2"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Stork C Embruch G Šícho M NERDD: a web portal providing access to in silico tools for drug discovery Bioinformatics 2020 36 1291 1292 10.1093/bioinformatics/btz695 32077475 Stork C, Embruch G, Šícho M et al (2020) NERDD: a web portal providing access to in silico tools for drug discovery. Bioinformatics 36:1291–1292. 10.1093/bioinformatics/btz695 32077475",
+   "doi": "10.1093/bioinformatics/btz695"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Galaxy Community The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update Nucleic Acids Res 2024 52 W83 W94 10.1093/nar/gkae410 PMC11223835 38769056 Galaxy Community (2024) The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update. Nucleic Acids Res 52:W83–W94. 10.1093/nar/gkae410 PMC11223835 38769056",
+   "doi": "10.1093/nar/gkae410"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Rajan K Chandrasekhar V Sharma N Cheminformatics microservice V3: a web portal for chemical structure manipulation and analysis J Cheminform 2025 17 142 10.1186/s13321-025-01094-1 40988080 PMC12455784 Rajan K, Chandrasekhar V, Sharma N et al (2025) Cheminformatics microservice V3: a web portal for chemical structure manipulation and analysis. J Cheminform 17:142. 10.1186/s13321-025-01094-1 PMC12455784 40988080",
+   "doi": "10.1186/s13321-025-01094-1"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Landrum G, Tosco P, Kelley B, et al (2025) rdkit/rdkit: 2025_09_4 (Q3 2025) Release",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Steinbeck C Han Y Kuhn S The Chemistry Development Kit (CDK): an open-source Java library for chemo- and bioinformatics J Chem Inf Comput Sci 2003 43 493 500 10.1021/ci025584y 12653513 PMC4901983 Steinbeck C, Han Y, Kuhn S et al (2003) The Chemistry Development Kit (CDK): an open-source Java library for chemo- and bioinformatics. J Chem Inf Comput Sci 43:493–500. 10.1021/ci025584y PMC4901983 12653513",
+   "doi": "10.1021/ci025584y"
+  },
+  {
+   "id": "CR10",
+   "text": "10. O’Boyle NM Banck M James CA Open babel: an open chemical toolbox J Cheminform 2011 3 33 10.1186/1758-2946-3-33 21982300 PMC3198950 O’Boyle NM, Banck M, James CA et al (2011) Open babel: an open chemical toolbox. J Cheminform 3:33. 10.1186/1758-2946-3-33 PMC3198950 21982300",
+   "doi": "10.1186/1758-2946-3-33"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Lewis J, Fowler M (2014) Microservices. In: martinfowler.com. https://martinfowler.com/articles/microservices.html . Accessed 8 July 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Bogner J, Fritzsch J, Wagner S, Zimmermann A (2019) Microservices in Industry: Insights into Technologies, Characteristics, and Software Quality. In: 2019 IEEE International Conference on Software Architecture Companion (ICSA-C). IEEE",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Open Source Initiative (1999) The 3-Clause BSD License. In: Open Source Initiative. https://opensource.org/license/bsd-3-clause . Accessed 8 July 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Burns B Grant B Oppenheimer D Borg, omega, and kubernetes Commun ACM 2016 59 50 57 10.1145/2890784 Burns B, Grant B, Oppenheimer D et al (2016) Borg, omega, and kubernetes. Commun ACM 59:50–57. 10.1145/2890784",
+   "doi": "10.1145/2890784"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Microsoft (2025) TypeScript (Version 5.8.3). https://www.typescriptlang.org/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Meta (2022) React (Version 18.2.0). In: React. https://react.dev/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. You E, the Vite Core Team (2025) Vite (Version 6.3.4). In: Vite. https://vitejs.dev/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. F5 Inc. (2025) NGINX. https://nginx.org/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Ramírez S (2025) FastAPI (Version 0.116.0). https://fastapi.tiangolo.com/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Glukhovsky M, Akhmechet S, The RethinkDB Team (2022) RethinkDB: the open-source database for the realtime web. https://rethinkdb.com/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Colvin S, The Pydantic Team (2023) Pydantic (Version 2). https://pydantic.dev/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Kreps J, Narkhede N, Rao J (2011) Kafka: a Distributed Messaging System for Log Processing. In: Proceedings of the 6th Workshop on Networking Meets Databases (NetDB’11). ACM (Association for Computing Machinery), New York, NY, USA, pp 1–7",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Svetlov A, The aio-libs team (2024) aiokafka (Version 0.12.0). In: aiokafka. https://aiokafka.readthedocs.io/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. KEDA Authors (2025) KEDA: Kubernetes Event-driven Autoscaling. https://keda.sh/",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. The Rook Community (2022) Rook (Version 1.9). https://rook.io/ . Accessed 16 Sept 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Weil SA, Brandt SA, Miller EL, et al (2006) Ceph: a Scalable, High-performance Distributed File System. Proceedings of the 7th Symposium on Operating Systems Design and Implementation 307–320. 10.5555/1298455.1298485",
+   "doi": "10.5555/1298455.1298485"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Berthold MR, Cebron N, Dill F, Gabriel TR, Kötter T, Meinl T, Ohl P, Thiel K, Wiswedel B (2009) KNIME - the Konstanz information miner: version 2.0 and beyond. ACM SIGKDD Explor Newsl 11(1):26–31. 10.1145/1656274.1656280",
+   "doi": "10.1145/1656274.1656280"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Hassan, M., Brown, R.D., Varma-O’Brien, S. et al. Cheminformatics analysis and learning in a data pipelining environment. Mol Divers 10, 283–299 (2006). 10.1007/s11030-006-9041-5 17031533",
+   "doi": "10.1007/s11030-006-9041-5"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1312_CR1",
+   "doi": "10.1093/nar/gkaf377",
+   "author": "C Ehrt",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ehrt C, Schulze T, Graef J et al (2025) ProteinsPlus: a publicly available resource for protein structure mining. Nucleic Acids Res 53:W478–W484. https://doi.org/10.1093/nar/gkaf377"
+  },
+  {
+   "n": 2,
+   "key": "1312_CR2",
+   "doi": "10.1038/srep42717",
+   "author": "A Daina",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Daina A, Michielin O, Zoete V (2017) SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules. Sci Rep 7:42717. https://doi.org/10.1038/srep42717"
+  },
+  {
+   "n": 3,
+   "key": "1312_CR3",
+   "doi": "10.1093/nar/gkae300",
+   "author": "M Bugnon",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Bugnon M, Röhrig UF, Goullieux M et al (2024) SwissDock 2024: major enhancements for small-molecule docking with attracting cavities and AutoDock Vina. Nucleic Acids Res 52:W324–W332. https://doi.org/10.1093/nar/gkae300"
+  },
+  {
+   "n": 4,
+   "key": "1312_CR4",
+   "doi": "10.1007/s10822-011-9440-2",
+   "author": "I Sushko",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Sushko I, Novotarskyi S, Körner R et al (2011) Online chemical modeling environment (OCHEM): web platform for data storage, model development and publishing of chemical information. J Comput Aided Mol Des 25:533–554. https://doi.org/10.1007/s10822-011-9440-2"
+  },
+  {
+   "n": 5,
+   "key": "1312_CR5",
+   "doi": "10.1093/bioinformatics/btz695",
+   "author": "C Stork",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Stork C, Embruch G, Šícho M et al (2020) NERDD: a web portal providing access to in silico tools for drug discovery. Bioinformatics 36:1291–1292. https://doi.org/10.1093/bioinformatics/btz695"
+  },
+  {
+   "n": 6,
+   "key": "1312_CR6",
+   "doi": "10.1093/nar/gkae410",
+   "author": "Galaxy Community",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Galaxy Community (2024) The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update. Nucleic Acids Res 52:W83–W94. https://doi.org/10.1093/nar/gkae410"
+  },
+  {
+   "n": 7,
+   "key": "1312_CR7",
+   "doi": "10.1186/s13321-025-01094-1",
+   "author": "K Rajan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Rajan K, Chandrasekhar V, Sharma N et al (2025) Cheminformatics microservice V3: a web portal for chemical structure manipulation and analysis. J Cheminform 17:142. https://doi.org/10.1186/s13321-025-01094-1"
+  },
+  {
+   "n": 8,
+   "key": "1312_CR8",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Landrum G, Tosco P, Kelley B, et al (2025) rdkit/rdkit: 2025_09_4 (Q3 2025) Release"
+  },
+  {
+   "n": 9,
+   "key": "1312_CR9",
+   "doi": "10.1021/ci025584y",
+   "author": "C Steinbeck",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Steinbeck C, Han Y, Kuhn S et al (2003) The Chemistry Development Kit (CDK): an open-source Java library for chemo- and bioinformatics. J Chem Inf Comput Sci 43:493–500. https://doi.org/10.1021/ci025584y"
+  },
+  {
+   "n": 10,
+   "key": "1312_CR10",
+   "doi": "10.1186/1758-2946-3-33",
+   "author": "NM O’Boyle",
+   "year": "2011",
+   "title": "",
+   "unstructured": "O’Boyle NM, Banck M, James CA et al (2011) Open babel: an open chemical toolbox. J Cheminform 3:33. https://doi.org/10.1186/1758-2946-3-33"
+  },
+  {
+   "n": 11,
+   "key": "1312_CR11",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lewis J, Fowler M (2014) Microservices. In: martinfowler.com. https://martinfowler.com/articles/microservices.html. Accessed 8 July 2025"
+  },
+  {
+   "n": 12,
+   "key": "1312_CR12",
+   "doi": "10.1109/icsa-c.2019.00041",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bogner J, Fritzsch J, Wagner S, Zimmermann A (2019) Microservices in Industry: Insights into Technologies, Characteristics, and Software Quality. In: 2019 IEEE International Conference on Software Architecture Companion (ICSA-C). IEEE"
+  },
+  {
+   "n": 13,
+   "key": "1312_CR13",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Open Source Initiative (1999) The 3-Clause BSD License. In: Open Source Initiative. https://opensource.org/license/bsd-3-clause. Accessed 8 July 2025"
+  },
+  {
+   "n": 14,
+   "key": "1312_CR14",
+   "doi": "10.1145/2890784",
+   "author": "B Burns",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Burns B, Grant B, Oppenheimer D et al (2016) Borg, omega, and kubernetes. Commun ACM 59:50–57. https://doi.org/10.1145/2890784"
+  },
+  {
+   "n": 15,
+   "key": "1312_CR15",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Microsoft (2025) TypeScript (Version 5.8.3). https://www.typescriptlang.org/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 16,
+   "key": "1312_CR16",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Meta (2022) React (Version 18.2.0). In: React. https://react.dev/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 17,
+   "key": "1312_CR17",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "You E, the Vite Core Team (2025) Vite (Version 6.3.4). In: Vite. https://vitejs.dev/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 18,
+   "key": "1312_CR18",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "F5 Inc. (2025) NGINX. https://nginx.org/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 19,
+   "key": "1312_CR19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ramírez S (2025) FastAPI (Version 0.116.0). https://fastapi.tiangolo.com/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 20,
+   "key": "1312_CR20",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Glukhovsky M, Akhmechet S, The RethinkDB Team (2022) RethinkDB: the open-source database for the realtime web. https://rethinkdb.com/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 21,
+   "key": "1312_CR21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Colvin S, The Pydantic Team (2023) Pydantic (Version 2). https://pydantic.dev/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 22,
+   "key": "1312_CR22",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kreps J, Narkhede N, Rao J (2011) Kafka: a Distributed Messaging System for Log Processing. In: Proceedings of the 6th Workshop on Networking Meets Databases (NetDB’11). ACM (Association for Computing Machinery), New York, NY, USA, pp 1–7"
+  },
+  {
+   "n": 23,
+   "key": "1312_CR23",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Svetlov A, The aio-libs team (2024) aiokafka (Version 0.12.0). In: aiokafka. https://aiokafka.readthedocs.io/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 24,
+   "key": "1312_CR24",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "KEDA Authors (2025) KEDA: Kubernetes Event-driven Autoscaling. https://keda.sh/"
+  },
+  {
+   "n": 25,
+   "key": "1312_CR25",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "The Rook Community (2022) Rook (Version 1.9). https://rook.io/. Accessed 16 Sept 2025"
+  },
+  {
+   "n": 26,
+   "key": "1312_CR26",
+   "doi": "10.5555/1298455.1298485",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Weil SA, Brandt SA, Miller EL, et al (2006) Ceph: a Scalable, High-performance Distributed File System. Proceedings of the 7th Symposium on Operating Systems Design and Implementation 307–320. https://doi.org/10.5555/1298455.1298485"
+  },
+  {
+   "n": 27,
+   "key": "1312_CR27",
+   "doi": "10.1145/1656274.1656280",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Berthold MR, Cebron N, Dill F, Gabriel TR, Kötter T, Meinl T, Ohl P, Thiel K, Wiswedel B (2009) KNIME - the Konstanz information miner: version 2.0 and beyond. ACM SIGKDD Explor Newsl 11(1):26–31. https://doi.org/10.1145/1656274.1656280"
+  },
+  {
+   "n": 28,
+   "key": "1312_CR28",
+   "doi": "10.1007/s11030-006-9041-5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hassan, M., Brown, R.D., Varma-O’Brien, S. et al. Cheminformatics analysis and learning in a data pipelining environment. Mol Divers 10, 283–299 (2006). https://doi.org/10.1007/s11030-006-9041-5"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2593436234",
+   "doi": "10.1038/srep42717",
+   "title": "SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antoine Daina",
+    "Olivier Alain Michielin",
+    "Vincent Zoete"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169678694",
+   "doi": "10.1186/1758-2946-3-33",
+   "title": "Open Babel: An open chemical toolbox",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Noel M. O’Boyle",
+    "Michael Banck",
+    "Craig A James",
+    "Chris Morley",
+    "Tim Vandermeersch",
+    "Geoffrey Hutchison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999984505",
+   "doi": "",
+   "title": "Ceph: a scalable, high-performance distributed file system",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sage A. Weil",
+    "Scott Brandt",
+    "Ethan L. Miller",
+    "Darrell D. E. Long",
+    "Carlos Maltzahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979900513",
+   "doi": "10.1145/1656274.1656280",
+   "title": "KNIME - the Konstanz information miner: version 2.0 and beyond",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael R. Berthold",
+    "Nicolas Cebron",
+    "Fabian Dill",
+    "Thomas R. Gabriel",
+    "Tobias Kötter",
+    "Thorsten Meinl",
+    "Peter Ohl",
+    "Kilian Thiel",
+    "Bernd Wiswedel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398182689",
+   "doi": "10.1093/nar/gkae410",
+   "title": "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "The Galaxy Community",
+    "Linelle Ann L Abueg",
+    "Enis Afgan",
+    "Olivier Allart",
+    "Ahmed Awan",
+    "Wendi Bacon",
+    "Dannon Baker",
+    "Madeline E. Bassetti",
+    "Bérénice Batut",
+    "Matthias Bernt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2290712622",
+   "doi": "10.1145/2890784",
+   "title": "Borg, Omega, and Kubernetes",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Brendan Burns",
+    "Brian Grant",
+    "David Oppenheimer",
+    "Eric A. Brewer",
+    "John Wilkes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148797284",
+   "doi": "10.1021/ci025584y",
+   "title": "The Chemistry Development Kit (CDK): An Open-Source Java Library for Chemo- and Bioinformatics",
+   "year": 2003,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christoph Steinbeck",
+    "Yongquan Han",
+    "Stefan Kühn",
+    "Oliver Horlacher",
+    "Edgar Luttmann",
+    "Egon Willighagen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990399577",
+   "doi": "10.1007/s10822-011-9440-2",
+   "title": "Online chemical modeling environment (OCHEM): web platform for data storage, model development and publishing of chemical information",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Iurii Sushko",
+    "Sergii Novotarskyi",
+    "Robert Körner",
+    "Anil Kumar Pandey",
+    "Matthias Rupp",
+    "Wolfram Teetz",
+    "Stefan Brandmaier",
+    "Ahmed Abdelaziz",
+    "Volodymyr V. Prokopenko",
+    "Vsevolod Yu. Tanchuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396519787",
+   "doi": "10.1093/nar/gkae300",
+   "title": "SwissDock 2024: major enhancements for small-molecule docking with Attracting Cavities and AutoDock Vina",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marine Bugnon",
+    "Ute F. Röhrig",
+    "Mathilde Goullieux",
+    "Marta A. S. Perez",
+    "Antoine Daina",
+    "Olivier Alain Michielin",
+    "Vincent Zoete"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410138957",
+   "doi": "10.1093/nar/gkaf377",
+   "title": "Proteins Plus: a publicly available resource for protein structure mining",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christiane Ehrt",
+    "Thorben Schulze",
+    "Joel Graef",
+    "Konrad Diedrich",
+    "Jonathan Pletzer-Zelgert",
+    "Matthias Rarey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155741020",
+   "doi": "10.1007/s11030-006-9041-5",
+   "title": "Cheminformatics analysis and learning in a data pipelining environment",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Moises Hassan",
+    "Robert D. Brown",
+    "Shikha Varma‐O'Brien",
+    "David O. Williams Rogers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048674038",
+   "doi": "10.1021/acs.chemrestox.0c00224",
+   "title": "GLORYx: Prediction of the Metabolites Resulting from Phase 1 and Phase 2 Biotransformations of Xenobiotics",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christina de Bruyn Kops",
+    "Martin Šícho",
+    "Angelica Mazzolari",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2946720642",
+   "doi": "10.1109/icsa-c.2019.00041",
+   "title": "Microservices in Industry: Insights into Technologies, Characteristics, and Software Quality",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Justus Bogner",
+    "Jonas Fritzsch",
+    "Stefan Wagner",
+    "Alfréd Zimmermann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2971690321",
+   "doi": "10.1093/bioinformatics/btz695",
+   "title": "NERDD: a web portal providing access to in silico tools for drug discovery",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Conrad Stork",
+    "Gerd Embruch",
+    "Martin Šícho",
+    "Christina de Bruyn Kops",
+    "Ya Chen",
+    "Daniel Svozil",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950863675",
+   "doi": "10.3389/fchem.2019.00402",
+   "title": "GLORY: Generator of the Structures of Likely Cytochrome P450 Metabolites Based on Predicted Sites of Metabolism",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christina de Bruyn Kops",
+    "Conrad Stork",
+    "Martin Šícho",
+    "Nikolay T. Kochev",
+    "Daniel Svozil",
+    "Nina Jeliazkova",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198581111",
+   "doi": "10.1016/j.bmc.2021.116388",
+   "title": "CYPlebrity: Machine learning models for the prediction of inhibitors of cytochrome P450 enzymes",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Wojciech Płonka",
+    "Conrad Stork",
+    "Martin Šícho",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3191994921",
+   "doi": "10.3390/molecules26154678",
+   "title": "CYPstrate: A Set of Machine Learning Models for the Accurate Classification of Cytochrome P450 Enzyme Substrates and Non-Substrates",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Malte Holmer",
+    "Christina de Bruyn Kops",
+    "Conrad Stork",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414419883",
+   "doi": "10.1186/s13321-025-01094-1",
+   "title": "Cheminformatics Microservice V3: a web portal for chemical structure manipulation and analysis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kohulan Rajan",
+    "V Chandrasekhar",
+    "Nisha Sharma",
+    "Sri Ram Sagar Kanakam",
+    "Felix Bänsch",
+    "Christoph Steinbeck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112905768",
+   "doi": "10.1021/acs.chemrestox.0c00253",
+   "title": "Skin Doctor CP: Conformal Prediction of the Skin Sensitization Potential of Small Organic Molecules",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anke Wilm",
+    "Ulf Norinder",
+    "M. Isabel Agea",
+    "Christina de Bruyn Kops",
+    "Conrad Stork",
+    "Jochen Kühnl",
+    "Johannes Kirchmair"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3189042957",
+   "doi": "10.1016/j.ailsci.2021.100007",
+   "title": "Computational prediction of frequent hitters in target-based and cell-based assays",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Conrad Stork",
+    "Neann Mathai",
+    "Johannes Kirchmair"
+   ]
+  }
+ ]
+}

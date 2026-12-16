@@ -1,0 +1,1510 @@
+{
+ "doi": "10.1016/j.patter.2026.101638",
+ "key": "10.1016_j.patter.2026.101638",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "Disentangling batch effects and biological signals across conditions in single-cell transcriptome",
+ "publication_date": "2026-08-19",
+ "authors": [
+  "Shunta Sakaguchi",
+  "Masato Tsutsumi",
+  "Kentaro Nishi",
+  "Honda Naoki"
+ ],
+ "openalex_id": "https://openalex.org/W7203795524",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13674314",
+ "words": 10667,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1. Griffiths J.A., Scialdone A., Marioni J.C. Using single-cell genomics to understand developmental processes and cell fate decisions. Mol. Syst. Biol. 2018;14 doi: 10.15252/msb.20178046.",
+   "doi": ""
+  },
+  {
+   "id": "bib2",
+   "text": "2. Zhao M., Jiang J., Zhao M., Chang C., Wu H., Lu Q. The Application of Single-Cell RNA Sequencing in Studies of Autoimmune Diseases: a Comprehensive Review. Clin. Rev. Allergy Immunol. 2021;60:68–86. doi: 10.1007/s12016-020-08813-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib3",
+   "text": "3. Suvà M.L., Tirosh I. Single-Cell RNA Sequencing in Cancer: Lessons Learned and Emerging Challenges. Mol. Cell. 2019;75:7–12. doi: 10.1016/j.molcel.2019.05.003.",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4. Regev A., Teichmann S.A., Lander E.S., Amit I., Benoist C., Birney E., Bodenmiller B., Campbell P., Carninci P., Clatworthy M., et al. The Human Cell Atlas. eLife. 2017;6 doi: 10.7554/eLife.27041.",
+   "doi": ""
+  },
+  {
+   "id": "bib5",
+   "text": "5. Yao Z., van Velthoven C.T.J., Kunst M., Zhang M., McMillen D., Lee C., Jung W., Goldy J., Abdelhak A., Aitken M., et al. A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain. Nature. 2023;624:317–332. doi: 10.1038/s41586-023-06812-z.",
+   "doi": ""
+  },
+  {
+   "id": "bib6",
+   "text": "6. Goh W.W.B., Yong C.H., Wong L. Are batch effects still relevant in the age of big data? Trends Biotechnol. 2022;40:1029–1040. doi: 10.1016/j.tibtech.2022.02.005.",
+   "doi": ""
+  },
+  {
+   "id": "bib7",
+   "text": "7. Stuart T., Butler A., Hoffman P., Hafemeister C., Papalexi E., Mauck W.M., Hao Y., Stoeckius M., Smibert P., Satija R. Comprehensive Integration of Single-Cell Data. Cell. 2019;177:1888–1902.e21. doi: 10.1016/j.cell.2019.05.031.",
+   "doi": ""
+  },
+  {
+   "id": "bib8",
+   "text": "8. Hao Y., Hao S., Andersen-Nissen E., Mauck W.M., Zheng S., Butler A., Lee M.J., Wilk A.J., Darby C., Zager M., et al. Integrated analysis of multimodal single-cell data. Cell. 2021;184:3573–3587.e29. doi: 10.1016/j.cell.2021.04.048.",
+   "doi": ""
+  },
+  {
+   "id": "bib9",
+   "text": "9. Korsunsky I., Millard N., Fan J., Slowikowski K., Zhang F., Wei K., Baglaenko Y., Brenner M., Loh P.r., Raychaudhuri S. Fast, sensitive and accurate integration of single-cell data with Harmony. Nat. Methods. 2019;16:1289–1296. doi: 10.1038/s41592-019-0619-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib10",
+   "text": "10. Chen W., Zhang S., Williams J., Ju B., Shaner B., Easton J., Wu G., Chen X. A comparison of methods accounting for batch effects in differential expression analysis of UMI count based single cell RNA sequencing. Comput. Struct. Biotechnol. J. 2020;18:861–873. doi: 10.1016/j.csbj.2020.03.026.",
+   "doi": ""
+  },
+  {
+   "id": "bib11",
+   "text": "11. Lopez R., Regier J., Cole M.B., Jordan M.I., Yosef N. Deep generative modeling for single-cell transcriptomics. Nat. Methods. 2018;15:1053–1058. doi: 10.1038/s41592-018-0229-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib12",
+   "text": "12. Weinberger E., Lopez R., Huetter J.C., Regev A. Proceedings of the 17th Machine Learning in Computational Biology meeting. PMLR; 2022. Disentangling shared and group-specific variations in single-cell transcriptomics data with multiGroupVI; pp. 16–32.",
+   "doi": ""
+  },
+  {
+   "id": "bib13",
+   "text": "13. La Manno G., Soldatov R., Zeisel A., Braun E., Hochgerner H., Petukhov V., Lidschreiber K., Kastriti M.E., Lönnerberg P., Furlan A., et al. RNA velocity of single cells. Nature. 2018;560:494–498. doi: 10.1038/s41586-018-0414-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib14",
+   "text": "14. Tsutsumi M., Saito N., Koyabu D., Furusawa C. A deep learning approach for morphological feature extraction based on variational auto-encoder: an application to mandible shape. npj Syst. Biol. Appl. 2023;9:30. doi: 10.1038/s41540-023-00293-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib15",
+   "text": "15. Li Y., Lin Y., Hu P., Peng D., Luo H., Peng X. Single-Cell RNA-Seq Debiased Clustering via Batch Effect Disentanglement. IEEE Trans. Neural Netw. Learn. Syst. 2024;35:11371–11381. doi: 10.1109/TNNLS.2023.3260003.",
+   "doi": ""
+  },
+  {
+   "id": "bib16",
+   "text": "16. Lotfollahi M., Naghipourfar M., Luecken M.D., Khajavi M., Büttner M., Wagenstetter M., Avsec Ž., Gayoso A., Yosef N., Interlandi M., et al. Mapping single-cell data to reference atlases by transfer learning. Nat. Biotechnol. 2022;40:121–130. doi: 10.1038/s41587-021-01001-7.",
+   "doi": ""
+  },
+  {
+   "id": "bib17",
+   "text": "17. Hrovatin K., Bastidas-Ponce A., Bakhti M., Zappia L., Büttner M., Salinno C., Sterr M., Böttcher A., Migliorini A., Lickert H., Theis F.J. Delineating mouse β-cell identity during lifetime and in diabetes with a single cell atlas. Nat. Metab. 2023;5:1615–1637. doi: 10.1038/s42255-023-00876-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib18",
+   "text": "18. Salinno C., Büttner M., Cota P., Tritschler S., Tarquis-Medina M., Bastidas-Ponce A., Scheibner K., Burtscher I., Böttcher A., Theis F.J., et al. CD81 marks immature and dedifferentiated pancreatic β-cells. Mol. Metab. 2021;49 doi: 10.1016/j.molmet.2021.101188.",
+   "doi": ""
+  },
+  {
+   "id": "bib19",
+   "text": "19. Thompson P.J., Shah A., Ntranos V., Van Gool F., Atkinson M., Bhushan A. Targeted Elimination of Senescent Beta Cells Prevents Type 1 Diabetes. Cell Metab. 2019;29:1045–1060.e10. doi: 10.1016/j.cmet.2019.01.021.",
+   "doi": ""
+  },
+  {
+   "id": "bib20",
+   "text": "20. Lee H., Lee Y.S., Harenda Q., Pietrzak S., Oktay H.Z., Schreiber S., Liao Y., Sonthalia S., Ciecko A.E., Chen Y.G., et al. Beta Cell Dedifferentiation Induced by IRE1α Deletion Prevents Type 1 Diabetes. Cell Metab. 2020;31:822–836.e5. doi: 10.1016/j.cmet.2020.03.002.",
+   "doi": ""
+  },
+  {
+   "id": "bib21",
+   "text": "21. Oppenländer L., Palit S., Stemmer K., Greisle T., Sterr M., Salinno C., Bastidas-Ponce A., Feuchtinger A., Böttcher A., Lickert H., et al. Vertical sleeve gastrectomy triggers fast β-cell recovery upon overt diabetes. Mol. Metab. 2021;54 doi: 10.1016/j.molmet.2021.101330.",
+   "doi": ""
+  },
+  {
+   "id": "bib22",
+   "text": "22. Marquina-Sanchez B., Fortelny N., Farlik M., Vieira A., Collombat P., Bock C., Kubicek S. Single-cell RNA-seq with spike-in cells enables accurate quantification of cell-specific drug effects in pancreatic islets. Genome Biol. 2020;21:106. doi: 10.1186/s13059-020-02006-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib23",
+   "text": "23. Sakaguchi N., Kashiwamura S., Kimoto M., Thalmann P., Melchers F. B lymphocyte lineage-restricted expression of mb-1, a gene with CD3-like structural properties. EMBO J. 1988;7:3457–3464. doi: 10.1002/j.1460-2075.1988.tb03220.x.",
+   "doi": ""
+  },
+  {
+   "id": "bib24",
+   "text": "24. Nadler L.M., Anderson K.C., Marti G., Bates M., Park E., Daley J.F., Schlossman S.F. B4, a human B lymphocyte-associated antigen expressed on normal, mitogen-activated, and malignant B lymphocytes. J. Immunol. 1983;131:244–250. doi: 10.4049/jimmunol.131.1.244.",
+   "doi": ""
+  },
+  {
+   "id": "bib25",
+   "text": "25. Tedder T.F., Klejman G., Disteche C.M., Adler D.A., Schlossman S.F., Saito H. Cloning of a complementary DNA encoding a new mouse B lymphocyte differentiation antigen, homologous to the human B1 (CD20) antigen, and localization of the gene to chromosome 19. J. Immunol. 1988;141:4388–4394. doi: 10.4049/jimmunol.141.12.4388.",
+   "doi": ""
+  },
+  {
+   "id": "bib26",
+   "text": "26. Gold D.P., Puck J.M., Pettey C.L., Cho M., Coligan J., Woody J.N., Terhorst C. Isolation of cDNA clones encoding the 20K non-glycosylated polypeptide chain of the human T-cell receptor/T3 complex. Nature. 1986;321:431–434. doi: 10.1038/321431a0.",
+   "doi": ""
+  },
+  {
+   "id": "bib27",
+   "text": "27. van den Elsen P., Shepley B.A., Cho M., Terhorst C. Isolation and characterization of a cDNA clone encoding the murine homologue of the human 20K T3/T-cell receptor glycoprotein. Nature. 1985;314:542–544. doi: 10.1038/314542a0.",
+   "doi": ""
+  },
+  {
+   "id": "bib28",
+   "text": "28. Sanderson R.D., Lalor P., Bernfield M. B lymphocytes express and lose syndecan at specific stages of differentiation. Cell Regul. 1989;1:27–35. doi: 10.1091/mbc.1.1.27.",
+   "doi": ""
+  },
+  {
+   "id": "bib29",
+   "text": "29. Reimold A.M., Ponath P.D., Li Y.S., Hardy R.R., David C.S., Strominger J.L., Glimcher L.H. Transcription factor B cell lineage-specific activator protein regulates the gene for human X-box binding protein 1. J. Exp. Med. 1996;183:393–401. doi: 10.1084/jem.183.2.393.",
+   "doi": ""
+  },
+  {
+   "id": "bib30",
+   "text": "30. Brockdorff N., Ashworth A., Kay G.F., Cooper P., Smith S., McCabe V.M., Norris D.P., Penny G.D., Patel D., Rastan S. Conservation of position and exclusive expression of mouse Xist from the inactive X chromosome. Nature. 1991;351:329–331. doi: 10.1038/351329a0.",
+   "doi": ""
+  },
+  {
+   "id": "bib31",
+   "text": "31. Richardson S.J., Rodriguez-Calvo T., Gerling I.C., Mathews C.E., Kaddis J.S., Russell M.A., Zeissler M., Leete P., Krogvold L., Dahl-Jørgensen K., et al. Islet cell hyperexpression of HLA class I antigens: a defining feature in type 1 diabetes. Diabetologia. 2016;59:2448–2458. doi: 10.1007/s00125-016-4067-4.",
+   "doi": ""
+  },
+  {
+   "id": "bib32",
+   "text": "32. Kim-Muller J.Y., Fan J., Kim Y.J.R., Lee S.A., Ishida E., Blaner W.S., Accili D. Aldehyde dehydrogenase 1a3 defines a subset of failing pancreatic β cells in diabetic mice. Nat. Commun. 2016;7 doi: 10.1038/ncomms12631.",
+   "doi": ""
+  },
+  {
+   "id": "bib33",
+   "text": "33. Kuo T., Damle M., González B.J., Egli D., Lazar M.A., Accili D. Induction of α cell-restricted Gc in dedifferentiating β cells contributes to stress-induced β cell dysfunction. JCI Insight. 2019;4 doi: 10.1172/jci.insight.128351.",
+   "doi": ""
+  },
+  {
+   "id": "bib34",
+   "text": "34. Lavine J.A., Raess P.W., Stapleton D.S., Rabaglia M.E., Suhonen J.I., Schueler K.L., Koltes J.E., Dawson J.A., Yandell B.S., Samuelson L.C., et al. Cholecystokinin Is Up-Regulated in Obese Mouse Islets and Expands β-Cell Mass by Increasing β-Cell Survival. Endocrinology. 2010;151:3577–3588. doi: 10.1210/en.2010-0233.",
+   "doi": ""
+  },
+  {
+   "id": "bib35",
+   "text": "35. Dahan T., Ziv O., Horwitz E., Zemmour H., Lavi J., Swisa A., Leibowitz G., Ashcroft F.M., In’t Veld P., Glaser B., Dor Y. Pancreatic β-Cells Express the Fetal Islet Hormone Gastrin in Rodent and Human Diabetes. Diabetes. 2016;66:426–436. doi: 10.2337/db16-0641.",
+   "doi": ""
+  },
+  {
+   "id": "bib36",
+   "text": "36. Quattrin T., Mastrandrea L.D., Walker L.S.K. Type 1 diabetes. Lancet. 2023;401:2149–2162. doi: 10.1016/S0140-6736(23)00223-4.",
+   "doi": ""
+  },
+  {
+   "id": "bib37",
+   "text": "37. Nigi L., Brusco N., Grieco G.E., Licata G., Krogvold L., Marselli L., Gysemans C., Overbergh L., Marchetti P., Mathieu C., et al. Pancreatic Alpha-Cells Contribute Together With Beta-Cells to CXCL10 Expression in Type 1 Diabetes. Front. Endocrinol. 2020;11 doi: 10.3389/fendo.2020.00630.",
+   "doi": ""
+  },
+  {
+   "id": "bib38",
+   "text": "38. Luecken M.D., Büttner M., Chaichoompu K., Danese A., Interlandi M., Mueller M.F., Strobl D.C., Zappia L., Dugas M., Colomé-Tatché M., Theis F.J. Benchmarking atlas-level data integration in single-cell genomics. Nat. Methods. 2022;19:41–50. doi: 10.1038/s41592-021-01336-8.",
+   "doi": ""
+  },
+  {
+   "id": "bib39",
+   "text": "39. Gabitto M.I., Travaglini K.J., Rachleff V.M., Kaplan E.S., Long B., Ariza J., Ding Y., Mahoney J.T., Dee N., Goldy J., et al. Integrated multimodal cell atlas of Alzheimer’s disease. Nat. Neurosci. 2024;27:2366–2383. doi: 10.1038/s41593-024-01774-5.",
+   "doi": ""
+  },
+  {
+   "id": "bib40",
+   "text": "40. Pijuan-Sala B., Griffiths J.A., Guibentif C., Hiscock T.W., Jawaid W., Calero-Nieto F.J., Mulas C., Ibarra-Soria X., Tyser R.C.V., Ho D.L.L., et al. A single-cell molecular map of mouse gastrulation and early organogenesis. Nature. 2019;566:490–495. doi: 10.1038/s41586-019-0933-9.",
+   "doi": ""
+  },
+  {
+   "id": "bib41",
+   "text": "41. Bergen V., Lange M., Peidli S., Wolf F.A., Theis F.J. Generalizing RNA velocity to transient cell states through dynamical modeling. Nat. Biotechnol. 2020;38:1408–1414. doi: 10.1038/s41587-020-0591-3.",
+   "doi": ""
+  },
+  {
+   "id": "bib42",
+   "text": "42. Paszke A., Gross S., Massa F., Lerer A., Bradbury J., Chanan G., Killeen T., Lin Z., Gimelshein N., Antiga L., et al. Vol. 32. Curran Associates, Inc; 2019. PyTorch: An Imperative Style, High-Performance Deep Learning Library. (Advances in Neural Information Processing Systems).",
+   "doi": ""
+  },
+  {
+   "id": "bib43",
+   "text": "43. Hafemeister C., Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20:296. doi: 10.1186/s13059-019-1874-1.",
+   "doi": ""
+  },
+  {
+   "id": "bib44",
+   "text": "44. Zappia L., Phipson B., Oshlack A. Splatter: simulation of single-cell RNA sequencing data. Genome Biol. 2017;18:174. doi: 10.1186/s13059-017-1305-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib45",
+   "text": "45. Finak G., McDavid A., Yajima M., Deng J., Gersuk V., Shalek A.K., Slichter C.K., Miller H.W., McElrath M.J., Prlic M., et al. MAST: a flexible statistical framework for assessing transcriptional changes and characterizing heterogeneity in single-cell RNA sequencing data. Genome Biol. 2015;16:278. doi: 10.1186/s13059-015-0844-5.",
+   "doi": ""
+  },
+  {
+   "id": "bib46",
+   "text": "46. Raudvere U., Kolberg L., Kuzmin I., Arak T., Adler P., Peterson H., Vilo J. g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Res. 2019;47:W191–W198. doi: 10.1093/nar/gkz369.",
+   "doi": ""
+  },
+  {
+   "id": "bib47",
+   "text": "47. Sakaguchi, S., Tsutsumi, M., Nishi, K., and Naoki, H. (2026). Resource for “Disentanglement of batch effects and biological signals across conditions in the single-cell transcriptome”. Zenodo. 10.5281/zenodo.20151245.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101638_bib1",
+   "doi": "10.15252/msb.20178046",
+   "author": "Griffiths",
+   "year": "2018",
+   "title": "Using single-cell genomics to understand developmental processes and cell fate decisions",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101638_bib2",
+   "doi": "10.1007/s12016-020-08813-6",
+   "author": "Zhao",
+   "year": "2021",
+   "title": "The Application of Single-Cell RNA Sequencing in Studies of Autoimmune Diseases: a Comprehensive Review",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101638_bib3",
+   "doi": "10.1016/j.molcel.2019.05.003",
+   "author": "Suvà",
+   "year": "2019",
+   "title": "Single-Cell RNA Sequencing in Cancer: Lessons Learned and Emerging Challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101638_bib4",
+   "doi": "10.7554/elife.27041",
+   "author": "Regev",
+   "year": "2017",
+   "title": "The Human Cell Atlas",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101638_bib5",
+   "doi": "10.1038/s41586-023-06812-z",
+   "author": "Yao",
+   "year": "2023",
+   "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101638_bib6",
+   "doi": "10.1016/j.tibtech.2022.02.005",
+   "author": "Goh",
+   "year": "2022",
+   "title": "Are batch effects still relevant in the age of big data?",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101638_bib7",
+   "doi": "10.1016/j.cell.2019.05.031",
+   "author": "Stuart",
+   "year": "2019",
+   "title": "Comprehensive Integration of Single-Cell Data",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101638_bib8",
+   "doi": "10.1016/j.cell.2021.04.048",
+   "author": "Hao",
+   "year": "2021",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101638_bib9",
+   "doi": "10.1038/s41592-019-0619-0",
+   "author": "Korsunsky",
+   "year": "2019",
+   "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101638_bib10",
+   "doi": "10.1016/j.csbj.2020.03.026",
+   "author": "Chen",
+   "year": "2020",
+   "title": "A comparison of methods accounting for batch effects in differential expression analysis of UMI count based single cell RNA sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101638_bib11",
+   "doi": "10.1038/s41592-018-0229-2",
+   "author": "Lopez",
+   "year": "2018",
+   "title": "Deep generative modeling for single-cell transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101638_bib12",
+   "doi": "",
+   "author": "Weinberger",
+   "year": "2022",
+   "title": "Disentangling shared and group-specific variations in single-cell transcriptomics data with multiGroupVI",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101638_bib13",
+   "doi": "10.1038/s41586-018-0414-6",
+   "author": "La Manno",
+   "year": "2018",
+   "title": "RNA velocity of single cells",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101638_bib14",
+   "doi": "10.1038/s41540-023-00293-6",
+   "author": "Tsutsumi",
+   "year": "2023",
+   "title": "A deep learning approach for morphological feature extraction based on variational auto-encoder: an application to mandible shape",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101638_bib15",
+   "doi": "10.1109/tnnls.2023.3260003",
+   "author": "Li",
+   "year": "2024",
+   "title": "Single-Cell RNA-Seq Debiased Clustering via Batch Effect Disentanglement",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101638_bib16",
+   "doi": "10.1038/s41587-021-01001-7",
+   "author": "Lotfollahi",
+   "year": "2022",
+   "title": "Mapping single-cell data to reference atlases by transfer learning",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101638_bib17",
+   "doi": "10.1038/s42255-023-00876-x",
+   "author": "Hrovatin",
+   "year": "2023",
+   "title": "Delineating mouse β-cell identity during lifetime and in diabetes with a single cell atlas",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101638_bib18",
+   "doi": "10.1016/j.molmet.2021.101188",
+   "author": "Salinno",
+   "year": "2021",
+   "title": "CD81 marks immature and dedifferentiated pancreatic β-cells",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101638_bib19",
+   "doi": "10.1016/j.cmet.2019.01.021",
+   "author": "Thompson",
+   "year": "2019",
+   "title": "Targeted Elimination of Senescent Beta Cells Prevents Type 1 Diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101638_bib20",
+   "doi": "10.1016/j.cmet.2020.03.002",
+   "author": "Lee",
+   "year": "2020",
+   "title": "Beta Cell Dedifferentiation Induced by IRE1α Deletion Prevents Type 1 Diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101638_bib21",
+   "doi": "10.1016/j.molmet.2021.101330",
+   "author": "Oppenländer",
+   "year": "2021",
+   "title": "Vertical sleeve gastrectomy triggers fast β-cell recovery upon overt diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101638_bib22",
+   "doi": "10.1186/s13059-020-02006-2",
+   "author": "Marquina-Sanchez",
+   "year": "2020",
+   "title": "Single-cell RNA-seq with spike-in cells enables accurate quantification of cell-specific drug effects in pancreatic islets",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101638_bib23",
+   "doi": "10.1002/j.1460-2075.1988.tb03220.x",
+   "author": "Sakaguchi",
+   "year": "1988",
+   "title": "B lymphocyte lineage-restricted expression of mb-1, a gene with CD3-like structural properties",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101638_bib24",
+   "doi": "10.4049/jimmunol.131.1.244",
+   "author": "Nadler",
+   "year": "1983",
+   "title": "B4, a human B lymphocyte-associated antigen expressed on normal, mitogen-activated, and malignant B lymphocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101638_bib25",
+   "doi": "10.4049/jimmunol.141.12.4388",
+   "author": "Tedder",
+   "year": "1988",
+   "title": "Cloning of a complementary DNA encoding a new mouse B lymphocyte differentiation antigen, homologous to the human B1 (CD20) antigen, and localization of the gene to chromosome 19",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101638_bib26",
+   "doi": "10.1038/321431a0",
+   "author": "Gold",
+   "year": "1986",
+   "title": "Isolation of cDNA clones encoding the 20K non-glycosylated polypeptide chain of the human T-cell receptor/T3 complex",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101638_bib27",
+   "doi": "10.1038/314542a0",
+   "author": "van den Elsen",
+   "year": "1985",
+   "title": "Isolation and characterization of a cDNA clone encoding the murine homologue of the human 20K T3/T-cell receptor glycoprotein",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101638_bib28",
+   "doi": "10.1091/mbc.1.1.27",
+   "author": "Sanderson",
+   "year": "1989",
+   "title": "B lymphocytes express and lose syndecan at specific stages of differentiation",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101638_bib29",
+   "doi": "10.1084/jem.183.2.393",
+   "author": "Reimold",
+   "year": "1996",
+   "title": "Transcription factor B cell lineage-specific activator protein regulates the gene for human X-box binding protein 1",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101638_bib30",
+   "doi": "10.1038/351329a0",
+   "author": "Brockdorff",
+   "year": "1991",
+   "title": "Conservation of position and exclusive expression of mouse Xist from the inactive X chromosome",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101638_bib31",
+   "doi": "10.1007/s00125-016-4067-4",
+   "author": "Richardson",
+   "year": "2016",
+   "title": "Islet cell hyperexpression of HLA class I antigens: a defining feature in type 1 diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101638_bib32",
+   "doi": "10.1038/ncomms12631",
+   "author": "Kim-Muller",
+   "year": "2016",
+   "title": "Aldehyde dehydrogenase 1a3 defines a subset of failing pancreatic β cells in diabetic mice",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101638_bib33",
+   "doi": "10.1172/jci.insight.128351",
+   "author": "Kuo",
+   "year": "2019",
+   "title": "Induction of α cell-restricted Gc in dedifferentiating β cells contributes to stress-induced β cell dysfunction",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101638_bib34",
+   "doi": "10.1210/en.2010-0233",
+   "author": "Lavine",
+   "year": "2010",
+   "title": "Cholecystokinin Is Up-Regulated in Obese Mouse Islets and Expands β-Cell Mass by Increasing β-Cell Survival",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101638_bib35",
+   "doi": "10.2337/db16-0641",
+   "author": "Dahan",
+   "year": "2016",
+   "title": "Pancreatic β-Cells Express the Fetal Islet Hormone Gastrin in Rodent and Human Diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101638_bib36",
+   "doi": "10.1016/s0140-6736(23)00223-4",
+   "author": "Quattrin",
+   "year": "2023",
+   "title": "Type 1 diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101638_bib37",
+   "doi": "10.3389/fendo.2020.00630",
+   "author": "Nigi",
+   "year": "2020",
+   "title": "Pancreatic Alpha-Cells Contribute Together With Beta-Cells to CXCL10 Expression in Type 1 Diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101638_bib38",
+   "doi": "10.1038/s41592-021-01336-8",
+   "author": "Luecken",
+   "year": "2022",
+   "title": "Benchmarking atlas-level data integration in single-cell genomics",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.patter.2026.101638_bib39",
+   "doi": "10.1038/s41593-024-01774-5",
+   "author": "Gabitto",
+   "year": "2024",
+   "title": "Integrated multimodal cell atlas of Alzheimer’s disease",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.patter.2026.101638_bib40",
+   "doi": "10.1038/s41586-019-0933-9",
+   "author": "Pijuan-Sala",
+   "year": "2019",
+   "title": "A single-cell molecular map of mouse gastrulation and early organogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.patter.2026.101638_bib41",
+   "doi": "10.1038/s41587-020-0591-3",
+   "author": "Bergen",
+   "year": "2020",
+   "title": "Generalizing RNA velocity to transient cell states through dynamical modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.patter.2026.101638_bib42",
+   "doi": "",
+   "author": "Paszke",
+   "year": "2019",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.patter.2026.101638_bib43",
+   "doi": "10.1186/s13059-019-1874-1",
+   "author": "Hafemeister",
+   "year": "2019",
+   "title": "Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.patter.2026.101638_bib44",
+   "doi": "10.1186/s13059-017-1305-0",
+   "author": "Zappia",
+   "year": "2017",
+   "title": "Splatter: simulation of single-cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.patter.2026.101638_bib45",
+   "doi": "10.1186/s13059-015-0844-5",
+   "author": "Finak",
+   "year": "2015",
+   "title": "MAST: a flexible statistical framework for assessing transcriptional changes and characterizing heterogeneity in single-cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.patter.2026.101638_bib46",
+   "doi": "10.1093/nar/gkz369",
+   "author": "Raudvere",
+   "year": "2019",
+   "title": "g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update)",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.patter.2026.101638_bib47",
+   "doi": "10.1101/2025.04.10.648296",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sakaguchi, S., Tsutsumi, M., Nishi, K., and Naoki, H. (2026). Resource for “Disentanglement of batch effects and biological signals across conditions in the single-cell transcriptome”. Zenodo. https://doi.org/10.5281/zenodo.20151245."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2970971581",
+   "doi": "10.48550/arxiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Adam Paszke",
+    "Sam Gross",
+    "Francisco Massa",
+    "Adam K. Lerer",
+    "James Bradbury",
+    "Gregory Chanan",
+    "Trevor Killeen",
+    "Zeming Lin",
+    "Natalia E. Gimelshein",
+    "Luca Antiga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164692211",
+   "doi": "10.1016/j.cell.2021.04.048",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Stephanie Hao",
+    "Erica Andersen‐Nissen",
+    "William M. Mauck",
+    "Shiwei Zheng",
+    "Andrew Butler",
+    "Madeline J. Lee",
+    "Aaron J. Wilk",
+    "Charlotte A. Darby",
+    "Michael A. Zager"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949177718",
+   "doi": "10.1016/j.cell.2019.05.031",
+   "title": "Comprehensive Integration of Single-Cell Data",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tim Stuart",
+    "Andrew Butler",
+    "Paul Hoffman",
+    "Christoph Hafemeister",
+    "Efthymia Papalexi",
+    "William M. Mauck",
+    "Yuhan Hao",
+    "Marlon Stoeckius",
+    "Peter Smibert",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984472267",
+   "doi": "10.1038/s41592-019-0619-0",
+   "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ilya Korsunsky",
+    "Nghia Millard",
+    "Jean Fan",
+    "Kamil Slowikowski",
+    "Fan Zhang",
+    "Kevin Wei",
+    "Yuriy Baglaenko",
+    "Michael B. Brenner",
+    "Po‐Ru Loh",
+    "Soumya Raychaudhuri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944545583",
+   "doi": "10.1093/nar/gkz369",
+   "title": "g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update)",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Uku Raudvere",
+    "Liis Kolberg",
+    "Ivan Kuzmin",
+    "Tambet Arak",
+    "Priit Adler",
+    "Hedi Peterson",
+    "Jaak Vilo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2997280954",
+   "doi": "10.1186/s13059-019-1874-1",
+   "title": "Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christoph Hafemeister",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766437506",
+   "doi": "10.1038/s41586-018-0414-6",
+   "title": "RNA velocity of single cells",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gioele La Manno",
+    "Ruslan Soldatov",
+    "Amit Zeisel",
+    "Emelie Braun",
+    "Hannah Hochgerner",
+    "Viktor Petukhov",
+    "Katja Lidschreiber",
+    "Maria Eleni Kastriti",
+    "Peter Lönnerberg",
+    "Alessandro Furlan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950993016",
+   "doi": "10.1186/s13059-019-1727-y",
+   "title": "Performance of neural network basecalling tools for Oxford Nanopore sequencing",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ryan R. Wick",
+    "Louise M. Judd",
+    "Kathryn E. Holt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2190545194",
+   "doi": "10.1186/s13059-015-0844-5",
+   "title": "MAST: a flexible statistical framework for assessing transcriptional changes and characterizing heterogeneity in single-cell RNA sequencing data",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Greg Finak",
+    "Andrew McDavid",
+    "Masanao Yajima",
+    "Jingyuan Deng",
+    "Vivian H. Gersuk",
+    "Alex K. Shalek",
+    "Chloe K. Slichter",
+    "Hannah W. Miller",
+    "M. Juliana McElrath",
+    "Martin Prlic"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901677030",
+   "doi": "10.1038/s41592-018-0229-2",
+   "title": "Deep generative modeling for single-cell transcriptomics",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Romain Lopez",
+    "Jeffrey Regier",
+    "Michael B. Cole",
+    "Michael I. Jordan",
+    "Nir Yosef"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3047141442",
+   "doi": "10.1038/s41587-020-0591-3",
+   "title": "Generalizing RNA velocity to transient cell states through dynamical modeling",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Volker Bergen",
+    "Marius Lange",
+    "Stefan Peidli",
+    "F. Alexander Wolf",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2612519453",
+   "doi": "10.7554/elife.27041",
+   "title": "The Human Cell Atlas",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aviv Regev",
+    "Sarah Amalia Teichmann",
+    "Eric S. Lander",
+    "Ido Amit",
+    "Christophe O. Benoist",
+    "Ewan Birney",
+    "Bernd Bodenmiller",
+    "Peter J. Campbell",
+    "P Carninci",
+    "Menna Ruth Clatworthy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225598893",
+   "doi": "10.1038/s41592-021-01336-8",
+   "title": "Benchmarking atlas-level data integration in single-cell genomics",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Malte D. Luecken",
+    "Maren Büttner",
+    "Kridsadakorn Chaichoompu",
+    "Anna Danese",
+    "Marta Interlandi",
+    "M. F. Mueller",
+    "Daniel C. Strobl",
+    "Luke Zappia",
+    "Martin Dugas",
+    "Maria Colomé‐Tatché"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389670555",
+   "doi": "10.1038/s41586-023-06812-z",
+   "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zizhen Yao",
+    "Cindy T. J. van Velthoven",
+    "Michael Kunst",
+    "Meng Zhang",
+    "Delissa McMillen",
+    "Changkyu Lee",
+    "Won Jung",
+    "Jeff Goldy",
+    "Aliya Abdelhak",
+    "Matthew Aitken"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2912272542",
+   "doi": "10.1038/s41586-019-0933-9",
+   "title": "A single-cell molecular map of mouse gastrulation and early organogenesis",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Blanca Pijuan-Sala",
+    "Jonathan A. Griffiths",
+    "Carolina Guibentif",
+    "Tom W. Hiscock",
+    "Wajid Jawaid",
+    "Fernando J. Calero‐Nieto",
+    "Carla Mulas",
+    "Ximena Ibarra-Soria",
+    "Richard C. V. Tyser",
+    "Debbie L. L. Ho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949067670",
+   "doi": "10.1186/s13059-017-1305-0",
+   "title": "Splatter: simulation of single-cell RNA sequencing data",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Luke Zappia",
+    "Belinda Phipson",
+    "Alicia Oshlack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968116524",
+   "doi": "10.1038/351329a0",
+   "title": "Conservation of position and exclusive expression of mouse Xist from the inactive X chromosome",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Neil Brockdorff",
+    "Alan Ashworth",
+    "Graham F. Kay",
+    "Penny Cooper",
+    "Sandy M. Smith",
+    "Veronica M. McCabe",
+    "Dominic P. Norris",
+    "Graeme D. Penny",
+    "Dipika V. Patel",
+    "Sohaila Rastan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196650609",
+   "doi": "10.1038/s41587-021-01001-7",
+   "title": "Mapping single-cell data to reference atlases by transfer learning",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Lotfollahi",
+    "Mohsen Naghipourfar",
+    "Malte D. Luecken",
+    "Matin Khajavi",
+    "Maren Büttner",
+    "Marco Wagenstetter",
+    "Žiga Avsec",
+    "Adam Gayoso",
+    "Nir Yosef",
+    "Marta Interlandi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403401644",
+   "doi": "10.1038/s41593-024-01774-5",
+   "title": "Integrated multimodal cell atlas of Alzheimer’s disease",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mariano I. Gabitto",
+    "Kyle J. Travaglini",
+    "Victoria M. Rachleff",
+    "Eitan S Kaplan",
+    "Brian Long",
+    "Jeanelle Ariza",
+    "Yi Ding",
+    "Joseph T. Mahoney",
+    "Nick Dee",
+    "Jeff Goldy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1548735291",
+   "doi": "10.4049/jimmunol.131.1.244",
+   "title": "B4, a human B lymphocyte-associated antigen expressed on normal, mitogen-activated, and malignant B lymphocytes.",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lee Marshall Nadler",
+    "Kenneth Carl Anderson",
+    "G Marti",
+    "M Bates",
+    "E Park",
+    "John F. Daley",
+    "Stuart F. Schlossman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2960029024",
+   "doi": "10.1016/j.molcel.2019.05.003",
+   "title": "Single-Cell RNA Sequencing in Cancer: Lessons Learned and Emerging Challenges",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mario L. Suvà",
+    "Itay Tirosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015714938",
+   "doi": "10.1091/mbc.1.1.27",
+   "title": "B lymphocytes express and lose syndecan at specific stages of differentiation.",
+   "year": 1989,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ralph D. Sanderson",
+    "Paul A. Lalor",
+    "Merton R. Bernfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2915779410",
+   "doi": "10.1016/j.cmet.2019.01.021",
+   "title": "Targeted Elimination of Senescent Beta Cells Prevents Type 1 Diabetes",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Peter J. Thompson",
+    "Ajit N. Shah",
+    "Vasilis Ntranos",
+    "Frédéric Van Gool",
+    "Mark A. Atkinson",
+    "Anil Bhushan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362602900",
+   "doi": "10.1016/s0140-6736(23)00223-4",
+   "title": "Type 1 diabetes",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Teresa Quattrin",
+    "Lucy D. Mastrandrea",
+    "Lucy S. K. Walker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2513957711",
+   "doi": "10.1007/s00125-016-4067-4",
+   "title": "Islet cell hyperexpression of HLA class I antigens: a defining feature in type 1 diabetes",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sarah J. Richardson",
+    "Teresa Rodriguez Calvo",
+    "Ivan Gerling",
+    "Clayton E. Mathews",
+    "John S. Kaddis",
+    "Mark A. Russell",
+    "Marie‐Louise Zeissler",
+    "Pia Leete",
+    "Lars Krogvold",
+    "Knut Dahl‐Jørgensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799523883",
+   "doi": "10.15252/msb.20178046",
+   "title": "Using single‐cell genomics to understand developmental processes and cell fate decisions",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jonathan A. Griffiths",
+    "Antonio Scialdone",
+    "John C. Marioni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1860326926",
+   "doi": "10.1002/j.1460-2075.1988.tb03220.x",
+   "title": "B lymphocyte lineage‐restricted expression of mb‐1, a gene with CD3‐like structural properties.",
+   "year": 1988,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nobuo Sakaguchi",
+    "Shin‐ichiro Kashiwamura",
+    "Masao Kimoto",
+    "Philipp Thalmann",
+    "Fritz Melchers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008492683",
+   "doi": "10.1084/jem.183.2.393",
+   "title": "Transcription factor B cell lineage-specific activator protein regulates the gene for human X-box binding protein 1.",
+   "year": 1996,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andreas M. Reimold",
+    "Paul D. Ponath",
+    "Y S Li",
+    "Richard R. Hardy",
+    "Chella S. David",
+    "Jack L. Strominger",
+    "Laurie H. Glimcher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2511574967",
+   "doi": "10.1038/ncomms12631",
+   "title": "Aldehyde dehydrogenase 1a3 defines a subset of failing pancreatic β cells in diabetic mice",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ja Young Kim-Muller",
+    "Jason Fan",
+    "Youngjung Rachel Kim",
+    "Seung‐Ah Lee",
+    "Emi Ishida",
+    "William S. Blaner",
+    "Domenico Accili"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081760133",
+   "doi": "10.1038/321431a0",
+   "title": "Isolation of cDNA clones encoding the 20K non-glycosylated polypeptide chain of the human T-cell receptor/T3 complex",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel P. Gold",
+    "Jennifer M. Puck",
+    "Carolyn L. Pettey",
+    "Mildred K. Cho",
+    "John E. Coligan",
+    "James N. Woody",
+    "Cox Terhorst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013062548",
+   "doi": "10.1016/j.cmet.2020.03.002",
+   "title": "Beta Cell Dedifferentiation Induced by IRE1α Deletion Prevents Type 1 Diabetes",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hugo Lee",
+    "Yong-Syu Lee",
+    "Quincy Eckert Harenda",
+    "Stefan Pietrzak",
+    "Hülya Zeynep Oktay",
+    "Sierra Schreiber",
+    "Yian Liao",
+    "Shreyash Sonthalia",
+    "Ashley E. Ciecko",
+    "Yi‐Guang Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386596811",
+   "doi": "10.1038/s42255-023-00876-x",
+   "title": "Delineating mouse β-cell identity during lifetime and in diabetes with a single cell atlas",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Karin Hrovatin",
+    "Aimée Bastidas-Ponce",
+    "Mostafa Bakhti",
+    "Luke Zappia",
+    "Maren Büttner",
+    "Ciro Salinno",
+    "Michael Sterr",
+    "Anika Böttcher",
+    "Adriana Migliorini",
+    "Heiko Lickert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220862992",
+   "doi": "10.1016/j.tibtech.2022.02.005",
+   "title": "Are batch effects still relevant in the age of big data?",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Wilson Wen Bin Goh",
+    "Chern Han Yong",
+    "Limsoon Wong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1578536091",
+   "doi": "10.4049/jimmunol.141.12.4388",
+   "title": "Cloning of a complementary DNA encoding a new mouse B lymphocyte differentiation antigen, homologous to the human B1 (CD20) antigen, and localization of the gene to chromosome 19.",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas F. Tedder",
+    "G Klejman",
+    "Christine M. Distèche",
+    "David A. Adler",
+    "Stuart F. Schlossman",
+    "Haruo Saito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042762503",
+   "doi": "10.1038/314542a0",
+   "title": "Isolation and characterization of a cDNA clone encoding the murine homologue of the human 20K T3/T-cell receptor glycoprotein",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter J. van den Elsen",
+    "Beth-Ann Shepley",
+    "Mildred K. Cho",
+    "Cox Terhorst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126819112",
+   "doi": "10.1016/j.molmet.2021.101188",
+   "title": "CD81 marks immature and dedifferentiated pancreatic β-cells",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ciro Salinno",
+    "Maren Büttner",
+    "Perla Cota",
+    "Sophie Tritschler",
+    "Marta Tarquis-Medina",
+    "Aimée Bastidas-Ponce",
+    "Katharina Scheibner",
+    "Ingo Burtscher",
+    "Anika Böttcher",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383301751",
+   "doi": "10.1038/s41540-023-00293-6",
+   "title": "A deep learning approach for morphological feature extraction based on variational auto-encoder: an application to mandible shape",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Masato Tsutsumi",
+    "Nen Saito",
+    "Daisuke B. Koyabu",
+    "Chikara Furusawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025507241",
+   "doi": "10.1210/en.2010-0233",
+   "title": "Cholecystokinin Is Up-Regulated in Obese Mouse Islets and Expands β-Cell Mass by Increasing β-Cell Survival",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeremy A. Lavine",
+    "Philipp W. Raess",
+    "Donald S. Stapleton",
+    "Mary E. Rabaglia",
+    "Joshua I. Suhonen",
+    "Kathryn L. Schueler",
+    "James Eugene Koltes",
+    "John Dawson",
+    "Brian S. Yandell",
+    "Linda C. Samuelson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2554644553",
+   "doi": "10.2337/db16-0641",
+   "title": "Pancreatic β-Cells Express the Fetal Islet Hormone Gastrin in Rodent and Human Diabetes",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tehila Dahan",
+    "Oren Ziv",
+    "E. Philip Horwitz",
+    "Hai Zemmour",
+    "Judith Lavi",
+    "Avital Swisa",
+    "Gil Leibowitz",
+    "Frances Mary Ashcroft",
+    "Pieter In 'T Veld",
+    "Benjamin Gläser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110547180",
+   "doi": "10.1007/s12016-020-08813-6",
+   "title": "The Application of Single-Cell RNA Sequencing in Studies of Autoimmune Diseases: a Comprehensive Review",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mingming Zhao",
+    "Jiao Jiang",
+    "Ming Zhao",
+    "Christopher Chang",
+    "Haijing Wu",
+    "Qianjin Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3022232494",
+   "doi": "10.1186/s13059-020-02006-2",
+   "title": "Single-cell RNA-seq with spike-in cells enables accurate quantification of cell-specific drug effects in pancreatic islets",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brenda Marquina-Sanchez",
+    "Nikolaus Fortelny",
+    "Matthias Farlik",
+    "Andhira Vieira",
+    "Patrick Collombat",
+    "Christoph Bock",
+    "Stefan Kubicek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317254710",
+   "doi": "10.1038/s41540-022-00264-3",
+   "title": "Position-dependent effects of RNA-binding proteins in the context of co-transcriptional splicing",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Timur Horn",
+    "Alison R Gosliga",
+    "Congxin Li",
+    "Mihaela Enculescu",
+    "Stefan Legewie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014125121",
+   "doi": "10.1016/j.csbj.2020.03.026",
+   "title": "A comparison of methods accounting for batch effects in differential expression analysis of UMI count based single cell RNA sequencing",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenan Chen",
+    "Silu Zhang",
+    "Justin Stephen Williams",
+    "Bensheng Ju",
+    "Bridget Shaner",
+    "John B. Easton",
+    "Gang Wu",
+    "Xiang 'Anthony' Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4361799767",
+   "doi": "10.1109/tnnls.2023.3260003",
+   "title": "Single-Cell RNA-Seq Debiased Clustering via Batch Effect Disentanglement",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yunfan Li",
+    "Yijie Lin",
+    "Peng Hu",
+    "Dezhong Peng",
+    "Han Luo",
+    "Xi Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3085800322",
+   "doi": "10.3389/fendo.2020.00630",
+   "title": "Pancreatic Alpha-Cells Contribute Together With Beta-Cells to CXCL10 Expression in Type 1 Diabetes",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laura Nigi",
+    "Noemi Brusco",
+    "Giuseppina Emanuela Grieco",
+    "Giada Licata",
+    "Lars Krogvold",
+    "Lorella Marselli",
+    "Conny A. Gysemans",
+    "Lut Overbergh",
+    "Piero Marchetti",
+    "Chantal Mathieu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2945901705",
+   "doi": "10.1172/jci.insight.128351",
+   "title": "Induction of α cell–restricted Gc in dedifferentiating β cells contributes to stress-induced β cell dysfunction",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Taiyi Kuo",
+    "Manashree Damle",
+    "Bryan J. González",
+    "Dieter M. Egli",
+    "Mitchell A. Lazar",
+    "Domenico Accili"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196692249",
+   "doi": "10.1016/j.molmet.2021.101330",
+   "title": "Vertical sleeve gastrectomy triggers fast β-cell recovery upon overt diabetes",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lena Oppenländer",
+    "Subarna Palit",
+    "Kerstin Stemmer",
+    "Tobias Greisle",
+    "Michael Sterr",
+    "Ciro Salinno",
+    "Aimée Bastidas-Ponce",
+    "Annette Feuchtinger",
+    "Anika Böttcher",
+    "Md Ansarullah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311830302",
+   "doi": "10.1101/2022.12.13.520349",
+   "title": "Disentangling shared and group-specific variations in single-cell transcriptomics data with multiGroupVI",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ethan Weinberger",
+    "Romain Lopez",
+    "Jan-Christian Hütter",
+    "Aviv Regev"
+   ]
+  }
+ ]
+}

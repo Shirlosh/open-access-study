@@ -1,0 +1,1573 @@
+{
+ "doi": "10.1016/j.tcsw.2026.100180",
+ "key": "10.1016_j.tcsw.2026.100180",
+ "field": "biology",
+ "journal": "Cell Surface",
+ "title": "Non-ergosterol lipid remodeling governs amphotericin B susceptibility via TOR–calcineurin signaling in Candida glabrata",
+ "publication_date": "2026-08-26",
+ "authors": [
+  "Mohit Kumar",
+  "Sonam Kumari",
+  "Mohd Wasi",
+  "Basharat Ali",
+  "Praveen Kumar",
+  "G. L. Sharma",
+  "Ashutosh Singh",
+  "Alessandra da Silva Dantas",
+  "Neil A. R. Gow",
+  "Naseem Akhtar Gaur",
+  "Rajendra Prasad"
+ ],
+ "openalex_id": "https://openalex.org/W7204251784",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13551935",
+ "words": 7686,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bb0005",
+   "text": "Ahmad S., Joseph L., Parker J.E., Asadzadeh M., Kelly S.L., Meis J.F., Khan Z. ERG6 and ERG2 are major targets conferring reduced susceptibility to amphotericin B in clinical Candida glabrata isolates in Kuwait. Antimicrob. Agents Chemother. 2019;63:e01900–e01918. doi: 10.1128/AAC.01900-18.",
+   "doi": ""
+  },
+  {
+   "id": "bb0010",
+   "text": "Alfatah Md., Bari V.K., Nahar A.S., Bijlani S., Ganesan K. Critical role for CaFEN1 and CaFEN12 of Candida albicans in cell wall integrity and biofilm formation. Sci. Rep. 2017;7 doi: 10.1038/srep40281.",
+   "doi": ""
+  },
+  {
+   "id": "bb0015",
+   "text": "Anderson T.M., Clay M.C., Cioffi A.G., Diaz K.A., Hisao G.S., Tuttle M.D., Nieuwkoop A.J., Comellas G., Maryum N., Wang S., Uno B.E., Wildeman E.L., Gonen T., Rienstra C.M., Burke M.D. Amphotericin forms an extramembranous and fungicidal sterol sponge. Nat. Chem. Biol. 2014;10:400–406. doi: 10.1038/nchembio.1496.",
+   "doi": ""
+  },
+  {
+   "id": "bb0020",
+   "text": "Aronova S., Wedaman K., Aronov P.A., Fontes K., Ramos K., Hammock B.D., Powers T. Regulation of ceramide biosynthesis by TOR complex 2. Cell Metab. 2008;7 doi: 10.1016/j.cmet.2007.11.015.",
+   "doi": ""
+  },
+  {
+   "id": "bb0025",
+   "text": "Cavassin F.B., Baú-Carneiro J.L., Vilas-Boas R.R., Queiroz-Telles F. Sixty years of amphotericin B: an overview of the main antifungal agent used to treat invasive fungal infections. Infect. Dis. Ther. 2021;10:115–147. doi: 10.1007/s40121-020-00382-7.",
+   "doi": ""
+  },
+  {
+   "id": "bb0030",
+   "text": "Diezmann S., Michaut M., Shapiro R.S., Bader G.D., Cowen L.E. Mapping the Hsp90 genetic interaction network in Candida albicans reveals environmental contingency and rewired circuitry. PLoS Genet. 2012;8 doi: 10.1371/journal.pgen.1002562.",
+   "doi": ""
+  },
+  {
+   "id": "bb0035",
+   "text": "Edlind T.D., Katiyar S.K. Mutational analysis of flucytosine resistance in Candida glabrata. Antimicrob. Agents Chemother. 2010;54:4733–4738. doi: 10.1128/AAC.00605-10.",
+   "doi": ""
+  },
+  {
+   "id": "bb0040",
+   "text": "Ejsing C.S., Sampaio J.L., Surendranath V., Duchoslav E., Ekroos K., Klemm R.W., Simons K., Shevchenko A. Global analysis of the yeast lipidome by quantitative shotgun mass spectrometry. Proc. Natl. Acad. Sci. 2009;106:2136–2141. doi: 10.1073/pnas.0811700106.",
+   "doi": ""
+  },
+  {
+   "id": "bb0045",
+   "text": "Fenton A., John G.K. Candida auris resistance mechanisms to amphotericin B alternative treatments development. Curr. Clin. Microbiol. Rep. 2024;11:166–176. doi: 10.1007/s40588-024-00233-w.",
+   "doi": ""
+  },
+  {
+   "id": "bb0050",
+   "text": "Folch J., Lees M., Sloane Stanley G.H. A simple method for the isolation and purification of total lipids from animal tissues. J. Biol. Chem. 1957;226:497–509.",
+   "doi": ""
+  },
+  {
+   "id": "bb0055",
+   "text": "Gao J., Wang H., Li Z., Wong A.H.-H., Wang Y.-Z., Guo Y., Lin X., Zeng G., Liu H., Wang Y., Wang J. Candida albicans gains azole resistance by altering sphingolipid composition. Nat. Commun. 2018;9:4495. doi: 10.1038/s41467-018-06944-1.",
+   "doi": ""
+  },
+  {
+   "id": "bb0060",
+   "text": "Gonzalez-Jimenez I., Perlin D.S., Shor E. Reactive oxidant species induced by antifungal drugs: identity, origins, functions, and connection to stress-induced cell death. Front. Cell. Infect. Microbiol. 2023;13 doi: 10.3389/fcimb.2023.1276406.",
+   "doi": ""
+  },
+  {
+   "id": "bb0065",
+   "text": "Gray K.C., Palacios D.S., Dailey I., Endo M.M., Uno B.E., Wilcock B.C., Burke M.D. Amphotericin primarily kills yeast by simply binding ergosterol. Proc. Natl. Acad. Sci. 2012;109:2234–2239. doi: 10.1073/pnas.1117280109.",
+   "doi": ""
+  },
+  {
+   "id": "bb0070",
+   "text": "Han G., Gupta S.D., Gable K., Bacikova D., Sengupta N., Somashekarappa N., Proia R.L., Harmon J.M., Dunn T.M. The ORMs interact with transmembrane domain 1 of Lcb1 and regulate serine palmitoyltransferase oligomerization, activity and localization. Biochim. Biophys. Acta BBA - Mol. Cell Biol. Lipids. 2019;1864:245–259. doi: 10.1016/j.bbalip.2018.11.007.",
+   "doi": ""
+  },
+  {
+   "id": "bb0075",
+   "text": "Hassoun Y., Aptekmann A.A., Keniya M.V., Gomez R.Y., Alayo N., Novi G., Quinteros C., Kaya F., Zimmerman M., Caceres D.H., Chow N.A., Perlin D.S., Shor E. Evolutionary dynamics in gut-colonizing Candida glabrata during caspofungin therapy: emergence of clinically important mutations in sphingolipid biosynthesis. PLoS Pathog. 2024;20 doi: 10.1371/journal.ppat.1012521.",
+   "doi": ""
+  },
+  {
+   "id": "bb0080",
+   "text": "Healey K.R., Perlin D.S. Fungal resistance to echinocandins and the MDR phenomenon in Candida glabrata. J. Fungi. 2018;4:105. doi: 10.3390/jof4030105.",
+   "doi": ""
+  },
+  {
+   "id": "bb0085",
+   "text": "Hull C.M., Parker J.E., Bader O., Weig M., Gross U., Warrilow A.G.S., Kelly D.E., Kelly S.L. Facultative sterol uptake in an ergosterol-deficient clinical isolate of Candida glabrata harboring a missense mutation in ERG11 and exhibiting cross-resistance to azoles and amphotericin B. Antimicrob. Agents Chemother. 2012;56:4223–4232. doi: 10.1128/AAC.06253-11.",
+   "doi": ""
+  },
+  {
+   "id": "bb0090",
+   "text": "Jordá T., Puig S. Regulation of Ergosterol biosynthesis in Saccharomyces cerevisiae. Genes. 2020;11:795. doi: 10.3390/genes11070795.",
+   "doi": ""
+  },
+  {
+   "id": "bb0095",
+   "text": "Khan Z.U., Ahmad S., Al-Obaid I., Al-Sweih N.A., Joseph L., Farhat D. Emergence of resistance to amphotericin B and triazoles in Candida glabrata vaginal isolates in a case of recurrent vaginitis. J. Chemother. 2008;20:488–491. doi: 10.1179/joc.2008.20.4.488.",
+   "doi": ""
+  },
+  {
+   "id": "bb0100",
+   "text": "Khandelwal N.K., Chauhan N., Sarkar P., Esquivel B.D., Coccetti P., Singh A., Coste A.T., Gupta M., Sanglard D., White T.C., Chauvel M., d’Enfert C., Chattopadhyay A., Gaur N.A., Mondal A.K., Prasad R. Azole resistance in a Candida albicans mutant lacking the ABC transporter CDR6/ROA1 depends on TOR signaling. J. Biol. Chem. 2018;293:412–432. doi: 10.1074/jbc.M117.807032.",
+   "doi": ""
+  },
+  {
+   "id": "bb0105",
+   "text": "Kim S.W., Hasanuzzaman M., Cho M., Heo Y.R., Ryu M.-J., Ha N.-Y., Park H.J., Park H.-Y., Shin J.-G. Casein kinase 2 (CK2)-mediated phosphorylation of Hsp90β as a novel mechanism of rifampin-induced MDR1 expression. J. Biol. Chem. 2015;290:17029–17040. doi: 10.1074/jbc.M114.624106.",
+   "doi": ""
+  },
+  {
+   "id": "bb0110",
+   "text": "Kristanc L., Božič B., Jokhadar Š.Z., Dolenc M.S., Gomišček G. The pore-forming action of polyenes: from model membranes to living organisms. Biochim. Biophys. Acta Biomembr. 2019;1861:418–430. doi: 10.1016/j.bbamem.2018.11.006.",
+   "doi": ""
+  },
+  {
+   "id": "bb0115",
+   "text": "Kumar K., Askari F., Sahu M.S., Kaur R. Candida glabrata: a lot more than meets the eye. Microorganisms. 2019;7:39. doi: 10.3390/microorganisms7020039.",
+   "doi": ""
+  },
+  {
+   "id": "bb0120",
+   "text": "Kumar M., Singh A., Kumari S., Kumar P., Wasi Mohd, Mondal A.K., Rudramurthy S.M., Chakrabarti A., Gaur N.A., Gow N.A.R., Prasad R. Sphingolipidomics of drug resistant Candida auris clinical isolates reveal distinct sphingolipid species signatures. Biochim. Biophys. Acta Mol. Cell Biol. Lipids. 2021;1866 doi: 10.1016/j.bbalip.2020.158815.",
+   "doi": ""
+  },
+  {
+   "id": "bb0125",
+   "text": "Kumari S., Kumar M., Esquivel B.D., Wasi M., Pandey A.K., Kumar Khandelwal N., Mondal A.K., White T.C., Prasad R., Gaur N.A. Unmasking of CgYor1-dependent azole resistance mediated by target of rapamycin (TOR) and calcineurin signaling in Candida glabrata. mBio. 2022;13 doi: 10.1128/mbio.03545-21.",
+   "doi": ""
+  },
+  {
+   "id": "bb0130",
+   "text": "Livak K.J., Schmittgen T.D. Analysis of relative gene expression data using real-time quantitative PCR and the 2(-Delta Delta C(T)) method. Methods. 2001;25:402–408. doi: 10.1006/meth.2001.1262.",
+   "doi": ""
+  },
+  {
+   "id": "bb0135",
+   "text": "Madaan K., Bari V.K. Emerging role of sphingolipids in amphotericin B drug resistance. Microb. Drug Resist. 2023;29:319–332. doi: 10.1089/mdr.2022.0353.",
+   "doi": ""
+  },
+  {
+   "id": "bb0140",
+   "text": "Mesa-Arango A.C., Rueda C., Román E., Quintin J., Terrón M.C., Luque D., Netea M.G., Pla J., Zaragoza O. Cell Wall changes in amphotericin B-resistant strains from Candida tropicalis and relationship with the immune responses elicited by the host. Antimicrob. Agents Chemother. 2016;60:2326–2335. doi: 10.1128/AAC.02681-15.",
+   "doi": ""
+  },
+  {
+   "id": "bb0145",
+   "text": "Palacios D.S., Anderson T.M., Burke M.D. A post-PKS oxidation of the amphotericin B skeleton predicted to be critical for channel formation is not required for potent antifungal activity. J. Am. Chem. Soc. 2007;129:13804–13805. doi: 10.1021/ja075739o.",
+   "doi": ""
+  },
+  {
+   "id": "bb0150",
+   "text": "Prasad T., Saini P., Gaur N.A., Vishwakarma R.A., Khan L.A., Haq Q.M.R., Prasad R. Functional analysis of CaIPT1, a sphingolipid biosynthetic gene involved in multidrug resistance and morphogenesis of Candida albicans. Antimicrob. Agents Chemother. 2005;49:3442–3452. doi: 10.1128/AAC.49.8.3442-3452.2005.",
+   "doi": ""
+  },
+  {
+   "id": "bb0155",
+   "text": "Pristov K.E., Ghannoum M.A. Resistance of Candida to azoles and echinocandins worldwide. Clin. Microbiol. Infect. Off. Publ. Eur. Soc. Clin. Microbiol. Infect. Dis. 2019;25:792–798. doi: 10.1016/j.cmi.2019.03.028.",
+   "doi": ""
+  },
+  {
+   "id": "bb0160",
+   "text": "Ren J., Rieger R., Pereira de Sa N., Kelapire D., Del Poeta M., Hannun Y.A. Orm proteins control ceramide synthesis and endocytosis via LCB-mediated Ypk1 regulation. J. Lipid Res. 2024;65 doi: 10.1016/j.jlr.2024.100683.",
+   "doi": ""
+  },
+  {
+   "id": "bb0165",
+   "text": "Roelants F.M., Chauhan N., Muir A., Davis J.C., Menon A.K., Levine T.P., Thorner J. TOR complex 2–regulated protein kinase Ypk1 controls sterol distribution by inhibiting StARkin domain–containing proteins located at plasma membrane–endoplasmic reticulum contact sites. Mol. Biol. Cell. 2018;29:2128–2136. doi: 10.1091/mbc.E18-04-0229.",
+   "doi": ""
+  },
+  {
+   "id": "bb0170",
+   "text": "Roetzer A., Gabaldón T., Schüller C. From Saccharomyces cerevisiae to Candida glabratain a few easy steps: important adaptations for an opportunistic pathogen. FEMS Microbiol. Lett. 2011;314:1–9. doi: 10.1111/j.1574-6968.2010.02102.x.",
+   "doi": ""
+  },
+  {
+   "id": "bb0175",
+   "text": "Shahi G., Kumar M., Kumari S., Rudramurthy S.M., Chakrabarti A., Gaur N.A., Singh A., Prasad R. A detailed lipidomic study of human pathogenic fungi Candida auris. FEMS Yeast Res. 2020;20 doi: 10.1093/femsyr/foaa045.",
+   "doi": ""
+  },
+  {
+   "id": "bb0180",
+   "text": "Shahi G., Kumar M., Khandelwal N.K., Banerjee A., Sarkar P., Kumari S., Esquivel B.D., Chauhan N., Chattopadhyay A., White T.C., Gaur N.A., Singh A., Prasad R. Inositol phosphoryl transferase, Ipt1, is a critical determinant of azole resistance and virulence phenotypes in Candida glabrata. J. Fungi. 2022;8:651. doi: 10.3390/jof8070651.",
+   "doi": ""
+  },
+  {
+   "id": "bb0185",
+   "text": "Sharma S., Alfatah M., Bari V.K., Rawal Y., Paul S., Ganesan K. Sphingolipid biosynthetic pathway genes FEN1 and SUR4 modulate amphotericin B resistance. Antimicrob. Agents Chemother. 2014;58:2409–2414. doi: 10.1128/AAC.02130-13.",
+   "doi": ""
+  },
+  {
+   "id": "bb0190",
+   "text": "Shekhar-Guturja T., Gunaherath G.M.K.B., Kithsiri Wijeratne E.M., Lambert J.-P., Averette A.F., Lee S.C., Kim T., Bahn Y.-S., Tripodi F., Ammar R., Döhl K., Niewola-Staszkowska K., Schmitt L., Loewith R.J., Roth F.P., Sanglard D., Andes D., Nislow C., Coccetti P., Gingras A.-C., Heitman J., Leslie Gunatilaka A.A., Cowen L.E. Dual action antifungal small molecule modulates multidrug efflux and TOR signaling. Nat. Chem. Biol. 2016;12:867–875. doi: 10.1038/nchembio.2165.",
+   "doi": ""
+  },
+  {
+   "id": "bb0195",
+   "text": "Shimobayashi M., Oppliger W., Moes S., Jenö P., Hall M.N. TORC1-regulated protein kinase Npr1 phosphorylates Orm to stimulate complex sphingolipid synthesis. Mol. Biol. Cell. 2013;24:870–881. doi: 10.1091/mbc.E12-10-0753.",
+   "doi": ""
+  },
+  {
+   "id": "bb0200",
+   "text": "Singh A., Yadav V., Prasad R. Comparative lipidomics in clinical isolates of Candida albicans reveal crosstalk between mitochondria, cell wall integrity and azole resistance. PloS One. 2012;7 doi: 10.1371/journal.pone.0039812.",
+   "doi": ""
+  },
+  {
+   "id": "bb0205",
+   "text": "Singh A., MacKenzie A., Girnun G., Del Poeta M. Analysis of sphingolipids, sterols, and phospholipids in human pathogenic Cryptococcus strains[S] J. Lipid Res. 2017;58:2017–2036. doi: 10.1194/jlr.M078600.",
+   "doi": ""
+  },
+  {
+   "id": "bb0210",
+   "text": "Teixeira-Santos R., Rocha R., Moreira-Rosário A., Monteiro-Soares M., Cantón E., Rodrigues A.G., Pina-Vaz C. Novel method for evaluating in vitro activity of anidulafungin in combination with amphotericin B or azoles. J. Clin. Microbiol. 2012;50:2748–2754. doi: 10.1128/JCM.00610-12.",
+   "doi": ""
+  },
+  {
+   "id": "bb0215",
+   "text": "Tong Y., Zhang J., Wang L., Wang Q., Huang H., Chen X., Zhang Q., Li H., Sun N., Liu G., Zhang B., Song F., Alterovitz G., Dai H., Zhang L. Hyper-synergistic antifungal activity of rapamycin and peptide-like compounds against Candida albicans orthogonally via Tor1 kinase. ACS Infect. Dis. 2021;7:2826–2835. doi: 10.1021/acsinfecdis.1c00448.",
+   "doi": ""
+  },
+  {
+   "id": "bb0220",
+   "text": "Usmani S.A., Kumar M., Arya K., Ali B., Bhardwaj N., Gaur N.A., Prasad R., Singh A. Beyond membrane components: uncovering the intriguing world of fungal sphingolipid synthesis and regulation. Res. Microbiol. 2023;174 doi: 10.1016/j.resmic.2023.104087.",
+   "doi": ""
+  },
+  {
+   "id": "bb0225",
+   "text": "Wang X., Mohammad I.S., Fan L., Zhao Z., Nurunnabi M., Sallam M.A., Wu J., Chen Z., Yin L., He W. Delivery strategies of amphotericin B for invasive fungal infections. Acta Pharm. Sin. B. 2021;11:2585–2604. doi: 10.1016/j.apsb.2021.04.010.",
+   "doi": ""
+  },
+  {
+   "id": "bb0230",
+   "text": "Xie T., Dong F., Han G., Wu X., Liu P., Zhang Z., Zhong J., Niranjanakumari S., Gable K., Gupta S.D., Liu W., Harrison P.J., Campopiano D.J., Dunn T.M., Gong X. Collaborative regulation of yeast SPT-Orm2 complex by phosphorylation and ceramide. Cell Rep. 2024;43 doi: 10.1016/j.celrep.2024.113717.",
+   "doi": ""
+  },
+  {
+   "id": "bb0235",
+   "text": "Zielińska J., Wieczór M., Bączek T., Gruszecki M., Czub J. Thermodynamics and kinetics of amphotericin B self-association in aqueous solution characterized in molecular detail. Sci. Rep. 2016;6 doi: 10.1038/srep19109.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.tcsw.2026.100180_bb0005",
+   "doi": "10.1128/aac.01900-18",
+   "author": "Ahmad",
+   "year": "2019",
+   "title": "ERG6 and ERG2 are major targets conferring reduced susceptibility to amphotericin B in clinical Candida glabrata isolates in Kuwait",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.tcsw.2026.100180_bb0010",
+   "doi": "10.1038/srep40281",
+   "author": "Alfatah",
+   "year": "2017",
+   "title": "Critical role for CaFEN1 and CaFEN12 of Candida albicans in cell wall integrity and biofilm formation",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.tcsw.2026.100180_bb0015",
+   "doi": "10.1038/nchembio.1496",
+   "author": "Anderson",
+   "year": "2014",
+   "title": "Amphotericin forms an extramembranous and fungicidal sterol sponge",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.tcsw.2026.100180_bb0020",
+   "doi": "10.1016/j.cmet.2007.11.015",
+   "author": "Aronova",
+   "year": "2008",
+   "title": "Regulation of ceramide biosynthesis by TOR complex 2",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.tcsw.2026.100180_bb0025",
+   "doi": "10.1007/s40121-020-00382-7",
+   "author": "Cavassin",
+   "year": "2021",
+   "title": "Sixty years of amphotericin B: an overview of the main antifungal agent used to treat invasive fungal infections",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.tcsw.2026.100180_bb0030",
+   "doi": "10.1371/journal.pgen.1002562",
+   "author": "Diezmann",
+   "year": "2012",
+   "title": "Mapping the Hsp90 genetic interaction network in Candida albicans reveals environmental contingency and rewired circuitry",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.tcsw.2026.100180_bb0035",
+   "doi": "10.1128/aac.00605-10",
+   "author": "Edlind",
+   "year": "2010",
+   "title": "Mutational analysis of flucytosine resistance in Candida glabrata",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.tcsw.2026.100180_bb0040",
+   "doi": "10.1073/pnas.0811700106",
+   "author": "Ejsing",
+   "year": "2009",
+   "title": "Global analysis of the yeast lipidome by quantitative shotgun mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.tcsw.2026.100180_bb0045",
+   "doi": "10.1007/s40588-024-00233-w",
+   "author": "Fenton",
+   "year": "2024",
+   "title": "Candida auris resistance mechanisms to amphotericin B alternative treatments development",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.tcsw.2026.100180_bb0050",
+   "doi": "10.1016/s0021-9258(18)64849-5",
+   "author": "Folch",
+   "year": "1957",
+   "title": "A simple method for the isolation and purification of total lipids from animal tissues",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.tcsw.2026.100180_bb0055",
+   "doi": "10.1038/s41467-018-06944-1",
+   "author": "Gao",
+   "year": "2018",
+   "title": "Candida albicans gains azole resistance by altering sphingolipid composition",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.tcsw.2026.100180_bb0060",
+   "doi": "10.3389/fcimb.2023.1276406",
+   "author": "Gonzalez-Jimenez",
+   "year": "2023",
+   "title": "Reactive oxidant species induced by antifungal drugs: identity, origins, functions, and connection to stress-induced cell death",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.tcsw.2026.100180_bb0065",
+   "doi": "10.1073/pnas.1117280109",
+   "author": "Gray",
+   "year": "2012",
+   "title": "Amphotericin primarily kills yeast by simply binding ergosterol",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.tcsw.2026.100180_bb0070",
+   "doi": "",
+   "author": "Han",
+   "year": "2019",
+   "title": "The ORMs interact with transmembrane domain 1 of Lcb1 and regulate serine palmitoyltransferase oligomerization, activity and localization",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.tcsw.2026.100180_bb0075",
+   "doi": "10.1371/journal.ppat.1012521",
+   "author": "Hassoun",
+   "year": "2024",
+   "title": "Evolutionary dynamics in gut-colonizing Candida glabrata during caspofungin therapy: emergence of clinically important mutations in sphingolipid biosynthesis",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.tcsw.2026.100180_bb0080",
+   "doi": "10.3390/jof4030105",
+   "author": "Healey",
+   "year": "2018",
+   "title": "Fungal resistance to echinocandins and the MDR phenomenon in Candida glabrata",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.tcsw.2026.100180_bb0085",
+   "doi": "10.1128/aac.06253-11",
+   "author": "Hull",
+   "year": "2012",
+   "title": "Facultative sterol uptake in an ergosterol-deficient clinical isolate of Candida glabrata harboring a missense mutation in ERG11 and exhibiting cross-resistance to azoles and amphotericin B",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.tcsw.2026.100180_bb0090",
+   "doi": "10.3390/genes11070795",
+   "author": "Jordá",
+   "year": "2020",
+   "title": "Regulation of Ergosterol biosynthesis in Saccharomyces cerevisiae",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.tcsw.2026.100180_bb0095",
+   "doi": "10.1179/joc.2008.20.4.488",
+   "author": "Khan",
+   "year": "2008",
+   "title": "Emergence of resistance to amphotericin B and triazoles in Candida glabrata vaginal isolates in a case of recurrent vaginitis",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.tcsw.2026.100180_bb0100",
+   "doi": "10.1074/jbc.m117.807032",
+   "author": "Khandelwal",
+   "year": "2018",
+   "title": "Azole resistance in a Candida albicans mutant lacking the ABC transporter CDR6/ROA1 depends on TOR signaling",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.tcsw.2026.100180_bb0105",
+   "doi": "10.1074/jbc.m114.624106",
+   "author": "Kim",
+   "year": "2015",
+   "title": "Casein kinase 2 (CK2)-mediated phosphorylation of Hsp90β as a novel mechanism of rifampin-induced MDR1 expression",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.tcsw.2026.100180_bb0110",
+   "doi": "10.1016/j.bbamem.2018.11.006",
+   "author": "Kristanc",
+   "year": "2019",
+   "title": "The pore-forming action of polyenes: from model membranes to living organisms",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.tcsw.2026.100180_bb0115",
+   "doi": "10.3390/microorganisms7020039",
+   "author": "Kumar",
+   "year": "2019",
+   "title": "Candida glabrata: a lot more than meets the eye",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.tcsw.2026.100180_bb0120",
+   "doi": "",
+   "author": "Kumar",
+   "year": "2021",
+   "title": "Sphingolipidomics of drug resistant Candida auris clinical isolates reveal distinct sphingolipid species signatures",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.tcsw.2026.100180_bb0125",
+   "doi": "10.1128/mbio.03545-21",
+   "author": "Kumari",
+   "year": "2022",
+   "title": "Unmasking of CgYor1-dependent azole resistance mediated by target of rapamycin (TOR) and calcineurin signaling in Candida glabrata",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.tcsw.2026.100180_bb0130",
+   "doi": "10.1006/meth.2001.1262",
+   "author": "Livak",
+   "year": "2001",
+   "title": "Analysis of relative gene expression data using real-time quantitative PCR and the 2(-Delta Delta C(T)) method",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.tcsw.2026.100180_bb0135",
+   "doi": "10.1089/mdr.2022.0353",
+   "author": "Madaan",
+   "year": "2023",
+   "title": "Emerging role of sphingolipids in amphotericin B drug resistance",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.tcsw.2026.100180_bb0140",
+   "doi": "10.1128/aac.02681-15",
+   "author": "Mesa-Arango",
+   "year": "2016",
+   "title": "Cell Wall changes in amphotericin B-resistant strains from Candida tropicalis and relationship with the immune responses elicited by the host",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.tcsw.2026.100180_bb0145",
+   "doi": "10.1021/ja075739o",
+   "author": "Palacios",
+   "year": "2007",
+   "title": "A post-PKS oxidation of the amphotericin B skeleton predicted to be critical for channel formation is not required for potent antifungal activity",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.tcsw.2026.100180_bb0150",
+   "doi": "10.1128/aac.49.8.3442-3452.2005",
+   "author": "Prasad",
+   "year": "2005",
+   "title": "Functional analysis of CaIPT1, a sphingolipid biosynthetic gene involved in multidrug resistance and morphogenesis of Candida albicans",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.tcsw.2026.100180_bb0155",
+   "doi": "",
+   "author": "Pristov",
+   "year": "2019",
+   "title": "Resistance of Candida to azoles and echinocandins worldwide",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.tcsw.2026.100180_bb0160",
+   "doi": "10.1016/j.jlr.2024.100683",
+   "author": "Ren",
+   "year": "2024",
+   "title": "Orm proteins control ceramide synthesis and endocytosis via LCB-mediated Ypk1 regulation",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.tcsw.2026.100180_bb0165",
+   "doi": "10.1091/mbc.e18-04-0229",
+   "author": "Roelants",
+   "year": "2018",
+   "title": "TOR complex 2–regulated protein kinase Ypk1 controls sterol distribution by inhibiting StARkin domain–containing proteins located at plasma membrane–endoplasmic reticulum contact sites",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.tcsw.2026.100180_bb0170",
+   "doi": "10.1111/j.1574-6968.2010.02102.x",
+   "author": "Roetzer",
+   "year": "2011",
+   "title": "From Saccharomyces cerevisiae to Candida glabratain a few easy steps: important adaptations for an opportunistic pathogen",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.tcsw.2026.100180_bb0175",
+   "doi": "10.1093/femsyr/foaa045",
+   "author": "Shahi",
+   "year": "2020",
+   "title": "A detailed lipidomic study of human pathogenic fungi Candida auris",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.tcsw.2026.100180_bb0180",
+   "doi": "10.3390/jof8070651",
+   "author": "Shahi",
+   "year": "2022",
+   "title": "Inositol phosphoryl transferase, Ipt1, is a critical determinant of azole resistance and virulence phenotypes in Candida glabrata",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.tcsw.2026.100180_bb0185",
+   "doi": "10.1128/aac.02130-13",
+   "author": "Sharma",
+   "year": "2014",
+   "title": "Sphingolipid biosynthetic pathway genes FEN1 and SUR4 modulate amphotericin B resistance",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.tcsw.2026.100180_bb0190",
+   "doi": "10.1038/nchembio.2165",
+   "author": "Shekhar-Guturja",
+   "year": "2016",
+   "title": "Dual action antifungal small molecule modulates multidrug efflux and TOR signaling",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.tcsw.2026.100180_bb0195",
+   "doi": "10.1091/mbc.e12-10-0753",
+   "author": "Shimobayashi",
+   "year": "2013",
+   "title": "TORC1-regulated protein kinase Npr1 phosphorylates Orm to stimulate complex sphingolipid synthesis",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.tcsw.2026.100180_bb0200",
+   "doi": "",
+   "author": "Singh",
+   "year": "2012",
+   "title": "Comparative lipidomics in clinical isolates of Candida albicans reveal crosstalk between mitochondria, cell wall integrity and azole resistance",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.tcsw.2026.100180_bb0205",
+   "doi": "10.1194/jlr.m078600",
+   "author": "Singh",
+   "year": "2017",
+   "title": "Analysis of sphingolipids, sterols, and phospholipids in human pathogenic Cryptococcus strains[S]",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.tcsw.2026.100180_bb0210",
+   "doi": "10.1128/jcm.00610-12",
+   "author": "Teixeira-Santos",
+   "year": "2012",
+   "title": "Novel method for evaluating in vitro activity of anidulafungin in combination with amphotericin B or azoles",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.tcsw.2026.100180_bb0215",
+   "doi": "10.1021/acsinfecdis.1c00448",
+   "author": "Tong",
+   "year": "2021",
+   "title": "Hyper-synergistic antifungal activity of rapamycin and peptide-like compounds against Candida albicans orthogonally via Tor1 kinase",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.tcsw.2026.100180_bb0220",
+   "doi": "10.1016/j.resmic.2023.104087",
+   "author": "Usmani",
+   "year": "2023",
+   "title": "Beyond membrane components: uncovering the intriguing world of fungal sphingolipid synthesis and regulation",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.tcsw.2026.100180_bb0225",
+   "doi": "10.1016/j.apsb.2021.04.010",
+   "author": "Wang",
+   "year": "2021",
+   "title": "Delivery strategies of amphotericin B for invasive fungal infections",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.tcsw.2026.100180_bb0230",
+   "doi": "10.1016/j.celrep.2024.113717",
+   "author": "Xie",
+   "year": "2024",
+   "title": "Collaborative regulation of yeast SPT-Orm2 complex by phosphorylation and ceramide",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.tcsw.2026.100180_bb0235",
+   "doi": "10.1038/srep19109",
+   "author": "Zielińska",
+   "year": "2016",
+   "title": "Thermodynamics and kinetics of amphotericin B self-association in aqueous solution characterized in molecular detail",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2107277218",
+   "doi": "10.1006/meth.2001.1262",
+   "title": "Analysis of Relative Gene Expression Data Using Real-Time Quantitative PCR and the 2−ΔΔCT Method",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth J. Livak",
+    "Thomas D. Schmittgen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2168526937",
+   "doi": "10.1016/s0021-9258(18)64849-5",
+   "title": "A SIMPLE METHOD FOR THE ISOLATION AND PURIFICATION OF TOTAL LIPIDES FROM ANIMAL TISSUES",
+   "year": 1957,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jordi Folch",
+    "Marjorie B. Lees",
+    "G. H. Sloane-Stanley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984954439",
+   "doi": "10.1073/pnas.0811700106",
+   "title": "Global analysis of the yeast lipidome by quantitative shotgun mass spectrometry",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christer S. Ejsing",
+    "Julio Lopes Sampaio",
+    "Vineeth Surendranath",
+    "Eva Duchoslav",
+    "Kim Ekroos",
+    "Robin W. Klemm",
+    "Kai Simons",
+    "Andrej Shevchenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2932341513",
+   "doi": "10.1016/j.cmi.2019.03.028",
+   "title": "Resistance of Candida to azoles and echinocandins worldwide",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "K.E. Pristov",
+    "Mahmoud Afif Ghannoum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1987640473",
+   "doi": "10.1073/pnas.1117280109",
+   "title": "Amphotericin primarily kills yeast by simply binding ergosterol",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kaitlyn C. Gray",
+    "Daniel S. Palacios",
+    "Ian Dailey",
+    "Matthew M. Endo",
+    "Brice E. Uno",
+    "Brandon C. Wilcock",
+    "Martin D. Burke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139472183",
+   "doi": "10.1038/nchembio.1496",
+   "title": "Amphotericin forms an extramembranous and fungicidal sterol sponge",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas M Anderson",
+    "Mary C. Clay",
+    "Alexander G. Cioffi",
+    "Katrina A. Diaz",
+    "Grant S. Hisao",
+    "Marcus D. Tuttle",
+    "Andrew J. Nieuwkoop",
+    "Gemma Comellas",
+    "Nashrah Maryum",
+    "Shu Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3043173157",
+   "doi": "10.3390/genes11070795",
+   "title": "Regulation of Ergosterol Biosynthesis in Saccharomyces cerevisiae",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tania Jordá",
+    "Sergi Puig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035939071",
+   "doi": "10.3791/60682",
+   "title": "Detection of Total Reactive Oxygen Species in Adherent Cells by 2',7'-Dichlorodihydrofluorescein Diacetate Staining",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hyeoncheol Kim",
+    "Xiang Xue"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126290817",
+   "doi": "10.1007/s40121-020-00382-7",
+   "title": "Sixty years of Amphotericin B: An Overview of the Main Antifungal Agent Used to Treat Invasive Fungal Infections",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francelise Bridi Cavassin",
+    "João Luiz Baú-Carneiro",
+    "Rogério Rodrigues Vilas Boas",
+    "Flávio Queiroz‐Telles"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2066650452",
+   "doi": "10.1128/aac.03570-14",
+   "title": "The Production of Reactive Oxygen Species Is a Universal Action Mechanism of Amphotericin B against Pathogenic Yeasts and Contributes to the Fungicidal Effect of This Drug",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ana Cecilia Mesa-Arango",
+    "Nuria Trevijano‐Contador",
+    "Elvira Román",
+    "Ruth Sánchez-Fresneda",
+    "Cèlia Casas",
+    "Enrique Herrero",
+    "Juan Carlos Argüelles",
+    "Jesús Plá",
+    "Manuel Cuenca‐Estrella",
+    "Óscar Zaragoza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152512072",
+   "doi": "10.1016/j.cmet.2007.11.015",
+   "title": "Regulation of Ceramide Biosynthesis by TOR Complex 2",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sofia Aronova",
+    "Karen P. Wedaman",
+    "Pavel A. Aronov",
+    "Kristin Fontes",
+    "Karmela Ramos",
+    "Bruce D. Hammock",
+    "Ted Powers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2889229333",
+   "doi": "10.3390/jof4030105",
+   "title": "Fungal Resistance to Echinocandins and the MDR Phenomenon in Candida glabrata",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kelley R. Healey",
+    "David S. Perlin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1941779326",
+   "doi": "10.1111/j.1574-6968.2010.02102.x",
+   "title": "From Saccharomyces cerevisiae to Candida glabrata in a few easy steps: important adaptations for an opportunistic pathogen",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andreas Roetzer",
+    "Toni Gabaldón",
+    "Christoph Schüller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913634472",
+   "doi": "10.3390/microorganisms7020039",
+   "title": "Candida glabrata: A Lot More Than Meets the Eye",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kundan Kumar",
+    "Fizza Askari",
+    "Mahima Sagar Sahu",
+    "Rupinder Kaur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3159125571",
+   "doi": "10.1016/j.apsb.2021.04.010",
+   "title": "Delivery strategies of amphotericin B for invasive fungal infections",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaochun Wang",
+    "Imran Shair Mohammad",
+    "Lifang Fan",
+    "Zongmin Zhao",
+    "Md Nurunnabi",
+    "Marwa A. Sallam",
+    "Jun Wu",
+    "Zhongjian Chen",
+    "Lifang Yin",
+    "Wei He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2896788073",
+   "doi": "10.1038/s41467-018-06944-1",
+   "title": "Candida albicans gains azole resistance by altering sphingolipid composition",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiaxin Gao",
+    "Haitao Wang",
+    "Zeyao Li",
+    "Ada Hang‐Heng Wong",
+    "Yi-Zheng Wang",
+    "Yahui Guo",
+    "Xin Lin",
+    "Guisheng Zeng",
+    "Haoping Liu",
+    "Yue Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950798794",
+   "doi": "10.1128/msystems.00257-19",
+   "title": "Multi-omics Signature of Candida auris, an Emerging and Multidrug-Resistant Pathogen",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Zamith‐Miranda",
+    "Heino Martin Heyman",
+    "Levi G. Cleare",
+    "Sneha Couvillion",
+    "Gérémy Clair",
+    "Erin Bredeweg",
+    "Attila Gácser",
+    "Leonardo Nimrichter",
+    "Ernesto Satoshi Nakayasu",
+    "Joshua Daniel Nosanchuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387580279",
+   "doi": "10.3389/fcimb.2023.1276406",
+   "title": "Reactive oxidant species induced by antifungal drugs: identity, origins, functions, and connection to stress-induced cell death",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Irene González-Jiménez",
+    "David S. Perlin",
+    "Erika Shor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125280314",
+   "doi": "10.1128/aac.00423-08",
+   "title": "A Nonsense Mutation in the ERG6 Gene Leads to Reduced Susceptibility to Polyenes in a Clinical Isolate of Candida glabrata",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Patrick Vandeputte",
+    "Guy Tronchin",
+    "Gérald Larcher",
+    "Emilie Ernoult",
+    "Thierry Bergès",
+    "Dominique Chabasse",
+    "Jean‐Philippe Bouchara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122550330",
+   "doi": "10.1128/aac.01510-06",
+   "title": "Reduced Susceptibility to Polyenes Associated with a Missense Mutation in the ERG6 Gene in a Clinical Isolate of Candida glabrata with Pseudohyphal Growth",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Patrick Vandeputte",
+    "Guy Tronchin",
+    "Thierry Bergès",
+    "C. Hennequin",
+    "Dominique Chabasse",
+    "Jean‐Philippe Bouchara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2012807401",
+   "doi": "10.1021/ja075739o",
+   "title": "A Post-PKS Oxidation of the Amphotericin B Skeleton Predicted to be Critical for Channel Formation Is Not Required for Potent Antifungal Activity",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel S. Palacios",
+    "Thomas M. Anderson",
+    "Martin D. Burke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2128071392",
+   "doi": "10.1128/aac.06253-11",
+   "title": "Facultative Sterol Uptake in an Ergosterol-Deficient Clinical Isolate of Candida glabrata Harboring a Missense Mutation in ERG11 and Exhibiting Cross-Resistance to Azoles and Amphotericin B",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Claire M. Hull",
+    "Josie E. Parker",
+    "Oliver Bader",
+    "Michael Weig",
+    "Uwe Groß",
+    "Andrew G. S. Warrilow",
+    "Diane E Kelly",
+    "Steven L. Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031431271",
+   "doi": "10.1371/journal.pgen.1002562",
+   "title": "Mapping the Hsp90 Genetic Interaction Network in Candida albicans Reveals Environmental Contingency and Rewired Circuitry",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephanie Diezmann",
+    "Magali Michaut",
+    "Rebecca S. Shapiro",
+    "Gary D. Bader",
+    "Leah E. Cowen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114881940",
+   "doi": "10.1091/mbc.e12-10-0753",
+   "title": "TORC1-regulated protein kinase Npr1 phosphorylates Orm to stimulate complex sphingolipid synthesis",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mitsugu Shimobayashi",
+    "Wolfgang Oppliger",
+    "Suzette Moes",
+    "Paul Jenö",
+    "Michael N. Hall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161572958",
+   "doi": "10.1128/aac.01145-12",
+   "title": "Two Clinical Isolates of Candida glabrata Exhibiting Reduced Sensitivity to Amphotericin B Both Harbor Mutations in ERG2",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Claire M. Hull",
+    "Oliver Bader",
+    "Josie E. Parker",
+    "Michael Weig",
+    "Uwe Groß",
+    "Andrew G. S. Warrilow",
+    "Diane E Kelly",
+    "Steven L. Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901633187",
+   "doi": "10.1016/j.bbamem.2018.11.006",
+   "title": "The pore-forming action of polyenes: From model membranes to living organisms",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luka Kristanc",
+    "Bojan Božič",
+    "Špela Zemljič Jokhadar",
+    "Marija Sollner Dolenc",
+    "Gregor Gomišček"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2509038340",
+   "doi": "10.1038/nchembio.2165",
+   "title": "Dual action antifungal small molecule modulates multidrug efflux and TOR signaling",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tanvi Shekhar‐Guturja",
+    "G. M. Kamal B. Gunaherath",
+    "E. M. Kithsiri Wijeratne",
+    "Jean‐Philippe Lambert",
+    "Anna Floyd Averette",
+    "Soo Chan Lee",
+    "Taeyup Kim",
+    "Yong‐Sun Bahn",
+    "Farida Tripodi",
+    "Ron Ammar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2265063580",
+   "doi": "10.1128/aac.02681-15",
+   "title": "Cell Wall Changes in Amphotericin B-Resistant Strains from Candida tropicalis and Relationship with the Immune Responses Elicited by the Host",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ana Cecilia Mesa-Arango",
+    "Cristina Rueda",
+    "Elvira Román",
+    "Jessica Quintin",
+    "María Carmen Terrón",
+    "Daniel Luque",
+    "Mihai Gheorghe Netea",
+    "Jesús Plá",
+    "Óscar Zaragoza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2749916193",
+   "doi": "10.1194/jlr.m078600",
+   "title": "Analysis of sphingolipids, sterols, and phospholipids in human pathogenic Cryptococcus strains",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ashutosh Singh",
+    "Andrew MacKenzie",
+    "Geoffrey D. Girnun",
+    "Maurizio Del Poeta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2900592478",
+   "doi": "10.1128/aac.01900-18",
+   "title": "ERG6 and ERG2 Are Major Targets Conferring Reduced Susceptibility to Amphotericin B in Clinical Candida glabrata Isolates in Kuwait",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Suhail Ahmad",
+    "Leena Joseph",
+    "Josie E. Parker",
+    "Mohammad Asadzadeh",
+    "Steven L. Kelly",
+    "Jacques F. G. M. Meis",
+    "Ziauddin Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997582850",
+   "doi": "10.1128/aac.00605-10",
+   "title": "Mutational Analysis of Flucytosine Resistance in Candida glabrata",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas D. Edlind",
+    "Säntosh K. Katiyar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2123590581",
+   "doi": "10.1128/aac.02130-13",
+   "title": "Sphingolipid Biosynthetic Pathway Genes FEN1 and SUR4 Modulate Amphotericin B Resistance",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sushma Sharma",
+    "Alfatah",
+    "Vinay Kumar Bari",
+    "Yashpal Rawal",
+    "Sanjoy Kumar Paul",
+    "Kaliannan Ganesan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083409469",
+   "doi": "10.1371/journal.pone.0039812",
+   "title": "Comparative Lipidomics in Clinical Isolates of Candida albicans Reveal Crosstalk between Mitochondria, Cell Wall Integrity and Azole Resistance",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ashutosh Singh",
+    "Vipin Yadav",
+    "Rajendra Prasad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768483119",
+   "doi": "10.1074/jbc.m117.807032",
+   "title": "Azole resistance in a Candida albicans mutant lacking the ABC transporter CDR6/ROA1 depends on TOR signaling",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nitesh Khandelwal",
+    "Neeraj Chauhan",
+    "Parijat Sarkar",
+    "Brooke D. Esquivel",
+    "Paola Coccetti",
+    "Ashutosh Singh",
+    "Alix T. Coste",
+    "Meghna Gupta",
+    "Dominique Sanglard",
+    "Theodore C. White"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100126957",
+   "doi": "10.1128/aac.49.8.3442-3452.2005",
+   "title": "Functional Analysis of Ca IPT1, a Sphingolipid Biosynthetic Gene Involved in Multidrug Resistance and Morphogenesis of Candida albicans",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tulika Prasad",
+    "Preeti Saini",
+    "Naseem Akhtar Gaur",
+    "Ram Ashrey Vishwakarma",
+    "Luqman Ahmad Khan",
+    "Qazi Mohd Rizwanul Haq",
+    "Rajendra Prasad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2032724915",
+   "doi": "10.1371/journal.pone.0019266",
+   "title": "Comparative Lipidomics of Azole Sensitive and Resistant Clinical Isolates of Candida albicans Reveals Unexpected Diversity in Molecular Lipid Imprints",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ashutosh Singh",
+    "Rajendra Prasad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2226150995",
+   "doi": "10.1038/srep19109",
+   "title": "Thermodynamics and kinetics of amphotericin B self-association in aqueous solution characterized in molecular detail",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joanna Zielińska",
+    "Miłosz Wieczór",
+    "Tomasz Bączek",
+    "Marcin Gruszecki",
+    "Jacek Czub"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3086546575",
+   "doi": "10.1016/j.bbalip.2020.158815",
+   "title": "Sphingolipidomics of drug resistant Candida auris clinical isolates reveal distinct sphingolipid species signatures",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mohit Kumar",
+    "Ashutosh Singh",
+    "Sonam Kumari",
+    "Praveen Kumar",
+    "Mohd Wasi",
+    "Alok Kumar Mondal",
+    "Shivaprakash Mandya Rudramurthy",
+    "Arunaloke Chakrabarti",
+    "Naseem Akhtar Gaur",
+    "Neil A. R. Gow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380742199",
+   "doi": "10.1016/j.resmic.2023.104087",
+   "title": "Beyond membrane components: uncovering the intriguing world of fungal sphingolipid synthesis and regulation",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sana Akhtar Usmani",
+    "Mohit Kumar",
+    "Khushboo Arya",
+    "Basharat Ali",
+    "Nitin Bhardwaj",
+    "Naseem Akhtar Gaur",
+    "Rajendra Prasad",
+    "Ashutosh Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904355820",
+   "doi": "10.1016/j.bbalip.2018.11.007",
+   "title": "The ORMs interact with transmembrane domain 1 of Lcb1 and regulate serine palmitoyltransferase oligomerization, activity and localization",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gongshe Han",
+    "Sita D. Gupta",
+    "Kenneth S. Gable",
+    "Dagmar Bačíková",
+    "Nivedita Sengupta",
+    "Niranjanakumari Somashekarappa",
+    "Richard L. Proia",
+    "Jeffrey M. Harmon",
+    "Teresa M. Dunn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2809449425",
+   "doi": "10.1091/mbc.e18-04-0229",
+   "title": "TOR complex 2–regulated protein kinase Ypk1 controls sterol distribution by inhibiting StARkin domain–containing proteins located at plasma membrane–endoplasmic reticulum contact sites",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Françoise M. Roelants",
+    "Neha Chauhan",
+    "Alexander Muir",
+    "Jameson C. Davis",
+    "Anant K. Menon",
+    "Tim P. Levine",
+    "Jeremy W. Thorner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1553065561",
+   "doi": "10.1074/jbc.m114.624106",
+   "title": "Casein Kinase 2 (CK2)-mediated Phosphorylation of Hsp90β as a Novel Mechanism of Rifampin-induced MDR1 Expression",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "So Won Kim",
+    "M. Hasanuzzaman",
+    "Munju Cho",
+    "Ye Rang Heo",
+    "Min‐Jung Ryu",
+    "Na-Young Ha",
+    "Hyun June Park",
+    "Hyung‐Yeon Park",
+    "Jae‐Gook Shin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3047405751",
+   "doi": "10.1093/femsyr/foaa045",
+   "title": "A detailed lipidomic study of human pathogenic fungi Candida auris",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Garima Shahi",
+    "Mohit Kumar",
+    "Sonam Kumari",
+    "Shivaprakash Mandya Rudramurthy",
+    "Arunaloke Chakrabarti",
+    "Naseem Akhtar Gaur",
+    "Ashutosh Singh",
+    "Rajendra Prasad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058496882",
+   "doi": "10.1179/joc.2008.20.4.488",
+   "title": "Emergence of Resistance to Amphotericin B and Triazoles in Candida glabrata Vaginal Isolates in a Case of Recurrent Vaginitis",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ziauddin Khan",
+    "Suhail Ahmad",
+    "Inaam Al‐Obaid",
+    "Noura Al‐Sweih",
+    "Leena Joseph",
+    "D. Farhat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3199759922",
+   "doi": "10.1021/acsinfecdis.1c00448",
+   "title": "Hyper-Synergistic Antifungal Activity of Rapamycin and Peptide-Like Compounds against Candida albicans Orthogonally via Tor1 Kinase",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yaojun Tong",
+    "Jingyu Zhang",
+    "Luoqiang Wang",
+    "Qinqin Wang",
+    "Huang Huang",
+    "Xiangyin Chen",
+    "Qing Zhang",
+    "Hantian Li",
+    "Nuo Sun",
+    "Guang Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2579551740",
+   "doi": "10.1038/srep40281",
+   "title": "Critical role for CaFEN1 and CaFEN12 of Candida albicans in cell wall integrity and biofilm formation",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Md. Alfatah",
+    "Vinay Kumar Bari",
+    "Anubhav S. Nahar",
+    "Swati Bijlani",
+    "Kaliannan Ganesan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380870300",
+   "doi": "10.1089/mdr.2022.0353",
+   "title": "Emerging Role of Sphingolipids in Amphotericin B Drug Resistance",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kashish Madaan",
+    "Vinay Kumar Bari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283262656",
+   "doi": "10.3390/jof8070651",
+   "title": "Inositol Phosphoryl Transferase, Ipt1, Is a Critical Determinant of Azole Resistance and Virulence Phenotypes in Candida glabrata",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Garima Shahi",
+    "Mohit Kumar",
+    "Nitesh Khandelwal",
+    "Atanu Banerjee",
+    "Parijat Sarkar",
+    "Sonam Kumari",
+    "Brooke D. Esquivel",
+    "Neeraj Chauhan",
+    "Amitabha Chattopadhyay",
+    "Theodore C. White"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146015822",
+   "doi": "10.1128/jcm.00610-12",
+   "title": "Novel Method for Evaluating In Vitro Activity of Anidulafungin in Combination with Amphotericin B or Azoles",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rita Teixeira‐Santos",
+    "Rita Rocha",
+    "André Moreira-Rosário",
+    "Matilde Monteiro‐Soares",
+    "Rafael Cantón",
+    "Acácio Gonçalves Rodrigues",
+    "Cidália Pina‐Vaz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206513382",
+   "doi": "10.1128/mbio.03545-21",
+   "title": "Unmasking of CgYor1-Dependent Azole Resistance Mediated by Target of Rapamycin (TOR) and Calcineurin Signaling in Candida glabrata",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sonam Kumari",
+    "Mohit Kumar",
+    "Brooke D. Esquivel",
+    "Mohd Wasi",
+    "Ajay Kumar Pandey",
+    "Nitesh Khandelwal",
+    "Alok Kumar Mondal",
+    "Theodore C. White",
+    "Rajendra Prasad",
+    "Naseem Akhtar Gaur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402353946",
+   "doi": "10.1371/journal.ppat.1012521",
+   "title": "Evolutionary dynamics in gut-colonizing Candida glabrata during caspofungin therapy: Emergence of clinically important mutations in sphingolipid biosynthesis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yasmine Hassoun",
+    "Ariel Alejandro Aptekmann",
+    "Mikhail V. Keniya",
+    "Rosa Y Gomez",
+    "Nicole Alayo",
+    "Giovanna Novi",
+    "Christopher Quinteros",
+    "Firat Kaya",
+    "Matthew D. Zimmerman",
+    "Diego H. Cáceres"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391286654",
+   "doi": "10.1016/j.celrep.2024.113717",
+   "title": "Collaborative regulation of yeast SPT-Orm2 complex by phosphorylation and ceramide",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tian Xie",
+    "Feitong Dong",
+    "Gongshe Han",
+    "Xinyue Wu",
+    "Peng Liu",
+    "Zike Zhang",
+    "Jianlong Zhong",
+    "Niranjanakumari Somashekarappa",
+    "Kenneth S. Gable",
+    "Sita D. Gupta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400890464",
+   "doi": "10.1007/s40588-024-00233-w",
+   "title": "Candida auris Resistance Mechanisms to Amphotericin B Alternative Treatments Development",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Adam Fenton",
+    "George K. John"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403908946",
+   "doi": "10.1016/j.jlr.2024.100683",
+   "title": "Orm proteins control ceramide synthesis and endocytosis via LCB-mediated Ypk1 regulation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jihui Ren",
+    "Robert A. Rieger",
+    "Nívea Pereira de Sá",
+    "Douglas Kelapire",
+    "Maurizio Del Poeta",
+    "Yusuf Awni Hannun"
+   ]
+  }
+ ]
+}

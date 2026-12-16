@@ -1,0 +1,1737 @@
+{
+ "doi": "10.1186/s13059-026-04255-z",
+ "key": "10.1186_s13059-026-04255-z",
+ "field": "biology",
+ "journal": "GENOME BIOLOGY",
+ "title": "Landscape and mutational dynamics of G-quadruplexes across the complete human genome",
+ "publication_date": "2026-10-01",
+ "authors": [
+  "Nikol Chantzi",
+  "Shiau Wei Liew",
+  "Aurell Wijaya",
+  "Candace S. Y. Chan",
+  "Ioannis Mouratidis",
+  "Emilyane de Oliveira Santana Amaral",
+  "Yasin Uzun",
+  "Martin Hemberg",
+  "Karen M. Vásquez",
+  "Chun Kit Kwok",
+  "Ilias Georgakopoulos‐Soares"
+ ],
+ "openalex_id": "https://openalex.org/W7201988358",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC12262261",
+ "words": 10871,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "R1",
+   "text": "1. Spiegel J. , Adhikari S. and Balasubramanian S. ( 2020 ) The Structure and Function of DNA G-Quadruplexes . Trends Chem , 2 , 123 – 136 . 32923997 10.1016/j.trechm.2019.07.002 PMC7472594",
+   "doi": "10.1016/j.trechm.2019.07.002"
+  },
+  {
+   "id": "R2",
+   "text": "2. Parkinson G.N. , Lee M.P.H. and Neidle S. ( 2002 ) Crystal structure of parallel quadruplexes from human telomeric DNA . Nature , 417 , 876 – 880 . 12050675 10.1038/nature755",
+   "doi": "10.1038/nature755"
+  },
+  {
+   "id": "R3",
+   "text": "3. Hänsel-Hertsch R. , Di Antonio M. and Balasubramanian S. ( 2017 ) DNA G-quadruplexes in the human genome: detection, functions and therapeutic potential . Nature Reviews Molecular Cell Biology , 18 , 279 – 284 . 28225080 10.1038/nrm.2017.3",
+   "doi": "10.1038/nrm.2017.3"
+  },
+  {
+   "id": "R4",
+   "text": "4. Cer R.Z. , Donohue D.E. , Mudunuri U.S. , Temiz N.A. , Loss M.A. , Starner N.J. , Halusa G.N. , Volfovsky N. , Yi M. , Luke B.T. , ( 2013 ) Non-B DB v2.0: a database of predicted non-B DNA-forming motifs and its associated tools . Nucleic Acids Res , 41 , D94 – D100 . 23125372 10.1093/nar/gks955 PMC3531222",
+   "doi": "10.1093/nar/gks955"
+  },
+  {
+   "id": "R5",
+   "text": "5. Kikin O. , D’Antonio L. and Bagga P.S. ( 2006 ) QGRS Mapper: a web-based server for predicting G-quadruplexes in nucleotide sequences . Nucleic acids research , 34 . 10.1093/nar/gkl253 PMC1538864 16845096",
+   "doi": "10.1093/nar/gkl253"
+  },
+  {
+   "id": "R6",
+   "text": "6. Huppert J.L. and Balasubramanian S. ( 2007 ) G-quadruplexes in promoters throughout the human genome . Nucleic Acids Res. , 35 , 406 – 413 . 17169996 10.1093/nar/gkl1057 PMC1802602",
+   "doi": "10.1093/nar/gkl1057"
+  },
+  {
+   "id": "R7",
+   "text": "7. Amrane S. , Adrian M. , Heddi B. , Serero A. , Nicolas A. , Mergny J.-L. and Phan A.T. ( 2012 ) Formation of pearl-necklace monomorphic G-quadruplexes in the human CEB25 minisatellite . J. Am. Chem. Soc. , 134 , 5807 – 5816 . 22376028 10.1021/ja208993r",
+   "doi": "10.1021/ja208993r"
+  },
+  {
+   "id": "R8",
+   "text": "8. Jodoin R. , Bauer L. , Garant J.-M. , Mahdi Laaref A. , Phaneuf F. and Perreault J.-P. ( 2014 ) The folding of 5’-UTR human G-quadruplexes possessing a long central loop . RNA , 20 , 1129 – 1141 . 24865610 10.1261/rna.044578.114 PMC4114690",
+   "doi": "10.1261/rna.044578.114"
+  },
+  {
+   "id": "R9",
+   "text": "9. Chambers V.S. , Marsico G. , Boutell J.M. , Di Antonio M. , Smith G.P. and Balasubramanian S. ( 2015 ) High-throughput sequencing of DNA G-quadruplex structures in the human genome . Nat Biotechnol , 33 , 877 – 881 . 26192317 10.1038/nbt.3295",
+   "doi": "10.1038/nbt.3295"
+  },
+  {
+   "id": "R10",
+   "text": "10. Mukundan V.T. and Phan A.T. ( 2013 ) Bulges in G-quadruplexes: broadening the definition of G-quadruplex-forming sequences . J Am Chem Soc , 135 , 5017 – 5028 . 23521617 10.1021/ja310251r",
+   "doi": "10.1021/ja310251r"
+  },
+  {
+   "id": "R11",
+   "text": "11. Lombardi E.P. and Londoño-Vallejo A. ( 2020 ) A guide to computational methods for G-quadruplex prediction . Nucleic Acids Res. , 48 , 1603 . 31943112 10.1093/nar/gkaa033 PMC7026631",
+   "doi": "10.1093/nar/gkaa033"
+  },
+  {
+   "id": "R12",
+   "text": "12. Bedrat A. , Lacroix L. and Mergny J.-L. ( 2016 ) Re-evaluation of G-quadruplex propensity with G4Hunter . Nucleic Acids Res. , 44 , 1746 – 1759 . 26792894 10.1093/nar/gkw006 PMC4770238",
+   "doi": "10.1093/nar/gkw006"
+  },
+  {
+   "id": "R13",
+   "text": "13. Sahakyan A.B. , Chambers V.S. , Marsico G. , Santner T. , Di Antonio M. and Balasubramanian S. ( 2017 ) Machine learning model for sequence-driven DNA G-quadruplex formation . Sci. Rep. , 7 , 14535 . 29109402 10.1038/s41598-017-14017-4 PMC5673958",
+   "doi": "10.1038/s41598-017-14017-4"
+  },
+  {
+   "id": "R14",
+   "text": "14. Spiegel J. , Cuesta S.M. , Adhikari S. , Hänsel-Hertsch R. , Tannahill D. and Balasubramanian S. ( 2021 ) G-quadruplexes are transcription factor binding hubs in human chromatin . Genome Biol. , 22 , 117 . 33892767 10.1186/s13059-021-02324-z PMC8063395",
+   "doi": "10.1186/s13059-021-02324-z"
+  },
+  {
+   "id": "R15",
+   "text": "15. Georgakopoulos-Soares I. , Victorino J. , Parada G.E. , Agarwal V. , Zhao J. , Wong H.Y. , Umar M.I. , Elor O. , Muhwezi A. , An J.-Y. , ( 2022 ) High-throughput characterization of the role of non-B DNA motifs on promoter function . Cell Genom , 2 . 10.1016/j.xgen.2022.100111 PMC9105345 35573091",
+   "doi": "10.1016/j.xgen.2022.100111"
+  },
+  {
+   "id": "R16",
+   "text": "16. Georgakopoulos-Soares I. , Chan C.S.Y. , Ahituv N. and Hemberg M. ( 2022 ) High-throughput techniques enable advances in the roles of DNA and RNA secondary structures in transcriptional and post-transcriptional gene regulation . Genome Biol. , 23 , 159 . 35851062 10.1186/s13059-022-02727-6 PMC9290270",
+   "doi": "10.1186/s13059-022-02727-6"
+  },
+  {
+   "id": "R17",
+   "text": "17. Shen J. , Varshney D. , Simeone A. , Zhang X. , Adhikari S. , Tannahill D. and Balasubramanian S. ( 2021 ) Promoter G-quadruplex folding precedes transcription and is controlled by chromatin . Genome Biol. , 22 , 143 . 33962653 10.1186/s13059-021-02346-7 PMC8103603",
+   "doi": "10.1186/s13059-021-02346-7"
+  },
+  {
+   "id": "R18",
+   "text": "18. Lago S. , Nadai M. , Cernilogar F.M. , Kazerani M. , Domíniguez Moreno H. , Schotta G. and Richter S.N. ( 2021 ) Promoter G-quadruplexes and transcription factors cooperate to shape the cell type-specific transcriptome . Nat. Commun. , 12 , 3885 . 34162892 10.1038/s41467-021-24198-2 PMC8222265",
+   "doi": "10.1038/s41467-021-24198-2"
+  },
+  {
+   "id": "R19",
+   "text": "19. Brooks T.A. , Kendrick S. and Hurley L. ( 2010 ) Making sense of G-quadruplex and i-motif functions in oncogene promoters . FEBS J. , 277 , 3459 – 3469 . 20670278 10.1111/j.1742-4658.2010.07759.x PMC2971675",
+   "doi": "10.1111/j.1742-4658.2010.07759.x"
+  },
+  {
+   "id": "R20",
+   "text": "20. Hänsel-Hertsch R. , Beraldi D. , Lensing S.V. , Marsico G. , Zyner K. , Parry A. , Di Antonio M. , Pike J. , Kimura H. , Narita M. , ( 2016 ) G-quadruplex structures mark human regulatory chromatin . Nat. Genet. , 48 , 1267 – 1272 . 27618450 10.1038/ng.3662",
+   "doi": "10.1038/ng.3662"
+  },
+  {
+   "id": "R21",
+   "text": "21. Li G. , Su G. , Wang Y. , Wang W. , Shi J. , Li D. and Sui G. ( 2023 ) Integrative genomic analyses of promoter G-quadruplexes reveal their selective constraint and association with gene activation . Commun Biol , 6 , 625 . 37301913 10.1038/s42003-023-05015-6 PMC10257653",
+   "doi": "10.1038/s42003-023-05015-6"
+  },
+  {
+   "id": "R22",
+   "text": "22. Robinson J. , Raguseo F. , Nuccio S.P. , Liano D. and Di Antonio M. ( 2021 ) DNA G-quadruplex structures: more than simple roadblocks to transcription? Nucleic Acids Res. , 49 , 8419 – 8431 . 34255847 10.1093/nar/gkab609 PMC8421137",
+   "doi": "10.1093/nar/gkab609"
+  },
+  {
+   "id": "R23",
+   "text": "23. Huppert J.L. , Bugaut A. , Kumari S. and Balasubramanian S. ( 2008 ) G-quadruplexes: the beginning and end of UTRs . Nucleic Acids Res. , 36 , 6260 – 6268 . 18832370 10.1093/nar/gkn511 PMC2577360",
+   "doi": "10.1093/nar/gkn511"
+  },
+  {
+   "id": "R24",
+   "text": "24. Lee D.S.M. , Ghanem L.R. and Barash Y. ( 2020 ) Integrative analysis reveals RNA G-quadruplexes in UTRs are selectively constrained and enriched for functional associations . Nat. Commun. , 11 , 527 . 31988292 10.1038/s41467-020-14404-y PMC6985247",
+   "doi": "10.1038/s41467-020-14404-y"
+  },
+  {
+   "id": "R25",
+   "text": "25. Georgakopoulos-Soares I. , Parada G.E. , Wong H.Y. , Medhi R. , Furlan G. , Munita R. , Miska E.A. , Kwok C.K. and Hemberg M. ( 2022 ) Alternative splicing modulation by G-quadruplexes . Nat. Commun. , 13 , 1 – 16 . 35504902 10.1038/s41467-022-30071-7 PMC9065059",
+   "doi": "10.1038/s41467-022-30071-7"
+  },
+  {
+   "id": "R26",
+   "text": "26. Huang H. , Zhang J. , Harvey S.E. , Hu X. and Cheng C. ( 2017 ) RNA G-quadruplex secondary structure promotes alternative splicing via the RNA-binding protein hnRNPF . Genes Dev. , 31 , 2296 – 2309 . 29269483 10.1101/gad.305862.117 PMC5769772",
+   "doi": "10.1101/gad.305862.117"
+  },
+  {
+   "id": "R27",
+   "text": "27. Ghosh A. , Pandey S.P. , Joshi D.C. , Rana P. , Ansari A.H. , Sundar J.S. , Singh P. , Khan Y. , Ekka M.K. , Chakraborty D. , ( 2023 ) Identification of G-quadruplex structures in MALAT1 lncRNA that interact with nucleolin and nucleophosmin . Nucleic Acids Res. , 51 , 9415 – 9431 . 37558241 10.1093/nar/gkad639 PMC11314421",
+   "doi": "10.1093/nar/gkad639"
+  },
+  {
+   "id": "R28",
+   "text": "28. Yuan J. , He X. and Wang Y. ( 2023 ) G-quadruplex DNA contributes to RNA polymerase II-mediated 3D chromatin architecture . Nucleic Acids Res. , 51 , 8434 – 8446 . 37427784 10.1093/nar/gkad588 PMC10484665",
+   "doi": "10.1093/nar/gkad588"
+  },
+  {
+   "id": "R29",
+   "text": "29. Li L. , Williams P. , Ren W. , Wang M.Y. , Gao Z. , Miao W. , Huang M. , Song J. and Wang Y. ( 2021 ) YY1 interacts with guanine quadruplexes to regulate DNA looping and gene expression . Nat. Chem. Biol. , 17 , 161 – 168 . 33199912 10.1038/s41589-020-00695-1 PMC7854983",
+   "doi": "10.1038/s41589-020-00695-1"
+  },
+  {
+   "id": "R30",
+   "text": "30. Wulfridge P. , Yan Q. , Rell N. , Doherty J. , Jacobson S. , Offley S. , Deliard S. , Feng K. , Phillips-Cremins J.E. , Gardini A. , ( 2023 ) G-quadruplexes associated with R-loops promote CTCF binding . Mol. Cell , 83 , 3064 – 3079.e5 . 37552993 10.1016/j.molcel.2023.07.009 PMC10529333",
+   "doi": "10.1016/j.molcel.2023.07.009"
+  },
+  {
+   "id": "R31",
+   "text": "31. Zhang Y. , Gaetano C.M. , Williams K.R. , Bassell G.J. and Mihailescu M.R. ( 2014 ) FMRP interacts with G-quadruplex structures in the 3’-UTR of its dendritic target Shank1 mRNA . RNA Biol. , 11 , 1364 – 1374 . 25692235 10.1080/15476286.2014.996464 PMC4615183",
+   "doi": "10.1080/15476286.2014.996464"
+  },
+  {
+   "id": "R32",
+   "text": "32. Georgakopoulos-Soares I. , Parada G.E. and Hemberg M. ( 2022 ) Secondary structures in RNA synthesis, splicing and translation . Comput. Struct. Biotechnol. J. , 20 , 2871 – 2884 . 35765654 10.1016/j.csbj.2022.05.041 PMC9198270",
+   "doi": "10.1016/j.csbj.2022.05.041"
+  },
+  {
+   "id": "R33",
+   "text": "33. Murat P. , Marsico G. , Herdy B. , Ghanbarian A.T. , Portella G. and Balasubramanian S. ( 2018 ) RNA G-quadruplexes at upstream open reading frames cause DHX36- and DHX9-dependent translation of human mRNAs . Genome Biol. , 19 , 229 . 30591072 10.1186/s13059-018-1602-2 PMC6307142",
+   "doi": "10.1186/s13059-018-1602-2"
+  },
+  {
+   "id": "R34",
+   "text": "34. Bugaut A. and Balasubramanian S. ( 2012 ) 5’-UTR RNA G-quadruplexes: translation regulation and targeting . Nucleic Acids Res. , 40 , 4727 – 4741 . 22351747 10.1093/nar/gks068 PMC3367173",
+   "doi": "10.1093/nar/gks068"
+  },
+  {
+   "id": "R35",
+   "text": "35. Song J. , Perreault J.-P. , Topisirovic I. and Richard S. ( 2016 ) RNA G-quadruplexes and their potential regulatory roles in translation . Translation (Austin) , 4 , e1244031 . 28090421 10.1080/21690731.2016.1244031 PMC5173311",
+   "doi": "10.1080/21690731.2016.1244031"
+  },
+  {
+   "id": "R36",
+   "text": "36. Kumari S. , Bugaut A. , Huppert J.L. and Balasubramanian S. ( 2007 ) An RNA G-quadruplex in the 5’ UTR of the NRAS proto-oncogene modulates translation . Nat. Chem. Biol. , 3 , 218 – 221 . 17322877 10.1038/nchembio864 PMC2206252",
+   "doi": "10.1038/nchembio864"
+  },
+  {
+   "id": "R37",
+   "text": "37. Lyu K. , Chow E.Y.-C. , Mou X. , Chan T.-F. and Kwok C.K. ( 2021 ) RNA G-quadruplexes (rG4s): genomics and biological functions . Nucleic Acids Res. , 49 , 5426 – 5450 . 33772593 10.1093/nar/gkab187 PMC8191793",
+   "doi": "10.1093/nar/gkab187"
+  },
+  {
+   "id": "R38",
+   "text": "38. Chen X. , Yuan J. , Xue G. , Campanario S. , Wang D. , Wang W. , Mou X. , Liew S.W. , Umar M.I. , Isern J. , ( 2021 ) Translational control by DHX36 binding to 5’UTR G-quadruplex is essential for muscle stem-cell regenerative functions . Nat. Commun. , 12 , 5043 . 34413292 10.1038/s41467-021-25170-w PMC8377060",
+   "doi": "10.1038/s41467-021-25170-w"
+  },
+  {
+   "id": "R39",
+   "text": "39. Georgakopoulos-Soares I. , Morganella S. , Jain N. , Hemberg M. and Nik-Zainal S. ( 2018 ) Noncanonical secondary structures arising from non-B DNA motifs are determinants of mutagenesis . Genome Res. , 28 , 1264 – 1271 . 30104284 10.1101/gr.231688.117 PMC6120622",
+   "doi": "10.1101/gr.231688.117"
+  },
+  {
+   "id": "R40",
+   "text": "40. Wang E. , Thombre R. , Shah Y. , Latanich R. and Wang J. ( 2021 ) G-Quadruplexes as pathogenic drivers in neurodegenerative disorders . Nucleic Acids Res. , 49 , 4816 – 4830 . 33784396 10.1093/nar/gkab164 PMC8136783",
+   "doi": "10.1093/nar/gkab164"
+  },
+  {
+   "id": "R41",
+   "text": "41. Wang G. and Vasquez K.M. ( 2023 ) Dynamic alternative DNA structures in biology and disease . Nat. Rev. Genet. , 24 , 211 – 234 . 36316397 10.1038/s41576-022-00539-9 PMC11634456",
+   "doi": "10.1038/s41576-022-00539-9"
+  },
+  {
+   "id": "R42",
+   "text": "42. Simone R. , Fratta P. , Neidle S. , Parkinson G.N. and Isaacs A.M. ( 2015 ) G-quadruplexes: Emerging roles in neurodegenerative diseases and the non-coding transcriptome . FEBS Lett. , 589 , 1653 – 1668 . 25979174 10.1016/j.febslet.2015.05.003",
+   "doi": "10.1016/j.febslet.2015.05.003"
+  },
+  {
+   "id": "R43",
+   "text": "43. Zhang R. , Shu H. , Wang Y. , Tao T. , Tu J. , Wang C. , Mergny J.-L. and Sun X. ( 2023 ) G-Quadruplex Structures Are Key Modulators of Somatic Structural Variants in Cancers . Cancer Res. , 83 , 1234 – 1248 . 36791413 10.1158/0008-5472.CAN-22-3089 PMC10102852",
+   "doi": "10.1158/0008-5472.can-22-3089"
+  },
+  {
+   "id": "R44",
+   "text": "44. Makova K.D. and Weissensteiner M.H. ( 2023 ) Noncanonical DNA structures are drivers of genome evolution . Trends Genet. , 39 , 109 – 124 . 36604282 10.1016/j.tig.2022.11.005 PMC9877202",
+   "doi": "10.1016/j.tig.2022.11.005"
+  },
+  {
+   "id": "R45",
+   "text": "45. McGinty R.J. and Sunyaev S.R. ( 2023 ) Revisiting mutagenesis at non-B DNA motifs in the human genome . Nature Structural & Molecular Biology , 30 , 417 – 424 . 10.1038/s41594-023-00936-6 PMC10225297 36914796",
+   "doi": "10.1038/s41594-023-00936-6"
+  },
+  {
+   "id": "R46",
+   "text": "46. Chariker J.H. , Miller D.M. and Rouchka E.C. ( 2016 ) Computational Analysis of G-Quadruplex Forming Sequences across Chromosomes Reveals High Density Patterns Near the Terminal Ends . PLoS One , 11 , e0165101 . 27776185 10.1371/journal.pone.0165101 PMC5077116",
+   "doi": "10.1371/journal.pone.0165101"
+  },
+  {
+   "id": "R47",
+   "text": "47. Logsdon G.A. , Rozanski A.N. , Ryabov F. , Potapova T. , Shepelev V.A. , Mao Y. , Rautiainen M. , Koren S. , Nurk S. , Porubsky D. , ( 2023 ) The variation and evolution of complete human centromeres . bioRxiv , 10.1101/2023.05.30.542849 . PMC11062924 38570684",
+   "doi": "10.1101/2023.05.30.542849"
+  },
+  {
+   "id": "R48",
+   "text": "48. Barra V. and Fachinetti D. ( 2018 ) The dark side of centromeres: types, causes and consequences of structural abnormalities implicating centromeric DNA . Nat. Commun. , 9 , 4340 . 30337534 10.1038/s41467-018-06545-y PMC6194107",
+   "doi": "10.1038/s41467-018-06545-y"
+  },
+  {
+   "id": "R49",
+   "text": "49. Rautiainen M. , Nurk S. , Walenz B.P. , Logsdon G.A. , Porubsky D. , Rhie A. , Eichler E.E. , Phillippy A.M. and Koren S. ( 2023 ) Telomere-to-telomere assembly of diploid chromosomes with Verkko . Nat. Biotechnol. , 41 , 1474 – 1482 . 36797493 10.1038/s41587-023-01662-6 PMC10427740",
+   "doi": "10.1038/s41587-023-01662-6"
+  },
+  {
+   "id": "R50",
+   "text": "50. Chen J. , Wang Z. , Tan K. , Huang W. , Shi J. , Li T. , Hu J. , Wang K. , Wang C. , Xin B. , ( 2023 ) A complete telomere-to-telomere assembly of the maize genome . Nat. Genet. , 55 , 1221 – 1231 . 37322109 10.1038/s41588-023-01419-6 PMC10335936",
+   "doi": "10.1038/s41588-023-01419-6"
+  },
+  {
+   "id": "R51",
+   "text": "51. Nurk S. , Koren S. , Rhie A. , Rautiainen M. , Bzikadze A.V. , Mikheenko A. , Vollger M.R. , Altemose N. , Uralsky L. , Gershman A. , ( 2022 ) The complete sequence of a human genome . Science , 376 , 44 – 53 . 35357919 10.1126/science.abj6987 PMC9186530",
+   "doi": "10.1126/science.abj6987"
+  },
+  {
+   "id": "R52",
+   "text": "52. Mohanty S.K. , Chiaromonte F. and Makova K.D. ( 2024 ) Evolutionary Dynamics of G-Quadruplexes in Human and Other Great Ape Telomere-to-Telomere Genomes . bioRxiv: the preprint server for biology , 10.1101/2024.11.05.621973 .",
+   "doi": "10.1101/2024.11.05.621973"
+  },
+  {
+   "id": "R53",
+   "text": "53. Dobrovolná M. , Mergny J.-L. and Brázda V. ( 2025 ) Complete analysis of G-quadruplex forming sequences in the gapless assembly of human chromosome Y . Biochimie , 229 , 49 – 57 . 39389449 10.1016/j.biochi.2024.10.007",
+   "doi": "10.1016/j.biochi.2024.10.007"
+  },
+  {
+   "id": "R54",
+   "text": "54. Liao W.-W. , Asri M. , Ebler J. , Doerr D. , Haukness M. , Hickey G. , Lu S. , Lucas J.K. , Monlong J. , Abel H.J. , ( 2023 ) A draft human pangenome reference . Nature , 617 , 312 – 324 . 37165242 10.1038/s41586-023-05896-x PMC10172123",
+   "doi": "10.1038/s41586-023-05896-x"
+  },
+  {
+   "id": "R55",
+   "text": "55. Huppert J.L. and Balasubramanian S. ( 2005 ) Prevalence of quadruplexes in the human genome . Nucleic Acids Res. , 33 , 2908 – 2916 . 15914667 10.1093/nar/gki609 PMC1140081",
+   "doi": "10.1093/nar/gki609"
+  },
+  {
+   "id": "R56",
+   "text": "56. Teng F.-Y. , Jiang Z.-Z. , Guo M. , Tan X.-Z. , Chen F. , Xi X.-G. and Xu Y. ( 2021 ) G-quadruplex DNA: a novel target for drug design . Cell Mol Life Sci , 78 , 6557 – 6583 . 34459951 10.1007/s00018-021-03921-8 PMC11072987",
+   "doi": "10.1007/s00018-021-03921-8"
+  },
+  {
+   "id": "R57",
+   "text": "57. Sherman R.M. , Forman J. , Antonescu V. , Puiu D. , Daya M. , Rafaels N. , Boorgula M.P. , Chavan S. , Vergara C. , Ortega V.E. , ( 2019 ) Author Correction: Assembly of a pan-genome from deep sequencing of 910 humans of African descent . Nat Genet , 51 , 364 . 10.1038/s41588-018-0335-1 30647471",
+   "doi": "10.1038/s41588-018-0335-1"
+  },
+  {
+   "id": "R58",
+   "text": "58. Lexa M. , Steflova P. , Martinek T. , Vorlickova M. , Vyskot B. and Kejnovsky E. ( 2014 ) Guanine quadruplexes are formed by specific regions of human transposable elements . BMC Genomics , 15 , 1032 . 25431265 10.1186/1471-2164-15-1032 PMC4407331",
+   "doi": "10.1186/1471-2164-15-1032"
+  },
+  {
+   "id": "R59",
+   "text": "59. Savage A.L. , Bubb V.J. , Breen G. and Quinn J.P. ( 2013 ) Characterisation of the potential function of SVA retrotransposons to modulate gene expression patterns . BMC Evol. Biol. , 13 , 101 . 23692647 10.1186/1471-2148-13-101 PMC3667099",
+   "doi": "10.1186/1471-2148-13-101"
+  },
+  {
+   "id": "R60",
+   "text": "60. Mestre-Fos S. , Penev P.I. , Suttapitugsakul S. , Ito C. , Petrov A.S. , Wartell R.M. , Wu R. and Williams L.D. ( 2019 ) G-quadruplexes in human ribosomal RNA . Journal of molecular biology , 431 , 1940 . 30885721 10.1016/j.jmb.2019.03.010 PMC8064279",
+   "doi": "10.1016/j.jmb.2019.03.010"
+  },
+  {
+   "id": "R61",
+   "text": "61. Stevens A.J. , de Jong L. and Kennedy M.A. ( 2022 ) The Dynamic Regulation of G-Quadruplex DNA Structures by Cytosine Methylation . Int J Mol Sci , 23 . 10.3390/ijms23052407 PMC8910436 35269551",
+   "doi": "10.3390/ijms23052407"
+  },
+  {
+   "id": "R62",
+   "text": "62. Newell-Price J. , Clark A.J. and King P. ( 2000 ) DNA methylation and silencing of gene expression . Trends Endocrinol Metab , 11 , 142 – 148 . 10754536 10.1016/s1043-2760(00)00248-4",
+   "doi": "10.1016/s1043-2760(00)00248-4"
+  },
+  {
+   "id": "R63",
+   "text": "63. Morganella S. , Alexandrov L.B. , Glodzik D. , Zou X. , Davies H. , Staaf J. , Sieuwerts A.M. , Brinkman A.B. , Martin S. , Ramakrishna M. , ( 2016 ) The topography of mutational processes in breast cancer genomes . Nat Commun , 7 , 11383 . 27136393 10.1038/ncomms11383 PMC5001788",
+   "doi": "10.1038/ncomms11383"
+  },
+  {
+   "id": "R64",
+   "text": "64. Hanson H.E. and Liebl A.L. ( 2022 ) The Mutagenic Consequences of DNA Methylation within and across Generations . Epigenomes , 6 . 10.3390/epigenomes6040033 PMC9624357 36278679",
+   "doi": "10.3390/epigenomes6040033"
+  },
+  {
+   "id": "R65",
+   "text": "65. Oman M. , Alam A. and Ness R.W. ( 2022 ) How Sequence Context-Dependent Mutability Drives Mutation Rate Variation in the Genome . Genome Biol Evol , 14 . 10.1093/gbe/evac032 PMC8920511 35218359",
+   "doi": "10.1093/gbe/evac032"
+  },
+  {
+   "id": "R66",
+   "text": "66. Paigen K. and Petkov P.M. ( 2018 ) PRDM9 and Its Role in Genetic Recombination . Trends Genet. , 34 , 291 – 300 . 29366606 10.1016/j.tig.2017.12.017 PMC5878713",
+   "doi": "10.1016/j.tig.2017.12.017"
+  },
+  {
+   "id": "R67",
+   "text": "67. Zickler D. and Kleckner N. ( 2015 ) Recombination, Pairing, and Synapsis of Homologs during Meiosis . Cold Spring Harb. Perspect. Biol. , 7 . 10.1101/cshperspect.a016626 PMC4448610 25986558",
+   "doi": "10.1101/cshperspect.a016626"
+  },
+  {
+   "id": "R68",
+   "text": "68. Altemose N. , Noor N. , Bitoun E. , Tumian A. , Imbeault M. , Chapman J.R. , Aricescu A.R. and Myers S.R. ( 2017 ) A map of human PRDM9 binding provides evidence for novel behaviors of PRDM9 and other zinc-finger proteins in meiosis . Elife , 6 . 10.7554/eLife.28383 PMC5705219 29072575",
+   "doi": "10.7554/elife.28383"
+  },
+  {
+   "id": "R69",
+   "text": "69. Guarracino A. , Buonaiuto S. , de Lima L.G. , Potapova T. , Rhie A. , Koren S. , Rubinstein B. , Fischer C. , Human Pangenome Reference Consortium , Gerton J.L. , ( 2023 ) Recombination between heterologous human acrocentric chromosomes . Nature , 617 , 335 – 343 . 37165241 10.1038/s41586-023-05976-y PMC10172130",
+   "doi": "10.1038/s41586-023-05976-y"
+  },
+  {
+   "id": "R70",
+   "text": "70. Chantzi N. , Chan C.S.Y. , Patsakis M. , Nayak A. , Montgomery A. , Mouratidis I. and Georgakopoulos-Soares I. ( 2025 ) Ribosomal DNA arrays are the most H-DNA rich element in the human genome . NAR Genom Bioinform , 7 , lqaf012 . 40041207 10.1093/nargab/lqaf012 PMC11879447",
+   "doi": "10.1093/nargab/lqaf012"
+  },
+  {
+   "id": "R71",
+   "text": "71. Del Mundo I.M.A. , Zewail-Foote M. , Kerwin S.M. and Vasquez K.M. ( 2017 ) Alternative DNA structure formation in the mutagenic human c-MYC promoter . Nucleic Acids Res , 45 , 4929 – 4943 . 28334873 10.1093/nar/gkx100 PMC5416782",
+   "doi": "10.1093/nar/gkx100"
+  },
+  {
+   "id": "R72",
+   "text": "72. Mestre-Fos S. , Ito C. , Moore C.M. , Reddi A.R. and Williams L.D. ( 2020 ) Human ribosomal G-quadruplexes regulate heme bioavailability . J Biol Chem , 295 , 14855 – 14865 . 32817343 10.1074/jbc.RA120.014332 PMC7606673",
+   "doi": "10.1074/jbc.ra120.014332"
+  },
+  {
+   "id": "R73",
+   "text": "73. Guiblet W.M. , Cremona M.A. , Harris R.S. , Chen D. , Eckert K.A. , Chiaromonte F. , Huang Y.-F. and Makova K.D. ( 2021 ) Non-B DNA: a major contributor to small- and large-scale variation in nucleotide substitution frequencies across the genome . Nucleic Acids Res , 49 , 1497 – 1516 . 33450015 10.1093/nar/gkaa1269 PMC7897504",
+   "doi": "10.1093/nar/gkaa1269"
+  },
+  {
+   "id": "R74",
+   "text": "74. De S. and Michor F. ( 2011 ) DNA secondary structures and epigenetic determinants of cancer genome evolution . Nat Struct Mol Biol , 18 , 950 – 955 . 21725294 10.1038/nsmb.2089 PMC3963273",
+   "doi": "10.1038/nsmb.2089"
+  },
+  {
+   "id": "R75",
+   "text": "75. Paeschke K. , Bochman M.L. , Garcia P.D. , Cejka P. , Friedman K.L. , Kowalczykowski S.C. and Zakian V.A. ( 2013 ) Pif1 family helicases suppress genome instability at G-quadruplex motifs . Nature , 497 , 458 – 462 . 23657261 10.1038/nature12149 PMC3680789",
+   "doi": "10.1038/nature12149"
+  },
+  {
+   "id": "R76",
+   "text": "76. Maizels N. ( 2015 ) G4-associated human diseases . EMBO Reports , 16 , 910 . 26150098 10.15252/embr.201540607 PMC4552485",
+   "doi": "10.15252/embr.201540607"
+  },
+  {
+   "id": "R77",
+   "text": "77. O’Leary N.A. , Wright M.W. , Brister J.R. , Ciufo S. , Haddad D. , McVeigh R. , Rajput B. , Robbertse B. , Smith-White B. , Ako-Adjei D. , ( 2016 ) Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation . Nucleic Acids Res. , 44 , D733 – 45 . 26553804 10.1093/nar/gkv1189 PMC4702849",
+   "doi": "10.1093/nar/gkv1189"
+  },
+  {
+   "id": "R78",
+   "text": "78. Benson D.A. , Cavanaugh M. , Clark K. , Karsch-Mizrachi I. , Lipman D.J. , Ostell J. and Sayers E.W. ( 2013 ) GenBank . Nucleic Acids Res. , 41 , D36 – 42 . 23193287 10.1093/nar/gks1195 PMC3531190",
+   "doi": "10.1093/nar/gks1195"
+  },
+  {
+   "id": "R79",
+   "text": "79. Patsakis M. , Provatas K. , Baltoumas F.A. , Chantzi N. , Mouratidis I. , Pavlopoulos G.A. and Georgakopoulos-Soares I. ( 2025 ) MAFin: motif detection in multiple alignment files . Bioinformatics , 41 . 10.1093/bioinformatics/btaf125 PMC11978385 40106711",
+   "doi": "10.1093/bioinformatics/btaf125"
+  },
+  {
+   "id": "R80",
+   "text": "80. Quinlan A.R. and Hall I.M. ( 2010 ) BEDTools: a flexible suite of utilities for comparing genomic features . Bioinformatics , 26 , 841 – 842 . 20110278 10.1093/bioinformatics/btq033 PMC2832824",
+   "doi": "10.1093/bioinformatics/btq033"
+  },
+  {
+   "id": "R81",
+   "text": "81. Mao S.-Q. , Ghanbarian A.T. , Spiegel J. , Martínez Cuesta S. , Beraldi D. , Di Antonio M. , Marsico G. , Hänsel-Hertsch R. , Tannahill D. and Balasubramanian S. ( 2018 ) DNA G-quadruplex structures mold the DNA methylome . Nat Struct Mol Biol , 25 , 951 – 957 . 30275516 10.1038/s41594-018-0131-8 PMC6173298",
+   "doi": "10.1038/s41594-018-0131-8"
+  },
+  {
+   "id": "R82",
+   "text": "82. Marçais G. and Kingsford C. ( 2011 ) A fast, lock-free approach for efficient parallel counting of occurrences of k-mers . Bioinformatics , 27 , 764 – 770 . 21217122 10.1093/bioinformatics/btr011 PMC3051319",
+   "doi": "10.1093/bioinformatics/btr011"
+  },
+  {
+   "id": "R83",
+   "text": "83. Alleva B. , Brick K. , Pratto F. , Huang M. and Camerini-Otero R.D. ( 2021 ) Cataloging Human PRDM9 Allelic Variation Using Long-Read Sequencing Reveals PRDM9 Population Specificity and Two Distinct Groupings of Related Alleles . Front. Cell Dev. Biol. , 9 , 675286 . 34805134 10.3389/fcell.2021.675286 PMC8600002",
+   "doi": "10.3389/fcell.2021.675286"
+  }
+ ],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2102619694",
+   "doi": "10.1093/bioinformatics/btq033",
+   "title": "BEDTools: a flexible suite of utilities for comparing genomic features",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aaron R. Quinlan",
+    "Ira M. Hall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2173732482",
+   "doi": "10.1093/nar/gkv1189",
+   "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nuala A. O’Leary",
+    "Matt W. Wright",
+    "James Rodney Brister",
+    "Stacy A. Ciufo",
+    "Diana E. Haddad",
+    "Richard McVeigh",
+    "Bhanu Rajput",
+    "Barbara Robbertse",
+    "Brian J. Smith-White",
+    "Danso Ako-adjei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096128575",
+   "doi": "10.1093/bioinformatics/btr011",
+   "title": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Guillaume Marçais",
+    "Carl Kingsford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2172060739",
+   "doi": "10.1038/nature755",
+   "title": "Crystal structure of parallel quadruplexes from human telomeric DNA",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary N. Parkinson",
+    "Michael P. H. Lee",
+    "Stephen Neidle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169745877",
+   "doi": "10.1093/nar/gki609",
+   "title": "Prevalence of quadruplexes in the human genome",
+   "year": 2005,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julian Leon Huppert",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050913592",
+   "doi": "10.1093/nar/gkl1057",
+   "title": "G-quadruplexes in promoters throughout the human genome",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julian Leon Huppert",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1450574606",
+   "doi": "10.1038/nbt.3295",
+   "title": "High-throughput sequencing of DNA G-quadruplex structures in the human genome",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vicki S. Chambers",
+    "Giovanni Marsico",
+    "Jonathan M. Boutell",
+    "Marco Di Antonio",
+    "Geoffrey P. Smith",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122846880",
+   "doi": "10.1093/nar/gkl253",
+   "title": "QGRS Mapper: a web-based server for predicting G-quadruplexes in nucleotide sequences",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Oleg Kikin",
+    "Lawrence D’Antonio",
+    "Paramjeet Singh Bagga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2966334511",
+   "doi": "10.1016/j.trechm.2019.07.002",
+   "title": "The Structure and Function of DNA G-Quadruplexes",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jochen Spiegel",
+    "Santosh Adhikari",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2520749639",
+   "doi": "10.1038/ng.3662",
+   "title": "G-quadruplex structures mark human regulatory chromatin",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert Hänsel‐Hertsch",
+    "Dario Beraldi",
+    "Stefanie V. Lensing",
+    "Giovanni Marsico",
+    "Katherine G. Zyner",
+    "Aled Parry",
+    "Marco Di Antonio",
+    "Jeremy A. Pike",
+    "Hiroshi Kimurâ",
+    "Masashi Narita"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2590327834",
+   "doi": "10.1038/nrm.2017.3",
+   "title": "DNA G-quadruplexes in the human genome: detection, functions and therapeutic potential",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert Hänsel‐Hertsch",
+    "Marco Di Antonio",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2032698727",
+   "doi": "10.1038/nchembio864",
+   "title": "An RNA G-quadruplex in the 5′ UTR of the NRAS proto-oncogene modulates translation",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sunita Kumari",
+    "Anthony Bugaut",
+    "Julian Leon Huppert",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2290989326",
+   "doi": "10.1093/nar/gkw006",
+   "title": "Re-evaluation of G-quadruplex propensity with G4Hunter",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amina Bedrat",
+    "Laurent Lacroix",
+    "Jean‐Louis Mergny"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045868610",
+   "doi": "10.1093/nar/gks068",
+   "title": "5'-UTR RNA G-quadruplexes: translation regulation and targeting",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anthony Bugaut",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106231921",
+   "doi": "10.1111/j.1742-4658.2010.07759.x",
+   "title": "Making sense of G‐quadruplex and i‐motif functions in oncogene promoters",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Tracy Ann Brooks",
+    "Samantha L. Kendrick",
+    "Laurence H. Hurley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093320042",
+   "doi": "10.1038/nature12149",
+   "title": "Pif1 family helicases suppress genome instability at G-quadruplex motifs",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Katrin Paeschke",
+    "Matthew L. Bochman",
+    "P. Daniela Garcia",
+    "Petr Ćejka",
+    "Katherine L. Friedman",
+    "Stephen C. Kowalczykowski",
+    "Virginia A. Zakian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130652515",
+   "doi": "10.1093/nar/gkn511",
+   "title": "G-quadruplexes: the beginning and end of UTRs",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julian Leon Huppert",
+    "Anthony Bugaut",
+    "Sunita Kumari",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2317153190",
+   "doi": "10.1021/ja310251r",
+   "title": "Bulges in G-Quadruplexes: Broadening the Definition of G-Quadruplex-Forming Sequences",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vineeth Thachappilly Mukundan",
+    "Anh Tuân Phan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2897312477",
+   "doi": "10.1038/s41467-018-06545-y",
+   "title": "The dark side of centromeres: types, causes and consequences of structural abnormalities implicating centromeric DNA",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Viviana Barra",
+    "Daniele Fachinetti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137500638",
+   "doi": "10.15252/embr.201540607",
+   "title": "G4‐associated human diseases",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nancy Maizels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3156063826",
+   "doi": "10.1186/s13059-021-02324-z",
+   "title": "G-quadruplexes are transcription factor binding hubs in human chromatin",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jochen Spiegel",
+    "Sergio Martínez Cuesta",
+    "Santosh Adhikari",
+    "Robert Hänsel‐Hertsch",
+    "David Tannahill",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2893849467",
+   "doi": "10.1038/s41594-018-0131-8",
+   "title": "DNA G-quadruplex structures mold the DNA methylome",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shi-Qing Mao",
+    "Avazeh Tashakkori Ghanbarian",
+    "Jochen Spiegel",
+    "Sergio Martínez Cuesta",
+    "Dario Beraldi",
+    "Marco Di Antonio",
+    "Giovanni Marsico",
+    "Robert Hänsel‐Hertsch",
+    "David Tannahill",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2342628598",
+   "doi": "10.1038/ncomms11383",
+   "title": "The topography of mutational processes in breast cancer genomes",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sandro Morganella",
+    "Ludmil B. Alexandrov",
+    "Dominik Głodzik",
+    "Xueqing Zoe Zou",
+    "Helen Ruth Davies",
+    "Johan Staaf",
+    "Anieta M. Sieuwerts",
+    "Arie B. Brinkman",
+    "Sancha Martin",
+    "Manasa Ramakrishna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3143154750",
+   "doi": "10.1093/nar/gkab187",
+   "title": "RNA G-quadruplexes (rG4s): genomics and biological functions",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaixin Lyu",
+    "Eugene Yui‐Ching Chow",
+    "Xi Mou",
+    "Ting‐Fung Chan",
+    "Chun Kit Kwok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2027236454",
+   "doi": "10.1016/s1043-2760(00)00248-4",
+   "title": "DNA Methylation and Silencing of Gene Expression",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John D C Newell-Price",
+    "Adrian J. L. Clark",
+    "Peter King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2037291224",
+   "doi": "10.1038/nsmb.2089",
+   "title": "DNA secondary structures and epigenetic determinants of cancer genome evolution",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Subhajyoti De",
+    "Franziska Michor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1887262817",
+   "doi": "10.1016/j.febslet.2015.05.003",
+   "title": "G‐quadruplexes: Emerging roles in neurodegenerative diseases and the non‐coding transcriptome",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roberto Simone",
+    "Pietro Fratta",
+    "Stephen Neidle",
+    "Gary N. Parkinson",
+    "Adrian M. Isaacs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073921172",
+   "doi": "10.1093/nar/gks955",
+   "title": "Non-B DB v2.0: a database of predicted non-B DNA-forming motifs and its associated tools",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Regina Z. Cer",
+    "Duncan E. Donohue",
+    "Uma S. Mudunuri",
+    "Nuri A. Temiz",
+    "Michael A. Loss",
+    "Nathan J. Starner",
+    "Goran N. Halusa",
+    "Natalia Volfovsky",
+    "Ming Yi",
+    "Brian T. Luke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2780642055",
+   "doi": "10.1101/gad.305862.117",
+   "title": "RNA G-quadruplex secondary structure promotes alternative splicing via the RNA-binding protein hnRNPF",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Huilin Huang",
+    "Jing Zhang",
+    "Samuel E. Harvey",
+    "Xiaohui Hu",
+    "Chonghui Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766679495",
+   "doi": "10.1038/s41598-017-14017-4",
+   "title": "Machine learning model for sequence-driven DNA G-quadruplex formation",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aleksandr B. Sahakyan",
+    "Vicki S. Chambers",
+    "Giovanni Marsico",
+    "Tobias Santner",
+    "Marco Di Antonio",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2528320810",
+   "doi": "10.1080/21690731.2016.1244031",
+   "title": "RNA G-quadruplexes and their potential regulatory roles in translation",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jingwen Song",
+    "Jean‐Pierre Perreault",
+    "Ivan Topisirović",
+    "Stéphane Richard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2908433735",
+   "doi": "10.1186/s13059-018-1602-2",
+   "title": "RNA G-quadruplexes at upstream open reading frames cause DHX36- and DHX9-dependent translation of human mRNAs",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pierre Murat",
+    "Giovanni Marsico",
+    "Barbara Herdy",
+    "Avazeh Tashakkori Ghanbarian",
+    "Guillem Portella",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2785258365",
+   "doi": "10.1016/j.tig.2017.12.017",
+   "title": "PRDM9 and Its Role in Genetic Recombination",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kenneth Paigen",
+    "Petko M. Petkov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3147286443",
+   "doi": "10.1093/nar/gkab164",
+   "title": "G-Quadruplexes as pathogenic drivers in neurodegenerative disorders",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ernest Wang",
+    "Ravi Thombre",
+    "Yajas Shah",
+    "Rachel Latanich",
+    "Jiou Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949071111",
+   "doi": "10.1101/gr.231688.117",
+   "title": "Noncanonical secondary structures arising from non-B DNA motifs are determinants of mutagenesis",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Sandro Morganella",
+    "Naman Jain",
+    "Martin Hemberg",
+    "Serena Nik‐Zainal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105991173",
+   "doi": "10.1038/s41589-020-00695-1",
+   "title": "YY1 interacts with guanine quadruplexes to regulate DNA looping and gene expression",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lin Li",
+    "Preston B. Williams",
+    "Wendan Ren",
+    "Michelle Y. Wang",
+    "Zi Gao",
+    "Weili Miao",
+    "Ming Huang",
+    "Jikui Song",
+    "Yinsheng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126007358",
+   "doi": "10.1093/nar/gkaa1269",
+   "title": "Non-B DNA: a major contributor to small- and large-scale variation in nucleotide substitution frequencies across the genome",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wilfried M. Guiblet",
+    "Marzia Angela Cremona",
+    "Robert S. Harris",
+    "Di Chen",
+    "Kristin A. Eckert",
+    "Francesca Chiaromonte",
+    "Yi-Fei Huang",
+    "Kateryna D. Makova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3157271623",
+   "doi": "10.1186/s13059-021-02346-7",
+   "title": "Promoter G-quadruplex folding precedes transcription and is controlled by chromatin",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiazhen Shen",
+    "Dhaval Varshney",
+    "Angela Simeone",
+    "Xiaoyun Zhang",
+    "Santosh Adhikari",
+    "David Tannahill",
+    "Shankar Balasubramanian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2139032214",
+   "doi": "10.1021/ja208993r",
+   "title": "Formation of Pearl-Necklace Monomorphic G-Quadruplexes in the Human CEB25 Minisatellite",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Samir Amrane",
+    "Michael Adrian",
+    "Brahim Heddi",
+    "Alexandre Serero",
+    "Alain G. Nicolas",
+    "Jean‐Louis Mergny",
+    "Anh Tuân Phan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766341255",
+   "doi": "10.7554/elife.28383",
+   "title": "A map of human PRDM9 binding provides evidence for novel behaviors of PRDM9 and other zinc-finger proteins in meiosis",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Altemose",
+    "Nudrat Noor",
+    "Emmanuelle Bitoun",
+    "Afidalina Tumian",
+    "Michaël Imbeault",
+    "J. Ross Chapman",
+    "Alexandru Radu Aricescu",
+    "Simon Myers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002859220",
+   "doi": "10.1038/s41467-020-14404-y",
+   "title": "Integrative analysis reveals RNA G-quadruplexes in UTRs are selectively constrained and enriched for functional associations",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David S.M. Lee",
+    "Louis R. Ghanem",
+    "Yoseph Barash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922322422",
+   "doi": "10.1016/j.jmb.2019.03.010",
+   "title": "G-Quadruplexes in Human Ribosomal RNA",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Santi Mestre-Fos",
+    "Petar I. Penev",
+    "Suttipong Suttapitugsakul",
+    "Michael Y. Hu",
+    "Chieri Ito",
+    "Anton S. Petrov",
+    "Roger M. Wartell",
+    "Ronghu Wu",
+    "Loren Dean Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069955967",
+   "doi": "10.1186/1471-2148-13-101",
+   "title": "Characterisation of the potential function of SVA retrotransposons to modulate gene expression patterns",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Abigail L. Pfaff",
+    "Vivien J. Bubb",
+    "Gerome D. Breen",
+    "John Peter Quinn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131498592",
+   "doi": "10.1261/rna.044578.114",
+   "title": "The folding of 5′-UTR human G-quadruplexes possessing a long central loop",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rachel Jodoin",
+    "Ľuboš Bauer",
+    "Jean‐Michel Garant",
+    "Abdelhamid Mahdi Laaref",
+    "Francis Phaneuf",
+    "Jean‐Pierre Perreault"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1483915883",
+   "doi": "10.1080/15476286.2014.996464",
+   "title": "FMRP interacts with G-quadruplex structures in the 3’-UTR of its dendritic target Shank1 mRNA",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yang Zhang",
+    "Christian M. Gaetano",
+    "Kathryn R. Moss",
+    "Gary Jonathan Bassell",
+    "Mihaela‐Rita Mihailescu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3049092629",
+   "doi": "10.1074/jbc.ra120.014332",
+   "title": "Human ribosomal G-quadruplexes regulate heme bioavailability",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Santi Mestre-Fos",
+    "Chieri Ito",
+    "Courtney M. Moore",
+    "Amit R. Reddi",
+    "Loren Dean Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2590079197",
+   "doi": "10.1093/nar/gkx100",
+   "title": "Alternative DNA structure formation in the mutagenic human c-MYC promoter",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Imee Marie A. del Mundo",
+    "Maha Zewail‐Foote",
+    "Sean Michael Kerwin",
+    "Karen M. Vásquez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1972994128",
+   "doi": "10.1186/1471-2164-15-1032",
+   "title": "Guanine quadruplexes are formed by specific regions of human transposable elements",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matej Lexa",
+    "P. Steflova",
+    "Tomáš Martínek",
+    "Michaela Vorlíčková",
+    "Boris Vyskot",
+    "Eduard Kejnovský"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2535847981",
+   "doi": "10.1371/journal.pone.0165101",
+   "title": "Computational Analysis of G-Quadruplex Forming Sequences across Chromosomes Reveals High Density Patterns Near the Terminal Ends",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julia H. Chariker",
+    "Donald Max Miller",
+    "Eric Christian Rouchka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2909989034",
+   "doi": "10.1038/s41588-018-0335-1",
+   "title": "Author Correction: Assembly of a pan-genome from deep sequencing of 910 humans of African descent",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Rachel M. Sherman",
+    "Juliet Forman",
+    "Valentin Antonescu",
+    "Daniela Puiu",
+    "Michelle Daya",
+    "Nicholas M. Rafaels",
+    "Meher P. Boorgula",
+    "Sameer Chavan",
+    "Candelaria Vergara",
+    "Victor E. Ortega"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4242729757",
+   "doi": "10.1093/nar/gks1195",
+   "title": "GenBank",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "D. A. Benson",
+    "Mark L. Cavanaugh",
+    "Karen Clark",
+    "Ilene Karsch‐Mizrachi",
+    "David J. Lipman",
+    "James Ostell",
+    "Eric W Sayers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220999759",
+   "doi": "10.1126/science.abj6987",
+   "title": "The complete sequence of a human genome",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sergey Nurk",
+    "Sergey Koren",
+    "Arang Rhie",
+    "Mikko Rautiainen",
+    "Andrey V. Bzikadze",
+    "Alla Mikheenko",
+    "Mitchell Robert Vollger",
+    "Nicolas Altemose",
+    "Lev I. Uralsky",
+    "Ariel Gershman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376133202",
+   "doi": "10.1038/s41586-023-05896-x",
+   "title": "A draft human pangenome reference",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Wen‐Wei Liao",
+    "Mobin Asri",
+    "Jana Ebler",
+    "Daniel Doerr",
+    "Marina Haukness",
+    "Glenn Hickey",
+    "Shuangjia Lu",
+    "Julian Lucas",
+    "Jean Monlong",
+    "Haley Abel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220887281",
+   "doi": "10.1038/s41467-021-27838-9",
+   "title": "Harnessing protein folding neural networks for peptide–protein docking",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tomer Tsaban",
+    "Julia K. Varga",
+    "Orly Avraham",
+    "Ziv Ben-Aharon",
+    "Alisa Khramushin",
+    "Ora Schueler‐Furman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321112378",
+   "doi": "10.1038/s41587-023-01662-6",
+   "title": "Telomere-to-telomere assembly of diploid chromosomes with Verkko",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mikko Rautiainen",
+    "Sergey Nurk",
+    "Brian P. Walenz",
+    "Glennis A. Logsdon",
+    "David Porubskỳ",
+    "Arang Rhie",
+    "Evan E. Eichler",
+    "Adam M. Phillippy",
+    "Sergey Koren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380871380",
+   "doi": "10.1038/s41588-023-01419-6",
+   "title": "A complete telomere-to-telomere assembly of the maize genome",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jian Chen",
+    "Zijian Wang",
+    "Kaiwen Tan",
+    "Wei Huang",
+    "Junpeng Shi",
+    "Tong Li",
+    "Jiang Yong Hu",
+    "Kai Wang",
+    "Chao Wang",
+    "Beibei Xin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3181567073",
+   "doi": "10.1093/nar/gkab609",
+   "title": "DNA G-quadruplex structures: more than simple roadblocks to transcription?",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jenna Robinson",
+    "Federica Raguseo",
+    "Sabrina Pia Nuccio",
+    "Denise Liano",
+    "Marco Di Antonio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3173676343",
+   "doi": "10.1038/s41467-021-24198-2",
+   "title": "Promoter G-quadruplexes and transcription factors cooperate to shape the cell type-specific transcriptome",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sara Lago",
+    "Matteo Nadai",
+    "Filippo M. Cernilogar",
+    "Maryam Kazerani Pasikhani",
+    "Helena Domínguez Moreno",
+    "Gunnar Schotta",
+    "Sara N. Richter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393870245",
+   "doi": "10.1038/s41586-024-07278-3",
+   "title": "The variation and evolution of complete human centromeres",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Glennis A. Logsdon",
+    "Allison N. Rozanski",
+    "Fedor Ryabov",
+    "Tamara Potapova",
+    "Valery A. Shepelev",
+    "Claudia Rita Catacchio",
+    "David Porubskỳ",
+    "Yafei Mao",
+    "DongAhn Yoo",
+    "Mikko Rautiainen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307744067",
+   "doi": "10.1038/s41576-022-00539-9",
+   "title": "Dynamic alternative DNA structures in biology and disease",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guliang Wang",
+    "Karen M. Vásquez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376132855",
+   "doi": "10.1038/s41586-023-05976-y",
+   "title": "Recombination between heterologous human acrocentric chromosomes",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrea Guarracino",
+    "Silvia Buonaiuto",
+    "Leonardo Gomes de Lima",
+    "Tamara Potapova",
+    "Arang Rhie",
+    "Sergey Koren",
+    "Boris Y. Rubinstein",
+    "Christian A. Fischer",
+    "Haley Abel",
+    "Lucinda L. Antonacci-Fulton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385629093",
+   "doi": "10.1016/j.molcel.2023.07.009",
+   "title": "G-quadruplexes associated with R-loops promote CTCF binding",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Phillip Wulfridge",
+    "Qingqing Yan",
+    "Nathaniel Rell",
+    "J. Kenneth Doherty",
+    "Skye Jacobson",
+    "Sarah R. Offley",
+    "Sandra Deliard",
+    "Kelly Feng",
+    "Jennifer E. Phillips‐Cremins",
+    "Alessandro Gardini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196885891",
+   "doi": "10.1007/s00018-021-03921-8",
+   "title": "G-quadruplex DNA: a novel target for drug design",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fang‐Yuan Teng",
+    "Zongzhe Jiang",
+    "Man Guo",
+    "Xiaozhen Tan",
+    "Feng Chen",
+    "Xu‐Guang Xi",
+    "Yong Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4253682273",
+   "doi": "10.1093/nar/gkaa033",
+   "title": "A guide to computational methods for G-quadruplex prediction",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Emilia Puig Lombardi",
+    "Arturo Londoño‐Vallejo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225421293",
+   "doi": "10.1038/s41467-022-30071-7",
+   "title": "Alternative splicing modulation by G-quadruplexes",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Guillermo E. Parada",
+    "Hei Yuen Wong",
+    "Ragini Medhi",
+    "Giulia Furlan",
+    "Roberto Munita",
+    "Eric Alexander Miska",
+    "Chun Kit Kwok",
+    "Martin Hemberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313528998",
+   "doi": "10.1016/j.tig.2022.11.005",
+   "title": "Noncanonical DNA structures are drivers of genome evolution",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kateryna D. Makova",
+    "Matthias H. Weissensteiner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281730292",
+   "doi": "10.1016/j.csbj.2022.05.041",
+   "title": "Secondary structures in RNA synthesis, splicing and translation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Guillermo E. Parada",
+    "Martin Hemberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411212792",
+   "doi": "10.1186/s13059-025-03635-1",
+   "title": "Evolutionary dynamics of predicted G-quadruplexes in human and other great apes",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Saswat K. Mohanty",
+    "Francesca Chiaromonte",
+    "Kateryna D. Makova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195654716",
+   "doi": "10.1038/s41467-021-25170-w",
+   "title": "Translational control by DHX36 binding to 5′UTR G-quadruplex is essential for muscle stem-cell regenerative functions",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaona Chen",
+    "Jie Yuan",
+    "Guang Xue",
+    "Silvia Campanario",
+    "Di Wang",
+    "Wen Wang",
+    "Xi Mou",
+    "Shiau Wei Liew",
+    "Mubarak Ishaq Umar",
+    "Joan Isern"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220850832",
+   "doi": "10.1016/j.xgen.2022.100111",
+   "title": "High-throughput characterization of the role of non-B DNA motifs on promoter function",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Jesús Victorino",
+    "Guillermo E. Parada",
+    "Vikram Agarwal",
+    "Jingjing Zhao",
+    "Hei Yuen Wong",
+    "Mubarak Ishaq Umar",
+    "Orry Elor",
+    "Allan Muhwezi",
+    "Joon‐Yong An"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385691025",
+   "doi": "10.1093/nar/gkad639",
+   "title": "Identification of G-quadruplex structures in MALAT1 lncRNA that interact with nucleolin and nucleophosmin",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arpita Ghosh",
+    "Satyaprakash Pandey",
+    "Dheeraj Chandra Joshi",
+    "Priya Rana",
+    "Asgar Hussain Ansari",
+    "Jennifer Seematti Sundar",
+    "Praveen Singh",
+    "Yasmeen Khan",
+    "Mary Krishna Ekka",
+    "Debojyoti Chakraborty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383709540",
+   "doi": "10.1093/nar/gkad588",
+   "title": "G-quadruplex DNA contributes to RNA polymerase II-mediated 3D chromatin architecture",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jun Jie Yuan",
+    "Xiaomei He",
+    "Yinsheng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320892422",
+   "doi": "10.1158/0008-5472.can-22-3089",
+   "title": "G-Quadruplex Structures Are Key Modulators of Somatic Structural Variants in Cancers",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rongxin Zhang",
+    "Huiling Shu",
+    "Yuqi Wang",
+    "Tiantong Tao",
+    "Jing Tu",
+    "Cheng Wang",
+    "Jean‐Louis Mergny",
+    "Xiao Song Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214065941",
+   "doi": "10.3389/fcell.2021.675286",
+   "title": "Cataloging Human PRDM9 Allelic Variation Using Long-Read Sequencing Reveals PRDM9 Population Specificity and Two Distinct Groupings of Related Alleles",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Alleva",
+    "Kevin Brick",
+    "Florencia Pratto",
+    "Mini Huang",
+    "R. Daniel Camerini‐Otero"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285727787",
+   "doi": "10.1186/s13059-022-02727-6",
+   "title": "High-throughput techniques enable advances in the roles of DNA and RNA secondary structures in transcriptional and post-transcriptional gene regulation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ilias Georgakopoulos‐Soares",
+    "Candace S. Y. Chan",
+    "Nadav Ahituv",
+    "Martin Hemberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380077445",
+   "doi": "10.1038/s42003-023-05015-6",
+   "title": "Integrative genomic analyses of promoter G-quadruplexes reveal their selective constraint and association with gene activation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guangyue Li",
+    "Gongbo Su",
+    "Yunxuan Wang",
+    "Wenmeng Wang",
+    "Jinming Shi",
+    "Dangdang Li",
+    "Guangchao Sui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4303699774",
+   "doi": "10.3390/epigenomes6040033",
+   "title": "The Mutagenic Consequences of DNA Methylation within and across Generations",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Haley E. Hanson",
+    "Andrea L. Liebl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324044759",
+   "doi": "10.1038/s41594-023-00936-6",
+   "title": "Revisiting mutagenesis at non-B DNA motifs in the human genome",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ryan J. McGinty",
+    "Shamil R. Sunyaev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408163946",
+   "doi": "10.1093/nargab/lqaf012",
+   "title": "Ribosomal DNA arrays are the most H-DNA rich element in the human genome",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nikol Chantzi",
+    "Candace S. Y. Chan",
+    "Michail Patsakis",
+    "Akshatha Nayak",
+    "Austin Montgomery",
+    "Ioannis Mouratidis",
+    "Ilias Georgakopoulos‐Soares"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214487748",
+   "doi": "10.1093/gbe/evac032",
+   "title": "How Sequence Context-Dependent Mutability Drives Mutation Rate Variation in the Genome",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Madeleine Oman",
+    "Aqsa Alam",
+    "Rob W. Ness"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403265128",
+   "doi": "10.1016/j.biochi.2024.10.007",
+   "title": "Complete analysis of G-quadruplex forming sequences in the gapless assembly of human chromosome Y",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michaela Dobrovolná",
+    "Jean‐Louis Mergny",
+    "Václav Brázda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403573163",
+   "doi": "10.1093/bioinformatics/btaf125",
+   "title": "MAFin: motif detection in multiple alignment files",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michail Patsakis",
+    "Kimonas Provatas",
+    "Fotis A. Baltoumas",
+    "Nikol Chantzi",
+    "Ioannis Mouratidis",
+    "Georgios A. Pavlopoulos",
+    "Ilias Georgakopoulos‐Soares"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214612854",
+   "doi": "10.3390/ijms23052407",
+   "title": "The Dynamic Regulation of G-Quadruplex DNA Structures by Cytosine Methylation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aaron J. Stevens",
+    "Lucy C. de Jong",
+    "Martin Alexander Kennedy"
+   ]
+  }
+ ]
+}

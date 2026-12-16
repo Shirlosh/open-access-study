@@ -1,0 +1,1887 @@
+{
+ "doi": "10.1016/j.crmeth.2026.101600",
+ "key": "10.1016_j.crmeth.2026.101600",
+ "field": "biology",
+ "journal": "Cell Reports Methods",
+ "title": "highSpaClone enables copy number alteration inference and tumor subclone analysis for high-resolution spatial transcriptomics",
+ "publication_date": "2026-09-10",
+ "authors": [
+  "Chenxuan Zang",
+  "Emily Schueddig",
+  "Charles C. Guo",
+  "Rashna Madan",
+  "Veena Kochat",
+  "Chunru Lin",
+  "Kunal Rai",
+  "Yan Hong",
+  "Fariba Behbod",
+  "Peng Wei",
+  "Z G Li"
+ ],
+ "openalex_id": "https://openalex.org/W7212179572",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13810649",
+ "words": 10844,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1. Dagogo-Jack I., Shaw A.T. Tumour heterogeneity and resistance to cancer therapies. Nat. Rev. Clin. Oncol. 2018;15:81–94. doi: 10.1038/nrclinonc.2017.166.",
+   "doi": ""
+  },
+  {
+   "id": "bib2",
+   "text": "2. Tellez-Gabriel M., Ory B., Lamoureux F., Heymann M.-F., Heymann D. Tumour heterogeneity: the key advantages of single-cell analysis. Int. J. Mol. Sci. 2016;17:2142. doi: 10.3390/ijms17122142.",
+   "doi": ""
+  },
+  {
+   "id": "bib3",
+   "text": "3. Lovly C.M., Salama A.K., Salgia R. Tumor Heterogeneity and Therapeutic Resistance. Am Soc Clin Oncol Educ Book. 2016;35:e585–e593. doi: 10.1200/EDBK_158808.",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4. de Bruin E.C., Taylor T.B., Swanton C. Intra-tumor heterogeneity: lessons from microbial evolution and clinical implications. Genome Med. 2013;5:101. doi: 10.1186/gm505.",
+   "doi": ""
+  },
+  {
+   "id": "bib5",
+   "text": "5. Jamal-Hanjani M., Wilson G.A., McGranahan N., Birkbak N.J., Watkins T.B.K., Veeriah S., Shafi S., Johnson D.H., Mitter R., Rosenthal R., et al. Tracking the evolution of non–small-cell lung cancer. N. Engl. J. Med. 2017;376:2109–2121. doi: 10.1056/NEJMoa1616288.",
+   "doi": ""
+  },
+  {
+   "id": "bib6",
+   "text": "6. Li W., Lee A., Gregersen P.K. Copy-number-variation and copy-number-alteration region detection by cumulative plots. BMC Bioinf. 2009;10:S67. doi: 10.1186/1471-2105-10-s1-s67.",
+   "doi": ""
+  },
+  {
+   "id": "bib7",
+   "text": "7. Li G., Yang Z., Wu D., Liu S., Li X., Li T., Li Y., Liang L., Zou W., Wu C.-I., et al. Evolution under spatially heterogeneous selection in solid tumors. Mol. Biol. Evol. 2022;39 doi: 10.1093/molbev/msab335.",
+   "doi": ""
+  },
+  {
+   "id": "bib8",
+   "text": "8. Gerlinger M., Horswell S., Larkin J., Rowan A.J., Salm M.P., Varela I., Fisher R., McGranahan N., Matthews N., Santos C.R., et al. Genomic architecture and evolution of clear cell renal cell carcinomas defined by multiregion sequencing. Nat. Genet. 2014;46:225–233. doi: 10.1038/ng.2891.",
+   "doi": ""
+  },
+  {
+   "id": "bib9",
+   "text": "9. Yates L.R., Gerstung M., Knappskog S., Desmedt C., Gundem G., Van Loo P., Aas T., Alexandrov L.B., Larsimont D., Davies H., et al. Subclonal diversification of primary breast cancer revealed by multiregion sequencing. Nat. Med. 2015;21:751–759. doi: 10.1038/nm.3886.",
+   "doi": ""
+  },
+  {
+   "id": "bib10",
+   "text": "10. Hao J.-J., Lin D.-C., Dinh H.Q., Mayakonda A., Jiang Y.-Y., Chang C., Jiang Y., Lu C.-C., Shi Z.-Z., Xu X., et al. Spatial intratumoral heterogeneity and temporal clonal evolution in esophageal squamous cell carcinoma. Nat. Genet. 2016;48:1500–1507. doi: 10.1038/ng.3683.",
+   "doi": ""
+  },
+  {
+   "id": "bib11",
+   "text": "11. Patel A.P., Tirosh I., Trombetta J.J., Shalek A.K., Gillespie S.M., Wakimoto H., Cahill D.P., Nahed B.V., Curry W.T., Martuza R.L., et al. Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma. Science. 2014;344:1396–1401. doi: 10.1126/science.1254257.",
+   "doi": ""
+  },
+  {
+   "id": "bib12",
+   "text": "12. Gao R., Bai S., Henderson Y.C., Lin Y., Schalck A., Yan Y., Kumar T., Hu M., Sei E., Davis A., et al. Delineating copy number and clonal substructure in human tumors from single-cell transcriptomes. Nat. Biotechnol. 2021;39:599–608. doi: 10.1038/s41587-020-00795-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib13",
+   "text": "13. Erickson A., He M., Berglund E., Marklund M., Mirzazadeh R., Schultz N., Kvastad L., Andersson A., Bergenstråhle L., Bergenstråhle J., et al. Spatially resolved clonal copy number alterations in benign and malignant tissue. Nature. 2022;608:360–367. doi: 10.1038/s41586-022-05023-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib14",
+   "text": "14. Ren Y., Huang Z., Zhou L., Xiao P., Song J., He P., Xie C., Zhou R., Li M., Dong X., et al. Spatial transcriptomics reveals niche-specific enrichment and vulnerabilities of radial glial stem-like cells in malignant gliomas. Nat. Commun. 2023;14:1028. doi: 10.1038/s41467-023-36707-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib15",
+   "text": "15. Croizer H., Mhaidly R., Kieffer Y., Gentric G., Djerroudi L., Leclere R., Pelon F., Robley C., Bohec M., Meng A., et al. Deciphering the spatial landscape and plasticity of immunosuppressive fibroblasts in breast cancer. Nat. Commun. 2024;15:2806. doi: 10.1038/s41467-024-47068-z.",
+   "doi": ""
+  },
+  {
+   "id": "bib16",
+   "text": "16. Marconato L., Palla G., Yamauchi K.A., Virshup I., Heidari E., Treis T., Vierdag W.-M., Toth M., Stockhaus S., Shrestha R.B., et al. SpatialData: an open and universal data framework for spatial omics. Nat. Methods. 2025;22:58–62. doi: 10.1038/s41592-024-02212-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib17",
+   "text": "17. Ståhl P.L., Salmén F., Vickovic S., Lundmark A., Navarro J.F., Magnusson J., Giacomello S., Asp M., Westholm J.O., Huss M., et al. Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. Science. 2016;353:78–82. doi: 10.1126/science.aaf2403.",
+   "doi": ""
+  },
+  {
+   "id": "bib18",
+   "text": "18. Genomics, x. Visium Spatial Gene Expression. https://www.10xgenomics.com/platforms/visium .",
+   "doi": ""
+  },
+  {
+   "id": "bib19",
+   "text": "19. Janesick A., Shelansky R., Gottscho A.D., Wagner F., Williams S.R., Rouault M., Beliakoff G., Morrison C.A., Oliveira M.F., Sicherman J.T., et al. High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis. Nat. Commun. 2023;14:8353. doi: 10.1038/s41467-023-43458-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib20",
+   "text": "20. Technologies, N. I.. CosMx™ Spatial Molecular Imager. https://nanostring.com/products/cosmx-spatial-molecular-imager .",
+   "doi": ""
+  },
+  {
+   "id": "bib21",
+   "text": "21. Chen A., Liao S., Cheng M., Ma K., Wu L., Lai Y., Qiu X., Yang J., Xu J., Hao S., et al. Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays. Cell. 2022;185:1777–1792.e21. doi: 10.1016/j.cell.2022.04.003.",
+   "doi": ""
+  },
+  {
+   "id": "bib22",
+   "text": "22. Oliveira M.F.d., Romero J.P., Chung M., Williams S.R., Gottscho A.D., Gupta A., Pilipauskas S.E., Mohabbat S., Raman N., Sukovich D.J., et al. High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer. Nat. Genet. 2025;57:1512–1523. doi: 10.1038/s41588-025-02193-3.",
+   "doi": ""
+  },
+  {
+   "id": "bib23",
+   "text": "23. Ma C., Balaban M., Liu J., Chen S., Wilson M.J., Sun C.H., Ding L., Raphael B.J. Inferring allele-specific copy number aberrations and tumor phylogeography from spatially resolved transcriptomics. Nat. Methods. 2024;21:2239–2247. doi: 10.1038/s41592-024-02438-9.",
+   "doi": ""
+  },
+  {
+   "id": "bib24",
+   "text": "24. Zhang D., Segerstolpe Å., Slyper M., Waldman J., Murray E., Strasser R., Watter J., Cohen O., Ashenberg O., Abravanel D., et al. SlideCNA: spatial copy number alteration detection from Slide-seq-like spatial transcriptomics data. Genome Biol. 2025;26:112. doi: 10.1186/s13059-025-03573-y.",
+   "doi": ""
+  },
+  {
+   "id": "bib25",
+   "text": "25. Zang C., Guo C.C., Wang Y., Wei P., Li Z. TUSCAN: Tumor segmentation and classification analysis in spatial transcriptomics. PLoS Comput. Biol. 2026;22 doi: 10.1371/journal.pcbi.1014058.",
+   "doi": ""
+  },
+  {
+   "id": "bib26",
+   "text": "26. Biancalani T., Scalia G., Buffoni L., Avasthi R., Lu Z., Sanger A., Tokcan N., Vanderburg C.R., Segerstolpe Å., Zhang M., et al. Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram. Nat. Methods. 2021;18:1352–1362. doi: 10.1038/s41592-021-01264-7.",
+   "doi": ""
+  },
+  {
+   "id": "bib27",
+   "text": "27. Ma Y., Zhou X. Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics. Nat. Methods. 2024;21:1231–1244. doi: 10.1038/s41592-024-02284-9.",
+   "doi": ""
+  },
+  {
+   "id": "bib28",
+   "text": "28. Street K., Risso D., Fletcher R.B., Das D., Ngai J., Yosef N., Purdom E., Dudoit S. Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics. BMC Genom. 2018;19:477. doi: 10.1186/s12864-018-4772-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib29",
+   "text": "29. Lewis-Wambi J.S., Cunliffe H.E., Kim H.R., Willis A.L., Jordan V.C. Overexpression of CEACAM6 promotes migration and invasion of oestrogen-deprived breast cancer cells. Eur. J. Cancer. 2008;44:1770–1779. doi: 10.1016/j.ejca.2008.05.016.",
+   "doi": ""
+  },
+  {
+   "id": "bib30",
+   "text": "30. Xu S., Chen T., Dong L., Li T., Xue H., Gao B., Ding X., Wang H., Li H. Fatty acid synthase promotes breast cancer metastasis by mediating changes in fatty acid metabolism. Oncol. Lett. 2021;21:27. doi: 10.3892/ol.2020.12288.",
+   "doi": ""
+  },
+  {
+   "id": "bib31",
+   "text": "31. O'Brien S.L., Fagan A., Fox E.J.P., Millikan R.C., Culhane A.C., Brennan D.J., McCann A.H., Hegarty S., Moyna S., Duffy M.J., et al. CENP-F expression is associated with poor prognosis and chromosomal instability in patients with primary breast cancer. Int. J. Cancer. 2007;120:1434–1443. doi: 10.1002/ijc.22413.",
+   "doi": ""
+  },
+  {
+   "id": "bib32",
+   "text": "32. Chen F., Zhang Z., Pu F. Role of stanniocalcin-1 in breast cancer. Oncol. Lett. 2019;18:3946–3953. doi: 10.3892/ol.2019.10777.",
+   "doi": ""
+  },
+  {
+   "id": "bib33",
+   "text": "33. Di Modugno F., Mottolese M., Di Benedetto A., Conidi A., Novelli F., Perracchio L., Venturo I., Botti C., Jager E., Santoni A., et al. The cytoskeleton regulatory protein hMena (ENAH) is overexpressed in human benign breast lesions with high risk of transformation and human epidermal growth factor receptor-2-positive/hormonal receptor-negative tumors. Clin. Cancer Res. 2006;12:1470–1478. doi: 10.1158/1078-0432.Ccr-05-2027.",
+   "doi": ""
+  },
+  {
+   "id": "bib34",
+   "text": "34. Aseervatham J. Cytoskeletal Remodeling in Cancer. Biology. 2020;9 doi: 10.3390/biology9110385.",
+   "doi": ""
+  },
+  {
+   "id": "bib35",
+   "text": "35. Kouros-Mehr H., Bechis S.K., Slorach E.M., Littlepage L.E., Egeblad M., Ewald A.J., Pai S.Y., Ho I.C., Werb Z. GATA-3 links tumor differentiation and dissemination in a luminal breast cancer model. Cancer Cell. 2008;13:141–152. doi: 10.1016/j.ccr.2008.01.011.",
+   "doi": ""
+  },
+  {
+   "id": "bib36",
+   "text": "36. Bernardo G.M., Bebek G., Ginther C.L., Sizemore S.T., Lozada K.L., Miedler J.D., Anderson L.A., Godwin A.K., Abdul-Karim F.W., Slamon D.J., Keri R.A. FOXA1 represses the molecular phenotype of basal breast cancer cells. Oncogene. 2013;32:554–563. doi: 10.1038/onc.2012.62.",
+   "doi": ""
+  },
+  {
+   "id": "bib37",
+   "text": "37. Birk S., Bonafonte-Pardàs I., Feriz A.M., Boxall A., Agirre E., Memi F., Maguza A., Yadav A., Armingol E., Fan R., et al. Quantitative characterization of cell niches in spatially resolved omics data. Nat. Genet. 2025;57:897–909. doi: 10.1038/s41588-025-02120-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib38",
+   "text": "38. Soysal S.D., Muenst S., Barbie T., Fleming T., Gao F., Spizzo G., Oertli D., Viehl C.T., Obermann E.C., Gillanders W.E. EpCAM expression varies significantly and is differentially associated with prognosis in the luminal B HER2(+), basal-like, and HER2 intrinsic subtypes of breast cancer. Br. J. Cancer. 2013;108:1480–1487. doi: 10.1038/bjc.2013.80.",
+   "doi": ""
+  },
+  {
+   "id": "bib39",
+   "text": "39. Thakkar A., Raj H., Padigaru M., Muthuvelan B., Muthuvelan B., Balakrishnan A. High Expression of Three-Gene Signature Improves Prediction of Relapse-Free Survival in Estrogen Receptor-Positive and Node-Positive Breast Tumors. Biomark. Insights. 2015;10:103–112. doi: 10.4137/bmi.S30559.",
+   "doi": ""
+  },
+  {
+   "id": "bib40",
+   "text": "40. Perillo B., Di Donato M., Pezone A., Di Zazzo E., Giovannelli P., Galasso G., Castoria G., Migliaccio A. ROS in cancer therapy: the bright side of the moon. Exp. Mol. Med. 2020;52:192–203. doi: 10.1038/s12276-020-0384-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib41",
+   "text": "41. Frasor J., El-Shennawy L., Stender J.D., Kastrati I. NFκB affects estrogen receptor expression and activity in breast cancer through multiple mechanisms. Mol. Cell. Endocrinol. 2015;418:235–239. doi: 10.1016/j.mce.2014.09.013.",
+   "doi": ""
+  },
+  {
+   "id": "bib49",
+   "text": "42. Cable D.M., Murray E., Zou L.S., Goeva A., Macosko E.Z., Chen F., Irizarry R.A. Robust decomposition of cell type mixtures in spatial transcriptomics. Nat. Biotechnol. 2022;40:517–526. doi: 10.1038/s41587-021-00830-w.",
+   "doi": ""
+  },
+  {
+   "id": "bib42",
+   "text": "43. Zhang P., Chen W., Tran T.N., Zhou M., Carter K.N., Kandel I., Li S., Hoi X.P., Sun Y., Lai L., et al. Thor: a platform for cell-level investigation of spatial transcriptomics and histology. Nat. Commun. 2025;16:7178. doi: 10.1038/s41467-025-62593-1.",
+   "doi": ""
+  },
+  {
+   "id": "bib43",
+   "text": "44. Pavlova N.N., Thompson C.B. The Emerging Hallmarks of Cancer Metabolism. Cell Metab. 2016;23:27–47. doi: 10.1016/j.cmet.2015.12.006.",
+   "doi": ""
+  },
+  {
+   "id": "bib44",
+   "text": "45. Liberzon A., Birger C., Thorvaldsdóttir H., Ghandi M., Mesirov J.P., Tamayo P. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst. 2015;1:417–425. doi: 10.1016/j.cels.2015.12.004.",
+   "doi": ""
+  },
+  {
+   "id": "bib45",
+   "text": "46. Semenza G.L. Hypoxia-inducible factors in physiology and medicine. Cell. 2012;148:399–408. doi: 10.1016/j.cell.2012.01.021.",
+   "doi": ""
+  },
+  {
+   "id": "bib46",
+   "text": "47. Cabrita R., Lauss M., Sanna A., Donia M., Skaarup Larsen M., Mitra S., Johansson I., Phung B., Harbst K., Vallon-Christersson J., et al. Tertiary lymphoid structures improve immunotherapy and survival in melanoma. Nature. 2020;577:561–565. doi: 10.1038/s41586-019-1914-8.",
+   "doi": ""
+  },
+  {
+   "id": "bib47",
+   "text": "48. Thorsson V., Gibbs D.L., Brown S.D., Wolf D., Bortone D.S., Ou Yang T.H., Porta-Pardo E., Gao G.F., Plaisier C.L., Eddy J.A., et al. The Immune Landscape of Cancer. Immunity. 2018;48:812–830.e14. doi: 10.1016/j.immuni.2018.03.023.",
+   "doi": ""
+  },
+  {
+   "id": "bib48",
+   "text": "49. Muzny D.M., Bainbridge M.N., Chang K., Dinh H.H., Drummond J.A., Fowler G., Kovar C.L., Lewis L.R., Morgan M.B., Newsham I.F., et al. Comprehensive molecular characterization of human colon and rectal cancer. Nature. 2012;487:330–337. doi: 10.1038/nature11252.",
+   "doi": ""
+  },
+  {
+   "id": "bib50",
+   "text": "50. Abba M.C., Gong T., Lu Y., Lee J., Zhong Y., Lacunza E., Butti M., Takata Y., Gaddis S., Shen J., et al. A Molecular Portrait of High-Grade Ductal Carcinoma In Situ. Cancer Res. 2015;75:3980–3990. doi: 10.1158/0008-5472.Can-15-0506.",
+   "doi": ""
+  },
+  {
+   "id": "bib51",
+   "text": "51. Lips E.H., Kumar T., Megalios A., Visser L.L., Sheinman M., Fortunato A., Shah V., Hoogstraat M., Sei E., Mallo D., et al. Genomic analysis defines clonal relationships of ductal carcinoma in situ and recurrent invasive breast cancer. Nat. Genet. 2022;54:850–860. doi: 10.1038/s41588-022-01082-3.",
+   "doi": ""
+  },
+  {
+   "id": "bib52",
+   "text": "52. Casasent A.K., Schalck A., Gao R., Sei E., Long A., Pangburn W., Casasent T., Meric-Bernstam F., Edgerton M.E., Navin N.E. Multiclonal Invasion in Breast Tumors Identified by Topographic Single Cell Sequencing. Cell. 2018;172:205–217.e12. doi: 10.1016/j.cell.2017.12.007.",
+   "doi": ""
+  },
+  {
+   "id": "bib53",
+   "text": "53. Casasent A.K., Edgerton M., Navin N.E. Genome evolution in ductal carcinoma in situ: invasion of the clones. J. Pathol. 2017;241:208–218. doi: 10.1002/path.4840.",
+   "doi": ""
+  },
+  {
+   "id": "bib54",
+   "text": "54. Lin Y., Wang J., Wang K., Bai S., Thennavan A., Wei R., Yan Y., Li J., Elgamal H., Sei E., et al. Normal breast tissues harbour rare populations of aneuploid epithelial cells. Nature. 2024;636:663–670. doi: 10.1038/s41586-024-08129-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib55",
+   "text": "55. Schueddig E., Kochat V., Arslan E., Dallas Y., Yang P., Padron W., Li Z., Henry R., Lin J., Mattohti M. Cellular stemness identifies high-risk ductal carcinoma in situ and offers a therapeutic interception opportunity. bioRxiv. 2026 doi: 10.64898/2026.05.13.724882. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib56",
+   "text": "56. Hong Y., Limback D., Elsarraj H.S., Harper H., Haines H., Hansford H., Ricci M., Kaufman C., Wedlock E., Xu M., et al. Mouse-INtraDuctal (MIND): an in vivo model for studying the underlying mechanisms of DCIS malignancy. J. Pathol. 2022;256:186–201. doi: 10.1002/path.5820.",
+   "doi": ""
+  },
+  {
+   "id": "bib57",
+   "text": "57. Hao Y., Hao S., Andersen-Nissen E., Mauck W.M., 3rd, Zheng S., Butler A., Lee M.J., Wilk A.J., Darby C., Zager M., et al. Integrated analysis of multimodal single-cell data. Cell. 2021;184:3573–3587.e29. doi: 10.1016/j.cell.2021.04.048.",
+   "doi": ""
+  },
+  {
+   "id": "bib58",
+   "text": "58. Chen E.Y., Tan C.M., Kou Y., Duan Q., Wang Z., Meirelles G.V., Clark N.R., Ma’ayan A. Enrichr: interactive and collaborative HTML5 gene list enrichment analysis tool. BMC Bioinf. 2013;14:128. doi: 10.1186/1471-2105-14-128.",
+   "doi": ""
+  },
+  {
+   "id": "bib59",
+   "text": "59. Xu S., Hu E., Cai Y., Xie Z., Luo X., Zhan L., Tang W., Wang Q., Liu B., Wang R., et al. Using clusterProfiler to characterize multiomics data. Nat. Protoc. 2024;19:3292–3320. doi: 10.1038/s41596-024-01020-z.",
+   "doi": ""
+  },
+  {
+   "id": "bib60",
+   "text": "60. Dolgalev I. msigdbr: MSigDB gene sets for multiple organisms in a tidy data format. 2020. https://cran.r-project.org/web/packages/msigdbr/msigdbr.pdf",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.crmeth.2026.101600_bib1",
+   "doi": "10.1038/nrclinonc.2017.166",
+   "author": "Dagogo-Jack",
+   "year": "2018",
+   "title": "Tumour heterogeneity and resistance to cancer therapies",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.crmeth.2026.101600_bib2",
+   "doi": "10.3390/ijms17122142",
+   "author": "Tellez-Gabriel",
+   "year": "2016",
+   "title": "Tumour heterogeneity: the key advantages of single-cell analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.crmeth.2026.101600_bib3",
+   "doi": "10.1200/edbk_158808",
+   "author": "Lovly",
+   "year": "2016",
+   "title": "Tumor Heterogeneity and Therapeutic Resistance",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.crmeth.2026.101600_bib4",
+   "doi": "10.1186/gm505",
+   "author": "de Bruin",
+   "year": "2013",
+   "title": "Intra-tumor heterogeneity: lessons from microbial evolution and clinical implications",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.crmeth.2026.101600_bib5",
+   "doi": "10.1056/nejmoa1616288",
+   "author": "Jamal-Hanjani",
+   "year": "2017",
+   "title": "Tracking the evolution of non–small-cell lung cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.crmeth.2026.101600_bib6",
+   "doi": "10.1186/1471-2105-10-s1-s67",
+   "author": "Li",
+   "year": "2009",
+   "title": "Copy-number-variation and copy-number-alteration region detection by cumulative plots",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.crmeth.2026.101600_bib7",
+   "doi": "10.1093/molbev/msab335",
+   "author": "Li",
+   "year": "2022",
+   "title": "Evolution under spatially heterogeneous selection in solid tumors",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.crmeth.2026.101600_bib8",
+   "doi": "10.1038/ng.2891",
+   "author": "Gerlinger",
+   "year": "2014",
+   "title": "Genomic architecture and evolution of clear cell renal cell carcinomas defined by multiregion sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.crmeth.2026.101600_bib9",
+   "doi": "10.1038/nm.3886",
+   "author": "Yates",
+   "year": "2015",
+   "title": "Subclonal diversification of primary breast cancer revealed by multiregion sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.crmeth.2026.101600_bib10",
+   "doi": "10.1038/ng.3683",
+   "author": "Hao",
+   "year": "2016",
+   "title": "Spatial intratumoral heterogeneity and temporal clonal evolution in esophageal squamous cell carcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.crmeth.2026.101600_bib11",
+   "doi": "10.1126/science.1254257",
+   "author": "Patel",
+   "year": "2014",
+   "title": "Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.crmeth.2026.101600_bib12",
+   "doi": "10.1038/s41587-020-00795-2",
+   "author": "Gao",
+   "year": "2021",
+   "title": "Delineating copy number and clonal substructure in human tumors from single-cell transcriptomes",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.crmeth.2026.101600_bib13",
+   "doi": "10.1038/s41586-022-05023-2",
+   "author": "Erickson",
+   "year": "2022",
+   "title": "Spatially resolved clonal copy number alterations in benign and malignant tissue",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.crmeth.2026.101600_bib14",
+   "doi": "10.1038/s41467-023-36707-6",
+   "author": "Ren",
+   "year": "2023",
+   "title": "Spatial transcriptomics reveals niche-specific enrichment and vulnerabilities of radial glial stem-like cells in malignant gliomas",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.crmeth.2026.101600_bib15",
+   "doi": "10.1038/s41467-024-47068-z",
+   "author": "Croizer",
+   "year": "2024",
+   "title": "Deciphering the spatial landscape and plasticity of immunosuppressive fibroblasts in breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.crmeth.2026.101600_bib16",
+   "doi": "10.1038/s41592-024-02212-x",
+   "author": "Marconato",
+   "year": "2025",
+   "title": "SpatialData: an open and universal data framework for spatial omics",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.crmeth.2026.101600_bib17",
+   "doi": "10.1126/science.aaf2403",
+   "author": "Ståhl",
+   "year": "2016",
+   "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.crmeth.2026.101600_bib18",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Genomics, x. Visium Spatial Gene Expression. https://www.10xgenomics.com/platforms/visium."
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.crmeth.2026.101600_bib19",
+   "doi": "10.1038/s41467-023-43458-x",
+   "author": "Janesick",
+   "year": "2023",
+   "title": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.crmeth.2026.101600_bib20",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Technologies, N. I.. CosMx™ Spatial Molecular Imager. https://nanostring.com/products/cosmx-spatial-molecular-imager."
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.crmeth.2026.101600_bib21",
+   "doi": "10.1016/j.cell.2022.04.003",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.crmeth.2026.101600_bib22",
+   "doi": "10.1038/s41588-025-02193-3",
+   "author": "Oliveira",
+   "year": "2025",
+   "title": "High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.crmeth.2026.101600_bib23",
+   "doi": "10.1038/s41592-024-02438-9",
+   "author": "Ma",
+   "year": "2024",
+   "title": "Inferring allele-specific copy number aberrations and tumor phylogeography from spatially resolved transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.crmeth.2026.101600_bib24",
+   "doi": "10.1186/s13059-025-03573-y",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "SlideCNA: spatial copy number alteration detection from Slide-seq-like spatial transcriptomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.crmeth.2026.101600_bib25",
+   "doi": "10.1371/journal.pcbi.1014058",
+   "author": "Zang",
+   "year": "2026",
+   "title": "TUSCAN: Tumor segmentation and classification analysis in spatial transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.crmeth.2026.101600_bib26",
+   "doi": "10.1038/s41592-021-01264-7",
+   "author": "Biancalani",
+   "year": "2021",
+   "title": "Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.crmeth.2026.101600_bib27",
+   "doi": "10.1038/s41592-024-02284-9",
+   "author": "Ma",
+   "year": "2024",
+   "title": "Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.crmeth.2026.101600_bib28",
+   "doi": "10.1186/s12864-018-4772-0",
+   "author": "Street",
+   "year": "2018",
+   "title": "Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.crmeth.2026.101600_bib29",
+   "doi": "10.1016/j.ejca.2008.05.016",
+   "author": "Lewis-Wambi",
+   "year": "2008",
+   "title": "Overexpression of CEACAM6 promotes migration and invasion of oestrogen-deprived breast cancer cells",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.crmeth.2026.101600_bib30",
+   "doi": "",
+   "author": "Xu",
+   "year": "2021",
+   "title": "Fatty acid synthase promotes breast cancer metastasis by mediating changes in fatty acid metabolism",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.crmeth.2026.101600_bib31",
+   "doi": "10.1002/ijc.22413",
+   "author": "O'Brien",
+   "year": "2007",
+   "title": "CENP-F expression is associated with poor prognosis and chromosomal instability in patients with primary breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.crmeth.2026.101600_bib32",
+   "doi": "",
+   "author": "Chen",
+   "year": "2019",
+   "title": "Role of stanniocalcin-1 in breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.crmeth.2026.101600_bib33",
+   "doi": "10.1158/1078-0432.ccr-05-2027",
+   "author": "Di Modugno",
+   "year": "2006",
+   "title": "The cytoskeleton regulatory protein hMena (ENAH) is overexpressed in human benign breast lesions with high risk of transformation and human epidermal growth factor receptor-2-positive/hormonal receptor-negative tumors",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.crmeth.2026.101600_bib34",
+   "doi": "10.3390/biology9110385",
+   "author": "Aseervatham",
+   "year": "2020",
+   "title": "Cytoskeletal Remodeling in Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.crmeth.2026.101600_bib35",
+   "doi": "10.1016/j.ccr.2008.01.011",
+   "author": "Kouros-Mehr",
+   "year": "2008",
+   "title": "GATA-3 links tumor differentiation and dissemination in a luminal breast cancer model",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.crmeth.2026.101600_bib36",
+   "doi": "10.1038/onc.2012.62",
+   "author": "Bernardo",
+   "year": "2013",
+   "title": "FOXA1 represses the molecular phenotype of basal breast cancer cells",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.crmeth.2026.101600_bib37",
+   "doi": "10.1038/s41588-025-02120-6",
+   "author": "Birk",
+   "year": "2025",
+   "title": "Quantitative characterization of cell niches in spatially resolved omics data",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.crmeth.2026.101600_bib38",
+   "doi": "10.1038/bjc.2013.80",
+   "author": "Soysal",
+   "year": "2013",
+   "title": "EpCAM expression varies significantly and is differentially associated with prognosis in the luminal B HER2(+), basal-like, and HER2 intrinsic subtypes of breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.crmeth.2026.101600_bib39",
+   "doi": "10.4137/bmi.s30559",
+   "author": "Thakkar",
+   "year": "2015",
+   "title": "High Expression of Three-Gene Signature Improves Prediction of Relapse-Free Survival in Estrogen Receptor-Positive and Node-Positive Breast Tumors",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.crmeth.2026.101600_bib40",
+   "doi": "10.1038/s12276-020-0384-2",
+   "author": "Perillo",
+   "year": "2020",
+   "title": "ROS in cancer therapy: the bright side of the moon",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.crmeth.2026.101600_bib41",
+   "doi": "10.1016/j.mce.2014.09.013",
+   "author": "Frasor",
+   "year": "2015",
+   "title": "NFκB affects estrogen receptor expression and activity in breast cancer through multiple mechanisms",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.crmeth.2026.101600_bib49",
+   "doi": "10.1038/s41587-021-00830-w",
+   "author": "Cable",
+   "year": "2022",
+   "title": "Robust decomposition of cell type mixtures in spatial transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.crmeth.2026.101600_bib42",
+   "doi": "10.1038/s41467-025-62593-1",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "Thor: a platform for cell-level investigation of spatial transcriptomics and histology",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.crmeth.2026.101600_bib43",
+   "doi": "10.1016/j.cmet.2015.12.006",
+   "author": "Pavlova",
+   "year": "2016",
+   "title": "The Emerging Hallmarks of Cancer Metabolism",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.crmeth.2026.101600_bib44",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "author": "Liberzon",
+   "year": "2015",
+   "title": "The Molecular Signatures Database (MSigDB) hallmark gene set collection",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.crmeth.2026.101600_bib45",
+   "doi": "10.1016/j.cell.2012.01.021",
+   "author": "Semenza",
+   "year": "2012",
+   "title": "Hypoxia-inducible factors in physiology and medicine",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.crmeth.2026.101600_bib46",
+   "doi": "10.1038/s41586-019-1914-8",
+   "author": "Cabrita",
+   "year": "2020",
+   "title": "Tertiary lymphoid structures improve immunotherapy and survival in melanoma",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.crmeth.2026.101600_bib47",
+   "doi": "10.1016/j.immuni.2018.03.023",
+   "author": "Thorsson",
+   "year": "2018",
+   "title": "The Immune Landscape of Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.crmeth.2026.101600_bib48",
+   "doi": "10.1038/nature11252",
+   "author": "Muzny",
+   "year": "2012",
+   "title": "Comprehensive molecular characterization of human colon and rectal cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.crmeth.2026.101600_bib50",
+   "doi": "10.1158/0008-5472.can-15-0506",
+   "author": "Abba",
+   "year": "2015",
+   "title": "A Molecular Portrait of High-Grade Ductal Carcinoma In Situ",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.crmeth.2026.101600_bib51",
+   "doi": "10.1038/s41588-022-01082-3",
+   "author": "Lips",
+   "year": "2022",
+   "title": "Genomic analysis defines clonal relationships of ductal carcinoma in situ and recurrent invasive breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.crmeth.2026.101600_bib52",
+   "doi": "10.1016/j.cell.2017.12.007",
+   "author": "Casasent",
+   "year": "2018",
+   "title": "Multiclonal Invasion in Breast Tumors Identified by Topographic Single Cell Sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.crmeth.2026.101600_bib53",
+   "doi": "10.1002/path.4840",
+   "author": "Casasent",
+   "year": "2017",
+   "title": "Genome evolution in ductal carcinoma in situ: invasion of the clones",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.crmeth.2026.101600_bib54",
+   "doi": "10.1038/s41586-024-08129-x",
+   "author": "Lin",
+   "year": "2024",
+   "title": "Normal breast tissues harbour rare populations of aneuploid epithelial cells",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.crmeth.2026.101600_bib55",
+   "doi": "",
+   "author": "Schueddig",
+   "year": "2026",
+   "title": "Cellular stemness identifies high-risk ductal carcinoma in situ and offers a therapeutic interception opportunity",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.crmeth.2026.101600_bib56",
+   "doi": "10.1002/path.5820",
+   "author": "Hong",
+   "year": "2022",
+   "title": "Mouse-INtraDuctal (MIND): an in vivo model for studying the underlying mechanisms of DCIS malignancy",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.crmeth.2026.101600_bib57",
+   "doi": "10.1016/j.cell.2021.04.048",
+   "author": "Hao",
+   "year": "2021",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.crmeth.2026.101600_bib58",
+   "doi": "10.1186/1471-2105-14-128",
+   "author": "Chen",
+   "year": "2013",
+   "title": "Enrichr: interactive and collaborative HTML5 gene list enrichment analysis tool",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.crmeth.2026.101600_bib59",
+   "doi": "10.1038/s41596-024-01020-z",
+   "author": "Xu",
+   "year": "2024",
+   "title": "Using clusterProfiler to characterize multiomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.crmeth.2026.101600_bib60",
+   "doi": "",
+   "author": "Dolgalev",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3164692211",
+   "doi": "10.1016/j.cell.2021.04.048",
+   "title": "Integrated analysis of multimodal single-cell data",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Stephanie Hao",
+    "Erica Andersen‐Nissen",
+    "William M. Mauck",
+    "Shiwei Zheng",
+    "Andrew Butler",
+    "Madeline J. Lee",
+    "Aaron J. Wilk",
+    "Charlotte A. Darby",
+    "Michael A. Zager"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2214074259",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arthur Liberzon",
+    "Chet Birger",
+    "Helga Thorvaldsdóttir",
+    "Mahmoud Ghandi",
+    "Jill P. Mesirov",
+    "Pablo Tamayo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2262414037",
+   "doi": "10.1038/nature11252",
+   "title": "Comprehensive molecular characterization of human colon and rectal cancer",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "The Cancer Genome Atlas Network"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2070050178",
+   "doi": "10.1186/1471-2105-14-128",
+   "title": "Enrichr: interactive and collaborative HTML5 gene list enrichment analysis tool",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Edward Y. Chen",
+    "Christopher M. Tan",
+    "Yan Kou",
+    "Qiaonan Duan",
+    "Zichen Wang",
+    "Gabriela Vaz Meirelles",
+    "Neil R. Clark",
+    "Avi Ma’ayan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2234115940",
+   "doi": "10.1016/j.cmet.2015.12.006",
+   "title": "The Emerging Hallmarks of Cancer Metabolism",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Natalya N. Pavlova",
+    "Craig B. Thompson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2796207838",
+   "doi": "10.1016/j.immuni.2018.03.023",
+   "title": "The Immune Landscape of Cancer",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Vésteinn Thórsson",
+    "David L. Gibbs",
+    "Scott D. Brown",
+    "Denise M. Wolf",
+    "Dante S. Bortone",
+    "Tai-Hsien Ou Yang",
+    "Eduard Porta‐Pardo",
+    "Galen F Gao",
+    "Christopher L. Plaisier",
+    "James A. Eddy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1792532087",
+   "doi": "10.1126/science.1254257",
+   "title": "Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anoop P. Patel",
+    "Itay Tirosh",
+    "John J. Trombetta",
+    "Alex K. Shalek",
+    "Shawn M. Gillespie",
+    "Hiroaki Wakimoto",
+    "Daniel P. Cahill",
+    "Brian Vala Nahed",
+    "William T. Curry",
+    "Robert L. Martuza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767281692",
+   "doi": "10.1038/nrclinonc.2017.166",
+   "title": "Tumour heterogeneity and resistance to cancer therapies",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ibiayi Dagogo‐Jack",
+    "Alice Tsang Shaw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2471536144",
+   "doi": "10.1126/science.aaf2403",
+   "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patrik L. Ståhl",
+    "Fredrik Salmén",
+    "Sanja Vicković",
+    "Anna Lundmark",
+    "José Fernández Navarro",
+    "Jens Peter Magnusson",
+    "Stefania Giacomello",
+    "Michaela Asp",
+    "Jakub Orzechowski Westholm",
+    "Mikael Huss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087377825",
+   "doi": "10.1016/j.cell.2012.01.021",
+   "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gregg L. Semenza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951799803",
+   "doi": "10.1186/s12864-018-4772-0",
+   "title": "Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kelly Street",
+    "Davide Risso",
+    "Russell B. Fletcher",
+    "Diya Das",
+    "John Ngai",
+    "Nir Yosef",
+    "Elizabeth Purdom",
+    "Sandrine Dudoit"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000311037",
+   "doi": "10.1038/s41586-019-1914-8",
+   "title": "Tertiary lymphoid structures improve immunotherapy and survival in melanoma",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rita Cabrita",
+    "Martin Lauss",
+    "Adriana M. Sanna",
+    "Marco Donia",
+    "Mathilde Skaarup Larsen",
+    "Shamik Mitra",
+    "Iva Johansson",
+    "Bengt Phung",
+    "Katja Harbst",
+    "Johan Vallon‐Christersson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2609243345",
+   "doi": "10.1056/nejmoa1616288",
+   "title": "Tracking the Evolution of Non–Small-Cell Lung Cancer",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mariam Jamal‐Hanjani",
+    "Gareth A. Wilson",
+    "Nicholas McGranahan",
+    "Nicolai J. Birkbak",
+    "Thomas B.K. Watkins",
+    "Selvaraju Veeriah",
+    "Seema Shafi",
+    "Diana Johnson",
+    "Richard Mitter",
+    "Rachel Rosenthal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005689864",
+   "doi": "10.1038/s12276-020-0384-2",
+   "title": "ROS in cancer therapy: the bright side of the moon",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bruno Perillo",
+    "Marzia Di Donato",
+    "Antonio Pezone",
+    "Erika Di Zazzo",
+    "Pia Giovannelli",
+    "Giovanni Galasso",
+    "Gabriella Castoria",
+    "Antimo Migliaccio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229033508",
+   "doi": "10.1016/j.cell.2022.04.003",
+   "title": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ao Chen",
+    "Sha Liao",
+    "Mengnan Cheng",
+    "Kailong Ma",
+    "Liang Li Wu",
+    "Yiwei Lai",
+    "Xiaojie Qiu",
+    "Jin Yang",
+    "Jiangshan Xu",
+    "Shijie Hao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400735087",
+   "doi": "10.1038/s41596-024-01020-z",
+   "title": "Using clusterProfiler to characterize multiomics data",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuangbin Xu",
+    "Erqiang Hu",
+    "Yantong Cai",
+    "Zijing Xie",
+    "Xiao Min Luo",
+    "Li Zhan",
+    "Wenli Tang",
+    "Qianwen Wang",
+    "Bingdong Liu",
+    "Rui Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129476455",
+   "doi": "10.1038/s41587-021-00830-w",
+   "title": "Robust decomposition of cell type mixtures in spatial transcriptomics",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dylan M. Cable",
+    "Evan M. Murray",
+    "Luli S. Zou",
+    "Aleksandrina Goeva",
+    "Evan Z. Macosko",
+    "Fei Chen",
+    "Rafael A. Irizarry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968657935",
+   "doi": "10.1038/ng.2891",
+   "title": "Genomic architecture and evolution of clear cell renal cell carcinomas defined by multiregion sequencing",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marco Gerlinger",
+    "Stuart D. Horswell",
+    "James Larkin",
+    "Andrew Rowan",
+    "Max Salm",
+    "Ignacio Varela",
+    "Rosalie Anne Fisher",
+    "Nicholas McGranahan",
+    "Nicholas Matthews",
+    "Cláudio R. Santos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389938094",
+   "doi": "10.1038/s41467-023-43458-x",
+   "title": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amanda Janesick",
+    "Robert I. Shelansky",
+    "Andrew D. Gottscho",
+    "Florian Wagner",
+    "Stephen R. Williams",
+    "M. Rouault",
+    "Ghezal Beliakoff",
+    "Carolyn A. Morrison",
+    "Michelli F. Oliveira",
+    "Jordan Sicherman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3208940117",
+   "doi": "10.1038/s41592-021-01264-7",
+   "title": "Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tommaso Biancalani",
+    "Gabriele Scalia",
+    "Lorenzo Buffoni",
+    "Raghav Avasthi",
+    "Ziqing Lu",
+    "Aman Sanger",
+    "Neriman Tokcan",
+    "Charles R. Vanderburg",
+    "Åsa Segerstolpe",
+    "Meng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3123988232",
+   "doi": "10.1038/s41587-020-00795-2",
+   "title": "Delineating copy number and clonal substructure in human tumors from single-cell transcriptomes",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ruli Gao",
+    "Shanshan Bai",
+    "Ying C. Henderson",
+    "Yiyun Lin",
+    "Aislyn P. Schalck",
+    "Yun Yan",
+    "Tapsi Kumar",
+    "Min Shan Hu",
+    "Emi Sei",
+    "Alexander Davis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1526705543",
+   "doi": "10.1038/nm.3886",
+   "title": "Subclonal diversification of primary breast cancer revealed by multiregion sequencing",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lucy R. Yates",
+    "Moritz Gerstung",
+    "Stian Knappskog",
+    "Christine Desmedt",
+    "Gunes Gundem",
+    "Peter Van Loo",
+    "Turid Synnøve Aas",
+    "Ludmil B. Alexandrov",
+    "Denis Larsimont",
+    "Helen Ruth Davies"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2781608882",
+   "doi": "10.1016/j.cell.2017.12.007",
+   "title": "Multiclonal Invasion in Breast Tumors Identified by Topographic Single Cell Sequencing",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anna K. Casasent",
+    "Aislyn P. Schalck",
+    "Ruli Gao",
+    "Emi Sei",
+    "Annalyssa Long",
+    "William Pangburn",
+    "Tod D. Casasent",
+    "Funda Meric‐Bernstam",
+    "Mary Elizabeth Edgerton",
+    "Nicholas E. Navin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1998398174",
+   "doi": "10.1016/j.ccr.2008.01.011",
+   "title": "GATA-3 Links Tumor Differentiation and Dissemination in a Luminal Breast Cancer Model",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hosein Kouros‐Mehr",
+    "Seth K. Bechis",
+    "Euan M. Slorach",
+    "Laurie E. Littlepage",
+    "Mikala Egeblad",
+    "Andrew J. Ewald",
+    "Sung‐Yun Pai",
+    "I‐Cheng Ho",
+    "Zena Werb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4291019543",
+   "doi": "10.1038/s41586-022-05023-2",
+   "title": "Spatially resolved clonal copy number alterations in benign and malignant tissue",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrew M. Erickson",
+    "Mengxiao He",
+    "Emelie Berglund",
+    "Maja Marklund",
+    "Reza Mirzazadeh",
+    "Niklas Schultz",
+    "Linda Kvastad",
+    "Alma Andersson",
+    "Ludvig Bergenstråhle",
+    "Joseph Bergenstråhle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393004135",
+   "doi": "10.1038/s41592-024-02212-x",
+   "title": "SpatialData: an open and universal data framework for spatial omics",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luca Marconato",
+    "Giovanni Palla",
+    "Kevin A. Yamauchi",
+    "Isaac Virshup",
+    "Elyas Heidari",
+    "Tim Treis",
+    "Wouter-Michiel Vierdag",
+    "Marcella Toth",
+    "Sonja Stockhaus",
+    "Rahul Shrestha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321614454",
+   "doi": "10.1038/s41467-023-36707-6",
+   "title": "Spatial transcriptomics reveals niche-specific enrichment and vulnerabilities of radial glial stem-like cells in malignant gliomas",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanming Ren",
+    "Zongyao Huang",
+    "Lingling Zhou",
+    "Peng Xiao",
+    "Junwei Song",
+    "Ping He",
+    "Chuanxing Xie",
+    "Ran Zhou",
+    "Menghan Li",
+    "Xiangqun Dong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2537167162",
+   "doi": "10.1038/ng.3683",
+   "title": "Spatial intratumoral heterogeneity and temporal clonal evolution in esophageal squamous cell carcinoma",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jia‐Jie Hao",
+    "De‐Chen Lin",
+    "Huy Q. Dinh",
+    "Anand Mayakonda",
+    "Yan‐Yi Jiang",
+    "Chang Chen",
+    "Ye Jiang",
+    "Chenchen Lü",
+    "Zhi‐Zhou Shi",
+    "Xin Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095296447",
+   "doi": "10.3390/biology9110385",
+   "title": "Cytoskeletal Remodeling in Cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jaya Aseervatham"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393381524",
+   "doi": "10.1038/s41467-024-47068-z",
+   "title": "Deciphering the spatial landscape and plasticity of immunosuppressive fibroblasts in breast cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hugo Croizer",
+    "Rana Mhaidly",
+    "Yann Kieffer",
+    "Géraldine Gentric",
+    "Lounes Djerroudi",
+    "Renaud Leclère",
+    "Floriane Pelon",
+    "Catherine Robley",
+    "Mylène Bohec",
+    "Arnaud Meng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399387298",
+   "doi": "10.1038/s41592-024-02284-9",
+   "title": "Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ying Ma",
+    "Xiang Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2564119304",
+   "doi": "10.3390/ijms17122142",
+   "title": "Tumour Heterogeneity: The Key Advantages of Single-Cell Analysis",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marta Tellez-Gabriel",
+    "Benjamin Ory",
+    "François Lamoureux",
+    "Marie‐Françoise Heymann",
+    "Dominique Heymann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2032551913",
+   "doi": "10.1038/onc.2012.62",
+   "title": "FOXA1 represses the molecular phenotype of basal breast cancer cells",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gina M. Bernardo",
+    "Gürkan Bebek",
+    "Charles Ginther",
+    "Steven T. Sizemore",
+    "Kristen L. Lozada",
+    "John D. Miedler",
+    "Lee A. Anderson",
+    "Andrew K. Godwin",
+    "Fadi W. Abdul‐Karim",
+    "Dennis J. Slamon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1949908926",
+   "doi": "10.1158/0008-5472.can-15-0506",
+   "title": "A Molecular Portrait of High-Grade Ductal Carcinoma In Situ",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Martín C. Abba",
+    "Ting Gong",
+    "Yue Lu",
+    "Jae‐Ho Lee",
+    "Yi Zhong",
+    "Ezequiel Lacunza",
+    "Matías Butti",
+    "Yoko Takata",
+    "Sally Gaddis",
+    "Jianjun Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1968897776",
+   "doi": "10.1038/bjc.2013.80",
+   "title": "EpCAM expression varies significantly and is differentially associated with prognosis in the luminal B HER2+, basal-like, and HER2 intrinsic subtypes of breast cancer",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Savas Deniz Soysal",
+    "Simone E. Muenst",
+    "Thanh U. Barbie",
+    "Timothy P. Fleming",
+    "Feng Gao",
+    "Gilbert Spizzo",
+    "Daniel Oertli",
+    "Carsten T. Viehl",
+    "Ellen Christina Obermann",
+    "William E. Gillanders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281747864",
+   "doi": "10.1038/s41588-022-01082-3",
+   "title": "Genomic analysis defines clonal relationships of ductal carcinoma in situ and recurrent invasive breast cancer",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Esther H. Lips",
+    "Tapsi Kumar",
+    "Anargyros Megalios",
+    "Lindy L. Visser",
+    "Michael Sheinman",
+    "Angelo Fortunato",
+    "Vandna Shah",
+    "Marlous Hoogstraat",
+    "Emi Sei",
+    "Diego Mallo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403921007",
+   "doi": "10.1038/s41592-024-02438-9",
+   "title": "Inferring allele-specific copy number aberrations and tumor phylogeography from spatially resolved transcriptomics",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cong Ma",
+    "Metin Balaban",
+    "Jingxian Liu",
+    "Siqi Chen",
+    "Michael Wilson",
+    "Christopher H. Sun",
+    "Li Ding",
+    "Benjamin J. Raphael"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2557498791",
+   "doi": "10.1002/path.4840",
+   "title": "Genome evolution in ductal carcinoma in situ: invasion of the clones",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tod D. Casasent",
+    "Mary Elizabeth Edgerton",
+    "Nicholas E. Navin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2411203921",
+   "doi": "10.1200/edbk_158808",
+   "title": "Tumor Heterogeneity and Therapeutic Resistance",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christine Marie Lovly",
+    "April K.S. Salama",
+    "Ravi Salgia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3098534230",
+   "doi": "10.3892/ol.2020.12288",
+   "title": "Fatty acid synthase promotes breast cancer metastasis by mediating changes in fatty acid metabolism",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Shuo Xu",
+    "Tingting Chen",
+    "Lihua Dong",
+    "Tao Li",
+    "Hui Xue",
+    "Bo Gao",
+    "Xiaodong Ding",
+    "Hui Wang",
+    "Hua Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997442618",
+   "doi": "10.1002/ijc.22413",
+   "title": "CENP‐F expression is associated with poor prognosis and chromosomal instability in patients with primary breast cancer",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sallyann L. O’Brien",
+    "Ailís Fagan",
+    "Edward Fox",
+    "Robert C. Millikan",
+    "Aedín C. Culhane",
+    "Donal J. Brennan",
+    "Amanda H McCann",
+    "Shauna M. Hegarty",
+    "Siobhan Moyna",
+    "Michael Joe Duffy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1980189953",
+   "doi": "10.1016/j.mce.2014.09.013",
+   "title": "NFκB affects estrogen receptor expression and activity in breast cancer through multiple mechanisms",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jonna M. Frasor",
+    "Lamiaa El-Shennawy",
+    "Joshua D. Stender",
+    "Irida Kastrati"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149904482",
+   "doi": "10.1158/1078-0432.ccr-05-2027",
+   "title": "The Cytoskeleton Regulatory Protein hMena (ENAH) Is Overexpressed in Human Benign Breast Lesions with High Risk of Transformation and Human Epidermal Growth Factor Receptor-2–Positive/Hormonal Receptor–Negative Tumors",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesca Di Modugno",
+    "Marcella Mottolese",
+    "Anna Di Benedetto",
+    "Andrea Conidi",
+    "Flavia Novelli",
+    "Letizia Perracchio",
+    "Irene Venturo",
+    "Claudio Botti",
+    "Elke Jäger",
+    "Angela Santoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009266759",
+   "doi": "10.1016/j.ejca.2008.05.016",
+   "title": "Overexpression of CEACAM6 promotes migration and invasion of oestrogen-deprived breast cancer cells",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joan S. Lewis-Wambi",
+    "Heather E. Cunliffe",
+    "Helen R. Kim",
+    "Amanda L. Willis",
+    "Virgil Craig Jordan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2107323847",
+   "doi": "10.1186/gm505",
+   "title": "Intra-tumor heterogeneity: lessons from microbial evolution and clinical implications",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elza C. de Bruin",
+    "Tiffany Taylor",
+    "Charles Swanton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2182249053",
+   "doi": "10.4137/bmi.s30559",
+   "title": "High Expression of Three-Gene Signature Improves Prediction of Relapse-Free Survival in Estrogen Receptor-Positive and Node-Positive Breast Tumors",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arvind D. Thakkar",
+    "Hemanth M N Raj",
+    "Ravishankar Ravishankar",
+    "Bhaskaran Muthuvelan",
+    "Arun Balakrishnan",
+    "Muralidhara Padigaru"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969841637",
+   "doi": "10.3892/ol.2019.10777",
+   "title": "Role of stanniocalcin‑1 in breast cancer (Review)",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Fengxia Chen",
+    "Zhicai Zhang",
+    "Feifei Pu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3209904067",
+   "doi": "10.1002/path.5820",
+   "title": "Mouse‐INtraDuctal ( MIND ): an in vivo model for studying the underlying mechanisms of DCIS malignancy",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yan Hong",
+    "Darlene Limback",
+    "Hanan S. Elsarraj",
+    "Haleigh Harper",
+    "Haley Haines",
+    "Hayley Hansford",
+    "Michael Ricci",
+    "Carolyn S. Kaufman",
+    "Emily Wedlock",
+    "Mingchu Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003084393",
+   "doi": "10.1186/1471-2105-10-s1-s67",
+   "title": "Copy-number-variation and copy-number-alteration region detection by cumulative plots",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wentian Li",
+    "Annette Lee",
+    "Peter K. Gregersen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214927777",
+   "doi": "10.1093/molbev/msab335",
+   "title": "Evolution under Spatially Heterogeneous Selection in Solid Tumors",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guanghao Li",
+    "Zuyu Yang",
+    "Dafei Wu",
+    "Sixue Liu",
+    "Xuening Li",
+    "Tao Li",
+    "Yawei Li",
+    "Liji Liang",
+    "Weilong Zou",
+    "Chung‐I Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411069266",
+   "doi": "10.1038/s41588-025-02193-3",
+   "title": "High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michelli F. Oliveira",
+    "Juan P. Romero",
+    "Meii Chung",
+    "Stephen R. Williams",
+    "Andrew D. Gottscho",
+    "Anushka Gupta",
+    "Susan E. Pilipauskas",
+    "Seayar Mohabbat",
+    "Nandhini Raman",
+    "David J. Sukovich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408552328",
+   "doi": "10.1038/s41588-025-02120-6",
+   "title": "Quantitative characterization of cell niches in spatially resolved omics data",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sebastian Birk",
+    "Irene Bonafonte-Pardàs",
+    "Adib Miraki Feriz",
+    "Adam R. Boxall",
+    "Eneritz Agirre",
+    "Fani Memi",
+    "Anna Maguza",
+    "Anamika Yadav",
+    "Erick Armingol",
+    "Rong Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404566635",
+   "doi": "10.1038/s41586-024-08129-x",
+   "title": "Normal breast tissues harbour rare populations of aneuploid epithelial cells",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yiyun Lin",
+    "Junke Wang",
+    "Kaile Wang",
+    "Shanshan Bai",
+    "Aatish Thennavan",
+    "Runmin Wei",
+    "Yun Yan",
+    "Jianzhuo Li",
+    "Heba Elgamal",
+    "Emi Sei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412951826",
+   "doi": "10.1038/s41467-025-62593-1",
+   "title": "Thor: a platform for cell-level investigation of spatial transcriptomics and histology",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pengzhi Zhang",
+    "Weiqing Chen",
+    "Tu Huan Tran",
+    "Minghao Zhou",
+    "Kaylee N. Carter",
+    "Ibrahem Kandel",
+    "Shengyu Li",
+    "Xen Ping Hoi",
+    "Yuxing Sun",
+    "Li Lai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7137840314",
+   "doi": "10.1371/journal.pcbi.1014058",
+   "title": "TUSCAN: Tumor segmentation and classification analysis in spatial transcriptomics",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenxuan Zang",
+    "Charles Chuanhai Guo",
+    "Yaohong Wang",
+    "Peng Wei",
+    "Z G Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410043291",
+   "doi": "10.1186/s13059-025-03573-y",
+   "title": "SlideCNA: spatial copy number alteration detection from Slide-seq-like spatial transcriptomics data",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Diane Zhang",
+    "Åsa Segerstolpe",
+    "Michal Slyper",
+    "Julia Waldman",
+    "Evan M. Murray",
+    "Ralf Strasser",
+    "Jan Watter",
+    "Ofir Cohen",
+    "Orr Ashenberg",
+    "Daniel L. Abravanel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7161422719",
+   "doi": "10.64898/2026.05.13.724882",
+   "title": "Cellular stemness identifies high-risk ductal carcinoma in situ and offers a therapeutic interception opportunity",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Emily Schueddig",
+    "Veena Kochat",
+    "Emre Arslan",
+    "Y. Dallas",
+    "P. Yang",
+    "William I. Padron",
+    "Z G Li",
+    "Reagan Henry",
+    "Jerome Lin",
+    "Mahinur Mattohti"
+   ]
+  }
+ ]
+}

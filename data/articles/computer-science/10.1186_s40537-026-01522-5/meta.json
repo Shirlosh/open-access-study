@@ -1,0 +1,1678 @@
+{
+ "doi": "10.1186/s40537-026-01522-5",
+ "key": "10.1186_s40537-026-01522-5",
+ "field": "computer-science",
+ "journal": "Journal of Big Data",
+ "title": "Graph-based federated reinforcement learning to parallel SFC placement in mobile edge computing",
+ "publication_date": "2026-08-19",
+ "authors": [
+  "Chunfeng Jiang",
+  "Jingru Qu",
+  "Yulan Zhao",
+  "Amin Rezaeipanah"
+ ],
+ "openalex_id": "https://openalex.org/W7203726788",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://link.springer.com/content/pdf/10.1186/s40537-026-01522-5.pdf",
+ "words": 17586,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1522_CR1",
+   "doi": "10.1109/tnsm.2023.3340704",
+   "author": "C Zhang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhang C, Sato T, Oki E. Service deployment for parallelized function chains considering traffic-dependent delay. IEEE Trans Netw Serv Manage. 2023;21(2):2266–86."
+  },
+  {
+   "n": 2,
+   "key": "1522_CR2",
+   "doi": "10.1016/j.iot.2023.100733",
+   "author": "H Li",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Li H, Kordi ME. DSPPV: dynamic service function chains placement with parallelized virtual network functions in mobile edge computing. Internet Things. 2023;22:100733."
+  },
+  {
+   "n": 3,
+   "key": "1522_CR3",
+   "doi": "10.1109/tnsm.2024.3353808",
+   "author": "Y Liu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Liu Y, Zhang J. Service function chain embedding meets machine learning: Deep reinforcement learning approach. IEEE Trans Netw Serv Manage. 2024;21(3):3465–81."
+  },
+  {
+   "n": 4,
+   "key": "1522_CR4",
+   "doi": "10.1109/jiot.2019.2937110",
+   "author": "G Sun",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Sun G, Xu Z, Yu H, Chen X, Chang V, Vasilakos AV. Low-latency and resource-efficient service function chaining orchestration in network function virtualization. IEEE Internet Things J. 2019;7(7):5760–72."
+  },
+  {
+   "n": 5,
+   "key": "1522_CR5",
+   "doi": "10.1109/tnsm.2018.2861717",
+   "author": "G Sun",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Sun G, Li Y, Liao D, Chang V. Service function chain orchestration across multiple domains: A full mesh aggregation approach. IEEE Trans Netw Serv Manage. 2018;15(3):1175–91."
+  },
+  {
+   "n": 6,
+   "key": "1522_CR6",
+   "doi": "10.1109/tii.2022.3186641",
+   "author": "X Dai",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Dai X, Xiao Z, Jiang H, Alazab M, Lui JC, Min G, Liu J. Task offloading for cloud-assisted fog computing with dynamic service caching in enterprise management systems. IEEE Trans Industr Inf. 2022;19(1):662–72."
+  },
+  {
+   "n": 7,
+   "key": "1522_CR7",
+   "doi": "10.1016/j.jnca.2020.102637",
+   "author": "J Cai",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Cai J, Huang Z, Luo J, Liu Y, Zhao H, Liao L. Composing and deploying parallelized service function chains. J Netw Comput Appl. 2020;163:102637."
+  },
+  {
+   "n": 8,
+   "key": "1522_CR8",
+   "doi": "10.1109/tgcn.2021.3121961",
+   "author": "Z Zhou",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zhou Z, Shojafar M, Abawajy J, Yin H, Lu H. ECMS: an edge intelligent energy efficient model in mobile edge computing. IEEE Trans Green Commun Netw. 2022;6(1):238–47."
+  },
+  {
+   "n": 9,
+   "key": "1522_CR9",
+   "doi": "10.1109/nfv-sdn47374.2019.9040088",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang Y, Zhang ZL, Han B. (2019, November). HybridSFC: Accelerating service function chains with parallelism. In 2019 IEEE Conference on Network Function Virtualization and Software Defined Networks (NFV-SDN) (pp. 1–7). IEEE."
+  },
+  {
+   "n": 10,
+   "key": "1522_CR10",
+   "doi": "10.1109/jsyst.2018.2879883",
+   "author": "G Sun",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Sun G, Zhu G, Liao D, Yu H, Du X, Guizani M. Cost-efficient service function chain orchestration for low-latency applications in NFV networks. IEEE Syst J. 2018;13(4):3877–88."
+  },
+  {
+   "n": 11,
+   "key": "1522_CR11",
+   "doi": "10.3390/app13127261",
+   "author": "Y Han",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Han Y, Liang J, Lin Y. Joint deployment optimization of parallelized SFCs and BVNFs in multi-access edge computing. Appl Sci. 2023;13(12):7261."
+  },
+  {
+   "n": 12,
+   "key": "1522_CR12",
+   "doi": "10.1109/tnsm.2024.3452031",
+   "author": "HG Abreha",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Abreha HG, Chougrani H, Maity I, Drif Y, Politis C, Chatzinotas S. Fairness-aware VNF mapping and scheduling in satellite edge networks for mission-critical applications. IEEE Trans Netw Serv Manage. 2024;21(6):6716–30."
+  },
+  {
+   "n": 13,
+   "key": "1522_CR13",
+   "doi": "10.1109/tc.2020.2967661",
+   "author": "W Bao",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bao W, Yuan D, Zhou BB, Zomaya AY. Prune and plant: efficient placement and parallelism of virtual network functions. IEEE Trans Comput. 2020;69(6):800–11."
+  },
+  {
+   "n": 14,
+   "key": "1522_CR14",
+   "doi": "10.1002/ett.4905",
+   "author": "C Guo",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Guo C, Rezaeipanah A. Dynamic service function chains placement based on parallelized requests in edge computing environment. Trans Emerg Telecommun Technol. 2024;35(1):e4905."
+  },
+  {
+   "n": 15,
+   "key": "1522_CR15",
+   "doi": "10.1109/tpds.2020.3043768",
+   "author": "J Luo",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Luo J, Li J, Jiao L, Cai J. On the effective parallelization and near-optimal deployment of service function chains. IEEE Trans Parallel Distrib Syst. 2020;32(5):1238–55."
+  },
+  {
+   "n": 16,
+   "key": "1522_CR16",
+   "doi": "10.1007/s10922-025-09974-5",
+   "author": "Y Lin",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Lin Y, Jin X, Liu X, Zhang Z, Rezaeipanah A. LPPIF: Latency-Aware Placement of Parallelized Service Function Chains Through Instance Sharing and Flexible Resource Allocation. J Netw Syst Manage. 2025;33(4):98."
+  },
+  {
+   "n": 17,
+   "key": "1522_CR17",
+   "doi": "10.1631/fitee.2300548",
+   "author": "W Yuan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yuan W, Chen J, Chen S, Feng D, Hu Z, Li P, Zhao W. Transformer in reinforcement learning for decision-making: a survey. Front Inform Technol Electron Eng. 2024;25(6):763–90."
+  },
+  {
+   "n": 18,
+   "key": "1522_CR18",
+   "doi": "10.1016/j.knosys.2025.114613",
+   "author": "Q Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Liu Q, Chen P, Lin K, Zhao K, Ding J, Li Y. Sample-efficient backtrack temporal difference deep reinforcement learning. Knowl Based Syst. 2025;330:114613."
+  },
+  {
+   "n": 19,
+   "key": "1522_CR19",
+   "doi": "10.1016/j.eswa.2025.130113",
+   "author": "Q Liu",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Liu Q, Song Z, Liang Y, Xie Z, Zhang S, Zhang J, Li Y. CoRLHF: Reinforcement learning from human feedback with cooperative policy-reward optimization for LLMs. Expert Syst Appl. 2026;301:130113."
+  },
+  {
+   "n": 20,
+   "key": "1522_CR20",
+   "doi": "10.1109/lcomm.2020.3025298",
+   "author": "P Sun",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Sun P, Lan J, Li J, Guo Z, Hu Y. Combining deep reinforcement learning with graph neural networks for optimal VNF placement. IEEE Commun Lett. 2020;25(1):176–80."
+  },
+  {
+   "n": 21,
+   "key": "1522_CR21",
+   "doi": "10.1109/tnet.2024.3366950",
+   "author": "H Huang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Huang H, Tian J, Min G, Yin H, Zeng C, Zhao Y, Wu DO. Parallel placement of virtualized network functions via federated deep reinforcement learning. IEEE/ACM Trans Networking. 2024;32(4):2936–49."
+  },
+  {
+   "n": 22,
+   "key": "1522_CR22",
+   "doi": "10.1109/tmc.2026.3664597",
+   "author": "H Jiang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Jiang H, Guo J, Xiao Z, Yang J, Yang K, Min G. Cooperative Content Caching in Vehicular Edge Computing Networks: A Two-Stage Deep Reinforcement Learning Approach. IEEE Trans Mob Comput. 2026. https://doi.org/10.1109/TMC.2026.3664597."
+  },
+  {
+   "n": 23,
+   "key": "1522_CR23",
+   "doi": "",
+   "author": "Y Gong",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Gong Y, Cai K. A Containerized Microservices Architecture with Reinforcement Learning for Scalable, Adaptive Learning. J Web Eng. 2025;24(8):1203–30."
+  },
+  {
+   "n": 24,
+   "key": "1522_CR24",
+   "doi": "10.1109/jiot.2025.3614857",
+   "author": "Z Xu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Xu Z, Wang K, Mu C, Qiu T. Safety-Critical Path Planning for Obstacle Avoidance Based on Reinforcement Learning and Control Barrier Functions. IEEE Internet Things J. 2025;12(23):51410–21."
+  },
+  {
+   "n": 25,
+   "key": "1522_CR25",
+   "doi": "10.1016/j.comnet.2026.112131",
+   "author": "Q Wang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Wang Q, Zhang Z, Zhu Q. Towards a scalable reinforcement learning approach for fair service function chain partitioning in mobile edge computing. Comput Netw. 2026;280:112131."
+  },
+  {
+   "n": 26,
+   "key": "1522_CR26",
+   "doi": "10.1109/tetci.2025.3543769",
+   "author": "W Dai",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Dai W, Cui T, Zhang T, Chen B. VFL+: Low-Coupling Vertical Federated Learning With Privileged Information Paradigm. IEEE Trans Emerg Top Comput Intell. 2025;9(5):3533–47."
+  },
+  {
+   "n": 27,
+   "key": "1522_CR27",
+   "doi": "10.1109/jiot.2025.3534982",
+   "author": "Y Li",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Li Y, Wang S, Chang T. Differentially Private Federated Stochastic Primal-Dual Learning for Internet of Vehicles. IEEE Internet Things J. 2025;12(11):17034–50."
+  },
+  {
+   "n": 28,
+   "key": "1522_CR28",
+   "doi": "10.3390/electronics13132552",
+   "author": "S Ros",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ros S, Tam P, Song I, Kang S, Kim S. Handling efficient VNF placement with graph-based reinforcement learning for SFC fault tolerance. Electronics. 2024;13(13):2552."
+  },
+  {
+   "n": 29,
+   "key": "1522_CR29",
+   "doi": "10.1109/tcyb.2024.3412149",
+   "author": "C Huang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Huang C, Wang Y, Jiang Y, Li M, Huang X, Wang S, Zhou C. Flow2GNN: Flexible Two-Way Flow Message Passing for Enhancing GNNs Beyond Homophily. IEEE Trans Cybernetics. 2024;54(11):6607–18."
+  },
+  {
+   "n": 30,
+   "key": "1522_CR30",
+   "doi": "10.32604/cmes.2025.075741",
+   "author": "W Zheng",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Zheng W, Xu G, Lu S, Lyu J, Bao F, Yin L. GNN: core branches, integration strategies and applications. Comput Model Eng Sci. 2026;146(1):5 . https://doi.org/10.32604/cmes.2025.075741"
+  },
+  {
+   "n": 31,
+   "key": "1522_CR31",
+   "doi": "10.1145/3050220.3050236",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang Y, Anwer B, Gopalakrishnan V, Han B, Reich J, Shaikh A, Zhang ZL. (2017, April). Parabox: Exploiting parallelism for virtual network functions in service chaining. In Proceedings of the Symposium on SDN Research (pp. 143–149)."
+  },
+  {
+   "n": 32,
+   "key": "1522_CR32",
+   "doi": "10.1109/tnet.2022.3221868",
+   "author": "X Lin",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Lin X, Guo D, Shen Y, Tang G, Ren B, Xu M. SFT-BOX: An online approach for minimizing the embedding cost of multiple hybrid sfcs. IEEE/ACM Trans Networking. 2022;31(4):1463–77."
+  },
+  {
+   "n": 33,
+   "key": "1522_CR33",
+   "doi": "10.1109/tnsm.2022.3142184",
+   "author": "D Zheng",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zheng D, Shen G, Cao X, Mukherjee B. Towards optimal parallelism-aware service chaining and embedding. IEEE Trans Netw Serv Manag. 2022;19(3):2063–77."
+  },
+  {
+   "n": 34,
+   "key": "1522_CR34",
+   "doi": "10.1109/netsoft54395.2022.9844084",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Agarwal S, Chintapalli VR, Tamma BR. (2022, June). FlexSFC: Flexible resource allocation and VNF parallelism for improved SFC placement. In 2022 IEEE 8th International Conference on Network Softwarization (NetSoft) (pp. 302–306). IEEE."
+  },
+  {
+   "n": 35,
+   "key": "1522_CR35",
+   "doi": "10.1016/j.comnet.2024.110289",
+   "author": "VR Chintapalli",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chintapalli VR, Partani R, Tamma BR. Energy efficient and delay aware deployment of parallelized service function chains in NFV-based networks. Comput Netw. 2024;243:110289."
+  },
+  {
+   "n": 36,
+   "key": "1522_CR36",
+   "doi": "10.1109/tgcn.2021.3067309",
+   "author": "Z Zhou",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Zhou Z, Shojafar M, Alazab M, Abawajy J, Li F. AFED-EF: An Energy-Efficient VM Allocation Algorithm for IoT Applications in a Cloud Data Center. IEEE Trans Green Commun Netw. 2021;5(2):658–69."
+  },
+  {
+   "n": 37,
+   "key": "1522_CR37",
+   "doi": "10.3390/electronics11162625",
+   "author": "H Hu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Hu H, Kang Q, Zhao S, Wang J, Fu Y. Service function chain deployment method based on traffic prediction and adaptive virtual network function scaling. Electronics. 2022;11(16):2625."
+  },
+  {
+   "n": 38,
+   "key": "1522_CR38",
+   "doi": "10.1109/tpds.2018.2880992",
+   "author": "J Pei",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Pei J, Hong P, Xue K, Li D. Efficiently embedding service function chains with dynamic virtual network function placement in geo-distributed cloud system. IEEE Trans Parallel Distrib Syst. 2018;30(10):2179–92."
+  },
+  {
+   "n": 39,
+   "key": "1522_CR39",
+   "doi": "10.1111/coin.70199",
+   "author": "Q Su",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Su Q, Li X, Ren Y, Fu B, Hu C, Yin Y. LeF-MTP: prioritizing GNN test cases by fusing model uncertainty and feature‐space confusability. Comput Intell. 2026;42(1):e70199."
+  },
+  {
+   "n": 40,
+   "key": "1522_CR40",
+   "doi": "10.1109/tpami.2025.3636549",
+   "author": "S Zheng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zheng S, Liu Z, Zhu Z, Zhang X, Li J, Zhao Y. BiKT: unleashing the potential of GNNs via bi-directional knowledge transfer. IEEE Trans Pattern Anal Mach Intell. 2025;48(3):3304–18."
+  },
+  {
+   "n": 41,
+   "key": "1522_CR41",
+   "doi": "10.23919/cnsm50824.2020.9269128",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Habibi F, Dolati M, Khonsari A, Ghaderi M. (2020, November). Accelerating virtual network embedding with graph neural networks. In 2020 16th International Conference on Network and Service Management (CNSM) (pp. 1–9). IEEE."
+  },
+  {
+   "n": 42,
+   "key": "1522_CR42",
+   "doi": "10.1109/tmc.2019.2907593",
+   "author": "S Song",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Song S, Lee C, Cho H, Lim G, Chung JM. Clustered virtualized network functions resource allocation based on context-aware grouping in 5G edge networks. IEEE Trans Mob Comput. 2019;19(5):1072–83."
+  },
+  {
+   "n": 43,
+   "key": "1522_CR43",
+   "doi": "10.1109/jiot.2019.2957961",
+   "author": "D Zheng",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Zheng D, Peng C, Liao X, Cao X. Toward optimal hybrid service function chain embedding in multiaccess edge computing. IEEE Internet Things J. 2019;7(7):6035–45."
+  },
+  {
+   "n": 44,
+   "key": "1522_CR44",
+   "doi": "10.1109/tcomm.2022.3187146",
+   "author": "S Wang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Wang S, Yuen C, Ni W, Guan YL, Lv T. Multiagent deep reinforcement learning for cost-and delay-sensitive virtual network function placement and routing. IEEE Trans Commun. 2022;70(8):5208–24."
+  },
+  {
+   "n": 45,
+   "key": "1522_CR45",
+   "doi": "10.1109/tcc.2025.3559346",
+   "author": "F Zhang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhang F, Zhang C, Guan J, Zhou Q, Chen K, Zhang X, Du X. Breaking the Edge: Enabling Efficient Neural Network Inference on Integrated Edge Devices. IEEE Trans Cloud Comput. 2025;13(2):694–710."
+  },
+  {
+   "n": 46,
+   "key": "1522_CR46",
+   "doi": "10.1109/tnnls.2025.3614341",
+   "author": "W Zhang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Zhang W, Fan W, Su W, Bouguila N. HKANLP: Link Prediction With Hyperspherical Embeddings and Kolmogorov–Arnold Networks. IEEE Trans Neural Networks Learn Syst. 2026;37(2):966–80."
+  },
+  {
+   "n": 47,
+   "key": "1522_CR47",
+   "doi": "10.1109/tcss.2026.3669923",
+   "author": "J Lu",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Lu J, Chen J, Zhu H, Xiao Z, Xiao G, Wang Q. Path-Based Knowledge Graph Link Prediction Method With Graph Context. IEEE Trans Comput Social Syst. 2026. https://doi.org/10.1109/TCSS.2026.3669923."
+  },
+  {
+   "n": 48,
+   "key": "1522_CR48",
+   "doi": "10.1109/tmc.2026.3681814",
+   "author": "F Wang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Wang F, Yang H, Zhang S, He X, Zhu L, Quek TQS. GEMS: GAT-Embedded Mobility for Dual Connectivity in Integrated Terrestrial and Non-terrestrial Networks. IEEE Trans Mob Comput. 2026. https://doi.org/10.1109/TMC.2026.3681814."
+  },
+  {
+   "n": 49,
+   "key": "1522_CR49",
+   "doi": "10.1109/tnnls.2024.3381347",
+   "author": "Z Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang Z, Gao Z, Yang Y, Wang G, Jiao C, Shen HT. Geometric Matching for Cross-Modal Retrieval. IEEE Trans Neural Networks Learn Syst. 2025;36(3):5509–21."
+  },
+  {
+   "n": 50,
+   "key": "1522_CR50",
+   "doi": "10.1109/tnnls.2025.3563769",
+   "author": "Y Zhang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhang Y, Feng S, Wang P, Tan Z, Luo X, Ji Y, Cheung YM. Learning self-growth maps for fast and accurate imbalanced streaming data clustering. IEEE Trans Neural Networks Learn Syst. 2025;36(9):16049–61."
+  },
+  {
+   "n": 51,
+   "key": "1522_CR51",
+   "doi": "10.1109/tim.2026.3676194",
+   "author": "H Lin",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Lin H, Pan C, Zhang Q, Wang S, Zhang Y, Qiao S, Wang J. Optical-Flow-Guided Recursive Prediction-Refinement Neural Network for Particle Image Velocimetry. IEEE Trans Instrum Meas. 2026;75:1–16."
+  },
+  {
+   "n": 52,
+   "key": "1522_CR52",
+   "doi": "10.32604/cmes.2025.075178",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lyu J, Bao F, Xu G, Lu S, Yang B, Liu Y, Zheng W. A learning-driven visual servoing framework for latency compensation in image-guided teleoperation. Comput Model Eng Sci. 2026; 146(2):28."
+  },
+  {
+   "n": 53,
+   "key": "1522_CR53",
+   "doi": "10.1016/j.neucom.2026.132648",
+   "author": "W Liu",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Liu W, Guo Y, Wang Y. Adaptive and Fairness-Aware DRL Framework Based on Network Function Parallelism in MEC for Efficient SFC Deployment. Neurocomputing. 2026;672:132648."
+  },
+  {
+   "n": 54,
+   "key": "1522_CR54",
+   "doi": "10.1016/j.comnet.2026.111991",
+   "author": "D Zhang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Zhang D, Li X, Zhu Q. Reliability-aware placement of bidirectional service function chains for efficient mobile edge computing. Comput Netw. 2026;276:111991."
+  },
+  {
+   "n": 55,
+   "key": "1522_CR55",
+   "doi": "10.1109/tnsm.2024.3520911",
+   "author": "D Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhang D, Wang L, Rezaeipanah A. Toward deploying parallelized service function chains under dynamic resource request in multi-access edge computing. IEEE Trans Netw Serv Manag. 2024;22(2):1899–910."
+  },
+  {
+   "n": 56,
+   "key": "1522_CR56",
+   "doi": "10.1109/tpds.2021.3100785",
+   "author": "X Gan",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Gan X, Zhang Y, Wang R, Li T, Xiao T, Zeng R, Lu K. TianheGraph: Customizing Graph Search for Graph500 on Tianhe Supercomputer. IEEE Trans Parallel Distrib Syst. 2022;33(4):941–51."
+  },
+  {
+   "n": 57,
+   "key": "1522_CR57",
+   "doi": "10.1109/tccn.2024.3451711",
+   "author": "S Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Liu S, Shen Y, Yuan J, Wu C, Yin R. Storage-aware joint user scheduling and bandwidth allocation for federated edge learning. IEEE Trans Cogn Commun Netw. 2025;11(1):581–93."
+  },
+  {
+   "n": 58,
+   "key": "1522_CR58",
+   "doi": "10.1016/j.future.2017.07.048",
+   "author": "Z Zhou",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Zhou Z, Abawajy J, Chowdhury M, Hu Z, Li K, Cheng H, Li F. Minimizing SLA violation and power consumption in Cloud data centers using adaptive energy-aware algorithms. Future Generation Comput Syst. 2018;86:836–50."
+  },
+  {
+   "n": 59,
+   "key": "1522_CR59",
+   "doi": "10.1109/mnet.2014.6963800",
+   "author": "H Hawilo",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Hawilo H, Shami A, Mirahmadi M, Asal R. NFV: state of the art, challenges, and implementation in next generation mobile networks (vEPC). IEEE Network. 2014;28(6):18–26."
+  },
+  {
+   "n": 60,
+   "key": "1522_CR60",
+   "doi": "10.1109/tnsm.2021.3055494",
+   "author": "J Chen",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Chen J, Chen J, Zhang H. DRL-QOR: deep reinforcement learning-based QoS/QoE-aware adaptive online orchestration in NFV-enabled networks. IEEE Trans Netw Serv Manag. 2021;18(2):1758–74."
+  },
+  {
+   "n": 61,
+   "key": "1522_CR61",
+   "doi": "10.1109/tnsm.2016.2598420",
+   "author": "JG Herrera",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Herrera JG, Botero JF. Resource allocation in NFV: a comprehensive survey. IEEE Trans Netw Serv Manag. 2016;13(3):518–32."
+  },
+  {
+   "n": 62,
+   "key": "1522_CR62",
+   "doi": "10.1109/tnsm.2016.2569020",
+   "author": "F Bari",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Bari F, Chowdhury SR, Ahmed R, Boutaba R, Duarte OCMB. Orchestrating virtualized network functions. IEEE Trans Netw Serv Manage. 2016;13(4):725–39."
+  },
+  {
+   "n": 63,
+   "key": "1522_CR63",
+   "doi": "10.1016/j.jksuci.2022.07.012",
+   "author": "Y Zhang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zhang Y, Zhang F, Tong S, Rezaeipanah A. A dynamic planning model for deploying service functions chain in fog-cloud computing. J King Saud Univ Comput Inf Sci. 2022;34(10):7948–60."
+  },
+  {
+   "n": 64,
+   "key": "1522_CR64",
+   "doi": "10.1109/tgcn.2025.3553202",
+   "author": "S Feng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Feng S, Li N, Liu K, Li B, Dong C, Wu Q. A cross Q-learning assisted resource allocation for user-centric optical wireless communication networks. IEEE Trans Green Commun Netw. 2025;9(4):2264–78."
+  },
+  {
+   "n": 65,
+   "key": "1522_CR65",
+   "doi": "10.1109/jsac.2019.2906746",
+   "author": "L Gu",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Gu L, Zeng D, Tao S, Guo S, Jin H, Zomaya AY, Zhuang W. Fairness-aware dynamic rate control and flow scheduling for network utility maximization in network service chain. IEEE J Sel Areas Commun. 2019;37(5):1059–71."
+  },
+  {
+   "n": 66,
+   "key": "1522_CR66",
+   "doi": "10.1109/tnsm.2022.3142182",
+   "author": "V Eramo",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Eramo V, Catena T. Application of an innovative convolutional/LSTM neural network for computing resource allocation in NFV network architectures. IEEE Trans Netw Serv Manag. 2022;19(3):2929–43."
+  },
+  {
+   "n": 67,
+   "key": "1522_CR67",
+   "doi": "10.1145/3750450",
+   "author": "X Gan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Gan X. TianheGraph: Topology-aware graph processing. ACM Trans Archit Code Optim. 2025;22(3):1–24."
+  },
+  {
+   "n": 68,
+   "key": "1522_CR68",
+   "doi": "10.52202/079017-1912",
+   "author": "J Lyu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Lyu J, Xu K, Xu J, Yan M, Yang J, Zhang Z, Li X. ODRL: A benchmark for off-dynamics reinforcement learning. Adv Neural Inf Process Syst. 2024;37:59859–911."
+  },
+  {
+   "n": 69,
+   "key": "1522_CR69",
+   "doi": "",
+   "author": "W Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wang W, Chen S, Zhang P, Liu K. Reinforcement-learning-assisted service function chain embedding algorithm in edge computing networks. Electronics (Basel). 2024;13(15):3007."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2500898769",
+   "doi": "10.1109/tnsm.2016.2598420",
+   "title": "Resource Allocation in NFV: A Comprehensive Survey",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Juliver Gil Herrera",
+    "Juan Felipe Botero"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055350293",
+   "doi": "10.1109/mnet.2014.6963800",
+   "title": "NFV: state of the art, challenges, and implementation in next generation mobile networks (vEPC)",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hassan Hawilo",
+    "Abdallah A. Shami",
+    "Maysam Mirahmadi",
+    "Rasool Asal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2374516805",
+   "doi": "10.1109/tnsm.2016.2569020",
+   "title": "Orchestrating Virtualized Network Functions",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Faizul Bari",
+    "Shihabur Rahman Chowdhury",
+    "Reaz Ahmed",
+    "Raouf Boutaba",
+    "Otto Carlos M. B. Duarte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2743034119",
+   "doi": "10.1016/j.future.2017.07.048",
+   "title": "Minimizing SLA violation and power consumption in Cloud data centers using adaptive energy-aware algorithms",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhou Zhou",
+    "Jemal Abawajy",
+    "Morshed Uddin Chowdhury",
+    "Zhigang Hu",
+    "Keqin Li",
+    "Hongbing Cheng",
+    "Abdulhameed A. Alelaiwi",
+    "Fangmin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2892214318",
+   "doi": "10.1109/tnsm.2018.2861717",
+   "title": "Service Function Chain Orchestration Across Multiple Domains: A Full Mesh Aggregation Approach",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gang Sun",
+    "Yayu Li",
+    "Dan Liao",
+    "Victor I. C. Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137986712",
+   "doi": "10.1109/tgcn.2021.3067309",
+   "title": "AFED-EF: An Energy-Efficient VM Allocation Algorithm for IoT Applications in a Cloud Data Center",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhou Zhou",
+    "Mohammad Shojafar",
+    "Mamoun Alazab",
+    "Jemal Abawajy",
+    "Fangmin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2969575373",
+   "doi": "10.1109/jiot.2019.2937110",
+   "title": "Low-Latency and Resource-Efficient Service Function Chaining Orchestration in Network Function Virtualization",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gang Sun",
+    "Xu Zhu",
+    "Hongfang Yu",
+    "Xi Chen",
+    "Victor I. C. Chang",
+    "Athanasios V. Vasilakos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904027376",
+   "doi": "10.1109/jsyst.2018.2879883",
+   "title": "Cost-Efficient Service Function Chain Orchestration for Low-Latency Applications in NFV Networks",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gang Sun",
+    "Gungyang Zhu",
+    "Dan Liao",
+    "Hongfang Yu",
+    "Xiaojiang Du",
+    "Mohsen Guizani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400357656",
+   "doi": "10.1631/fitee.2300548",
+   "title": "Transformer in reinforcement learning for decision-making: a survey",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Weilin Yuan",
+    "Jiaxing Chen",
+    "Shaofei Chen",
+    "Dawei Feng",
+    "Zhenzhen Hu",
+    "Peng Li",
+    "Weiwei Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410536382",
+   "doi": "10.1109/tnnls.2025.3563769",
+   "title": "Learning Self-Growth Maps for Fast and Accurate Imbalanced Streaming Data Clustering",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yiqun Zhang",
+    "Sen Feng",
+    "Pengkai Wang",
+    "Zexi Tan",
+    "Xiaopeng Luo",
+    "Yuzhu Ji",
+    "Rong Zou",
+    "Yiu‐ming Cheung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409310868",
+   "doi": "10.1109/tcc.2025.3559346",
+   "title": "Breaking the Edge: Enabling Efficient Neural Network Inference on Integrated Edge Devices",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Feng Zhang",
+    "Chenyang Zhang",
+    "Jiawei Guan",
+    "Qiangjun Zhou",
+    "Kuangyu Chen",
+    "Xiao Zhang",
+    "Bingsheng He",
+    "Jidong Zhai",
+    "Xiaoyong Du"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400488660",
+   "doi": "10.1109/tcyb.2024.3412149",
+   "title": "Flow2GNN: Flexible Two-Way Flow Message Passing for Enhancing GNNs Beyond Homophily",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Changqin Huang",
+    "Yi Wang",
+    "Yunliang Jiang",
+    "Ming Li",
+    "Xiaodi Huang",
+    "Shijin Wang",
+    "Shirui Pan",
+    "Chuan De Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395056490",
+   "doi": "10.1109/tnnls.2024.3381347",
+   "title": "Geometric Matching for Cross-Modal Retrieval",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zheng Wang",
+    "Zhenwei Gao",
+    "Yang Yang",
+    "Guoqing Wang",
+    "Chengbo Jiao",
+    "Heng Tao Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390873376",
+   "doi": "10.1109/tnsm.2024.3353808",
+   "title": "Service Function Chain Embedding Meets Machine Learning: Deep Reinforcement Learning Approach",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yicen Liu",
+    "Junning Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406856938",
+   "doi": "10.1109/jiot.2025.3534982",
+   "title": "Differentially Private Federated Stochastic Primal-Dual Learning for Internet of Vehicles",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yiwei Li",
+    "Shuai Wang",
+    "Tsung‐Hui Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408697786",
+   "doi": "10.1109/tgcn.2025.3553202",
+   "title": "A Cross Q-Learning Assisted Resource Allocation for User-Centric Optical Wireless Communication Networks",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Simeng Feng",
+    "Nian Li",
+    "Kai Liu",
+    "Baolong Li",
+    "Chao Dong",
+    "Qihui Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408358042",
+   "doi": "10.1109/tetci.2025.3543769",
+   "title": "VFL+: Low-Coupling Vertical Federated Learning With Privileged Information Paradigm",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wei Dai",
+    "Teng Cui",
+    "Tong Zhang",
+    "Badong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901980690",
+   "doi": "10.1109/tpds.2018.2880992",
+   "title": "Efficiently Embedding Service Function Chains with Dynamic Virtual Network Function Placement in Geo-Distributed Cloud System",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianing Pei",
+    "Peilin Hong",
+    "Kaiping Xue",
+    "Defang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210645152",
+   "doi": "10.1109/tgcn.2021.3121961",
+   "title": "ECMS: An Edge Intelligent Energy Efficient Model in Mobile Edge Computing",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhou Zhou",
+    "Mohammad Shojafar",
+    "Jemal Abawajy",
+    "Hui Yin",
+    "Hongming Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285203714",
+   "doi": "10.1109/tii.2022.3186641",
+   "title": "Task Offloading for Cloud-Assisted Fog Computing With Dynamic Service Caching in Enterprise Management Systems",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xingxia Dai",
+    "Zhu Qiang Xiao",
+    "Hongbo Jiang",
+    "Mamoun Alazab",
+    "John C. S. Lui",
+    "Geyong Min",
+    "Schahram Dustdar",
+    "Jiangchuan Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3188723794",
+   "doi": "10.1109/tpds.2021.3100785",
+   "title": "TianheGraph: Customizing Graph Search for Graph500 on Tianhe Supercomputer",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xinbiao Gan",
+    "Yiming Zhang",
+    "Ruibo Wang",
+    "Tiejun Li",
+    "Tiaojie Xiao",
+    "Ruigeng Zeng",
+    "Jie Liu",
+    "Kai Lü"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401990867",
+   "doi": "10.1109/tccn.2024.3451711",
+   "title": "Storage-Aware Joint User Scheduling and Bandwidth Allocation for Federated Edge Learning",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shengli Liu",
+    "Yineng Shen",
+    "Jiantao Yuan",
+    "Celimuge Wu",
+    "Rui Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2606278415",
+   "doi": "10.1145/3050220.3050236",
+   "title": "ParaBox: Exploiting Parallelism for Virtual Network Functions in Service Chaining",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Zhang",
+    "Bilal Anwer",
+    "Vijay Gopalakrishnan",
+    "Bo Han",
+    "Joshua Reich",
+    "Aman Shaikh",
+    "Zhi-Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3089022684",
+   "doi": "10.1109/lcomm.2020.3025298",
+   "title": "Combining Deep Reinforcement Learning With Graph Neural Networks for Optimal VNF Placement",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Penghao Sun",
+    "Julong Lan",
+    "Junfei Li",
+    "Zehua Guo",
+    "Yuxiang Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2923428707",
+   "doi": "10.1109/tmc.2019.2907593",
+   "title": "Clustered Virtualized Network Functions Resource Allocation based on Context-Aware Grouping in 5G Edge Networks",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sooeun Song",
+    "Changsung Lee",
+    "Hyoungjun Cho",
+    "Goeun Lim",
+    "Jong‐Moon Chung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128341476",
+   "doi": "10.1109/tnsm.2021.3055494",
+   "title": "DRL-QOR: Deep Reinforcement Learning-Based QoS/QoE-Aware Adaptive Online Orchestration in NFV-Enabled Networks",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jing Chen",
+    "Jia Chen",
+    "Hongke Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286252300",
+   "doi": "10.1016/j.jksuci.2022.07.012",
+   "title": "A dynamic planning model for deploying service functions chain in fog-cloud computing",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yongheng Zhang",
+    "Feng Zhang",
+    "Si Tong",
+    "Amin Rezaeipanah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283651311",
+   "doi": "10.1109/tcomm.2022.3187146",
+   "title": "Multiagent Deep Reinforcement Learning for Cost- and Delay-Sensitive Virtual Network Function Placement and Routing",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shaoyang Wang",
+    "Chau Yuen",
+    "Wei Ni",
+    "Yong Liang Guan",
+    "Tiejun Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392251940",
+   "doi": "10.1109/tnet.2024.3366950",
+   "title": "Parallel Placement of Virtualized Network Functions via Federated Deep Reinforcement Learning",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haojun Huang",
+    "Jialin Tian",
+    "Geyong Min",
+    "Hao Yin",
+    "Cheng Zeng",
+    "Yangming Zhao",
+    "Dapeng Oliver Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2931245396",
+   "doi": "10.1109/jsac.2019.2906746",
+   "title": "Fairness-Aware Dynamic Rate Control and Flow Scheduling for Network Utility Maximization in Network Service Chain",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lin Gu",
+    "Deze Zeng",
+    "Tao Sheng",
+    "Song Guo",
+    "Hai Jin",
+    "Albert Y. Zomaya",
+    "Weihua Zhuang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3114441380",
+   "doi": "10.1109/tpds.2020.3043768",
+   "title": "On the Effective Parallelization and Near-Optimal Deployment of Service Function Chains",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianzhen Luo",
+    "Jun Li",
+    "Lei Jiao",
+    "Jun Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2994604822",
+   "doi": "10.1109/jiot.2019.2957961",
+   "title": "Toward Optimal Hybrid Service Function Chain Embedding in Multiaccess Edge Computing",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Danyang Zheng",
+    "Chengzong Peng",
+    "Xueting Liao",
+    "Xiaojun Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225937726",
+   "doi": "10.1109/tnsm.2022.3142184",
+   "title": "Towards Optimal Parallelism-Aware Service Chaining and Embedding",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Danyang Zheng",
+    "Gangxiang Shen",
+    "Xiaojun Cao",
+    "Biswanath Mukherjee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392247429",
+   "doi": "10.1016/j.comnet.2024.110289",
+   "title": "Energy efficient and delay aware deployment of parallelized service function chains in NFV-based networks",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Venkatarami Reddy Chintapalli",
+    "Rajat Partani",
+    "Bheemarjuna Reddy Tamma",
+    "Siva Ram Murthy C."
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405718106",
+   "doi": "10.1109/tnsm.2024.3520911",
+   "title": "Toward Deploying Parallelized Service Function Chains Under Dynamic Resource Request in Multi-Access Edge Computing",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongliang Zhang",
+    "Lei Wang",
+    "Amin Rezaeipanah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3016123993",
+   "doi": "10.1016/j.jnca.2020.102637",
+   "title": "Composing and deploying parallelized service function chains",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jun Cai",
+    "Zhongwei Huang",
+    "Jianzhen Luo",
+    "Yan Liu",
+    "Huimin Zhao",
+    "Liping Liao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400200890",
+   "doi": "10.3390/electronics13132552",
+   "title": "Handling Efficient VNF Placement with Graph-Based Reinforcement Learning for SFC Fault Tolerance",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Seyha Ros",
+    "Prohim Tam",
+    "Inseok Song",
+    "Seungwoo Kang",
+    "Seokhoon Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108286940",
+   "doi": "10.23919/cnsm50824.2020.9269128",
+   "title": "Accelerating Virtual Network Embedding with Graph Neural Networks",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Farzad Habibi",
+    "Mahdi Dolati",
+    "Ahmad Khonsari",
+    "Majid Ghaderi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206448963",
+   "doi": "10.1109/tnsm.2022.3142182",
+   "title": "Application of an Innovative Convolutional/LSTM Neural Network for Computing Resource Allocation in NFV Network Architectures",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vincenzo Eramo",
+    "Tiziana Catena"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388978502",
+   "doi": "10.1002/ett.4905",
+   "title": "Dynamic service function chains placement based on parallelized requests in edge computing environment",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chengjun Guo",
+    "Amin Rezaeipanah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312500568",
+   "doi": "10.1109/tnet.2022.3221868",
+   "title": "SFT-Box: An Online Approach for Minimizing the Embedding Cost of Multiple Hybrid SFCs",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xu Lin",
+    "Deke Guo",
+    "Yulong Shen",
+    "Guoming Tang",
+    "Bangbang Ren",
+    "Ming Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289655044",
+   "doi": "10.1109/netsoft54395.2022.9844084",
+   "title": "FlexSFC: Flexible Resource Allocation and VNF Parallelism for Improved SFC Placement",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sagar Agarwal",
+    "Venkatarami Reddy Chintapalli",
+    "Bheemarjuna Reddy Tamma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401991143",
+   "doi": "10.1109/tnsm.2024.3452031",
+   "title": "Fairness-Aware VNF Mapping and Scheduling in Satellite Edge Networks for Mission-Critical Applications",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Haftay Gebreslasie Abreha",
+    "Houcine Chougrani",
+    "Ilora Maity",
+    "Youssouf Drif",
+    "Christos Politis",
+    "Symeon Chatzinotas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321793225",
+   "doi": "10.1016/j.iot.2023.100733",
+   "title": "DSPPV: Dynamic service function chains placement with parallelized virtual network functions in mobile edge computing",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Huaping Li",
+    "Mohammad Eghbal Kordi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389474343",
+   "doi": "10.1109/tnsm.2023.3340704",
+   "title": "Service Deployment for Parallelized Function Chains Considering Traffic-Dependent Delay",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chenlu Zhang",
+    "Takehiro Sato",
+    "Eiji Oki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999034408",
+   "doi": "10.1109/tc.2020.2967661",
+   "title": "Prune and Plant: Efficient Placement and Parallelism of Virtual Network Functions",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wei Bao",
+    "Dong Yuan",
+    "Bing Bing Zhou",
+    "Albert Y. Zomaya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401112189",
+   "doi": "10.3390/electronics13153007",
+   "title": "Reinforcement-Learning-Assisted Service Function Chain Embedding Algorithm in Edge Computing Networks",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Wang",
+    "Shengpeng Chen",
+    "Peiying Zhang",
+    "Kai Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011300173",
+   "doi": "10.1109/nfv-sdn47374.2019.9040088",
+   "title": "HybridSFC: Accelerating Service Function Chains with Parallelism",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Zhang",
+    "Zhi-Li Zhang",
+    "Bo Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381250112",
+   "doi": "10.3390/app13127261",
+   "title": "Joint Deployment Optimization of Parallelized SFCs and BVNFs in Multi-Access Edge Computing",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ying Han",
+    "Junbin Liang",
+    "Yun Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292693901",
+   "doi": "10.3390/electronics11162625",
+   "title": "Service Function Chain Deployment Method Based on Traffic Prediction and Adaptive Virtual Network Function Scaling",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Haiyan Hu",
+    "Qiaoyan Kang",
+    "Shuo Zhao",
+    "Jianfeng Wang",
+    "Youbin Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415043895",
+   "doi": "10.1016/j.knosys.2025.114613",
+   "title": "Sample-efficient backtrack temporal difference deep reinforcement learning",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qi Liu",
+    "Pengbin Chen",
+    "Ke Lin",
+    "Kaidong Zhao",
+    "Jinliang Ding",
+    "Yanjie Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414538273",
+   "doi": "10.1109/jiot.2025.3614857",
+   "title": "Safety-Critical Path Planning for Obstacle Avoidance Based on Reinforcement Learning and Control Barrier Functions",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhenyu Xu",
+    "Ke Wang",
+    "Chaoxu Mu",
+    "Tie Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416408571",
+   "doi": "10.1016/j.eswa.2025.130113",
+   "title": "CoRLHF: Reinforcement learning from human feedback with cooperative policy-reward optimization for LLMs",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qi Liu",
+    "Zhuoyang Song",
+    "Yuxin Liang",
+    "Zejian Xie",
+    "Songxin Zhang",
+    "Jiaxing Zhang",
+    "Yanjie Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412554204",
+   "doi": "10.1145/3750450",
+   "title": "TianheGraph: Topology-aware Graph Processing",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xinbiao Gan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7128771981",
+   "doi": "10.1109/tmc.2026.3664597",
+   "title": "Cooperative Content Caching in Vehicular Edge Computing Networks: A Two-Stage Deep Reinforcement Learning Approach",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongbo Jiang",
+    "Jianghao Guo",
+    "Zhu Qiang Xiao",
+    "Jiali Yang",
+    "Kehua Yang",
+    "Geyong Min"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7151319710",
+   "doi": "10.1109/tmc.2026.3681814",
+   "title": "GEMS: GAT-Embedded Mobility for Dual Connectivity in Integrated Terrestrial and Non-Terrestrial Networks",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Feng Wang",
+    "Huiting Yang",
+    "Shengyu Zhang",
+    "Xingqiu He",
+    "Lidong Zhu",
+    "Tony Q. S. Quek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117621959",
+   "doi": "10.32604/cmes.2025.075741",
+   "title": "GNN: Core Branches, Integration Strategies and Applications",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenfeng Zheng",
+    "Guangyu Xu",
+    "Siyu Lu",
+    "Junmin Lyu",
+    "Feng Bao",
+    "Lirong Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139090519",
+   "doi": "10.1109/tcss.2026.3669923",
+   "title": "Path-Based Knowledge Graph Link Prediction Method With Graph Context",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiawei Lu",
+    "Jianwei Chen",
+    "Haotian Zhu",
+    "Zhongcheng Xiao",
+    "Gang Xiao",
+    "Qibing Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7129554067",
+   "doi": "10.1111/coin.70199",
+   "title": "LeF‐MTP: Prioritizing GNN Test Cases by Fusing Model Uncertainty and Feature‐Space Confusability",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Qingran Su",
+    "Xingze Li",
+    "Yuming Ren",
+    "Bing Fu",
+    "Chunming Hu",
+    "Yongfeng Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414955906",
+   "doi": "10.1109/tnnls.2025.3614341",
+   "title": "HKANLP: Link Prediction With Hyperspherical Embeddings and Kolmogorov–Arnold Networks",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenchuan Zhang",
+    "Wentao Fan",
+    "Weifeng Su",
+    "Nizar Bouguila"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416582998",
+   "doi": "10.1109/tpami.2025.3636549",
+   "title": "BiKT: Unleashing the Potential of GNNs via Bi-Directional Knowledge Transfer",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shuai Zheng",
+    "Zhizhe Liu",
+    "Zhenfeng Zhu",
+    "Xingxing Zhang",
+    "Jianxin Li",
+    "Yao Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7116049133",
+   "doi": "10.32604/cmes.2025.075178",
+   "title": "A Learning-Driven Visual Servoing Framework for Latency Compensation in Image-Guided Teleoperation",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Junmin Lyu",
+    "Feng Bao",
+    "Guangyu Xu",
+    "Siyu Lu",
+    "Bo Yang",
+    "Yuxin Liu",
+    "Wenfeng Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140084133",
+   "doi": "10.1109/tim.2026.3676194",
+   "title": "NPC-VMD: Noise-Power Constrained Variational Mode Decomposition for Robust Vision-Based Vibration Measurement",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Weixiong Lin",
+    "Yuyong Xiong",
+    "Zhike Peng",
+    "Shaohan Chen",
+    "Yingjie Gou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7118126557",
+   "doi": "10.1016/j.comnet.2026.111991",
+   "title": "Reliability-Aware Placement of Bidirectional Service Function Chains for Efficient Mobile Edge Computing",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dongliang Zhang",
+    "Xiaoli Li",
+    "Qiang Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7131092635",
+   "doi": "10.1016/j.comnet.2026.112131",
+   "title": "Towards a scalable reinforcement learning approach for fair service function chain partitioning in mobile edge computing",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Qiyu Wang",
+    "Zilin Zhang",
+    "Qiang Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119466762",
+   "doi": "10.1016/j.neucom.2026.132648",
+   "title": "Adaptive and fairness-aware DRL framework based on network function parallelism in MEC for efficient SFC deployment",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenlin Liu",
+    "Yuehong Guo",
+    "Yanli Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415797516",
+   "doi": "10.52202/079017-1912",
+   "title": "ODRL: A Benchmark for Off-Dynamics Reinforcement Learning",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jiafei Lyu",
+    "Kang Xu",
+    "Jiacheng Xu",
+    "Mengbei Yan",
+    "Jingwen Yang",
+    "Zongzhang Zhang",
+    "Chenjia Bai",
+    "Zongqing Lu",
+    "Xiu Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417516916",
+   "doi": "10.13052/jwe1540-9589.2482",
+   "title": "A Containerized Microservices Architecture with Reinforcement Learning for Scalable, Adaptive Learning",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yanxia Gong",
+    "Kai Cai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414068620",
+   "doi": "10.1007/s10922-025-09974-5",
+   "title": "LPPIF: Latency-Aware Placement of Parallelized Service Function Chains Through Instance Sharing and Flexible Resource Allocation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yechuan Lin",
+    "Xianglan Jin",
+    "Xiaojian Liu",
+    "Zhixuan Zhang",
+    "Amin Rezaeipanah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2173 @@
+{
+ "doi": "10.1186/s12943-026-02793-5",
+ "key": "10.1186_s12943-026-02793-5",
+ "field": "biology",
+ "journal": "Molecular Cancer",
+ "title": "UQCRC2 lactylation-mediated mitophagy orchestrates colorectal cancer cell metabolism to establish a drug-tolerant state during chemotherapy",
+ "publication_date": "2026-09-09",
+ "authors": [
+  "Shuohui Dong",
+  "Qian Xu",
+  "Mingguang Zhang",
+  "Shuo Liang",
+  "Xiang Zhao",
+  "Li Luo",
+  "Linchuan Li",
+  "Zitian Liu",
+  "Guangwei Yang",
+  "Ao Yu",
+  "Lei Chen",
+  "Qian Liu",
+  "Sanyuan Hu",
+  "Guangyong Zhang"
+ ],
+ "openalex_id": "https://openalex.org/W7212035606",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13822097",
+ "words": 10400,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Yamazaki K, Nagase M, Tamagawa H, Ueda S, Tamura T, Murata K, et al. Randomized phase III study of bevacizumab plus FOLFIRI and bevacizumab plus mFOLFOX6 as first-line treatment for patients with metastatic colorectal cancer (WJOG4407G). Annals oncology: official J Eur Soc Med Oncol. 2016;27(8):1539–46.",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Yamada Y, Denda T, Gamoh M, Iwanaga I, Yuki S, Shimodaira H, et al. S-1 and irinotecan plus bevacizumab versus mFOLFOX6 or CapeOX plus bevacizumab as first-line treatment in patients with metastatic colorectal cancer (TRICOLORE): a randomized, open-label, phase III, noninferiority trial. Annals oncology: official J Eur Soc Med Oncol. 2018;29(3):624–31.",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Shin AE, Giancotti FG, Rustgi AK. Metastatic colorectal cancer: mechanisms and emerging therapeutics. Trends Pharmacol Sci. 2023;44(4):222–36.",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Falcone A, Ricci S, Brunetti I, Pfanner E, Allegrini G, Barbara C, et al. Phase III trial of infusional fluorouracil, leucovorin, oxaliplatin, and irinotecan (FOLFOXIRI) compared with infusional fluorouracil, leucovorin, and irinotecan (FOLFIRI) as first-line treatment for metastatic colorectal cancer: the Gruppo Oncologico Nord Ovest. J Clin oncology: official J Am Soc Clin Oncol. 2007;25(13):1670–6.",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Loupakis F, Cremolini C, Masi G, Lonardi S, Zagonel V, Salvatore L, et al. Initial therapy with FOLFOXIRI and bevacizumab for metastatic colorectal cancer. N Engl J Med. 2014;371(17):1609–18.",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Cremolini C, Antoniotti C, Rossini D, Lonardi S, Loupakis F, Pietrantonio F, et al. Upfront FOLFOXIRI plus bevacizumab and reintroduction after progression versus mFOLFOX6 plus bevacizumab followed by FOLFIRI plus bevacizumab in the treatment of patients with metastatic colorectal cancer (TRIBE2): a multicentre, open-label, phase 3, randomised, controlled trial. Lancet Oncol. 2020;21(4):497–507.",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Sartore-Bianchi A, Loupakis F, Argilés G, Prager GW. Challenging chemoresistant metastatic colorectal cancer: therapeutic strategies from the clinic and from the laboratory. Annals oncology: official J Eur Soc Med Oncol. 2016;27(8):1456–66.",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Yang L, Yang J, Kleppe A, Danielsen HE, Kerr DJ. Personalizing adjuvant therapy for patients with colorectal cancer. Nat reviews Clin Oncol. 2024;21(1):67–79.",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. De Mattia E, Cecchin E, Toffoli G. Pharmacogenomics of intrinsic and acquired pharmacoresistance in colorectal cancer: Toward targeted personalized therapy. Drug Resist updates: reviews commentaries Antimicrob anticancer Chemother. 2015;20:39–70.",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Jin Z, Sinicrope FA. Mismatch Repair-Deficient Colorectal Cancer: Building on Checkpoint Blockade. J Clin oncology: official J Am Soc Clin Oncol. 2022;40(24):2735–50.",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Fyfe I. Mutations linked to chemotherapy resistance in colorectal cancer. Nat reviews Gastroenterol Hepatol. 2023;20(5):269.",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Sharma SV, Lee DY, Li B, Quinlan MP, Takahashi F, Maheswaran S, et al. A chromatin-mediated reversible drug-tolerant state in cancer cell subpopulations. Cell. 2010;141(1):69–80.",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Russo M, Chen M, Mariella E, Peng H, Rehman SK, Sancho E, et al. Cancer drug-tolerant persister cells: from biological questions to clinical opportunities. Nat Rev Cancer. 2024;24(10):694–717.",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Kalkavan H, Chen MJ, Crawford JC, Quarato G, Fitzgerald P, Tait SWG, et al. Sublethal cytochrome c release generates drug-tolerant persister cells. Cell. 2022;185(18):3356–e7422.",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Oren Y, Tsabar M, Cuoco MS, Amir-Zilberstein L, Cabanos HF, Hütter JC, et al. Cycling cancer persister cells arise from lineages with distinct programs. Nature. 2021;596(7873):576–82.",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Rehman SK, Haynes J, Collignon E, Brown KR, Wang Y, Nixon AML, et al. Colorectal Cancer Cells Enter a Diapause-like DTP State to Survive Chemotherapy. Cell. 2021;184(1):226–e4221.",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Sun X, He L, Liu H, Thorne RF, Zeng T, Liu L, et al. The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity. Cell Metabol. 2023;35(9):1563–e798.",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Liao J, Yao W, Yu Y, Li A, Huang J, Li X, et al. Targeting TROP2 in drug-tolerant persister cells delays EGFR tyrosine kinase inhibitor resistance in non-small-cell lung cancer. Cancer Cell. 2026;44(7):1401–e179.",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Dhimolea E, de Matos Simoes R, Kansara D, Al’Khafaji A, Bouyssou J, Weng X, et al. An Embryonic Diapause-like Adaptation with Suppressed Myc Activity Enables Tumor Treatment Persistence. Cancer Cell. 2021;39(2):240–. – 56.e11.",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Marin-Bejar O, Rogiers A, Dewaele M, Femel J, Karras P, Pozniak J, et al. Evolutionary predictability of genetic versus nongenetic resistance to anticancer drugs in melanoma. Cancer Cell. 2021;39(8):1135–e498.",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Kashima Y, Shibahara D, Suzuki A, Muto K, Kobayashi IS, Plotnick D, et al. Single-Cell Analyses Reveal Diverse Mechanisms of Resistance to EGFR Tyrosine Kinase Inhibitors in Lung Cancer. Cancer Res. 2021;81(18):4835–48.",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Raha D, Wilson TR, Peng J, Peterson D, Yue P, Evangelista M, et al. The cancer stem cell marker aldehyde dehydrogenase is required to maintain a drug-tolerant tumor cell subpopulation. Cancer Res. 2014;74(13):3579–90.",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Echeverria GV, Ge Z, Seth S, Zhang X, Jeter-Jones S, Zhou X, et al. Resistance to neoadjuvant chemotherapy in triple-negative breast cancer mediated by a reversible drug-tolerant state. Sci Transl Med. 2019;11:488.",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Li Y, Chen H, Xie X, Yang B, Wang X, Zhang J, et al. PINK1-Mediated Mitophagy Promotes Oxidative Phosphorylation and Redox Homeostasis to Induce Drug-Tolerant Persister Cancer Cells. Cancer Res. 2023;83(3):398–413.",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Porporato PE, Filigheddu N, Pedro JMB, Kroemer G, Galluzzi L. Mitochondrial metabolism and cancer. Cell Res. 2018;28(3):265–80.",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Dong S, Zhang M, Cheng Z, Zhang X, Liang W, Li S, et al. Redistribution of defective mitochondria-mediated dihydroorotate dehydrogenase imparts 5-fluorouracil resistance in colorectal cancer. Redox Biol. 2024;73:103207.",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Rabinowitz JD, Enerbäck S. Lactate: the ugly duckling of energy metabolism. Nat metabolism. 2020;2(7):566–71.",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Llibre A, Kucuk S, Gope A, Certo M, Mauro C, Lactate. A key regulator of the immune response. Immunity. 2025;58(3):535–54.",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Zhang D, Tang Z, Huang H, Zhou G, Cui C, Weng Y, et al. Metabolic regulation of gene expression by histone lactylation. Nature. 2019;574(7779):575–80.",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Li G, Wang D, Zhai Y, Pan C, Zhang J, Wang C, et al. Glycometabolic reprogramming-induced XRCC1 lactylation confers therapeutic resistance in ALDH1A3-overexpressing glioblastoma. Cell Metabol. 2024;36(8):1696–e71010.",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Chen H, Li Y, Li H, Chen X, Fu H, Mao D, et al. NBS1 lactylation is required for efficient DNA repair and chemotherapy resistance. Nature. 2024;631(8021):663–9.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Li W, Zhou C, Yu L, Hou Z, Liu H, Kong L, et al. Tumor-derived lactate promotes resistance to bevacizumab treatment by facilitating autophagy enhancer protein RUBCNL expression through histone H3 lysine 18 lactylation (H3K18la) in colorectal cancer. Autophagy. 2024;20(1):114–30.",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Sheng X, Lin H, Cole PA, Zhao Y. Biochemistry and regulation of histone lysine L-lactylation. Nat Rev Mol Cell Biol. 2026;27(2):95–109.",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Li J, Miao C, Guo H, Lin M, Chen R, Peng J et al. Lactylation in cancer: molecular mechanisms and advances in clinical study. Mol Cancer. 2026;25(1).",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Yang Z, Yan C, Ma J, Peng P, Ren X, Cai S, et al. Lactylome analysis suggests lactylation-dependent mechanisms of metabolic adaptation in hepatocellular carcinoma. Nat metabolism. 2023;5(1):61–79.",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Mao Y, Zhang J, Zhou Q, He X, Zheng Z, Wei Y, et al. Hypoxia induces mitochondrial protein lactylation to limit oxidative phosphorylation. Cell Res. 2024;34(1):13–30.",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Gao R, Li Y, Xu Z, Zhang F, Xu J, Hu Y, et al. Mitochondrial pyruvate carrier 1 regulates fatty acid synthase lactylation and mediates treatment of nonalcoholic fatty liver disease. Hepatology (Baltimore MD). 2023;78(6):1800–15.",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Driehuis E, Kretzschmar K, Clevers H. Establishment of patient-derived cancer organoids for drug-screening applications. Nat Protoc. 2020;15(10):3380–409.",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Ooft SN, Weeber F, Dijkstra KK, McLean CM, Kaing S, van Werkhoven E et al. Patient-derived organoids can predict response to chemotherapy in metastatic colorectal cancer patients. Sci Transl Med. 2019;11(513).",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. van de Wetering M, Francies HE, Francis JM, Bounova G, Iorio F, Pronk A, et al. Prospective derivation of a living organoid biobank of colorectal cancer patients. Cell. 2015;161(4):933–45.",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Weeber F, van de Wetering M, Hoogstraat M, Dijkstra KK, Krijgsman O, Kuilman T, et al. Preserved genetic diversity in organoids cultured from biopsies of human colorectal cancer metastases. Proc Natl Acad Sci USA. 2015;112(43):13308–11.",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Hangauer MJ, Viswanathan VS, Ryan MJ, Bole D, Eaton JK, Matov A, et al. Drug-tolerant persister cancer cells are vulnerable to GPX4 inhibition. Nature. 2017;551(7679):247–50.",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Nunes L, Li F, Wu M, Luo T, Hammarström K, Torell E, et al. Prognostic genome and transcriptome signatures in colorectal cancers. Nature. 2024;633(8028):137–46.",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Dong S, Liang S, Cheng Z, Zhang X, Luo L, Li L, et al. ROS/PI3K/Akt and Wnt/β-catenin signalings activate HIF-1α-induced metabolic reprogramming to impart 5-fluorouracil resistance in colorectal cancer. J experimental Clin cancer research: CR. 2022;41(1):15.",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Picard M, Shirihai OS. Mitochondrial signal transduction. Cell Metabol. 2022;34(11):1620–53.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Zhou J, Li G, Zheng Y, Shen HM, Hu X, Ming QL, et al. A novel autophagy/mitophagy inhibitor liensinine sensitizes breast cancer cells to chemotherapy through DNM1L-mediated mitochondrial fission. Autophagy. 2015;11(8):1259–79.",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Lu X, Xuan W, Li J, Yao H, Huang C, Li J. AMPK protects against alcohol-induced liver injury through UQCRC2 to up-regulate mitophagy. Autophagy. 2021;17(11):3622–43.",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Akimov V, Barrio-Hernandez I, Hansen SVF, Hallenborg P, Pedersen AK, Bekker-Jensen DB, et al. UbiSite approach for comprehensive mapping of lysine and N-terminal ubiquitination sites. Nat Struct Mol Biol. 2018;25(7):631–40.",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Udeshi ND, Svinkina T, Mertins P, Kuhn E, Mani DR, Qiao JW, et al. Refined preparation and use of anti-diglycine remnant (K-ε-GG) antibody enables routine quantification of 10,000s of ubiquitination sites in single proteomics experiments. Mol Cell proteomics: MCP. 2013;12(3):825–31.",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Kim W, Bennett EJ, Huttlin EL, Guo A, Li J, Possemato A, et al. Systematic and quantitative assessment of the ubiquitin-modified proteome. Mol Cell. 2011;44(2):325–40.",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Zhang N, Zhang Y, Xu J, Wang P, Wu B, Lu S, et al. α-myosin heavy chain lactylation maintains sarcomeric structure and function and alleviates the development of heart failure. Cell Res. 2023;33(9):679–98.",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Moreno-Yruela C, Zhang D, Wei W, Bæk M, Liu W, Gao J, et al. Class I histone deacetylases (HDAC1-3) are histone lysine delactylases. Sci Adv. 2022;8(3):eabi6696.",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Luskin MR, Murakami MA, Manalis SR, Weinstock DM. Targeting minimal residual disease: a path to cure? Nat Rev Cancer. 2018;18(4):255–63.",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Shen S, Vagner S, Robert C. Persistent Cancer Cells: The Deadly Survivors. Cell. 2020;183(4):860–74.",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Gu X, Wei S, Lv X. Circulating tumor cells: from new biological insights to clinical practice. Signal Transduct Target therapy. 2024;9(1):226.",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Jerabkova-Roda K, Dupas A, Osmani N, Hyenne V, Goetz JG. Circulating extracellular vesicles and tumor cells: sticky partners in metastasis. Trends cancer. 2022;8(10):799–805.",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Biller LH, Schrag D. Diagnosis and Treatment of Metastatic Colorectal Cancer: A Review. JAMA. 2021;325(7):669–85.",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Bond MJG, Bolhuis K, Loosveld OJL, de Groot JWB, Droogendijk H, Helgason HH, et al. First-line systemic treatment strategies in patients with initially unresectable colorectal cancer liver metastases (CAIRO5): an open-label, multicentre, randomised, controlled, phase 3 study from the Dutch Colorectal Cancer Group. Lancet Oncol. 2023;24(7):757–71.",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Shiozawa M, Sunakawa Y, Watanabe T, Ota H, Yasui H, Yabuno T, et al. Modified FOLFOXIRI plus cetuximab versus bevacizumab in RAS wild-type metastatic colorectal cancer: a randomized phase II DEEPER trial. Nat Commun. 2024;15(1):10217.",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Cañeque T, Baron L, Müller S, Carmona A, Colombeau L, Versini A, et al. Activation of lysosomal iron triggers ferroptosis in cancer. Nature. 2025;642(8067):492–500.",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Li H, Chen Y, Kaster J, Dunne M, Xiao M, Li L, et al. Clonal dynamics shaped by diverse drug-tolerant persister states in melanoma resistance. Mol Cancer. 2026;25(1).",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Liu S, Jiang A, Tang F, Duan M, Li B. Drug-induced tolerant persisters in tumor: mechanism, vulnerability and perspective implication for clinical treatment. Mol Cancer. 2025;24(1):150.",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Rho H, Terry AR, Chronis C, Hay N. Hexokinase 2-mediated gene expression via histone lactylation is required for hepatic stellate cell activation and liver fibrosis. Cell Metabol. 2023;35(8):1406–e238.",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Sun L, Zhang Y, Yang B, Sun S, Zhang P, Luo Z, et al. Lactylation of METTL16 promotes cuproptosis via m(6)A-modification on FDX1 mRNA in gastric cancer. Nat Commun. 2023;14(1):6523.",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Sun Y, Wang H, Cui Z, Yu T, Song Y, Gao H, et al. Lactylation in cancer progression and drug resistance. Drug Resist updates: reviews commentaries Antimicrob anticancer Chemother. 2025;81:101248.",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Iozzo M, Pardella E, Giannoni E, Chiarugi P. The role of protein lactylation: A kaleidoscopic post-translational modification in cancer. Mol Cell. 2025;85(7):1263–79.",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Zhou Z, Yin X, Sun H, Lu J, Li Y, Fan Y, et al. PTBP1 Lactylation Promotes Glioma Stem Cell Maintenance through PFKFB4-Driven Glycolysis. Cancer Res. 2025;85(4):739–57.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2793_CR1",
+   "doi": "10.1093/annonc/mdw206",
+   "author": "K Yamazaki",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Yamazaki K, Nagase M, Tamagawa H, Ueda S, Tamura T, Murata K, et al. Randomized phase III study of bevacizumab plus FOLFIRI and bevacizumab plus mFOLFOX6 as first-line treatment for patients with metastatic colorectal cancer (WJOG4407G). Annals oncology: official J Eur Soc Med Oncol. 2016;27(8):1539–46."
+  },
+  {
+   "n": 2,
+   "key": "2793_CR2",
+   "doi": "10.1093/annonc/mdx816",
+   "author": "Y Yamada",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Yamada Y, Denda T, Gamoh M, Iwanaga I, Yuki S, Shimodaira H, et al. S-1 and irinotecan plus bevacizumab versus mFOLFOX6 or CapeOX plus bevacizumab as first-line treatment in patients with metastatic colorectal cancer (TRICOLORE): a randomized, open-label, phase III, noninferiority trial. Annals oncology: official J Eur Soc Med Oncol. 2018;29(3):624–31."
+  },
+  {
+   "n": 3,
+   "key": "2793_CR3",
+   "doi": "10.1016/j.tips.2023.01.003",
+   "author": "AE Shin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shin AE, Giancotti FG, Rustgi AK. Metastatic colorectal cancer: mechanisms and emerging therapeutics. Trends Pharmacol Sci. 2023;44(4):222–36."
+  },
+  {
+   "n": 4,
+   "key": "2793_CR4",
+   "doi": "10.1200/jco.2006.09.0928",
+   "author": "A Falcone",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Falcone A, Ricci S, Brunetti I, Pfanner E, Allegrini G, Barbara C, et al. Phase III trial of infusional fluorouracil, leucovorin, oxaliplatin, and irinotecan (FOLFOXIRI) compared with infusional fluorouracil, leucovorin, and irinotecan (FOLFIRI) as first-line treatment for metastatic colorectal cancer: the Gruppo Oncologico Nord Ovest. J Clin oncology: official J Am Soc Clin Oncol. 2007;25(13):1670–6."
+  },
+  {
+   "n": 5,
+   "key": "2793_CR5",
+   "doi": "10.1056/nejmoa1403108",
+   "author": "F Loupakis",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Loupakis F, Cremolini C, Masi G, Lonardi S, Zagonel V, Salvatore L, et al. Initial therapy with FOLFOXIRI and bevacizumab for metastatic colorectal cancer. N Engl J Med. 2014;371(17):1609–18."
+  },
+  {
+   "n": 6,
+   "key": "2793_CR6",
+   "doi": "10.1016/s1470-2045(19)30862-9",
+   "author": "C Cremolini",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Cremolini C, Antoniotti C, Rossini D, Lonardi S, Loupakis F, Pietrantonio F, et al. Upfront FOLFOXIRI plus bevacizumab and reintroduction after progression versus mFOLFOX6 plus bevacizumab followed by FOLFIRI plus bevacizumab in the treatment of patients with metastatic colorectal cancer (TRIBE2): a multicentre, open-label, phase 3, randomised, controlled trial. Lancet Oncol. 2020;21(4):497–507."
+  },
+  {
+   "n": 7,
+   "key": "2793_CR7",
+   "doi": "10.1093/annonc/mdw191",
+   "author": "A Sartore-Bianchi",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Sartore-Bianchi A, Loupakis F, Argilés G, Prager GW. Challenging chemoresistant metastatic colorectal cancer: therapeutic strategies from the clinic and from the laboratory. Annals oncology: official J Eur Soc Med Oncol. 2016;27(8):1456–66."
+  },
+  {
+   "n": 8,
+   "key": "2793_CR8",
+   "doi": "10.1038/s41571-023-00834-2",
+   "author": "L Yang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yang L, Yang J, Kleppe A, Danielsen HE, Kerr DJ. Personalizing adjuvant therapy for patients with colorectal cancer. Nat reviews Clin Oncol. 2024;21(1):67–79."
+  },
+  {
+   "n": 9,
+   "key": "2793_CR9",
+   "doi": "10.1016/j.drup.2015.05.003",
+   "author": "E De Mattia",
+   "year": "2015",
+   "title": "",
+   "unstructured": "De Mattia E, Cecchin E, Toffoli G. Pharmacogenomics of intrinsic and acquired pharmacoresistance in colorectal cancer: Toward targeted personalized therapy. Drug Resist updates: reviews commentaries Antimicrob anticancer Chemother. 2015;20:39–70."
+  },
+  {
+   "n": 10,
+   "key": "2793_CR10",
+   "doi": "10.1200/jco.21.02691",
+   "author": "Z Jin",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Jin Z, Sinicrope FA. Mismatch Repair-Deficient Colorectal Cancer: Building on Checkpoint Blockade. J Clin oncology: official J Am Soc Clin Oncol. 2022;40(24):2735–50."
+  },
+  {
+   "n": 11,
+   "key": "2793_CR11",
+   "doi": "10.1038/s41575-023-00772-5",
+   "author": "I Fyfe",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Fyfe I. Mutations linked to chemotherapy resistance in colorectal cancer. Nat reviews Gastroenterol Hepatol. 2023;20(5):269."
+  },
+  {
+   "n": 12,
+   "key": "2793_CR12",
+   "doi": "10.1016/j.cell.2010.02.027",
+   "author": "SV Sharma",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Sharma SV, Lee DY, Li B, Quinlan MP, Takahashi F, Maheswaran S, et al. A chromatin-mediated reversible drug-tolerant state in cancer cell subpopulations. Cell. 2010;141(1):69–80."
+  },
+  {
+   "n": 13,
+   "key": "2793_CR13",
+   "doi": "10.1038/s41568-024-00737-z",
+   "author": "M Russo",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Russo M, Chen M, Mariella E, Peng H, Rehman SK, Sancho E, et al. Cancer drug-tolerant persister cells: from biological questions to clinical opportunities. Nat Rev Cancer. 2024;24(10):694–717."
+  },
+  {
+   "n": 14,
+   "key": "2793_CR14",
+   "doi": "10.1016/j.cell.2022.07.025",
+   "author": "H Kalkavan",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Kalkavan H, Chen MJ, Crawford JC, Quarato G, Fitzgerald P, Tait SWG, et al. Sublethal cytochrome c release generates drug-tolerant persister cells. Cell. 2022;185(18):3356–e7422."
+  },
+  {
+   "n": 15,
+   "key": "2793_CR15",
+   "doi": "10.1038/s41586-021-03796-6",
+   "author": "Y Oren",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Oren Y, Tsabar M, Cuoco MS, Amir-Zilberstein L, Cabanos HF, Hütter JC, et al. Cycling cancer persister cells arise from lineages with distinct programs. Nature. 2021;596(7873):576–82."
+  },
+  {
+   "n": 16,
+   "key": "2793_CR16",
+   "doi": "10.1016/j.cell.2020.11.018",
+   "author": "SK Rehman",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Rehman SK, Haynes J, Collignon E, Brown KR, Wang Y, Nixon AML, et al. Colorectal Cancer Cells Enter a Diapause-like DTP State to Survive Chemotherapy. Cell. 2021;184(1):226–e4221."
+  },
+  {
+   "n": 17,
+   "key": "2793_CR17",
+   "doi": "10.1016/j.cmet.2023.07.005",
+   "author": "X Sun",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Sun X, He L, Liu H, Thorne RF, Zeng T, Liu L, et al. The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity. Cell Metabol. 2023;35(9):1563–e798."
+  },
+  {
+   "n": 18,
+   "key": "2793_CR18",
+   "doi": "10.1016/j.ccell.2026.05.020",
+   "author": "J Liao",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Liao J, Yao W, Yu Y, Li A, Huang J, Li X, et al. Targeting TROP2 in drug-tolerant persister cells delays EGFR tyrosine kinase inhibitor resistance in non-small-cell lung cancer. Cancer Cell. 2026;44(7):1401–e179."
+  },
+  {
+   "n": 19,
+   "key": "2793_CR19",
+   "doi": "10.1016/j.ccell.2020.12.002",
+   "author": "E Dhimolea",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Dhimolea E, de Matos Simoes R, Kansara D, Al’Khafaji A, Bouyssou J, Weng X, et al. An Embryonic Diapause-like Adaptation with Suppressed Myc Activity Enables Tumor Treatment Persistence. Cancer Cell. 2021;39(2):240–. – 56.e11."
+  },
+  {
+   "n": 20,
+   "key": "2793_CR20",
+   "doi": "10.1016/j.ccell.2021.05.015",
+   "author": "O Marin-Bejar",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Marin-Bejar O, Rogiers A, Dewaele M, Femel J, Karras P, Pozniak J, et al. Evolutionary predictability of genetic versus nongenetic resistance to anticancer drugs in melanoma. Cancer Cell. 2021;39(8):1135–e498."
+  },
+  {
+   "n": 21,
+   "key": "2793_CR21",
+   "doi": "10.1158/0008-5472.can-20-2811",
+   "author": "Y Kashima",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kashima Y, Shibahara D, Suzuki A, Muto K, Kobayashi IS, Plotnick D, et al. Single-Cell Analyses Reveal Diverse Mechanisms of Resistance to EGFR Tyrosine Kinase Inhibitors in Lung Cancer. Cancer Res. 2021;81(18):4835–48."
+  },
+  {
+   "n": 22,
+   "key": "2793_CR22",
+   "doi": "10.1158/0008-5472.can-13-3456",
+   "author": "D Raha",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Raha D, Wilson TR, Peng J, Peterson D, Yue P, Evangelista M, et al. The cancer stem cell marker aldehyde dehydrogenase is required to maintain a drug-tolerant tumor cell subpopulation. Cancer Res. 2014;74(13):3579–90."
+  },
+  {
+   "n": 23,
+   "key": "2793_CR23",
+   "doi": "10.1126/scitranslmed.aav0936",
+   "author": "GV Echeverria",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Echeverria GV, Ge Z, Seth S, Zhang X, Jeter-Jones S, Zhou X, et al. Resistance to neoadjuvant chemotherapy in triple-negative breast cancer mediated by a reversible drug-tolerant state. Sci Transl Med. 2019;11:488."
+  },
+  {
+   "n": 24,
+   "key": "2793_CR24",
+   "doi": "10.1158/0008-5472.can-22-2370",
+   "author": "Y Li",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Li Y, Chen H, Xie X, Yang B, Wang X, Zhang J, et al. PINK1-Mediated Mitophagy Promotes Oxidative Phosphorylation and Redox Homeostasis to Induce Drug-Tolerant Persister Cancer Cells. Cancer Res. 2023;83(3):398–413."
+  },
+  {
+   "n": 25,
+   "key": "2793_CR25",
+   "doi": "10.1038/cr.2017.155",
+   "author": "PE Porporato",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Porporato PE, Filigheddu N, Pedro JMB, Kroemer G, Galluzzi L. Mitochondrial metabolism and cancer. Cell Res. 2018;28(3):265–80."
+  },
+  {
+   "n": 26,
+   "key": "2793_CR26",
+   "doi": "10.1016/j.redox.2024.103207",
+   "author": "S Dong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Dong S, Zhang M, Cheng Z, Zhang X, Liang W, Li S, et al. Redistribution of defective mitochondria-mediated dihydroorotate dehydrogenase imparts 5-fluorouracil resistance in colorectal cancer. Redox Biol. 2024;73:103207."
+  },
+  {
+   "n": 27,
+   "key": "2793_CR27",
+   "doi": "10.1038/s42255-020-0243-4",
+   "author": "JD Rabinowitz",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Rabinowitz JD, Enerbäck S. Lactate: the ugly duckling of energy metabolism. Nat metabolism. 2020;2(7):566–71."
+  },
+  {
+   "n": 28,
+   "key": "2793_CR28",
+   "doi": "10.1016/j.immuni.2025.02.008",
+   "author": "A Llibre",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Llibre A, Kucuk S, Gope A, Certo M, Mauro C, Lactate. A key regulator of the immune response. Immunity. 2025;58(3):535–54."
+  },
+  {
+   "n": 29,
+   "key": "2793_CR29",
+   "doi": "10.1038/s41586-019-1678-1",
+   "author": "D Zhang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Zhang D, Tang Z, Huang H, Zhou G, Cui C, Weng Y, et al. Metabolic regulation of gene expression by histone lactylation. Nature. 2019;574(7779):575–80."
+  },
+  {
+   "n": 30,
+   "key": "2793_CR30",
+   "doi": "10.1016/j.cmet.2024.07.011",
+   "author": "G Li",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Li G, Wang D, Zhai Y, Pan C, Zhang J, Wang C, et al. Glycometabolic reprogramming-induced XRCC1 lactylation confers therapeutic resistance in ALDH1A3-overexpressing glioblastoma. Cell Metabol. 2024;36(8):1696–e71010."
+  },
+  {
+   "n": 31,
+   "key": "2793_CR31",
+   "doi": "10.1038/s41586-024-07620-9",
+   "author": "H Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chen H, Li Y, Li H, Chen X, Fu H, Mao D, et al. NBS1 lactylation is required for efficient DNA repair and chemotherapy resistance. Nature. 2024;631(8021):663–9."
+  },
+  {
+   "n": 32,
+   "key": "2793_CR32",
+   "doi": "10.1080/15548627.2023.2249762",
+   "author": "W Li",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Li W, Zhou C, Yu L, Hou Z, Liu H, Kong L, et al. Tumor-derived lactate promotes resistance to bevacizumab treatment by facilitating autophagy enhancer protein RUBCNL expression through histone H3 lysine 18 lactylation (H3K18la) in colorectal cancer. Autophagy. 2024;20(1):114–30."
+  },
+  {
+   "n": 33,
+   "key": "2793_CR33",
+   "doi": "10.1038/s41580-025-00876-7",
+   "author": "X Sheng",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Sheng X, Lin H, Cole PA, Zhao Y. Biochemistry and regulation of histone lysine L-lactylation. Nat Rev Mol Cell Biol. 2026;27(2):95–109."
+  },
+  {
+   "n": 34,
+   "key": "2793_CR34",
+   "doi": "10.1186/s12943-026-02573-1",
+   "author": "J Li",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Li J, Miao C, Guo H, Lin M, Chen R, Peng J et al. Lactylation in cancer: molecular mechanisms and advances in clinical study. Mol Cancer. 2026;25(1)."
+  },
+  {
+   "n": 35,
+   "key": "2793_CR35",
+   "doi": "10.1038/s42255-022-00710-w",
+   "author": "Z Yang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Yang Z, Yan C, Ma J, Peng P, Ren X, Cai S, et al. Lactylome analysis suggests lactylation-dependent mechanisms of metabolic adaptation in hepatocellular carcinoma. Nat metabolism. 2023;5(1):61–79."
+  },
+  {
+   "n": 36,
+   "key": "2793_CR36",
+   "doi": "10.1038/s41422-023-00864-6",
+   "author": "Y Mao",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Mao Y, Zhang J, Zhou Q, He X, Zheng Z, Wei Y, et al. Hypoxia induces mitochondrial protein lactylation to limit oxidative phosphorylation. Cell Res. 2024;34(1):13–30."
+  },
+  {
+   "n": 37,
+   "key": "2793_CR37",
+   "doi": "10.1097/hep.0000000000000279",
+   "author": "R Gao",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Gao R, Li Y, Xu Z, Zhang F, Xu J, Hu Y, et al. Mitochondrial pyruvate carrier 1 regulates fatty acid synthase lactylation and mediates treatment of nonalcoholic fatty liver disease. Hepatology (Baltimore MD). 2023;78(6):1800–15."
+  },
+  {
+   "n": 38,
+   "key": "2793_CR38",
+   "doi": "10.1038/s41596-020-0379-4",
+   "author": "E Driehuis",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Driehuis E, Kretzschmar K, Clevers H. Establishment of patient-derived cancer organoids for drug-screening applications. Nat Protoc. 2020;15(10):3380–409."
+  },
+  {
+   "n": 39,
+   "key": "2793_CR39",
+   "doi": "10.1126/scitranslmed.aay2574",
+   "author": "SN Ooft",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Ooft SN, Weeber F, Dijkstra KK, McLean CM, Kaing S, van Werkhoven E et al. Patient-derived organoids can predict response to chemotherapy in metastatic colorectal cancer patients. Sci Transl Med. 2019;11(513)."
+  },
+  {
+   "n": 40,
+   "key": "2793_CR40",
+   "doi": "10.1016/j.cell.2015.03.053",
+   "author": "M van de Wetering",
+   "year": "2015",
+   "title": "",
+   "unstructured": "van de Wetering M, Francies HE, Francis JM, Bounova G, Iorio F, Pronk A, et al. Prospective derivation of a living organoid biobank of colorectal cancer patients. Cell. 2015;161(4):933–45."
+  },
+  {
+   "n": 41,
+   "key": "2793_CR41",
+   "doi": "10.1073/pnas.1516689112",
+   "author": "F Weeber",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Weeber F, van de Wetering M, Hoogstraat M, Dijkstra KK, Krijgsman O, Kuilman T, et al. Preserved genetic diversity in organoids cultured from biopsies of human colorectal cancer metastases. Proc Natl Acad Sci USA. 2015;112(43):13308–11."
+  },
+  {
+   "n": 42,
+   "key": "2793_CR42",
+   "doi": "10.1038/nature24297",
+   "author": "MJ Hangauer",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Hangauer MJ, Viswanathan VS, Ryan MJ, Bole D, Eaton JK, Matov A, et al. Drug-tolerant persister cancer cells are vulnerable to GPX4 inhibition. Nature. 2017;551(7679):247–50."
+  },
+  {
+   "n": 43,
+   "key": "2793_CR43",
+   "doi": "10.1038/s41586-024-07769-3",
+   "author": "L Nunes",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Nunes L, Li F, Wu M, Luo T, Hammarström K, Torell E, et al. Prognostic genome and transcriptome signatures in colorectal cancers. Nature. 2024;633(8028):137–46."
+  },
+  {
+   "n": 44,
+   "key": "2793_CR44",
+   "doi": "10.1186/s13046-021-02229-6",
+   "author": "S Dong",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Dong S, Liang S, Cheng Z, Zhang X, Luo L, Li L, et al. ROS/PI3K/Akt and Wnt/β-catenin signalings activate HIF-1α-induced metabolic reprogramming to impart 5-fluorouracil resistance in colorectal cancer. J experimental Clin cancer research: CR. 2022;41(1):15."
+  },
+  {
+   "n": 45,
+   "key": "2793_CR45",
+   "doi": "10.1016/j.cmet.2022.10.008",
+   "author": "M Picard",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Picard M, Shirihai OS. Mitochondrial signal transduction. Cell Metabol. 2022;34(11):1620–53."
+  },
+  {
+   "n": 46,
+   "key": "2793_CR46",
+   "doi": "10.1080/15548627.2015.1056970",
+   "author": "J Zhou",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Zhou J, Li G, Zheng Y, Shen HM, Hu X, Ming QL, et al. A novel autophagy/mitophagy inhibitor liensinine sensitizes breast cancer cells to chemotherapy through DNM1L-mediated mitochondrial fission. Autophagy. 2015;11(8):1259–79."
+  },
+  {
+   "n": 47,
+   "key": "2793_CR47",
+   "doi": "10.1080/15548627.2021.1886829",
+   "author": "X Lu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Lu X, Xuan W, Li J, Yao H, Huang C, Li J. AMPK protects against alcohol-induced liver injury through UQCRC2 to up-regulate mitophagy. Autophagy. 2021;17(11):3622–43."
+  },
+  {
+   "n": 48,
+   "key": "2793_CR48",
+   "doi": "10.1038/s41594-018-0084-y",
+   "author": "V Akimov",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Akimov V, Barrio-Hernandez I, Hansen SVF, Hallenborg P, Pedersen AK, Bekker-Jensen DB, et al. UbiSite approach for comprehensive mapping of lysine and N-terminal ubiquitination sites. Nat Struct Mol Biol. 2018;25(7):631–40."
+  },
+  {
+   "n": 49,
+   "key": "2793_CR49",
+   "doi": "10.1074/mcp.o112.027094",
+   "author": "ND Udeshi",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Udeshi ND, Svinkina T, Mertins P, Kuhn E, Mani DR, Qiao JW, et al. Refined preparation and use of anti-diglycine remnant (K-ε-GG) antibody enables routine quantification of 10,000s of ubiquitination sites in single proteomics experiments. Mol Cell proteomics: MCP. 2013;12(3):825–31."
+  },
+  {
+   "n": 50,
+   "key": "2793_CR50",
+   "doi": "10.1016/j.molcel.2011.08.025",
+   "author": "W Kim",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Kim W, Bennett EJ, Huttlin EL, Guo A, Li J, Possemato A, et al. Systematic and quantitative assessment of the ubiquitin-modified proteome. Mol Cell. 2011;44(2):325–40."
+  },
+  {
+   "n": 51,
+   "key": "2793_CR51",
+   "doi": "10.1038/s41422-023-00844-w",
+   "author": "N Zhang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhang N, Zhang Y, Xu J, Wang P, Wu B, Lu S, et al. α-myosin heavy chain lactylation maintains sarcomeric structure and function and alleviates the development of heart failure. Cell Res. 2023;33(9):679–98."
+  },
+  {
+   "n": 52,
+   "key": "2793_CR52",
+   "doi": "10.1126/sciadv.abi6696",
+   "author": "C Moreno-Yruela",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Moreno-Yruela C, Zhang D, Wei W, Bæk M, Liu W, Gao J, et al. Class I histone deacetylases (HDAC1-3) are histone lysine delactylases. Sci Adv. 2022;8(3):eabi6696."
+  },
+  {
+   "n": 53,
+   "key": "2793_CR53",
+   "doi": "10.1038/nrc.2017.125",
+   "author": "MR Luskin",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Luskin MR, Murakami MA, Manalis SR, Weinstock DM. Targeting minimal residual disease: a path to cure? Nat Rev Cancer. 2018;18(4):255–63."
+  },
+  {
+   "n": 54,
+   "key": "2793_CR54",
+   "doi": "10.1016/j.cell.2020.10.027",
+   "author": "S Shen",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Shen S, Vagner S, Robert C. Persistent Cancer Cells: The Deadly Survivors. Cell. 2020;183(4):860–74."
+  },
+  {
+   "n": 55,
+   "key": "2793_CR55",
+   "doi": "10.1038/s41392-024-01938-6",
+   "author": "X Gu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Gu X, Wei S, Lv X. Circulating tumor cells: from new biological insights to clinical practice. Signal Transduct Target therapy. 2024;9(1):226."
+  },
+  {
+   "n": 56,
+   "key": "2793_CR56",
+   "doi": "10.1016/j.trecan.2022.05.002",
+   "author": "K Jerabkova-Roda",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Jerabkova-Roda K, Dupas A, Osmani N, Hyenne V, Goetz JG. Circulating extracellular vesicles and tumor cells: sticky partners in metastasis. Trends cancer. 2022;8(10):799–805."
+  },
+  {
+   "n": 57,
+   "key": "2793_CR57",
+   "doi": "10.1001/jama.2021.0106",
+   "author": "LH Biller",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Biller LH, Schrag D. Diagnosis and Treatment of Metastatic Colorectal Cancer: A Review. JAMA. 2021;325(7):669–85."
+  },
+  {
+   "n": 58,
+   "key": "2793_CR58",
+   "doi": "10.1016/s1470-2045(23)00219-x",
+   "author": "MJG Bond",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Bond MJG, Bolhuis K, Loosveld OJL, de Groot JWB, Droogendijk H, Helgason HH, et al. First-line systemic treatment strategies in patients with initially unresectable colorectal cancer liver metastases (CAIRO5): an open-label, multicentre, randomised, controlled, phase 3 study from the Dutch Colorectal Cancer Group. Lancet Oncol. 2023;24(7):757–71."
+  },
+  {
+   "n": 59,
+   "key": "2793_CR59",
+   "doi": "10.1038/s41467-024-54460-2",
+   "author": "M Shiozawa",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Shiozawa M, Sunakawa Y, Watanabe T, Ota H, Yasui H, Yabuno T, et al. Modified FOLFOXIRI plus cetuximab versus bevacizumab in RAS wild-type metastatic colorectal cancer: a randomized phase II DEEPER trial. Nat Commun. 2024;15(1):10217."
+  },
+  {
+   "n": 60,
+   "key": "2793_CR60",
+   "doi": "10.1038/s41586-025-08974-4",
+   "author": "T Cañeque",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Cañeque T, Baron L, Müller S, Carmona A, Colombeau L, Versini A, et al. Activation of lysosomal iron triggers ferroptosis in cancer. Nature. 2025;642(8067):492–500."
+  },
+  {
+   "n": 61,
+   "key": "2793_CR61",
+   "doi": "10.1186/s12943-026-02622-9",
+   "author": "H Li",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Li H, Chen Y, Kaster J, Dunne M, Xiao M, Li L, et al. Clonal dynamics shaped by diverse drug-tolerant persister states in melanoma resistance. Mol Cancer. 2026;25(1)."
+  },
+  {
+   "n": 62,
+   "key": "2793_CR62",
+   "doi": "10.1186/s12943-025-02323-9",
+   "author": "S Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Liu S, Jiang A, Tang F, Duan M, Li B. Drug-induced tolerant persisters in tumor: mechanism, vulnerability and perspective implication for clinical treatment. Mol Cancer. 2025;24(1):150."
+  },
+  {
+   "n": 63,
+   "key": "2793_CR63",
+   "doi": "10.1016/j.cmet.2023.06.013",
+   "author": "H Rho",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Rho H, Terry AR, Chronis C, Hay N. Hexokinase 2-mediated gene expression via histone lactylation is required for hepatic stellate cell activation and liver fibrosis. Cell Metabol. 2023;35(8):1406–e238."
+  },
+  {
+   "n": 64,
+   "key": "2793_CR64",
+   "doi": "10.1038/s41467-023-42025-8",
+   "author": "L Sun",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Sun L, Zhang Y, Yang B, Sun S, Zhang P, Luo Z, et al. Lactylation of METTL16 promotes cuproptosis via m(6)A-modification on FDX1 mRNA in gastric cancer. Nat Commun. 2023;14(1):6523."
+  },
+  {
+   "n": 65,
+   "key": "2793_CR65",
+   "doi": "10.1016/j.drup.2025.101248",
+   "author": "Y Sun",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Sun Y, Wang H, Cui Z, Yu T, Song Y, Gao H, et al. Lactylation in cancer progression and drug resistance. Drug Resist updates: reviews commentaries Antimicrob anticancer Chemother. 2025;81:101248."
+  },
+  {
+   "n": 66,
+   "key": "2793_CR66",
+   "doi": "10.1016/j.molcel.2025.02.011",
+   "author": "M Iozzo",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Iozzo M, Pardella E, Giannoni E, Chiarugi P. The role of protein lactylation: A kaleidoscopic post-translational modification in cancer. Mol Cell. 2025;85(7):1263–79."
+  },
+  {
+   "n": 67,
+   "key": "2793_CR67",
+   "doi": "10.1158/0008-5472.can-24-1412",
+   "author": "Z Zhou",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhou Z, Yin X, Sun H, Lu J, Li Y, Fan Y, et al. PTBP1 Lactylation Promotes Glioma Stem Cell Maintenance through PFKFB4-Driven Glycolysis. Cancer Res. 2025;85(4):739–57."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2982216374",
+   "doi": "10.1038/s41586-019-1678-1",
+   "title": "Metabolic regulation of gene expression by histone lactylation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Di Zhang",
+    "Zhanyun Tang",
+    "He Huang",
+    "Guolin Zhou",
+    "Chang Cui",
+    "Yejing Weng",
+    "Wenchao Liu",
+    "Sun‐Joo Kim",
+    "Sangkyu Lee",
+    "Mathew Perez‐Neut"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106391833",
+   "doi": "10.1016/j.cell.2010.02.027",
+   "title": "A Chromatin-Mediated Reversible Drug-Tolerant State in Cancer Cell Subpopulations",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sreenath V. Sharma",
+    "Diana Wing Lee",
+    "Bihua Li",
+    "Margaret P. Quinlan",
+    "Fumiyuki Takahashi",
+    "Shyamala Maheswaran",
+    "Ultan McDermott",
+    "Nancy G. Azizian",
+    "Lee Zou",
+    "Michael Andrew Fischbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3130224122",
+   "doi": "10.1001/jama.2021.0106",
+   "title": "Diagnosis and Treatment of Metastatic Colorectal Cancer: A Review",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leah H. Biller",
+    "Deborah Schrag"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1741548448",
+   "doi": "10.1016/j.cell.2015.03.053",
+   "title": "Prospective Derivation of a Living Organoid Biobank of Colorectal Cancer Patients",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marc van de Wetering",
+    "Hayley E. Francies",
+    "Joshua M. Francis",
+    "Gergana Bounova",
+    "Francesco Iorio",
+    "Apollo Pronk",
+    "Winan J. van Houdt",
+    "Joost van Gorp",
+    "Amaro N Taylor-Weiner",
+    "Lennart A. Kester"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767055857",
+   "doi": "10.1038/nature24297",
+   "title": "Drug-tolerant persister cancer cells are vulnerable to GPX4 inhibition",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew J. Hangauer",
+    "Vasanthi S. Viswanathan",
+    "Matthew J. Ryan",
+    "Dhruv Bole",
+    "John K. Eaton",
+    "Alexandre Matov",
+    "Jacqueline Galeas",
+    "Harshil Dhruv",
+    "Michael E. Berens",
+    "Stuart L. Schreiber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143538182",
+   "doi": "10.1016/j.molcel.2011.08.025",
+   "title": "Systematic and Quantitative Assessment of the Ubiquitin-Modified Proteome",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Woong Kim",
+    "Eric J. Bennett",
+    "Edward L. Huttlin",
+    "Ailan Guo",
+    "Jing Li",
+    "Anthony P. Possemato",
+    "Mathew E. Sowa",
+    "Ramin Rad",
+    "Augustus John Rush",
+    "Michael J. Comb"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106845199",
+   "doi": "10.1200/jco.2006.09.0928",
+   "title": "Phase III Trial of Infusional Fluorouracil, Leucovorin, Oxaliplatin, and Irinotecan (FOLFOXIRI) Compared With Infusional Fluorouracil, Leucovorin, and Irinotecan (FOLFIRI) As First-Line Treatment for Metastatic Colorectal Cancer: The Gruppo Oncologico Nord Ovest",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alfredo Falcone",
+    "Sergio Ricci",
+    "Isa Maura Brunetti",
+    "Elisabetta Pfanner",
+    "Giacomo Allegrini",
+    "C. Barbara",
+    "Lucio Crinò",
+    "Giovanni Benedetti",
+    "Walter Evangelista",
+    "Laura Fanchini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773927148",
+   "doi": "10.1038/cr.2017.155",
+   "title": "Mitochondrial metabolism and cancer",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Paolo Ettore Porporato",
+    "Nicoletta Filigheddu",
+    "José Manuel Bravo‐San Pedro",
+    "Guido Kroemer",
+    "Lorenzo Galluzzi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3043821164",
+   "doi": "10.1038/s42255-020-0243-4",
+   "title": "Lactate: the ugly duckling of energy metabolism",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua D. Rabinowitz",
+    "Sven Enerbäck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993780950",
+   "doi": "10.1056/nejmoa1403108",
+   "title": "Initial Therapy with FOLFOXIRI and Bevacizumab for Metastatic Colorectal Cancer",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fotios Loupakis",
+    "Chiara Cremolini",
+    "Gianluca Masi",
+    "Sara Lonardi",
+    "Vittorina Zagonel",
+    "Lisa Salvatore",
+    "Enrico Cortesi",
+    "Gianluca Tomasello",
+    "Monica Ronzoni",
+    "Rosella Spadi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220670155",
+   "doi": "10.1126/sciadv.abi6696",
+   "title": "Class I histone deacetylases (HDAC1–3) are histone lysine delactylases",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlos Moreno–Yruela",
+    "Di Zhang",
+    "Wei Wei",
+    "Michael Bæk",
+    "Wenchao Liu",
+    "Jinjun Gao",
+    "Daniela Danková",
+    "Alexander L. Nielsen",
+    "Julie E. Bolding",
+    "Lu Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2980113327",
+   "doi": "10.1126/scitranslmed.aay2574",
+   "title": "Patient-derived organoids can predict response to chemotherapy in metastatic colorectal cancer patients",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Salo Ooft",
+    "Fleur Weeber",
+    "Krijn Kristian Dijkstra",
+    "Chelsea M. McLean",
+    "Sovann Kaing",
+    "Erik D. van Werkhoven",
+    "Luuk J. Schipper",
+    "Louisa Rose Hoes",
+    "Daniël J. Vis",
+    "Joris van de Haar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321602088",
+   "doi": "10.1016/j.tips.2023.01.003",
+   "title": "Metastatic colorectal cancer: mechanisms and emerging therapeutics",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alice E. Shin",
+    "Filippo G. Giancotti",
+    "Anil K. Rustgi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084720999",
+   "doi": "10.1038/s41596-020-0379-4",
+   "title": "Establishment of patient-derived cancer organoids for drug-screening applications",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Else Driehuis",
+    "Kai Kretzschmar",
+    "Hans C. Clevers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308159020",
+   "doi": "10.1016/j.cmet.2022.10.008",
+   "title": "Mitochondrial signal transduction",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Martin Picard",
+    "Orian S. Shirihai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313454211",
+   "doi": "10.1038/s42255-022-00710-w",
+   "title": "Lactylome analysis suggests lactylation-dependent mechanisms of metabolic adaptation in hepatocellular carcinoma",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zijian Yang",
+    "Cong Yan",
+    "Jiaqiang Ma",
+    "P. Peng",
+    "Xuelian Ren",
+    "Shangli Cai",
+    "Xia Shen",
+    "Yingcheng Charles Wu",
+    "Shu Zhang",
+    "Xiaoying Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387815001",
+   "doi": "10.1038/s41467-023-42025-8",
+   "title": "Lactylation of METTL16 promotes cuproptosis via m6A-modification on FDX1 mRNA in gastric cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lianhui Sun",
+    "Yuan Zhang",
+    "Boyu Yang",
+    "Sijun Sun",
+    "Pengshan Zhang",
+    "Zai Luo",
+    "Tingting Feng",
+    "Zelin Cui",
+    "Ting Zhu",
+    "Yuming Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3187309064",
+   "doi": "10.1038/s41586-021-03796-6",
+   "title": "Cycling cancer persister cells arise from lineages with distinct programs",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yaara Oren",
+    "Michael Tsabar",
+    "Michael S. Cuoco",
+    "Liat Amir-Zilberstein",
+    "Heidie Frisco Cabanos",
+    "Jan-Christian Hütter",
+    "Bomiao Hu",
+    "Pratiksha I. Thakore",
+    "Marcin Tabaka",
+    "Charles P. Fulco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386117144",
+   "doi": "10.1080/15548627.2023.2249762",
+   "title": "Tumor-derived lactate promotes resistance to bevacizumab treatment by facilitating autophagy enhancer protein RUBCNL expression through histone H3 lysine 18 lactylation (H3K18la) in colorectal cancer",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weihao Li",
+    "Chi Zhou",
+    "Long Yu",
+    "Zhenlin Hou",
+    "Huashan Liu",
+    "Ling-Heng Kong",
+    "Yanbo Xu",
+    "Jiahua He",
+    "Lan Jin",
+    "Qingjian Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120564033",
+   "doi": "10.1016/j.cell.2020.11.018",
+   "title": "Colorectal Cancer Cells Enter a Diapause-like DTP State to Survive Chemotherapy",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sumaiyah K. Rehman",
+    "Jennifer Haynes",
+    "Évelyne Collignon",
+    "Kevin R. Brown",
+    "Yadong Wang",
+    "Allison M.L. Nixon",
+    "Jeffrey P. Bruce",
+    "Jeffrey A. Wintersinger",
+    "Arvind Singh Mer",
+    "Edwyn BL Lo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2811227283",
+   "doi": "10.1038/s41594-018-0084-y",
+   "title": "UbiSite approach for comprehensive mapping of lysine and N-terminal ubiquitination sites",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vyacheslav Akimov",
+    "Inigo Barrio‐Hernandez",
+    "Sten V. F. Hansen",
+    "Philip Hallenborg",
+    "Anna-Kathrine Pedersen",
+    "Dorte B. Bekker‐Jensen",
+    "Michele Puglia",
+    "Stine Duelund Kaas Christensen",
+    "Jens T. Vanselow",
+    "Mogens M. Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220817929",
+   "doi": "10.1186/s13046-021-02229-6",
+   "title": "ROS/PI3K/Akt and Wnt/β-catenin signalings activate HIF-1α-induced metabolic reprogramming to impart 5-fluorouracil resistance in colorectal cancer",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuohui Dong",
+    "Shuo Liang",
+    "Zhiqiang Cheng",
+    "Xiang Zhang",
+    "Li Luo",
+    "Linchuan Li",
+    "Wenjie Zhang",
+    "Songhan Li",
+    "Qian Xu",
+    "Mingwei Zhong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2198641185",
+   "doi": "10.1073/pnas.1516689112",
+   "title": "Preserved genetic diversity in organoids cultured from biopsies of human colorectal cancer metastases",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fleur Weeber",
+    "Marc van de Wetering",
+    "Marlous Hoogstraat",
+    "Krijn Kristian Dijkstra",
+    "Oscar Krijgsman",
+    "Thomas Kuilman",
+    "Christa G. Gadellaa‐van Hooijdonk",
+    "Daphne Liselotte Van Der Velden",
+    "Daniel S. Peeper",
+    "Edwin P. J. G. Cuppen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384564258",
+   "doi": "10.1016/j.cmet.2023.06.013",
+   "title": "Hexokinase 2-mediated gene expression via histone lactylation is required for hepatic stellate cell activation and liver fibrosis",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hyunsoo Rho",
+    "Alexander R. Terry",
+    "Constantinos Chronis",
+    "Nissim Hay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390487565",
+   "doi": "10.1038/s41422-023-00864-6",
+   "title": "Hypoxia induces mitochondrial protein lactylation to limit oxidative phosphorylation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yun-Zi Mao",
+    "Jiaojiao Zhang",
+    "Qian Zhou",
+    "Xiadi He",
+    "Zhifang Zheng",
+    "Yun Wei",
+    "Kaiqiang Zhou",
+    "Yan Lin",
+    "Haowen Yu",
+    "Haihui Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009139795",
+   "doi": "10.1016/s1470-2045(19)30862-9",
+   "title": "Upfront FOLFOXIRI plus bevacizumab and reintroduction after progression versus mFOLFOX6 plus bevacizumab followed by FOLFIRI plus bevacizumab in the treatment of patients with metastatic colorectal cancer (TRIBE2): a multicentre, open-label, phase 3, randomised, controlled trial",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chiara Cremolini",
+    "Carlotta Antoniotti",
+    "Daniele Rossini",
+    "Sara Lonardi",
+    "Fotios Loupakis",
+    "Filippo Pietrantonio",
+    "Roberto Bordonaro",
+    "Tiziana Pia Latiano",
+    "Emiliano Tamburini",
+    "Daniele Santini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118453371",
+   "doi": "10.1074/mcp.o112.027094",
+   "title": "Refined Preparation and Use of Anti-diglycine Remnant (K-ε-GG) Antibody Enables Routine Quantification of 10,000s of Ubiquitination Sites in Single Proteomics Experiments",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Namrata D. Udeshi",
+    "Tanya Svinkina",
+    "Philipp Mertins",
+    "Eric W. Kuhn",
+    "D.R. Mani",
+    "Jana Qiao",
+    "Steven A. Carr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3099461365",
+   "doi": "10.1016/j.cell.2020.10.027",
+   "title": "Persistent Cancer Cells: The Deadly Survivors",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shensi Shen",
+    "Stéphan Vagner",
+    "Caroline Robert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161103689",
+   "doi": "10.1158/0008-5472.can-13-3456",
+   "title": "The Cancer Stem Cell Marker Aldehyde Dehydrogenase Is Required to Maintain a Drug-Tolerant Tumor Cell Subpopulation",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Debasish Raha",
+    "Timothy Richard Wilson",
+    "Jing Peng",
+    "David Peterson",
+    "Yue Peng",
+    "Marie Evangelista",
+    "Catherine A. Wilson",
+    "Mark A. Merchant",
+    "Jeff Settleman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384204069",
+   "doi": "10.1038/s41422-023-00844-w",
+   "title": "α-myosin heavy chain lactylation maintains sarcomeric structure and function and alleviates the development of heart failure",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Naijin Zhang",
+    "Ying Zhang",
+    "Jiaqi Xu",
+    "Pengbo Wang",
+    "Boquan Wu",
+    "Saien Lu",
+    "Xinxin Lu",
+    "Shilong You",
+    "Xinyue Huang",
+    "Mohan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2936989468",
+   "doi": "10.1126/scitranslmed.aav0936",
+   "title": "Resistance to neoadjuvant chemotherapy in triple-negative breast cancer mediated by a reversible drug-tolerant state",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gloria Vittone Echeverria",
+    "Zhongqi Ge",
+    "Sahil Seth",
+    "Xiaomei Zhang",
+    "Sabrina L. Jeter-Jones",
+    "Xinhui Zhou",
+    "Shirong Cai",
+    "Yizheng Tu",
+    "Aaron McCoy",
+    "Michael D. Peoples"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294011199",
+   "doi": "10.1016/j.cell.2022.07.025",
+   "title": "Sublethal cytochrome c release generates drug-tolerant persister cells",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Halime Kalkavan",
+    "Jinan Chen",
+    "Jeremy Chase Crawford",
+    "Giovanni Quarato",
+    "Patrick J. Fitzgerald",
+    "Stephen W. G. Tait",
+    "Colin Ronald Goding",
+    "Douglas R. Green"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120587938",
+   "doi": "10.1016/j.ccell.2020.12.002",
+   "title": "An Embryonic Diapause-like Adaptation with Suppressed Myc Activity Enables Tumor Treatment Persistence",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Eugen Dhimolea",
+    "Ricardo De Matos Simoes",
+    "Dhvanir N. Kansara",
+    "Aziz M. Al’Khafaji",
+    "Juliette Bouyssou",
+    "Xiang Weng",
+    "Shruti Sharma",
+    "Joseline Raja",
+    "Pallavi Awate",
+    "Ryosuke Shirasaki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1674751464",
+   "doi": "10.1080/15548627.2015.1056970",
+   "title": "A novel autophagy/mitophagy inhibitor liensinine sensitizes breast cancer cells to chemotherapy through DNM1L-mediated mitochondrial fission",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jing Zhou",
+    "Guobing� Li",
+    "Yi Zheng",
+    "Han‐Ming Shen",
+    "Xiaoye Hu",
+    "Qianliang Ming",
+    "Cheng Huang",
+    "Peng Li",
+    "Ning Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2389239223",
+   "doi": "10.1093/annonc/mdw206",
+   "title": "Randomized phase III study of bevacizumab plus FOLFIRI and bevacizumab plus mFOLFOX6 as first-line treatment for patients with metastatic colorectal cancer (WJOG4407G)",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "K. Yamazaki",
+    "Michitaka Nagase",
+    "Hroshi Tamagawa",
+    "Shinya Ueda",
+    "Takao Tamura",
+    "K. Murata",
+    "Takako Eguchi Nakajima",
+    "Eishi Baba",
+    "Masahiro Tsuda",
+    "Toshikazu Moriwaki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317358649",
+   "doi": "10.1097/hep.0000000000000279",
+   "title": "Mitochondrial pyruvate carrier 1 regulates fatty acid synthase lactylation and mediates treatment of nonalcoholic fatty liver disease",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruxin Gao",
+    "Yue Li",
+    "Zhimeng Xu",
+    "Feng Zhang",
+    "Jia Xu",
+    "Yanzhou Hu",
+    "Jingya Yin",
+    "Kun Yang",
+    "Lei Sun",
+    "Qi Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380742625",
+   "doi": "10.1016/s1470-2045(23)00219-x",
+   "title": "First-line systemic treatment strategies in patients with initially unresectable colorectal cancer liver metastases (CAIRO5): an open-label, multicentre, randomised, controlled, phase 3 study from the Dutch Colorectal Cancer Group",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marinde J. G. Bond",
+    "Karen Bolhuis",
+    "Olaf J.L. Loosveld",
+    "Jan Willem B. de Groot",
+    "Helga J. Droogendijk",
+    "Helgi H. Helgason",
+    "Mathijs P. Hendriks",
+    "Joost M. Klaase",
+    "Geert Kazemier",
+    "Mike S.L. Liem"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310956872",
+   "doi": "10.1158/0008-5472.can-22-2370",
+   "title": "PINK1-Mediated Mitophagy Promotes Oxidative Phosphorylation and Redox Homeostasis to Induce Drug-Tolerant Persister Cancer Cells",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yun Li",
+    "Hengxing Chen",
+    "Xuan Xie",
+    "Bing Yang",
+    "Xiaojuan Wang",
+    "Jingyuan Zhang",
+    "Tian Qiao",
+    "Jiao Guan",
+    "Yuntan Qiu",
+    "Yongxin Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281683023",
+   "doi": "10.1200/jco.21.02691",
+   "title": "Mismatch Repair-Deficient Colorectal Cancer: Building on Checkpoint Blockade",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhaohui Jin",
+    "Frank A. Sinicrope"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388969122",
+   "doi": "10.1038/s41571-023-00834-2",
+   "title": "Personalizing adjuvant therapy for patients with colorectal cancer",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Li Yang",
+    "Jinlin Yang",
+    "Andreas Kleppe",
+    "Havard Emil Danielsen",
+    "David James Kerr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2787046878",
+   "doi": "10.1038/nrc.2017.125",
+   "title": "Targeting minimal residual disease: a path to cure?",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marlise Rachael Luskin",
+    "Mark Alan Murakami",
+    "Scott R. Manalis",
+    "David M. Weinstock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3167360675",
+   "doi": "10.1016/j.ccell.2021.05.015",
+   "title": "Evolutionary predictability of genetic versus nongenetic resistance to anticancer drugs in melanoma",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oskar Marín-Béjar",
+    "Aljosja Rogiers",
+    "Michael Dewaele",
+    "Julia Femel",
+    "Panagiotis Karras",
+    "Joanna Poźniak",
+    "Greet Bervoets",
+    "Nina Van Raemdonck",
+    "Dennis Pedri",
+    "Toon Swings"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3138895890",
+   "doi": "10.1080/15548627.2021.1886829",
+   "title": "AMPK protects against alcohol-induced liver injury through UQCRC2 to up-regulate mitophagy",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xinyi Lü",
+    "Wenting Xuan",
+    "Juanjuan Li",
+    "Hongwei Yao",
+    "Cheng Huang",
+    "Jun Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385576716",
+   "doi": "10.1016/j.cmet.2023.07.005",
+   "title": "The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xuedan Sun",
+    "Lifang He",
+    "Hong Liu",
+    "Rick Francis Thorne",
+    "Taofei Zeng",
+    "Liu Liu",
+    "Bo Zhang",
+    "Miao He",
+    "Yabin Huang",
+    "Mingyue Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3181898261",
+   "doi": "10.1158/0008-5472.can-20-2811",
+   "title": "Single-Cell Analyses Reveal Diverse Mechanisms of Resistance to EGFR Tyrosine Kinase Inhibitors in Lung Cancer",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yukie Kashima",
+    "Daisuke Shibahara",
+    "Ayako Suzuki",
+    "Kyoko Muto",
+    "Ikei S. Kobayashi",
+    "David O. Plotnick",
+    "Hibiki Udagawa",
+    "Hiroki Izumi",
+    "Yuji Shibata",
+    "Kosuke Tanaka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2775857678",
+   "doi": "10.1093/annonc/mdx816",
+   "title": "S-1 and irinotecan plus bevacizumab versus mFOLFOX6 or CapeOX plus bevacizumab as first-line treatment in patients with metastatic colorectal cancer (TRICOLORE): a randomized, open-label, phase III, noninferiority trial",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yasuhide Yamada",
+    "Tadamichi Denda",
+    "Makio Gamoh",
+    "Ichiro Iwanaga",
+    "Satoshi Yuki",
+    "Hideki Shimodaira",
+    "Masato Nakamura",
+    "Tatsuro Yamaguchi",
+    "Hisatsugu Ohori",
+    "K. Kobayashi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2115721706",
+   "doi": "10.1016/j.drup.2015.05.003",
+   "title": "Pharmacogenomics of intrinsic and acquired pharmacoresistance in colorectal cancer: Toward targeted personalized therapy",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Elena De Mattia",
+    "Erika Cecchin",
+    "Giuseppe Toffoli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2346753238",
+   "doi": "10.1093/annonc/mdw191",
+   "title": "Challenging chemoresistant metastatic colorectal cancer: therapeutic strategies from the clinic and from the laboratory",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrea Sartore Bianchi",
+    "Fotios Loupakis",
+    "Guillem Argilés",
+    "Gerald W. Prager"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281552676",
+   "doi": "10.1016/j.trecan.2022.05.002",
+   "title": "Circulating extracellular vesicles and tumor cells: sticky partners in metastasis",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kateřina Jeřábková",
+    "Amandine Dupas",
+    "Naël Osmani",
+    "Vincent Hyenne",
+    "Jacky G. Goetz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362522776",
+   "doi": "10.1038/s41575-023-00772-5",
+   "title": "Mutations linked to chemotherapy resistance in colorectal cancer",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ian Fyfe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400279684",
+   "doi": "10.1038/s41586-024-07620-9",
+   "title": "NBS1 lactylation is required for efficient DNA repair and chemotherapy resistance",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hengxing Chen",
+    "Yun Li",
+    "Huafu Li",
+    "Xiancong Chen",
+    "Huafeng Fu",
+    "Deli Mao",
+    "Wei Chen",
+    "Linxiang Lan",
+    "Chunming Wang",
+    "Kaishun Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408310291",
+   "doi": "10.1016/j.immuni.2025.02.008",
+   "title": "Lactate: A key regulator of the immune response",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alba Llibre",
+    "Salih Kucuk",
+    "Atrayee Gope",
+    "Michelangelo Certo",
+    "Claudio Mauro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410189348",
+   "doi": "10.1038/s41586-025-08974-4",
+   "title": "Activation of lysosomal iron triggers ferroptosis in cancer",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tatiana Cañeque",
+    "Leeroy Baron",
+    "Sebastian Müller",
+    "Alanis Carmona",
+    "Ludovic Colombeau",
+    "Antoine Versini",
+    "Stéphanie Solier",
+    "Christine Gaillet",
+    "Fabien Sindikubwabo",
+    "Julio Lopes Sampaio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401364974",
+   "doi": "10.1016/j.cmet.2024.07.011",
+   "title": "Glycometabolic reprogramming-induced XRCC1 lactylation confers therapeutic resistance in ALDH1A3-overexpressing glioblastoma",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Guanzhang Li",
+    "Di Wang",
+    "You Zhai",
+    "Changqing Pan",
+    "Jiazheng Zhang",
+    "Chen Wang",
+    "Ruoyu Huang",
+    "Mingchen Yu",
+    "Yiming Li",
+    "Xing Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402128677",
+   "doi": "10.1038/s41568-024-00737-z",
+   "title": "Cancer drug-tolerant persister cells: from biological questions to clinical opportunities",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mariangela Russo",
+    "Mengnuo Chen",
+    "Elisa Mariella",
+    "Haoning Peng",
+    "Sumaiyah K. Rehman",
+    "Elena Sancho",
+    "Alberto Sogari",
+    "Tzen S. Toh",
+    "Nathalie Q. Balaban",
+    "Eduard Batlle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402144870",
+   "doi": "10.1038/s41392-024-01938-6",
+   "title": "Circulating tumor cells: from new biological insights to clinical practice",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuyu Gu",
+    "Shiyou Wei",
+    "Xin Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401389125",
+   "doi": "10.1038/s41586-024-07769-3",
+   "title": "Prognostic genome and transcriptome signatures in colorectal cancers",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luís Nunes",
+    "Fuqiang Li",
+    "Meizhen Wu",
+    "Tian Luo",
+    "Klara Hammarström",
+    "Emma Lundin",
+    "Ingrid Ljuslinder",
+    "Artur Mezheyeuski",
+    "Per-Henrik D. Edqvist",
+    "Anna Löfgren‐Burström"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408303353",
+   "doi": "10.1016/j.molcel.2025.02.011",
+   "title": "The role of protein lactylation: A kaleidoscopic post-translational modification in cancer",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marta Iozzo",
+    "Elisa Pardella",
+    "Elisa Giannoni",
+    "Paola Chiarugi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413329672",
+   "doi": "10.1038/s41580-025-00876-7",
+   "title": "Biochemistry and regulation of histone lysine l-lactylation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xinlei Sheng",
+    "Hening Lin",
+    "Philip A. Cole",
+    "Yingming Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409644722",
+   "doi": "10.1016/j.drup.2025.101248",
+   "title": "Lactylation in cancer progression and drug resistance",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuxiu Sun",
+    "He Wang",
+    "Zhe Cui",
+    "Tingting Yu",
+    "Yuanming Song",
+    "Haolai Gao",
+    "Ruihong Tang",
+    "Xinlei Wang",
+    "Binru Li",
+    "Wenxin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404584317",
+   "doi": "10.1158/0008-5472.can-24-1412",
+   "title": "PTBP1 Lactylation Promotes Glioma Stem Cell Maintenance through PFKFB4-Driven Glycolysis",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zijian Zhou",
+    "Xianyong Yin",
+    "Hao Sun",
+    "Jiaze Lu",
+    "Yuming Li",
+    "Yang Fan",
+    "Peng Lv",
+    "Min Han",
+    "Jing Wu",
+    "Shengjie Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410634396",
+   "doi": "10.1186/s12943-025-02323-9",
+   "title": "Drug-induced tolerant persisters in tumor: mechanism, vulnerability and perspective implication for clinical treatment",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shujie Liu",
+    "Anfeng Jiang",
+    "Faqing Tang",
+    "Minghao Duan",
+    "Bin Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125108588",
+   "doi": "10.1186/s12943-026-02573-1",
+   "title": "Lactylation in cancer: molecular mechanisms and advances in clinical study",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiale Li",
+    "Changfeng Miao",
+    "Haijun Guo",
+    "Maximo Lin",
+    "Rui Chen",
+    "Jun Peng",
+    "Jiachong Wang",
+    "Chunhai Tang",
+    "Zigui Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7165206399",
+   "doi": "10.1016/j.ccell.2026.05.020",
+   "title": "Targeting TROP2 in drug-tolerant persister cells delays EGFR tyrosine kinase inhibitor resistance in non-small-cell lung cancer",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jun Liao",
+    "Wenxiu Yao",
+    "Yan Yu",
+    "Anlin Li",
+    "Jie Huang",
+    "Xingya Li",
+    "Longhua Sun",
+    "Yongchang Zhang",
+    "Yongsheng Wang",
+    "Xiujuan Qu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133313271",
+   "doi": "10.1186/s12943-026-02622-9",
+   "title": "Clonal dynamics shaped by diverse drug-tolerant persister states in melanoma resistance",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Haiyin Li",
+    "Yeqing Chen",
+    "Jessica Kaster",
+    "Maggie Dunne",
+    "Min Xiao",
+    "Ling Li",
+    "Monzy Thomas",
+    "Nazifa Promi",
+    "Dylan Fingerman",
+    "Gregory Schuyler Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398775618",
+   "doi": "10.1016/j.redox.2024.103207",
+   "title": "Redistribution of defective mitochondria-mediated dihydroorotate dehydrogenase imparts 5-fluorouracil resistance in colorectal cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuohui Dong",
+    "Mingguang Zhang",
+    "Zhiqiang Cheng",
+    "Xiang Zhang",
+    "Weili Liang",
+    "Songhan Li",
+    "Linchuan Li",
+    "Qian Xu",
+    "Siyi Song",
+    "Zitian Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404691212",
+   "doi": "10.1038/s41467-024-54460-2",
+   "title": "Modified FOLFOXIRI plus cetuximab versus bevacizumab in RAS wild-type metastatic colorectal cancer: a randomized phase II DEEPER trial",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manabu Shiozawa",
+    "Yu Sunakawa",
+    "Takanori Watanabe",
+    "Hirofumi Ota",
+    "Hisateru Yasui",
+    "Taichi Yabuno",
+    "Mitsuyoshi Tei",
+    "Mitsugu Kochi",
+    "Dai Manaka",
+    "Hisatsugu Ohori"
+   ]
+  }
+ ]
+}

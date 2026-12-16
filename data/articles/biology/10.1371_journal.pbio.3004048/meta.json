@@ -1,0 +1,3498 @@
+{
+ "doi": "10.1371/journal.pbio.3004048",
+ "key": "10.1371_journal.pbio.3004048",
+ "field": "biology",
+ "journal": "PLOS BIOLOGY",
+ "title": "The histone methyltransferase complex subunit RBBP5 serves as a central epigenetic regulator of proteostasis dynamics",
+ "publication_date": "2026-10-08",
+ "authors": [
+  "Syeda Kubra",
+  "Michelle Sun",
+  "William A. Dion",
+  "Yu Bian",
+  "Ahmet Catak",
+  "Hannah Luong",
+  "Haokun Wang",
+  "Yinghong Pan",
+  "Jia-Jun Liu",
+  "Aishwarya Ponna",
+  "Lijun Liu",
+  "Ian J. Sipula",
+  "Jianhua Luo",
+  "Michael J. Jurczak",
+  "Silvia Liu",
+  "Bokai Zhu"
+ ],
+ "openalex_id": "https://openalex.org/W7220939037",
+ "publisher": "Public Library of Science (PLoS)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13667922",
+ "words": 14256,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "pbio.3004048.ref001",
+   "text": "1. Labbadia J, Morimoto RI. The biology of proteostasis in aging and disease. Annu Rev Biochem. 2015;84:435–64. doi: 10.1146/annurev-biochem-060614-033955",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref002",
+   "text": "2. Buttgereit F, Brand MD. A hierarchy of ATP-consuming processes in mammalian cells. Biochem J. 1995;312 (Pt 1)(Pt 1):163–7. doi: 10.1042/bj3120163",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref003",
+   "text": "3. Zhao L, Ackerman SL. Endoplasmic reticulum stress in health and disease. Curr Opin Cell Biol. 2006;18(4):444–52. doi: 10.1016/j.ceb.2006.06.005",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref004",
+   "text": "4. Klaips CL, Jayaraj GG, Hartl FU. Pathways of cellular proteostasis in aging and disease. J Cell Biol. 2018;217(1):51–63. doi: 10.1083/jcb.201709072",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref005",
+   "text": "5. Martínez G, Duran-Aniotz C, Cabral-Miranda F, Vivar JP, Hetz C. Endoplasmic reticulum proteostasis impairment in aging. Aging Cell. 2017;16(4):615–23. doi: 10.1111/acel.12599",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref006",
+   "text": "6. Taylor RC, Hetz C. Mastering organismal aging through the endoplasmic reticulum proteostasis network. Aging Cell. 2020;19(11):e13265. doi: 10.1111/acel.13265",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref007",
+   "text": "7. Costa-Mattioli M, Walter P. The integrated stress response: From mechanism to disease. Science. 2020;368(6489):eaat5314. doi: 10.1126/science.aat5314",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref008",
+   "text": "8. Hetz C, Zhang K, Kaufman RJ. Mechanisms, regulation and functions of the unfolded protein response. Nat Rev Mol Cell Biol. 2020;21(8):421–38. doi: 10.1038/s41580-020-0250-z",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref009",
+   "text": "9. Richter K, Haslbeck M, Buchner J. The heat shock response: Life on the verge of death. Mol Cell. 2010;40(2):253–66. doi: 10.1016/j.molcel.2010.10.006",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref010",
+   "text": "10. Ron D, Walter P. Signal integration in the endoplasmic reticulum unfolded protein response. Nat Rev Mol Cell Biol. 2007;8(7):519–29. doi: 10.1038/nrm2199",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref011",
+   "text": "11. Balch WE, Morimoto RI, Dillin A, Kelly JW. Adapting proteostasis for disease intervention. Science. 2008;319(5865):916–9. doi: 10.1126/science.1141448",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref012",
+   "text": "12. Acosta-Alvear D, Harnoss JM, Walter P, Ashkenazi A. Homeostasis control in health and disease by the unfolded protein response. Nat Rev Mol Cell Biol. 2025;26(3):193–212. doi: 10.1038/s41580-024-00794-0",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref013",
+   "text": "13. Zhu B, Dacso CC, O’Malley BW. Unveiling “Musica Universalis” of the cell: A brief history of biological 12-hour rhythms. J Endocr Soc. 2018;2(7):727–52. doi: 10.1210/js.2018-00113",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref014",
+   "text": "14. Meng H, Gonzales NM, Lonard DM, Putluri N, Zhu B, Dacso CC, et al. XBP1 links the 12-hour clock to NAFLD and regulation of membrane fluidity and lipid homeostasis. Nat Commun. 2020;11(1):6215. doi: 10.1038/s41467-020-20028-z",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref015",
+   "text": "15. Ballance H, Zhu B. Revealing the hidden reality of the mammalian 12-h ultradian rhythms. Cell Mol Life Sci. 2021;78(7):3127–40. doi: 10.1007/s00018-020-03730-5",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref016",
+   "text": "16. Meng H, Gonzales NM, Jung SY, Lu Y, Putluri N, Zhu B, et al. Defining the mammalian coactivation of hepatic 12-h clock and lipid metabolism. Cell Rep. 2022;38(10):110491. doi: 10.1016/j.celrep.2022.110491",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref017",
+   "text": "17. Pan Y, Ballance H, Meng H, Gonzalez N, Kim S-M, Abdurehman L, et al. 12-h clock regulation of genetic information flow by XBP1s. PLoS Biol. 2020;18(1):e3000580. doi: 10.1371/journal.pbio.3000580",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref018",
+   "text": "18. Zhu B, Liu S, David NL, Dion W, Doshi NK, Siegel LB, et al. Evidence for ~12-h ultradian gene programs in humans. NPJ Biol Timing Sleep. 2024;1(1):4. doi: 10.1038/s44323-024-00005-1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref019",
+   "text": "19. Dion W, Zhu B. Basic research and opportunities for translational advancement in the field of mammalian ∼12-hour ultradian chronobiology. Front Physiol. 2024;15:1497836. doi: 10.3389/fphys.2024.1497836",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref020",
+   "text": "20. Matz-Soja M, Körner C, Ott F, Fischer J, Marbach-Breitrück E, Bergmann C, et al. Modeling the dynamics of hepatic metabolism: The predominance of 12-hour rhythmicity in metabolic adaptation. Cell Mol Life Sci. 2026;83(1):55. doi: 10.1007/s00018-025-06046-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref021",
+   "text": "21. Song J, Wang C, Li H, Wang T, Jiao X. Unveiling the 12-hour ultradian rhythm: biological foundations, mechanistic insights, and potential applications. Cell Biochem Funct. 2026;44(3):e70195. doi: 10.1002/cbf.70195",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref022",
+   "text": "22. Zhu B, Liu S. Preservation of ∼12-h ultradian rhythms of gene expression of mRNA and protein metabolism in the absence of canonical circadian clock. Front Physiol. 2023;14:1195001. doi: 10.3389/fphys.2023.1195001",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref023",
+   "text": "23. Zhu B. Decoding the function and regulation of the mammalian 12-h clock. J Mol Cell Biol. 2020;12(10):752–8. doi: 10.1093/jmcb/mjaa021",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref024",
+   "text": "24. Jiao X, Li Z. Temporal dynamics and composition of ocular surface microbiota in C57BL/6J mice: uncovering a 12 h ultradian rhythm. Front Cell Infect Microbiol. 2023;13:1244454. doi: 10.3389/fcimb.2023.1244454",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref025",
+   "text": "25. Dion W, Ballance H, Lee J, Pan Y, Irfan S, Edwards C, et al. Four-dimensional nuclear speckle phase separation dynamics regulate proteostasis. Sci Adv. 2022;8(1):eabl4150. doi: 10.1126/sciadv.abl4150",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref026",
+   "text": "26. Scott MR, Zong W, Ketchesin KD, Seney ML, Tseng GC, Zhu B, et al. Twelve-hour rhythms in transcript expression within the human dorsolateral prefrontal cortex are altered in schizophrenia. PLoS Biol. 2023;21(1):e3001688. doi: 10.1371/journal.pbio.3001688",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref027",
+   "text": "27. Chen L, Chen P, Xie Y, Guo J, Chen R, Guo Y, et al. Twelve-hour ultradian rhythmic reprogramming of gene expression in the human ovary during aging. J Assist Reprod Genet. 2025;42(2):545–61. doi: 10.1007/s10815-024-03339-8",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref028",
+   "text": "28. Asher G, Zhu B. Beyond circadian rhythms: Emerging roles of ultradian rhythms in control of liver functions. Hepatology. 2023;77(3):1022–35. doi: 10.1002/hep.32580",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref029",
+   "text": "29. Westermark PO, Herzel H. Mechanism for 12 hr rhythm generation by the circadian clock. Cell Rep. 2013;3(4):1228–38. doi: 10.1016/j.celrep.2013.03.013",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref030",
+   "text": "30. Zhu B, Zhang Q, Pan Y, Mace EM, York B, Antoulas AC, et al. A cell-autonomous mammalian 12 hr clock coordinates metabolic and stress rhythms. Cell metabolism. 2017;25(6):1305–19. e9.",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref031",
+   "text": "31. Cretenet G, Le Clech M, Gachon F. Circadian clock-coordinated 12 Hr period rhythmic activation of the IRE1alpha pathway controls lipid metabolism in mouse liver. Cell Metab. 2010;11(1):47–57. doi: 10.1016/j.cmet.2009.11.002",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref032",
+   "text": "32. Emery P, Gachon F. Biological rhythms: Living your life, one half-day at a time. NPJ Biol Timing Sleep. 2025;2(1):21. doi: 10.1038/s44323-025-00037-1",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref033",
+   "text": "33. Hughes ME, DiTacchio L, Hayes KR, Vollmers C, Pulivarthy S, Baggs JE, et al. Harmonics of circadian gene transcription in mammals. PLoS Genet. 2009;5(4):e1000442. doi: 10.1371/journal.pgen.1000442",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref034",
+   "text": "34. Unruh BA, Weidemann DE, Miao L, Kojima S. Coordination of rhythmic RNA synthesis and degradation orchestrates 24- and 12-h RNA expression patterns in mouse fibroblasts. Proc Natl Acad Sci U S A. 2024;121(7):e2314690121. doi: 10.1073/pnas.2314690121",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref035",
+   "text": "35. van der Veen DR, Gerkema MP. Unmasking ultradian rhythms in gene expression. FASEB J. 2017;31(2):743–50. doi: 10.1096/fj.201600872R",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref036",
+   "text": "36. Zhou D, López-Valiente RE, Mattar SG, Guan D. Noncanonical clock regulators control stress responses in digestive diseases. Trends Endocrinol Metab. 2026;37(5):454–65. doi: 10.1016/j.tem.2025.07.002",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref037",
+   "text": "37. Lago Solis B, Koch R, Nagoshi E. Circadian clock-independent ultradian rhythms in lipid metabolism in the Drosophila fat body. J Biol Chem. 2025;301(6):110245. doi: 10.1016/j.jbc.2025.110245",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref038",
+   "text": "38. Shilatifard A. The COMPASS family of histone H3K4 methylases: Mechanisms of regulation in development and disease pathogenesis. Annu Rev Biochem. 2012;81:65–95. doi: 10.1146/annurev-biochem-051710-134100",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref039",
+   "text": "39. Dasgupta S, Lonard DM, O’Malley BW. Nuclear receptor coactivators: Master regulators of human health and disease. Annu Rev Med. 2014;65:279–92. doi: 10.1146/annurev-med-051812-145316",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref040",
+   "text": "40. Roeder RG. Transcriptional regulation and the role of diverse coactivators in animal cells. FEBS Lett. 2005;579(4):909–15. doi: 10.1016/j.febslet.2004.12.007",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref041",
+   "text": "41. Spiegelman BM, Heinrich R. Biological control through regulated transcriptional coactivators. Cell. 2004;119(2):157–67. doi: 10.1016/j.cell.2004.09.037",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref042",
+   "text": "42. Koike N, Yoo S-H, Huang H-C, Kumar V, Lee C, Kim T-K, et al. Transcriptional architecture and chromatin landscape of the core circadian clock in mammals. Science. 2012;338(6105):349–54. doi: 10.1126/science.1226339",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref043",
+   "text": "43. Cornelissen G. Cosinor-based rhythmometry. Theor Biol Med Model. 2014;11:16. doi: 10.1186/1742-4682-11-16",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref044",
+   "text": "44. Takahashi Y, Westfield GH, Oleskie AN, Trievel RC, Shilatifard A, Skiniotis G. Structural analysis of the core COMPASS family of histone H3K4 methylases from yeast to human. Proc Natl Acad Sci U S A. 2011;108(51):20526–31. doi: 10.1073/pnas.1109360108",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref045",
+   "text": "45. Shilatifard A. The COMPASS family of histone H3K4 methylases: Mechanisms of regulation in development and disease pathogenesis. Annu Rev Biochem. 2012;81:65–95. doi: 10.1146/annurev-biochem-051710-134100",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref046",
+   "text": "46. Qu Q, Takahashi Y-H, Yang Y, Hu H, Zhang Y, Brunzelle JS, et al. Structure and conformational dynamics of a COMPASS histone H3K4 methyltransferase complex. Cell. 2018;174(5):1117-1126.e12. doi: 10.1016/j.cell.2018.07.020",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref047",
+   "text": "47. Hu S, Song A, Peng L, Tang N, Qiao Z, Wang Z, et al. H3K4me2/3 modulate the stability of RNA polymerase II pausing. Cell Res. 2023;33(5):403–6. doi: 10.1038/s41422-023-00794-3",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref048",
+   "text": "48. Wang H, Fan Z, Shliaha PV, Miele M, Hendrickson RC, Jiang X, et al. H3K4me3 regulates RNA polymerase II promoter-proximal pause-release. Nature. 2023;615(7951):339–48. doi: 10.1038/s41586-023-05780-8",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref049",
+   "text": "49. Qin Q, Fan J, Zheng R, Wan C, Mei S, Wu Q, et al. Lisa: inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data. Genome Biol. 2020;21(1):32. doi: 10.1186/s13059-020-1934-6",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref050",
+   "text": "50. Li Y, Han J, Zhang Y, Cao F, Liu Z, Li S, et al. Structural basis for activity regulation of MLL family methyltransferases. Nature. 2016;530(7591):447–52. doi: 10.1038/nature16952",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref051",
+   "text": "51. Ruthenburg AJ, Allis CD, Wysocka J. Methylation of lysine 4 on histone H3: intricacy of writing and reading a single epigenetic mark. Mol Cell. 2007;25(1):15–30. doi: 10.1016/j.molcel.2006.12.014",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref052",
+   "text": "52. Han J, Li T, Li Y, Li M, Wang X, Peng C, et al. The internal interaction in RBBP5 regulates assembly and activity of MLL1 methyltransferase complex. Nucleic Acids Res. 2019;47(19):10426–38. doi: 10.1093/nar/gkz819",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref053",
+   "text": "53. Antoulas AC, Zhu B, Zhang Q, York B, O’Malley BW, Dacso CC. A novel mathematical method for disclosing oscillations in gene transcription: A comparative study. PLoS One. 2018;13(9):e0198503. doi: 10.1371/journal.pone.0198503",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref054",
+   "text": "54. Otobe Y, Deki-Arima N, Xinyan S, Itabashi K, Kurabayashi N, Nakamura U, et al. A mouse circadian proteome atlas. Mol Cell. 2026;86(2):393-406.e3. doi: 10.1016/j.molcel.2025.12.020",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref055",
+   "text": "55. Thaben PF, Westermark PO. Detecting rhythms in time series with RAIN. J Biol Rhythms. 2014;29(6):391–400. doi: 10.1177/0748730414553029",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref056",
+   "text": "56. Zhu B, Liu S. Preservation of ∼12-h ultradian rhythms of gene expression of mRNA and protein metabolism in the absence of canonical circadian clock. Front Physiol. 2023;14:1195001. doi: 10.3389/fphys.2023.1195001",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref057",
+   "text": "57. Wu G, Anafi RC, Hughes ME, Kornacker K, Hogenesch JB. MetaCycle: An integrated R package to evaluate periodicity in large scale data. Bioinformatics. 2016;32(21):3351–3. doi: 10.1093/bioinformatics/btw405",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref058",
+   "text": "58. Zhang EE, Liu AC, Hirota T, Miraglia LJ, Welch G, Pongsawakul PY, et al. A genome-wide RNAi screen for modifiers of the circadian clock in human cells. Cell. 2009;139(1):199–210. doi: 10.1016/j.cell.2009.08.031",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref059",
+   "text": "59. Walter P, Ron D. The unfolded protein response: from stress pathway to homeostatic regulation. Science. 2011;334(6059):1081–6. doi: 10.1126/science.1209038",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref060",
+   "text": "60. Metcalf MG, Higuchi-Sanabria R, Garcia G, Tsui CK, Dillin A. Beyond the cell factory: Homeostatic regulation of and by the UPRER. Sci Adv. 2020;6(29):eabb9614. doi: 10.1126/sciadv.abb9614",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref061",
+   "text": "61. Wiseman RL, Mesgarzadeh JS, Hendershot LM. Reshaping endoplasmic reticulum quality control through the unfolded protein response. Mol Cell. 2022;82(8):1477–91. doi: 10.1016/j.molcel.2022.03.025",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref062",
+   "text": "62. So J-S. Roles of endoplasmic reticulum stress in immune responses. Mol Cells. 2018;41(8):705–16. doi: 10.14348/molcells.2018.0241",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref063",
+   "text": "63. Rutkowski DT, Wu J, Back S-H, Callaghan MU, Ferris SP, Iqbal J, et al. UPR pathways combine to prevent hepatic steatosis caused by ER stress-mediated suppression of transcriptional master regulators. Dev Cell. 2008;15(6):829–40. doi: 10.1016/j.devcel.2008.10.015",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref064",
+   "text": "64. Yan Z, Yan H, Ou H. Human thyroxine binding globulin (TBG) promoter directs efficient and sustaining transgene expression in liver-specific pattern. Gene. 2012;506(2):289–94. doi: 10.1016/j.gene.2012.07.009",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref065",
+   "text": "65. Zhou M, Tamburini I, Van C, Molendijk J, Nguyen CM, Chang IY-Y, et al. Leveraging inter-individual transcriptional correlation structure to infer discrete signaling mechanisms across metabolic tissues. Elife. 2024;12:RP88863. doi: 10.7554/eLife.88863",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref066",
+   "text": "66. Gates LA, Shi J, Rohira AD, Feng Q, Zhu B, Bedford MT, et al. Acetylation on histone H3 lysine 9 mediates a switch from transcription initiation to elongation. J Biol Chem. 2017;292(35):14456–72. doi: 10.1074/jbc.M117.802074",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref067",
+   "text": "67. Higa A, Taouji S, Lhomond S, Jensen D, Fernandez-Zapico ME, Simpson JC, et al. Endoplasmic reticulum stress-activated transcription factor ATF6α requires the disulfide isomerase PDIA5 to modulate chemoresistance. Mol Cell Biol. 2014;34(10):1839–49. doi: 10.1128/MCB.01484-13",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref068",
+   "text": "68. G G, Singh J. Dithiothreitol causes toxicity in C. elegans by modulating the methionine-homocysteine cycle. Elife. 2022;11:e76021. doi: 10.7554/eLife.76021",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref069",
+   "text": "69. Pakos-Zebrucka K, Koryga I, Mnich K, Ljujic M, Samali A, Gorman AM. The integrated stress response. EMBO Rep. 2016;17(10):1374–95. doi: 10.15252/embr.201642195",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref070",
+   "text": "70. Bjørkøy G, Lamark T, Pankiv S, Øvervatn A, Brech A, Johansen T. Monitoring autophagic degradation of p62/SQSTM1. Methods Enzymol. 2009;452:181–97. doi: 10.1016/s0076-6879(08)03612-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref071",
+   "text": "71. Liang JR, Lingeman E, Luong T, Ahmed S, Muhar M, Nguyen T, et al. A Genome-wide ER-phagy screen highlights key roles of mitochondrial metabolism and ER-resident UFMylation. Cell. 2020;180(6):1160-1177.e20. doi: 10.1016/j.cell.2020.02.017",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref072",
+   "text": "72. Liang JR, Lingeman E, Ahmed S, Corn JE. Atlastins remodel the endoplasmic reticulum for selective autophagy. J Cell Biol. 2018;217(10):3354–67. doi: 10.1083/jcb.201804185",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref073",
+   "text": "73. Wang H, Helin K. Roles of H3K4 methylation in biology and disease. Trends Cell Biol. 2025;35(2):115–28. doi: 10.1016/j.tcb.2024.06.001",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref074",
+   "text": "74. Santos-Barriopedro I, van Mierlo G, Vermeulen M. Off-the-shelf proximity biotinylation for interaction proteomics. Nat Commun. 2021;12(1):5015. doi: 10.1038/s41467-021-25338-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref075",
+   "text": "75. Hodges C, Kirkland JG, Crabtree GR. The Many Roles of BAF (mSWI/SNF) and PBAF complexes in cancer. Cold Spring Harb Perspect Med. 2016;6(8):a026930. doi: 10.1101/cshperspect.a026930",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref076",
+   "text": "76. Masri S, Kinouchi K, Sassone-Corsi P. Circadian clocks, epigenetics, and cancer. Curr Opin Oncol. 2015;27(1):50–6. doi: 10.1097/CCO.0000000000000153",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref077",
+   "text": "77. Takahashi JS. Transcriptional architecture of the mammalian circadian clock. Nat Rev Genet. 2017;18(3):164–79. doi: 10.1038/nrg.2016.150",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref078",
+   "text": "78. Nakahata Y, Kaluzova M, Grimaldi B, Sahar S, Hirayama J, Chen D. The NAD-dependent deacetylase SIRT1 modulates CLOCK-mediated chromatin remodeling and circadian control. Cell. 2008;134(2):329–40. doi: 10.1016/j.cell.2008.07.002",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref079",
+   "text": "79. Aguilar-Arnal L, Sassone-Corsi P. Chromatin landscape and circadian dynamics: Spatial and temporal organization of clock transcription. Proc Natl Acad Sci U S A. 2015;112(22):6863–70. doi: 10.1073/pnas.1411264111",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref080",
+   "text": "80. Zhu B, Gates LA, Stashi E, Dasgupta S, Gonzales N, Dean A, et al. Coactivator-dependent oscillation of chromatin accessibility dictates circadian gene amplitude via REV-ERB loading. Mol Cell. 2015;60(5):769–83. doi: 10.1016/j.molcel.2015.10.024",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref081",
+   "text": "81. Stashi E, Lanz RB, Mao J, Michailidis G, Zhu B, Kettner NM, et al. SRC-2 is an essential coactivator for orchestrating metabolism and circadian rhythm. Cell Rep. 2014;6(4):633–45. doi: 10.1016/j.celrep.2014.01.027",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref082",
+   "text": "82. Doi M, Hirayama J, Sassone-Corsi P. Circadian regulator CLOCK is a histone acetyltransferase. Cell. 2006;125(3):497–508. doi: 10.1016/j.cell.2006.03.033",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref083",
+   "text": "83. Feng D, Liu T, Sun Z, Bugge A, Mullican SE, Alenghat T, et al. A circadian rhythm orchestrated by histone deacetylase 3 controls hepatic lipid metabolism. Science. 2011;331(6022):1315–9. doi: 10.1126/science.1198125",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref084",
+   "text": "84. Alenghat T, Meyers K, Mullican SE, Leitner K, Adeniji-Adele A, Avila J, et al. Nuclear receptor corepressor and histone deacetylase 3 govern circadian metabolic physiology. Nature. 2008;456(7224):997–1000. doi: 10.1038/nature07541",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref085",
+   "text": "85. Chen Y-JC, Koutelou E, Dent SYR. Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function. Mol Cell. 2022;82(4):716–27. doi: 10.1016/j.molcel.2021.12.004",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref086",
+   "text": "86. Gates LA, Shi J, Rohira AD, Feng Q, Zhu B, Bedford MT, et al. Acetylation on histone H3 lysine 9 mediates a switch from transcription initiation to elongation. J Biol Chem. 2017;292(35):14456–72. doi: 10.1074/jbc.M117.802074",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref087",
+   "text": "87. Gates LA, Foulds CE, O’Malley BW. Histone marks in the “Driver’s Seat”: Functional roles in steering the transcription cycle. Trends Biochem Sci. 2017;42(12):977–89. doi: 10.1016/j.tibs.2017.10.004",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref088",
+   "text": "88. Policarpi C, Munafò M, Tsagkris S, Carlini V, Hackett JA. Systematic epigenome editing captures the context-dependent instructive function of chromatin modifications. Nat Genet. 2024;56(6):1168–80. doi: 10.1038/s41588-024-01706-w",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref089",
+   "text": "89. Mazina MY, Nikolenko YV, Krasnov AN, Vorobyeva NE. SWI/SNF protein complexes participate in the initiation and elongation stages of Drosophila hsp70 gene transcription. Genetika. 2016;52(2):164–9. doi: 10.1134/s1022795416010105",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref090",
+   "text": "90. Schwabish MA, Struhl K. The Swi/Snf complex is important for histone eviction during transcriptional activation and RNA polymerase II elongation in vivo. Mol Cell Biol. 2007;27(20):6987–95. doi: 10.1128/MCB.00717-07",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref091",
+   "text": "91. Cenik BK, Shilatifard A. COMPASS and SWI/SNF complexes in development and disease. Nat Rev Genet. 2021;22(1):38–58. doi: 10.1038/s41576-020-0278-0",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref092",
+   "text": "92. Huang Y, Jay KL, Yen-Wen Huang A, Wan J, Jangam SV, Chorin O, et al. Loss-of-function in RBBP5 results in a syndromic neurodevelopmental disorder associated with microcephaly. Genet Med. 2024;26(11):101218. doi: 10.1016/j.gim.2024.101218",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref093",
+   "text": "93. Zhu B. Logic of the temporal compartmentalization of the hepatic metabolic cycle. Physiology (Bethesda). 2022;37(5):0. doi: 10.1152/physiol.00003.2022",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref094",
+   "text": "94. Zhang L, Zhang Y, Chen Y, Gholamalamdari O, Wang Y, Ma J, et al. TSA-seq reveals a largely conserved genome organization relative to nuclear speckles with small position changes tightly correlated with gene expression changes. Genome Res. 2021;31(2):251–64. doi: 10.1101/gr.266239.120",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref095",
+   "text": "95. Wu J, Xiao Y, Liu Y, Wen L, Jin C, Liu S, et al. Dynamics of RNA localization to nuclear speckles are connected to splicing efficiency. Sci Adv. 2024;10(42):eadp7727. doi: 10.1126/sciadv.adp7727",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref096",
+   "text": "96. Dion W, Tao Y, Chambers M, Zhao S, Arbuckle RK, Sun M, et al. SON-dependent nuclear speckle rehabilitation alleviates proteinopathies. Nat Commun. 2025;16(1):7065. doi: 10.1038/s41467-025-62242-7",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref097",
+   "text": "97. Chen X, Zhu B. Decoding the functions of nuclear speckles in neurodegeneration. Trends Neurosci. 2026;49(4):292–305. doi: 10.1016/j.tins.2026.01.010",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref098",
+   "text": "98. Wulansari N, Darsono WHW, Woo H-J, Chang M-Y, Kim J, Bae E-J, et al. Neurodevelopmental defects and neurodegenerative phenotypes in human brain organoids carrying Parkinson’s disease-linked DNAJC6 mutations. Sci Adv. 2021;7(8):eabb1540. doi: 10.1126/sciadv.abb1540",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref099",
+   "text": "99. Quadros RM, Miura H, Harms DW, Akatsuka H, Sato T, Aida T, et al. Easi-CRISPR: a robust method for one-step generation of mice carrying conditional and insertion alleles using long ssDNA donors and CRISPR ribonucleoproteins. Genome Biol. 2017;18(1):92. doi: 10.1186/s13059-017-1220-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref100",
+   "text": "100. Pelletier S, Gingras S, Green DR. Mouse genome engineering via CRISPR-Cas9 for study of immune function. Immunity. 2015;42(1):18–27. doi: 10.1016/j.immuni.2015.01.004",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref101",
+   "text": "101. Xu J. Preparation, culture, and immortalization of mouse embryonic fibroblasts. Curr Protoc Mol Biol. 2005. p. Unit 28.1. doi: 10.1002/0471142727.mb2801s70",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref102",
+   "text": "102. Malovannaya A, Lanz RB, Jung SY, Bulynko Y, Le NT, Chan DW, et al. Analysis of the human endogenous coregulator complexome. Cell. 2011;145(5):787–99. doi: 10.1016/j.cell.2011.05.006",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref103",
+   "text": "103. Bolger AM, Lohse M, Usadel B. Trimmomatic: A flexible trimmer for Illumina sequence data. Bioinformatics. 2014;30(15):2114–20. doi: 10.1093/bioinformatics/btu170",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref104",
+   "text": "104. Kim D, Langmead B, Salzberg SL. HISAT: A fast spliced aligner with low memory requirements. Nat Methods. 2015;12(4):357–60. doi: 10.1038/nmeth.3317",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref105",
+   "text": "105. Liu S, Obert C, Yu Y-P, Zhao J, Ren B-G, Liu J-J, et al. Utility analyses of AVITI sequencing chemistry. BMC Genomics. 2024;25(1):778. doi: 10.1186/s12864-024-10686-4",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref106",
+   "text": "106. Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, et al. STAR: Ultrafast universal RNA-seq aligner. Bioinformatics. 2013;29(1):15–21. doi: 10.1093/bioinformatics/bts635",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref107",
+   "text": "107. Trapnell C, Williams BA, Pertea G, Mortazavi A, Kwan G, van Baren MJ, et al. Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation. Nat Biotechnol. 2010;28(5):511–5. doi: 10.1038/nbt.1621",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref108",
+   "text": "108. Ge SX, Son EW, Yao R. iDEP: An integrated web application for differential expression and pathway analysis of RNA-Seq data. BMC Bioinformatics. 2018;19(1):534. doi: 10.1186/s12859-018-2486-6",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref109",
+   "text": "109. Ramírez F, Ryan DP, Grüning B, Bhardwaj V, Kilpert F, Richter AS, et al. deepTools2: A next generation web server for deep-sequencing data analysis. Nucleic Acids Res. 2016;44(W1):W160-5. doi: 10.1093/nar/gkw257",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref110",
+   "text": "110. Huang DW, Sherman BT, Lempicki RA. Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources. Nat Protoc. 2009;4(1):44–57. doi: 10.1038/nprot.2008.211",
+   "doi": ""
+  },
+  {
+   "id": "pbio.3004048.ref111",
+   "text": "111. He HH, Meyer CA, Shin H, Bailey ST, Wei G, Wang Q, et al. Nucleosome dynamics define transcriptional enhancers. Nat Genet. 2010;42(4):343–7. doi: 10.1038/ng.545",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "pbio.3004048.ref001",
+   "doi": "10.1146/annurev-biochem-060614-033955",
+   "author": "J Labbadia",
+   "year": "2015",
+   "title": "The biology of proteostasis in aging and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "pbio.3004048.ref002",
+   "doi": "10.1042/bj3120163",
+   "author": "F Buttgereit",
+   "year": "1995",
+   "title": "A hierarchy of ATP-consuming processes in mammalian cells",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "pbio.3004048.ref003",
+   "doi": "10.1016/j.ceb.2006.06.005",
+   "author": "L Zhao",
+   "year": "2006",
+   "title": "Endoplasmic reticulum stress in health and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "pbio.3004048.ref004",
+   "doi": "10.1083/jcb.201709072",
+   "author": "CL Klaips",
+   "year": "2018",
+   "title": "Pathways of cellular proteostasis in aging and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "pbio.3004048.ref005",
+   "doi": "10.1111/acel.12599",
+   "author": "G Martínez",
+   "year": "2017",
+   "title": "Endoplasmic reticulum proteostasis impairment in aging",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "pbio.3004048.ref006",
+   "doi": "10.1111/acel.13265",
+   "author": "RC Taylor",
+   "year": "2020",
+   "title": "Mastering organismal aging through the endoplasmic reticulum proteostasis network",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "pbio.3004048.ref007",
+   "doi": "10.1126/science.aat5314",
+   "author": "M Costa-Mattioli",
+   "year": "2020",
+   "title": "The integrated stress response: From mechanism to disease",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "pbio.3004048.ref008",
+   "doi": "10.1038/s41580-020-0250-z",
+   "author": "C Hetz",
+   "year": "2020",
+   "title": "Mechanisms, regulation and functions of the unfolded protein response",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "pbio.3004048.ref009",
+   "doi": "10.1016/j.molcel.2010.10.006",
+   "author": "K Richter",
+   "year": "2010",
+   "title": "The heat shock response: Life on the verge of death",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "pbio.3004048.ref010",
+   "doi": "10.1038/nrm2199",
+   "author": "D Ron",
+   "year": "2007",
+   "title": "Signal integration in the endoplasmic reticulum unfolded protein response",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "pbio.3004048.ref011",
+   "doi": "10.1126/science.1141448",
+   "author": "WE Balch",
+   "year": "2008",
+   "title": "Adapting proteostasis for disease intervention",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "pbio.3004048.ref012",
+   "doi": "10.1038/s41580-024-00794-0",
+   "author": "D Acosta-Alvear",
+   "year": "2025",
+   "title": "Homeostasis control in health and disease by the unfolded protein response",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "pbio.3004048.ref013",
+   "doi": "10.1210/js.2018-00113",
+   "author": "B Zhu",
+   "year": "2018",
+   "title": "Unveiling “Musica Universalis” of the cell: A brief history of biological 12-hour rhythms",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "pbio.3004048.ref014",
+   "doi": "10.1038/s41467-020-20028-z",
+   "author": "H Meng",
+   "year": "2020",
+   "title": "XBP1 links the 12-hour clock to NAFLD and regulation of membrane fluidity and lipid homeostasis",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "pbio.3004048.ref015",
+   "doi": "10.1007/s00018-020-03730-5",
+   "author": "H Ballance",
+   "year": "2021",
+   "title": "Revealing the hidden reality of the mammalian 12-h ultradian rhythms",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "pbio.3004048.ref016",
+   "doi": "10.1016/j.celrep.2022.110491",
+   "author": "H Meng",
+   "year": "2022",
+   "title": "Defining the mammalian coactivation of hepatic 12-h clock and lipid metabolism",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "pbio.3004048.ref017",
+   "doi": "",
+   "author": "Y Pan",
+   "year": "2020",
+   "title": "12-h clock regulation of genetic information flow by XBP1s",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "pbio.3004048.ref018",
+   "doi": "10.1038/s44323-024-00005-1",
+   "author": "B Zhu",
+   "year": "2024",
+   "title": "Evidence for ~12-h ultradian gene programs in humans",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "pbio.3004048.ref019",
+   "doi": "10.3389/fphys.2024.1497836",
+   "author": "W Dion",
+   "year": "2024",
+   "title": "Basic research and opportunities for translational advancement in the field of mammalian ∼12-hour ultradian chronobiology",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "pbio.3004048.ref020",
+   "doi": "10.1007/s00018-025-06046-4",
+   "author": "M Matz-Soja",
+   "year": "2026",
+   "title": "Modeling the dynamics of hepatic metabolism: The predominance of 12-hour rhythmicity in metabolic adaptation",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "pbio.3004048.ref021",
+   "doi": "10.1002/cbf.70195",
+   "author": "J Song",
+   "year": "2026",
+   "title": "Unveiling the 12-hour ultradian rhythm: biological foundations, mechanistic insights, and potential applications",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "pbio.3004048.ref022",
+   "doi": "10.3389/fphys.2023.1195001",
+   "author": "B Zhu",
+   "year": "2023",
+   "title": "Preservation of ∼12-h ultradian rhythms of gene expression of mRNA and protein metabolism in the absence of canonical circadian clock",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "pbio.3004048.ref023",
+   "doi": "10.1093/jmcb/mjaa021",
+   "author": "B Zhu",
+   "year": "2020",
+   "title": "Decoding the function and regulation of the mammalian 12-h clock",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "pbio.3004048.ref024",
+   "doi": "10.3389/fcimb.2023.1244454",
+   "author": "X Jiao",
+   "year": "2023",
+   "title": "Temporal dynamics and composition of ocular surface microbiota in C57BL/6J mice: uncovering a 12 h ultradian rhythm",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "pbio.3004048.ref025",
+   "doi": "10.1126/sciadv.abl4150",
+   "author": "W Dion",
+   "year": "2022",
+   "title": "Four-dimensional nuclear speckle phase separation dynamics regulate proteostasis",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "pbio.3004048.ref026",
+   "doi": "10.1371/journal.pbio.3001688",
+   "author": "MR Scott",
+   "year": "2023",
+   "title": "Twelve-hour rhythms in transcript expression within the human dorsolateral prefrontal cortex are altered in schizophrenia",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "pbio.3004048.ref027",
+   "doi": "10.1007/s10815-024-03339-8",
+   "author": "L Chen",
+   "year": "2025",
+   "title": "Twelve-hour ultradian rhythmic reprogramming of gene expression in the human ovary during aging",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "pbio.3004048.ref028",
+   "doi": "10.1002/hep.32580",
+   "author": "G Asher",
+   "year": "2023",
+   "title": "Beyond circadian rhythms: Emerging roles of ultradian rhythms in control of liver functions",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "pbio.3004048.ref029",
+   "doi": "10.1016/j.celrep.2013.03.013",
+   "author": "PO Westermark",
+   "year": "2013",
+   "title": "Mechanism for 12 hr rhythm generation by the circadian clock",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "pbio.3004048.ref030",
+   "doi": "10.1016/j.cmet.2017.05.004",
+   "author": "B Zhu",
+   "year": "2017",
+   "title": "A cell-autonomous mammalian 12 hr clock coordinates metabolic and stress rhythms",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "pbio.3004048.ref031",
+   "doi": "10.1016/j.cmet.2009.11.002",
+   "author": "G Cretenet",
+   "year": "2010",
+   "title": "Circadian clock-coordinated 12 Hr period rhythmic activation of the IRE1alpha pathway controls lipid metabolism in mouse liver",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "pbio.3004048.ref032",
+   "doi": "10.1038/s44323-025-00037-1",
+   "author": "P Emery",
+   "year": "2025",
+   "title": "Biological rhythms: Living your life, one half-day at a time",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "pbio.3004048.ref033",
+   "doi": "10.1371/journal.pgen.1000442",
+   "author": "ME Hughes",
+   "year": "2009",
+   "title": "Harmonics of circadian gene transcription in mammals",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "pbio.3004048.ref034",
+   "doi": "10.1073/pnas.2314690121",
+   "author": "BA Unruh",
+   "year": "2024",
+   "title": "Coordination of rhythmic RNA synthesis and degradation orchestrates 24- and 12-h RNA expression patterns in mouse fibroblasts",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "pbio.3004048.ref035",
+   "doi": "10.1096/fj.201600872r",
+   "author": "DR van der Veen",
+   "year": "2017",
+   "title": "Unmasking ultradian rhythms in gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "pbio.3004048.ref036",
+   "doi": "10.1016/j.tem.2025.07.002",
+   "author": "D Zhou",
+   "year": "2026",
+   "title": "Noncanonical clock regulators control stress responses in digestive diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "pbio.3004048.ref037",
+   "doi": "10.1016/j.jbc.2025.110245",
+   "author": "B Lago Solis",
+   "year": "2025",
+   "title": "Circadian clock-independent ultradian rhythms in lipid metabolism in the Drosophila fat body",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "pbio.3004048.ref038",
+   "doi": "10.1146/annurev-biochem-051710-134100",
+   "author": "A Shilatifard",
+   "year": "2012",
+   "title": "The COMPASS family of histone H3K4 methylases: Mechanisms of regulation in development and disease pathogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "pbio.3004048.ref039",
+   "doi": "10.1146/annurev-med-051812-145316",
+   "author": "S Dasgupta",
+   "year": "2014",
+   "title": "Nuclear receptor coactivators: Master regulators of human health and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "pbio.3004048.ref040",
+   "doi": "10.1016/j.febslet.2004.12.007",
+   "author": "RG Roeder",
+   "year": "2005",
+   "title": "Transcriptional regulation and the role of diverse coactivators in animal cells",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "pbio.3004048.ref041",
+   "doi": "10.1016/j.cell.2004.09.037",
+   "author": "BM Spiegelman",
+   "year": "2004",
+   "title": "Biological control through regulated transcriptional coactivators",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "pbio.3004048.ref042",
+   "doi": "10.1126/science.1226339",
+   "author": "N Koike",
+   "year": "2012",
+   "title": "Transcriptional architecture and chromatin landscape of the core circadian clock in mammals",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "pbio.3004048.ref043",
+   "doi": "10.1186/1742-4682-11-16",
+   "author": "G Cornelissen",
+   "year": "2014",
+   "title": "Cosinor-based rhythmometry",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "pbio.3004048.ref044",
+   "doi": "10.1073/pnas.1109360108",
+   "author": "Y Takahashi",
+   "year": "2011",
+   "title": "Structural analysis of the core COMPASS family of histone H3K4 methylases from yeast to human",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "pbio.3004048.ref045",
+   "doi": "10.1146/annurev-biochem-051710-134100",
+   "author": "A Shilatifard",
+   "year": "2012",
+   "title": "The COMPASS family of histone H3K4 methylases: Mechanisms of regulation in development and disease pathogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "pbio.3004048.ref046",
+   "doi": "",
+   "author": "Q Qu",
+   "year": "2018",
+   "title": "Structure and conformational dynamics of a COMPASS histone H3K4 methyltransferase complex",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "pbio.3004048.ref047",
+   "doi": "10.1038/s41422-023-00794-3",
+   "author": "S Hu",
+   "year": "2023",
+   "title": "H3K4me2/3 modulate the stability of RNA polymerase II pausing",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "pbio.3004048.ref048",
+   "doi": "10.1038/s41586-023-05780-8",
+   "author": "H Wang",
+   "year": "2023",
+   "title": "H3K4me3 regulates RNA polymerase II promoter-proximal pause-release",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "pbio.3004048.ref049",
+   "doi": "10.1186/s13059-020-1934-6",
+   "author": "Q Qin",
+   "year": "2020",
+   "title": "Lisa: inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "pbio.3004048.ref050",
+   "doi": "10.1038/nature16952",
+   "author": "Y Li",
+   "year": "2016",
+   "title": "Structural basis for activity regulation of MLL family methyltransferases",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "pbio.3004048.ref051",
+   "doi": "10.1016/j.molcel.2006.12.014",
+   "author": "AJ Ruthenburg",
+   "year": "2007",
+   "title": "Methylation of lysine 4 on histone H3: intricacy of writing and reading a single epigenetic mark",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "pbio.3004048.ref052",
+   "doi": "10.1093/nar/gkz819",
+   "author": "J Han",
+   "year": "2019",
+   "title": "The internal interaction in RBBP5 regulates assembly and activity of MLL1 methyltransferase complex",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "pbio.3004048.ref053",
+   "doi": "10.1371/journal.pone.0198503",
+   "author": "AC Antoulas",
+   "year": "2018",
+   "title": "A novel mathematical method for disclosing oscillations in gene transcription: A comparative study",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "pbio.3004048.ref054",
+   "doi": "10.1016/j.molcel.2025.12.020",
+   "author": "Y Otobe",
+   "year": "2026",
+   "title": "A mouse circadian proteome atlas",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "pbio.3004048.ref055",
+   "doi": "10.1177/0748730414553029",
+   "author": "PF Thaben",
+   "year": "2014",
+   "title": "Detecting rhythms in time series with RAIN",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "pbio.3004048.ref056",
+   "doi": "10.3389/fphys.2023.1195001",
+   "author": "B Zhu",
+   "year": "2023",
+   "title": "Preservation of ∼12-h ultradian rhythms of gene expression of mRNA and protein metabolism in the absence of canonical circadian clock",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "pbio.3004048.ref057",
+   "doi": "10.1093/bioinformatics/btw405",
+   "author": "G Wu",
+   "year": "2016",
+   "title": "MetaCycle: An integrated R package to evaluate periodicity in large scale data",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "pbio.3004048.ref058",
+   "doi": "10.1016/j.cell.2009.08.031",
+   "author": "EE Zhang",
+   "year": "2009",
+   "title": "A genome-wide RNAi screen for modifiers of the circadian clock in human cells",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "pbio.3004048.ref059",
+   "doi": "10.1126/science.1209038",
+   "author": "P Walter",
+   "year": "2011",
+   "title": "The unfolded protein response: from stress pathway to homeostatic regulation",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "pbio.3004048.ref060",
+   "doi": "10.1126/sciadv.abb9614",
+   "author": "MG Metcalf",
+   "year": "2020",
+   "title": "Beyond the cell factory: Homeostatic regulation of and by the UPRER",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "pbio.3004048.ref061",
+   "doi": "10.1016/j.molcel.2022.03.025",
+   "author": "RL Wiseman",
+   "year": "2022",
+   "title": "Reshaping endoplasmic reticulum quality control through the unfolded protein response",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "pbio.3004048.ref062",
+   "doi": "",
+   "author": "J-S So",
+   "year": "2018",
+   "title": "Roles of endoplasmic reticulum stress in immune responses",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "pbio.3004048.ref063",
+   "doi": "10.1016/j.devcel.2008.10.015",
+   "author": "DT Rutkowski",
+   "year": "2008",
+   "title": "UPR pathways combine to prevent hepatic steatosis caused by ER stress-mediated suppression of transcriptional master regulators",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "pbio.3004048.ref064",
+   "doi": "10.1016/j.gene.2012.07.009",
+   "author": "Z Yan",
+   "year": "2012",
+   "title": "Human thyroxine binding globulin (TBG) promoter directs efficient and sustaining transgene expression in liver-specific pattern",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "pbio.3004048.ref065",
+   "doi": "10.7554/elife.88863.3",
+   "author": "M Zhou",
+   "year": "2024",
+   "title": "Leveraging inter-individual transcriptional correlation structure to infer discrete signaling mechanisms across metabolic tissues",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "pbio.3004048.ref066",
+   "doi": "10.1074/jbc.m117.802074",
+   "author": "LA Gates",
+   "year": "2017",
+   "title": "Acetylation on histone H3 lysine 9 mediates a switch from transcription initiation to elongation",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "pbio.3004048.ref067",
+   "doi": "10.1128/mcb.01484-13",
+   "author": "A Higa",
+   "year": "2014",
+   "title": "Endoplasmic reticulum stress-activated transcription factor ATF6α requires the disulfide isomerase PDIA5 to modulate chemoresistance",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "pbio.3004048.ref068",
+   "doi": "",
+   "author": "G G",
+   "year": "2022",
+   "title": "Dithiothreitol causes toxicity in C. elegans by modulating the methionine-homocysteine cycle",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "pbio.3004048.ref069",
+   "doi": "10.15252/embr.201642195",
+   "author": "K Pakos-Zebrucka",
+   "year": "2016",
+   "title": "The integrated stress response",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "pbio.3004048.ref070",
+   "doi": "10.1016/s0076-6879(08)03612-4",
+   "author": "G Bjørkøy",
+   "year": "2009",
+   "title": "Monitoring autophagic degradation of p62/SQSTM1",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "pbio.3004048.ref071",
+   "doi": "10.1016/j.cell.2020.02.017",
+   "author": "JR Liang",
+   "year": "2020",
+   "title": "A Genome-wide ER-phagy screen highlights key roles of mitochondrial metabolism and ER-resident UFMylation",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "pbio.3004048.ref072",
+   "doi": "10.1083/jcb.201804185",
+   "author": "JR Liang",
+   "year": "2018",
+   "title": "Atlastins remodel the endoplasmic reticulum for selective autophagy",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "pbio.3004048.ref073",
+   "doi": "10.1016/j.tcb.2024.06.001",
+   "author": "H Wang",
+   "year": "2025",
+   "title": "Roles of H3K4 methylation in biology and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "pbio.3004048.ref074",
+   "doi": "10.1038/s41467-021-25338-4",
+   "author": "I Santos-Barriopedro",
+   "year": "2021",
+   "title": "Off-the-shelf proximity biotinylation for interaction proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "pbio.3004048.ref075",
+   "doi": "10.1101/cshperspect.a026930",
+   "author": "C Hodges",
+   "year": "2016",
+   "title": "The Many Roles of BAF (mSWI/SNF) and PBAF complexes in cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "pbio.3004048.ref076",
+   "doi": "10.1097/cco.0000000000000153",
+   "author": "S Masri",
+   "year": "2015",
+   "title": "Circadian clocks, epigenetics, and cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "pbio.3004048.ref077",
+   "doi": "10.1038/nrg.2016.150",
+   "author": "JS Takahashi",
+   "year": "2017",
+   "title": "Transcriptional architecture of the mammalian circadian clock",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "pbio.3004048.ref078",
+   "doi": "10.1016/j.cell.2008.07.002",
+   "author": "Y Nakahata",
+   "year": "2008",
+   "title": "The NAD-dependent deacetylase SIRT1 modulates CLOCK-mediated chromatin remodeling and circadian control",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "pbio.3004048.ref079",
+   "doi": "10.1073/pnas.1411264111",
+   "author": "L Aguilar-Arnal",
+   "year": "2015",
+   "title": "Chromatin landscape and circadian dynamics: Spatial and temporal organization of clock transcription",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "pbio.3004048.ref080",
+   "doi": "10.1016/j.molcel.2015.10.024",
+   "author": "B Zhu",
+   "year": "2015",
+   "title": "Coactivator-dependent oscillation of chromatin accessibility dictates circadian gene amplitude via REV-ERB loading",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "pbio.3004048.ref081",
+   "doi": "10.1016/j.celrep.2014.01.027",
+   "author": "E Stashi",
+   "year": "2014",
+   "title": "SRC-2 is an essential coactivator for orchestrating metabolism and circadian rhythm",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "pbio.3004048.ref082",
+   "doi": "10.1016/j.cell.2006.03.033",
+   "author": "M Doi",
+   "year": "2006",
+   "title": "Circadian regulator CLOCK is a histone acetyltransferase",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "pbio.3004048.ref083",
+   "doi": "10.1126/science.1198125",
+   "author": "D Feng",
+   "year": "2011",
+   "title": "A circadian rhythm orchestrated by histone deacetylase 3 controls hepatic lipid metabolism",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "pbio.3004048.ref084",
+   "doi": "10.1038/nature07541",
+   "author": "T Alenghat",
+   "year": "2008",
+   "title": "Nuclear receptor corepressor and histone deacetylase 3 govern circadian metabolic physiology",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "pbio.3004048.ref085",
+   "doi": "10.1016/j.molcel.2021.12.004",
+   "author": "Y-JC Chen",
+   "year": "2022",
+   "title": "Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function",
+   "unstructured": ""
+  },
+  {
+   "n": 86,
+   "key": "pbio.3004048.ref086",
+   "doi": "10.1074/jbc.m117.802074",
+   "author": "LA Gates",
+   "year": "2017",
+   "title": "Acetylation on histone H3 lysine 9 mediates a switch from transcription initiation to elongation",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "pbio.3004048.ref087",
+   "doi": "10.1016/j.tibs.2017.10.004",
+   "author": "LA Gates",
+   "year": "2017",
+   "title": "Histone marks in the “Driver’s Seat”: Functional roles in steering the transcription cycle",
+   "unstructured": ""
+  },
+  {
+   "n": 88,
+   "key": "pbio.3004048.ref088",
+   "doi": "10.1038/s41588-024-01706-w",
+   "author": "C Policarpi",
+   "year": "2024",
+   "title": "Systematic epigenome editing captures the context-dependent instructive function of chromatin modifications",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "pbio.3004048.ref089",
+   "doi": "",
+   "author": "MY Mazina",
+   "year": "2016",
+   "title": "SWI/SNF protein complexes participate in the initiation and elongation stages of Drosophila hsp70 gene transcription",
+   "unstructured": ""
+  },
+  {
+   "n": 90,
+   "key": "pbio.3004048.ref090",
+   "doi": "10.1128/mcb.00717-07",
+   "author": "MA Schwabish",
+   "year": "2007",
+   "title": "The Swi/Snf complex is important for histone eviction during transcriptional activation and RNA polymerase II elongation in vivo",
+   "unstructured": ""
+  },
+  {
+   "n": 91,
+   "key": "pbio.3004048.ref091",
+   "doi": "10.1038/s41576-020-0278-0",
+   "author": "BK Cenik",
+   "year": "2021",
+   "title": "COMPASS and SWI/SNF complexes in development and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 92,
+   "key": "pbio.3004048.ref092",
+   "doi": "10.1016/j.gim.2024.101218",
+   "author": "Y Huang",
+   "year": "2024",
+   "title": "Loss-of-function in RBBP5 results in a syndromic neurodevelopmental disorder associated with microcephaly",
+   "unstructured": ""
+  },
+  {
+   "n": 93,
+   "key": "pbio.3004048.ref093",
+   "doi": "",
+   "author": "B Zhu",
+   "year": "2022",
+   "title": "Logic of the temporal compartmentalization of the hepatic metabolic cycle",
+   "unstructured": ""
+  },
+  {
+   "n": 94,
+   "key": "pbio.3004048.ref094",
+   "doi": "10.1101/gr.266239.120",
+   "author": "L Zhang",
+   "year": "2021",
+   "title": "TSA-seq reveals a largely conserved genome organization relative to nuclear speckles with small position changes tightly correlated with gene expression changes",
+   "unstructured": ""
+  },
+  {
+   "n": 95,
+   "key": "pbio.3004048.ref095",
+   "doi": "",
+   "author": "J Wu",
+   "year": "2024",
+   "title": "Dynamics of RNA localization to nuclear speckles are connected to splicing efficiency",
+   "unstructured": ""
+  },
+  {
+   "n": 96,
+   "key": "pbio.3004048.ref096",
+   "doi": "10.1038/s41467-025-62242-7",
+   "author": "W Dion",
+   "year": "2025",
+   "title": "SON-dependent nuclear speckle rehabilitation alleviates proteinopathies",
+   "unstructured": ""
+  },
+  {
+   "n": 97,
+   "key": "pbio.3004048.ref097",
+   "doi": "10.1016/j.tins.2026.01.010",
+   "author": "X Chen",
+   "year": "2026",
+   "title": "Decoding the functions of nuclear speckles in neurodegeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 98,
+   "key": "pbio.3004048.ref098",
+   "doi": "10.1126/sciadv.abb1540",
+   "author": "N Wulansari",
+   "year": "2021",
+   "title": "Neurodevelopmental defects and neurodegenerative phenotypes in human brain organoids carrying Parkinson’s disease-linked DNAJC6 mutations",
+   "unstructured": ""
+  },
+  {
+   "n": 99,
+   "key": "pbio.3004048.ref099",
+   "doi": "10.1186/s13059-017-1220-4",
+   "author": "RM Quadros",
+   "year": "2017",
+   "title": "Easi-CRISPR: a robust method for one-step generation of mice carrying conditional and insertion alleles using long ssDNA donors and CRISPR ribonucleoproteins",
+   "unstructured": ""
+  },
+  {
+   "n": 100,
+   "key": "pbio.3004048.ref100",
+   "doi": "10.1016/j.immuni.2015.01.004",
+   "author": "S Pelletier",
+   "year": "2015",
+   "title": "Mouse genome engineering via CRISPR-Cas9 for study of immune function",
+   "unstructured": ""
+  },
+  {
+   "n": 101,
+   "key": "pbio.3004048.ref101",
+   "doi": "",
+   "author": "J Xu",
+   "year": "2005",
+   "title": "Preparation, culture, and immortalization of mouse embryonic fibroblasts",
+   "unstructured": ""
+  },
+  {
+   "n": 102,
+   "key": "pbio.3004048.ref102",
+   "doi": "10.1016/j.cell.2011.05.006",
+   "author": "A Malovannaya",
+   "year": "2011",
+   "title": "Analysis of the human endogenous coregulator complexome",
+   "unstructured": ""
+  },
+  {
+   "n": 103,
+   "key": "pbio.3004048.ref103",
+   "doi": "10.1093/bioinformatics/btu170",
+   "author": "AM Bolger",
+   "year": "2014",
+   "title": "Trimmomatic: A flexible trimmer for Illumina sequence data",
+   "unstructured": ""
+  },
+  {
+   "n": 104,
+   "key": "pbio.3004048.ref104",
+   "doi": "10.1038/nmeth.3317",
+   "author": "D Kim",
+   "year": "2015",
+   "title": "HISAT: A fast spliced aligner with low memory requirements",
+   "unstructured": ""
+  },
+  {
+   "n": 105,
+   "key": "pbio.3004048.ref105",
+   "doi": "10.1186/s12864-024-10686-4",
+   "author": "S Liu",
+   "year": "2024",
+   "title": "Utility analyses of AVITI sequencing chemistry",
+   "unstructured": ""
+  },
+  {
+   "n": 106,
+   "key": "pbio.3004048.ref106",
+   "doi": "10.1093/bioinformatics/bts635",
+   "author": "A Dobin",
+   "year": "2013",
+   "title": "STAR: Ultrafast universal RNA-seq aligner",
+   "unstructured": ""
+  },
+  {
+   "n": 107,
+   "key": "pbio.3004048.ref107",
+   "doi": "10.1038/nbt.1621",
+   "author": "C Trapnell",
+   "year": "2010",
+   "title": "Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation",
+   "unstructured": ""
+  },
+  {
+   "n": 108,
+   "key": "pbio.3004048.ref108",
+   "doi": "10.1186/s12859-018-2486-6",
+   "author": "SX Ge",
+   "year": "2018",
+   "title": "iDEP: An integrated web application for differential expression and pathway analysis of RNA-Seq data",
+   "unstructured": ""
+  },
+  {
+   "n": 109,
+   "key": "pbio.3004048.ref109",
+   "doi": "10.1093/nar/gkw257",
+   "author": "F Ramírez",
+   "year": "2016",
+   "title": "deepTools2: A next generation web server for deep-sequencing data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 110,
+   "key": "pbio.3004048.ref110",
+   "doi": "10.1038/nprot.2008.211",
+   "author": "DW Huang",
+   "year": "2009",
+   "title": "Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources",
+   "unstructured": ""
+  },
+  {
+   "n": 111,
+   "key": "pbio.3004048.ref111",
+   "doi": "10.1038/ng.545",
+   "author": "HH He",
+   "year": "2010",
+   "title": "Nucleosome dynamics define transcriptional enhancers",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2131271579",
+   "doi": "10.1093/bioinformatics/btu170",
+   "title": "Trimmomatic: a flexible trimmer for Illumina sequence data",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anthony Bolger",
+    "Marc Lohse",
+    "Björn Usadel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169456326",
+   "doi": "10.1093/bioinformatics/bts635",
+   "title": "STAR: ultrafast universal RNA-seq aligner",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alexander Dobin",
+    "Carrie Davis",
+    "Felix J. Schlesinger",
+    "Jörg Drenkow",
+    "Chris Zaleski",
+    "Sonali Jha",
+    "Philippe J. Batut",
+    "Mark Chaisson",
+    "T Gingeras"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158217645",
+   "doi": "10.1038/nprot.2008.211",
+   "title": "Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Da Wei Huang",
+    "Brad T. Sherman",
+    "Richard A. Lempicki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102278945",
+   "doi": "10.1038/nmeth.3317",
+   "title": "HISAT: a fast spliced aligner with low memory requirements",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daehwan Kim",
+    "Ben Langmead",
+    "Steven L. Salzberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141458291",
+   "doi": "10.1038/nbt.1621",
+   "title": "Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cole Trapnell",
+    "Brian A. Williams",
+    "Geo M. Pertea",
+    "Ali Mortazavi",
+    "Gordon Kwan",
+    "Marijke J. van Baren",
+    "Steven L. Salzberg",
+    "Barbara J. Wold",
+    "Lior S. Pachter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2341539131",
+   "doi": "10.1093/nar/gkw257",
+   "title": "deepTools2: a next generation web server for deep-sequencing data analysis",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fidel Ramírez",
+    "Devon Patrick Ryan",
+    "Björn Andreas Grüning",
+    "Vivek Bhardwaj",
+    "Fabian Kilpert",
+    "Andreas S. Richter",
+    "Steffen Heyne",
+    "Friederike Dündar",
+    "Thomas Manke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2089198803",
+   "doi": "10.1038/nrm2199",
+   "title": "Signal integration in the endoplasmic reticulum unfolded protein response",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Ron",
+    "Peter Walter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977603207",
+   "doi": "10.1126/science.1209038",
+   "title": "The Unfolded Protein Response: From Stress Pathway to Homeostatic Regulation",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter Walter",
+    "David Ron"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076159058",
+   "doi": "10.1126/science.1141448",
+   "title": "Adapting Proteostasis for Disease Intervention",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "William Edward Balch",
+    "Richard I. Morimoto",
+    "Andrew Dillin",
+    "Jeffery W. Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975200549",
+   "doi": "10.1016/j.molcel.2010.10.006",
+   "title": "The Heat Shock Response: Life on the Verge of Death",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Klaus Richter",
+    "Martin Haslbeck",
+    "Johannes Büchner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152231829",
+   "doi": "10.1146/annurev-biochem-060614-033955",
+   "title": "The Biology of Proteostasis in Aging and Disease",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "John P. Labbadia",
+    "Richard I. Morimoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2091531174",
+   "doi": "10.1126/science.1226339",
+   "title": "Transcriptional Architecture and Chromatin Landscape of the Core Circadian Clock in Mammals",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nobuya Koike",
+    "Seung Hee Yoo",
+    "Hung-Chung Huang",
+    "Vivek Kumar",
+    "Choogon Lee",
+    "Tae-Kyung Kim",
+    "Joseph S. Takahashi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994994441",
+   "doi": "10.1016/j.cell.2008.07.002",
+   "title": "The NAD+-Dependent Deacetylase SIRT1 Modulates CLOCK-Mediated Chromatin Remodeling and Circadian Control",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yasukazu Nakahata",
+    "Milota Kaluzová",
+    "Benedetto Grimaldi",
+    "Saurabh Sahar",
+    "Jun Hirayama",
+    "Danica Chen",
+    "Leonard Guarente",
+    "Paolo Sassone‐Corsi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1508661542",
+   "doi": "10.1016/s0076-6879(08)03612-4",
+   "title": "Chapter 12 Monitoring Autophagic Degradation of p62/SQSTM1",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Geir Bjørkøy",
+    "Trond Lamark",
+    "Serhiy Pankiv",
+    "Aud Øvervatn",
+    "Andreas Brech",
+    "Terje Johansen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024584416",
+   "doi": "10.1016/j.molcel.2006.12.014",
+   "title": "Methylation of Lysine 4 on Histone H3: Intricacy of Writing and Reading a Single Epigenetic Mark",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alexander J. Ruthenburg",
+    "C. David Allis",
+    "Joanna Wysocka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121910267",
+   "doi": "10.1146/annurev-biochem-051710-134100",
+   "title": "The COMPASS Family of Histone H3K4 Methylases: Mechanisms of Regulation in Development and Disease Pathogenesis",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ali Shilatifard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131651601",
+   "doi": "10.1042/bj3120163",
+   "title": "A hierarchy of ATP-consuming processes in mammalian cells",
+   "year": 1995,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Frank Buttgereit",
+    "Martin D. Brand"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098342740",
+   "doi": "10.1186/1742-4682-11-16",
+   "title": "Cosinor-based rhythmometry",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Germaine Cornélissen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015398239",
+   "doi": "10.1016/j.cell.2006.03.033",
+   "title": "Circadian Regulator CLOCK Is a Histone Acetyltransferase",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Masao Doi",
+    "Jun Hirayama",
+    "Paolo Sassone‐Corsi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158074192",
+   "doi": "10.1038/emboj.2010.318",
+   "title": "Distinct roles of GCN5/PCAF‐mediated H3K9ac and CBP/p300‐mediated H3K18/27ac in nuclear receptor transactivation",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Qihuang Jin",
+    "Li‐Rong Yu",
+    "Lifeng Wang",
+    "Zhijing Zhang",
+    "Lawryn H. Kasper",
+    "Ji‐Eun Lee",
+    "Chaochen Wang",
+    "Paul K. Brindle",
+    "Sharon Dent",
+    "Kai Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964305071",
+   "doi": "10.1186/1752-0509-1-54",
+   "title": "Eigengene networks for studying the relationships between co-expression modules",
+   "year": 2007,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peter Langfelder",
+    "Steve Horvath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1998585946",
+   "doi": "10.1126/science.1198125",
+   "title": "A Circadian Rhythm Orchestrated by Histone Deacetylase 3 Controls Hepatic Lipid Metabolism",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dan Feng",
+    "Tao Liu",
+    "Zheng Sun",
+    "Anne K. Bugge",
+    "Shannon E. Mullican",
+    "Theresa Alenghat",
+    "X. Shirley Liu",
+    "Mitchell A. Lazar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1971883897",
+   "doi": "10.1371/journal.pgen.1000442",
+   "title": "Harmonics of Circadian Gene Transcription in Mammals",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael E. Hughes",
+    "Luciano DiTacchio",
+    "Kevin R. Hayes",
+    "Christopher Vollmers",
+    "Sandhya R. Pulivarthy",
+    "Julie E. Baggs",
+    "Satchidananda Panda",
+    "John B. Hogenesch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156003764",
+   "doi": "10.1177/0748730414553029",
+   "title": "Detecting Rhythms in Time Series with RAIN",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "P.F. Thaben",
+    "Pål O. Westermark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095968062",
+   "doi": "10.1016/j.devcel.2008.10.015",
+   "title": "UPR Pathways Combine to Prevent Hepatic Steatosis Caused by ER Stress-Mediated Suppression of Transcriptional Master Regulators",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "D. Thomas Rutkowski",
+    "Jun Wu",
+    "Sung-Hoon Back",
+    "Michael U. Callaghan",
+    "Sean P. Ferris",
+    "Jahangir Iqbal",
+    "Robert L. Clark",
+    "Hongzhi Z. Miao",
+    "Justin R. Hassler",
+    "Jamie L. Fornek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967206613",
+   "doi": "10.1016/j.cmet.2013.07.004",
+   "title": "DNA Methylation Analysis in Nonalcoholic Fatty Liver Disease Suggests Distinct Disease-Specific and Remodeling Signatures after Bariatric Surgery",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Markus Ahrens",
+    "Ole Ammerpohl",
+    "Witigo V Schönfels",
+    "Julia Kolarova",
+    "Susanne Bens",
+    "Timo Itzel",
+    "Andreas Teufel",
+    "Alexander Herrmann",
+    "Mario Brosch",
+    "Holger M. Hinrichsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049361027",
+   "doi": "10.1038/ng.545",
+   "title": "Nucleosome dynamics define transcriptional enhancers",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Housheng Hansen He",
+    "Clifford A. Meyer",
+    "Hyunjin Shin",
+    "Shannon Terrell Bailey",
+    "Gang Wei",
+    "Qianben Wang",
+    "Yong Zhang",
+    "Kexin Xu",
+    "Min Ni",
+    "Mathieu Lupien"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148632242",
+   "doi": "10.1016/j.ceb.2006.06.005",
+   "title": "Endoplasmic reticulum stress in health and disease",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lihong Zhao",
+    "Susan L. Ackerman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2154333461",
+   "doi": "10.1016/j.cell.2009.08.031",
+   "title": "A Genome-wide RNAi Screen for Modifiers of the Circadian Clock in Human Cells",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eric Erquan Zhang",
+    "Andrew C. Liu",
+    "Tsuyoshi Hirota",
+    "Loren J. Miraglia",
+    "Genevieve L. Welch",
+    "Pagkapol Y. Pongsawakul",
+    "Xianzhong Liu",
+    "Ann Atwood",
+    "Jon W. Huss",
+    "Jeff O. Janes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158274171",
+   "doi": "10.1016/j.cell.2011.05.006",
+   "title": "Analysis of the Human Endogenous Coregulator Complexome",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anna Malovannaya",
+    "Rainer B. Lanz",
+    "Sung Yun Jung",
+    "Yaroslava A. Bulynko",
+    "Nguyen Thanh Le",
+    "Doug W. Chan",
+    "Chen Ding",
+    "Yi Shi",
+    "Nur Yucer",
+    "Giedre Krenciute"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050175422",
+   "doi": "10.1016/j.cell.2004.09.037",
+   "title": "Biological Control through Regulated Transcriptional Coactivators",
+   "year": 2004,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bruce M. Spiegelman",
+    "Reinhart Heinrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2131454936",
+   "doi": "10.1038/emboj.2011.162",
+   "title": "Cellular stress response pathways and ageing: intricate molecular relationships",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nikos Kourtis",
+    "Nektarios Tavernarakis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995492325",
+   "doi": "10.1128/mcb.01484-13",
+   "title": "Endoplasmic Reticulum Stress-Activated Transcription Factor ATF6α Requires the Disulfide Isomerase PDIA5 To Modulate Chemoresistance",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arisa Higa",
+    "Saïd Taouji",
+    "Stéphanie Lhomond",
+    "Devon Jensen",
+    "Martín E. Fernández-Zapico",
+    "Jeremy C. Simpson",
+    "Jean‐Max Pasquet",
+    "Randy W. Schekman",
+    "Éric Chevet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2277747292",
+   "doi": "10.1038/nature16952",
+   "title": "Structural basis for activity regulation of MLL family methyltransferases",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yanjing Li",
+    "Jianming Han",
+    "Yuebin Zhang",
+    "Fang Cao",
+    "Zhijun Liu",
+    "Shuai Li",
+    "Jian Wu",
+    "Chunyi Hu",
+    "Yan Wang",
+    "Shuai Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143462761",
+   "doi": "10.1016/j.febslet.2004.12.007",
+   "title": "Transcriptional regulation and the role of diverse coactivators in animal cells",
+   "year": 2004,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Robert G. Roeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1691160266",
+   "doi": "10.1002/0471142727.mb2801s70",
+   "title": "Preparation, Culture, and Immortalization of Mouse Embryonic Fibroblasts",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jianming Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024900249",
+   "doi": "10.1038/nature07541",
+   "title": "Nuclear receptor corepressor and histone deacetylase 3 govern circadian metabolic physiology",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Theresa Alenghat",
+    "Katherine C. Meyers",
+    "Shannon E. Mullican",
+    "Kirstin Leitner",
+    "Adetoun Adeniji‐Adele",
+    "Jacqueline L. Avila",
+    "Maja Bućan",
+    "Rexford S. Ahima",
+    "Klaus H. Kaestner",
+    "Mitchell A. Lazar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122591123",
+   "doi": "10.1146/annurev-med-051812-145316",
+   "title": "Nuclear Receptor Coactivators: Master Regulators of Human Health and Disease",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Subhamoy Dasgupta",
+    "David Michael Lonard",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016823414",
+   "doi": "10.1016/j.cmet.2009.11.002",
+   "title": "Circadian Clock-Coordinated 12 Hr Period Rhythmic Activation of the IRE1α Pathway Controls Lipid Metabolism in Mouse Liver",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gaspard Cretenet",
+    "Mikaël Le Clech",
+    "Frédéric Gachon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166961829",
+   "doi": "10.1128/mcb.00717-07",
+   "title": "The Swi/Snf Complex Is Important for Histone Eviction during Transcriptional Activation and RNA Polymerase II Elongation In Vivo",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marc A. Schwabish",
+    "Kevin Struhl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009572165",
+   "doi": "10.1073/pnas.1109360108",
+   "title": "Structural analysis of the core COMPASS family of histone H3K4 methylases from yeast to human",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yoh-Hei Takahashi",
+    "Gerwin Westfield",
+    "Austin N. Oleskie",
+    "Raymond C. Trievel",
+    "Ali Shilatifard",
+    "Georgios Skiniotis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988185604",
+   "doi": "10.1097/cco.0000000000000153",
+   "title": "Circadian clocks, epigenetics, and cancer",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Selma Masri",
+    "Kenichiro Kinouchi",
+    "Paolo Sassone‐Corsi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1963590762",
+   "doi": "10.1016/j.immuni.2015.01.004",
+   "title": "Mouse Genome Engineering via CRISPR-Cas9 for Study of Immune Function",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "S. William Pelletier",
+    "Sébastien Gingras",
+    "Douglas R. Green"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093760718",
+   "doi": "10.1073/pnas.1411264111",
+   "title": "Chromatin landscape and circadian dynamics: Spatial and temporal organization of clock transcription",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lorena Aguilar‐Arnal",
+    "Paolo Sassone‐Corsi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008118006",
+   "doi": "10.1016/j.gene.2012.07.009",
+   "title": "Human thyroxine binding globulin (TBG) promoter directs efficient and sustaining transgene expression in liver-specific pattern",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhonghai Yan",
+    "Hao Yan",
+    "Hailong Ou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1983424418",
+   "doi": "10.1016/j.celrep.2013.03.013",
+   "title": "Mechanism for 12 Hr Rhythm Generation by the Circadian Clock",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pål O. Westermark",
+    "Hanspeter Herzel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057822793",
+   "doi": "10.1016/j.celrep.2014.01.027",
+   "title": "SRC-2 Is an Essential Coactivator for Orchestrating Metabolism and Circadian Rhythm",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Erin Stashi",
+    "Rainer B. Lanz",
+    "Jianqiang Mao",
+    "George C. Michailidis",
+    "Bokai Zhu",
+    "Nicole M. Kettner",
+    "Nagireddy Putluri",
+    "Erin L. Reineke",
+    "Lucas Charles Reineke",
+    "Subhamoy Dasgupta"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2191489370",
+   "doi": "10.1016/j.molcel.2015.10.024",
+   "title": "Coactivator-Dependent Oscillation of Chromatin Accessibility Dictates Circadian Gene Amplitude via REV-ERB Loading",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu",
+    "Leah A. Gates",
+    "Erin Stashi",
+    "Subhamoy Dasgupta",
+    "Naomi M. Gonzales",
+    "Adam M. Dean",
+    "Clifford C. Dacso",
+    "Brian York",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994138596",
+   "doi": "10.3389/fgene.2014.00242",
+   "title": "Endoplasmic reticulum stress in hepatic steatosis and inflammatory bowel diseases",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Beichu Guo",
+    "Zihai Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2334404804",
+   "doi": "10.1134/s1022795416010105",
+   "title": "SWI/SNF protein complexes participate in the initiation and elongation stages of Drosophila hsp70 gene transcription",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marina Yu. Mazina",
+    "Yu. V. Nikolenko",
+    "А. Н. Краснов",
+    "Nadezhda E. Vorobyeva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2567503091",
+   "doi": "10.1038/nrg.2016.150",
+   "title": "Transcriptional architecture of the mammalian circadian clock",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joseph S. Takahashi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030834164",
+   "doi": "10.1038/s41580-020-0250-z",
+   "title": "Mechanisms, regulation and functions of the unfolded protein response",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Claudio A. Hetz",
+    "Kezhong Zhang",
+    "Randal J. Kaufman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2518959324",
+   "doi": "10.15252/embr.201642195",
+   "title": "The integrated stress response",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Karolina Pakos‐Zebrucka",
+    "Izabela Koryga",
+    "Katarzyna Mnich",
+    "Mila Ljujić",
+    "Afshin Samali",
+    "Adrienne M. Gorman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2903808414",
+   "doi": "10.1186/s12859-018-2486-6",
+   "title": "iDEP: an integrated web application for differential expression and pathway analysis of RNA-Seq data",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xijin Ge",
+    "Eun Son",
+    "Runan Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3019679086",
+   "doi": "10.1126/science.aat5314",
+   "title": "The integrated stress response: From mechanism to disease",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mauro Costa‐Mattioli",
+    "Peter Walter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3179857518",
+   "doi": "10.1038/s41586-020-2496-1",
+   "title": "A single-cell transcriptomic atlas characterizes ageing tissues in the mouse",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicole Almanzar",
+    "Jane Antony",
+    "Ankit S. Baghel",
+    "Isaac Bakerman",
+    "Ishita Bansal",
+    "Ben A. Barres",
+    "Philip A. Beachy",
+    "Daniela Berdnik",
+    "Biter Bilen",
+    "Douglas Brownfield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2767332403",
+   "doi": "10.1083/jcb.201709072",
+   "title": "Pathways of cellular proteostasis in aging and disease",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Courtney L. Klaips",
+    "Gopal Gunanathan Jayaraj",
+    "F. Ulrich Hartl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2463616135",
+   "doi": "10.1093/bioinformatics/btw405",
+   "title": "MetaCycle: an integrated R package to evaluate periodicity in large scale data",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gang Wu",
+    "Ron C. Anafi",
+    "Michael E. Hughes",
+    "Karl Kornacker",
+    "John B. Hogenesch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2614850398",
+   "doi": "10.1186/s13059-017-1220-4",
+   "title": "Easi-CRISPR: a robust method for one-step generation of mice carrying conditional and insertion alleles using long ssDNA donors and CRISPR ribonucleoproteins",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rolen M. Quadros",
+    "Hiromi Miura",
+    "Donald W. Harms",
+    "Hisako Akatsuka",
+    "Takehito Sato",
+    "Tomomi Aida",
+    "Ronald J. Redder",
+    "Guy Peel Richardson",
+    "Yutaka Inagaki",
+    "Daisuke Sakai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224219302",
+   "doi": "10.1016/j.molcel.2022.03.025",
+   "title": "Reshaping endoplasmic reticulum quality control through the unfolded protein response",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "R. Luke Wiseman",
+    "Jaleh S. Mesgarzadeh",
+    "Linda M. Hendershot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806953728",
+   "doi": "10.1186/s12859-018-2201-7",
+   "title": "Recommending plant taxa for supporting on-site species identification",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hans Christian Wittich",
+    "Marco Seeland",
+    "Jana Wäldchen",
+    "Michael Rzanny",
+    "Patrick Mäder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229067787",
+   "doi": "10.1002/hep.32562",
+   "title": "Endoplasmic reticulum stress in liver diseases",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amir Ajoolabady",
+    "Neil Kaplowitz",
+    "Cynthia Lebeaupin",
+    "Guido Kroemer",
+    "Randal J. Kaufman",
+    "Harmeet Malhi",
+    "Jun Tao Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4322738638",
+   "doi": "10.1038/s41586-023-05780-8",
+   "title": "H3K4me3 regulates RNA polymerase II promoter-proximal pause-release",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hua Wang",
+    "Zheng Fan",
+    "Pavel V. Shliaha",
+    "Matthew M. Miele",
+    "Ronald C. Hendrickson",
+    "Xuejun Jiang",
+    "Kristian Helin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2460529418",
+   "doi": "10.1101/cshperspect.a026930",
+   "title": "The Many Roles of BAF (mSWI/SNF) and PBAF Complexes in Cancer",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "H. Courtney Hodges",
+    "Jacob G. Kirkland",
+    "Gerald R. Crabtree"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3010852509",
+   "doi": "10.1016/j.cell.2020.02.017",
+   "title": "A Genome-wide ER-phagy Screen Highlights Key Roles of Mitochondrial Metabolism and ER-Resident UFMylation",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jin Rui Liang",
+    "Emily Lingeman",
+    "Thao Luong",
+    "Saba Ahmed",
+    "Matthias Muhar",
+    "Truc Nguyen",
+    "James A. Olzmann",
+    "Jacob E. Corn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735741666",
+   "doi": "10.1074/jbc.m117.802074",
+   "title": "Acetylation on histone H3 lysine 9 mediates a switch from transcription initiation to elongation",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Leah A. Gates",
+    "Jiejun Shi",
+    "Aarti D. Rohira",
+    "Qin Fu Feng",
+    "Bokai Zhu",
+    "Mark T. Bedford",
+    "Cari A. Sagum",
+    "Sung Yun Jung",
+    "Jun Qin",
+    "Ming‐Jer Tsai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2921299578",
+   "doi": "10.14348/molcells.2018.0241",
+   "title": "Roles of Endoplasmic Reticulum Stress in Immune Responses.",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jae‐Seon So"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3007397831",
+   "doi": "10.1186/s13059-020-1934-6",
+   "title": "Lisa: inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qian Qin",
+    "Jing‐Yu Fan",
+    "Rongbin Zheng",
+    "Changxin Wan",
+    "Shenglin Mei",
+    "Qiu Wu",
+    "Hanfei Sun",
+    "Myles Brown",
+    "Jing Zhang",
+    "Clifford A. Meyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087672893",
+   "doi": "10.1038/s41576-020-0278-0",
+   "title": "COMPASS and SWI/SNF complexes in development and disease",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bercin Kutluk Cenik",
+    "Ali Shilatifard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803807982",
+   "doi": "10.3390/cells7060063",
+   "title": "Endoplasmic Reticulum Stress in Metabolic Disorders",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rose Ghemrawi",
+    "Shyue-Fang Battaglia-Hsu",
+    "Carole Arnold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005943232",
+   "doi": "10.1053/j.gastro.2020.02.020",
+   "title": "Metabolic Inflammation—A Role for Hepatic Inflammatory Pathways as Drivers of Comorbidities in Nonalcoholic Fatty Liver Disease?",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nadine Gehrke",
+    "Jörn Markus Schattenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2606642562",
+   "doi": "10.1111/acel.12599",
+   "title": "Endoplasmic reticulum proteostasis impairment in aging",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gabriela Martínez",
+    "Claudia A. Duran-Aniotz",
+    "Felipe Cabral‐Miranda",
+    "Juan Pablo Vivar",
+    "Claudio A. Hetz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2768006850",
+   "doi": "10.1016/j.tibs.2017.10.004",
+   "title": "Histone Marks in the ‘Driver’s Seat’: Functional Roles in Steering the Transcription Cycle",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Leah A. Gates",
+    "Charles E. Foulds",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888651633",
+   "doi": "10.1083/jcb.201804185",
+   "title": "Atlastins remodel the endoplasmic reticulum for selective autophagy",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jin Rui Liang",
+    "Emily Lingeman",
+    "Saba Ahmed",
+    "Jacob E. Corn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2624131315",
+   "doi": "10.1016/j.cmet.2017.05.004",
+   "title": "A Cell-Autonomous Mammalian 12 hr Clock Coordinates Metabolic and Stress Rhythms",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu",
+    "Qiang Zhang",
+    "Yinghong Pan",
+    "Emily Margaret Mace",
+    "Brian York",
+    "Athanasios C. Antoulas",
+    "Clifford C. Dacso",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3116955864",
+   "doi": "10.1101/gr.266239.120",
+   "title": "TSA-seq reveals a largely conserved genome organization relative to nuclear speckles with small position changes tightly correlated with gene expression changes",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liguo Zhang",
+    "Yang Zhang",
+    "Yu Chen",
+    "Omid Gholamalamdari",
+    "Yuchuan Wang",
+    "Jian Ma",
+    "Andrew S. Belmont"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129229963",
+   "doi": "10.1126/sciadv.abb1540",
+   "title": "Neurodevelopmental defects and neurodegenerative phenotypes in human brain organoids carrying Parkinson’s disease-linked DNAJC6 mutations",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Noviana Wulansari",
+    "Wahyu Handoko Wibowo Darsono",
+    "Hye-Ji Woo",
+    "Mi‐Yoon Chang",
+    "Jinil Kim",
+    "Eun-Jin Bae",
+    "Woong Sun",
+    "Ju‐Hyun Lee",
+    "Il‐Joo Cho",
+    "Hyogeun Shin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3042882701",
+   "doi": "10.1126/sciadv.abb9614",
+   "title": "Beyond the cell factory: Homeostatic regulation of and by the UPR ER",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Melissa G. Metcalf",
+    "Ryo Higuchi‐Sanabria",
+    "Gilberto Garcia",
+    "C. Kimberly Tsui",
+    "Andrew Dillin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2886127471",
+   "doi": "10.1016/j.cell.2018.07.020",
+   "title": "Structure and Conformational Dynamics of a COMPASS Histone H3K4 Methyltransferase Complex",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Qianhui Qu",
+    "Yoh-Hei Takahashi",
+    "Yidai Yang",
+    "Hongli Hu",
+    "Yan Zhang",
+    "J.S. Brunzelle",
+    "Jean‐François Couture",
+    "Ali Shilatifard",
+    "Georgios Skiniotis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205901265",
+   "doi": "10.1016/j.molcel.2021.12.004",
+   "title": "Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ying-Jiun C. Chen",
+    "Evangelia Koutelou",
+    "Sharon Dent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280524598",
+   "doi": "10.1016/j.cmet.2022.04.011",
+   "title": "Comparative transcriptomics reveals circadian and pluripotency networks as two pillars of longevity regulation",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "J. Yuyang Lu",
+    "Matthew A. Simon",
+    "Yang Zhao",
+    "Julia Ablaeva",
+    "Nancy Corson",
+    "Yongwook Choi",
+    "KayLene Y. H. Yamada",
+    "Nicholas J. Schork",
+    "Wendy R. Hood",
+    "Geoffrey E. Hill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327677475",
+   "doi": "10.1038/s41422-023-00794-3",
+   "title": "H3K4me2/3 modulate the stability of RNA polymerase II pausing",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shibin Hu",
+    "Aixia Song",
+    "Linna Peng",
+    "Nan Tang",
+    "Zhibin Qiao",
+    "Zhenning Wang",
+    "Fei Lan",
+    "Fei Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2956234839",
+   "doi": "10.1016/j.ejphar.2019.172553",
+   "title": "Endoplasmic reticulum stress: A master regulator of metabolic syndrome",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sreelekshmi Mohan",
+    "Preetha Rani M. R",
+    "Lindsay Brown",
+    "Prathapan Ayyappan",
+    "Raghu K.G."
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195757523",
+   "doi": "10.1038/s41467-021-25338-4",
+   "title": "Off-the-shelf proximity biotinylation for interaction proteomics",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Irene Santos‐Barriopedro",
+    "Guido van Mierlo",
+    "Michiel Vermeulen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999408352",
+   "doi": "10.1371/journal.pbio.3000580",
+   "title": "12-h clock regulation of genetic information flow by XBP1s",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yinghong Pan",
+    "Heather I. Ballance",
+    "Huan Meng",
+    "Naomi Gonzalez",
+    "Sam-Moon Kim",
+    "Leymaan Abdurehman",
+    "Brian York",
+    "Xi Chen",
+    "Yisrael Schnytzer",
+    "Oren Levy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107743857",
+   "doi": "10.1038/s41467-020-20028-z",
+   "title": "XBP1 links the 12-hour clock to NAFLD and regulation of membrane fluidity and lipid homeostasis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huan Meng",
+    "Naomi M. Gonzales",
+    "David Michael Lonard",
+    "Nagireddy Putluri",
+    "Bokai Zhu",
+    "Clifford C. Dacso",
+    "Brian York",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2805753524",
+   "doi": "10.1210/js.2018-00113",
+   "title": "Unveiling “Musica Universalis” of the Cell: A Brief History of Biological 12-Hour Rhythms",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu",
+    "Clifford C. Dacso",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206155158",
+   "doi": "10.1126/sciadv.abl4150",
+   "title": "Four-dimensional nuclear speckle phase separation dynamics regulate proteostasis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William A. Dion",
+    "Heather I. Ballance",
+    "Jane Lee",
+    "Yinghong Pan",
+    "Saad Irfan",
+    "Casey Edwards",
+    "Michelle Sun",
+    "Jing Zhang",
+    "Xin Zhang",
+    "Silvia Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096855091",
+   "doi": "10.1111/acel.13265",
+   "title": "Mastering organismal aging through the endoplasmic reticulum proteostasis network",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rebecca C. Taylor",
+    "Claudio A. Hetz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225705942",
+   "doi": "10.7554/elife.76021",
+   "title": "Dithiothreitol causes toxicity in C. elegans by modulating the methionine–homocysteine cycle",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gokul G",
+    "Jogender Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2555438545",
+   "doi": "10.1096/fj.201600872r",
+   "title": "Unmasking ultradian rhythms in gene expression",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Daan R. van der Veen",
+    "Menno P. Gerkema"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118567060",
+   "doi": "10.1007/s00018-020-03730-5",
+   "title": "Revealing the hidden reality of the mammalian 12-h ultradian rhythms",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Heather I. Ballance",
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280548885",
+   "doi": "10.1002/hep.32580",
+   "title": "Beyond circadian rhythms: emerging roles of ultradian rhythms in control of liver functions",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gad Asher",
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087329937",
+   "doi": "10.1038/s41598-020-72167-4",
+   "title": "Age-dependent decline in stress response capacity revealed by proteins dynamics analysis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaiyue Chen",
+    "Wenting Shen",
+    "Zhiwen Zhang",
+    "Fangzheng Xiong",
+    "Qi Ouyang",
+    "Chunxiong Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317851704",
+   "doi": "10.1371/journal.pbio.3001688",
+   "title": "Twelve-hour rhythms in transcript expression within the human dorsolateral prefrontal cortex are altered in schizophrenia",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Madeline R. Scott",
+    "Wei Zong",
+    "Kyle D. Ketchesin",
+    "Marianne L. Seney",
+    "George C. Tseng",
+    "Bokai Zhu",
+    "Colleen A. McClung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951633202",
+   "doi": "10.1371/journal.pone.0198503",
+   "title": "A novel mathematical method for disclosing oscillations in gene transcription: A comparative study",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Athanasios C. Antoulas",
+    "Bokai Zhu",
+    "Qiang Zhang",
+    "Brian York",
+    "Bert W. O’Malley",
+    "Clifford C. Dacso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220958335",
+   "doi": "10.1016/j.celrep.2022.110491",
+   "title": "Defining the mammalian coactivation of hepatic 12-h clock and lipid metabolism",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huan Meng",
+    "Naomi M. Gonzales",
+    "Sung Yun Jung",
+    "Yue Lu",
+    "Nagireddy Putluri",
+    "Bokai Zhu",
+    "Clifford C. Dacso",
+    "David Michael Lonard",
+    "Bert W. O’Malley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3022046522",
+   "doi": "10.1093/jmcb/mjaa021",
+   "title": "Decoding the function and regulation of the mammalian 12-h clock",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2976915668",
+   "doi": "10.1093/nar/gkz819",
+   "title": "The internal interaction in RBBP5 regulates assembly and activity of MLL1 methyltransferase complex",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jianming Han",
+    "Tingting Li",
+    "Yanjing Li",
+    "Muchun Li",
+    "Xiaoman Wang",
+    "Chao Peng",
+    "Su Chen",
+    "Na Li",
+    "Yiwen Li",
+    "Ying Ming Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281885829",
+   "doi": "10.1152/physiol.00003.2022",
+   "title": "Logic of the Temporal Compartmentalization of the Hepatic Metabolic Cycle",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399909411",
+   "doi": "10.1016/j.tcb.2024.06.001",
+   "title": "Roles of H3K4 methylation in biology and disease",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hua Wang",
+    "Kristian Helin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396773133",
+   "doi": "10.1038/s41588-024-01706-w",
+   "title": "Systematic epigenome editing captures the context-dependent instructive function of chromatin modifications",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cristina Policarpi",
+    "Marzia Munafò",
+    "Stylianos Tsagkris",
+    "Valentina Carlini",
+    "Jamie A. Hackett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404058074",
+   "doi": "10.1038/s41580-024-00794-0",
+   "title": "Homeostasis control in health and disease by the unfolded protein response",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Diego Acosta‐Alvear",
+    "Jonathan M. Harnoss",
+    "Peter Walter",
+    "Avi Ashkenazi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403446595",
+   "doi": "10.1126/sciadv.adp7727",
+   "title": "Dynamics of RNA localization to nuclear speckles are connected to splicing efficiency",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinjun Wu",
+    "Yu Xiao",
+    "Yunzheng Liu",
+    "Li Wen",
+    "Chuanyang Jin",
+    "Shun Liu",
+    "Sneha Paul",
+    "Chuan He",
+    "Oded Regev",
+    "Jingyi Fei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119711840",
+   "doi": "10.1016/j.molcel.2025.12.020",
+   "title": "A mouse circadian proteome atlas",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuta Otobe",
+    "Norie Deki-Arima",
+    "Xinyan Shao",
+    "Kazuma Itabashi",
+    "Nobuhiro Kurabayashi",
+    "Utaro Nakamura",
+    "Anna Uchida",
+    "Ryutaro Shimazaki",
+    "Kaneyoshi Yamamoto",
+    "Takeshi Sakurai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119522673",
+   "doi": "10.1007/s00018-025-06046-4",
+   "title": "Modeling the dynamics of hepatic metabolism: the predominance of 12-hour rhythmicity in metabolic adaptation",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Madlen Matz‐Soja",
+    "Christiane Körner",
+    "Fritzi Ott",
+    "Janett Fischer",
+    "Eugenia Marbach-Breitrück",
+    "Christian Bergmann",
+    "Ute Hofmann",
+    "Andrej Shevchenko",
+    "Iwona Wallach",
+    "Kathrin Textoris‐Taube"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7134066758",
+   "doi": "10.1016/j.tins.2026.01.010",
+   "title": "Decoding the functions of nuclear speckles in neurodegeneration",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xu Chen",
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399983584",
+   "doi": "10.3389/fimmu.2024.1389967",
+   "title": "Associations between systemic inflammation indicators and nonalcoholic fatty liver disease: evidence from a prospective study",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hao Gong",
+    "Qida He",
+    "Lili Zhu",
+    "Zhaolong Feng",
+    "Mengtong Sun",
+    "Jingting Jiang",
+    "Xiaofeng Yuan",
+    "Yueping Shen",
+    "Jia Di"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412955623",
+   "doi": "10.1038/s41467-025-62242-7",
+   "title": "SON-dependent nuclear speckle rehabilitation alleviates proteinopathies",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William A. Dion",
+    "Yuren Tao",
+    "Maci Chambers",
+    "Shanshan Zhao",
+    "Riley K. Arbuckle",
+    "Michelle Sun",
+    "Syeda Kubra",
+    "Matthew A. Schaich",
+    "Yuhang Nie",
+    "Megan Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411009721",
+   "doi": "10.1038/s44323-025-00037-1",
+   "title": "Biological rhythms: Living your life, one half-day at a time",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick Emery",
+    "Frédéric Gachon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7139061263",
+   "doi": "10.1002/cbf.70195",
+   "title": "Unveiling the 12‐Hour Ultradian Rhythm: Biological Foundations, Mechanistic Insights, and Potential Applications",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiayi Song",
+    "Chuyao Wang",
+    "Hongyu Li",
+    "Ting Wang",
+    "Xinwei Jiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384028966",
+   "doi": "10.7554/elife.88863.3",
+   "title": "Leveraging inter-individual transcriptional correlation structure to infer discrete signaling mechanisms across metabolic tissues",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mingqi Zhou",
+    "Ian J. Tamburini",
+    "Cassandra Van",
+    "Jeffrey Molendijk",
+    "Christy M Nguyen",
+    "Ivan Yao-Yi Chang",
+    "Casey Johnson",
+    "Leandro M. Vélez",
+    "Youngseo Cheon",
+    "Reichelle X. Yeo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410434454",
+   "doi": "10.1016/j.jbc.2025.110245",
+   "title": "Circadian clock-independent ultradian rhythms in lipid metabolism in the Drosophila fat body",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Blanca Lago Solis",
+    "Rafael Koch",
+    "Emi Nagoshi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379054419",
+   "doi": "10.3389/fphys.2023.1195001",
+   "title": "Preservation of ∼12-h ultradian rhythms of gene expression of mRNA and protein metabolism in the absence of canonical circadian clock",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu",
+    "Silvia Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407122117",
+   "doi": "10.1098/rspb.2024.2970",
+   "title": "Circatidal control of gene expression in the deep-sea hot vent shrimp Rimicaris leurokolos",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hongyin Zhang",
+    "Takuya Yahagi",
+    "Norio Miyamoto",
+    "Chong Chen",
+    "Qingqiu Jiang",
+    "Pei‐Yuan Qian",
+    "Jin Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401463340",
+   "doi": "10.1038/s44323-024-00005-1",
+   "title": "Evidence for ~12-h ultradian gene programs in humans",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bokai Zhu",
+    "Silvia Liu",
+    "Natalie L. David",
+    "William A. Dion",
+    "Nandini K. Doshi",
+    "Lauren B Siegel",
+    "Tânia Amorim",
+    "Rosemary E. Andrews",
+    "G.V. Naveen Kumar",
+    "Hanwen Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401483273",
+   "doi": "10.1186/s12864-024-10686-4",
+   "title": "Utility analyses of AVITI sequencing chemistry",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Silvia Liu",
+    "Caroline A. Obert",
+    "Yanping Yu",
+    "Junhua Zhao",
+    "B Ren",
+    "Jia-Jun Liu",
+    "Kelly N. Wiseman",
+    "Benjamin J. Krajacich",
+    "Wenjia Wang",
+    "Kyle S. Metcalfe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406750664",
+   "doi": "10.1007/s10815-024-03339-8",
+   "title": "Twelve-hour ultradian rhythmic reprogramming of gene expression in the human ovary during aging",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lina Chen",
+    "Peigen Chen",
+    "Yun Xie",
+    "Jiayi Guo",
+    "Rouzhu Chen",
+    "Yingchun Guo",
+    "Cong Fang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391527909",
+   "doi": "10.1073/pnas.2314690121",
+   "title": "Coordination of rhythmic RNA synthesis and degradation orchestrates 24- and 12-h RNA expression patterns in mouse fibroblasts",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin A. Unruh",
+    "Douglas E. Weidemann",
+    "Lin Miao",
+    "Shihoko Kojima"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412824310",
+   "doi": "10.1016/j.tem.2025.07.002",
+   "title": "Noncanonical clock regulators control stress responses in digestive diseases",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dishu Zhou",
+    "Roberto E López-Valiente",
+    "Samer Gamil Mattar",
+    "Dongyin Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400800103",
+   "doi": "10.1016/j.gim.2024.101218",
+   "title": "Loss-of-function in RBBP5 results in a syndromic neurodevelopmental disorder associated with microcephaly",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yue Huang",
+    "Kristy L. Jay",
+    "Alden Huang",
+    "Jijun Wan",
+    "Sharayu V. Jangam",
+    "Odelia Chorin",
+    "Annick Raas‐Rothschild",
+    "Ortal Barel",
+    "Milena Mariani",
+    "Maria Rosaria Iascone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388275037",
+   "doi": "10.3389/fcimb.2023.1244454",
+   "title": "Temporal dynamics and composition of ocular surface microbiota in C57BL/6J mice: uncovering a 12h ultradian rhythm",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinwei Jiao",
+    "Zhijie Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404551654",
+   "doi": "10.3389/fphys.2024.1497836",
+   "title": "Basic research and opportunities for translational advancement in the field of mammalian ∼12-hour ultradian chronobiology",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "William A. Dion",
+    "Bokai Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390877735",
+   "doi": "10.7554/elife.88863.3.sa3",
+   "title": "Author Response: Leveraging inter-individual transcriptional correlation structure to infer discrete signaling mechanisms across metabolic tissues",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mingqi Zhou",
+    "Ian J. Tamburini",
+    "Cassandra Van",
+    "Jeffrey Molendijk",
+    "Christy M Nguyen",
+    "Ivan Yao-Yi Chang",
+    "Casey Johnson",
+    "Leandro M. Vélez",
+    "Youngseo Cheon",
+    "Reichelle X. Yeo"
+   ]
+  }
+ ]
+}

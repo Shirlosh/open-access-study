@@ -1,0 +1,2209 @@
+{
+ "doi": "10.1016/j.crmeth.2026.101599",
+ "key": "10.1016_j.crmeth.2026.101599",
+ "field": "biology",
+ "journal": "Cell Reports Methods",
+ "title": "Cryoprotectants-assisted plunge freezing of thick brain tissue specimens for targeted physiologically relevant cryo-imaging in situ",
+ "publication_date": "2026-09-09",
+ "authors": [
+  "Ash Weier",
+  "Fei Gao",
+  "Elliot T Morgan",
+  "Pingting Liu",
+  "Zephan Melville",
+  "Louis Perez",
+  "Garry Morgan",
+  "Qian Shi",
+  "Fabio A Vigil",
+  "Edward T. Eng",
+  "Alex de Marco",
+  "Lydia‐Marie Joubert",
+  "Andreas Hoenger",
+  "Michael H. B. Stowell",
+  "Oleg V. Klykov"
+ ],
+ "openalex_id": "https://openalex.org/W7212037401",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13811251",
+ "words": 9175,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Collinson L.M. Bosch C. Bullen A. Burden J.J. Carzaniga R. Cheng C. Darrow M.C. Fletcher G. Johnson E. Narayan K. Volume EM: a quiet revolution takes shape Nat. Methods 20 2023 777 782 10.1038/s41592-023-01861-8 PMC7614633 37076630",
+   "doi": "10.1038/s41592-023-01861-8"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Grünewald K. Desai P. Winkler D.C. Heymann J.B. Belnap D.M. Baumeister W. Steven A.C. Three-Dimensional Structure of Herpes Simplex Virus from Cryo-Electron Tomography Science 302 2003 1396 1398 10.1126/science.1090284 14631040",
+   "doi": "10.1126/science.1090284"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Beck M. Lučić V. Förster F. Baumeister W. Medalia O. Snapshots of nuclear pore complexes in action captured by cryo-electron tomography Nature 449 2007 611 615 10.1038/nature06170 17851530",
+   "doi": "10.1038/nature06170"
+  },
+  {
+   "id": "bib4",
+   "text": "4 Mahamid J. Pfeffer S. Schaffer M. Villa E. Danev R. Kuhn Cuellar L. Förster F. Hyman A.A. Plitzko J.M. Baumeister W. Visualizing the molecular sociology at the HeLa cell nuclear periphery Science 351 2016 969 972 10.1126/science.aad8857 26917770",
+   "doi": "10.1126/science.aad8857"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Tegunov D. Xue L. Dienemann C. Cramer P. Mahamid J. Multi-particle cryo-EM refinement with M visualizes ribosome-antibiotic complex at 3.5 Å in cells Nat. Methods 18 2021 186 193 10.1038/s41592-020-01054-7 PMC7611018 33542511",
+   "doi": "10.1038/s41592-020-01054-7"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Marko M. Hsieh C. Schalek R. Frank J. Mannella C. Focused-ion-beam thinning of frozen-hydrated biological specimens for cryo-electron microscopy Nat. Methods 4 2007 215 217 10.1038/nmeth1014 17277781",
+   "doi": "10.1038/nmeth1014"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Noble A.J. De Marco A. Cryo-focused ion beam for in situ structural biology: State of the art, challenges, and perspectives Curr. Opin. Struct. Biol. 87 2024 102864 10.1016/j.sbi.2024.102864 38901373",
+   "doi": "10.1016/j.sbi.2024.102864"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Suter K.J. Smith B.N. Dudek F.E. Electrophysiological Recording from Brain Slices Methods 18 1999 86 90 10.1006/meth.1999.0761 10356338",
+   "doi": "10.1006/meth.1999.0761"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Creekmore B.C. Kixmoeller K. Black B.E. Lee E.B. Chang Y.-W. Ultrastructure of human brain tissue vitrified from autopsy revealed by cryo-ET with cryo-plasma FIB milling Nat. Commun. 15 2024 2660 10.1038/s41467-024-47066-1 PMC10965902 38531877",
+   "doi": "10.1038/s41467-024-47066-1"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Bussek A. Schmidt M. Bauriedl J. Ravens U. Wettwer E. Lohmann H. Cardiac tissue slices with prolonged survival for in vitro drug safety screening J. Pharmacol. Toxicol. Methods 66 2012 145 151 10.1016/j.vascn.2011.12.002 22245702",
+   "doi": "10.1016/j.vascn.2011.12.002"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Medalia O. Weber I. Frangakis A.S. Nicastro D. Gerisch G. Baumeister W. Macromolecular architecture in eukaryotic cells visualized by cryoelectron tomography Science 298 2002 1209 1213 10.1126/science.1076184 12424373",
+   "doi": "10.1126/science.1076184"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Chaikeeratisak V. Khanna K. Nguyen K.T. Sugie J. Egan M.E. Erb M.L. Vavilina A. Nonejuie P. Nieweglowska E. Pogliano K. Viral Capsid Trafficking along Treadmilling Tubulin Filaments in Bacteria Cell 177 2019 1771 1780.e12 10.1016/j.cell.2019.05.032 PMC7301877 31199917",
+   "doi": "10.1016/j.cell.2019.05.032"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Allegretti M. Zimmerli C.E. Rantos V. Wilfling F. Ronchi P. Fung H.K.H. Lee C.-W. Hagen W. Turoňová B. Karius K. In-cell architecture of the nuclear pore and snapshots of its turnover Nature 586 2020 796 800 10.1038/s41586-020-2670-5 32879490",
+   "doi": "10.1038/s41586-020-2670-5"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Harapin J. Börmel M. Sapra K.T. Brunner D. Kaech A. Medalia O. Structural analysis of multicellular organisms with cryo-electron tomography Nat. Methods 12 2015 634 636 10.1038/nmeth.3401 25961413",
+   "doi": "10.1038/nmeth.3401"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Kelley K. Raczkowski A.M. Klykov O. Jaroenlak P. Bobe D. Kopylov M. Eng E.T. Bhabha G. Potter C.S. Carragher B. Noble A.J. Waffle Method: A general and flexible approach for improving throughput in FIB-milling Nat. Commun. 13 2022 1857 10.1038/s41467-022-29501-3 PMC8987090 35387991",
+   "doi": "10.1038/s41467-022-29501-3"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Matsui A. Spangler C. Elferich J. Shiozaki M. Jean N. Zhao X. Qin M. Zhong H. Yu Z. Gouaux E. Cryo-electron tomographic investigation of native hippocampal glutamatergic synapses eLife 13 2024 RP98458 10.7554/eLife.98458.3 PMC11534335 39495821",
+   "doi": "10.7554/elife.98458.3"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Gilbert M.A.G. Fatima N. Jenkins J. O’Sullivan T.J. Schertel A. Halfon Y. Wilkinson M. Morrema T.H.J. Geibel M. Read R.J. CryoET of β-amyloid and tau within postmortem Alzheimer’s disease brain Nature 631 2024 913 919 10.1038/s41586-024-07680-x PMC11269202 38987603",
+   "doi": "10.1038/s41586-024-07680-x"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Adrian M. Dubochet J. Lepault J. McDowall A.W. Cryo-electron microscopy of viruses Nature 308 1984 32 36 10.1038/308032a0 6322001",
+   "doi": "10.1038/308032a0"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Dubochet J. Adrian M. Chang J.-J. Homo J.-C. Lepault J. McDowall A.W. Schultz P. Cryo-electron microscopy of vitrified specimens Quart. Rev. Biophys. 21 1988 129 228 10.1017/S0033583500004297 3043536",
+   "doi": "10.1017/s0033583500004297"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Bäuerlein F.J.B. Renner M. Chami D.E. Lehnart S.E. Pastor-Pareja J.C. Fernández-Busnadiego R. Cryo-electron tomography of large biological specimens vitrified by plunge freezing Prepint at bioRxiv 2021 10.1101/2021.04.14.437159",
+   "doi": "10.1101/2021.04.14.437159"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Jentoft I.M.A. Bäuerlein F.J.B. Welp L.M. Cooper B.H. Petrovic A. So C. Penir S.M. Politi A.Z. Horokhovskyi Y. Takala I. Mammalian oocytes store proteins for the early embryo on cytoplasmic lattices Cell 186 2023 5308 5327.e25 10.1016/j.cell.2023.10.003 37922900",
+   "doi": "10.1016/j.cell.2023.10.003"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Stolz J. Baudouin C. Baudouin C. Trehalose: an intriguing disaccharide with potential for medical application in ophthalmology OPTH 577 2011 577 10.2147/OPTH.S18827 PMC3102588 21654884",
+   "doi": "10.2147/opth.s18827"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Elliott K.A.C. Jasper H.H. Physiological Salt Solutions for Brain Surgery: Studies of Local pH and Pial Vessel Reactions to Buffered and Unbuffered Isotonic Solutions J. Neurosurg. 6 1949 140 152 10.3171/jns.1949.6.2.0140 18124751",
+   "doi": "10.3171/jns.1949.6.2.0140"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Ballyk B.A. Quackenbush S.J. Andrew R.D. Osmotic effects on the CA1 neuronal population in hippocampal slices with special reference to glucose J. Neurophysiol. 65 1991 1055 1066 10.1152/jn.1991.65.5.1055 1651372",
+   "doi": "10.1152/jn.1991.65.5.1055"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Neselu K. Wang B. Rice W.J. Potter C.S. Carragher B. Chua E.Y.D. Measuring the effects of ice thickness on resolution in single particle cryo-EM J. Struct. Biol. X 7 2023 100085 10.1016/j.yjsbx.2023.100085 PMC9894782 36742017",
+   "doi": "10.1016/j.yjsbx.2023.100085"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Schaffer M. Engel B.D. Laugks T. Mahamid J. Plitzko J.M. Baumeister W. Cryo-focused Ion Beam Sample Preparation for Imaging Vitreous Cells by Cryo-electron Tomography Bio. Protoc. 5 2015 e1575 10.21769/BioProtoc.1575 PMC4900445 27294174",
+   "doi": "10.21769/bioprotoc.1575"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Rubino S. Akhtar S. Melin P. Searle A. Spellward P. Leifer K. A site-specific focused-ion-beam lift-out method for cryo Transmission Electron Microscopy J. Struct. Biol. 180 2012 572 576 10.1016/j.jsb.2012.08.012 23000702",
+   "doi": "10.1016/j.jsb.2012.08.012"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Schaffer M. Pfeffer S. Mahamid J. Kleindiek S. Laugks T. Albert S. Engel B.D. Rummel A. Smith A.J. Baumeister W. Plitzko J.M. A cryo-FIB lift-out technique enables molecular-resolution cryo-ET within native Caenorhabditis elegans tissue Nat. Methods 16 2019 757 762 10.1038/s41592-019-0497-5 31363205",
+   "doi": "10.1038/s41592-019-0497-5"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Klumpe S. Erdmann P.S. In Situ Cryo-Electron Tomography and Advanced Micromanipulator Techniques Förster F. Briegel A. Cryo-Electron Tomography Focus on Structural Biology 2024 Springer International Publishing 151 165 10.1007/978-3-031-51171-4_5",
+   "doi": "10.1007/978-3-031-51171-4_5"
+  },
+  {
+   "id": "bib30",
+   "text": "30 Schiøtz O.H. Kaiser C.J.O. Klumpe S. Morado D.R. Poege M. Schneider J. Beck F. Klebl D.P. Thompson C. Plitzko J.M. Serial Lift-Out: sampling the molecular anatomy of whole organisms Nat. Methods 21 2023 1684 1692 10.1038/s41592-023-02113-5 PMC11399102 38110637",
+   "doi": "10.1038/s41592-023-02113-5"
+  },
+  {
+   "id": "bib31",
+   "text": "31 Nguyen H.T.D. Perone G. Klena N. Vazzana R. Kaluthantrige Don F. Silva M. Sorrentino S. Swuec P. Leroux F. Kalebic N. Serialized on-grid lift-in sectioning for tomography (SOLIST) enables a biopsy at the nanoscale Nat. Methods 21 2024 1693 1701 10.1038/s41592-024-02384-6 PMC11399088 39271806",
+   "doi": "10.1038/s41592-024-02384-6"
+  },
+  {
+   "id": "bib32",
+   "text": "32 Glynn C. Smith J.L.R. Case M. Csöndör R. Katsini A. Sanita M.E. Glen T.S. Pennington A. Grange M. A generalizable and targeted molecular biopsy approach for in situ cryogenic electron tomography of vitreous brain tissue Cell Reports Methods 5 2025 101080 10.1016/j.crmeth.2025.101080 PMC12296509 40527314",
+   "doi": "10.1016/j.crmeth.2025.101080"
+  },
+  {
+   "id": "bib33",
+   "text": "33 Steinman J. Koletar M.M. Stefanovic B. Sled J.G. 3D morphological analysis of the mouse cerebral vasculature: Comparison of in vivo and ex vivo methods PLoS One 12 2017 e0186676 10.1371/journal.pone.0186676 PMC5650181 29053753",
+   "doi": "10.1371/journal.pone.0186676"
+  },
+  {
+   "id": "bib34",
+   "text": "34 Segev A. Garcia-Oscos F. Kourrich S. Whole-cell Patch-clamp Recordings in Brain Slices J. Vis. Exp. 112 2016 54024 10.3791/54024 PMC4927800 27341060",
+   "doi": "10.3791/54024"
+  },
+  {
+   "id": "bib35",
+   "text": "35 Oliveira L.S. Sumera A. Booker S.A. Repeated whole-cell patch-clamp recording from CA1 pyramidal cells in rodent hippocampal slices followed by axon initial segment labeling STAR Protoc. 2 2021 100336 10.1016/j.xpro.2021.100336 PMC7887436 33644771",
+   "doi": "10.1016/j.xpro.2021.100336"
+  },
+  {
+   "id": "bib36",
+   "text": "36 Iadecola C. The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease Neuron 96 2017 17 42 10.1016/j.neuron.2017.07.030 PMC5657612 28957666",
+   "doi": "10.1016/j.neuron.2017.07.030"
+  },
+  {
+   "id": "bib37",
+   "text": "37 Lindahl P. Johansson B.R. Levéen P. Betsholtz C. Pericyte Loss and Microaneurysm Formation in PDGF-B-Deficient Mice Science 277 1997 242 245 10.1126/science.277.5323.242 9211853",
+   "doi": "10.1126/science.277.5323.242"
+  },
+  {
+   "id": "bib38",
+   "text": "38 Wolburg H. Noell S. Mack A. Wolburg-Buchholz K. Fallier-Becker P. Brain endothelial cells and the glio-vascular complex Cell Tissue Res. 335 2009 75 96 10.1007/s00441-008-0658-9 18633647",
+   "doi": "10.1007/s00441-008-0658-9"
+  },
+  {
+   "id": "bib39",
+   "text": "39 Hayden M. Grant D. Aroor A. DeMarco V. Ultrastructural Remodeling of the Neurovascular Unit in the Female Diabetic db/db Model—Part I: Astrocyte Neuroglia 1 2018 220 244 10.3390/neuroglia1010015",
+   "doi": "10.3390/neuroglia1010015"
+  },
+  {
+   "id": "bib40",
+   "text": "40 Nahirney P.C. Tremblay M.-E. Brain Ultrastructure: Putting the Pieces Together Front. Cell Dev. Biol. 9 2021 629503 10.3389/fcell.2021.629503 PMC7930431 33681208",
+   "doi": "10.3389/fcell.2021.629503"
+  },
+  {
+   "id": "bib41",
+   "text": "41 Bonney S.K. Coelho-Santos V. Huang S.-F. Takeno M. Kornfeld J. Keller A. Shih A.Y. Public Volume Electron Microscopy Data: An Essential Resource to Study the Brain Microvasculature Front. Cell Dev. Biol. 10 2022 849469 10.3389/fcell.2022.849469 PMC9016339 35450291",
+   "doi": "10.3389/fcell.2022.849469"
+  },
+  {
+   "id": "bib42",
+   "text": "42 Korogod N. Petersen C.C. Knott G.W. Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation eLife 4 2015 e05793 10.7554/eLife.05793 PMC4530226 26259873",
+   "doi": "10.7554/elife.05793"
+  },
+  {
+   "id": "bib43",
+   "text": "43 Stefanovic B. Hutchinson E. Yakovleva V. Schram V. Russell J.T. Belluscio L. Koretsky A.P. Silva A.C. Functional Reactivity of Cerebral Capillaries J. Cereb. Blood Flow Metab. 28 2008 961 972 10.1038/sj.jcbfm.9600590 PMC3197804 18059431",
+   "doi": "10.1038/sj.jcbfm.9600590"
+  },
+  {
+   "id": "bib44",
+   "text": "44 Tsai P.S. Kaufhold J.P. Blinder P. Friedman B. Drew P.J. Karten H.J. Lyden P.D. Kleinfeld D. Correlations of neuronal and microvascular densities in murine cortex revealed by direct counting and colocalization of nuclei and vessels J. Neurosci. 29 2009 14553 14570 10.1523/JNEUROSCI.3287-09.2009 PMC4972024 19923289",
+   "doi": "10.1523/jneurosci.3287-09.2009"
+  },
+  {
+   "id": "bib45",
+   "text": "45 Santuy A. Tomás-Roca L. Rodríguez J.-R. González-Soriano J. Zhu F. Qiu Z. Grant S.G.N. DeFelipe J. Merchan-Perez A. Estimation of the number of synapses in the hippocampus and brain-wide by volume electron microscopy and genetic labeling Sci. Rep. 10 2020 14014 10.1038/s41598-020-70859-5 PMC7438319 32814795",
+   "doi": "10.1038/s41598-020-70859-5"
+  },
+  {
+   "id": "bib46",
+   "text": "46 Arnold J. Mahamid J. Lucic V. De Marco A. Fernandez J.J. Laugks T. Mayer T. Hyman A.A. Baumeister W. Plitzko J.M. Site-Specific Cryo-focused Ion Beam Sample Preparation Guided by 3D Correlative Microscopy Biophys. J. 110 2016 860 869 10.1016/j.bpj.2015.10.053 PMC4775854 26769364",
+   "doi": "10.1016/j.bpj.2015.10.053"
+  },
+  {
+   "id": "bib47",
+   "text": "47 Hur Y.S. Kim K.D. Paek S.H. Yoo S.H. Evidence for the existence of secretory granule (dense-core vesicle)-based inositol 1,4,5-trisphosphate-dependent Ca2+ signaling system in astrocytes PLoS One 5 2010 e11973 10.1371/journal.pone.0011973 PMC2916839 20700485",
+   "doi": "10.1371/journal.pone.0011973"
+  },
+  {
+   "id": "bib48",
+   "text": "48 Dahlberg P.D. Saurabh S. Sartor A.M. Wang J. Mitchell P.G. Chiu W. Shapiro L. Moerner W.E. Cryogenic single-molecule fluorescence annotations for electron tomography reveal in situ organization of key proteins in Caulobacter Proc. Natl. Acad. Sci. USA 117 2020 13937 13944 10.1073/pnas.2001849117 PMC7321984 32513734",
+   "doi": "10.1073/pnas.2001849117"
+  },
+  {
+   "id": "bib49",
+   "text": "49 Dahlberg P.D. Moerner W.E. Cryogenic Super-Resolution Fluorescence and Electron Microscopy Correlated at the Nanoscale Annu. Rev. Phys. Chem. 72 2021 253 278 10.1146/annurev-physchem-090319-051546 PMC8877847 33441030",
+   "doi": "10.1146/annurev-physchem-090319-051546"
+  },
+  {
+   "id": "bib50",
+   "text": "50 Boltje D.B. Hoogenboom J.P. Jakobi A.J. Jensen G.J. Jonker C.T. Kaag M.J. Koster A.J. Last M.G. De Agrela Pinto C. Plitzko J.M. A cryogenic, coincident fluorescence, electron, and ion beam microscope eLife 11 2022 e82891 10.7554/elife.82891 PMC9714966 36305590",
+   "doi": "10.7554/elife.82891"
+  },
+  {
+   "id": "bib51",
+   "text": "51 Sica A.V. Zaoralová M. Antolini C. Boltje D.B. Penzes J.J. Malmqvist L.M. Jensen G. Kaelber J.T. Dahlberg P. Optical Interference for the Guidance of Cryogenic Focused Ion Beam Milling beyond the Axial Diffraction Limit Nat. Commun. 17 2026 481 10.1038/s41467-025-65548-8 PMC12804907 41535250",
+   "doi": "10.1038/s41467-025-65548-8"
+  },
+  {
+   "id": "bib52",
+   "text": "52 Perton E. Boltje D. Jakobi A. Hoogenboom J. Workflow for Fluorescence-Targeted Lamella Milling From Vitrified Cells With a Coincident Fluorescence, Electron, and Ion Beam Microscope Bio. Protoc. 15 2025 e5390 10.21769/BioProtoc.5390 PMC12304472 40741395",
+   "doi": "10.21769/bioprotoc.5390"
+  },
+  {
+   "id": "bib53",
+   "text": "53 Pöge M. Dickmanns M. Xu P. Li M. Schiøtz O.H. Kaiser C.O. Ma J. Bieber A. Capitanio C. Brenner J. Making plant tissue accessible for cryo-electron tomography Making plant tissue accessible for cryo-electron tomography eLife 14 2025 RP106455 10.7554/eLife.106455.1",
+   "doi": "10.7554/elife.106455.1"
+  },
+  {
+   "id": "bib54",
+   "text": "54 Slezak M. Göritz C. Niemiec A. Frisén J. Chambon P. Metzger D. Pfrieger F.W. Transgenic mice for conditional gene manipulation in astroglial cells Glia 55 2007 1565 1576 10.1002/glia.20570 17823970",
+   "doi": "10.1002/glia.20570"
+  },
+  {
+   "id": "bib55",
+   "text": "55 Liu Y.-T. Zhang H. Wang H. Tao C.-L. Bi G.-Q. Zhou Z.H. Isotropic reconstruction for electron tomography with deep learning Nat. Commun. 13 2022 6482 10.1038/s41467-022-33957-8 PMC9617606 36309499",
+   "doi": "10.1038/s41467-022-33957-8"
+  },
+  {
+   "id": "bib56",
+   "text": "56 Zheng S. Wolff G. Greenan G. Chen Z. Faas F.G.A. Bárcena M. Koster A.J. Cheng Y. Agard D.A. AreTomo: An integrated software package for automated marker-free, motion-corrected cryo-electron tomographic alignment and reconstruction J. Struct. Biol. X 6 2022 100068 10.1016/j.yjsbx.2022.100068 PMC9117686 35601683",
+   "doi": "10.1016/j.yjsbx.2022.100068"
+  },
+  {
+   "id": "bib57",
+   "text": "57 Mastronarde D.N. SerialEM: A Program for Automated Tilt Series Acquisition on Tecnai Microscopes Using Prediction of Specimen Position Microsc. Microanal. 9 2003 1182 1183 10.1017/S1431927603445911",
+   "doi": "10.1017/s1431927603445911"
+  },
+  {
+   "id": "bib58",
+   "text": "58 Buchholz T.-O. Jordan M. Pigino G. Jug F. Cryo-CARE: Content-Aware Image Restoration for Cryo-Transmission Electron Microscopy Data 2019 IEEE 16th International Symposium on Biomedical Imaging (ISBI 2019) 2019 IEEE 502 506 10.1109/ISBI.2019.8759519",
+   "doi": "10.1109/isbi.2019.8759519"
+  },
+  {
+   "id": "bib59",
+   "text": "59 Klykov O. Bobe D. Paraan M. Johnston J. Potter C. Carragher B. Kopylov M. Noble A. In situ cryo-FIB/SEM Specimen Preparation Using the Waffle Method Bio. Protoc. 12 2022 e4544 10.21769/BioProtoc.4544 PMC9795037 36618877",
+   "doi": "10.21769/bioprotoc.4544"
+  },
+  {
+   "id": "bib60",
+   "text": "60 Wang S. Zhou H. Chen W. Jiang Y. Yan X. You H. Li X. CryoFIB milling large tissue samples for cryo-electron tomography Sci. Rep. 13 2023 5879 10.1038/s41598-023-32716-z PMC10090186 37041258",
+   "doi": "10.1038/s41598-023-32716-z"
+  },
+  {
+   "id": "bib61",
+   "text": "61 Hagen W.J.H. Wan W. Briggs J.A.G. Implementation of a cryo-electron tomography tilt-scheme optimized for high resolution subtomogram averaging J. Struct. Biol. 197 2017 191 198 10.1016/j.jsb.2016.06.007 PMC5287356 27313000",
+   "doi": "10.1016/j.jsb.2016.06.007"
+  },
+  {
+   "id": "bib62",
+   "text": "62 Buchholza T.O. Krulla A. Shahidic R. Piginod G. Jekelyc G. Juga F. Content-aware image restoration for electron microscopy Three-Dimensional Electron Microscopy 152 2019 277 289 10.1016/bs.mcb.2019.05.001 31326025",
+   "doi": "10.1016/bs.mcb.2019.05.001"
+  },
+  {
+   "id": "bib63",
+   "text": "63 Frey T.G. Mannella C.A. The internal structure of mitochondria Trends Biochem. Sci. 25 2000 319 324 10.1016/s0968-0004(00)01609-1 10871882",
+   "doi": "10.1016/s0968-0004(00)01609-1"
+  },
+  {
+   "id": "bib64",
+   "text": "64 Gӧbel J. Engelhardt E. Pelzer P. Sakthivelu V. Jahn H.M. Jevtic M. Folz-Donahue K. Kukat C. Schauss A. Frese C.K. Mitochondria-Endoplasmic Reticulum Contacts in Reactive Astrocytes Promote Vascular Remodeling Cell Metab. 31 2020 791 808.e8 10.1016/j.cmet.2020.03.005 PMC7139200 32220306",
+   "doi": "10.1016/j.cmet.2020.03.005"
+  },
+  {
+   "id": "bib65",
+   "text": "65 Bergami M. Motori E. Reweaving the Fabric of Mitochondrial Contact Sites in Astrocytes Front. Cell Dev. Biol. 8 2020 592651 10.3389/fcell.2020.592651 PMC7649784 33195262",
+   "doi": "10.3389/fcell.2020.592651"
+  },
+  {
+   "id": "bib66",
+   "text": "66 Arciti R. Doglio B. Gipponi M. Badellino F. Santi L. [Study on the attitude and smoking habits of the students of a school for professional nurses] Minerva Med. 79 1988 467 471 3380313",
+   "doi": ""
+  },
+  {
+   "id": "bib67",
+   "text": "67 Hruban Z. Rechcigl M. Microbodies and related particles. Morphology, biochemistry, and physiology Int. Rev. Cytol. 1 1969 1 296 5004398",
+   "doi": ""
+  },
+  {
+   "id": "bib68",
+   "text": "68 Islinger M. Voelkl A. Fahimi H.D. Schrader M. The peroxisome: an update on mysteries 2.0 Histochem. Cell Biol. 150 2018 443 471 10.1007/s00418-018-1722-5 PMC6182659 30219925",
+   "doi": "10.1007/s00418-018-1722-5"
+  },
+  {
+   "id": "bib69",
+   "text": "69 Au A.K. Bayir H. Kochanek P.M. Clark R.S.B. Evaluation of autophagy using mouse models of brain injury Biochim. Biophys. Acta 1802 2010 918 923 10.1016/j.bbadis.2009.10.010 PMC2891381 19879944",
+   "doi": "10.1016/j.bbadis.2009.10.010"
+  },
+  {
+   "id": "bib70",
+   "text": "70 Duan K. Petralia R.S. Wang Y.-X. Li Z. Analyzing autophagosomes and mitophagosomes in the mouse brain using electron microscopy STAR Protoc. 3 2022 101154 10.1016/j.xpro.2022.101154 PMC8829798 35169716",
+   "doi": "10.1016/j.xpro.2022.101154"
+  },
+  {
+   "id": "bib71",
+   "text": "71 Nakazawa E. Ishikawa H. Ultrastructural observations of astrocyte end-feet in the rat central nervous system J. Neurocytol. 27 1998 431 440 10.1023/a:1006936527746 10192524",
+   "doi": "10.1023/a:1006936527746"
+  },
+  {
+   "id": "bib72",
+   "text": "72 Cooney J.R. Hurlburt J.L. Selig D.K. Harris K.M. Fiala J.C. Endosomal compartments serve multiple hippocampal dendritic spines from a widespread rather than a local store of recycling membrane J. Neurosci. 22 2002 2215 2224 10.1523/JNEUROSCI.22-06-02215.2002 PMC6758269 11896161",
+   "doi": "10.1523/jneurosci.22-06-02215.2002"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.crmeth.2026.101599_bib1",
+   "doi": "10.1038/s41592-023-01861-8",
+   "author": "Collinson",
+   "year": "2023",
+   "title": "Volume EM: a quiet revolution takes shape",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.crmeth.2026.101599_bib2",
+   "doi": "10.1126/science.1090284",
+   "author": "Grünewald",
+   "year": "2003",
+   "title": "Three-Dimensional Structure of Herpes Simplex Virus from Cryo-Electron Tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.crmeth.2026.101599_bib3",
+   "doi": "10.1038/nature06170",
+   "author": "Beck",
+   "year": "2007",
+   "title": "Snapshots of nuclear pore complexes in action captured by cryo-electron tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.crmeth.2026.101599_bib4",
+   "doi": "10.1126/science.aad8857",
+   "author": "Mahamid",
+   "year": "2016",
+   "title": "Visualizing the molecular sociology at the HeLa cell nuclear periphery",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.crmeth.2026.101599_bib5",
+   "doi": "10.1038/s41592-020-01054-7",
+   "author": "Tegunov",
+   "year": "2021",
+   "title": "Multi-particle cryo-EM refinement with M visualizes ribosome-antibiotic complex at 3.5 Å in cells",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.crmeth.2026.101599_bib6",
+   "doi": "10.1038/nmeth1014",
+   "author": "Marko",
+   "year": "2007",
+   "title": "Focused-ion-beam thinning of frozen-hydrated biological specimens for cryo-electron microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.crmeth.2026.101599_bib7",
+   "doi": "10.1016/j.sbi.2024.102864",
+   "author": "Noble",
+   "year": "2024",
+   "title": "Cryo-focused ion beam for in situ structural biology: State of the art, challenges, and perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.crmeth.2026.101599_bib8",
+   "doi": "10.1006/meth.1999.0761",
+   "author": "Suter",
+   "year": "1999",
+   "title": "Electrophysiological Recording from Brain Slices",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.crmeth.2026.101599_bib9",
+   "doi": "10.1038/s41467-024-47066-1",
+   "author": "Creekmore",
+   "year": "2024",
+   "title": "Ultrastructure of human brain tissue vitrified from autopsy revealed by cryo-ET with cryo-plasma FIB milling",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.crmeth.2026.101599_bib10",
+   "doi": "10.1016/j.vascn.2011.12.002",
+   "author": "Bussek",
+   "year": "2012",
+   "title": "Cardiac tissue slices with prolonged survival for in vitro drug safety screening",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.crmeth.2026.101599_bib11",
+   "doi": "10.1126/science.1076184",
+   "author": "Medalia",
+   "year": "2002",
+   "title": "Macromolecular architecture in eukaryotic cells visualized by cryoelectron tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.crmeth.2026.101599_bib12",
+   "doi": "10.1016/j.cell.2019.05.032",
+   "author": "Chaikeeratisak",
+   "year": "2019",
+   "title": "Viral Capsid Trafficking along Treadmilling Tubulin Filaments in Bacteria",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.crmeth.2026.101599_bib13",
+   "doi": "10.1038/s41586-020-2670-5",
+   "author": "Allegretti",
+   "year": "2020",
+   "title": "In-cell architecture of the nuclear pore and snapshots of its turnover",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.crmeth.2026.101599_bib14",
+   "doi": "10.1038/nmeth.3401",
+   "author": "Harapin",
+   "year": "2015",
+   "title": "Structural analysis of multicellular organisms with cryo-electron tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.crmeth.2026.101599_bib15",
+   "doi": "10.1038/s41467-022-29501-3",
+   "author": "Kelley",
+   "year": "2022",
+   "title": "Waffle Method: A general and flexible approach for improving throughput in FIB-milling",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.crmeth.2026.101599_bib16",
+   "doi": "10.7554/elife.98458",
+   "author": "Matsui",
+   "year": "2024",
+   "title": "Cryo-electron tomographic investigation of native hippocampal glutamatergic synapses",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.crmeth.2026.101599_bib17",
+   "doi": "10.1038/s41586-024-07680-x",
+   "author": "Gilbert",
+   "year": "2024",
+   "title": "CryoET of β-amyloid and tau within postmortem Alzheimer’s disease brain",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.crmeth.2026.101599_bib18",
+   "doi": "10.1038/308032a0",
+   "author": "Adrian",
+   "year": "1984",
+   "title": "Cryo-electron microscopy of viruses",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.crmeth.2026.101599_bib19",
+   "doi": "10.1017/s0033583500004297",
+   "author": "Dubochet",
+   "year": "1988",
+   "title": "Cryo-electron microscopy of vitrified specimens",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.crmeth.2026.101599_bib20",
+   "doi": "",
+   "author": "Bäuerlein",
+   "year": "2021",
+   "title": "Cryo-electron tomography of large biological specimens vitrified by plunge freezing",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.crmeth.2026.101599_bib21",
+   "doi": "10.1016/j.cell.2023.10.003",
+   "author": "Jentoft",
+   "year": "2023",
+   "title": "Mammalian oocytes store proteins for the early embryo on cytoplasmic lattices",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.crmeth.2026.101599_bib22",
+   "doi": "10.2147/opth.s18827",
+   "author": "Stolz",
+   "year": "2011",
+   "title": "Trehalose: an intriguing disaccharide with potential for medical application in ophthalmology",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.crmeth.2026.101599_bib23",
+   "doi": "10.3171/jns.1949.6.2.0140",
+   "author": "Elliott",
+   "year": "1949",
+   "title": "Physiological Salt Solutions for Brain Surgery: Studies of Local pH and Pial Vessel Reactions to Buffered and Unbuffered Isotonic Solutions",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.crmeth.2026.101599_bib24",
+   "doi": "10.1152/jn.1991.65.5.1055",
+   "author": "Ballyk",
+   "year": "1991",
+   "title": "Osmotic effects on the CA1 neuronal population in hippocampal slices with special reference to glucose",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.crmeth.2026.101599_bib25",
+   "doi": "",
+   "author": "Neselu",
+   "year": "2023",
+   "title": "Measuring the effects of ice thickness on resolution in single particle cryo-EM",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.crmeth.2026.101599_bib26",
+   "doi": "10.21769/bioprotoc.1575",
+   "author": "Schaffer",
+   "year": "2015",
+   "title": "Cryo-focused Ion Beam Sample Preparation for Imaging Vitreous Cells by Cryo-electron Tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.crmeth.2026.101599_bib27",
+   "doi": "10.1016/j.jsb.2012.08.012",
+   "author": "Rubino",
+   "year": "2012",
+   "title": "A site-specific focused-ion-beam lift-out method for cryo Transmission Electron Microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.crmeth.2026.101599_bib28",
+   "doi": "10.1038/s41592-019-0497-5",
+   "author": "Schaffer",
+   "year": "2019",
+   "title": "A cryo-FIB lift-out technique enables molecular-resolution cryo-ET within native Caenorhabditis elegans tissue",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.crmeth.2026.101599_bib29",
+   "doi": "10.1007/978-3-031-51171-4_5",
+   "author": "Klumpe",
+   "year": "2024",
+   "title": "In Situ Cryo-Electron Tomography and Advanced Micromanipulator Techniques",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.crmeth.2026.101599_bib30",
+   "doi": "10.1038/s41592-023-02113-5",
+   "author": "Schiøtz",
+   "year": "2023",
+   "title": "Serial Lift-Out: sampling the molecular anatomy of whole organisms",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.crmeth.2026.101599_bib31",
+   "doi": "10.1038/s41592-024-02384-6",
+   "author": "Nguyen",
+   "year": "2024",
+   "title": "Serialized on-grid lift-in sectioning for tomography (SOLIST) enables a biopsy at the nanoscale",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.crmeth.2026.101599_bib32",
+   "doi": "10.1016/j.crmeth.2025.101080",
+   "author": "Glynn",
+   "year": "2025",
+   "title": "A generalizable and targeted molecular biopsy approach for in situ cryogenic electron tomography of vitreous brain tissue",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.crmeth.2026.101599_bib33",
+   "doi": "10.1371/journal.pone.0186676",
+   "author": "Steinman",
+   "year": "2017",
+   "title": "3D morphological analysis of the mouse cerebral vasculature: Comparison of in vivo and ex vivo methods",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.crmeth.2026.101599_bib34",
+   "doi": "",
+   "author": "Segev",
+   "year": "2016",
+   "title": "Whole-cell Patch-clamp Recordings in Brain Slices",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.crmeth.2026.101599_bib35",
+   "doi": "10.1016/j.xpro.2021.100336",
+   "author": "Oliveira",
+   "year": "2021",
+   "title": "Repeated whole-cell patch-clamp recording from CA1 pyramidal cells in rodent hippocampal slices followed by axon initial segment labeling",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.crmeth.2026.101599_bib36",
+   "doi": "10.1016/j.neuron.2017.07.030",
+   "author": "Iadecola",
+   "year": "2017",
+   "title": "The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.crmeth.2026.101599_bib37",
+   "doi": "10.1126/science.277.5323.242",
+   "author": "Lindahl",
+   "year": "1997",
+   "title": "Pericyte Loss and Microaneurysm Formation in PDGF-B-Deficient Mice",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.crmeth.2026.101599_bib38",
+   "doi": "10.1007/s00441-008-0658-9",
+   "author": "Wolburg",
+   "year": "2009",
+   "title": "Brain endothelial cells and the glio-vascular complex",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.crmeth.2026.101599_bib39",
+   "doi": "10.3390/neuroglia1010015",
+   "author": "Hayden",
+   "year": "2018",
+   "title": "Ultrastructural Remodeling of the Neurovascular Unit in the Female Diabetic db/db Model—Part I: Astrocyte",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.crmeth.2026.101599_bib40",
+   "doi": "10.3389/fcell.2021.629503",
+   "author": "Nahirney",
+   "year": "2021",
+   "title": "Brain Ultrastructure: Putting the Pieces Together",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.crmeth.2026.101599_bib41",
+   "doi": "10.3389/fcell.2022.849469",
+   "author": "Bonney",
+   "year": "2022",
+   "title": "Public Volume Electron Microscopy Data: An Essential Resource to Study the Brain Microvasculature",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.crmeth.2026.101599_bib42",
+   "doi": "10.7554/elife.05793",
+   "author": "Korogod",
+   "year": "2015",
+   "title": "Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.crmeth.2026.101599_bib43",
+   "doi": "10.1038/sj.jcbfm.9600590",
+   "author": "Stefanovic",
+   "year": "2008",
+   "title": "Functional Reactivity of Cerebral Capillaries",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.crmeth.2026.101599_bib44",
+   "doi": "10.1523/jneurosci.3287-09.2009",
+   "author": "Tsai",
+   "year": "2009",
+   "title": "Correlations of neuronal and microvascular densities in murine cortex revealed by direct counting and colocalization of nuclei and vessels",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.crmeth.2026.101599_bib45",
+   "doi": "10.1038/s41598-020-70859-5",
+   "author": "Santuy",
+   "year": "2020",
+   "title": "Estimation of the number of synapses in the hippocampus and brain-wide by volume electron microscopy and genetic labeling",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.crmeth.2026.101599_bib46",
+   "doi": "10.1016/j.bpj.2015.10.053",
+   "author": "Arnold",
+   "year": "2016",
+   "title": "Site-Specific Cryo-focused Ion Beam Sample Preparation Guided by 3D Correlative Microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.crmeth.2026.101599_bib47",
+   "doi": "10.1371/journal.pone.0011973",
+   "author": "Hur",
+   "year": "2010",
+   "title": "Evidence for the existence of secretory granule (dense-core vesicle)-based inositol 1,4,5-trisphosphate-dependent Ca2+ signaling system in astrocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.crmeth.2026.101599_bib48",
+   "doi": "10.1073/pnas.2001849117",
+   "author": "Dahlberg",
+   "year": "2020",
+   "title": "Cryogenic single-molecule fluorescence annotations for electron tomography reveal in situ organization of key proteins in Caulobacter",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.crmeth.2026.101599_bib49",
+   "doi": "10.1146/annurev-physchem-090319-051546",
+   "author": "Dahlberg",
+   "year": "2021",
+   "title": "Cryogenic Super-Resolution Fluorescence and Electron Microscopy Correlated at the Nanoscale",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.crmeth.2026.101599_bib50",
+   "doi": "10.7554/elife.82891",
+   "author": "Boltje",
+   "year": "2022",
+   "title": "A cryogenic, coincident fluorescence, electron, and ion beam microscope",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.crmeth.2026.101599_bib51",
+   "doi": "10.1038/s41467-025-65548-8",
+   "author": "Sica",
+   "year": "2026",
+   "title": "Optical Interference for the Guidance of Cryogenic Focused Ion Beam Milling beyond the Axial Diffraction Limit",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.crmeth.2026.101599_bib52",
+   "doi": "10.21769/bioprotoc.5390",
+   "author": "Perton",
+   "year": "2025",
+   "title": "Workflow for Fluorescence-Targeted Lamella Milling From Vitrified Cells With a Coincident Fluorescence, Electron, and Ion Beam Microscope",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.crmeth.2026.101599_bib53",
+   "doi": "",
+   "author": "Pöge",
+   "year": "2025",
+   "title": "Making plant tissue accessible for cryo-electron tomography Making plant tissue accessible for cryo-electron tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.crmeth.2026.101599_bib54",
+   "doi": "10.1002/glia.20570",
+   "author": "Slezak",
+   "year": "2007",
+   "title": "Transgenic mice for conditional gene manipulation in astroglial cells",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.crmeth.2026.101599_bib55",
+   "doi": "10.1038/s41467-022-33957-8",
+   "author": "Liu",
+   "year": "2022",
+   "title": "Isotropic reconstruction for electron tomography with deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.crmeth.2026.101599_bib56",
+   "doi": "",
+   "author": "Zheng",
+   "year": "2022",
+   "title": "AreTomo: An integrated software package for automated marker-free, motion-corrected cryo-electron tomographic alignment and reconstruction",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.crmeth.2026.101599_bib57",
+   "doi": "10.1017/s1431927603445911",
+   "author": "Mastronarde",
+   "year": "2003",
+   "title": "SerialEM: A Program for Automated Tilt Series Acquisition on Tecnai Microscopes Using Prediction of Specimen Position",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.crmeth.2026.101599_bib58",
+   "doi": "",
+   "author": "Buchholz",
+   "year": "2019",
+   "title": "Cryo-CARE: Content-Aware Image Restoration for Cryo-Transmission Electron Microscopy Data",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.crmeth.2026.101599_bib59",
+   "doi": "10.21769/bioprotoc.4544",
+   "author": "Klykov",
+   "year": "2022",
+   "title": "In situ cryo-FIB/SEM Specimen Preparation Using the Waffle Method",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.crmeth.2026.101599_bib60",
+   "doi": "10.1038/s41598-023-32716-z",
+   "author": "Wang",
+   "year": "2023",
+   "title": "CryoFIB milling large tissue samples for cryo-electron tomography",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.crmeth.2026.101599_bib61",
+   "doi": "10.1016/j.jsb.2016.06.007",
+   "author": "Hagen",
+   "year": "2017",
+   "title": "Implementation of a cryo-electron tomography tilt-scheme optimized for high resolution subtomogram averaging",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.crmeth.2026.101599_bib62",
+   "doi": "10.1016/bs.mcb.2019.05.001",
+   "author": "Buchholza",
+   "year": "2019",
+   "title": "Content-aware image restoration for electron microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.crmeth.2026.101599_bib63",
+   "doi": "10.1016/s0968-0004(00)01609-1",
+   "author": "Frey",
+   "year": "2000",
+   "title": "The internal structure of mitochondria",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.crmeth.2026.101599_bib64",
+   "doi": "10.1016/j.cmet.2020.03.005",
+   "author": "Gӧbel",
+   "year": "2020",
+   "title": "Mitochondria-Endoplasmic Reticulum Contacts in Reactive Astrocytes Promote Vascular Remodeling",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.crmeth.2026.101599_bib65",
+   "doi": "10.3389/fcell.2020.592651",
+   "author": "Bergami",
+   "year": "2020",
+   "title": "Reweaving the Fabric of Mitochondrial Contact Sites in Astrocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.crmeth.2026.101599_bib66",
+   "doi": "",
+   "author": "Arciti",
+   "year": "1988",
+   "title": "[Study on the attitude and smoking habits of the students of a school for professional nurses]",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.crmeth.2026.101599_bib67",
+   "doi": "",
+   "author": "Hruban",
+   "year": "1969",
+   "title": "Microbodies and related particles. Morphology, biochemistry, and physiology",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.crmeth.2026.101599_bib68",
+   "doi": "10.1007/s00418-018-1722-5",
+   "author": "Islinger",
+   "year": "2018",
+   "title": "The peroxisome: an update on mysteries 2.0",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.crmeth.2026.101599_bib69",
+   "doi": "10.1016/j.bbadis.2009.10.010",
+   "author": "Au",
+   "year": "2010",
+   "title": "Evaluation of autophagy using mouse models of brain injury",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.crmeth.2026.101599_bib70",
+   "doi": "10.1016/j.xpro.2022.101154",
+   "author": "Duan",
+   "year": "2022",
+   "title": "Analyzing autophagosomes and mitophagosomes in the mouse brain using electron microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.crmeth.2026.101599_bib71",
+   "doi": "10.1023/a:1006936527746",
+   "author": "Nakazawa",
+   "year": "1998",
+   "title": "Ultrastructural observations of astrocyte end-feet in the rat central nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.crmeth.2026.101599_bib72",
+   "doi": "10.1523/jneurosci.22-06-02215.2002",
+   "author": "Cooney",
+   "year": "2002",
+   "title": "Endosomal compartments serve multiple hippocampal dendritic spines from a widespread rather than a local store of recycling membrane",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2759050422",
+   "doi": "10.1016/j.neuron.2017.07.030",
+   "title": "The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Costantino Iadecola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103972113",
+   "doi": "10.1017/s0033583500004297",
+   "title": "Cryo-electron microscopy of vitrified specimens",
+   "year": 1988,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jacques Dubochet",
+    "Marc Adrian",
+    "Jiin-Ju Chang",
+    "Jean‐Claude Homo",
+    "Jean Lepault",
+    "Alasdair W. McDowall",
+    "Patrick Schultz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973418567",
+   "doi": "10.1126/science.277.5323.242",
+   "title": "Pericyte Loss and Microaneurysm Formation in PDGF-B-Deficient Mice",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Per Lindahl",
+    "Bengt R. Johansson",
+    "Per Levéen",
+    "Christer Betsholtz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995785876",
+   "doi": "10.1038/308032a0",
+   "title": "Cryo-electron microscopy of viruses",
+   "year": 1984,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marc Adrian",
+    "Jacques Dubochet",
+    "Jean Lepault",
+    "Alasdair W. McDowall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2039276913",
+   "doi": "10.1016/s0968-0004(00)01609-1",
+   "title": "The internal structure of mitochondria",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Terrence Frey",
+    "Carmen A. Mannella"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025042015",
+   "doi": "10.1126/science.1076184",
+   "title": "Macromolecular Architecture in Eukaryotic Cells Visualized by Cryoelectron Tomography",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ohad Medalia",
+    "I.T. Weber",
+    "Achilleas S. Frangakis",
+    "Daniela Nicastro",
+    "Günther Gerisch",
+    "Wolfgang P. Baumeister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2427061751",
+   "doi": "10.1016/j.jsb.2016.06.007",
+   "title": "Implementation of a cryo-electron tomography tilt-scheme optimized for high resolution subtomogram averaging",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Wim J. H. Hagen",
+    "William Wan",
+    "John A. G. Briggs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081460107",
+   "doi": "10.1126/science.1090284",
+   "title": "Three-Dimensional Structure of Herpes Simplex Virus from Cryo-Electron Tomography",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kay Grünewald",
+    "Prashant J. Desai",
+    "Dennis C. Winkler",
+    "J. Bernard Heymann",
+    "David M. Belnap",
+    "Wolfgang P. Baumeister",
+    "Alasdair C. Steven"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2169118010",
+   "doi": "10.1523/jneurosci.3287-09.2009",
+   "title": "Correlations of Neuronal and Microvascular Densities in Murine Cortex Revealed by Direct Counting and Colocalization of Nuclei and Vessels",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Philbert S. Tsai",
+    "John P. Kaufhold",
+    "Pablo Blinder",
+    "Beth Friedman",
+    "Patrick J. Drew",
+    "Harvey J. Karten",
+    "Patrick D. Lyden",
+    "David Kleinfeld"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2279402243",
+   "doi": "10.1126/science.aad8857",
+   "title": "Visualizing the molecular sociology at the HeLa cell nuclear periphery",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Julia Mahamid",
+    "Stefan Pfeffer",
+    "Miroslava Schaffer",
+    "Elizabeth Villa",
+    "Radostin Danev",
+    "Luis Kuhn Cuellar",
+    "Friedrich G. Förster",
+    "Anthony A. Hyman",
+    "Jürgen M. Plitzko",
+    "Wolfgang P. Baumeister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016314394",
+   "doi": "10.1038/nmeth1014",
+   "title": "Focused-ion-beam thinning of frozen-hydrated biological specimens for cryo-electron microscopy",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael Marko",
+    "Chyongere Hsieh",
+    "Richard Lee Schalek",
+    "Joachim Frank",
+    "Carmen A. Mannella"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003726414",
+   "doi": "10.1007/s00441-008-0658-9",
+   "title": "Brain endothelial cells and the glio-vascular complex",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hartwig Wolburg",
+    "Susan Noell",
+    "Andreas F. Mack",
+    "Karen Wolburg‐Buchholz",
+    "Petra Fallier‐Becker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2125511222",
+   "doi": "10.1017/s1431927603445911",
+   "title": "SerialEM: A Program for Automated Tilt Series Acquisition on Tecnai Microscopes Using Prediction of Specimen Position",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David N. Mastronarde"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127722007",
+   "doi": "10.1038/s41592-020-01054-7",
+   "title": "Multi-particle cryo-EM refinement with M visualizes ribosome-antibiotic complex at 3.5 Å in cells",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dimitry Tegunov",
+    "Liang Xue",
+    "Christian Dienemann",
+    "Patrick Cramer",
+    "Julia Mahamid"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1926373965",
+   "doi": "10.7554/elife.05793",
+   "title": "Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Natalya Korogod",
+    "Carl C.H. Petersen",
+    "Graham William Knott"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985868337",
+   "doi": "10.1038/nature06170",
+   "title": "Snapshots of nuclear pore complexes in action captured by cryo-electron tomography",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Martin Beck",
+    "Vladan Lučić",
+    "Friedrich G. Förster",
+    "Wolfgang P. Baumeister",
+    "Ohad Medalia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205992121",
+   "doi": "10.1007/s00418-018-1722-5",
+   "title": "The peroxisome: an update on mysteries 2.0",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Markus Islinger",
+    "Alfred Völkl",
+    "H. Dariush Fahimi",
+    "Michael Schrader"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965314492",
+   "doi": "10.1038/s41592-019-0497-5",
+   "title": "A cryo-FIB lift-out technique enables molecular-resolution cryo-ET within native Caenorhabditis elegans tissue",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Miroslava Schaffer",
+    "Stefan Pfeffer",
+    "Julia Mahamid",
+    "Stephan Kleindiek",
+    "Tim Laugks",
+    "Sahradha Albert",
+    "Benjamin D. Engel",
+    "Andreas Rummel",
+    "Andrew J. Smith",
+    "Wolfgang P. Baumeister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1526781454",
+   "doi": "",
+   "title": "Microbodies and related particles. Morphology, biochemistry, and physiology.",
+   "year": 1969,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zdenek Hruban",
+    "Miloslav Rechcígl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2235248450",
+   "doi": "10.1016/j.bpj.2015.10.053",
+   "title": "Site-Specific Cryo-focused Ion Beam Sample Preparation Guided by 3D Correlative Microscopy",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jan Arnold",
+    "Julia Mahamid",
+    "Vladan Lučić",
+    "Alex de Marco",
+    "José‐Jesús Fernández",
+    "Tim Laugks",
+    "Tobias Mayer",
+    "Anthony A. Hyman",
+    "Wolfgang P. Baumeister",
+    "Jürgen M. Plitzko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2897492435",
+   "doi": "10.1109/isbi.2019.8759519",
+   "title": "Cryo-CARE: Content-Aware Image Restoration for Cryo-Transmission Electron Microscopy Data",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tim-Oliver Buchholz",
+    "Mareike A. Jordan",
+    "Gaia Pigino",
+    "Florian Jug"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1851727707",
+   "doi": "10.3171/jns.1949.6.2.0140",
+   "title": "Physiological Salt Solutions for Brain Surgery: Studies of Local pH and Pial Vessel Reactions to Buffered and Unbuffered Isotonic Solutions",
+   "year": 1949,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "K. A. C. Elliott",
+    "Herbert H. Jasper"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163895781",
+   "doi": "10.1523/jneurosci.22-06-02215.2002",
+   "title": "Endosomal Compartments Serve Multiple Hippocampal Dendritic Spines from a Widespread Rather Than a Local Store of Recycling Membrane",
+   "year": 2002,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "James R. Cooney",
+    "Jamie L. Hurlburt",
+    "David K. Selig",
+    "Kristen M. Harris",
+    "John C. Fiala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1982120171",
+   "doi": "10.1038/sj.jcbfm.9600590",
+   "title": "Functional Reactivity of Cerebral Capillaries",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bojana Stefanovic",
+    "Elizabeth B. Hutchinson",
+    "Victoria Yakovleva",
+    "Vincent Schram",
+    "James T. Russell",
+    "Leonardo Belluscio",
+    "Alan P. Koretsky",
+    "Afonso C. Silva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2958578978",
+   "doi": "10.1016/bs.mcb.2019.05.001",
+   "title": "Content-aware image restoration for electron microscopy",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tim-Oliver Buchholz",
+    "Alexander Krull",
+    "Réza Shahidi",
+    "Gaia Pigino",
+    "Gáspár Jékely",
+    "Florian Jug"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3081651558",
+   "doi": "10.1038/s41586-020-2670-5",
+   "title": "In-cell architecture of the nuclear pore and snapshots of its turnover",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matteo Allegretti",
+    "Christian E. Zimmerli",
+    "Vasileios Rantos",
+    "Florian Wilfling",
+    "Paolo Ronchi",
+    "Herman K.H. Fung",
+    "Chia‐Wei Lee",
+    "Wim J. H. Hagen",
+    "Beata Turoňová",
+    "Kai Karius"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985436254",
+   "doi": "10.1002/glia.20570",
+   "title": "Transgenic mice for conditional gene manipulation in astroglial cells",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michał Ślęzak",
+    "Christian Göritz",
+    "Aurore Niemiec",
+    "Jonas Frisén",
+    "Pierre Chambon",
+    "Daniel METZGER",
+    "Frank W. Pfrieger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013395541",
+   "doi": "10.1016/j.cmet.2020.03.005",
+   "title": "Mitochondria-Endoplasmic Reticulum Contacts in Reactive Astrocytes Promote Vascular Remodeling",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jana Göbel",
+    "Esther Engelhardt",
+    "Patric Pelzer",
+    "Vignesh Sakthivelu",
+    "Hannah M. Jahn",
+    "Milica Jevtic",
+    "Kat Folz‐Donahue",
+    "Christian Kukat",
+    "Astrid C Schauss",
+    "Christian Karl Frese"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2431898786",
+   "doi": "10.21769/bioprotoc.1575",
+   "title": "Cryo-focused Ion Beam Sample Preparation for Imaging Vitreous Cells by Cryo-electron Tomography",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Miroslava Schaffer",
+    "Benjamin D. Engel",
+    "Tim Laugks",
+    "Julia Mahamid",
+    "J�rgen Plitzko",
+    "Wolfgang P. Baumeister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3130615219",
+   "doi": "10.3389/fcell.2021.629503",
+   "title": "Brain Ultrastructure: Putting the Pieces Together",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick C. Nahirney",
+    "Marie‐Ève Tremblay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119580829",
+   "doi": "10.1146/annurev-physchem-090319-051546",
+   "title": "Cryogenic Super-Resolution Fluorescence and Electron Microscopy Correlated at the Nanoscale",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peter D. Dahlberg",
+    "W. E. Moerner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2101035904",
+   "doi": "10.2147/opth.s18827",
+   "title": "Trehalose: an intriguing disaccharide with potential for medical application in ophthalmology",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "John Stolz",
+    "Luyckx",
+    "Christophe Baudouin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1534519609",
+   "doi": "10.1038/nmeth.3401",
+   "title": "Structural analysis of multicellular organisms with cryo-electron tomography",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jan Harapin",
+    "Mandy Börmel",
+    "K. Tanuj Sapra",
+    "Damian Brunner",
+    "Andres Kaech",
+    "Ohad Medalia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033664219",
+   "doi": "10.1073/pnas.2001849117",
+   "title": "Cryogenic single-molecule fluorescence annotations for electron tomography reveal in situ organization of key proteins in Caulobacter",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Peter D. Dahlberg",
+    "Saumya Saurabh",
+    "Annina M. Sartor",
+    "Jiarui Wang",
+    "Patrick Mitchell",
+    "Wah Chiu",
+    "Lucy Shapiro",
+    "W. E. Moerner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2437954370",
+   "doi": "10.3791/54024-v",
+   "title": "Whole-cell Patch-clamp Recordings in Brain Slices",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amir Segev",
+    "Francisco García‐Oscos",
+    "Saïd Kourrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952817010",
+   "doi": "10.1016/j.cell.2019.05.032",
+   "title": "Viral Capsid Trafficking along Treadmilling Tubulin Filaments in Bacteria",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vorrapon Chaikeeratisak",
+    "Kanika Khanna",
+    "Katrina T. Nguyen",
+    "Joseph Sugie",
+    "MacKennon E. Egan",
+    "Marcella L. Erb",
+    "Anastasia Vavilina",
+    "Poochit Nonejuie",
+    "Eliza S. Nieweglowska",
+    "Kit Pogliano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2032629090",
+   "doi": "10.1016/j.jsb.2012.08.012",
+   "title": "A site-specific focused-ion-beam lift-out method for cryo Transmission Electron Microscopy",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stefano Rubino",
+    "Sultan Akhtar",
+    "Petter Melin",
+    "Andrew Searle",
+    "Paul Spellward",
+    "Klaus Leifer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3056286017",
+   "doi": "10.1038/s41598-020-70859-5",
+   "title": "Estimation of the number of synapses in the hippocampus and brain-wide by volume electron microscopy and genetic labeling",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrea Santuy",
+    "Laura Tomás‐Roca",
+    "José‐Rodrigo Rodríguez",
+    "Juncal González‐Soriano",
+    "Fei Zhu",
+    "Zhen Qiu",
+    "Seth G. N. Grant",
+    "Javier DeFelipe",
+    "Ángel Merchán-Pérez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765474481",
+   "doi": "10.1371/journal.pone.0186676",
+   "title": "3D morphological analysis of the mouse cerebral vasculature: Comparison of in vivo and ex vivo methods",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Joe Steinman",
+    "Margaret M. Koletar",
+    "Bojana Stefanovic",
+    "John G. Sled"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2236138476",
+   "doi": "10.1152/jn.1991.65.5.1055",
+   "title": "Osmotic effects on the CA1 neuronal population in hippocampal slices with special reference to glucose",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barbara A. Ballyk",
+    "S. J. Quackenbush",
+    "R. David Andrew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992896042",
+   "doi": "10.1371/journal.pone.0011973",
+   "title": "Evidence for the Existence of Secretory Granule (Dense-Core Vesicle)-Based Inositol 1,4,5-Trisphosphate-Dependent Ca2+ Signaling System in Astrocytes",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yong Suk Hur",
+    "Ki Deok Kim",
+    "Sun Ha Paek",
+    "Seung Hyun Yoo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3152866674",
+   "doi": "10.1101/2021.04.14.437159",
+   "title": "Cryo-electron tomography of large biological specimens vitrified by plunge freezing",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Felix J.B. Bäuerlein",
+    "Max Renner",
+    "Dana El Chami",
+    "Stephan E. Lehnart",
+    "José Carlos Pastor-Pareja",
+    "Rubén Fernández‐Busnadiego"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108375254",
+   "doi": "10.1016/j.vascn.2011.12.002",
+   "title": "Cardiac tissue slices with prolonged survival for in vitro drug safety screening",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexandra Bussek",
+    "Matthias Schmidt",
+    "Jessica Bauriedl",
+    "Ursula Ravens",
+    "Erich Wettwer",
+    "Horst Lohmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W41662898",
+   "doi": "10.1023/a:1006936527746",
+   "title": "Ultrastructural observations of astrocyte end-feet in the rat central nervous system",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eiko Nakazawa",
+    "Harunori Ishikawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095699974",
+   "doi": "10.1016/j.bbadis.2009.10.010",
+   "title": "Evaluation of autophagy using mouse models of brain injury",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alicia K. Au",
+    "Hülya Bayır",
+    "Patrick Michael Kochanek",
+    "Robert S. B. Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2887017474",
+   "doi": "10.3390/neuroglia1010015",
+   "title": "Ultrastructural Remodeling of the Neurovascular Unit in the Female Diabetic db/db Model—Part I: Astrocyte",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Melvin R. Hayden",
+    "DeAna G. Grant",
+    "Annayya Rao Aroor",
+    "Vincent Gerard DeMarco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128502361",
+   "doi": "10.1016/j.xpro.2021.100336",
+   "title": "Repeated whole-cell patch-clamp recording from CA1 pyramidal cells in rodent hippocampal slices followed by axon initial segment labeling",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laura Simões de Oliveira",
+    "Anna Sumera",
+    "Sam A. Booker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2025895843",
+   "doi": "10.1006/meth.1999.0761",
+   "title": "Electrophysiological Recording from Brain Slices",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kelly J. Suter",
+    "Bret N. Smith",
+    "F. Edward Dudek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094462818",
+   "doi": "10.3389/fcell.2020.592651",
+   "title": "Reweaving the Fabric of Mitochondrial Contact Sites in Astrocytes",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matteo Bergami",
+    "Elisa Motori"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2405413351",
+   "doi": "",
+   "title": "Study on the attitude and smoking habits of the students of a school for professional nurses",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "R Arciti",
+    "B Doglio",
+    "M Gipponi",
+    "Fausto Badellino",
+    "L. Santi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229457981",
+   "doi": "10.1016/j.yjsbx.2022.100068",
+   "title": "AreTomo: An integrated software package for automated marker-free, motion-corrected cryo-electron tomographic alignment and reconstruction",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shawn Q. Zheng",
+    "Georg Wolff",
+    "Garrett A. Greenan",
+    "Zhen Chen",
+    "Frank G. A. Faas",
+    "Montserrat Bárcena",
+    "Abraham J. Koster",
+    "Yifan Cheng",
+    "David A. Agard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307540205",
+   "doi": "10.1038/s41467-022-33957-8",
+   "title": "Isotropic reconstruction for electron tomography with deep learning",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yun-Tao Liu",
+    "Heng Zhang",
+    "Hui Wang",
+    "Chang-Lu Tao",
+    "Guo‐Qiang Bi",
+    "Z. Hong Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225759392",
+   "doi": "10.1038/s41467-022-29501-3",
+   "title": "Waffle Method: A general and flexible approach for improving throughput in FIB-milling",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kotaro Kelley",
+    "Ashleigh M. Raczkowski",
+    "Oleg V. Klykov",
+    "Pattana Jaroenlak",
+    "Daija Bobe",
+    "Mykhailo Kopylov",
+    "Edward T. Eng",
+    "Gira Bhabha",
+    "Clinton S. Potter",
+    "Bridget O Carragher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389894034",
+   "doi": "10.1038/s41592-023-02113-5",
+   "title": "Serial Lift-Out: sampling the molecular anatomy of whole organisms",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Oda Helene Schiøtz",
+    "Christoph J. O. Kaiser",
+    "Sven Klumpe",
+    "Dustin R. Morado",
+    "Matthias Poege",
+    "Jonathan Schneider",
+    "Florian Beck",
+    "David Paul Klebl",
+    "Christopher Thompson",
+    "Jürgen M. Plitzko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388233640",
+   "doi": "10.1016/j.cell.2023.10.003",
+   "title": "Mammalian oocytes store proteins for the early embryo on cytoplasmic lattices",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ida Marie Astad Jentoft",
+    "Felix J.B. Bäuerlein",
+    "Luisa M. Welp",
+    "Benjamin H. Cooper",
+    "Arsen Petrović",
+    "Chun So",
+    "Sarah Mae U. Penir",
+    "Antonio Zaccaria Politi",
+    "Yehor Horokhovskyi",
+    "Iina Takala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400491949",
+   "doi": "10.1038/s41586-024-07680-x",
+   "title": "CryoET of β-amyloid and tau within postmortem Alzheimer’s disease brain",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Madeleine A. G. Gilbert",
+    "Nayab Fatima",
+    "Joshua Jenkins",
+    "Thomas J. O’Sullivan",
+    "Andreas Schertel",
+    "Yehuda Halfon",
+    "Martin Wilkinson",
+    "Tjado H. J. Morrema",
+    "Mirjam Geibel",
+    "Randy J. Read"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366401001",
+   "doi": "10.1038/s41592-023-01861-8",
+   "title": "Volume EM: a quiet revolution takes shape",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lucy Collinson",
+    "Carles Bosch",
+    "Anwen Bullen",
+    "Jemima J. Burden",
+    "Raffaella Carzaniga",
+    "Cheng Cheng",
+    "Michele C. Darrow",
+    "Georgina Fletcher",
+    "Errin Johnson",
+    "Kedar Narayan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7123707884",
+   "doi": "10.1038/s41467-025-65548-8",
+   "title": "Optical interference for the guidance of cryogenic focused ion beam milling beyond the axial diffraction limit",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anthony V. Sica",
+    "Magda Zaoralová",
+    "Cali Antolini",
+    "Daan B Boltje",
+    "Judit J. Pénzes",
+    "Lilyana M. Malmqvist",
+    "Grant J. Jensen",
+    "Jason T. Kaelber",
+    "Peter D. Dahlberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402513669",
+   "doi": "10.1038/s41592-024-02384-6",
+   "title": "Serialized on-grid lift-in sectioning for tomography (SOLIST) enables a biopsy at the nanoscale",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ho Thuy Dung Nguyen",
+    "Gaia Perone",
+    "Nikolai Klena",
+    "Roberta Vazzana",
+    "Flaminia Kaluthantrige Don",
+    "Malan Silva",
+    "Simona Sorrentino",
+    "Paolo Swuec",
+    "Frédéric R. Leroux",
+    "Nereo Kalebic"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319293815",
+   "doi": "10.1016/j.yjsbx.2023.100085",
+   "title": "Measuring the effects of ice thickness on resolution in single particle cryo-EM",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kasahun Neselu",
+    "Bing Wang",
+    "William J. Rice",
+    "Clinton S. Potter",
+    "Bridget O Carragher",
+    "Eugene Y. D. Chua"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393191234",
+   "doi": "10.1038/s41467-024-47066-1",
+   "title": "Ultrastructure of human brain tissue vitrified from autopsy revealed by cryo-ET with cryo-plasma FIB milling",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benjamin C. Creekmore",
+    "Kathryn Kixmoeller",
+    "Ben E. Black",
+    "Edward B. Lee",
+    "Yi‐Wei Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404038449",
+   "doi": "10.7554/elife.98458.3",
+   "title": "Cryo-electron tomographic investigation of native hippocampal glutamatergic synapses",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Aya Matsui",
+    "Cathy J. Spangler",
+    "Johannes Elferich",
+    "Momoko Shiozaki",
+    "Nikki Jean",
+    "Xiaowei Zhao",
+    "Maozhen Qin",
+    "Haining Zhong",
+    "Zhiheng Yu",
+    "Eric Gouaux"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407684210",
+   "doi": "10.7554/elife.106455.2",
+   "title": "Making plant tissue accessible for cryo-electron tomography",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthias Pöge",
+    "Marcel Dickmanns",
+    "Peng Xu",
+    "Meijing Li",
+    "Oda Helene Schiøtz",
+    "Christoph J. O. Kaiser",
+    "Jun Ma",
+    "Anna Bieber",
+    "Cristina Capitanio",
+    "Johann Brenner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411344781",
+   "doi": "10.1016/j.crmeth.2025.101080",
+   "title": "A generalizable and targeted molecular biopsy approach for in situ cryogenic electron tomography of vitreous brain tissue",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Calina A. Glynn",
+    "Jake L. R. Smith",
+    "Matthew Julian Case",
+    "Rebecca Csöndör",
+    "Ana Katsini",
+    "Maria E. Sanita",
+    "Thomas S. Glen",
+    "Avery Pennington",
+    "Michael Grange"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399832625",
+   "doi": "10.1016/j.sbi.2024.102864",
+   "title": "Cryo-focused ion beam for in situ structural biology: State of the art, challenges, and perspectives",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alex J. Noble",
+    "Alex de Marco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226058222",
+   "doi": "10.3389/fcell.2022.849469",
+   "title": "Public Volume Electron Microscopy Data: An Essential Resource to Study the Brain Microvasculature",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephanie K. Bonney",
+    "Vanessa Coelho‐Santos",
+    "Sheng‐Fu Huang",
+    "Marc M. Takeno",
+    "Joergen M. R. Kornfeld",
+    "Annika Keller",
+    "Andy Y. Shih"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307462428",
+   "doi": "10.7554/elife.82891",
+   "title": "A cryogenic, coincident fluorescence, electron, and ion beam microscope",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daan B Boltje",
+    "Jacob P. Hoogenboom",
+    "Arjen J. Jakobi",
+    "Grant J. Jensen",
+    "Caspar Jonker",
+    "Max J Kaag",
+    "Abraham J. Koster",
+    "Mart G.F. Last",
+    "Cecilia de Agrela Pinto",
+    "Jürgen M. Plitzko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313070899",
+   "doi": "10.21769/bioprotoc.4544",
+   "title": "In situ cryo-FIB/SEM Specimen Preparation Using the Waffle Method",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Oleg V. Klykov",
+    "Daija Bobe",
+    "Mohammadreza Paraan",
+    "Jake D. Johnston",
+    "Clinton S. Potter",
+    "Bridget O Carragher",
+    "Mykhailo Kopylov",
+    "Alex J. Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4364381211",
+   "doi": "10.1038/s41598-023-32716-z",
+   "title": "CryoFIB milling large tissue samples for cryo-electron tomography",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sihan Wang",
+    "Heng Zhou",
+    "Wei Chen",
+    "Yifeng Jiang",
+    "Xuzhen Yan",
+    "Hong You",
+    "Xueming Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411988939",
+   "doi": "10.21769/bioprotoc.5390",
+   "title": "Workflow for Fluorescence-Targeted Lamella Milling From Vitrified Cells With a Coincident Fluorescence, Electron, and Ion Beam Microscope",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elise G Perton",
+    "Daan B Boltje",
+    "Arjen J. Jakobi",
+    "Jacob P. Hoogenboom"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412911465",
+   "doi": "10.1093/mam/ozaf048.513",
+   "title": "Optical Interference for the Guidance of Cryogenic Focused Ion Beam Milling Beyond the Axial Diffraction Limit",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anthony V. Sica",
+    "Magda Zaoralová",
+    "Cali Antolini",
+    "Daan B Boltje",
+    "Judit J. Pénzes",
+    "Lilyana M. Malmqvist",
+    "Grant J. Jensen",
+    "Jason T. Kaelber",
+    "Peter D. Dahlberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210554342",
+   "doi": "10.1016/j.xpro.2022.101154",
+   "title": "Analyzing autophagosomes and mitophagosomes in the mouse brain using electron microscopy",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaizheng Duan",
+    "Ronald S. Petralia",
+    "Yaxian Wang",
+    "Zheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396529497",
+   "doi": "10.1007/978-3-031-51171-4_5",
+   "title": "In Situ Cryo-Electron Tomography and Advanced Micromanipulator Techniques",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sven Klumpe",
+    "Philipp S. Erdmann"
+   ]
+  }
+ ]
+}

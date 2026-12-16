@@ -1,0 +1,899 @@
+{
+ "doi": "10.1162/tacl.a.815",
+ "key": "10.1162_tacl.a.815",
+ "field": "computer-science",
+ "journal": "Transactions of the Association for Computational Linguistics",
+ "title": "Representation Learning Enables Language Identification in Zero - and Few -Shot Settings",
+ "publication_date": "2026-10-15",
+ "authors": [
+  "Rocco Tripodi"
+ ],
+ "openalex_id": "https://openalex.org/W7221162187",
+ "publisher": "MIT Press",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7221162187.pdf",
+ "words": 13137,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026100914403921600_bib1",
+   "doi": "",
+   "author": "Abadji",
+   "year": "2022",
+   "title": "Towards a cleaner document-oriented multilingual crawled corpus",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026100914403921600_bib2",
+   "doi": "10.18653/v1/2023.emnlp-main.895",
+   "author": "Agarwal",
+   "year": "2023",
+   "title": "LIMIT: Language identification, misidentification, and translation using hierarchical models in 350+ languages",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026100914403921600_bib3",
+   "doi": "",
+   "author": "Beltagy",
+   "year": "2020",
+   "title": "Longformer: The long-document transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026100914403921600_bib4",
+   "doi": "10.18653/v1/2022.emnlp-main.233",
+   "author": "Blevins",
+   "year": "2022",
+   "title": "Language contamination helps explains the crosslingual capabilities of English pretrained models",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026100914403921600_bib5",
+   "doi": "10.1162/tacl_a_00051",
+   "author": "Bojanowski",
+   "year": "2017",
+   "title": "Enriching word vectors with subword information",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026100914403921600_bib6",
+   "doi": "",
+   "author": "Brown",
+   "year": "2013",
+   "title": "Selecting and weighting n-grams to identify 1100 languages",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026100914403921600_bib7",
+   "doi": "10.18653/v1/2023.acl-short.75",
+   "author": "Burchell",
+   "year": "2023",
+   "title": "An open dataset and model for language identification",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026100914403921600_bib8",
+   "doi": "10.18653/v1/2020.coling-main.579",
+   "author": "Caswell",
+   "year": "2020",
+   "title": "Language ID in the wild: Unexpected challenges on the path to a thousand-language web text corpus",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026100914403921600_bib9",
+   "doi": "",
+   "author": "Crawl",
+   "year": "2026",
+   "title": "Common Crawl: Open repository of web crawl data",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026100914403921600_bib10",
+   "doi": "",
+   "author": "Conneau",
+   "year": "2019",
+   "title": "Unsupervised cross-lingual representation learning at scale",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026100914403921600_bib11",
+   "doi": "10.52202/068431-1189",
+   "author": "Dao",
+   "year": "2022",
+   "title": "FlashAttention: Fast and memory-efficient exact attention with IO-awareness",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026100914403921600_bib12",
+   "doi": "10.18653/v1/2022.acl-long.62",
+   "author": "Feng",
+   "year": "2022",
+   "title": "Language-agnostic BERT sentence embedding",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026100914403921600_bib13",
+   "doi": "10.63317/2dwkd5xar3i5",
+   "author": "Grave",
+   "year": "2018",
+   "title": "Learning word vectors for 157 languages",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026100914403921600_bib14",
+   "doi": "",
+   "author": "Gyawali",
+   "year": "2013",
+   "title": "Native language identification: a simple n-gram based approach",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026100914403921600_bib15",
+   "doi": "",
+   "author": "Henderson",
+   "year": "2017",
+   "title": "Efficient natural language response suggestion for smart reply",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026100914403921600_bib16",
+   "doi": "10.1613/jair.1.11675",
+   "author": "Jauhiainen",
+   "year": "2019",
+   "title": "Automatic language identification in texts: A survey",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026100914403921600_bib17",
+   "doi": "",
+   "author": "Joulin",
+   "year": "2017",
+   "title": "Bag of tricks for efficient text classification",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026100914403921600_bib18",
+   "doi": "10.18653/v1/2023.findings-emnlp.410",
+   "author": "Kargaran",
+   "year": "2023",
+   "title": "GlotLID: Language identification for low-resource languages",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026100914403921600_bib19",
+   "doi": "10.1162/tacl_a_00447",
+   "author": "Kreutzer",
+   "year": "2022",
+   "title": "Quality at a glance: An audit of web-crawled multilingual datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026100914403921600_bib20",
+   "doi": "",
+   "author": "Lins",
+   "year": "2004",
+   "title": "Automatic language identification of written texts",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026100914403921600_bib21",
+   "doi": "",
+   "author": "Liu",
+   "year": "2019",
+   "title": "RoBERTa: A robustly optimized BERT pretraining approach",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026100914403921600_bib22",
+   "doi": "",
+   "author": "Lui",
+   "year": "2011",
+   "title": "Crossdomain feature selection for language identification",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026100914403921600_bib23",
+   "doi": "10.18653/v1/d18-1298",
+   "author": "Mazaré",
+   "year": "2018",
+   "title": "Training millions of personalized dialogue agents",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026100914403921600_bib24",
+   "doi": "",
+   "author": "Mikolov",
+   "year": "2013",
+   "title": "Efficient estimation of word representations in vector space",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026100914403921600_bib25",
+   "doi": "",
+   "author": "Nakamura",
+   "year": "1971",
+   "title": "Identification of languages with short sample texts",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026100914403921600_bib26",
+   "doi": "",
+   "author": "NLLB Team",
+   "year": "2022",
+   "title": "No language left behind: Scaling human-centered machine translation",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026100914403921600_bib27",
+   "doi": "",
+   "author": "Nordhoff",
+   "year": "2011",
+   "title": "Glottolog/langdoc: Defining dialects, languages, and language families as collections of resources",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026100914403921600_bib28",
+   "doi": "",
+   "author": "Suarez",
+   "year": "2025",
+   "title": "1st workshop on multilingual data quality signals. Workshop co-located with the Conference on Language Modeling (COLM 2025)",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026100914403921600_bib29",
+   "doi": "",
+   "author": "Peng",
+   "year": "2003",
+   "title": "Combining naive bayes and n-gram language models for text classification",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026100914403921600_bib30",
+   "doi": "10.18653/v1/d19-1410",
+   "author": "Reimers",
+   "year": "2019",
+   "title": "Sentence-BERT: Sentence embeddings using Siamese BERT-networks",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026100914403921600_bib31",
+   "doi": "",
+   "author": "Schroff",
+   "year": "2015",
+   "title": "FaceNet: A unified embedding for face recognition and clustering",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026100914403921600_bib32",
+   "doi": "",
+   "author": "Thakur",
+   "year": "2021",
+   "title": "Augmented SBERT: Data augmentation method for improving bi-encoders for pairwise sentence scoring tasks",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026100914403921600_bib33",
+   "doi": "10.63317/5d3whbd4ovb2",
+   "author": "Vatanen",
+   "year": "2010",
+   "title": "Language identification of short text segments with n-gram models",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026100914403921600_bib34",
+   "doi": "",
+   "author": "Vera",
+   "year": "2025",
+   "title": "EmbeddingGemma: Powerful and lightweight text representations",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026100914403921600_bib35",
+   "doi": "",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Multilingual E5 text embeddings: A technical report",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026100914403921600_bib36",
+   "doi": "10.18653/v1/2021.findings-acl.188",
+   "author": "Wang",
+   "year": "2021",
+   "title": "MiniLMv2: Multi-head self-attention relation distillation for compressing pretrained transformers",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026100914403921600_bib37",
+   "doi": "10.18653/v1/2020.emnlp-main.519",
+   "author": "Wu",
+   "year": "2020",
+   "title": "Scalable zero-shot entity linking with dense entity retrieval",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026100914403921600_bib38",
+   "doi": "",
+   "author": "Xiao",
+   "year": "2023",
+   "title": "SmoothQuant: Accurate and efficient post-training quantization for large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026100914403921600_bib39",
+   "doi": "",
+   "author": "Xiao",
+   "year": "2023",
+   "title": "C-Pack: Packaged resources to advance general chinese embedding",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026100914403921600_bib40",
+   "doi": "",
+   "author": "Xu",
+   "year": "2024",
+   "title": "QA-LoRA: Quantization-aware low-rank adaptation of large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026100914403921600_bib41",
+   "doi": "10.18653/v1/2020.acl-demos.12",
+   "author": "Yang",
+   "year": "2020",
+   "title": "Multilingual universal sentence encoder for semantic retrieval",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1614298861",
+   "doi": "10.48550/arxiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tomáš Mikolov",
+    "Kai Chen",
+    "Greg S. Corrado",
+    "Jeffrey Dean"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965373594",
+   "doi": "10.48550/arxiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yinhan Liu",
+    "Myle Ott",
+    "Naman Goyal",
+    "Jingfei Du",
+    "Mandar Joshi",
+    "Danqi Chen",
+    "Omer Levy",
+    "Mike Lewis",
+    "Luke Zettlemoyer",
+    "Veselin Stoyanov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970641574",
+   "doi": "10.18653/v1/d19-1410",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nils Reimers",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096733369",
+   "doi": "10.1109/cvpr.2015.7298682",
+   "title": "FaceNet: A unified embedding for face recognition and clustering",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Florian Schroff",
+    "Dmitry Kalenichenko",
+    "James F. Philbin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2493916176",
+   "doi": "10.1162/tacl_a_00051",
+   "title": "Enriching Word Vectors with Subword Information",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Piotr Bojanowski",
+    "Édouard Grave",
+    "Armand Joulin",
+    "Tomáš Mikolov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2983040767",
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alexis Conneau",
+    "Kartikay Khandelwal",
+    "Naman Goyal",
+    "Vishrav Chaudhary",
+    "Guillaume Wenzek",
+    "Francisco Guzmán",
+    "Édouard Grave",
+    "Myle Ott",
+    "Luke Zettlemoyer",
+    "Veselin Stoyanov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015468748",
+   "doi": "10.48550/arxiv.2004.05150",
+   "title": "Longformer: The Long-Document Transformer",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Iz Beltagy",
+    "Matthew E. Peters",
+    "Arman Cohan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468328197",
+   "doi": "10.18653/v1/e17-2068",
+   "title": "Bag of Tricks for Efficient Text Classification",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Armand Joulin",
+    "Édouard Grave",
+    "Piotr Bojanowski",
+    "Tomáš Mikolov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133227460",
+   "doi": "10.52202/068431-1189",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tri Dao",
+    "Daniel Y. Fu",
+    "Stefano Ermon",
+    "Atri Rudra",
+    "Christopher Ré"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285077564",
+   "doi": "10.48550/arxiv.2207.04672",
+   "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nllb Team",
+    "Marta R. Costa‐jussà",
+    "James Cross",
+    "Onur Çelebi",
+    "Maha Elbayad",
+    "Kenneth Heafield",
+    "Kevin S. Heffernan",
+    "Elahe Kalbassi",
+    "Janice Lam",
+    "Daniel J. Licht"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788784374",
+   "doi": "10.63317/2dwkd5xar3i5",
+   "title": "Learning Word Vectors for 157 Languages",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Édouard Grave",
+    "Piotr Bojanowski",
+    "Prakhar Gupta",
+    "Armand Joulin",
+    "Tomáš Mikolov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3039695075",
+   "doi": "10.18653/v1/2022.acl-long.62",
+   "title": "Language-agnostic BERT Sentence Embedding",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Fangxiaoyu Feng",
+    "Yinfei Yang",
+    "Daniel M. Cer",
+    "Naveen Arivazhagan",
+    "Wei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391709827",
+   "doi": "10.48550/arxiv.2402.05672",
+   "title": "Multilingual E5 Text Embeddings: A Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liang Wang",
+    "Nan Yang",
+    "Xiaolong Huang",
+    "Linjun Yang",
+    "Rangan Majumder",
+    "Furu Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3104748221",
+   "doi": "10.18653/v1/2020.emnlp-main.519",
+   "title": "Scalable Zero-shot Entity Linking with Dense Entity Retrieval",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ledell Wu",
+    "Fabio Petroni",
+    "Martin Josifoski",
+    "Sebastian Riedel",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2611029872",
+   "doi": "10.48550/arxiv.1705.00652",
+   "title": "Efficient Natural Language Response Suggestion for Smart Reply",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew Henderson",
+    "Rami Al‐Rfou",
+    "Brian P. Strope",
+    "Yun-Hsuan Sung",
+    "Laszlo Lukacs",
+    "Ruiqi Guo",
+    "Sanjiv Kumar",
+    "Balint Miklos",
+    "Ray Kurzweil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174544005",
+   "doi": "10.18653/v1/2021.findings-acl.188",
+   "title": "MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wenhui Wang",
+    "Hangbo Bao",
+    "Shaohan Huang",
+    "Li Dong",
+    "Furu Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137010024",
+   "doi": "10.1162/tacl_a_00447",
+   "title": "Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Julia Kreutzer",
+    "Isaac Rayburn Caswell",
+    "Lisa Wang",
+    "Ahsan Wahab",
+    "Daan van Esch",
+    "Nasanbayar Ulzii-Orshikh",
+    "Allahsera Auguste Tapo",
+    "Nishant Subramani",
+    "Artem Sokolov",
+    "Claytone Sikasote"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3038033387",
+   "doi": "10.18653/v1/2020.acl-demos.12",
+   "title": "Multilingual Universal Sentence Encoder for Semantic Retrieval",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yinfei Yang",
+    "Daniel M. Cer",
+    "Amin Ahmad",
+    "Mandy Guo",
+    "Jax Law",
+    "Noah Constant",
+    "Gustavo Hernández Ábrego",
+    "Steve Yuan",
+    "Chris Tar",
+    "Yun-Hsuan Sung"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387156572",
+   "doi": "10.48550/arxiv.2309.14717",
+   "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yuhui Xu",
+    "Lingxi Xie",
+    "Xiaotao Gu",
+    "Xin Chen",
+    "Heng Chang",
+    "Hengheng Zhang",
+    "Chen, Zhengsu",
+    "Xiaopeng Zhang",
+    "Qi Chuan Tian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093334098",
+   "doi": "10.18653/v1/2021.naacl-main.28",
+   "title": "Augmented SBERT: Data Augmentation Method for Improving Bi-Encoders for Pairwise Sentence Scoring Tasks",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nandan Thakur",
+    "Nils Reimers",
+    "Johannes Daxenberger",
+    "Iryna Gurevych"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890394457",
+   "doi": "10.18653/v1/d18-1298",
+   "title": "Training Millions of Personalized Dialogue Agents",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Pierre-Emmanuel Mazaré",
+    "Samuel Humeau",
+    "Martin Raison",
+    "Antoine Bordes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799012885",
+   "doi": "10.1613/jair.1.11675",
+   "title": "Automatic Language Identification in Texts: A Survey",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tommi Jauhiainen",
+    "Marco Lui",
+    "Marcos Zampieri",
+    "Timothy Baldwin",
+    "Krister Lindén"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221165895",
+   "doi": "10.63317/579or68a4ybs",
+   "title": "Towards a Cleaner Document-Oriented Multilingual Crawled Corpus",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Julien Abadji",
+    "Pedro Ortiz Suárez",
+    "Laurent Romary",
+    "Benoît Sagot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389518894",
+   "doi": "10.18653/v1/2023.findings-emnlp.410",
+   "title": "GlotLID: Language Identification for Low-Resource Languages",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amir Hossein Kargaran",
+    "Ayyoob Imani",
+    "François Yvon",
+    "Hinrich Schuetze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385573174",
+   "doi": "10.18653/v1/2022.emnlp-main.233",
+   "title": "Language Contamination Helps Explains the Cross-lingual Capabilities of English Pretrained Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Terra Blevins",
+    "Luke Zettlemoyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095845993",
+   "doi": "10.18653/v1/2020.coling-main.579",
+   "title": "Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Isaac Rayburn Caswell",
+    "Theresa Breiner",
+    "Daan van Esch",
+    "Ankur Bapna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385572245",
+   "doi": "10.18653/v1/2023.acl-short.75",
+   "title": "An Open Dataset and Model for Language Identification",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Laurie Burchell",
+    "Alexandra Birch",
+    "Nikolay Bogoychev",
+    "Kenneth Heafield"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W57814663",
+   "doi": "10.1007/3-540-36618-0_24",
+   "title": "Combining Naive Bayes and n-Gram Language Models for Text Classification",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fuchun Peng",
+    "Dale Schuurmans"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W92274471",
+   "doi": "10.63317/5d3whbd4ovb2",
+   "title": "Language Identification of Short Text Segments with N-gram Models",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tommi Vatanen",
+    "Jaakko J. Väyrynen",
+    "Sámi Virpioja"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2197073048",
+   "doi": "10.1007/978-3-642-40585-3_60",
+   "title": "Selecting and Weighting N-Grams to Identify 1100 Languages",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ralf D. Brown"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076330531",
+   "doi": "10.1145/967900.968129",
+   "title": "Automatic language identification of written texts",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Rafael Dueire Lins",
+    "Paulo Gonçalves"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389519557",
+   "doi": "10.18653/v1/2023.emnlp-main.895",
+   "title": "LIMIT: Language Identification, Misidentification, and Translation using Hierarchical Models in 350+ Languages",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Milind Agarwal",
+    "Md Mahfuz Ibn Alam",
+    "Antonios Anastasopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2250271359",
+   "doi": "",
+   "title": "Native Language Identification: a Simple n-gram Based Approach",
+   "year": 2013,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Binod Gyawali",
+    "Gabriela Ramírez",
+    "Thamar Solorio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297809943",
+   "doi": "10.46895/lis.9.459",
+   "title": "Identification of languages with short sample texts: A linguometric study",
+   "year": 1971,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yukio Nakamura"
+   ]
+  }
+ ]
+}

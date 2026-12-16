@@ -1,0 +1,2094 @@
+{
+ "doi": "10.1038/s41392-026-02963-3",
+ "key": "10.1038_s41392-026-02963-3",
+ "field": "biology",
+ "journal": "Signal Transduction and Targeted Therapy",
+ "title": "IFNAR1-dependent metabolic circuit drives pathogenic neutrophil activation in chronic mucosal inflammation",
+ "publication_date": "2026-09-14",
+ "authors": [
+  "Cecília Pessoa Rodrigues",
+  "Raquel R. Calçada",
+  "Mafalda Arnaud",
+  "Lukas Kaltenbach",
+  "Mika Manser",
+  "Anja Scheidegger",
+  "Leon Sidney Strauss",
+  "Alina Gavrilov",
+  "Sharang Kulkarni",
+  "Ece Yıldız",
+  "Daniela Liberati",
+  "Mairene Coto‐Llerena",
+  "Tamara Hoening",
+  "Markus Martin Kramberg",
+  "Julian Behr",
+  "Anna Mechling",
+  "Marvin Hering",
+  "Kara G. Lassen",
+  "Oliver Soehnlein",
+  "Emma Doran",
+  "Daniel Regan-Komito"
+ ],
+ "openalex_id": "https://openalex.org/W7212439818",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13572512",
+ "words": 14631,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Hornstein, T. & Unfried, K. Protocol for the differentiation of HL-60 cells into a neutrophil-like state. STAR Protoc. 6 , 104135 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Kienle, K. et al. Neutrophils self-limit swarming to contain bacterial growth in vivo. Science 372 , eabe7729 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Németh, T., Sperandio, M. & Mócsai, A. Neutrophils as emerging therapeutic targets. Nat. Rev. Drug Discov. 19 , 253–275 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Vespa, E. et al. Histological scores in patients with inflammatory bowel diseases: the state of the art. J. Clin. Med. 11 , 939 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Drury, B., Hardisty, G., Gray, R. D. & Ho, G.-T. Neutrophil extracellular traps in inflammatory bowel disease: pathogenic mechanisms and clinical translation. Cell Mol. Gastroenterol. Hepatol. 12 , 321–333 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Butler, A., Walton, G. M. & Sapey, E. Neutrophilic inflammation in the pathogenesis of chronic obstructive pulmonary disease. COPD 15 , 392–404 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Capucetti, A., Albano, F. & Bonecchi, R. Multiple roles for chemokines in neutrophil biology. Front. Immunol. 11 , 1259 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Danne, C., Skerniskyte, J., Marteyn, B. & Sokol, H. Neutrophils: from IBD to the gut microbiota. Nat. Rev. Gastroenterol. Hepatol. 21 , 184–197 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Kapellos, T. S. et al. Systemic alterations in neutrophils and their precursors in early-stage chronic obstructive pulmonary disease. Cell Rep. 42 , 112525 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Andreou, N.-P., Legaki, E. & Gazouli, M. Inflammatory bowel disease pathobiology: the role of the interferon signature. Ann. Gastroenterol. 33 , 125–133 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Burn, G. L., Foti, A., Marsman, G., Patel, D. F. & Zychlinsky, A. The Neutrophil. Immunity 54 , 1377–1391 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Xu, C. et al. Automatic cell-type harmonization and integration across Human Cell Atlas datasets. Cell 186 , 5876–5891.e20 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Boutzen, H. et al. A primary hierarchically organized patient-derived model enables in depth interrogation of stemness driven by the coding and non-coding genome. Leukemia 36 , 2690–2704 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Kuhikar, R. et al. Neutrophils generated in vitro from hematopoietic stem cells isolated from apheresis samples and umbilical cord blood form neutrophil extracellular traps. Stem Cell Res. 50 , 102150 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Pellin, D. et al. A comprehensive single cell transcriptional landscape of human hematopoietic progenitors. Nat. Commun. 10 , 2395 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Ali, M. Y., Oliva, C. R., Flor, S. & Griguer, C. E. Mitoferrin, cellular and mitochondrial iron homeostasis. Cells 11 , 3464 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Wang, Y., Li, N., Zhang, X. & Horng, T. Mitochondrial metabolism regulates macrophage biology. J. Biol. Chem. 297 , 100904 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Ye, J. et al. The role of mtDAMPs in the trauma-induced systemic inflammatory response syndrome. Front. Immunol. 14 , 1164187 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Montero Vega, M. T. & de Andrés Martín, A. The significance of toll-like receptors in human diseases. Allergol. Immunopathol. 37 , 252–263 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Shah, R., Shah, A. & Badawy, S. M. An evaluation of deferiprone as twice-a-day tablets or in combination therapy for the treatment of transfusional iron overload in thalassemia syndromes. Expert Rev. Hematol. 16 , 81–94 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Chen, J. et al. DNA of neutrophil extracellular traps promote NF-κB-dependent autoimmunity via cGAS/TLR9 in chronic obstructive pulmonary disease. Signal Transduct. Target Ther. 9 , 163 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Lande, R. et al. Plasmacytoid dendritic cells sense self-DNA coupled with antimicrobial peptide. Nature 449 , 564–569 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Yokoi, F., Deguchi, S., Watanabe, Y. & Takayama, K. Establishment of an ulcerative colitis model using colon organoids derived from human induced pluripotent stem cells. iScience 27 , 111049 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Irie, E. et al. Enrichment of type I interferon signaling in colonic group 2 innate lymphoid cells in experimental colitis. Front. Immunol. 13 , 982827 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Nauseef, W. M. Human neutrophils murine neutrophils: does it matter? Immunol. Rev. 314 , 442–456 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Montaldo, E. et al. Cellular and transcriptional dynamics of human neutrophils at steady state and upon stress. Nat. Immunol. 23 , 1470–1483 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Injarabian, L., Devin, A., Ransac, S. & Marteyn, B. S. Neutrophil metabolic shift during their lifecycle: impact on their survival and activation. Int. J. Mol. Sci. 21 , 287 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Cotzomi-Ortega, I. et al. Neutrophil NADPH oxidase promotes bacterial eradication and regulates NF-κB-Mediated inflammation via NRF2 signaling during urinary tract infections. Mucosal Immunol. 18 , 402–417 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Zhu, H. & Li, Y. R. Oxidative stress and redox signaling mechanisms of inflammatory bowel disease: updated experimental and clinical evidence. Exp. Biol. Med. 237 , 474–480 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Wandall, J. H. Function of exudative neutrophilic granulocytes in patients with Crohn’s disease or ulcerative colitis. Scand. J. Gastroenterol. 20 , 1151–1156 (1985).",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Huang, Y. et al. Identification of novel biomarkers related to neutrophilic inflammation in COPD. Front. Immunol. 15 , 1410158 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Song, Z., Ghochani, M., McCaffery, J. M., Frey, T. G. & Chan, D. C. Mitofusins and OPA1 mediate sequential steps in mitochondrial membrane fusion. Mol. Biol. Cell 20 , 3525–3532 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Amini, P. et al. Neutrophil extracellular trap formation requires OPA1-dependent glycolytic ATP production. Nat. Commun. 9 , 2958 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Elesela, S. & Lukacs, N. W. Role of mitochondria in viral infections. Life 11 , 232 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Hanada, Y. et al. MAVS is energized by Mff which senses mitochondrial metabolism via AMPK for acute antiviral immunity. Nat. Commun. 11 , 5711 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. West, A. P., Shadel, G. S. & Ghosh, S. Mitochondria in innate immune responses. Nat. Rev. Immunol. 11 , 389–402 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Sheng, X. & Cristea, I. M. The antiviral sirtuin 3 bridges protein acetylation to mitochondrial integrity and metabolism during human cytomegalovirus infection. PLoS Pathog. 17 , e1009506 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Chowdhury, C. S. et al. Type I IFN-mediated NET release promotes Mycobacterium tuberculosis replication and is associated with granuloma caseation. Cell Host Microbe 32 , 2092–2111.e7 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Lande, R. et al. Neutrophils activate plasmacytoid dendritic cells by releasing self-DNA-peptide complexes in systemic lupus erythematosus. Sci. Transl. Med. 3 , 73ra19 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Steckelberg, J. M. & Wilson, W. R. Infections associated with implantable cardioverter defibrillators-still more questions. Clin. Infect. Dis. 27 , 270–271 (1998).",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Denny, M. F. et al. A distinct subset of proinflammatory neutrophils isolated from patients with systemic lupus erythematosus induces vascular damage and synthesizes type I IFNs. J. Immunol. 184 , 3284–3297 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Jia, Y., Xia, Y., Chen, S. & Feng, G. Stratified shared genetic architecture of IBD and RA: an integrated analysis from polygenic overlap to directional heterogeneity. Front. Immunol. 16 , 1711302 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. McElrath, C. et al. Critical role of interferons in gastrointestinal injury repair. Nat. Commun. 12 , 2624 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. King, M. R., Kemp, R. A. & Gadeock, S. Type I interferons in inflammatory bowel diseases: balancing barrier integrity, repair and inflammation in the intestinal epithelium. Front. Med. 12 , 1713424 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Smith, P. et al. Infection with a helminth parasite prevents experimental colitis via a macrophage-mediated mechanism. J. Immunol. 178 , 4557–4566 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Dieleman, L. A. et al. Chronic experimental colitis induced by dextran sulphate sodium (DSS) is characterized by Th1 and Th2 cytokines. Clin. Exp. Immunol. 114 , 385–391 (1998).",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Gagnon, J. A. et al. Efficient mutagenesis by Cas9 protein-mediated oligonucleotide insertion and large-scale assessment of single-guide RNAs. PLoS ONE 9 , e98186 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Metwally, R. H. Can neutrophil/lymphocyte ratio assess inflammatory bowel disease activity and severity in children? Turk. J. Gastroenterol. 33 , 1058–1061 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Sachs, N. et al. Long-term expanding human airway organoids for disease modeling. EMBO J. 38 , e100300 (2019).",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2963_CR1",
+   "doi": "10.1016/j.xpro.2025.104135",
+   "author": "T Hornstein",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Hornstein, T. & Unfried, K. Protocol for the differentiation of HL-60 cells into a neutrophil-like state. STAR Protoc. 6, 104135 (2025)."
+  },
+  {
+   "n": 2,
+   "key": "2963_CR2",
+   "doi": "10.1126/science.abe7729",
+   "author": "K Kienle",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kienle, K. et al. Neutrophils self-limit swarming to contain bacterial growth in vivo. Science 372, eabe7729 (2021)."
+  },
+  {
+   "n": 3,
+   "key": "2963_CR3",
+   "doi": "10.1038/s41573-019-0054-z",
+   "author": "T Németh",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Németh, T., Sperandio, M. & Mócsai, A. Neutrophils as emerging therapeutic targets. Nat. Rev. Drug Discov. 19, 253–275 (2020)."
+  },
+  {
+   "n": 4,
+   "key": "2963_CR4",
+   "doi": "10.3390/jcm11040939",
+   "author": "E Vespa",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Vespa, E. et al. Histological scores in patients with inflammatory bowel diseases: the state of the art. J. Clin. Med. 11, 939 (2022)."
+  },
+  {
+   "n": 5,
+   "key": "2963_CR5",
+   "doi": "10.1016/j.jcmgh.2021.03.002",
+   "author": "B Drury",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Drury, B., Hardisty, G., Gray, R. D. & Ho, G.-T. Neutrophil extracellular traps in inflammatory bowel disease: pathogenic mechanisms and clinical translation. Cell Mol. Gastroenterol. Hepatol. 12, 321–333 (2021)."
+  },
+  {
+   "n": 6,
+   "key": "2963_CR6",
+   "doi": "10.1080/15412555.2018.1476475",
+   "author": "A Butler",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Butler, A., Walton, G. M. & Sapey, E. Neutrophilic inflammation in the pathogenesis of chronic obstructive pulmonary disease. COPD 15, 392–404 (2018)."
+  },
+  {
+   "n": 7,
+   "key": "2963_CR7",
+   "doi": "10.3389/fimmu.2020.01259",
+   "author": "A Capucetti",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Capucetti, A., Albano, F. & Bonecchi, R. Multiple roles for chemokines in neutrophil biology. Front. Immunol. 11, 1259 (2020)."
+  },
+  {
+   "n": 8,
+   "key": "2963_CR8",
+   "doi": "10.1038/s41575-023-00871-3",
+   "author": "C Danne",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Danne, C., Skerniskyte, J., Marteyn, B. & Sokol, H. Neutrophils: from IBD to the gut microbiota. Nat. Rev. Gastroenterol. Hepatol. 21, 184–197 (2024)."
+  },
+  {
+   "n": 9,
+   "key": "2963_CR9",
+   "doi": "10.1016/j.celrep.2023.112525",
+   "author": "TS Kapellos",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kapellos, T. S. et al. Systemic alterations in neutrophils and their precursors in early-stage chronic obstructive pulmonary disease. Cell Rep. 42, 112525 (2023)."
+  },
+  {
+   "n": 10,
+   "key": "2963_CR10",
+   "doi": "",
+   "author": "N-P Andreou",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Andreou, N.-P., Legaki, E. & Gazouli, M. Inflammatory bowel disease pathobiology: the role of the interferon signature. Ann. Gastroenterol. 33, 125–133 (2020)."
+  },
+  {
+   "n": 11,
+   "key": "2963_CR11",
+   "doi": "10.1016/j.immuni.2021.06.006",
+   "author": "G L Burn",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Burn, G. L., Foti, A., Marsman, G., Patel, D. F. & Zychlinsky, A. The Neutrophil. Immunity 54, 1377–1391 (2021)."
+  },
+  {
+   "n": 12,
+   "key": "2963_CR12",
+   "doi": "10.1016/j.cell.2023.11.026",
+   "author": "C Xu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Xu, C. et al. Automatic cell-type harmonization and integration across Human Cell Atlas datasets. Cell 186, 5876–5891.e20 (2023)."
+  },
+  {
+   "n": 13,
+   "key": "2963_CR13",
+   "doi": "10.1038/s41375-022-01697-9",
+   "author": "H Boutzen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Boutzen, H. et al. A primary hierarchically organized patient-derived model enables in depth interrogation of stemness driven by the coding and non-coding genome. Leukemia 36, 2690–2704 (2022)."
+  },
+  {
+   "n": 14,
+   "key": "2963_CR14",
+   "doi": "10.1016/j.scr.2020.102150",
+   "author": "R Kuhikar",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kuhikar, R. et al. Neutrophils generated in vitro from hematopoietic stem cells isolated from apheresis samples and umbilical cord blood form neutrophil extracellular traps. Stem Cell Res. 50, 102150 (2020)."
+  },
+  {
+   "n": 15,
+   "key": "2963_CR15",
+   "doi": "10.1038/s41467-019-10291-0",
+   "author": "D Pellin",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Pellin, D. et al. A comprehensive single cell transcriptional landscape of human hematopoietic progenitors. Nat. Commun. 10, 2395 (2019)."
+  },
+  {
+   "n": 16,
+   "key": "2963_CR16",
+   "doi": "10.3390/cells11213464",
+   "author": "MY Ali",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Ali, M. Y., Oliva, C. R., Flor, S. & Griguer, C. E. Mitoferrin, cellular and mitochondrial iron homeostasis. Cells 11, 3464 (2022)."
+  },
+  {
+   "n": 17,
+   "key": "2963_CR17",
+   "doi": "10.1016/j.jbc.2021.100904",
+   "author": "Y Wang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Wang, Y., Li, N., Zhang, X. & Horng, T. Mitochondrial metabolism regulates macrophage biology. J. Biol. Chem. 297, 100904 (2021)."
+  },
+  {
+   "n": 18,
+   "key": "2963_CR18",
+   "doi": "10.3389/fimmu.2023.1164187",
+   "author": "J Ye",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ye, J. et al. The role of mtDAMPs in the trauma-induced systemic inflammatory response syndrome. Front. Immunol. 14, 1164187 (2023)."
+  },
+  {
+   "n": 19,
+   "key": "2963_CR19",
+   "doi": "10.1016/j.aller.2009.04.004",
+   "author": "MT Montero Vega",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Montero Vega, M. T. & de Andrés Martín, A. The significance of toll-like receptors in human diseases. Allergol. Immunopathol. 37, 252–263 (2009)."
+  },
+  {
+   "n": 20,
+   "key": "2963_CR20",
+   "doi": "10.1080/17474086.2023.2178409",
+   "author": "R Shah",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shah, R., Shah, A. & Badawy, S. M. An evaluation of deferiprone as twice-a-day tablets or in combination therapy for the treatment of transfusional iron overload in thalassemia syndromes. Expert Rev. Hematol. 16, 81–94 (2023)."
+  },
+  {
+   "n": 21,
+   "key": "2963_CR21",
+   "doi": "10.1038/s41392-024-01881-6",
+   "author": "J Chen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chen, J. et al. DNA of neutrophil extracellular traps promote NF-κB-dependent autoimmunity via cGAS/TLR9 in chronic obstructive pulmonary disease. Signal Transduct. Target Ther. 9, 163 (2024)."
+  },
+  {
+   "n": 22,
+   "key": "2963_CR22",
+   "doi": "10.1038/nature06116",
+   "author": "R Lande",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Lande, R. et al. Plasmacytoid dendritic cells sense self-DNA coupled with antimicrobial peptide. Nature 449, 564–569 (2007)."
+  },
+  {
+   "n": 23,
+   "key": "2963_CR23",
+   "doi": "10.1016/j.isci.2024.111049",
+   "author": "F Yokoi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yokoi, F., Deguchi, S., Watanabe, Y. & Takayama, K. Establishment of an ulcerative colitis model using colon organoids derived from human induced pluripotent stem cells. iScience 27, 111049 (2024)."
+  },
+  {
+   "n": 24,
+   "key": "2963_CR24",
+   "doi": "10.3389/fimmu.2022.982827",
+   "author": "E Irie",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Irie, E. et al. Enrichment of type I interferon signaling in colonic group 2 innate lymphoid cells in experimental colitis. Front. Immunol. 13, 982827 (2022)."
+  },
+  {
+   "n": 25,
+   "key": "2963_CR25",
+   "doi": "10.1111/imr.13154",
+   "author": "WM Nauseef",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Nauseef, W. M. Human neutrophils murine neutrophils: does it matter? Immunol. Rev. 314, 442–456 (2023)."
+  },
+  {
+   "n": 26,
+   "key": "2963_CR26",
+   "doi": "10.1038/s41590-022-01311-1",
+   "author": "E Montaldo",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Montaldo, E. et al. Cellular and transcriptional dynamics of human neutrophils at steady state and upon stress. Nat. Immunol. 23, 1470–1483 (2022)."
+  },
+  {
+   "n": 27,
+   "key": "2963_CR27",
+   "doi": "10.3390/ijms21010287",
+   "author": "L Injarabian",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Injarabian, L., Devin, A., Ransac, S. & Marteyn, B. S. Neutrophil metabolic shift during their lifecycle: impact on their survival and activation. Int. J. Mol. Sci. 21, 287 (2019)."
+  },
+  {
+   "n": 28,
+   "key": "2963_CR28",
+   "doi": "10.1016/j.mucimm.2024.12.010",
+   "author": "I Cotzomi-Ortega",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Cotzomi-Ortega, I. et al. Neutrophil NADPH oxidase promotes bacterial eradication and regulates NF-κB-Mediated inflammation via NRF2 signaling during urinary tract infections. Mucosal Immunol. 18, 402–417 (2025)."
+  },
+  {
+   "n": 29,
+   "key": "2963_CR29",
+   "doi": "10.1258/ebm.2011.011358",
+   "author": "H Zhu",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Zhu, H. & Li, Y. R. Oxidative stress and redox signaling mechanisms of inflammatory bowel disease: updated experimental and clinical evidence. Exp. Biol. Med. 237, 474–480 (2012)."
+  },
+  {
+   "n": 30,
+   "key": "2963_CR30",
+   "doi": "10.3109/00365528509088887",
+   "author": "JH Wandall",
+   "year": "1985",
+   "title": "",
+   "unstructured": "Wandall, J. H. Function of exudative neutrophilic granulocytes in patients with Crohn’s disease or ulcerative colitis. Scand. J. Gastroenterol. 20, 1151–1156 (1985)."
+  },
+  {
+   "n": 31,
+   "key": "2963_CR31",
+   "doi": "10.3389/fimmu.2024.1410158",
+   "author": "Y Huang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Huang, Y. et al. Identification of novel biomarkers related to neutrophilic inflammation in COPD. Front. Immunol. 15, 1410158 (2024)."
+  },
+  {
+   "n": 32,
+   "key": "2963_CR32",
+   "doi": "10.1091/mbc.e09-03-0252",
+   "author": "Z Song",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Song, Z., Ghochani, M., McCaffery, J. M., Frey, T. G. & Chan, D. C. Mitofusins and OPA1 mediate sequential steps in mitochondrial membrane fusion. Mol. Biol. Cell 20, 3525–3532 (2009)."
+  },
+  {
+   "n": 33,
+   "key": "2963_CR33",
+   "doi": "10.1038/s41467-018-05387-y",
+   "author": "P Amini",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Amini, P. et al. Neutrophil extracellular trap formation requires OPA1-dependent glycolytic ATP production. Nat. Commun. 9, 2958 (2018)."
+  },
+  {
+   "n": 34,
+   "key": "2963_CR34",
+   "doi": "10.3390/life11030232",
+   "author": "S Elesela",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Elesela, S. & Lukacs, N. W. Role of mitochondria in viral infections. Life 11, 232 (2021)."
+  },
+  {
+   "n": 35,
+   "key": "2963_CR35",
+   "doi": "10.1038/s41467-020-19287-7",
+   "author": "Y Hanada",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Hanada, Y. et al. MAVS is energized by Mff which senses mitochondrial metabolism via AMPK for acute antiviral immunity. Nat. Commun. 11, 5711 (2020)."
+  },
+  {
+   "n": 36,
+   "key": "2963_CR36",
+   "doi": "10.1038/nri2975",
+   "author": "AP West",
+   "year": "2011",
+   "title": "",
+   "unstructured": "West, A. P., Shadel, G. S. & Ghosh, S. Mitochondria in innate immune responses. Nat. Rev. Immunol. 11, 389–402 (2011)."
+  },
+  {
+   "n": 37,
+   "key": "2963_CR37",
+   "doi": "10.1371/journal.ppat.1009506",
+   "author": "X Sheng",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sheng, X. & Cristea, I. M. The antiviral sirtuin 3 bridges protein acetylation to mitochondrial integrity and metabolism during human cytomegalovirus infection. PLoS Pathog. 17, e1009506 (2021)."
+  },
+  {
+   "n": 38,
+   "key": "2963_CR38",
+   "doi": "10.1016/j.chom.2024.11.008",
+   "author": "CS Chowdhury",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chowdhury, C. S. et al. Type I IFN-mediated NET release promotes Mycobacterium tuberculosis replication and is associated with granuloma caseation. Cell Host Microbe 32, 2092–2111.e7 (2024)."
+  },
+  {
+   "n": 39,
+   "key": "2963_CR39",
+   "doi": "10.1126/scitranslmed.3001180",
+   "author": "R Lande",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Lande, R. et al. Neutrophils activate plasmacytoid dendritic cells by releasing self-DNA-peptide complexes in systemic lupus erythematosus. Sci. Transl. Med. 3, 73ra19 (2011)."
+  },
+  {
+   "n": 40,
+   "key": "2963_CR40",
+   "doi": "10.1086/514674",
+   "author": "JM Steckelberg",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Steckelberg, J. M. & Wilson, W. R. Infections associated with implantable cardioverter defibrillators-still more questions. Clin. Infect. Dis. 27, 270–271 (1998)."
+  },
+  {
+   "n": 41,
+   "key": "2963_CR41",
+   "doi": "10.4049/jimmunol.0902199",
+   "author": "MF Denny",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Denny, M. F. et al. A distinct subset of proinflammatory neutrophils isolated from patients with systemic lupus erythematosus induces vascular damage and synthesizes type I IFNs. J. Immunol. 184, 3284–3297 (2010)."
+  },
+  {
+   "n": 42,
+   "key": "2963_CR42",
+   "doi": "10.3389/fimmu.2025.1711302",
+   "author": "Y Jia",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Jia, Y., Xia, Y., Chen, S. & Feng, G. Stratified shared genetic architecture of IBD and RA: an integrated analysis from polygenic overlap to directional heterogeneity. Front. Immunol. 16, 1711302 (2025)."
+  },
+  {
+   "n": 43,
+   "key": "2963_CR43",
+   "doi": "10.1038/s41467-021-22928-0",
+   "author": "C McElrath",
+   "year": "2021",
+   "title": "",
+   "unstructured": "McElrath, C. et al. Critical role of interferons in gastrointestinal injury repair. Nat. Commun. 12, 2624 (2021)."
+  },
+  {
+   "n": 44,
+   "key": "2963_CR44",
+   "doi": "10.3389/fmed.2025.1713424",
+   "author": "MR King",
+   "year": "2025",
+   "title": "",
+   "unstructured": "King, M. R., Kemp, R. A. & Gadeock, S. Type I interferons in inflammatory bowel diseases: balancing barrier integrity, repair and inflammation in the intestinal epithelium. Front. Med. 12, 1713424 (2025)."
+  },
+  {
+   "n": 45,
+   "key": "2963_CR45",
+   "doi": "10.4049/jimmunol.178.7.4557",
+   "author": "P Smith",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Smith, P. et al. Infection with a helminth parasite prevents experimental colitis via a macrophage-mediated mechanism. J. Immunol. 178, 4557–4566 (2007)."
+  },
+  {
+   "n": 46,
+   "key": "2963_CR46",
+   "doi": "10.1046/j.1365-2249.1998.00728.x",
+   "author": "LA Dieleman",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Dieleman, L. A. et al. Chronic experimental colitis induced by dextran sulphate sodium (DSS) is characterized by Th1 and Th2 cytokines. Clin. Exp. Immunol. 114, 385–391 (1998)."
+  },
+  {
+   "n": 47,
+   "key": "2963_CR47",
+   "doi": "10.1371/journal.pone.0098186",
+   "author": "JA Gagnon",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Gagnon, J. A. et al. Efficient mutagenesis by Cas9 protein-mediated oligonucleotide insertion and large-scale assessment of single-guide RNAs. PLoS ONE 9, e98186 (2014)."
+  },
+  {
+   "n": 48,
+   "key": "2963_CR48",
+   "doi": "10.5152/tjg.2022.21889",
+   "author": "RH Metwally",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Metwally, R. H. Can neutrophil/lymphocyte ratio assess inflammatory bowel disease activity and severity in children? Turk. J. Gastroenterol. 33, 1058–1061 (2022)."
+  },
+  {
+   "n": 49,
+   "key": "2963_CR49",
+   "doi": "10.15252/embj.2018100300",
+   "author": "N Sachs",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Sachs, N. et al. Long-term expanding human airway organoids for disease modeling. EMBO J. 38, e100300 (2019)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2032227357",
+   "doi": "10.1038/nri3399",
+   "title": "Neutrophil recruitment and function in health and inflammation",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Elżbieta Kołaczkowska",
+    "Paul Kubes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973260880",
+   "doi": "10.1126/science.1247005",
+   "title": "Genome-Scale CRISPR-Cas9 Knockout Screening in Human Cells",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ophir Shalem",
+    "Neville E. Sanjana",
+    "Ella Hartenian",
+    "Xi Shi",
+    "David A. Scott",
+    "Tarjei Sigurd Mikkelsen",
+    "Dirk Heckl",
+    "Benjamin L. Ebert",
+    "David E. Root",
+    "John G. Doench"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031211461",
+   "doi": "10.1038/nmeth.3047",
+   "title": "Improved vectors and genome-wide libraries for CRISPR screening",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Neville E. Sanjana",
+    "Ophir Shalem",
+    "Feng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143625465",
+   "doi": "10.1038/nature11582",
+   "title": "Host–microbe interactions have shaped the genetic architecture of inflammatory bowel disease",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Luke Jostins",
+    "Stephan Ripke",
+    "Rinse Karel Weersma",
+    "Richard H. Duerr",
+    "Dermot P.B. McGovern",
+    "Ken Y. Hui",
+    "James Lee",
+    "L. Philip Schumm",
+    "Yashoda Sharma",
+    "Carl A. Anderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106070783",
+   "doi": "10.1093/nar/gku936",
+   "title": "Easy quantitative assessment of genome editing by sequence trace decomposition",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eva Karina Brinkman",
+    "Tao Chen",
+    "Mario Amendola",
+    "Bas van Steensel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084951281",
+   "doi": "10.1038/nature06116",
+   "title": "Plasmacytoid dendritic cells sense self-DNA coupled with antimicrobial peptide",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Roberto Lande",
+    "Josh D. Gregorio",
+    "Valeria Facchinetti",
+    "Bithi Chatterjee",
+    "Yi-Hong Wang",
+    "Bernhard Homey",
+    "Wei Cao",
+    "Yui‐Hsi Wang",
+    "Bing Su",
+    "Frank Oliver Nestle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2206617731",
+   "doi": "10.1084/jem.20151570",
+   "title": "Immunometabolism governs dendritic cell and macrophage function",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Luke A.J. O'Neill",
+    "Edward J. Pearce"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2460752692",
+   "doi": "10.1016/j.cmet.2016.06.004",
+   "title": "Itaconate Links Inhibition of Succinate Dehydrogenase with Macrophage Metabolic Remodeling and Regulation of Inflammation",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vicky Lampropoulou",
+    "Alexey Sergushichev",
+    "Monika Bambousková",
+    "Sharmila Nair",
+    "Emma E. Vincent",
+    "Ekaterina Loginicheva",
+    "Luisa Cervantes‐Barragán",
+    "Xiucui Ma",
+    "Stanley Ching‐Cheng Huang",
+    "Takla Griss"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2792366526",
+   "doi": "10.3389/fphys.2018.00113",
+   "title": "Neutrophil: A Cell with Many Roles in Inflammation or Several Cell Types?",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlos Rosales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033448006",
+   "doi": "10.1038/nri2975",
+   "title": "Mitochondria in innate immune responses",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew Phillip West",
+    "Gerald S. Shadel",
+    "Sankar Ghosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041062936",
+   "doi": "10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Taylor Sterling Adams",
+    "Jonas C. Schupp",
+    "Sergio Poli",
+    "Ehab A. Ayaub",
+    "Nir Neumark",
+    "Farida Ahangari",
+    "Sarah G. Chu",
+    "Benjamin A. Raby",
+    "Giuseppe DeIuliis",
+    "Michael Januszyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134595043",
+   "doi": "10.1126/scitranslmed.3001180",
+   "title": "Neutrophils Activate Plasmacytoid Dendritic Cells by Releasing Self-DNA–Peptide Complexes in Systemic Lupus Erythematosus",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Roberto Lande",
+    "Dipyaman Ganguly",
+    "Valeria Facchinetti",
+    "Loredana Frasca",
+    "Curdin Conrad",
+    "Josh D. Gregorio",
+    "Stephan Meller",
+    "Georgios Chamilos",
+    "Rosalie Sebasigari",
+    "Valeria Riccieri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2050445005",
+   "doi": "10.1046/j.1365-2249.1998.00728.x",
+   "title": "Chronic experimental colitis induced by dextran sulphate sodium (DSS) is characterized by Th1 and Th2 cytokines",
+   "year": 1998,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Levinus Albert Dieleman",
+    "Mary J. H. J. Palmen",
+    "Halil Akol",
+    "Elisabeth Bloemena",
+    "Amado Salvador Peña",
+    "Stephan G. M. Meuwissen",
+    "E. P. van Rees"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799736418",
+   "doi": "10.15252/embj.2018100300",
+   "title": "Long‐term expanding human airway organoids for disease modeling",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Norman Sachs",
+    "Angelos Papaspyropoulos",
+    "Domenique D. Zomer-van Ommen",
+    "Inha Heo",
+    "Lena Böttinger",
+    "Dymph Klay",
+    "Fleur Weeber",
+    "Guizela Huelsz‐Prince",
+    "Nino Iakobachvili",
+    "Gimano D. Amatngalim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164695230",
+   "doi": "10.1371/journal.pone.0098186",
+   "title": "Efficient Mutagenesis by Cas9 Protein-Mediated Oligonucleotide Insertion and Large-Scale Assessment of Single-Guide RNAs",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James A. Gagnon",
+    "Eivind Valen",
+    "Summer B. Thyme",
+    "Peng Huang",
+    "Laila Ahkmetova",
+    "Andrea Pauli",
+    "Tessa G. Montague",
+    "Steve Zimmerman",
+    "Constance Richter",
+    "Alexander F. Schier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3044190151",
+   "doi": "10.1038/s41590-020-0736-z",
+   "title": "Single-cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xuemei Xie",
+    "Qiang Shi",
+    "Peng Wu",
+    "Xiaoyu Zhang",
+    "Hiroto Kambara",
+    "Jiayu Su",
+    "Hongbo Yu",
+    "Shin‐Young Park",
+    "Rongxia Guo",
+    "Qian Ren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1564279536",
+   "doi": "10.4049/jimmunol.0902199",
+   "title": "A Distinct Subset of Proinflammatory Neutrophils Isolated from Patients with Systemic Lupus Erythematosus Induces Vascular Damage and Synthesizes Type I IFNs",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael F. Denny",
+    "Srilakshmi Yalavarthi",
+    "Wenpu Zhao",
+    "Seth G. Thacker",
+    "Marc Anderson",
+    "Ashley R. Sandy",
+    "W. Joseph McCune",
+    "Mariana J. Kaplan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069931076",
+   "doi": "10.1038/mi.2012.24",
+   "title": "The role of neutrophils during intestinal inflammation",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bénédicte Fournier",
+    "Charles A. Parkos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164886443",
+   "doi": "10.1091/mbc.e09-03-0252",
+   "title": "Mitofusins and OPA1 Mediate Sequential Steps in Mitochondrial Membrane Fusion",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhiyin Song",
+    "Mariam Ghochani",
+    "J. Michael McCaffery",
+    "Terrence Frey",
+    "David C. Chan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002371404",
+   "doi": "10.1038/s41573-019-0054-z",
+   "title": "Neutrophils as emerging therapeutic targets",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tamás Németh",
+    "Markus Sperandio",
+    "Attila Mócsai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097197008",
+   "doi": "10.1016/j.cell.2020.09.058",
+   "title": "Innate Immune Training of Granulopoiesis Promotes Anti-tumor Activity",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lydia Kalafati",
+    "Ioannis Kourtzelis",
+    "Jonas Schulte-Schrepping",
+    "Xiaofei Li",
+    "Aikaterini Hatzioannou",
+    "Tatyana Grinenko",
+    "Eman Hagag",
+    "Anupam N. Sinha",
+    "Canan Has",
+    "Sevina Dietz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2312701756",
+   "doi": "10.1258/ebm.2011.011358",
+   "title": "Oxidative stress and redox signaling mechanisms of inflammatory bowel disease: updated experimental and clinical evidence",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hong Zhu",
+    "Y. Robert Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3032976905",
+   "doi": "10.3389/fendo.2020.00365",
+   "title": "The Role of the Pentose Phosphate Pathway in Diabetes and Cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tongxin Ge",
+    "Jiawen Yang",
+    "Shihui Zhou",
+    "Yuchen Wang",
+    "Yakui Li",
+    "Xuemei Tong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2578607799",
+   "doi": "10.1016/j.immuni.2016.12.012",
+   "title": "Neutrophils in Homeostasis, Immunity, and Cancer",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "José Ángel Nicolás-Ávila",
+    "José M. Adrover",
+    "Andrés Hidalgo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948104182",
+   "doi": "10.1038/s41467-019-10291-0",
+   "title": "A comprehensive single cell transcriptional landscape of human hematopoietic progenitors",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Danilo Pellin",
+    "Mariana Loperfido",
+    "Cristina Baricordi",
+    "Samuel L. Wolock",
+    "Annita Montepeloso",
+    "Olga K. Weinberg",
+    "Alessandra Biffi",
+    "Allon Moshe Klein",
+    "Luca Biasco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2040170593",
+   "doi": "10.1097/mib.0000000000000057",
+   "title": "Meta-analysis: Fecal Calprotectin for Assessment of Inflammatory Bowel Disease Activity",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinfeng Lin",
+    "Jinmin Chen",
+    "Junhua Zuo",
+    "Allen Yu",
+    "Zhu-Jun Xiao",
+    "Feihong Deng",
+    "Biao Nie",
+    "Bo Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2516679218",
+   "doi": "",
+   "title": "A Review on Iron Chelators in Treatment of Iron Overload Syndromes.",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Naser Mobarra",
+    "Mehrnoosh Shanaki",
+    "Hassan Ehteram",
+    "Hajar Nasiri",
+    "Mehdi Sahmani",
+    "Mohsen Saeidi",
+    "Mehdi Goudarzi",
+    "Hoda Pourkarim",
+    "Mehdi Azad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3046383992",
+   "doi": "10.3389/fimmu.2020.01259",
+   "title": "Multiple Roles for Chemokines in Neutrophil Biology",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arianna Capucetti",
+    "Francesca Albano",
+    "Raffaella Bonecchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2547876355",
+   "doi": "10.1126/scitranslmed.aag1974",
+   "title": "Resolving TYK2 locus genotype-to-phenotype differences in autoimmunity",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Calliope Athena Dendrou",
+    "Adrián Cortés",
+    "Lydia Shipman",
+    "Hayley G. Evans",
+    "Kathrine E. Attfield",
+    "Luke Jostins",
+    "Thomas R. Barber",
+    "Gurman Kaur",
+    "Subita Balaram Kuttikkatte",
+    "Oliver A. Leach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134346695",
+   "doi": "10.1016/j.jcmgh.2021.03.002",
+   "title": "Neutrophil Extracellular Traps in Inflammatory Bowel Disease: Pathogenic Mechanisms and Clinical Translation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Broc Drury",
+    "Gareth R. Hardisty",
+    "Robert D. Gray",
+    "Gwo‐Tzer Ho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033901345",
+   "doi": "10.1093/ecco-jcc/jjaa110",
+   "title": "ECCO Position Paper: Harmonization of the Approach to Ulcerative Colitis Histopathology",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fernando Magro",
+    "Glen A. Doherty",
+    "Laurent Peyrin‐Biroulet",
+    "Magali Svrcek",
+    "Paula Borralho",
+    "Alissa J. Walsh",
+    "Fátima Carneiro",
+    "Francesca Rosini",
+    "Gert D. Hertogh",
+    "Luc Biedermann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1767092522",
+   "doi": "10.4049/jimmunol.178.7.4557",
+   "title": "Infection with a Helminth Parasite Prevents Experimental Colitis via a Macrophage-Mediated Mechanism",
+   "year": 2007,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Philip Smith",
+    "Niamh E. Mangan",
+    "Caitríona M. Walsh",
+    "Rosie E. Fallon",
+    "Andrew N. J. McKenzie",
+    "Nico van Rooijen",
+    "Padraic G. Fallon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883240788",
+   "doi": "10.1038/s41467-018-05387-y",
+   "title": "Neutrophil extracellular trap formation requires OPA1-dependent glycolytic ATP production",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Poorya Amini",
+    "Darko Stojkov",
+    "Andrea Felser",
+    "Christopher Benjamin Jackson",
+    "Carolina Courage",
+    "André Schaller",
+    "Laurent Gelman",
+    "María Eugenia Soriano",
+    "Jean‐Marc Nuoffer",
+    "Luca Scorrano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2996852036",
+   "doi": "10.3390/ijms21010287",
+   "title": "Neutrophil Metabolic Shift during Their Lifecycle: Impact on Their Survival and Activation",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Louise Injarabian",
+    "Anne Devin",
+    "Stéphane Ransac",
+    "Benoît Marteyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134109352",
+   "doi": "10.3390/life11030232",
+   "title": "Role of Mitochondria in Viral Infections",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Srikanth Elesela",
+    "Nicholas W. Lukacs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W19776453",
+   "doi": "10.1089/ars.2013.5702",
+   "title": "Increased Mitochondrial Electron Transport Chain Activity at Complex I Is Regulated by N -Acetylcysteine in Lymphocytes of Patients with Systemic Lupus Erythematosus",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Edward H. Doherty",
+    "Zachary Oaks",
+    "András Perl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773560724",
+   "doi": "10.1016/j.mito.2017.11.007",
+   "title": "The essential role of mitochondrial dynamics in antiviral immunity",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Seong‐Jun Kim",
+    "Dae‐Gyun Ahn",
+    "Gulam Hussain Syed",
+    "Aleem Siddiqui"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899114827",
+   "doi": "10.2147/copd.s178068",
+   "title": "Defining the role of neutrophil-to-lymphocyte ratio in COPD: a systematic literature review",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuliana Pascual-González",
+    "Marta López‐Sánchez",
+    "Jordi Dorca",
+    "Salud Santos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2886886402",
+   "doi": "10.1080/15412555.2018.1476475",
+   "title": "Neutrophilic Inflammation in the Pathogenesis of Chronic Obstructive Pulmonary Disease",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aidan R. Butler",
+    "Georgia Walton",
+    "Elizabeth Sapey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3007249822",
+   "doi": "10.20524/aog.2020.0457",
+   "title": "Inflammatory bowel disease pathobiology: the role of the interferon signature",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nicolaos-Panagiotis Andreou",
+    "Evangelia Legaki",
+    "M. Gazouli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160252763",
+   "doi": "10.1183/09031936.00062209",
+   "title": "Cigarette smoke induces CXCL8 production by human neutrophils via activation of TLR9 receptor",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Esmaeil Mortaz",
+    "Ian Michael Adcock",
+    "Kazuhiro Ito",
+    "Aletta D. Kraneveld",
+    "Frans P. Nijkamp",
+    "Gert Folkerts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105984259",
+   "doi": "10.1038/s41467-020-19287-7",
+   "title": "MAVS is energized by Mff which senses mitochondrial metabolism via AMPK for acute antiviral immunity",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuki Hanada",
+    "Naotada Ishihara",
+    "Lixiang Wang",
+    "Hidenori Otera",
+    "Takaya Ishihara",
+    "Takumi Koshiba",
+    "Katsuyoshi Mihara",
+    "Yoshihiro Ogawa",
+    "Masatoshi Nomura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2804219176",
+   "doi": "10.2147/copd.s159915",
+   "title": "Blood MCP-1 levels are increased in chronic obstructive pulmonary disease patients with prevalent emphysema",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonino Di Stefano",
+    "Teresa Coccini",
+    "E. Roda",
+    "Cinzia Signorini",
+    "Bruno Balbi",
+    "Giuseppe Brunetti",
+    "Piero Ceriana"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013719225",
+   "doi": "10.1093/jcag/gwaa009",
+   "title": "Fecal Calprotectin, CRP and Leucocytes in IBD Patients: Comparison of Biomarkers With Biopsy Results",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barry D. Kyle",
+    "Terence A. Agbor",
+    "Shajib Sharif",
+    "Usha Chauhan",
+    "John Kenneth Marshall",
+    "Smita L S Halder",
+    "Stephen Ip",
+    "Waliul Islam Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162062603",
+   "doi": "10.1016/j.aller.2009.04.004",
+   "title": "The significance of toll-like receptors in human diseases",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M.T. Montero Vega",
+    "Ana de‐Andrés‐Martín"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027979972",
+   "doi": "10.1126/sciadv.aaz4815",
+   "title": "Temporal expression of MOF acetyltransferase primes transcription factor networks for erythroid fate",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cecília Pessoa Rodrigues",
+    "Josip S. Herman",
+    "Benjamin Herquel",
+    "Claudia Isabelle Keller Valsecchi",
+    "Thomas Stehlé",
+    "Dominic Grün",
+    "Asifa Akhtar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3154188917",
+   "doi": "10.1371/journal.ppat.1009506",
+   "title": "The antiviral sirtuin 3 bridges protein acetylation to mitochondrial integrity and metabolism during human cytomegalovirus infection",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinlei Sheng",
+    "Ileana M. Cristea"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1972850769",
+   "doi": "10.3109/00365528509088887",
+   "title": "Function of Exudative Neutrophilic Granulocytes in Patients with Crohn's Disease or Ulcerative Colitis",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Johan Heugh Wandall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3114799991",
+   "doi": "10.1016/j.scr.2020.102150",
+   "title": "Neutrophils generated in vitro from hematopoietic stem cells isolated from apheresis samples and umbilical cord blood form neutrophil extracellular traps",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rutuja Kuhikar",
+    "Nikhat Khan",
+    "Satyajeet Khare",
+    "Amit Fulzele",
+    "Sameer Ramesh Melinkeri",
+    "Vaijayanti Prakash Kale",
+    "Lalita S. Limaye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159516542",
+   "doi": "10.1086/514674",
+   "title": "Editorial Response: Infections Associated with Implantable Cardioverter Defibrillators‐‐Still More Questions",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James M. Steckelberg",
+    "Walter R. Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280596398",
+   "doi": "10.1126/science.abl5197",
+   "title": "Cross-tissue immune cell analysis reveals tissue-specific features in humans",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cecilia Domínguez Conde",
+    "Chuan Xu",
+    "Lorna B. Jarvis",
+    "Daniel B. Rainbow",
+    "Steven B. Wells",
+    "Tomás Gomes",
+    "Sarah Howlett",
+    "Ondřej Suchánek",
+    "Krzysztof Polański",
+    "Hamish W. King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206320827",
+   "doi": "10.1016/j.immuni.2021.06.006",
+   "title": "The Neutrophil",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Garth Lawrence Burn",
+    "A Foti",
+    "Gerben Marsman",
+    "Dhiren F. Patel",
+    "Arturo Zychlinsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4206756949",
+   "doi": "10.1038/s41423-021-00832-3",
+   "title": "Neutrophils in chronic inflammatory diseases",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrea Herrero-Cervera",
+    "Oliver Soehnlein",
+    "Ellinor Maria Kenne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390064086",
+   "doi": "10.1016/j.cell.2023.11.026",
+   "title": "Automatic cell-type harmonization and integration across Human Cell Atlas datasets",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chuan Xu",
+    "Martin Prete",
+    "Simone Webb",
+    "Laura Jardine",
+    "Benjamin J. Stewart",
+    "Regina Hoo",
+    "Peng He",
+    "Kerstin B. Meyer",
+    "Sarah Amalia Teichmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405035217",
+   "doi": "10.1038/s41392-024-02049-y",
+   "title": "Neutrophil diversity and function in health and disease",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fengyuan Zhang",
+    "Yidan Xia",
+    "Jiayang Su",
+    "Fushi Quan",
+    "Hengzong Zhou",
+    "Qirong Li",
+    "Qiang Feng",
+    "Chao Lin",
+    "Dongxu Wang",
+    "Ziping Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3175902314",
+   "doi": "10.1016/j.jbc.2021.100904",
+   "title": "Mitochondrial metabolism regulates macrophage biology",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yafang Wang",
+    "Na Li",
+    "Xin Zhang",
+    "Tiffany Horng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389924375",
+   "doi": "10.1038/s41575-023-00871-3",
+   "title": "Neutrophils: from IBD to the gut microbiota",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Camille Danne",
+    "Jūratė Skerniškytė",
+    "Benoît Marteyn",
+    "Harry Sokol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296685793",
+   "doi": "10.1038/s41590-022-01311-1",
+   "title": "Cellular and transcriptional dynamics of human neutrophils at steady state and upon stress",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elisa Montaldo",
+    "Eleonora Lusito",
+    "Valentina Bianchessi",
+    "Nicoletta Caronni",
+    "Serena Scala",
+    "Luca Basso Ricci",
+    "Carla Cantaffa",
+    "Alice Masserdotti",
+    "Mattia Barilaro",
+    "Simona Barresi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3169973500",
+   "doi": "10.1126/science.abe7729",
+   "title": "Neutrophils self-limit swarming to contain bacterial growth in vivo",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Korbinian Kienle",
+    "Katharina M. Glaser",
+    "Sarah Eickhoff",
+    "Michael Mihlan",
+    "Konrad Knöpper",
+    "Eduardo Reátegui",
+    "Maximilian W. Epple",
+    "Matthias Gunzer",
+    "Ralf Baumeister",
+    "Teresa K. Tarrant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399711913",
+   "doi": "10.1038/s41392-024-01881-6",
+   "title": "DNA of neutrophil extracellular traps promote NF-κB-dependent autoimmunity via cGAS/TLR9 in chronic obstructive pulmonary disease",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jun Chen",
+    "Tao Wang",
+    "Xiaoou Li",
+    "Lijuan Gao",
+    "Ke Wang",
+    "Mengxin Cheng",
+    "Zijian Zeng",
+    "Lei Chen",
+    "Yongchun Shen",
+    "Fuqiang Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367298785",
+   "doi": "10.1007/s13577-023-00905-7",
+   "title": "Neutrophil (dys)function due to altered immuno-metabolic axis in type 2 diabetes: implications in combating infections",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pooja Yedehalli Thimmappa",
+    "Sampara Vasishta",
+    "Kailash Ganesh",
+    "Aswathy S Nair",
+    "Manjunath Bandu Joshi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413389163",
+   "doi": "10.1016/j.cell.2025.06.044",
+   "title": "Interferons in health and disease",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel F. R. Boehmer",
+    "Ivan Zanoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404993890",
+   "doi": "10.1016/j.chom.2024.11.008",
+   "title": "Type I IFN-mediated NET release promotes Mycobacterium tuberculosis replication and is associated with granuloma caseation",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chanchal Sur Chowdhury",
+    "Rachel L. Kinsella",
+    "Michael E. McNehlan",
+    "Sumanta Kumar Naik",
+    "Daniel Scot Lane",
+    "Priyanka Talukdar",
+    "Asya Smirnov",
+    "Neha Dubey",
+    "Ananda N. Rankin",
+    "Samuel R. McKee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229016802",
+   "doi": "10.1038/s41467-022-30126-9",
+   "title": "Combinatorial GxGxE CRISPR screen identifies SLC25A39 in mitochondrial glutathione transport linking iron homeostasis to OXPHOS",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaojian Shi",
+    "Bryn Reinstadler",
+    "Hardik Shah",
+    "Tsz‐Leung To",
+    "Katie Byrne",
+    "Luanna C. Summer",
+    "Sarah E. Calvo",
+    "Olga Goldberger",
+    "John G. Doench",
+    "Vamsi K. Mootha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309167556",
+   "doi": "10.1111/imr.13154",
+   "title": "Human neutrophils ≠ murine neutrophils: Does it matter?",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "William Michael Nauseef"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378437872",
+   "doi": "10.1016/j.celrep.2023.112525",
+   "title": "Systemic alterations in neutrophils and their precursors in early-stage chronic obstructive pulmonary disease",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Theodore S. Kapellos",
+    "Kevin E. Bassler",
+    "Wataru Fujii",
+    "Christina Nalkurthi",
+    "Anna C. Schaar",
+    "Lorenzo Bonaguro",
+    "Tal Pecht",
+    "Izabela Galvão",
+    "Shobhit Agrawal",
+    "Adem Saglam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213296620",
+   "doi": "10.3390/jcm11040939",
+   "title": "Histological Scores in Patients with Inflammatory Bowel Diseases: The State of the Art",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Edoardo Vespa",
+    "Ferdinando D’Amico",
+    "Mauro Sollai",
+    "Mariangela Allocca",
+    "Federica Furfaro",
+    "Alessandra Zilli",
+    "Arianna Dal Buono",
+    "Roberto Gabbiadini",
+    "Silvio Danese",
+    "Gionata Fiorino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309090744",
+   "doi": "10.3390/cells11213464",
+   "title": "Mitoferrin, Cellular and Mitochondrial Iron Homeostasis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Md. Yousuf Ali",
+    "Claudia R. Oliva",
+    "Susanne Flor",
+    "Corinne E. Griguer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384665908",
+   "doi": "10.3389/fimmu.2023.1164187",
+   "title": "The role of mtDAMPs in the trauma-induced systemic inflammatory response syndrome",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jingjing Ye",
+    "Xiaodan Hu",
+    "Zhiwei Wang",
+    "Rui Li",
+    "Lebin Gan",
+    "Mengwei Zhang",
+    "Tianbing Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399186053",
+   "doi": "10.3389/fimmu.2024.1410158",
+   "title": "Identification of novel biomarkers related to neutrophilic inflammation in COPD",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuchen Huang",
+    "Yang Niu",
+    "Xuezhao Wang",
+    "Xiaochen Li",
+    "Yuanzhou He",
+    "Xiansheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407877674",
+   "doi": "10.3390/ijms26051955",
+   "title": "The Essential Role of Mitochondrial Dynamics in Viral Infections",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xujie Duan",
+    "Rui Liu",
+    "Wenjing Lan",
+    "Shuying Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3161692904",
+   "doi": "10.1038/s41467-021-22928-0",
+   "title": "Critical role of interferons in gastrointestinal injury repair",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "McElrath Constance",
+    "Vanessa Espinosa",
+    "Jian-Da Lin",
+    "Peng Jianya",
+    "S Raghavendra",
+    "Orchi Dutta",
+    "Tseng Hsiang-Chi",
+    "S V Smirnov",
+    "Heidi P. Risman",
+    "Marvin J. Sandoval"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405634644",
+   "doi": "10.1016/j.mucimm.2024.12.010",
+   "title": "Neutrophil NADPH oxidase promotes bacterial eradication and regulates NF-κB-Mediated inflammation via NRF2 signaling during urinary tract infections",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Israel Cotzomi-Ortega",
+    "Emily E. Rosowski",
+    "Xin Wang",
+    "Yuriko I. Sánchez-Zamora",
+    "Jeimy M Lopez-Torres",
+    "Gamaliel Sanchez-Orellana",
+    "Rachel Han",
+    "Gabriela Vasquez-Martinez",
+    "Gabriel Mayoral Andrade",
+    "Gregory A. Ballash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415024120",
+   "doi": "10.1016/j.xpro.2025.104135",
+   "title": "Protocol for the differentiation of HL-60 cells into a neutrophil-like state",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tamara Hornstein",
+    "Klaus Unfried"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416676613",
+   "doi": "10.3389/fmed.2025.1713424",
+   "title": "Type I interferons in inflammatory bowel diseases: balancing barrier integrity, repair and inflammation in the intestinal epithelium",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "M.M. Smith King",
+    "Roslyn A. Kemp",
+    "Safina Gadeock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402878636",
+   "doi": "10.1016/j.isci.2024.111049",
+   "title": "Establishment of an ulcerative colitis model using colon organoids derived from human induced pluripotent stem cells",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fuki Yokoi",
+    "Sayaka Deguchi",
+    "Yukio Watanabe",
+    "Kazuo Takayama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3194971930",
+   "doi": "10.3389/fimmu.2021.729763",
+   "title": "Mitochondrial Nucleic Acid as a Driver of Pathogenic Type I Interferon Induction in Mendelian Disease",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alice Lepelley",
+    "Timothy Wai",
+    "Yanick Joseph Crow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296690243",
+   "doi": "10.1038/s41375-022-01697-9",
+   "title": "A primary hierarchically organized patient-derived model enables in depth interrogation of stemness driven by the coding and non-coding genome",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Héléna Boutzen",
+    "Seyed Ali Madani Tonekaboni",
+    "Michelle Chan‐Seng‐Yue",
+    "Alex Murison",
+    "Naoya Takayama",
+    "Nathan Mbong",
+    "Elvin Wagenblast",
+    "Elias Orouji",
+    "Andrea Arruda",
+    "Amanda Mitchell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409860554",
+   "doi": "10.1093/hmg/ddaf008",
+   "title": "Spatiotemporal regulation of neutrophil heterogeneity in health and disease",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jingu Lee",
+    "Bo-Ram Jin",
+    "Jaehyung Cho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319656370",
+   "doi": "10.1080/17474086.2023.2178409",
+   "title": "An evaluation of deferiprone as twice-a-day tablets or in combination therapy for the treatment of transfusional iron overload in thalassemia syndromes",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richa Shah",
+    "Aashaka Shah",
+    "Sherif M. Badawy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417030411",
+   "doi": "10.3389/fimmu.2025.1711302",
+   "title": "Stratified shared genetic architecture of IBD and RA: an integrated analysis from polygenic overlap to directional heterogeneity",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yiwen Jia",
+    "Yuntian Xia",
+    "Siyuan Chen",
+    "Guangming Feng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295279794",
+   "doi": "10.5152/tjg.2022.21889",
+   "title": "Can Neutrophil/Lymphocyte Ratio Assess Inflammatory Bowel Disease Activity and Severity in Children?",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rasha Hassan Metwally"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4301395413",
+   "doi": "10.3389/fimmu.2022.982827",
+   "title": "Enrichment of type I interferon signaling in colonic group 2 innate lymphoid cells in experimental colitis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Emi Irie",
+    "Rino Ishihara",
+    "Ichiro Mizushima",
+    "Shunya Hatai",
+    "Yuya Hagihara",
+    "Yoshiaki Takada",
+    "Junya Tsunoda",
+    "Kentaro Iwata",
+    "Yuta Matsubara",
+    "Yusuke Yoshimatsu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399124851",
+   "doi": "10.4049/jimmunol.2400036",
+   "title": "Functional Heterogeneity of Umbilical Cord Blood Monocyte-Derived Dendritic Cells",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Petra Schweiger",
+    "Livia Hamann",
+    "Julian Strobel",
+    "Volker Weisbach",
+    "Alexandra Wandersee",
+    "Julia Christ",
+    "Sven Kehl",
+    "Filip Weidenthaler",
+    "Sophia Antoniadis",
+    "Holger Hackstein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404079824",
+   "doi": "10.1007/978-3-031-62431-5",
+   "title": "Atlas of Surgical Treatment of Inflammatory Bowel Disease",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tomas M. Heimann"
+   ]
+  }
+ ]
+}

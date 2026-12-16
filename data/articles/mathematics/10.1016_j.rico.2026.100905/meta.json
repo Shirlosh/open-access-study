@@ -1,0 +1,919 @@
+{
+ "doi": "10.1016/j.rico.2026.100905",
+ "key": "10.1016_j.rico.2026.100905",
+ "field": "mathematics",
+ "journal": "Results in Control and Optimization",
+ "title": "Nonlinear separable approximation of linear operators: Output-subspace limits, low-rank benchmarks, and computational performance",
+ "publication_date": "2026-12-02",
+ "authors": [
+  "Abdel‐Salam G. Abdel‐Salam",
+  "Samir Belhaouari"
+ ],
+ "openalex_id": "https://openalex.org/W7242022579",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7242022579.pdf",
+ "words": 10356,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.rico.2026.100905_b1",
+   "doi": "10.1016/j.automatica.2018.03.046",
+   "author": "Korda",
+   "year": "2018",
+   "title": "Linear predictors for nonlinear dynamical systems: Koopman operator meets model predictive control",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.rico.2026.100905_b2",
+   "doi": "",
+   "author": "Antoulas",
+   "year": "2005",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.rico.2026.100905_b3",
+   "doi": "10.1007/bf02288367",
+   "author": "Eckart",
+   "year": "1936",
+   "title": "The approximation of one matrix by another of lower rank",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.rico.2026.100905_b4",
+   "doi": "10.1137/090771806",
+   "author": "Halko",
+   "year": "2011",
+   "title": "Finding structure with randomness: Probabilistic algorithms for constructing approximate matrix decompositions",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.rico.2026.100905_b5",
+   "doi": "10.1016/0047-259x(75)90042-1",
+   "author": "Izenman",
+   "year": "1975",
+   "title": "Reduced-rank regression for the multivariate linear model",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.rico.2026.100905_b6",
+   "doi": "10.1137/070710524",
+   "author": "Beylkin",
+   "year": "2009",
+   "title": "Multivariate regression and machine learning with sums of separable functions",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.rico.2026.100905_b7",
+   "doi": "10.1137/07070111x",
+   "author": "Kolda",
+   "year": "2009",
+   "title": "Tensor decompositions and applications",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.rico.2026.100905_b8",
+   "doi": "10.1016/j.cma.2018.12.015",
+   "author": "Gorodetsky",
+   "year": "2019",
+   "title": "A continuous analogue of the tensor-train decomposition",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.rico.2026.100905_b9",
+   "doi": "10.1007/s10444-024-10140-9",
+   "author": "Strössner",
+   "year": "2024",
+   "title": "Approximation in the extended functional tensor train format",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.rico.2026.100905_b10",
+   "doi": "",
+   "author": "Luo",
+   "year": "2026",
+   "title": "Separable neural networks: Approximation theory, NTK regime, and preconditioned gradient descent",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.rico.2026.100905_b11",
+   "doi": "",
+   "author": "Liu",
+   "year": "2025",
+   "title": "KAN: Kolmogorov–Arnold networks",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.rico.2026.100905_b12",
+   "doi": "",
+   "author": "Sidharth",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.rico.2026.100905_b13",
+   "doi": "10.1016/j.cma.2024.117699",
+   "author": "Abueidda",
+   "year": "2025",
+   "title": "DeepOKAN: Deep operator network based on Kolmogorov Arnold networks for mechanics problems",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.rico.2026.100905_b14",
+   "doi": "10.1038/s42256-021-00302-5",
+   "author": "Lu",
+   "year": "2021",
+   "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.rico.2026.100905_b15",
+   "doi": "",
+   "author": "Kovachki",
+   "year": "2023",
+   "title": "Neural operator: Learning maps between function spaces with applications to PDEs",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.rico.2026.100905_b16",
+   "doi": "",
+   "author": "Boullé",
+   "year": "2024",
+   "title": "A mathematical guide to operator learning",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.rico.2026.100905_b17",
+   "doi": "10.1073/pnas.35.11.652",
+   "author": "Fan",
+   "year": "1949",
+   "title": "On a theorem of Weyl concerning eigenvalues of linear transformations I",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.rico.2026.100905_b18",
+   "doi": "10.1016/0893-6080(89)90014-2",
+   "author": "Baldi",
+   "year": "1989",
+   "title": "Neural networks and principal component analysis: Learning from examples without local minima",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.rico.2026.100905_b19",
+   "doi": "",
+   "author": "Hsu",
+   "year": "2022",
+   "title": "Language model compression with weighted low-rank factorization",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.rico.2026.100905_b20",
+   "doi": "",
+   "author": "Yuan",
+   "year": "2023",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.rico.2026.100905_b21",
+   "doi": "",
+   "author": "Wang",
+   "year": "2025",
+   "title": "SVD-LLM: Truncation-aware singular value decomposition for large language model compression",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.rico.2026.100905_b22",
+   "doi": "10.5802/smai-jcm.74",
+   "author": "Bhattacharya",
+   "year": "2021",
+   "title": "Model reduction and neural networks for parametric PDEs",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.rico.2026.100905_b23",
+   "doi": "",
+   "author": "Lanthaler",
+   "year": "2022",
+   "title": "Error estimates for DeepONets: A deep learning framework in infinite dimensions",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.rico.2026.100905_b24",
+   "doi": "",
+   "author": "Lanthaler",
+   "year": "2023",
+   "title": "Nonlinear reconstruction for operator learning of PDEs with discontinuities",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.rico.2026.100905_b25",
+   "doi": "10.1137/21m1442942",
+   "author": "de Hoop",
+   "year": "2023",
+   "title": "Convergence rates for learning linear operators from noisy data",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.rico.2026.100905_b26",
+   "doi": "10.1007/s10208-022-09556-w",
+   "author": "Boullé",
+   "year": "2023",
+   "title": "Learning elliptic partial differential equations with randomized linear algebra",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.rico.2026.100905_b27",
+   "doi": "10.1137/040604959",
+   "author": "Beylkin",
+   "year": "2005",
+   "title": "Algorithms for numerical analysis in high dimensions",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.rico.2026.100905_b28",
+   "doi": "10.1137/090752286",
+   "author": "Oseledets",
+   "year": "2011",
+   "title": "Tensor-train decomposition",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.rico.2026.100905_b29",
+   "doi": "10.1137/06066518x",
+   "author": "de Silva",
+   "year": "2008",
+   "title": "Tensor rank and the ill-posedness of the best low-rank approximation problem",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.rico.2026.100905_b30",
+   "doi": "10.1016/j.cma.2024.117290",
+   "author": "Shukla",
+   "year": "2024",
+   "title": "A comprehensive and FAIR comparison between MLP and KAN representations for differential equations and operator networks",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.rico.2026.100905_b31",
+   "doi": "",
+   "author": "Yu",
+   "year": "2024",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.rico.2026.100905_b32",
+   "doi": "",
+   "author": "Dao",
+   "year": "2022",
+   "title": "Monarch: Expressive structured matrices for efficient and accurate training",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.rico.2026.100905_b33",
+   "doi": "",
+   "author": "Potapczynski",
+   "year": "2024",
+   "title": "Searching for efficient linear layers over a continuous space of structured matrices",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.rico.2026.100905_b34",
+   "doi": "",
+   "author": "Lee",
+   "year": "2024",
+   "title": "BLAST: Block-level adaptive structured matrices for efficient deep neural network inference",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.rico.2026.100905_b35",
+   "doi": "",
+   "author": "Saedi",
+   "year": "2024",
+   "title": "SS1: Accelerating inference with fast and expressive sketch structured transform",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.rico.2026.100905_b36",
+   "doi": "",
+   "author": "Wei",
+   "year": "2024",
+   "title": "Building on efficient foundations: Effective training of LLMs with structured feedforward layers",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.rico.2026.100905_b37",
+   "doi": "",
+   "author": "Frantar",
+   "year": "2023",
+   "title": "GPTQ: Accurate post-training quantization for generative pre-trained transformers",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.rico.2026.100905_b38",
+   "doi": "",
+   "author": "Lin",
+   "year": "2024",
+   "title": "AWQ: Activation-aware weight quantization for on-device LLM compression and acceleration",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.rico.2026.100905_b39",
+   "doi": "",
+   "author": "Tseng",
+   "year": "2024",
+   "title": "QuIP#: even better LLM quantization with hadamard incoherence and lattice codebooks",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.rico.2026.100905_b40",
+   "doi": "",
+   "author": "Egiazarian",
+   "year": "2024",
+   "title": "Extreme compression of large language models via additive quantization",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.rico.2026.100905_b41",
+   "doi": "",
+   "author": "Saha",
+   "year": "2024",
+   "title": "Compressing large language models using low rank and low precision decomposition",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.rico.2026.100905_b42",
+   "doi": "10.1287/moor.2017.0895",
+   "author": "Gillis",
+   "year": "2018",
+   "title": "On the complexity of robust PCA and ℓ1-norm low-rank matrix approximation",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.rico.2026.100905_b43",
+   "doi": "10.1145/1498765.1498785",
+   "author": "Williams",
+   "year": "2009",
+   "title": "Roofline: An insightful visual performance model for multicore architectures",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2024165284",
+   "doi": "10.1137/07070111x",
+   "title": "Tensor Decompositions and Applications",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tamara G. Kolda",
+    "Brett W. Bader"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979786244",
+   "doi": "10.1038/s42256-021-00302-5",
+   "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lu Lu",
+    "Pengzhan Jin",
+    "Guofei Pang",
+    "Zhongqiang Zhang",
+    "George Em Karniadakis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117756735",
+   "doi": "10.1137/090771806",
+   "title": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nathan Halko",
+    "Per‐Gunnar Martinsson",
+    "Joel A. Tropp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2004026774",
+   "doi": "10.1007/bf02288367",
+   "title": "The Approximation of One Matrix by Another of Lower Rank",
+   "year": 1936,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carl Eckart",
+    "Gale Young"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396821501",
+   "doi": "10.48550/arxiv.2404.19756",
+   "title": "KAN: Kolmogorov-Arnold Networks",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ziming Liu",
+    "Yixuan Wang",
+    "Sachin Vaidya",
+    "Fabian Ruehle",
+    "James Halverson",
+    "Marin Soljacic",
+    "Thomas Y. Hou",
+    "Max Tegmark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993482030",
+   "doi": "10.1137/090752286",
+   "title": "Tensor-Train Decomposition",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ivan Valer'evich Oseledets"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1551480811",
+   "doi": "10.1137/1.9780898718713",
+   "title": "Approximation of Large-Scale Dynamical Systems",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Athanasios C. Antoulas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307934016",
+   "doi": "10.48550/arxiv.2210.17323",
+   "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Elias Frantar",
+    "Saleh Ashkboos",
+    "Torsten Hoefler",
+    "Dan Alistarh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2002555321",
+   "doi": "10.1145/1498765.1498785",
+   "title": "Roofline: an insightful visual performance model for multicore architectures",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Samuel Williams",
+    "Andrew S. Waterman",
+    "David A. Patterson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078626246",
+   "doi": "10.1016/0893-6080(89)90014-2",
+   "title": "Neural networks and principal component analysis: Learning from examples without local minima",
+   "year": 1989,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Pierre Baldi",
+    "Kurt Hornik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2561027863",
+   "doi": "10.1016/j.automatica.2018.03.046",
+   "title": "Linear predictors for nonlinear dynamical systems: Koopman operator meets model predictive control",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Milan Korda",
+    "Igor Mezić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975172027",
+   "doi": "10.1073/pnas.35.11.652",
+   "title": "On a Theorem of Weyl Concerning Eigenvalues of Linear Transformations",
+   "year": 1949,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ky Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132267493",
+   "doi": "10.1137/06066518x",
+   "title": "Tensor Rank and the Ill-Posedness of the Best Low-Rank Approximation Problem",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vin de Silva",
+    "Lek‐Heng Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2054121219",
+   "doi": "10.1016/0047-259x(75)90042-1",
+   "title": "Reduced-rank regression for the multivariate linear model",
+   "year": 1975,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alan Julian Izenman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406650295",
+   "doi": "10.1145/3714983.3714987",
+   "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ji Lin",
+    "Jiaming Tang",
+    "Haotian Tang",
+    "Shang Wen Yang",
+    "Guangxuan Xiao",
+    "Song Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3021748939",
+   "doi": "10.5802/smai-jcm.74",
+   "title": "Model Reduction And Neural Networks For Parametric PDEs",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kaushik Bhattacharya",
+    "Bamdad Hosseini",
+    "Nikola Kovachki",
+    "Andrew M. Stuart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073469810",
+   "doi": "10.1137/040604959",
+   "title": "Algorithms for Numerical Analysis in High Dimensions",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gregory Beylkin",
+    "Martin J. Mohlenkamp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133338006",
+   "doi": "10.1093/imatrm/tnac001",
+   "title": "Error estimates for DeepONets: a deep learning framework in infinite dimensions",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Samuel Lanthaler",
+    "Siddhartha Mishra",
+    "George Em Karniadakis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390833798",
+   "doi": "10.48550/arxiv.2401.06118",
+   "title": "Extreme Compression of Large Language Models via Additive Quantization",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Vage Egiazarian",
+    "Andrei Panferov",
+    "Denis Kuznedelev",
+    "Elias Frantar",
+    "Artem Babenko",
+    "Dan Alistarh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401697219",
+   "doi": "10.1016/j.cma.2024.117290",
+   "title": "A Comprehensive and Fair Comparison between Mlp and Kan Representations for Differential Equations and Operator Networks",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Khemraj Shukla",
+    "Juan Diego Toscano",
+    "Zhicheng Wang",
+    "Zongren Zou",
+    "George Em Karniadakis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396944743",
+   "doi": "10.48550/arxiv.2405.07200",
+   "title": "Chebyshev Polynomial-Based Kolmogorov-Arnold Networks: An Efficient Architecture for Nonlinear Function Approximation",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sidharth SS",
+    "Keerthana AR",
+    "Gokul R",
+    "Anas KP"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389650671",
+   "doi": "10.48550/arxiv.2312.05821",
+   "title": "ASVD: Activation-aware Singular Value Decomposition for Compressing Large Language Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhihang Yuan",
+    "Yuzhang Shang",
+    "Yue Song",
+    "Dawei Yang",
+    "Qiang Wu",
+    "Yan Yan",
+    "Guangyu Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283809320",
+   "doi": "10.48550/arxiv.2207.00112",
+   "title": "Language model compression with weighted low-rank factorization",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yen-Chang Hsu",
+    "Hua, Ting",
+    "Sungen Chang",
+    "Qian Lou",
+    "Yilin Shen",
+    "Hongxia Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406366950",
+   "doi": "10.1016/j.cma.2024.117699",
+   "title": "DeepOKAN: Deep operator network based on Kolmogorov Arnold networks for mechanics problems",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Diab Abueidda",
+    "Panos Pantidis",
+    "Mostafa E. Mobasher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398187977",
+   "doi": "10.1016/bs.hna.2024.05.003",
+   "title": "A mathematical guide to operator learning",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Boullé",
+    "Alex Townsend"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226426852",
+   "doi": "10.48550/arxiv.2204.00595",
+   "title": "Monarch: Expressive Structured Matrices for Efficient and Accurate Training",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tri Dao",
+    "Beidi Chen",
+    "Nimit S. Sohoni",
+    "Arjun Desai",
+    "Michael Poli",
+    "Jessica Grogan",
+    "Liu, Alexander",
+    "Rao, Aniruddh",
+    "Atri Rudra",
+    "Christopher Ré"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415796567",
+   "doi": "10.52202/079017-2823",
+   "title": "Compressing Large Language Models using Low Rank and Low Precision Decomposition",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rajarshi Saha",
+    "Naomi Sagan",
+    "Varun Srivastava",
+    "Andrea J. Goldsmith",
+    "Mert Pilancı"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904473601",
+   "doi": "10.1016/j.cma.2018.12.015",
+   "title": "A continuous analogue of the tensor-train decomposition",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alex Gorodetsky",
+    "Sertaç Karaman",
+    "Youssef Marzouk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196963853",
+   "doi": "10.1137/21m1442942",
+   "title": "Convergence Rates for Learning Linear Operators from Noisy Data",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maarten V. de Hoop",
+    "Nikola Kovachki",
+    "Nicholas H. Nelsen",
+    "Andrew M. Stuart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127355902",
+   "doi": "10.1007/s10208-022-09556-w",
+   "title": "Learning Elliptic Partial Differential Equations with Randomized Linear Algebra",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Boullé",
+    "Alex Townsend"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4302013162",
+   "doi": "10.48550/arxiv.2210.01074",
+   "title": "Nonlinear Reconstruction for Operator Learning of PDEs with Discontinuities",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Samuel Lanthaler",
+    "Roberto Molinaro",
+    "Patrik Hadorn",
+    "Siddhartha Mishra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2006891733",
+   "doi": "10.1137/070710524",
+   "title": "Multivariate Regression and Machine Learning with Sums of Separable Functions",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gregory Beylkin",
+    "Jochen Garcke",
+    "Martin J. Mohlenkamp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166630570",
+   "doi": "10.1287/moor.2017.0895",
+   "title": "On the Complexity of Robust PCA and ℓ1-Norm Low-Rank Matrix Approximation",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicolas Gillis",
+    "Stephen A. Vavasis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7236522202",
+   "doi": "",
+   "title": "Separable Neural Networks: Approximation Theory, NTK Regime, and Preconditioned Gradient Descent",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yisi Luo",
+    "Deyu Meng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415798887",
+   "doi": "10.52202/079017-0126",
+   "title": "Searching for Efficient Linear Layers over a Continuous Space of Structured Matrices",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Andres Potapczynski",
+    "Shikai Qiu",
+    "Marc Finzi",
+    "Christopher Ferri",
+    "Zixi Chen",
+    "Micah Goldblum",
+    "C. Bayan Bruss",
+    "Christopher De",
+    "Andrew Gordon Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399094764",
+   "doi": "10.1007/s10444-024-10140-9",
+   "title": "Approximation in the extended functional tensor train format",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christoph Strössner",
+    "Bonan Sun",
+    "Daniel Kreßner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415798627",
+   "doi": "10.52202/079017-0479",
+   "title": "BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chang-Woo Lee",
+    "Soo Min Kwon",
+    "Qing Qu",
+    "Hun-Seok Kim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,919 @@
+{
+ "doi": "10.1103/jhhs-kls1",
+ "key": "10.1103_jhhs-kls1",
+ "field": "physics",
+ "journal": "PRX Quantum",
+ "title": "High-cooperativity coupling and spin-resolved extinction of tin-vacancy centers in a diamond-like microcavity",
+ "publication_date": "2026-11-02",
+ "authors": [
+  "Kerim Köster",
+  "Andras Lauko",
+  "Federico Rapisarda",
+  "Philipp Graßhoff",
+  "Vladislav Bushmakin",
+  "Jens Fuhrmann",
+  "Ou Wang",
+  "Dominic Reinhardt",
+  "Doğuşcan Ahiboz",
+  "Peter Knittel",
+  "Thomas Hümmer",
+  "Wolfgang Wernsdorfer",
+  "Jörg Wrachtrup",
+  "Fedor Jelezko",
+  "Tommaso Pregnolato",
+  "Tim Schröder",
+  "Jan Meijer",
+  "Cyril Popov",
+  "David Hunger"
+ ],
+ "openalex_id": "https://openalex.org/W7196963194",
+ "publisher": "American Physical Society (APS)",
+ "fulltext": "pdf",
+ "fulltext_source": "https://arxiv.org/pdf/2608.04797",
+ "words": 10793,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2132764286",
+   "doi": "10.1038/nature07127",
+   "title": "The quantum internet",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Harry J. Kimble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1709784975",
+   "doi": "10.1038/nature15759",
+   "title": "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bas Hensen",
+    "Hannes Bernien",
+    "A. Dréau",
+    "Andreas Reiserer",
+    "Norbert Kalb",
+    "Machiel Blok",
+    "Justus W. Ruitenberg",
+    "R. F. L. Vermeulen",
+    "Raymond N. Schouten",
+    "Carlos Abellán"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2897264299",
+   "doi": "10.1126/science.aam9288",
+   "title": "Quantum internet: A vision for the road ahead",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stephanie Wehner",
+    "David Elkouss",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095410318",
+   "doi": "10.1038/nature12016",
+   "title": "Heralded entanglement between solid-state qubits separated by three metres",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hannes Bernien",
+    "Bas Hensen",
+    "Wolfgang Pfaff",
+    "Gerwin Koolstra",
+    "Machiel Blok",
+    "Lucio Robledo",
+    "T. H. Taminiau",
+    "Matthew Markham",
+    "Daniel J. Twitchen",
+    "Lilian Childress"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1912452675",
+   "doi": "10.1103/revmodphys.87.1379",
+   "title": "Cavity-based quantum networks with single atoms and optical photons",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Reiserer",
+    "Gerhard Rempe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127491185",
+   "doi": "10.1126/science.abg1919",
+   "title": "Realization of a multinode quantum network of remote solid-state qubits",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matteo Pompili",
+    "Sophie Hermans",
+    "Simon Baier",
+    "Hans K. C. Beukers",
+    "P. C. Humphreys",
+    "Raymond N. Schouten",
+    "R. F. L. Vermeulen",
+    "M. J. Tiggelman",
+    "Laura dos Santos Martins",
+    "Bas Dirkse"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2107268569",
+   "doi": "10.1038/nphys3000",
+   "title": "A quantum network of clocks",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paulina Komar",
+    "E. M. Kessler",
+    "Michael Bishof",
+    "Liang Jiang",
+    "Anders Søndberg Sørensen",
+    "J. Ye",
+    "Mikhail D. Lukin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043500043",
+   "doi": "10.1103/physreva.89.022317",
+   "title": "Large-scale modular quantum-computer architecture with atomic memory and photonic interconnects",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christopher R. Monroe",
+    "Robert Raussendorf",
+    "A. Ruthven",
+    "Kenneth R. Brown",
+    "Peter Maunz",
+    "Luming Duan",
+    "Jungsang Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012599914",
+   "doi": "10.1038/s41586-020-2103-5",
+   "title": "Experimental demonstration of memory-enhanced quantum communication",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mihir K. Bhaskar",
+    "Ralf Riedinger",
+    "Bartholomeus Machielse",
+    "David Levonian",
+    "C. T. Nguyen",
+    "E. N. Knall",
+    "Hongkun Park",
+    "Dirk Robert Englund",
+    "Marko Lončar",
+    "Denis D. Sukachev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3045143760",
+   "doi": "10.1038/s41565-020-00831-x",
+   "title": "A bright and fast source of coherent single photons",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Natasha Tomm",
+    "Alisa Javadi",
+    "Nadia O. Antoniadis",
+    "Daniel Najer",
+    "Matthias C. Löbl",
+    "Alexander Rolf Korsch",
+    "Rüdiger Schott",
+    "Sascha R. Valentin",
+    "Andreas Dirk Wieck",
+    "Arne Ludwig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058026155",
+   "doi": "10.1103/physrevlett.109.070503",
+   "title": "Longer-Baseline Telescopes Using Quantum Repeaters",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel Gottesman",
+    "Thomas D. Jennewein",
+    "Sarah Croke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2994399303",
+   "doi": "10.1038/s41467-019-13332-w",
+   "title": "Quantum nanophotonics with group IV defects in diamond",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlo Bradac",
+    "Weibo Gao",
+    "J. Forneris",
+    "Matthew E. Trusheim",
+    "Igor Aharonovich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396918865",
+   "doi": "10.1038/s41586-024-07252-z",
+   "title": "Entanglement of nanophotonic quantum memory nodes in a telecom network",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Can M. Knaut",
+    "Aziza Suleymanzade",
+    "Yan-Cheng Wei",
+    "Daniel Assumpção",
+    "Pieter-Jan Stas",
+    "Yan Qi Huan",
+    "Bartholomeus Machielse",
+    "Erik Knall",
+    "Madison Sutula",
+    "Gefen Baranes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2946363947",
+   "doi": "10.1038/s41567-019-0743-x",
+   "title": "Distributed quantum sensing in a continuous-variable entangled network",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xueshi Guo",
+    "Casper R. Breum",
+    "Johannes Borregaard",
+    "Shuro Izumi",
+    "Mikkel V. Larsen",
+    "Tobias Gehring",
+    "Matthias Christandl",
+    "Jonas Schou Neergaard-Nielsen",
+    "Ulrik L. Andersen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963164910",
+   "doi": "10.1103/physrevlett.109.033604",
+   "title": "Coupling of Nitrogen-Vacancy Centers to Photonic Crystal Cavities in Monocrystalline Diamond",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrei Faraon",
+    "Charles Santori",
+    "Zhihong Huang",
+    "Víctor M. Acosta",
+    "Raymond G. Beausoleil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3160587957",
+   "doi": "10.1063/5.0056534",
+   "title": "Quantum networks based on color centers in diamond",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Maximilian Ruf",
+    "Noel Wan",
+    "Hyeongrak Choi",
+    "Dirk Robert Englund",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2745822106",
+   "doi": "10.1103/physrevlett.119.253601",
+   "title": "Tin-Vacancy Quantum Emitters in Diamond",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Takayuki Iwasaki",
+    "Yoshiyuki Miyamoto",
+    "Takashi Taniguchi",
+    "Petr Siyushev",
+    "Mathias H. Metsch",
+    "Fedor Jelezko",
+    "Mutsuko Hatano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2055746725",
+   "doi": "10.1103/physrevx.4.041041",
+   "title": "Freely Scalable Quantum Technologies Using Cells of 5-to-50 Qubits with Very Lossy and Noisy Photonic Links",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Naomi Nickerson",
+    "Joseph F. Fitzsimons",
+    "Simon C. Benjamin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308430556",
+   "doi": "10.1126/science.add9771",
+   "title": "Robust multi-qubit quantum network node with integrated error detection",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pieter-Jan Stas",
+    "Yan Qi Huan",
+    "Bartholomeus Machielse",
+    "Erik Knall",
+    "Aziza Suleymanzade",
+    "Benjamin Pingault",
+    "Madison Sutula",
+    "Sophie Weiyi Ding",
+    "Can M. Knaut",
+    "Daniel Assumpção"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592327311",
+   "doi": "10.1103/physrevx.7.031040",
+   "title": "Deterministic Enhancement of Coherent Photon Generation from a Nitrogen-Vacancy Center in Ultrapure Diamond",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Riedel",
+    "Immo Söllner",
+    "Brendan Shields",
+    "Sebastian Starosielec",
+    "Patrick Appel",
+    "Elke Neu",
+    "Patrick Maletinsky",
+    "Richard John Warburton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408034515",
+   "doi": "10.1038/s41566-025-01639-8",
+   "title": "High-efficiency single-photon source above the loss-tolerant threshold for efficient linear optical quantum computing",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xing Ding",
+    "Yong-Peng Guo",
+    "Mo-Chi Xu",
+    "Runze Liu",
+    "Geng-Yan Zou",
+    "Jun-Yi Zhao",
+    "Zhen-Xuan Ge",
+    "Qi-Hang Zhang",
+    "Hua-Liang Liu",
+    "Lin-Jun Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409361797",
+   "doi": "10.1103/physrevx.15.021011",
+   "title": "Control of Solid-State Nuclear Spin Qubits Using an Electron Spin- 1 / 2",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hans K. C. Beukers",
+    "Christopher Waas",
+    "Matteo Pasini",
+    "Hendrik Benjamin van Ommen",
+    "Zarije Ademi",
+    "Mariagrazia Iuliano",
+    "Nina Codreanu",
+    "Julia M. Brevoord",
+    "Tim Turan",
+    "T. H. Taminiau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7203927073",
+   "doi": "10.1103/cgf7-dd1b",
+   "title": "Spectrally reconfigurable tin-vacancy centers for remote two-photon interference",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anonymous",
+    "Oliver von Berg",
+    "Colin Sauerzapf",
+    "Sreehari Jayaram",
+    "Jonathan Enßlin",
+    "Tom Jäger",
+    "Andrej Denisenko",
+    "Ilja Gerhardt",
+    "Vadim Vorobyov",
+    "Di Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416935209",
+   "doi": "10.1103/z514-v4n6",
+   "title": "Above-Unity Coherent Cooperativity of Tin-Vacancy Centers in Diamond Photonic Crystal Cavities",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nina Codreanu",
+    "Tim Turan",
+    "Daniel Bedialauneta Rodríguez",
+    "Matteo Pasini",
+    "Lorenzo De Santis",
+    "Maximilian Ruf",
+    "Christian F. Primavera",
+    "Leonardo G. C. Wienhoven",
+    "Caroline E. Smulders",
+    "Simon Gröblacher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7135212213",
+   "doi": "10.1103/vwt7-b64x",
+   "title": "Quantum nanophotonic interface for tin-vacancy centers in thin-film diamond",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hope Lee",
+    "Hannah Calzi Kleidermacher",
+    "Abigail Stein",
+    "Hyunseok Oh",
+    "Lillian B. Hughes",
+    "C.K. Kim",
+    "Luca Basso",
+    "Andrew M. Mounce",
+    "Yongqiang Wang",
+    "Shei Sia Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048262942",
+   "doi": "10.1364/optica.398628",
+   "title": "Cavity quantum electrodynamics with color centers in diamond",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Erika Janitz",
+    "Mihir K. Bhaskar",
+    "Lilian Childress"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2996964776",
+   "doi": "10.1088/1367-2630/ab6631",
+   "title": "Spectroscopic investigations of negatively charged tin-vacancy centres in diamond",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johannes Görlitz",
+    "Dennis Herrmann",
+    "Gergő Thiering",
+    "Philipp Fuchs",
+    "Morgane Gandil",
+    "Takayuki Iwasaki",
+    "Takashi Taniguchi",
+    "Michael Kieschnick",
+    "Jan Meijer",
+    "Mutsuko Hatano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129950436",
+   "doi": "10.1103/physrevx.11.031021",
+   "title": "Quantum Photonic Interface for Tin-Vacancy Centers in Diamond",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alison E. Rugar",
+    "Shahriar Aghaeimeibodi",
+    "Daniel Riedel",
+    "Constantin Dory",
+    "Haiyu Lu",
+    "Patrick J. McQuade",
+    "Zhi‐Xun Shen",
+    "Nicholas A. Melosh",
+    "Jelena Vučković"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3085217568",
+   "doi": "10.1103/physrevapplied.15.024049",
+   "title": "Resonant Excitation and Purcell Enhancement of Coherent Nitrogen-Vacancy Centers Coupled to a Fabry-Perot Microcavity",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Maximilian Ruf",
+    "Matthew J. Weaver",
+    "Suzanne B. van Dam",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389133713",
+   "doi": "10.1103/physrevx.13.041037",
+   "title": "Microwave-Based Quantum Control and Coherence Protection of Tin-Vacancy Spin Qubits in a Strain-Tuned Diamond-Membrane Heterostructure",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinghan Guo",
+    "Alexander M. Stramma",
+    "Zixi Li",
+    "William G. Roth",
+    "Benchen Huang",
+    "Yu Jin",
+    "Ryan A. Parker",
+    "Jesús Arjona Martínez",
+    "Noah Shofer",
+    "Cathryn P. Michaels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382238476",
+   "doi": "10.1103/physrevx.13.031022",
+   "title": "Microwave Spin Control of a Tin-Vacancy Qubit in Diamond",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eric I. Rosenthal",
+    "Christopher P. Anderson",
+    "Hannah Calzi Kleidermacher",
+    "Abigail Stein",
+    "Hope Lee",
+    "Jakob Grzesik",
+    "Giovanni Scuri",
+    "Alison E. Rugar",
+    "Daniel Riedel",
+    "Shahriar Aghaeimeibodi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401904839",
+   "doi": "10.1103/physrevx.14.031036",
+   "title": "Microwave Control of the Tin-Vacancy Spin Qubit in Diamond with a Superconducting Waveguide",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ioannis Karapatzakis",
+    "Jeremias Resch",
+    "Marcel Schrodin",
+    "Philipp Fuchs",
+    "Michael Kieschnick",
+    "Julia Heupel",
+    "Luis Kussi",
+    "C. Sürgers",
+    "Cyril Popov",
+    "Jan Meijer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416767337",
+   "doi": "10.1038/s41467-025-66722-8",
+   "title": "Spin-photon correlations from a Purcell-enhanced diamond nitrogen-vacancy center coupled to an open microcavity",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julius Fischer",
+    "Yanik Herrmann",
+    "Cornelis F. J. Wolfs",
+    "Stijn Scheijen",
+    "Maximilian Ruf",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7168383426",
+   "doi": "10.48550/arxiv.2607.12002",
+   "title": "Remote Entanglement of Solid-State Spin Qubits Integrated in Broadband Waveguides",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christopher Waas",
+    "Timo Dolné",
+    "Hans K. C. Beukers",
+    "Alexander M. Stramma",
+    "Nina Codreanu",
+    "Noé Mathieu",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7203489780",
+   "doi": "10.1364/opticaq.607235",
+   "title": "Efficient spin-photon interactions in a scalable nanophotonic platform",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicholas Yama",
+    "Chun-Chi Wu",
+    "Fariba Hatami",
+    "Kai‐Mei C. Fu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403204288",
+   "doi": "10.1103/physrevx.14.041008",
+   "title": "Single-Shot Readout and Weak Measurement of a Tin-Vacancy Qubit in Diamond",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eric I. Rosenthal",
+    "Souvik Biswas",
+    "Giovanni Scuri",
+    "Hope Lee",
+    "Abigail Stein",
+    "Hannah Calzi Kleidermacher",
+    "Jakob Grzesik",
+    "Alison E. Rugar",
+    "Shahriar Aghaeimeibodi",
+    "Daniel Riedel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403714883",
+   "doi": "10.1103/physrevx.14.041013",
+   "title": "Coherent Coupling of a Diamond Tin-Vacancy Center to a Tunable Open Microcavity",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanik Herrmann",
+    "Julius Fischer",
+    "Julia M. Brevoord",
+    "Colin Sauerzapf",
+    "Leonardo G. C. Wienhoven",
+    "Laurens J. Feije",
+    "Matteo Pasini",
+    "Martin Eschen",
+    "Maximilian Ruf",
+    "Matthew J. Weaver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404125943",
+   "doi": "10.1038/s41534-024-00915-9",
+   "title": "Cavity-assisted resonance fluorescence from a nitrogen-vacancy center in diamond",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Viktoria Yurgens",
+    "Yannik Fontana",
+    "Andrea Corazza",
+    "Brendan Shields",
+    "Patrick Maletinsky",
+    "Richard John Warburton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408154200",
+   "doi": "10.1364/opticaq.557206",
+   "title": "Cavity enhancement of V2 centers in 4H-SiC with a fiber-based Fabry–Perot microcavity",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jannis Hessenauer",
+    "Jonathan Körber",
+    "Misagh Ghezellou",
+    "Jawad Ul‐Hassan",
+    "G. V. Astakhov",
+    "Wolfgang Knolle",
+    "Jörg Wrachtrup",
+    "David Hunger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387665241",
+   "doi": "10.1038/s42005-023-01422-7",
+   "title": "Optical driving, spin initialization and readout of single SiV− centers in a Fabry-Perot resonator",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gregor W. Bayer",
+    "Robert Berghaus",
+    "Selene Sachero",
+    "Andrea B. Filipovski",
+    "Lukas Antoniuk",
+    "Niklas Lettner",
+    "Richard Waltrich",
+    "Marco Klotz",
+    "Patrick J. Maier",
+    "V. Agafonov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408657950",
+   "doi": "10.1103/physrevapplied.23.034050",
+   "title": "Cavity-enhanced emission and absorption of color centers in a diamond membrane with selectable strain",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Robert Berghaus",
+    "Selene Sachero",
+    "Gregor W. Bayer",
+    "Julia Heupel",
+    "Tobias Herzig",
+    "Florian Feuchtmayr",
+    "Jan Meijer",
+    "Cyril Popov",
+    "Alexander Kubanek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321613781",
+   "doi": "10.1103/physrevapplied.19.024061",
+   "title": "Multiple Tin-Vacancy Centers in Diamond with Nearly Identical Photon Frequency and Linewidth",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yasuyuki Narita",
+    "Peng Wang",
+    "Keita Ikeda",
+    "一輝 大羽",
+    "Yoshiyuki Miyamoto",
+    "Takashi Taniguchi",
+    "Shinobu Onoda",
+    "Mutsuko Hatano",
+    "Takayuki Iwasaki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400649191",
+   "doi": "10.1103/prxquantum.5.030308",
+   "title": "Lifetime Reduction of Single Germanium-Vacancy Centers in Diamond via a Tunable Open Microcavity",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rigel Zifkin",
+    "César Daniel Rodríguez Rosenblueth",
+    "Erika Janitz",
+    "Yannik Fontana",
+    "Lilian Childress"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2996714267",
+   "doi": "10.1103/physrevapplied.13.064016",
+   "title": "Cavity-Enhanced Photon Emission from a Single Germanium-Vacancy Center in a Diamond Membrane",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rasmus Høy Jensen",
+    "Erika Janitz",
+    "Yannik Fontana",
+    "Yi He",
+    "Olivier Gobron",
+    "Ilya P. Radko",
+    "Mihir K. Bhaskar",
+    "Ruffin E. Evans",
+    "César Daniel Rodríguez Rosenblueth",
+    "Lilian Childress"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810173607",
+   "doi": "10.1088/1367-2630/aaec29",
+   "title": "Optimal design of diamond-air microcavities for quantum networks using an analytical approach",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Suzanne B. van Dam",
+    "Maximilian Ruf",
+    "Ronald Hanson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221053735",
+   "doi": "10.1063/5.0081577",
+   "title": "A diamond-confined open microcavity featuring a high quality-factor and a small mode-volume",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sigurd Flågan",
+    "Daniel Riedel",
+    "Alisa Javadi",
+    "Tomasz Jakubczyk",
+    "Patrick Maletinsky",
+    "Richard John Warburton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392562491",
+   "doi": "10.1103/physrevb.109.115409",
+   "title": "Efficient microwave spin control of negatively charged group-IV color centers in diamond",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gregor Pieplow",
+    "Mohamed Belhassen",
+    "Tim Schröder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413993475",
+   "doi": "10.1088/2633-4356/adfa5a",
+   "title": "Laser-cut patterned, micrometer-thin diamond membranes with coherent color centers for open microcavities",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanik Herrmann",
+    "Julia M. Brevoord",
+    "Julius Fischer",
+    "Stijn Scheijen",
+    "Colin Sauerzapf",
+    "Nina Codreanu",
+    "Leonardo G. C. Wienhoven",
+    "Yuran M Q van der Graaf",
+    "Cornelis F. J. Wolfs",
+    "Régis Méjard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107819893",
+   "doi": "10.3390/mi11121080",
+   "title": "Fabrication and Characterization of Single-Crystal Diamond Membranes for Quantum Photonics with Tunable Microcavities",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julia Heupel",
+    "Maximilian Pallmann",
+    "Jonathan Körber",
+    "Rolf Merz",
+    "Michael Kopnarski",
+    "Rainer Stöhr",
+    "Johann Peter Reithmaier",
+    "David Hunger",
+    "Cyril Popov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381333288",
+   "doi": "10.1103/physrevapplied.19.064057",
+   "title": "Scanning Cavity Microscopy of a Single-Crystal Diamond Membrane",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Körber",
+    "Maximilian Pallmann",
+    "Julia Heupel",
+    "Rainer Stöhr",
+    "Evgenij Vasilenko",
+    "Thomas Hümmer",
+    "Larissa Kohler",
+    "Cyril Popov",
+    "David Hunger"
+   ]
+  }
+ ]
+}

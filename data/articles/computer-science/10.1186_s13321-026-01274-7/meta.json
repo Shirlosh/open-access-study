@@ -1,0 +1,2211 @@
+{
+ "doi": "10.1186/s13321-026-01274-7",
+ "key": "10.1186_s13321-026-01274-7",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Reinforcement learning for de novo RET inhibitor design: potency-focused optimization and polypharmacological multi-parameter optimization against resistance mutations",
+ "publication_date": "2026-08-13",
+ "authors": [
+  "Surendra Kumar",
+  "Vinay Pogaku",
+  "Mi‐Hyun Kim"
+ ],
+ "openalex_id": "https://openalex.org/W7202391965",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13753480",
+ "words": 9411,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Hay M, Thomas DW, Craighead JL et al (2014) Clinical development success rates for investigational drugs. Nat Biotechnol 32:40–51. 10.1038/nbt.2786",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Holohan C, Van Schaeybroeck S, Longley DB, Johnston PG (2013) Cancer drug resistance: an evolving paradigm. Nat Rev Cancer 13:714–726. 10.1038/nrc3599",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Saha D, Ryan KR, Lakkaniga NR et al (2021) Targeting rearranged during transfection in cancer: a perspective on small-molecule inhibitors and their clinical development. J Med Chem 64:11747–11773. 10.1021/acs.jmedchem.0c02167",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Wang Z-X, Li Q-Q, Cai J et al (2024) Unraveling the promise of RET inhibitors in precision cancer therapy by targeting RET mutations. J Med Chem 67:4346–4375. 10.1021/acs.jmedchem.3c02319",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Huang L, Jiang S, Shi Y (2020) Tyrosine kinase inhibitors for solid tumors in the past 20 years (2001–2020). J Hematol Oncol 13:143. 10.1186/s13045-020-00977-0",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Liu X, Hu X, Shen T et al (2020) RET kinase alterations in targeted cancer therapy. Cancer Drug Resist 3:472–481. 10.20517/cdr.2020.15",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Subbiah V, Cote GJ (2020) Advances in targeting RET-dependent cancers. Cancer Discov 10:498–505. 10.1158/2159-8290.CD-19-1116",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Solomon BJ, Tan L, Lin JJ et al (2020) RET solvent front mutations mediate acquired resistance to selective RET inhibition in RET-driven malignancies. J Thorac Oncol 15:541–549. 10.1016/j.jtho.2020.01.006",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Shehata MA, Contreras J, Martín-Hurtado A et al (2023) Structural and dynamic determinants for highly selective RET kinase inhibition reveal cryptic druggability. J Adv Res 45:87–100. 10.1016/j.jare.2022.05.004",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Lin JJ, Liu SV, McCoach CE et al (2020) Mechanisms of resistance to selective RET tyrosine kinase inhibitors in RET fusion-positive non-small-cell lung cancer. Ann Oncol 31:1725–1733. 10.1016/j.annonc.2020.09.015",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Subbiah V, Gainor JF, Rahal R et al (2018) Precision targeted therapy with BLU-667 for RET-driven cancers. Cancer Discov 8:836–849. 10.1158/2159-8290.CD-18-0338",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Miyazaki I, Odintsov I, Ishida K et al (2023) Vepafestinib is a pharmacologically advanced RET-selective inhibitor with high CNS penetration and inhibitory activity against RET solvent front mutations. Nat Rev Cancer 4:1345–1361. 10.1038/s43018-023-00630-y",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Andrews SW, Aronow SE, Blake JF, et al (2023) Substituted pyrazolo[1,5-a]pyridine compounds as RET kinase inhibitors",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Zhou Y, Kang J, Lu X (2024) Targeting solvent-front mutations for kinase drug discovery: from structural basis to design strategies. J Med Chem 67:14702–14722. 10.1021/acs.jmedchem.4c00361",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Feng J, Li Y, Wei B et al (2022) Clinicopathologic characteristics and diagnostic methods of RET rearrangement in Chinese non-small cell lung cancer patients. Transl Lung Cancer Res 11:617–631. 10.21037/tlcr-22-202",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Wang C, Zhang Z, Sun Y et al (2022) RET fusions as primary oncogenic drivers and secondary acquired resistance to EGFR tyrosine kinase inhibitors in patients with non-small-cell lung cancer. J Transl Med 20:390. 10.1186/s12967-022-03593-3",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Osta BE, Ramalingam SS (2020) RET fusion: joining the ranks of targetable molecular drivers in NSCLC. JTO Clin Res Rep 1:100050. 10.1016/j.jtocrr.2020.100050",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Wu P, Clausen MH, Nielsen TE (2015) Allosteric small-molecule kinase inhibitors. Pharmacol Ther 156:59–68. 10.1016/j.pharmthera.2015.10.002",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Zhao Z, Wu H, Wang L et al (2014) Exploration of type II binding mode: a privileged approach for kinase inhibitor focused drug discovery? ACS Chem Biol 9:1230–1241. 10.1021/cb500129t",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Plenker D, Riedel M, Brägelmann J et al (2017) Drugging the catalytically inactive state of RET kinase in RET-rearranged tumors. Sci Transl Med 9:eaah6144. 10.1126/scitranslmed.aah6144",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Jiménez-Luna J, Grisoni F, Weskamp N, Schneider G (2021) Artificial intelligence in drug discovery: recent advances and future perspectives. Expert Opin Drug Discov 16:949–959. 10.1080/17460441.2021.1909567",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Gómez-Bombarelli R, Wei JN, Duvenaud D et al (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4:268–276. 10.1021/acscentsci.7b00572",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Popova M, Isayev O, Tropsha A (2018) Deep reinforcement learning for de novo drug design. Sci Adv 4:eaap7885. 10.1126/sciadv.aap7885",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Segler MHS, Kogej T, Tyrchan C, Waller MP (2018) Generating focused molecule libraries for drug discovery with recurrent neural networks. ACS Cent Sci 4:120–131. 10.1021/acscentsci.7b00512",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Zhavoronkov A, Ivanenkov YA, Aliper A et al (2019) Deep learning enables rapid identification of potent DDR1 kinase inhibitors. Nat Biotechnol 37:1038–1040. 10.1038/s41587-019-0224-x",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Putin E, Asadulaev A, Ivanenkov Y et al (2018) Reinforced Adversarial Neural Computer for de Novo Molecular Design. J Chem Inf Model 58:1194–1204. 10.1021/acs.jcim.7b00690",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Maturi A, Sastry KNV, Kumar S et al (2024) Side chain investigation of imidazopyridazine as a hinge binder for targeting actionable mutations of RET kinase. ACS Med Chem Lett 15:1566–1574. 10.1021/acsmedchemlett.4c00287",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Blaschke T, Arús-Pous J, Chen H et al (2020) REINVENT 2.0: an AI tool for de novo drug design. J Chem Inf Model 60:5918–5922. 10.1021/acs.jcim.0c00915",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Baell JB, Holloway GA (2010) New substructure filters for removal of pan assay interference compounds (PAINS) from screening libraries and for their exclusion in bioassays. J Med Chem 53:2719–2740. 10.1021/jm901137j",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Huggins DJ, Venkitaraman AR, Spring DR (2011) Rational methods for the selection of diverse screening compounds. ACS Chem Biol 6:208–217. 10.1021/cb100420r",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Koutsoukas A, Paricharak S, Galloway WRJD et al (2014) How diverse are diversity assessment methods? A comparative analysis and benchmarking of molecular descriptor space. J Chem Inf Model 54:230–242. 10.1021/ci400469u",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Kumar S, Kim M (2021) SMPLIP-Score: predicting ligand binding affinity from simple and interpretable on-the-fly interaction fingerprint pattern descriptors. J Cheminform 13:28. 10.1186/s13321-021-00507-1",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Deep Learning Based Ligand Binding Affinity Prediction. https://chargenetapp.onrender.com/",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Liu T, Lin Y, Wen X et al (2007) BindingDB: a web-accessible database of experimentally determined protein–ligand binding affinities. Nucleic Acids Res 35:D198–D201. 10.1093/nar/gkl999",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Sun J, Jeliazkova N, Chupakhin V et al (2017) ExCAPE-DB: an integrated large scale dataset facilitating Big Data analysis in chemogenomics. J Cheminform 9:17. 10.1186/s13321-017-0203-5",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. RDKit: Open-source cheminformatics. https://www.rdkit.org ; see also Landrum G et al. (2023) RDKit. Zenodo. https://doi.org/10.5281/zenodo.591637 - RDKit, which implements the AvalonTools library",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Yang W, Soares J, Greninger P et al (2012) Genomics of drug sensitivity in cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells. Nucleic Acids Res 41:D955–D961. 10.1093/nar/gks1111",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Zdrazil B, Felix E, Hunter F et al (2024) The ChEMBL database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. Nucleic Acids Res 52:D1180–D1192. 10.1093/nar/gkad1004",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Svetnik V, Liaw A, Tong C et al (2003) Random forest: a classification and regression tool for compound classification and QSAR modeling. J Chem Inf Comput Sci 43:1947–1958. 10.1021/ci034160g",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Geurts P, Ernst D, Wehenkel L (2006) Extremely randomized trees. Mach Learn 63:3–42. 10.1007/s10994-006-6226-1",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Zou H, Hastie T (2005) Regularization and variable selection via the elastic net. J R Stat Soc Ser B Stat Methodol 67:301–320. 10.1111/j.1467-9868.2005.00503.x",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50:742–754. 10.1021/ci100050t",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Durant JL, Leland BA, Henry DR, Nourse JG (2002) Reoptimization of MDL keys for use in drug discovery. J Chem Inf Comput Sci 42:1273–1280. 10.1021/ci010132r",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. McInnes L, Healy J, Saul N, Großberger L (2018) UMAP: uniform manifold approximation and projection. J Open Source Softw 3:861. 10.21105/joss.00861",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Wu Z, Ramsundar B, Feinberg EN et al (2018) MoleculeNet: a benchmark for molecular machine learning. Chem Sci 9:513–530. 10.1039/C7SC02664A",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Zhong L, Li Y, Xiong L et al (2021) Small molecules in targeted cancer therapy: advances, challenges, and future perspectives. Signal Transduct Target Ther 6:201. 10.1038/s41392-021-00572-w",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Shyam Sunder S, Sharma UC, Pokharel S (2023) Adverse effects of tyrosine kinase inhibitors in cancer therapy: pathophysiology, mechanisms and clinical management. Signal Transduct Target Ther 8:262. 10.1038/s41392-023-01469-6",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Chicco D, Jurman G (2020) The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation. BMC Genomics 21:6. 10.1186/s12864-019-6413-7",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. He H, Garcia EA (2009) Learning from Imbalanced Data. IEEE Trans Knowl Data Eng 21:1263–1284. 10.1109/TKDE.2008.239",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Fawcett T (2006) An introduction to ROC analysis. Pattern Recognit Lett 27:861–874. 10.1016/j.patrec.2005.10.010",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Saito T, Rehmsmeier M (2015) The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS ONE 10:e0118432. 10.1371/journal.pone.0118432",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Ezzat A, Wu M, Li X-L, Kwoh C-K (2016) Drug-target interaction prediction via class imbalance-aware ensemble learning. BMC Bioinformatics 17:509. 10.1186/s12859-016-1377-y",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Idakwo G, Thangapandian S, Luttrell J et al (2020) Structure–activity relationship-based chemical classification of highly imbalanced Tox21 datasets. J Cheminform 12:66. 10.1186/s13321-020-00468-x",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Lenhof K, Eckhart L, Gerstner N et al (2022) Simultaneous regression and classification for drug sensitivity prediction using an advanced random forest method. Sci Rep 12:13458. 10.1038/s41598-022-17609-x",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Ahmadi Moughari F, Eslahchi C (2021) A computational method for drug sensitivity prediction of cancer cell lines based on various molecular information. PLoS ONE 16:e0250620. 10.1371/journal.pone.0250620",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Liu H, Peng W, Dai W et al (2024) Improving anti-cancer drug response prediction using multi-task learning on graph convolutional networks. Methods 222:41–50. 10.1016/j.ymeth.2023.11.018",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Mergen B, Coban M, Sueda Ozkan S et al (2026) Drug sensitivity prediction using machine learning on integrated COSMIC, DGIdb, and GDSC data. IEEE Access 14:17825–17841. 10.1109/ACCESS.2026.3659340",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Sushko I, Novotarskyi S, Körner R et al (2010) Applicability domains for classification problems: benchmarking of distance to models for Ames mutagenicity set. J Chem Inf Model 50:2094–2111. 10.1021/ci100253r",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Bickerton GR, Paolini GV, Besnard J et al (2012) Quantifying the chemical beauty of drugs. Nat Chem 4:90–98. 10.1038/nchem.1243",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Brenk R, Schipani A, James D et al (2008) Lessons learnt from assembling screening libraries for drug discovery for neglected diseases. ChemMedChem 3:435–444. 10.1002/cmdc.200700139",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Friesner RA, Banks JL, Murphy RB et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47:1739–1749. 10.1021/jm0306430",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. McGann M (2012) FRED and HYBRID docking performance on standardized datasets. J Comput Aided Mol Des 26:897–906. 10.1007/s10822-012-9584-8",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Trott O, Olson AJ (2010) AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31:455–461. 10.1002/jcc.21334",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. LigPrep: Schrödinger Release 2020–4: LigPrep, Schrödinger, LLC, New York, NY, 2020.",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Subbiah V, Shen T, Terzyan SS et al (2021) Structural basis of acquired resistance to selpercatinib and pralsetinib mediated by non-gatekeeper RET mutations. Ann Oncol 32:261–268. 10.1016/j.annonc.2020.10.599",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Madhavi Sastry G, Adzhigirey M, Day T et al (2013) Protein and ligand preparation: parameters, protocols, and influence on virtual screening enrichments. J Comput Aided Mol Des 27:221–234. 10.1007/s10822-013-9644-8",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Kim M, Pogaku V, Kumar S (2025) Novel quinoxaline compounds, manufacturing method thereof, and uses thereof",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Guo J, Janet JP, Bauer MR et al (2021) DockStream: a docking wrapper to enhance de novo molecular design. J Cheminformatics 13:89. 10.1186/s13321-021-00563-7",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Jin S, Kumar S, Kim M (2024) Structure-based QSAR modeling of RET kinase inhibitors from 49 different 5,6-fused bicyclic heteroaromatic cores to patent-driven validation. ACS Omega 9:49662–49673. 10.1021/acsomega.4c07843",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Muratov EN, Bajorath J, Sheridan RP et al (2020) QSAR without borders. Chem Soc Rev 49:3525–3564. 10.1039/D0CS00098A",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Xing L, Klug-Mcleod J, Rai B, Lunney EA (2015) Kinase hinge binding scaffolds and their hydrogen bond patterns. Bioorg Med Chem 23:6520–6527. 10.1016/j.bmc.2015.08.006",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. Jia C-C, Chen W, Feng Z-L, Liu Z-P (2021) Recent developments of RET protein kinase inhibitors with diverse scaffolds as hinge binders. Future Med Chem 13:45–62. 10.4155/fmc-2020-0170",
+   "doi": ""
+  },
+  {
+   "id": "CR73",
+   "text": "73. Langevin M, Grebner C, Güssregen S et al (2023) Impact of applicability domains to generative artificial intelligence. ACS Omega 8:23148–23167. 10.1021/acsomega.3c00883",
+   "doi": ""
+  },
+  {
+   "id": "CR74",
+   "text": "74. Blaschke T, Engkvist O, Bajorath J, Chen H (2020) Memory-assisted reinforcement learning for diverse molecular de novo design. J Cheminform 12:68. 10.1186/s13321-020-00473-0",
+   "doi": ""
+  },
+  {
+   "id": "CR75",
+   "text": "75. Loeffler HH, He J, Tibo A et al (2024) Reinvent 4: modern AI–driven generative molecule design. J Cheminform 16:20. 10.1186/s13321-024-00812-5",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1274_CR1",
+   "doi": "10.1038/nbt.2786",
+   "author": "M Hay",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Hay M, Thomas DW, Craighead JL et al (2014) Clinical development success rates for investigational drugs. Nat Biotechnol 32:40–51. https://doi.org/10.1038/nbt.2786"
+  },
+  {
+   "n": 2,
+   "key": "1274_CR2",
+   "doi": "10.1038/nrc3599",
+   "author": "C Holohan",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Holohan C, Van Schaeybroeck S, Longley DB, Johnston PG (2013) Cancer drug resistance: an evolving paradigm. Nat Rev Cancer 13:714–726. https://doi.org/10.1038/nrc3599"
+  },
+  {
+   "n": 3,
+   "key": "1274_CR3",
+   "doi": "10.1021/acs.jmedchem.0c02167",
+   "author": "D Saha",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Saha D, Ryan KR, Lakkaniga NR et al (2021) Targeting rearranged during transfection in cancer: a perspective on small-molecule inhibitors and their clinical development. J Med Chem 64:11747–11773. https://doi.org/10.1021/acs.jmedchem.0c02167"
+  },
+  {
+   "n": 4,
+   "key": "1274_CR4",
+   "doi": "10.1021/acs.jmedchem.3c02319",
+   "author": "Z-X Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wang Z-X, Li Q-Q, Cai J et al (2024) Unraveling the promise of RET inhibitors in precision cancer therapy by targeting RET mutations. J Med Chem 67:4346–4375. https://doi.org/10.1021/acs.jmedchem.3c02319"
+  },
+  {
+   "n": 5,
+   "key": "1274_CR5",
+   "doi": "10.1186/s13045-020-00977-0",
+   "author": "L Huang",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Huang L, Jiang S, Shi Y (2020) Tyrosine kinase inhibitors for solid tumors in the past 20 years (2001–2020). J Hematol Oncol 13:143. https://doi.org/10.1186/s13045-020-00977-0"
+  },
+  {
+   "n": 6,
+   "key": "1274_CR6",
+   "doi": "10.20517/cdr.2020.15",
+   "author": "X Liu",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Liu X, Hu X, Shen T et al (2020) RET kinase alterations in targeted cancer therapy. Cancer Drug Resist 3:472–481. https://doi.org/10.20517/cdr.2020.15"
+  },
+  {
+   "n": 7,
+   "key": "1274_CR7",
+   "doi": "10.1158/2159-8290.cd-19-1116",
+   "author": "V Subbiah",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Subbiah V, Cote GJ (2020) Advances in targeting RET-dependent cancers. Cancer Discov 10:498–505. https://doi.org/10.1158/2159-8290.CD-19-1116"
+  },
+  {
+   "n": 8,
+   "key": "1274_CR8",
+   "doi": "10.1016/j.jtho.2020.01.006",
+   "author": "BJ Solomon",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Solomon BJ, Tan L, Lin JJ et al (2020) RET solvent front mutations mediate acquired resistance to selective RET inhibition in RET-driven malignancies. J Thorac Oncol 15:541–549. https://doi.org/10.1016/j.jtho.2020.01.006"
+  },
+  {
+   "n": 9,
+   "key": "1274_CR9",
+   "doi": "10.1016/j.jare.2022.05.004",
+   "author": "MA Shehata",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shehata MA, Contreras J, Martín-Hurtado A et al (2023) Structural and dynamic determinants for highly selective RET kinase inhibition reveal cryptic druggability. J Adv Res 45:87–100. https://doi.org/10.1016/j.jare.2022.05.004"
+  },
+  {
+   "n": 10,
+   "key": "1274_CR10",
+   "doi": "10.1016/j.annonc.2020.09.015",
+   "author": "JJ Lin",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Lin JJ, Liu SV, McCoach CE et al (2020) Mechanisms of resistance to selective RET tyrosine kinase inhibitors in RET fusion-positive non-small-cell lung cancer. Ann Oncol 31:1725–1733. https://doi.org/10.1016/j.annonc.2020.09.015"
+  },
+  {
+   "n": 11,
+   "key": "1274_CR11",
+   "doi": "10.1158/2159-8290.cd-18-0338",
+   "author": "V Subbiah",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Subbiah V, Gainor JF, Rahal R et al (2018) Precision targeted therapy with BLU-667 for RET-driven cancers. Cancer Discov 8:836–849. https://doi.org/10.1158/2159-8290.CD-18-0338"
+  },
+  {
+   "n": 12,
+   "key": "1274_CR12",
+   "doi": "10.1038/s43018-023-00630-y",
+   "author": "I Miyazaki",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Miyazaki I, Odintsov I, Ishida K et al (2023) Vepafestinib is a pharmacologically advanced RET-selective inhibitor with high CNS penetration and inhibitory activity against RET solvent front mutations. Nat Rev Cancer 4:1345–1361. https://doi.org/10.1038/s43018-023-00630-y"
+  },
+  {
+   "n": 13,
+   "key": "1274_CR13",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Andrews SW, Aronow SE, Blake JF, et al (2023) Substituted pyrazolo[1,5-a]pyridine compounds as RET kinase inhibitors"
+  },
+  {
+   "n": 14,
+   "key": "1274_CR14",
+   "doi": "10.1021/acs.jmedchem.4c00361",
+   "author": "Y Zhou",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhou Y, Kang J, Lu X (2024) Targeting solvent-front mutations for kinase drug discovery: from structural basis to design strategies. J Med Chem 67:14702–14722. https://doi.org/10.1021/acs.jmedchem.4c00361"
+  },
+  {
+   "n": 15,
+   "key": "1274_CR15",
+   "doi": "10.21037/tlcr-22-202",
+   "author": "J Feng",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Feng J, Li Y, Wei B et al (2022) Clinicopathologic characteristics and diagnostic methods of RET rearrangement in Chinese non-small cell lung cancer patients. Transl Lung Cancer Res 11:617–631. https://doi.org/10.21037/tlcr-22-202"
+  },
+  {
+   "n": 16,
+   "key": "1274_CR16",
+   "doi": "10.1186/s12967-022-03593-3",
+   "author": "C Wang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Wang C, Zhang Z, Sun Y et al (2022) RET fusions as primary oncogenic drivers and secondary acquired resistance to EGFR tyrosine kinase inhibitors in patients with non-small-cell lung cancer. J Transl Med 20:390. https://doi.org/10.1186/s12967-022-03593-3"
+  },
+  {
+   "n": 17,
+   "key": "1274_CR17",
+   "doi": "10.1016/j.jtocrr.2020.100050",
+   "author": "BE Osta",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Osta BE, Ramalingam SS (2020) RET fusion: joining the ranks of targetable molecular drivers in NSCLC. JTO Clin Res Rep 1:100050. https://doi.org/10.1016/j.jtocrr.2020.100050"
+  },
+  {
+   "n": 18,
+   "key": "1274_CR18",
+   "doi": "10.1016/j.pharmthera.2015.10.002",
+   "author": "P Wu",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Wu P, Clausen MH, Nielsen TE (2015) Allosteric small-molecule kinase inhibitors. Pharmacol Ther 156:59–68. https://doi.org/10.1016/j.pharmthera.2015.10.002"
+  },
+  {
+   "n": 19,
+   "key": "1274_CR19",
+   "doi": "10.1021/cb500129t",
+   "author": "Z Zhao",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Zhao Z, Wu H, Wang L et al (2014) Exploration of type II binding mode: a privileged approach for kinase inhibitor focused drug discovery? ACS Chem Biol 9:1230–1241. https://doi.org/10.1021/cb500129t"
+  },
+  {
+   "n": 20,
+   "key": "1274_CR20",
+   "doi": "10.1126/scitranslmed.aah6144",
+   "author": "D Plenker",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Plenker D, Riedel M, Brägelmann J et al (2017) Drugging the catalytically inactive state of RET kinase in RET-rearranged tumors. Sci Transl Med 9:eaah6144. https://doi.org/10.1126/scitranslmed.aah6144"
+  },
+  {
+   "n": 21,
+   "key": "1274_CR21",
+   "doi": "10.1080/17460441.2021.1909567",
+   "author": "J Jiménez-Luna",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jiménez-Luna J, Grisoni F, Weskamp N, Schneider G (2021) Artificial intelligence in drug discovery: recent advances and future perspectives. Expert Opin Drug Discov 16:949–959. https://doi.org/10.1080/17460441.2021.1909567"
+  },
+  {
+   "n": 22,
+   "key": "1274_CR22",
+   "doi": "10.1021/acscentsci.7b00572",
+   "author": "R Gómez-Bombarelli",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Gómez-Bombarelli R, Wei JN, Duvenaud D et al (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4:268–276. https://doi.org/10.1021/acscentsci.7b00572"
+  },
+  {
+   "n": 23,
+   "key": "1274_CR23",
+   "doi": "10.1126/sciadv.aap7885",
+   "author": "M Popova",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Popova M, Isayev O, Tropsha A (2018) Deep reinforcement learning for de novo drug design. Sci Adv 4:eaap7885. https://doi.org/10.1126/sciadv.aap7885"
+  },
+  {
+   "n": 24,
+   "key": "1274_CR24",
+   "doi": "10.1021/acscentsci.7b00512",
+   "author": "MHS Segler",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Segler MHS, Kogej T, Tyrchan C, Waller MP (2018) Generating focused molecule libraries for drug discovery with recurrent neural networks. ACS Cent Sci 4:120–131. https://doi.org/10.1021/acscentsci.7b00512"
+  },
+  {
+   "n": 25,
+   "key": "1274_CR25",
+   "doi": "10.1038/s41587-019-0224-x",
+   "author": "A Zhavoronkov",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Zhavoronkov A, Ivanenkov YA, Aliper A et al (2019) Deep learning enables rapid identification of potent DDR1 kinase inhibitors. Nat Biotechnol 37:1038–1040. https://doi.org/10.1038/s41587-019-0224-x"
+  },
+  {
+   "n": 26,
+   "key": "1274_CR26",
+   "doi": "10.1021/acs.jcim.7b00690",
+   "author": "E Putin",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Putin E, Asadulaev A, Ivanenkov Y et al (2018) Reinforced Adversarial Neural Computer for de Novo Molecular Design. J Chem Inf Model 58:1194–1204. https://doi.org/10.1021/acs.jcim.7b00690"
+  },
+  {
+   "n": 27,
+   "key": "1274_CR27",
+   "doi": "10.1021/acsmedchemlett.4c00287",
+   "author": "A Maturi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Maturi A, Sastry KNV, Kumar S et al (2024) Side chain investigation of imidazopyridazine as a hinge binder for targeting actionable mutations of RET kinase. ACS Med Chem Lett 15:1566–1574. https://doi.org/10.1021/acsmedchemlett.4c00287"
+  },
+  {
+   "n": 28,
+   "key": "1274_CR28",
+   "doi": "10.1021/acs.jcim.0c00915",
+   "author": "T Blaschke",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Blaschke T, Arús-Pous J, Chen H et al (2020) REINVENT 2.0: an AI tool for de novo drug design. J Chem Inf Model 60:5918–5922. https://doi.org/10.1021/acs.jcim.0c00915"
+  },
+  {
+   "n": 29,
+   "key": "1274_CR29",
+   "doi": "10.1021/jm901137j",
+   "author": "JB Baell",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Baell JB, Holloway GA (2010) New substructure filters for removal of pan assay interference compounds (PAINS) from screening libraries and for their exclusion in bioassays. J Med Chem 53:2719–2740. https://doi.org/10.1021/jm901137j"
+  },
+  {
+   "n": 30,
+   "key": "1274_CR30",
+   "doi": "10.1021/cb100420r",
+   "author": "DJ Huggins",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Huggins DJ, Venkitaraman AR, Spring DR (2011) Rational methods for the selection of diverse screening compounds. ACS Chem Biol 6:208–217. https://doi.org/10.1021/cb100420r"
+  },
+  {
+   "n": 31,
+   "key": "1274_CR31",
+   "doi": "10.1021/ci400469u",
+   "author": "A Koutsoukas",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Koutsoukas A, Paricharak S, Galloway WRJD et al (2014) How diverse are diversity assessment methods? A comparative analysis and benchmarking of molecular descriptor space. J Chem Inf Model 54:230–242. https://doi.org/10.1021/ci400469u"
+  },
+  {
+   "n": 32,
+   "key": "1274_CR32",
+   "doi": "10.1186/s13321-021-00507-1",
+   "author": "S Kumar",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kumar S, Kim M (2021) SMPLIP-Score: predicting ligand binding affinity from simple and interpretable on-the-fly interaction fingerprint pattern descriptors. J Cheminform 13:28. https://doi.org/10.1186/s13321-021-00507-1"
+  },
+  {
+   "n": 33,
+   "key": "1274_CR33",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Deep Learning Based Ligand Binding Affinity Prediction. https://chargenetapp.onrender.com/"
+  },
+  {
+   "n": 34,
+   "key": "1274_CR34",
+   "doi": "10.1093/nar/gkl999",
+   "author": "T Liu",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Liu T, Lin Y, Wen X et al (2007) BindingDB: a web-accessible database of experimentally determined protein–ligand binding affinities. Nucleic Acids Res 35:D198–D201. https://doi.org/10.1093/nar/gkl999"
+  },
+  {
+   "n": 35,
+   "key": "1274_CR35",
+   "doi": "10.1186/s13321-017-0203-5",
+   "author": "J Sun",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Sun J, Jeliazkova N, Chupakhin V et al (2017) ExCAPE-DB: an integrated large scale dataset facilitating Big Data analysis in chemogenomics. J Cheminform 9:17. https://doi.org/10.1186/s13321-017-0203-5"
+  },
+  {
+   "n": 36,
+   "key": "1274_CR36",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "RDKit: Open-source cheminformatics. https://www.rdkit.org; see also Landrum G et al. (2023) RDKit. Zenodo. https://doi.org/10.5281/zenodo.591637 - RDKit, which implements the AvalonTools library"
+  },
+  {
+   "n": 37,
+   "key": "1274_CR37",
+   "doi": "10.1093/nar/gks1111",
+   "author": "W Yang",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Yang W, Soares J, Greninger P et al (2012) Genomics of drug sensitivity in cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells. Nucleic Acids Res 41:D955–D961. https://doi.org/10.1093/nar/gks1111"
+  },
+  {
+   "n": 38,
+   "key": "1274_CR38",
+   "doi": "10.1093/nar/gkad1004",
+   "author": "B Zdrazil",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zdrazil B, Felix E, Hunter F et al (2024) The ChEMBL database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. Nucleic Acids Res 52:D1180–D1192. https://doi.org/10.1093/nar/gkad1004"
+  },
+  {
+   "n": 39,
+   "key": "1274_CR39",
+   "doi": "10.1021/ci034160g",
+   "author": "V Svetnik",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Svetnik V, Liaw A, Tong C et al (2003) Random forest: a classification and regression tool for compound classification and QSAR modeling. J Chem Inf Comput Sci 43:1947–1958. https://doi.org/10.1021/ci034160g"
+  },
+  {
+   "n": 40,
+   "key": "1274_CR40",
+   "doi": "10.1007/s10994-006-6226-1",
+   "author": "P Geurts",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Geurts P, Ernst D, Wehenkel L (2006) Extremely randomized trees. Mach Learn 63:3–42. https://doi.org/10.1007/s10994-006-6226-1"
+  },
+  {
+   "n": 41,
+   "key": "1274_CR41",
+   "doi": "10.1111/j.1467-9868.2005.00503.x",
+   "author": "H Zou",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Zou H, Hastie T (2005) Regularization and variable selection via the elastic net. J R Stat Soc Ser B Stat Methodol 67:301–320. https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+  },
+  {
+   "n": 42,
+   "key": "1274_CR42",
+   "doi": "10.1021/ci100050t",
+   "author": "D Rogers",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50:742–754. https://doi.org/10.1021/ci100050t"
+  },
+  {
+   "n": 43,
+   "key": "1274_CR43",
+   "doi": "10.1021/ci010132r",
+   "author": "JL Durant",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Durant JL, Leland BA, Henry DR, Nourse JG (2002) Reoptimization of MDL keys for use in drug discovery. J Chem Inf Comput Sci 42:1273–1280. https://doi.org/10.1021/ci010132r"
+  },
+  {
+   "n": 44,
+   "key": "1274_CR44",
+   "doi": "10.21105/joss.00861",
+   "author": "L McInnes",
+   "year": "2018",
+   "title": "",
+   "unstructured": "McInnes L, Healy J, Saul N, Großberger L (2018) UMAP: uniform manifold approximation and projection. J Open Source Softw 3:861. https://doi.org/10.21105/joss.00861"
+  },
+  {
+   "n": 45,
+   "key": "1274_CR45",
+   "doi": "10.1039/c7sc02664a",
+   "author": "Z Wu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Wu Z, Ramsundar B, Feinberg EN et al (2018) MoleculeNet: a benchmark for molecular machine learning. Chem Sci 9:513–530. https://doi.org/10.1039/C7SC02664A"
+  },
+  {
+   "n": 46,
+   "key": "1274_CR46",
+   "doi": "10.1038/s41392-021-00572-w",
+   "author": "L Zhong",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Zhong L, Li Y, Xiong L et al (2021) Small molecules in targeted cancer therapy: advances, challenges, and future perspectives. Signal Transduct Target Ther 6:201. https://doi.org/10.1038/s41392-021-00572-w"
+  },
+  {
+   "n": 47,
+   "key": "1274_CR47",
+   "doi": "10.1038/s41392-023-01469-6",
+   "author": "S Shyam Sunder",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Shyam Sunder S, Sharma UC, Pokharel S (2023) Adverse effects of tyrosine kinase inhibitors in cancer therapy: pathophysiology, mechanisms and clinical management. Signal Transduct Target Ther 8:262. https://doi.org/10.1038/s41392-023-01469-6"
+  },
+  {
+   "n": 48,
+   "key": "1274_CR48",
+   "doi": "10.1186/s12864-019-6413-7",
+   "author": "D Chicco",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Chicco D, Jurman G (2020) The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation. BMC Genomics 21:6. https://doi.org/10.1186/s12864-019-6413-7"
+  },
+  {
+   "n": 49,
+   "key": "1274_CR49",
+   "doi": "10.1109/tkde.2008.239",
+   "author": "H He",
+   "year": "2009",
+   "title": "",
+   "unstructured": "He H, Garcia EA (2009) Learning from Imbalanced Data. IEEE Trans Knowl Data Eng 21:1263–1284. https://doi.org/10.1109/TKDE.2008.239"
+  },
+  {
+   "n": 50,
+   "key": "1274_CR50",
+   "doi": "10.1016/j.patrec.2005.10.010",
+   "author": "T Fawcett",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Fawcett T (2006) An introduction to ROC analysis. Pattern Recognit Lett 27:861–874. https://doi.org/10.1016/j.patrec.2005.10.010"
+  },
+  {
+   "n": 51,
+   "key": "1274_CR51",
+   "doi": "10.1371/journal.pone.0118432",
+   "author": "T Saito",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Saito T, Rehmsmeier M (2015) The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS ONE 10:e0118432. https://doi.org/10.1371/journal.pone.0118432"
+  },
+  {
+   "n": 52,
+   "key": "1274_CR52",
+   "doi": "10.1186/s12859-016-1377-y",
+   "author": "A Ezzat",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Ezzat A, Wu M, Li X-L, Kwoh C-K (2016) Drug-target interaction prediction via class imbalance-aware ensemble learning. BMC Bioinformatics 17:509. https://doi.org/10.1186/s12859-016-1377-y"
+  },
+  {
+   "n": 53,
+   "key": "1274_CR53",
+   "doi": "10.1186/s13321-020-00468-x",
+   "author": "G Idakwo",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Idakwo G, Thangapandian S, Luttrell J et al (2020) Structure–activity relationship-based chemical classification of highly imbalanced Tox21 datasets. J Cheminform 12:66. https://doi.org/10.1186/s13321-020-00468-x"
+  },
+  {
+   "n": 54,
+   "key": "1274_CR54",
+   "doi": "10.1038/s41598-022-17609-x",
+   "author": "K Lenhof",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Lenhof K, Eckhart L, Gerstner N et al (2022) Simultaneous regression and classification for drug sensitivity prediction using an advanced random forest method. Sci Rep 12:13458. https://doi.org/10.1038/s41598-022-17609-x"
+  },
+  {
+   "n": 55,
+   "key": "1274_CR55",
+   "doi": "10.1371/journal.pone.0250620",
+   "author": "F Ahmadi Moughari",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Ahmadi Moughari F, Eslahchi C (2021) A computational method for drug sensitivity prediction of cancer cell lines based on various molecular information. PLoS ONE 16:e0250620. https://doi.org/10.1371/journal.pone.0250620"
+  },
+  {
+   "n": 56,
+   "key": "1274_CR56",
+   "doi": "10.1016/j.ymeth.2023.11.018",
+   "author": "H Liu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Liu H, Peng W, Dai W et al (2024) Improving anti-cancer drug response prediction using multi-task learning on graph convolutional networks. Methods 222:41–50. https://doi.org/10.1016/j.ymeth.2023.11.018"
+  },
+  {
+   "n": 57,
+   "key": "1274_CR57",
+   "doi": "10.1109/access.2026.3659340",
+   "author": "B Mergen",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Mergen B, Coban M, Sueda Ozkan S et al (2026) Drug sensitivity prediction using machine learning on integrated COSMIC, DGIdb, and GDSC data. IEEE Access 14:17825–17841. https://doi.org/10.1109/ACCESS.2026.3659340"
+  },
+  {
+   "n": 58,
+   "key": "1274_CR58",
+   "doi": "10.1021/ci100253r",
+   "author": "I Sushko",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Sushko I, Novotarskyi S, Körner R et al (2010) Applicability domains for classification problems: benchmarking of distance to models for Ames mutagenicity set. J Chem Inf Model 50:2094–2111. https://doi.org/10.1021/ci100253r"
+  },
+  {
+   "n": 59,
+   "key": "1274_CR59",
+   "doi": "10.1038/nchem.1243",
+   "author": "GR Bickerton",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Bickerton GR, Paolini GV, Besnard J et al (2012) Quantifying the chemical beauty of drugs. Nat Chem 4:90–98. https://doi.org/10.1038/nchem.1243"
+  },
+  {
+   "n": 60,
+   "key": "1274_CR60",
+   "doi": "10.1002/cmdc.200700139",
+   "author": "R Brenk",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Brenk R, Schipani A, James D et al (2008) Lessons learnt from assembling screening libraries for drug discovery for neglected diseases. ChemMedChem 3:435–444. https://doi.org/10.1002/cmdc.200700139"
+  },
+  {
+   "n": 61,
+   "key": "1274_CR61",
+   "doi": "10.1021/jm0306430",
+   "author": "RA Friesner",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Friesner RA, Banks JL, Murphy RB et al (2004) Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy. J Med Chem 47:1739–1749. https://doi.org/10.1021/jm0306430"
+  },
+  {
+   "n": 62,
+   "key": "1274_CR62",
+   "doi": "10.1007/s10822-012-9584-8",
+   "author": "M McGann",
+   "year": "2012",
+   "title": "",
+   "unstructured": "McGann M (2012) FRED and HYBRID docking performance on standardized datasets. J Comput Aided Mol Des 26:897–906. https://doi.org/10.1007/s10822-012-9584-8"
+  },
+  {
+   "n": 63,
+   "key": "1274_CR63",
+   "doi": "10.1002/jcc.21334",
+   "author": "O Trott",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Trott O, Olson AJ (2010) AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 31:455–461. https://doi.org/10.1002/jcc.21334"
+  },
+  {
+   "n": 64,
+   "key": "1274_CR64",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "LigPrep: Schrödinger Release 2020–4: LigPrep, Schrödinger, LLC, New York, NY, 2020."
+  },
+  {
+   "n": 65,
+   "key": "1274_CR65",
+   "doi": "10.1016/j.annonc.2020.10.599",
+   "author": "V Subbiah",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Subbiah V, Shen T, Terzyan SS et al (2021) Structural basis of acquired resistance to selpercatinib and pralsetinib mediated by non-gatekeeper RET mutations. Ann Oncol 32:261–268. https://doi.org/10.1016/j.annonc.2020.10.599"
+  },
+  {
+   "n": 66,
+   "key": "1274_CR66",
+   "doi": "10.1007/s10822-013-9644-8",
+   "author": "G Madhavi Sastry",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Madhavi Sastry G, Adzhigirey M, Day T et al (2013) Protein and ligand preparation: parameters, protocols, and influence on virtual screening enrichments. J Comput Aided Mol Des 27:221–234. https://doi.org/10.1007/s10822-013-9644-8"
+  },
+  {
+   "n": 67,
+   "key": "1274_CR67",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kim M, Pogaku V, Kumar S (2025) Novel quinoxaline compounds, manufacturing method thereof, and uses thereof"
+  },
+  {
+   "n": 68,
+   "key": "1274_CR68",
+   "doi": "10.1186/s13321-021-00563-7",
+   "author": "J Guo",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Guo J, Janet JP, Bauer MR et al (2021) DockStream: a docking wrapper to enhance de novo molecular design. J Cheminformatics 13:89. https://doi.org/10.1186/s13321-021-00563-7"
+  },
+  {
+   "n": 69,
+   "key": "1274_CR69",
+   "doi": "10.1021/acsomega.4c07843",
+   "author": "S Jin",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Jin S, Kumar S, Kim M (2024) Structure-based QSAR modeling of RET kinase inhibitors from 49 different 5,6-fused bicyclic heteroaromatic cores to patent-driven validation. ACS Omega 9:49662–49673. https://doi.org/10.1021/acsomega.4c07843"
+  },
+  {
+   "n": 70,
+   "key": "1274_CR70",
+   "doi": "10.1039/d0cs00098a",
+   "author": "EN Muratov",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Muratov EN, Bajorath J, Sheridan RP et al (2020) QSAR without borders. Chem Soc Rev 49:3525–3564. https://doi.org/10.1039/D0CS00098A"
+  },
+  {
+   "n": 71,
+   "key": "1274_CR71",
+   "doi": "10.1016/j.bmc.2015.08.006",
+   "author": "L Xing",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Xing L, Klug-Mcleod J, Rai B, Lunney EA (2015) Kinase hinge binding scaffolds and their hydrogen bond patterns. Bioorg Med Chem 23:6520–6527. https://doi.org/10.1016/j.bmc.2015.08.006"
+  },
+  {
+   "n": 72,
+   "key": "1274_CR72",
+   "doi": "10.4155/fmc-2020-0170",
+   "author": "C-C Jia",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Jia C-C, Chen W, Feng Z-L, Liu Z-P (2021) Recent developments of RET protein kinase inhibitors with diverse scaffolds as hinge binders. Future Med Chem 13:45–62. https://doi.org/10.4155/fmc-2020-0170"
+  },
+  {
+   "n": 73,
+   "key": "1274_CR73",
+   "doi": "10.1021/acsomega.3c00883",
+   "author": "M Langevin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Langevin M, Grebner C, Güssregen S et al (2023) Impact of applicability domains to generative artificial intelligence. ACS Omega 8:23148–23167. https://doi.org/10.1021/acsomega.3c00883"
+  },
+  {
+   "n": 74,
+   "key": "1274_CR74",
+   "doi": "10.1186/s13321-020-00473-0",
+   "author": "T Blaschke",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Blaschke T, Engkvist O, Bajorath J, Chen H (2020) Memory-assisted reinforcement learning for diverse molecular de novo design. J Cheminform 12:68. https://doi.org/10.1186/s13321-020-00473-0"
+  },
+  {
+   "n": 75,
+   "key": "1274_CR75",
+   "doi": "10.1186/s13321-024-00812-5",
+   "author": "HH Loeffler",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Loeffler HH, He J, Tibo A et al (2024) Reinvent 4: modern AI–driven generative molecule design. J Cheminform 16:20. https://doi.org/10.1186/s13321-024-00812-5"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2134967712",
+   "doi": "10.1002/jcc.21334",
+   "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oleg Trott",
+    "Arthur J. Olson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158698691",
+   "doi": "10.1016/j.patrec.2005.10.010",
+   "title": "An introduction to ROC analysis",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tom E. Fawcett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122825543",
+   "doi": "10.1111/j.1467-9868.2005.00503.x",
+   "title": "Regularization and Variable Selection Via the Elastic Net",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hui Zou",
+    "Trevor J. Hastie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118978333",
+   "doi": "10.1109/tkde.2008.239",
+   "title": "Learning from Imbalanced Data",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haibo He",
+    "Edwardo A. Garcia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056132907",
+   "doi": "10.1007/s10994-006-6226-1",
+   "title": "Extremely randomized trees",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pierre Geurts",
+    "Damien Ernst",
+    "Louis A. Wehenkel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2889326414",
+   "doi": "10.21105/joss.00861",
+   "title": "UMAP: Uniform Manifold Approximation and Projection",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Leland McInnes",
+    "John Healy",
+    "Nathaniel Saul",
+    "Lukas Großberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985588649",
+   "doi": "10.1021/jm0306430",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Jay L. Banks",
+    "Robert B. Murphy",
+    "Thomas A. Halgren",
+    "Jasna J. Klicic",
+    "Daniel T. Mainz",
+    "Matthew P. Repasky",
+    "Eric H. Knoll",
+    "Mee Y. Shelley",
+    "Jason K. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988037271",
+   "doi": "10.1021/ci100050t",
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David O. Williams Rogers",
+    "Mathew Hahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999309192",
+   "doi": "10.1186/s12864-019-6413-7",
+   "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Chicco",
+    "Giuseppe Jurman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966716734",
+   "doi": "10.1371/journal.pone.0118432",
+   "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Takaya Saito",
+    "Marc Rehmsmeier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031168104",
+   "doi": "10.1007/s10822-013-9644-8",
+   "title": "Protein and ligand preparation: parameters, protocols, and influence on virtual screening enrichments",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "G. Madhavi Sastry",
+    "Matvey Adzhigirey",
+    "Tyler Day",
+    "Ramakrishna Annabhimoju",
+    "Woody Sherman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042619042",
+   "doi": "10.1038/nrc3599",
+   "title": "Cancer drug resistance: an evolving paradigm",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Caitriona Holohan",
+    "Sandra Van Schaeybroeck",
+    "Daniel Broderick Longley",
+    "Patrick G. Johnston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2594183968",
+   "doi": "10.1039/c7sc02664a",
+   "title": "MoleculeNet: a benchmark for molecular machine learning",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhenqin Wu",
+    "Bharath Ramsundar",
+    "Evan N. Feinberg",
+    "Joseph Gomes",
+    "Caleb Geniesse",
+    "Aneesh Pappu",
+    "Karl Leswing",
+    "Vijay S. Pande"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2529996553",
+   "doi": "10.1021/acscentsci.7b00572",
+   "title": "Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rafael Gómez‐Bombarelli",
+    "Jennifer N. Wei",
+    "David Duvenaud",
+    "José Miguel Hernández-Lobato",
+    "Benjamín Sánchez-Lengeling",
+    "Dennis Sheberla",
+    "Jorge Aguilera‐Iparraguirre",
+    "Timothy D. Hirzel",
+    "Ryan Prescott Adams",
+    "Alán Aspuru‐Guzik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043509228",
+   "doi": "10.1021/jm901137j",
+   "title": "New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jonathan B. Baell",
+    "Georgina A. Holloway"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108068107",
+   "doi": "10.1093/nar/gks1111",
+   "title": "Genomics of Drug Sensitivity in Cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wanjuan Yang",
+    "Jorge Soares",
+    "Patricia Greninger",
+    "Elena J. Edelman",
+    "Howard W. Lightfoot",
+    "Simon Andrew Forbes",
+    "Nidhi Bindal",
+    "Dave Beare",
+    "James Allen Smith",
+    "Ian Richard Thompson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988195734",
+   "doi": "10.1021/ci034160g",
+   "title": "Random Forest: A Classification and Regression Tool for Compound Classification and QSAR Modeling",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vladimir Svetnik",
+    "Andy I. Liaw",
+    "Christopher Tong",
+    "J. Christopher Culberson",
+    "Robert P. Sheridan",
+    "Bradley P. Feuston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997362383",
+   "doi": "10.1038/nbt.2786",
+   "title": "Clinical development success rates for investigational drugs",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael Hay",
+    "David Wayne Thomas",
+    "John L. Craighead",
+    "Celia Economides",
+    "Jesse Rosenthal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2034549041",
+   "doi": "10.1038/nchem.1243",
+   "title": "Quantifying the chemical beauty of drugs",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "G. Richard Bickerton",
+    "Gaia Valeria Paolini",
+    "Jérémy Besnard",
+    "Sorel Mureşan",
+    "Andrew L. Hopkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096864392",
+   "doi": "10.1093/nar/gkl999",
+   "title": "BindingDB: a web-accessible database of experimentally determined protein-ligand binding affinities",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tiqing Liu",
+    "Yuhmei Lin",
+    "X. Wen",
+    "Robert N. Jorissen",
+    "Michael K. Gilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2200017991",
+   "doi": "10.1021/ci010132r",
+   "title": "Reoptimization of MDL Keys for Use in Drug Discovery",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joseph L. Durant",
+    "Burton A. Leland",
+    "Douglas R. Henry",
+    "James G. Nourse"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2971690404",
+   "doi": "10.1038/s41587-019-0224-x",
+   "title": "Deep learning enables rapid identification of potent DDR1 kinase inhibitors",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alex A. Zhavoronkov",
+    "Yan A. Ivanenkov",
+    "Alex Aliper",
+    "Mark S. Veselov",
+    "Vladimir Aladinskiy",
+    "Anastasiya V. Aladinskaya",
+    "Victor A. Terentiev",
+    "Daniil A. Polykovskiy",
+    "Maksim Kuznetsov",
+    "Arip Asadulaev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2578240541",
+   "doi": "10.1021/acscentsci.7b00512",
+   "title": "Generating Focused Molecule Libraries for Drug Discovery with Recurrent Neural Networks",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marwin Segler",
+    "Thierry Kogej",
+    "Christian Tyrchan",
+    "Mark P. Waller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2773987374",
+   "doi": "10.1126/sciadv.aap7885",
+   "title": "Deep reinforcement learning for de novo drug design",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mariya Popova",
+    "Olexandr Isayev",
+    "Alexander Tropsha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2909063104",
+   "doi": "10.5281/zenodo.591637",
+   "title": "rdkit/rdkit: 2026_09_3 (Q3 2026) Release",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gregory A. Landrum",
+    "Brian P. Kelley",
+    "Paolo Tosco",
+    "Sriniker",
+    "Gedeck",
+    "NadineSchneider",
+    "Riccardo Vianello",
+    "Dalke, Andrew",
+    "AlexanderSavelyev",
+    "Samo Turk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023042104",
+   "doi": "10.1039/d0cs00098a",
+   "title": "QSAR without borders",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eugene N. Muratov",
+    "Jürgen Bajorath",
+    "Robert P. Sheridan",
+    "Igor V. Tetko",
+    "Dmitry A. Filimonov",
+    "Vladimir Poroikov",
+    "Tudor Ionel Oprea",
+    "Igor I. Baskin",
+    "Alexandre A. Varnek",
+    "Adrián E. Roitberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2113364934",
+   "doi": "10.1002/cmdc.200700139",
+   "title": "Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ruth Brenk",
+    "Alessandro Schipani",
+    "Daniel James",
+    "Agata Krasowski",
+    "Ian Hugh Gilbert",
+    "Julie A. Frearson",
+    "Paul Graham Wyatt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094686696",
+   "doi": "10.1021/acs.jcim.0c00915",
+   "title": "REINVENT 2.0: An AI Tool for De Novo Drug Design",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas Blaschke",
+    "Josep Arús‐Pous",
+    "Hongming Chen",
+    "Christian Margreitter",
+    "Christian Tyrchan",
+    "Ola Engkvist",
+    "Kostas Papadopoulos",
+    "Atanas Patronov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051060071",
+   "doi": "10.1007/s10822-012-9584-8",
+   "title": "FRED and HYBRID docking performance on standardized datasets",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mark R. McGann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096583666",
+   "doi": "10.1186/s13045-020-00977-0",
+   "title": "Tyrosine kinase inhibitors for solid tumors in the past 20 years (2001–2020)",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liling Huang",
+    "Shiyu Jiang",
+    "Yuankai Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156373035",
+   "doi": "10.1021/cb500129t",
+   "title": "Exploration of Type II Binding Mode: A Privileged Approach for Kinase Inhibitor Focused Drug Discovery?",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zheng Zhao",
+    "Hong Wu",
+    "Li Wang",
+    "Yi Liu",
+    "Stefan Knapp",
+    "Qingsong Liu",
+    "Nathanael S. Gray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2797098362",
+   "doi": "10.1158/2159-8290.cd-18-0338",
+   "title": "Precision Targeted Therapy with BLU-667 for RET-Driven Cancers",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vivek Subbiah",
+    "Justin F. Gainor",
+    "Rami Rahal",
+    "Jason D. Brubaker",
+    "Joseph L. Kim",
+    "Michelle Maynard",
+    "Wei Hu",
+    "Qiongfang Cao",
+    "Michael P. Sheets",
+    "Douglas P. Wilson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2805002767",
+   "doi": "10.1021/acs.jcim.7b00690",
+   "title": "Reinforced Adversarial Neural Computer for de Novo Molecular Design",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eugene Lane",
+    "Arip Asadulaev",
+    "Yan A. Ivanenkov",
+    "Vladimir Aladinskiy",
+    "Benjamín Sánchez-Lengeling",
+    "Alán Aspuru‐Guzik",
+    "Alex A. Zhavoronkov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000979489",
+   "doi": "10.1016/j.jtho.2020.01.006",
+   "title": "RET Solvent Front Mutations Mediate Acquired Resistance to Selective RET Inhibition in RET-Driven Malignancies",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Solomon",
+    "Lavinia Tan",
+    "Jessica J. Lin",
+    "Stephen Q. Wong",
+    "Sebastian Hollizeck",
+    "Kevin T. Ebata",
+    "Brian Benjamin Tuch",
+    "Satoshi Yoda",
+    "Justin F. Gainor",
+    "Lecia Van Dam Sequist"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2593632281",
+   "doi": "10.1186/s13321-017-0203-5",
+   "title": "ExCAPE-DB: an integrated large scale dataset facilitating Big Data analysis in chemogenomics",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiangming Sun",
+    "Nina Jeliazkova",
+    "Vladimir Chupakhin",
+    "José Felipe Golib Dzib",
+    "Ola Engkvist",
+    "Lars Carlsson",
+    "Jörg K. Wegner",
+    "Hugo Ceulemans",
+    "Ivan Georgiev",
+    "Vedrin Jeliazkov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097048838",
+   "doi": "10.1016/j.annonc.2020.10.599",
+   "title": "Structural basis of acquired resistance to selpercatinib and pralsetinib mediated by non-gatekeeper RET mutations",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vivek Subbiah",
+    "Tao Shen",
+    "Simon S. Terzyan",
+    "X. Liu",
+    "Xueqing Hu",
+    "K.P. Patel",
+    "Mimi I-Nan Hu",
+    "Maria E. Cabanillas",
+    "A. Behrang",
+    "Funda Meric‐Bernstam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3090514760",
+   "doi": "10.1016/j.annonc.2020.09.015",
+   "title": "Mechanisms of resistance to selective RET tyrosine kinase inhibitors in RET fusion-positive non-small-cell lung cancer",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jessica J. Lin",
+    "Stephen V. Liu",
+    "Caroline Elizabeth McCoach",
+    "Viola Weijia Zhu",
+    "Aaron C. Tan",
+    "Satoshi Yoda",
+    "J. Peterson",
+    "Andrew Do",
+    "Kylie Prutisto-Chang",
+    "Ibiayi Dagogo‐Jack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042278642",
+   "doi": "10.1021/ci100253r",
+   "title": "Applicability Domains for Classification Problems: Benchmarking of Distance to Models for Ames Mutagenicity Set",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Iurii Sushko",
+    "Sergii Novotarskyi",
+    "Robert Körner",
+    "Anil Kumar Pandey",
+    "Artem R Cherkasov",
+    "Jiazhong Li",
+    "Paola Gramatica",
+    "Katja Hansen",
+    "Timon Sebastian Schroeter",
+    "Klaus‐Robert Müller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1886963552",
+   "doi": "10.1016/j.pharmthera.2015.10.002",
+   "title": "Allosteric small-molecule kinase inhibitors",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peng Wu",
+    "Mads H. Clausen",
+    "Thomas E. Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1191502296",
+   "doi": "10.1016/j.bmc.2015.08.006",
+   "title": "Kinase hinge binding scaffolds and their hydrogen bond patterns",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xing Li",
+    "Jacquelyn L. Klug-McLeod",
+    "Brajesh Rai",
+    "Elizabeth A. Lunney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3007953816",
+   "doi": "10.1158/2159-8290.cd-19-1116",
+   "title": "Advances in Targeting RET-Dependent Cancers",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vivek Subbiah",
+    "Gilbert J. Cote"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3103098434",
+   "doi": "10.1186/s13321-020-00473-0",
+   "title": "Memory-assisted reinforcement learning for diverse molecular de novo design",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas Blaschke",
+    "Ola Engkvist",
+    "Jürgen Bajorath",
+    "Hongming Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2563206593",
+   "doi": "10.1186/s12859-016-1377-y",
+   "title": "Drug-target interaction prediction via class imbalance-aware ensemble learning",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ali Ezzat",
+    "Min Wu",
+    "Xiaoli Li",
+    "Chee Keong Kwoh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076442990",
+   "doi": "10.1021/cb100420r",
+   "title": "Rational Methods for the Selection of Diverse Screening Compounds",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David J. Huggins",
+    "Ashok R. Venkitaraman",
+    "David R. Spring"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097920362",
+   "doi": "10.1186/s13321-020-00468-x",
+   "title": "Structure–activity relationship-based chemical classification of highly imbalanced Tox21 datasets",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gabriel Idakwo",
+    "Sundar Thangapandian",
+    "Joseph Luttrell",
+    "Yan Li",
+    "Nan Wang",
+    "Zhaoxian Zhou",
+    "Huixiao Hong",
+    "Bei Yang",
+    "Chaoyang Zhang",
+    "Ping Gong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071234745",
+   "doi": "10.1021/ci400469u",
+   "title": "How Diverse Are Diversity Assessment Methods? A Comparative Analysis and Benchmarking of Molecular Descriptor Space",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexios Koutsoukas",
+    "Shardul Paricharak",
+    "Warren R. J. D. Galloway",
+    "David R. Spring",
+    "Adriaan P. IJzerman",
+    "Robert Charles Glen",
+    "David Marcus",
+    "Andreas Bender"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2625091344",
+   "doi": "10.1126/scitranslmed.aah6144",
+   "title": "Drugging the catalytically inactive state of RET kinase in RET-rearranged tumors",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dennis Plenker",
+    "Maximilian Riedel",
+    "Johannes Brägelmann",
+    "Marcel Andre Dammert",
+    "Rakhee Chauhan",
+    "Phillip P. Knowles",
+    "Carina Lorenz",
+    "Marina Keul",
+    "Mike Bührmann",
+    "Oliver Pagel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3025399317",
+   "doi": "10.20517/cdr.2020.15",
+   "title": "RET kinase alterations in targeted cancer therapy",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xuan Liu",
+    "Xueqing Hu",
+    "Tao Shen",
+    "Qi Li",
+    "Blaine H. M. Mooers",
+    "Jie Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3024563152",
+   "doi": "10.1016/j.jtocrr.2020.100050",
+   "title": "RET Fusion: Joining the Ranks of Targetable Molecular Drivers in NSCLC",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Badi Edmond El Osta",
+    "Suresh S. Ramalingam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3109530908",
+   "doi": "10.4155/fmc-2020-0170",
+   "title": "Recent Developments of RET Protein Kinase Inhibitors With Diverse Scaffolds As Hinge Binders",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cong-Cong Jia",
+    "Wang Chen",
+    "Zili Feng",
+    "Zhaopeng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388455891",
+   "doi": "10.1093/nar/gkad1004",
+   "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barbara Zdrazil",
+    "Eloy Félix",
+    "Fiona M. I. Hunter",
+    "Emma Jayne Manners",
+    "James Blackshaw",
+    "Sybilla Corbett",
+    "Marleen De Veij",
+    "Harris Ioannidis",
+    "David Méndez",
+    "Juan Felipe Mosquera Morales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3165143074",
+   "doi": "10.1038/s41392-021-00572-w",
+   "title": "Small molecules in targeted cancer therapy: advances, challenges, and future perspectives",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei Zhong",
+    "Yueshan Li",
+    "Liang Xiong",
+    "Wenjing Wang",
+    "Ming Wu",
+    "Ting Yuan",
+    "Wei Min Yang",
+    "Chenyu Tian",
+    "Zhuang Miao",
+    "Tianqi Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383315118",
+   "doi": "10.1038/s41392-023-01469-6",
+   "title": "Adverse effects of tyrosine kinase inhibitors in cancer therapy: pathophysiology, mechanisms and clinical management",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunitha Shyam Sunder",
+    "Umesh C. Sharma",
+    "Saraswati Pokharel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392015344",
+   "doi": "10.1186/s13321-024-00812-5",
+   "title": "Reinvent 4: Modern AI–driven generative molecule design",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hannes H. Loeffler",
+    "Jiazhen He",
+    "Alessandro Tibo",
+    "Jon Paul Janet",
+    "Alexey Voronov",
+    "Lewis Mervin",
+    "Ola Engkvist"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3143491409",
+   "doi": "10.1080/17460441.2021.1909567",
+   "title": "Artificial intelligence in drug discovery: recent advances and future perspectives",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "José Jiménez-Luna",
+    "Francesca Grisoni",
+    "Nils Weskamp",
+    "Gisbert Schneider"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212543990",
+   "doi": "10.1186/s13321-021-00563-7",
+   "title": "DockStream: a docking wrapper to enhance de novo molecular design",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jeff Guo",
+    "Jon Paul Janet",
+    "Matthias R. Bauer",
+    "Eva Nittinger",
+    "Kathryn A. Giblin",
+    "Kostas Papadopoulos",
+    "Alexey Voronov",
+    "Atanas Patronov",
+    "Ola Engkvist",
+    "Christian Margreitter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386993336",
+   "doi": "10.1038/s43018-023-00630-y",
+   "title": "Vepafestinib is a pharmacologically advanced RET-selective inhibitor with high CNS penetration and inhibitory activity against RET solvent front mutations",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Isao Miyazaki",
+    "Igor Odintsov",
+    "Keiji Ishida",
+    "Allan J.W. Lui",
+    "Masanori Kato",
+    "Tatsuya Suzuki",
+    "Tom Zhang",
+    "Kentaro Wakayama",
+    "Renate I. Kurth",
+    "Ryan Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7126098874",
+   "doi": "10.1109/access.2026.3659340",
+   "title": "Drug Sensitivity Prediction Using Machine Learning on Integrated COSMIC, DGIdb, and GDSC Data",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Berfu Mergen",
+    "Meral Coban",
+    "Senay Sueda Ozkan",
+    "Ömer Faruk Başaran",
+    "Gıyasettin Özcan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380357668",
+   "doi": "10.1021/acsomega.3c00883",
+   "title": "Impact of Applicability Domains to Generative Artificial Intelligence",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maxime Langevin",
+    "Christoph Grebner",
+    "Stefan Güssregen",
+    "Susanne Sauer",
+    "Yi Li",
+    "Hans Matter",
+    "Marc Bianciotto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129321183",
+   "doi": "10.1186/s13321-021-00507-1",
+   "title": "SMPLIP-Score: predicting ligand binding affinity from simple and interpretable on-the-fly interaction fingerprint pattern descriptors",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Surendra Kumar",
+    "Mi‐Hyun Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195700194",
+   "doi": "10.1021/acs.jmedchem.0c02167",
+   "title": "Targeting Rearranged during Transfection in Cancer: A Perspective on Small-Molecule Inhibitors and Their Clinical Development",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Debasmita Saha",
+    "Katie Rose Ryan",
+    "Naga Rajiv Lakkaniga",
+    "Baku Acharya",
+    "Noemi Garcia Garcia",
+    "Erica Lane Smith",
+    "Brendan Frett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225009079",
+   "doi": "10.21037/tlcr-22-202",
+   "title": "Clinicopathologic characteristics and diagnostic methods of RET rearrangement in Chinese non-small cell lung cancer patients",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junnan Feng",
+    "Yan Li",
+    "Bing Wei",
+    "Lei Guo",
+    "Lin Li",
+    "Qingxin Xia",
+    "Chengzhi Zhao",
+    "Jiawen Zheng",
+    "Jiuzhou Zhao",
+    "Rui Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289884158",
+   "doi": "10.1038/s41598-022-17609-x",
+   "title": "Simultaneous regression and classification for drug sensitivity prediction using an advanced random forest method",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kerstin Lenhof",
+    "Lea Eckhart",
+    "Nico Gerstner",
+    "Tim Kehl",
+    "Hans‐Peter Lenhof"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390278164",
+   "doi": "10.1016/j.ymeth.2023.11.018",
+   "title": "Improving anti-cancer drug response prediction using multi-task learning on graph convolutional networks",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hancheng Liu",
+    "Wei Peng",
+    "Wei Dai",
+    "Jiangzhen Lin",
+    "Xiaodong Fu",
+    "Li Liu",
+    "Lijun Liu",
+    "Ning Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392796559",
+   "doi": "10.1021/acs.jmedchem.3c02319",
+   "title": "Unraveling the Promise of RET Inhibitors in Precision Cancer Therapy by Targeting RET Mutations",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zixuan Wang",
+    "Qingqing Li",
+    "Jiao Cai",
+    "Jia‐Zhen Wu",
+    "Jingjing Wang",
+    "Mengyuan Zhang",
+    "Qing-Xin Wang",
+    "Zhen‐Jiang Tong",
+    "Jin Yang",
+    "Tian‐Hua Wei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401618731",
+   "doi": "10.1021/acs.jmedchem.4c00361",
+   "title": "Targeting Solvent-Front Mutations for Kinase Drug Discovery: From Structural Basis to Design Strategies",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Zhou",
+    "Jibo Kang",
+    "Xiaoyun Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294668936",
+   "doi": "10.1186/s12967-022-03593-3",
+   "title": "RET fusions as primary oncogenic drivers and secondary acquired resistance to EGFR tyrosine kinase inhibitors in patients with non-small-cell lung cancer",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunyue Wang",
+    "Zhenlong Zhang",
+    "Yulan Sun",
+    "Song Wang",
+    "Mengmeng Wu",
+    "Qiuxiang Ou",
+    "Yang Xu",
+    "Zhiming Chen",
+    "Yang Washington Shao",
+    "Hong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3159560895",
+   "doi": "10.1371/journal.pone.0250620",
+   "title": "A computational method for drug sensitivity prediction of cancer cell lines based on various molecular information",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fatemeh Ahmadi Moughari",
+    "Changiz Eslahchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280630049",
+   "doi": "10.1016/j.jare.2022.05.004",
+   "title": "Structural and dynamic determinants for highly selective RET kinase inhibition reveal cryptic druggability",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Moustafa A. Shehata",
+    "Julia Contreras",
+    "Ana Martín-Hurtado",
+    "Aurane Froux",
+    "Hossam Taha Mohamed",
+    "Ahmed Abdou El-Sherif",
+    "Iván Plaza-Menacho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402192150",
+   "doi": "10.1021/acsmedchemlett.4c00287",
+   "title": "Side Chain Investigation of Imidazopyridazine as a Hinge Binder for Targeting Actionable Mutations of RET Kinase",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Arunkranthi Maturi",
+    "K. N. Visweswara Sastry",
+    "Surendra Kumar",
+    "Vinay Pogaku",
+    "Hyun Jin Kwon",
+    "Sung‐Min Ahn",
+    "Mi‐Hyun Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405099278",
+   "doi": "10.1021/acsomega.4c07843",
+   "title": "Structure-Based QSAR Modeling of RET Kinase Inhibitors from 49 Different 5,6-Fused Bicyclic Heteroaromatic Cores to Patent-Driven Validation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sumin Jin",
+    "Surendra Kumar",
+    "Mi‐Hyun Kim"
+   ]
+  }
+ ]
+}

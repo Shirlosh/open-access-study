@@ -1,0 +1,1563 @@
+{
+ "doi": "10.1186/s13321-026-01298-z",
+ "key": "10.1186_s13321-026-01298-z",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Pharmacophore model guided 3D molecular generation through diffusion model",
+ "publication_date": "2026-09-09",
+ "authors": [
+  "Bohao Li",
+  "Xinyu Wu",
+  "Ting Ran",
+  "Jingpeng Zhong",
+  "Pan He",
+  "Yongzhi Lu",
+  "Miru Tang",
+  "Yuedong Yang",
+  "Mingyuan Xu",
+  "Jinsai Shang",
+  "Hongmin Chen"
+ ],
+ "openalex_id": "https://openalex.org/W7212014820",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13822278",
+ "words": 10030,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Pliushcheuskaya P Künze G Recent advances in computer-aided structure-based drug design on ion channels Int J Mol Sci 2023 24 11 9226 10.3390/ijms24119226 37298178 PMC10253043 Pliushcheuskaya P, Künze G (2023) Recent advances in computer-aided structure-based drug design on ion channels. Int J Mol Sci 24(11):9226 10.3390/ijms24119226 PMC10253043 37298178",
+   "doi": "10.3390/ijms24119226"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Peter G Güner OF Beusen DD Marshall GR Pharmacophore perception, development, and use in drug design 2000 La Jolla, CA Internat'l University Line Peter G, Güner OF, Beusen DD, Marshall GR (2000) Pharmacophore perception, development, and use in drug design. Internat’l University Line, La Jolla, CA",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Chen Z, Peng B, Ning X, Parthasarathy S (2023) Shape-conditioned 3D Molecule Generation via Equivariant Diffusion Models. In: NeurIPS 2023 GenBio Workshop",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Zhou Y Yan F Huo X Niu M-M Discovery of a potent PLK1-PBD small-molecule inhibitor as an anticancer drug candidate through structure-based design Molecules 2019 24 23 4351 10.3390/molecules24234351 31795214 PMC6930574 Zhou Y, Yan F, Huo X, Niu M-M (2019) Discovery of a potent PLK1-PBD small-molecule inhibitor as an anticancer drug candidate through structure-based design. Molecules 24(23):4351 10.3390/molecules24234351 PMC6930574 31795214",
+   "doi": "10.3390/molecules24234351"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Heider J Kilian J Garifulina A Hering S Langer T Seidel T Apo2ph4: a versatile workflow for the generation of receptor-based pharmacophore models for virtual screening J Chem Inf Model 2022 63 1 101 110 10.1021/acs.jcim.2c00814 36526584 PMC9832483 Heider J, Kilian J, Garifulina A, Hering S, Langer T, Seidel T (2022) Apo2ph4: a versatile workflow for the generation of receptor-based pharmacophore models for virtual screening. J Chem Inf Model 63(1):101–110 10.1021/acs.jcim.2c00814 PMC9832483 36526584",
+   "doi": "10.1021/acs.jcim.2c00814"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Jiang S Feher M Williams C Cole B Shaw DE AutoPH4: an automated method for generating pharmacophore models from protein binding pockets J Chem Inf Model 2020 60 9 4326 4338 10.1021/acs.jcim.0c00121 32639159 Jiang S, Feher M, Williams C, Cole B, Shaw DE (2020) AutoPH4: an automated method for generating pharmacophore models from protein binding pockets. J Chem Inf Model 60(9):4326–4338 10.1021/acs.jcim.0c00121 32639159",
+   "doi": "10.1021/acs.jcim.0c00121"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Schaller D Šribar D Noonan T Deng L Nguyen TN Pach S Machalz D Bermudez M Wolber G Next generation 3D pharmacophore modeling WIREs Comput Mol Sci 2020 10 4 e1468 10.1002/wcms.1468 Schaller D, Šribar D, Noonan T, Deng L, Nguyen TN, Pach S, Machalz D, Bermudez M, Wolber G (2020) Next generation 3D pharmacophore modeling. WIREs Comput Mol Sci 10(4):e1468",
+   "doi": "10.1002/wcms.1468"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Schneidman-Duhovny D Dror O Inbar Y Nussinov R Wolfson HJ PharmaGist: a webserver for ligand-based pharmacophore detection Nucleic Acids Res 2008 36 2 223 228 10.1093/nar/gkn187 PMC2447755 18424800 Schneidman-Duhovny D, Dror O, Inbar Y, Nussinov R, Wolfson HJ (2008) PharmaGist: a webserver for ligand-based pharmacophore detection. Nucleic Acids Res 36(2):223–228 10.1093/nar/gkn187 PMC2447755 18424800",
+   "doi": "10.1093/nar/gkn187"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Barnum D Greene J Smellie A Sprague P Identification of common functional configurations among molecules J Chem Inf Comput Sci 1996 36 3 563 571 10.1021/ci950273r 8690757 Barnum D, Greene J, Smellie A, Sprague P (1996) Identification of common functional configurations among molecules. J Chem Inf Comput Sci 36(3):563–571 10.1021/ci950273r 8690757",
+   "doi": "10.1021/ci950273r"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Wolber G Langer T LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters J Chem Inf Model 2005 45 1 160 169 10.1021/ci049885e 15667141 Wolber G, Langer T (2005) LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters. J Chem Inf Model 45(1):160–169 10.1021/ci049885e 15667141",
+   "doi": "10.1021/ci049885e"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Dixon SL Smondyrev AM Knoll EH Rao SN Shaw DE Friesner RA PHASE: a new engine for pharmacophore perception, 3D QSAR model development, and 3D database screening: 1. Methodology and preliminary results J Comput Aided Mol Des 2006 20 647 671 10.1007/s10822-006-9087-6 17124629 Dixon SL, Smondyrev AM, Knoll EH, Rao SN, Shaw DE, Friesner RA (2006) PHASE: a new engine for pharmacophore perception, 3D QSAR model development, and 3D database screening: 1. Methodology and preliminary results. J Comput Aided Mol Des 20:647–671 10.1007/s10822-006-9087-6 17124629",
+   "doi": "10.1007/s10822-006-9087-6"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Baroni M Cruciani G Sciabola S Perruccio F Mason JS A common reference framework for analyzing/comparing proteins and ligands. Fingerprints for ligands and proteins (FLAP): theory and application J Chem Inf Model 2007 47 2 279 294 10.1021/ci600253e 17381166 Baroni M, Cruciani G, Sciabola S, Perruccio F, Mason JS (2007) A common reference framework for analyzing/comparing proteins and ligands. Fingerprints for ligands and proteins (FLAP): theory and application. J Chem Inf Model 47(2):279–294 10.1021/ci600253e 17381166",
+   "doi": "10.1021/ci600253e"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Cheeseright TJ Mackey MD Scoffin RA High content pharmacophores from molecular fields: a biologically relevant method for comparing and understanding ligands Curr Comput Aided Drug Des 2011 7 3 190 205 10.2174/157340911796504314 21726191 Cheeseright TJ, Mackey MD, Scoffin RA (2011) High content pharmacophores from molecular fields: a biologically relevant method for comparing and understanding ligands. Curr Comput Aided Drug Des 7(3):190–205 10.2174/157340911796504314 21726191",
+   "doi": "10.2174/157340911796504314"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Yang SY Pharmacophore modeling and applications in drug discovery: challenges and recent advances Drug Discov Today 2010 15 11–12 444 450 10.1016/j.drudis.2010.03.013 20362693 Yang SY (2010) Pharmacophore modeling and applications in drug discovery: challenges and recent advances. Drug Discov Today 15(11–12):444–450 10.1016/j.drudis.2010.03.013 20362693",
+   "doi": "10.1016/j.drudis.2010.03.013"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Wu H Liu J Zhang R Lu Y Cui G Cui Z Ding Y A review of deep learning methods for ligand based drug virtual screening Fundam Res 2024 10.1016/j.fmre.2024.02.011 39156568 PMC11330120 Wu H, Liu J, Zhang R, Lu Y, Cui G, Cui Z, Ding Y (2024) A review of deep learning methods for ligand based drug virtual screening. Fundam Res. 4(4):715–737. 10.1016/j.fmre.2024.02.011 PMC11330120 39156568",
+   "doi": "10.1016/j.fmre.2024.02.011"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Isigkeit L Hörmann T Schallmayer E Scholz K Lillich FF Ehrler JHM Hufnagel B Büchner J Marschner JA Pabel J Automated design of multi-target ligands by generative deep learning Nat Commun 2024 15 1 7946 10.1038/s41467-024-52060-8 39261471 PMC11390726 Isigkeit L, Hörmann T, Schallmayer E, Scholz K, Lillich FF, Ehrler JHM, Hufnagel B, Büchner J, Marschner JA, Pabel J (2024) Automated design of multi-target ligands by generative deep learning. Nat Commun 15(1):7946 10.1038/s41467-024-52060-8 PMC11390726 39261471",
+   "doi": "10.1038/s41467-024-52060-8"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Ayadi S Hetzel L Sommer J Theis F Günnemann S Unified guidance for geometry-conditioned molecular generation Adv Neural Inf Process Syst 2024 37 138891 138924 10.52202/079017-4407 Ayadi S, Hetzel L, Sommer J, Theis F, Günnemann S (2024) Unified guidance for geometry-conditioned molecular generation. Adv Neural Inf Process Syst 37:138891–138924",
+   "doi": "10.52202/079017-4407"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Gómez-Bombarelli R Wei JN Duvenaud D Hernández-Lobato JM Sánchez-Lengeling B Sheberla D Aguilera-Iparraguirre J Hirzel TD Adams RP Aspuru-Guzik A Automatic chemical design using a data-driven continuous representation of molecules ACS Cent Sci 2018 4 2 268 276 10.1021/acscentsci.7b00572 29532027 PMC5833007 Gómez-Bombarelli R, Wei JN, Duvenaud D, Hernández-Lobato JM, Sánchez-Lengeling B, Sheberla D, Aguilera-Iparraguirre J, Hirzel TD, Adams RP, Aspuru-Guzik A (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4(2):268–276 10.1021/acscentsci.7b00572 PMC5833007 29532027",
+   "doi": "10.1021/acscentsci.7b00572"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Shi C, Xu M, Zhu Z, Zhang W, Zhang M, Tang J (2020) GraphAF: a flow-based autoregressive model for molecular graph generation. In: The 8th International Conference on Learning Representations",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. You J, Liu B, Ying Z, Pande V, Leskovec J (2018) Graph convolutional policy network for goal-directed molecular graph generation. Adv Neural Inf Process Syst. 31.",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Weiss T Mayo YE Chakraborty S Cosmo L Bronstein AM Gershoni-Poranne R Guided diffusion for inverse molecular design Nat Comput Sci 2023 3 10 873 882 10.1038/s43588-023-00532-0 38177755 Weiss T, Mayo YE, Chakraborty S, Cosmo L, Bronstein AM, Gershoni-Poranne R (2023) Guided diffusion for inverse molecular design. Nat Comput Sci 3(10):873–882 10.1038/s43588-023-00532-0 38177755",
+   "doi": "10.1038/s43588-023-00532-0"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Olivecrona M Blaschke T Engkvist O Chen H Molecular de-novo design through deep reinforcement learning J Cheminform 2017 9 1 14 10.1186/s13321-017-0235-x PMC5583141 29086083 Olivecrona M, Blaschke T, Engkvist O, Chen H (2017) Molecular de-novo design through deep reinforcement learning. J Cheminform 9:1–14 10.1186/s13321-017-0235-x PMC5583141 29086083",
+   "doi": "10.1186/s13321-017-0235-x"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Joo S Kim MS Yang J Park J Generative model for proposing drug candidates satisfying anticancer properties using a conditional variational autoencoder ACS Omega 2020 5 30 18642 18650 10.1021/acsomega.0c01149 32775866 PMC7407547 Joo S, Kim MS, Yang J, Park J (2020) Generative model for proposing drug candidates satisfying anticancer properties using a conditional variational autoencoder. ACS Omega 5(30):18642–18650 10.1021/acsomega.0c01149 PMC7407547 32775866",
+   "doi": "10.1021/acsomega.0c01149"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Lim J Ryu S Kim JW Kim WY Molecular generative model based on conditional variational autoencoder for de novo molecular design J Cheminform 2018 10 1 9 10.1186/s13321-018-0286-7 PMC6041224 29995272 Lim J, Ryu S, Kim JW, Kim WY (2018) Molecular generative model based on conditional variational autoencoder for de novo molecular design. J Cheminform 10:1–9 10.1186/s13321-018-0286-7 PMC6041224 29995272",
+   "doi": "10.1186/s13321-018-0286-7"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Xu P, Fu T, Gao W, Sun J (2024) REINVENT-transformer: Molecular de novo design through transformer-based reinforcement learning. In: Artificial Intelligence and Data Science for Healthcare: Bridging Data-Centric AI and People-Centric Healthcare",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Du H Jiang D Zhang O Wu Z Gao J Zhang X Wang X Deng Y Kang Y Li D A flexible data-free framework for structure-based de novo drug design with reinforcement learning Chem Sci 2023 14 43 12166 12181 10.1039/D3SC04091G 37969589 PMC10631243 Du H, Jiang D, Zhang O, Wu Z, Gao J, Zhang X, Wang X, Deng Y, Kang Y, Li D (2023) A flexible data-free framework for structure-based de novo drug design with reinforcement learning. Chem Sci 14(43):12166–12181 10.1039/d3sc04091g PMC10631243 37969589",
+   "doi": "10.1039/d3sc04091g"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Zhu H Zhou R Cao D Tang J Li M A pharmacophore-guided deep learning approach for bioactive molecular generation Nat Commun 2023 14 1 6234 10.1038/s41467-023-41454-9 37803000 PMC10558534 Zhu H, Zhou R, Cao D, Tang J, Li M (2023) A pharmacophore-guided deep learning approach for bioactive molecular generation. Nat Commun 14(1):6234 10.1038/s41467-023-41454-9 PMC10558534 37803000",
+   "doi": "10.1038/s41467-023-41454-9"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Xie W Zhang J Xie Q Gong C Ren Y Xie J Sun Q Xu Y Lai L Pei J Accelerating discovery of bioactive ligands with pharmacophore-informed generative models Nat Commun 2025 16 1 2391 10.1038/s41467-025-56349-0 40064886 PMC11894060 Xie W, Zhang J, Xie Q, Gong C, Ren Y, Xie J, Sun Q, Xu Y, Lai L, Pei J (2025) Accelerating discovery of bioactive ligands with pharmacophore-informed generative models. Nat Commun 16(1):2391 10.1038/s41467-025-56349-0 PMC11894060 40064886",
+   "doi": "10.1038/s41467-025-56349-0"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Imrie F Bradley AR van der Schaar M Deane CM Deep generative models for 3D linker design J Chem Inf Model 2020 60 4 1983 1995 10.1021/acs.jcim.9b01120 32195587 PMC7189367 Imrie F, Bradley AR, van der Schaar M, Deane CM (2020) Deep generative models for 3D linker design. J Chem Inf Model 60(4):1983–1995 10.1021/acs.jcim.9b01120 PMC7189367 32195587",
+   "doi": "10.1021/acs.jcim.9b01120"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Vignac C, Osman N, Toni L, Frossard P (2023) Midi: Mixed graph and 3d denoising diffusion for molecule generation. In: Joint European Conference on Machine Learning and Knowledge Discovery in Databases",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Peng J Yu J-L Yang Z-B Chen Y-T Wei S-Q Meng F-B Wang Y-G Huang X-T Li G-B Pharmacophore-oriented 3D molecular generation toward efficient feature-customized drug discovery Nat Comput Sci 2025 10.1038/s43588-025-00850-5 40858977 Peng J, Yu J-L, Yang Z-B, Chen Y-T, Wei S-Q, Meng F-B, Wang Y-G, Huang X-T, Li G-B (2025) Pharmacophore-oriented 3D molecular generation toward efficient feature-customized drug discovery. Nat Comput Sci. 10.1038/s43588-025-00850-5 40858977",
+   "doi": "10.1038/s43588-025-00850-5"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Schneuing A Harris C Du Y Didi K Jamasb A Igashov I Du W Gomes C Blundell TL Lio P Structure-based drug design with equivariant diffusion models Nat Comput Sci 2024 4 12 899 909 10.1038/s43588-024-00737-x 39653846 PMC11659159 Schneuing A, Harris C, Du Y, Didi K, Jamasb A, Igashov I, Du W, Gomes C, Blundell TL, Lio P (2024) Structure-based drug design with equivariant diffusion models. Nat Comput Sci 4(12):899–909 10.1038/s43588-024-00737-x PMC11659159 39653846",
+   "doi": "10.1038/s43588-024-00737-x"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Liu J, Li S, Shi C, Yang Z, Tang J (2024) Design of ligand-binding proteins with atomic flow matching. arXiv preprint arXiv:2409.12080. Accessed 1 Sept 2026.",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Irwin R, Tibo A, Janet JP, Olsson S (2025) SemlaFlow—Efficient 3D molecular generation with latent attention and equivariant flow matching. In: International Conference on Artificial Intelligence and Statistics",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Yu JL Zhou C Ning XL Mou J Meng FB Wu JW Chen YT Tang BD Liu XG Li GB Knowledge-guided diffusion model for 3D ligand-pharmacophore mapping Nat Commun 2025 16 1 2269 10.1038/s41467-025-57485-3 40050649 PMC11885826 Yu JL, Zhou C, Ning XL, Mou J, Meng FB, Wu JW, Chen YT, Tang BD, Liu XG, Li GB (2025) Knowledge-guided diffusion model for 3D ligand-pharmacophore mapping. Nat Commun 16(1):2269 10.1038/s41467-025-57485-3 PMC11885826 40050649",
+   "doi": "10.1038/s41467-025-57485-3"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Adams K, Abeywardane K, Fromer JC, Coley CW (2025) ShEPhERD: Diffusing shape, electrostatics, and pharmacophores for bioisosteric drug design. In: The 13th International Conference on Learning Representations",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Zhang L, Rao A, Agrawala M (2023) Adding conditional control to text-to-image diffusion models. In: Proceedings of the IEEE/CVF international conference on computer vision",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. RDKit: Open-source cheminformatics. https://www.rdkit.org. Accessed 1 Sept 2026.",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Axelrod S Gomez-Bombarelli R GEOM, energy-annotated molecular conformations for property prediction and molecular generation Sci Data 2022 9 1 185 10.1038/s41597-022-01288-4 35449137 PMC9023519 Axelrod S, Gomez-Bombarelli R (2022) GEOM, energy-annotated molecular conformations for property prediction and molecular generation. Sci Data 9(1):185 10.1038/s41597-022-01288-4 PMC9023519 35449137",
+   "doi": "10.1038/s41597-022-01288-4"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Buttenschoen M Morris GM Deane CM PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences Chem Sci 2024 15 9 3130 3139 10.1039/D3SC04185A 38425520 PMC10901501 Buttenschoen M, Morris GM, Deane CM (2024) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. Chem Sci 15(9):3130–3139 10.1039/d3sc04185a PMC10901501 38425520",
+   "doi": "10.1039/d3sc04185a"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Schrödinger Release 2025-3: Phase, Schrödinger, LLC, New York, NY (2025)",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Schrödinger Release 2025-3: Maestro, Schrödinger, LLC, New York, NY (2025)",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. In: Proceedings of the 34th International Conference on Neural Information Processing Systems",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Li B Wu X Cao Y Lin J Zhong J Chen H Lu Y Tang M Lei J Ran T De novo molecular design via shape-constrained diffusion models J Chem Inf Model 2026 66 8 4592 4606 10.1021/acs.jcim.6c00044 41973903 Li B, Wu X, Cao Y, Lin J, Zhong J, Chen H, Lu Y, Tang M, Lei J, Ran T (2026) De novo molecular design via shape-constrained diffusion models. J Chem Inf Model 66(8):4592–4606 10.1021/acs.jcim.6c00044 41973903",
+   "doi": "10.1021/acs.jcim.6c00044"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Dai Q Yan Y Ning X Li G Yu J Deng J Yang L Li G-B AncPhore: a versatile tool for anchor pharmacophore steered drug discovery with applications in discovery of new inhibitors targeting metallo-β-lactamases and indoleamine/tryptophan 2, 3-dioxygenases Acta Pharm Sin B 2021 11 7 1931 1946 10.1016/j.apsb.2021.01.018 34386329 PMC8343198 Dai Q, Yan Y, Ning X, Li G, Yu J, Deng J, Yang L, Li G-B (2021) AncPhore: a versatile tool for anchor pharmacophore steered drug discovery with applications in discovery of new inhibitors targeting metallo-β-lactamases and indoleamine/tryptophan 2, 3-dioxygenases. Acta Pharm Sin B 11(7):1931–1946 10.1016/j.apsb.2021.01.018 PMC8343198 34386329",
+   "doi": "10.1016/j.apsb.2021.01.018"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Wei J Wang S Gao S Dai X Gao Q 3D-pharmacophore models for selective A2A and A2B adenosine receptor antagonists J Chem Inf Model 2007 47 2 613 625 10.1021/ci600410m 17330954 Wei J, Wang S, Gao S, Dai X, Gao Q (2007) 3D-pharmacophore models for selective A2A and A2B adenosine receptor antagonists. J Chem Inf Model 47(2):613–625 10.1021/ci600410m 17330954",
+   "doi": "10.1021/ci600410m"
+  },
+  {
+   "id": "CR47",
+   "text": "47. Lanka G Begum D Banerjee S Adhikari N P Y Ghosh B Pharmacophore-based virtual screening, 3D QSAR, docking, ADMET, and MD simulation studies: an in silico perspective for the identification of new potential HDAC3 inhibitors Comput Biol Med 2023 166 107481 10.1016/j.compbiomed.2023.107481 37741229 Lanka G, Begum D, Banerjee S, Adhikari N, P Y, Ghosh B (2023) Pharmacophore-based virtual screening, 3D QSAR, docking, ADMET, and MD simulation studies: an in silico perspective for the identification of new potential HDAC3 inhibitors. Comput Biol Med 166:107481 10.1016/j.compbiomed.2023.107481 37741229",
+   "doi": "10.1016/j.compbiomed.2023.107481"
+  },
+  {
+   "id": "CR48",
+   "text": "48. Huang TT Wang X Qiang SJ Zhao ZN Wu ZX Ashby CR Li JZ Chen ZS The discovery of novel BCR-ABL tyrosine kinase inhibitors using a pharmacophore modeling and virtual screening approach Front Cell Dev Biol 2021 9 649434 10.3389/fcell.2021.649434 33748144 PMC7969810 Huang TT, Wang X, Qiang SJ, Zhao ZN, Wu ZX, Ashby CR, Li JZ, Chen ZS (2021) The discovery of novel BCR-ABL tyrosine kinase inhibitors using a pharmacophore modeling and virtual screening approach. Front Cell Dev Biol 9:649434 10.3389/fcell.2021.649434 PMC7969810 33748144",
+   "doi": "10.3389/fcell.2021.649434"
+  },
+  {
+   "id": "CR49",
+   "text": "49. Dixon Steven L Smondyrev Alexander M Rao Shashidhar N PHASE: a novel approach to pharmacophore modeling and 3D database searching Chem Biol Drug Des 2006 67 5 370 372 10.1111/j.1747-0285.2006.00384.x 16784462 Dixon Steven L, Smondyrev Alexander M, Rao Shashidhar N (2006) PHASE: a novel approach to pharmacophore modeling and 3D database searching. Chem Biol Drug Des 67(5):370–372 10.1111/j.1747-0285.2006.00384.x 16784462",
+   "doi": "10.1111/j.1747-0285.2006.00384.x"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Lugmayr A, Danelljan M, Romero A, Yu F, Timofte R, Van Gool L (2022) Repaint: Inpainting using denoising diffusion probabilistic models. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1298_CR1",
+   "doi": "10.3390/ijms24119226",
+   "author": "P Pliushcheuskaya",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Pliushcheuskaya P, Künze G (2023) Recent advances in computer-aided structure-based drug design on ion channels. Int J Mol Sci 24(11):9226"
+  },
+  {
+   "n": 2,
+   "key": "1298_CR2",
+   "doi": "",
+   "author": "G Peter",
+   "year": "2000",
+   "title": "Pharmacophore perception, development, and use in drug design",
+   "unstructured": "Peter G, Güner OF, Beusen DD, Marshall GR (2000) Pharmacophore perception, development, and use in drug design. Internat’l University Line, La Jolla, CA"
+  },
+  {
+   "n": 3,
+   "key": "1298_CR3",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chen Z, Peng B, Ning X, Parthasarathy S (2023) Shape-conditioned 3D Molecule Generation via Equivariant Diffusion Models. In: NeurIPS 2023 GenBio Workshop"
+  },
+  {
+   "n": 4,
+   "key": "1298_CR4",
+   "doi": "10.3390/molecules24234351",
+   "author": "Y Zhou",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Zhou Y, Yan F, Huo X, Niu M-M (2019) Discovery of a potent PLK1-PBD small-molecule inhibitor as an anticancer drug candidate through structure-based design. Molecules 24(23):4351"
+  },
+  {
+   "n": 5,
+   "key": "1298_CR5",
+   "doi": "10.1021/acs.jcim.2c00814",
+   "author": "J Heider",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Heider J, Kilian J, Garifulina A, Hering S, Langer T, Seidel T (2022) Apo2ph4: a versatile workflow for the generation of receptor-based pharmacophore models for virtual screening. J Chem Inf Model 63(1):101–110"
+  },
+  {
+   "n": 6,
+   "key": "1298_CR6",
+   "doi": "10.1021/acs.jcim.0c00121",
+   "author": "S Jiang",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Jiang S, Feher M, Williams C, Cole B, Shaw DE (2020) AutoPH4: an automated method for generating pharmacophore models from protein binding pockets. J Chem Inf Model 60(9):4326–4338"
+  },
+  {
+   "n": 7,
+   "key": "1298_CR7",
+   "doi": "10.1002/wcms.1468",
+   "author": "D Schaller",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Schaller D, Šribar D, Noonan T, Deng L, Nguyen TN, Pach S, Machalz D, Bermudez M, Wolber G (2020) Next generation 3D pharmacophore modeling. WIREs Comput Mol Sci 10(4):e1468"
+  },
+  {
+   "n": 8,
+   "key": "1298_CR8",
+   "doi": "10.1093/nar/gkn187",
+   "author": "D Schneidman-Duhovny",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Schneidman-Duhovny D, Dror O, Inbar Y, Nussinov R, Wolfson HJ (2008) PharmaGist: a webserver for ligand-based pharmacophore detection. Nucleic Acids Res 36(2):223–228"
+  },
+  {
+   "n": 9,
+   "key": "1298_CR9",
+   "doi": "10.1021/ci950273r",
+   "author": "D Barnum",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Barnum D, Greene J, Smellie A, Sprague P (1996) Identification of common functional configurations among molecules. J Chem Inf Comput Sci 36(3):563–571"
+  },
+  {
+   "n": 10,
+   "key": "1298_CR10",
+   "doi": "10.1021/ci049885e",
+   "author": "G Wolber",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Wolber G, Langer T (2005) LigandScout: 3-D pharmacophores derived from protein-bound ligands and their use as virtual screening filters. J Chem Inf Model 45(1):160–169"
+  },
+  {
+   "n": 11,
+   "key": "1298_CR11",
+   "doi": "10.1007/s10822-006-9087-6",
+   "author": "SL Dixon",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Dixon SL, Smondyrev AM, Knoll EH, Rao SN, Shaw DE, Friesner RA (2006) PHASE: a new engine for pharmacophore perception, 3D QSAR model development, and 3D database screening: 1. Methodology and preliminary results. J Comput Aided Mol Des 20:647–671"
+  },
+  {
+   "n": 12,
+   "key": "1298_CR12",
+   "doi": "10.1021/ci600253e",
+   "author": "M Baroni",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Baroni M, Cruciani G, Sciabola S, Perruccio F, Mason JS (2007) A common reference framework for analyzing/comparing proteins and ligands. Fingerprints for ligands and proteins (FLAP): theory and application. J Chem Inf Model 47(2):279–294"
+  },
+  {
+   "n": 13,
+   "key": "1298_CR13",
+   "doi": "10.2174/157340911796504314",
+   "author": "TJ Cheeseright",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Cheeseright TJ, Mackey MD, Scoffin RA (2011) High content pharmacophores from molecular fields: a biologically relevant method for comparing and understanding ligands. Curr Comput Aided Drug Des 7(3):190–205"
+  },
+  {
+   "n": 14,
+   "key": "1298_CR14",
+   "doi": "10.1016/j.drudis.2010.03.013",
+   "author": "SY Yang",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Yang SY (2010) Pharmacophore modeling and applications in drug discovery: challenges and recent advances. Drug Discov Today 15(11–12):444–450"
+  },
+  {
+   "n": 15,
+   "key": "1298_CR15",
+   "doi": "10.1016/j.fmre.2024.02.011",
+   "author": "H Wu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wu H, Liu J, Zhang R, Lu Y, Cui G, Cui Z, Ding Y (2024) A review of deep learning methods for ligand based drug virtual screening. Fundam Res. 4(4):715–737. https://doi.org/10.1016/j.fmre.2024.02.011"
+  },
+  {
+   "n": 16,
+   "key": "1298_CR16",
+   "doi": "10.1038/s41467-024-52060-8",
+   "author": "L Isigkeit",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Isigkeit L, Hörmann T, Schallmayer E, Scholz K, Lillich FF, Ehrler JHM, Hufnagel B, Büchner J, Marschner JA, Pabel J (2024) Automated design of multi-target ligands by generative deep learning. Nat Commun 15(1):7946"
+  },
+  {
+   "n": 17,
+   "key": "1298_CR17",
+   "doi": "10.52202/079017-4407",
+   "author": "S Ayadi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ayadi S, Hetzel L, Sommer J, Theis F, Günnemann S (2024) Unified guidance for geometry-conditioned molecular generation. Adv Neural Inf Process Syst 37:138891–138924"
+  },
+  {
+   "n": 18,
+   "key": "1298_CR18",
+   "doi": "10.1021/acscentsci.7b00572",
+   "author": "R Gómez-Bombarelli",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Gómez-Bombarelli R, Wei JN, Duvenaud D, Hernández-Lobato JM, Sánchez-Lengeling B, Sheberla D, Aguilera-Iparraguirre J, Hirzel TD, Adams RP, Aspuru-Guzik A (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4(2):268–276"
+  },
+  {
+   "n": 19,
+   "key": "1298_CR19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Shi C, Xu M, Zhu Z, Zhang W, Zhang M, Tang J (2020) GraphAF: a flow-based autoregressive model for molecular graph generation. In: The 8th International Conference on Learning Representations"
+  },
+  {
+   "n": 20,
+   "key": "1298_CR20",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "You J, Liu B, Ying Z, Pande V, Leskovec J (2018) Graph convolutional policy network for goal-directed molecular graph generation. Adv Neural Inf Process Syst. 31."
+  },
+  {
+   "n": 21,
+   "key": "1298_CR21",
+   "doi": "10.1038/s43588-023-00532-0",
+   "author": "T Weiss",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Weiss T, Mayo YE, Chakraborty S, Cosmo L, Bronstein AM, Gershoni-Poranne R (2023) Guided diffusion for inverse molecular design. Nat Comput Sci 3(10):873–882"
+  },
+  {
+   "n": 22,
+   "key": "1298_CR22",
+   "doi": "10.1186/s13321-017-0235-x",
+   "author": "M Olivecrona",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Olivecrona M, Blaschke T, Engkvist O, Chen H (2017) Molecular de-novo design through deep reinforcement learning. J Cheminform 9:1–14"
+  },
+  {
+   "n": 23,
+   "key": "1298_CR23",
+   "doi": "10.1021/acsomega.0c01149",
+   "author": "S Joo",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Joo S, Kim MS, Yang J, Park J (2020) Generative model for proposing drug candidates satisfying anticancer properties using a conditional variational autoencoder. ACS Omega 5(30):18642–18650"
+  },
+  {
+   "n": 24,
+   "key": "1298_CR24",
+   "doi": "10.1186/s13321-018-0286-7",
+   "author": "J Lim",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Lim J, Ryu S, Kim JW, Kim WY (2018) Molecular generative model based on conditional variational autoencoder for de novo molecular design. J Cheminform 10:1–9"
+  },
+  {
+   "n": 25,
+   "key": "1298_CR25",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Xu P, Fu T, Gao W, Sun J (2024) REINVENT-transformer: Molecular de novo design through transformer-based reinforcement learning. In: Artificial Intelligence and Data Science for Healthcare: Bridging Data-Centric AI and People-Centric Healthcare"
+  },
+  {
+   "n": 26,
+   "key": "1298_CR26",
+   "doi": "10.1039/d3sc04091g",
+   "author": "H Du",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Du H, Jiang D, Zhang O, Wu Z, Gao J, Zhang X, Wang X, Deng Y, Kang Y, Li D (2023) A flexible data-free framework for structure-based de novo drug design with reinforcement learning. Chem Sci 14(43):12166–12181"
+  },
+  {
+   "n": 27,
+   "key": "1298_CR27",
+   "doi": "10.1038/s41467-023-41454-9",
+   "author": "H Zhu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zhu H, Zhou R, Cao D, Tang J, Li M (2023) A pharmacophore-guided deep learning approach for bioactive molecular generation. Nat Commun 14(1):6234"
+  },
+  {
+   "n": 28,
+   "key": "1298_CR28",
+   "doi": "10.1038/s41467-025-56349-0",
+   "author": "W Xie",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Xie W, Zhang J, Xie Q, Gong C, Ren Y, Xie J, Sun Q, Xu Y, Lai L, Pei J (2025) Accelerating discovery of bioactive ligands with pharmacophore-informed generative models. Nat Commun 16(1):2391"
+  },
+  {
+   "n": 29,
+   "key": "1298_CR29",
+   "doi": "10.1021/acs.jcim.9b01120",
+   "author": "F Imrie",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Imrie F, Bradley AR, van der Schaar M, Deane CM (2020) Deep generative models for 3D linker design. J Chem Inf Model 60(4):1983–1995"
+  },
+  {
+   "n": 30,
+   "key": "1298_CR30",
+   "doi": "10.1007/978-3-031-43415-0_33",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Vignac C, Osman N, Toni L, Frossard P (2023) Midi: Mixed graph and 3d denoising diffusion for molecule generation. In: Joint European Conference on Machine Learning and Knowledge Discovery in Databases"
+  },
+  {
+   "n": 31,
+   "key": "1298_CR31",
+   "doi": "10.1038/s43588-025-00850-5",
+   "author": "J Peng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Peng J, Yu J-L, Yang Z-B, Chen Y-T, Wei S-Q, Meng F-B, Wang Y-G, Huang X-T, Li G-B (2025) Pharmacophore-oriented 3D molecular generation toward efficient feature-customized drug discovery. Nat Comput Sci. https://doi.org/10.1038/s43588-025-00850-5"
+  },
+  {
+   "n": 32,
+   "key": "1298_CR32",
+   "doi": "10.1038/s43588-024-00737-x",
+   "author": "A Schneuing",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Schneuing A, Harris C, Du Y, Didi K, Jamasb A, Igashov I, Du W, Gomes C, Blundell TL, Lio P (2024) Structure-based drug design with equivariant diffusion models. Nat Comput Sci 4(12):899–909"
+  },
+  {
+   "n": 33,
+   "key": "1298_CR33",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Liu J, Li S, Shi C, Yang Z, Tang J (2024) Design of ligand-binding proteins with atomic flow matching. arXiv preprint arXiv:2409.12080. Accessed 1 Sept 2026."
+  },
+  {
+   "n": 34,
+   "key": "1298_CR34",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Irwin R, Tibo A, Janet JP, Olsson S (2025) SemlaFlow—Efficient 3D molecular generation with latent attention and equivariant flow matching. In: International Conference on Artificial Intelligence and Statistics"
+  },
+  {
+   "n": 35,
+   "key": "1298_CR35",
+   "doi": "10.1038/s41467-025-57485-3",
+   "author": "JL Yu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Yu JL, Zhou C, Ning XL, Mou J, Meng FB, Wu JW, Chen YT, Tang BD, Liu XG, Li GB (2025) Knowledge-guided diffusion model for 3D ligand-pharmacophore mapping. Nat Commun 16(1):2269"
+  },
+  {
+   "n": 36,
+   "key": "1298_CR36",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Adams K, Abeywardane K, Fromer JC, Coley CW (2025) ShEPhERD: Diffusing shape, electrostatics, and pharmacophores for bioisosteric drug design. In: The 13th International Conference on Learning Representations"
+  },
+  {
+   "n": 37,
+   "key": "1298_CR37",
+   "doi": "10.1109/iccv51070.2023.00355",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang L, Rao A, Agrawala M (2023) Adding conditional control to text-to-image diffusion models. In: Proceedings of the IEEE/CVF international conference on computer vision"
+  },
+  {
+   "n": 38,
+   "key": "1298_CR38",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "RDKit: Open-source cheminformatics. https://www.rdkit.org. Accessed 1 Sept 2026."
+  },
+  {
+   "n": 39,
+   "key": "1298_CR39",
+   "doi": "10.1038/s41597-022-01288-4",
+   "author": "S Axelrod",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Axelrod S, Gomez-Bombarelli R (2022) GEOM, energy-annotated molecular conformations for property prediction and molecular generation. Sci Data 9(1):185"
+  },
+  {
+   "n": 40,
+   "key": "1298_CR40",
+   "doi": "10.1039/d3sc04185a",
+   "author": "M Buttenschoen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Buttenschoen M, Morris GM, Deane CM (2024) PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. Chem Sci 15(9):3130–3139"
+  },
+  {
+   "n": 41,
+   "key": "1298_CR41",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Schrödinger Release 2025-3: Phase, Schrödinger, LLC, New York, NY (2025)"
+  },
+  {
+   "n": 42,
+   "key": "1298_CR42",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Schrödinger Release 2025-3: Maestro, Schrödinger, LLC, New York, NY (2025)"
+  },
+  {
+   "n": 43,
+   "key": "1298_CR43",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. In: Proceedings of the 34th International Conference on Neural Information Processing Systems"
+  },
+  {
+   "n": 44,
+   "key": "1298_CR44",
+   "doi": "10.1021/acs.jcim.6c00044",
+   "author": "B Li",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Li B, Wu X, Cao Y, Lin J, Zhong J, Chen H, Lu Y, Tang M, Lei J, Ran T (2026) De novo molecular design via shape-constrained diffusion models. J Chem Inf Model 66(8):4592–4606"
+  },
+  {
+   "n": 45,
+   "key": "1298_CR45",
+   "doi": "10.1016/j.apsb.2021.01.018",
+   "author": "Q Dai",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Dai Q, Yan Y, Ning X, Li G, Yu J, Deng J, Yang L, Li G-B (2021) AncPhore: a versatile tool for anchor pharmacophore steered drug discovery with applications in discovery of new inhibitors targeting metallo-β-lactamases and indoleamine/tryptophan 2, 3-dioxygenases. Acta Pharm Sin B 11(7):1931–1946"
+  },
+  {
+   "n": 46,
+   "key": "1298_CR46",
+   "doi": "10.1021/ci600410m",
+   "author": "J Wei",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Wei J, Wang S, Gao S, Dai X, Gao Q (2007) 3D-pharmacophore models for selective A2A and A2B adenosine receptor antagonists. J Chem Inf Model 47(2):613–625"
+  },
+  {
+   "n": 47,
+   "key": "1298_CR47",
+   "doi": "10.1016/j.compbiomed.2023.107481",
+   "author": "G Lanka",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lanka G, Begum D, Banerjee S, Adhikari N, P Y, Ghosh B (2023) Pharmacophore-based virtual screening, 3D QSAR, docking, ADMET, and MD simulation studies: an in silico perspective for the identification of new potential HDAC3 inhibitors. Comput Biol Med 166:107481"
+  },
+  {
+   "n": 48,
+   "key": "1298_CR48",
+   "doi": "10.3389/fcell.2021.649434",
+   "author": "TT Huang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Huang TT, Wang X, Qiang SJ, Zhao ZN, Wu ZX, Ashby CR, Li JZ, Chen ZS (2021) The discovery of novel BCR-ABL tyrosine kinase inhibitors using a pharmacophore modeling and virtual screening approach. Front Cell Dev Biol 9:649434"
+  },
+  {
+   "n": 49,
+   "key": "1298_CR49",
+   "doi": "10.1111/j.1747-0285.2006.00384.x",
+   "author": "L Dixon Steven",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Dixon Steven L, Smondyrev Alexander M, Rao Shashidhar N (2006) PHASE: a novel approach to pharmacophore modeling and 3D database searching. Chem Biol Drug Des 67(5):370–372"
+  },
+  {
+   "n": 50,
+   "key": "1298_CR50",
+   "doi": "10.1109/cvpr52688.2022.01117",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lugmayr A, Danelljan M, Romero A, Yu F, Timofte R, Van Gool L (2022) Repaint: Inpainting using denoising diffusion probabilistic models. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4390873054",
+   "doi": "10.1109/iccv51070.2023.00355",
+   "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lvmin Zhang",
+    "Anyi Rao",
+    "Maneesh Agrawala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985588649",
+   "doi": "10.1021/jm0306430",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Jay L. Banks",
+    "Robert B. Murphy",
+    "Thomas A. Halgren",
+    "Jasna J. Klicic",
+    "Daniel T. Mainz",
+    "Matthew P. Repasky",
+    "Eric H. Knoll",
+    "Mee Y. Shelley",
+    "Jason K. Perry"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2102377211",
+   "doi": "10.1021/jm051256o",
+   "title": "Extra Precision Glide: Docking and Scoring Incorporating a Model of Hydrophobic Enclosure for Protein−Ligand Complexes",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard A. Friesner",
+    "Robert B. Murphy",
+    "Matthew P. Repasky",
+    "Leah L. Frye",
+    "Jeremy R. Greenwood",
+    "Thomas A. Halgren",
+    "Paul C. Sanschagrin",
+    "Daniel T. Mainz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1981737096",
+   "doi": "10.1016/j.ddtec.2004.11.007",
+   "title": "Lead- and drug-like compounds: the rule-of-five revolution",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher A. Lipinski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009423060",
+   "doi": "10.1021/jm030644s",
+   "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 2. Enrichment Factors in Database Screening",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Thomas A. Halgren",
+    "Robert B. Murphy",
+    "Richard A. Friesner",
+    "Hege S. Beard",
+    "Leah L. Frye",
+    "W. Thomas Pollard",
+    "Jay L. Banks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2529996553",
+   "doi": "10.1021/acscentsci.7b00572",
+   "title": "Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rafael Gómez‐Bombarelli",
+    "Jennifer N. Wei",
+    "David Duvenaud",
+    "José Miguel Hernández-Lobato",
+    "Benjamín Sánchez-Lengeling",
+    "Dennis Sheberla",
+    "Jorge Aguilera‐Iparraguirre",
+    "Timothy D. Hirzel",
+    "Ryan Prescott Adams",
+    "Alán Aspuru‐Guzik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312497550",
+   "doi": "10.1109/cvpr52688.2022.01117",
+   "title": "RePaint: Inpainting using Denoising Diffusion Probabilistic Models",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Lugmayr",
+    "Martin Danelljan",
+    "Andrés Romero",
+    "Fisher Yu",
+    "Radu Timofte",
+    "Luc Van Gool"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2034549041",
+   "doi": "10.1038/nchem.1243",
+   "title": "Quantifying the chemical beauty of drugs",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "G. Richard Bickerton",
+    "Gaia Valeria Paolini",
+    "Jérémy Besnard",
+    "Sorel Mureşan",
+    "Andrew L. Hopkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2208203352",
+   "doi": "10.1021/ci049885e",
+   "title": "LigandScout: 3-D Pharmacophores Derived from Protein-Bound Ligands and Their Use as Virtual Screening Filters",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gerhard Wolber",
+    "Thierry Langer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388455891",
+   "doi": "10.1093/nar/gkad1004",
+   "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barbara Zdrazil",
+    "Eloy Félix",
+    "Fiona M. I. Hunter",
+    "Emma Jayne Manners",
+    "James Blackshaw",
+    "Sybilla Corbett",
+    "Marleen De Veij",
+    "Harris Ioannidis",
+    "David Méndez",
+    "Juan Felipe Mosquera Morales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2610148085",
+   "doi": "10.1186/s13321-017-0235-x",
+   "title": "Molecular de-novo design through deep reinforcement learning",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marcus Olivecrona",
+    "Thomas Blaschke",
+    "Ola Engkvist",
+    "Hongming Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999491936",
+   "doi": "10.1007/s10822-006-9087-6",
+   "title": "PHASE: a new engine for pharmacophore perception, 3D QSAR model development, and 3D database screening: 1. Methodology and preliminary results",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Steven L. Dixon",
+    "Alexander M. Smondyrev",
+    "Eric H. Knoll",
+    "Shashidhar N. Rao",
+    "David Elliot Shaw",
+    "Richard A. Friesner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2805177834",
+   "doi": "10.48550/arxiv.1806.02473",
+   "title": "Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jiaxuan You",
+    "Bowen Liu",
+    "Rex Ying",
+    "Vijay S. Pande",
+    "Jure Leskovec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992041755",
+   "doi": "10.1016/j.drudis.2010.03.013",
+   "title": "Pharmacophore modeling and applications in drug discovery: challenges and recent advances",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shengyong Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389696354",
+   "doi": "10.1039/d3sc04185a",
+   "title": "PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Buttenschoen",
+    "Garrett M. Morris",
+    "Charlotte Mary Deane"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1965607248",
+   "doi": "10.1111/j.1747-0285.2006.00384.x",
+   "title": "PHASE: A Novel Approach to Pharmacophore Modeling and 3D Database Searching",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Steven L. Dixon",
+    "Alexander M. Smondyrev",
+    "Shashidhar N. Rao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405194591",
+   "doi": "10.1038/s43588-024-00737-x",
+   "title": "Structure-based drug design with equivariant diffusion models",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Arne Schneuing",
+    "Charles Bonner Harris",
+    "Yuanqi Du",
+    "Kieran Didi",
+    "Arian R. Jamasb",
+    "Ilia Igashov",
+    "Weitao Du",
+    "Carla Pedro Gomes",
+    "Tom L. Blundell",
+    "Píetro Lió"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2994860160",
+   "doi": "10.48550/arxiv.2001.09382",
+   "title": "GraphAF: a Flow-based Autoregressive Model for Molecular Graph Generation",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chence Shi",
+    "Minkai Xu",
+    "Zhaocheng Zhu",
+    "Weinan Zhang",
+    "Zhang, Ming",
+    "Jian Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034806393",
+   "doi": "10.1038/s41597-022-01288-4",
+   "title": "GEOM, energy-annotated molecular conformations for property prediction and molecular generation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Simon Axelrod",
+    "Rafael Gómez‐Bombarelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135642867",
+   "doi": "10.1021/acs.jctc.1c00810",
+   "title": "Efficient Exploration of Chemical Space with Docking and Deep Learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yang Ying",
+    "Kun Yao",
+    "Matthew P. Repasky",
+    "Karl Leswing",
+    "Robert Abel",
+    "Brian K. Shoichet",
+    "Steven V. Jerome"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1546015235",
+   "doi": "",
+   "title": "Pharmacophore perception, development, and use in drug design",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Osman F. Güner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2808177712",
+   "doi": "10.1186/s13321-018-0286-7",
+   "title": "Molecular generative model based on conditional variational autoencoder for de novo molecular design",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jaechang Lim",
+    "Seongok Ryu",
+    "Jin Woo Kim",
+    "Woo Youn Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2204075485",
+   "doi": "10.1021/ci600253e",
+   "title": "A Common Reference Framework for Analyzing/Comparing Proteins and Ligands. Fingerprints for Ligands And Proteins (FLAP): Theory and Application",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Massimo Baroni",
+    "Gabriele Cruciani",
+    "Simone Sciabola",
+    "Francesca Perruccio",
+    "Jonathan S. Mason"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011847211",
+   "doi": "10.1021/acs.jcim.9b01120",
+   "title": "Deep Generative Models for 3D Linker Design",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fergus Imrie",
+    "Anthony R Bradley",
+    "Mihaela van der Schaar",
+    "Charlotte Mary Deane"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3006781192",
+   "doi": "10.1002/wcms.1468",
+   "title": "Next generation 3D pharmacophore modeling",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David Schaller",
+    "Dora Šribar",
+    "Theresa Noonan",
+    "Lihua Deng",
+    "Trung Ngoc Nguyen",
+    "Szymon Pach",
+    "David Machalz",
+    "Marcel Bermúdez",
+    "Gerhard Wolber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386804497",
+   "doi": "10.1007/978-3-031-43415-0_33",
+   "title": "MiDi: Mixed Graph and 3D Denoising Diffusion for Molecule Generation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Clément Vignac",
+    "Nagham Osman",
+    "Laura Toni",
+    "Pascal Frossard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387378779",
+   "doi": "10.1038/s43588-023-00532-0",
+   "title": "Guided diffusion for inverse molecular design",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tomer Weiss",
+    "Eduardo Mayo Yanes",
+    "Sabyasachi Chakraborty",
+    "Luca Cosmo",
+    "Alex M. Bronstein",
+    "Renana Gershoni‐Poranne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387401786",
+   "doi": "10.1038/s41467-023-41454-9",
+   "title": "A pharmacophore-guided deep learning approach for bioactive molecular generation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huimin Zhu",
+    "Renyi Zhou",
+    "Dongsheng Cao",
+    "Jing Ping Tang",
+    "Min Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408293149",
+   "doi": "10.1038/s41467-025-56349-0",
+   "title": "Accelerating discovery of bioactive ligands with pharmacophore-informed generative models",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Weixin Xie",
+    "Jianhang Zhang",
+    "Qin Xie",
+    "Chaojun Gong",
+    "Yuhao Ren",
+    "Jin Han Xie",
+    "Qi Sun",
+    "Youjun Xu",
+    "Luhua Lai",
+    "Jianfeng Pei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2039047003",
+   "doi": "10.1021/ci950273r",
+   "title": "Identification of Common Functional Configurations Among Molecules",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Doug Barnum",
+    "Jonathan W. Greene",
+    "Andrew S. Smellie",
+    "Peter W. Sprague"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114563838",
+   "doi": "10.1093/nar/gkn187",
+   "title": "PharmaGist: a webserver for ligand-based pharmacophore detection",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dina Schneidman‐Duhovny",
+    "Oranit Dror",
+    "Yuval Inbar",
+    "Ruth Nussinov",
+    "Haim J. Wolfson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386799353",
+   "doi": "10.1016/j.compbiomed.2023.107481",
+   "title": "Pharmacophore-based virtual screening, 3D QSAR, Docking, ADMET, and MD simulation studies: An in silico perspective for the identification of new potential HDAC3 inhibitors",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Goverdhan Lanka",
+    "Darakhshan Begum",
+    "Suvankar Banerjee",
+    "Nilanjan Adhikari",
+    "Perumal Yogeeswari",
+    "Balaram Ghosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392640485",
+   "doi": "10.1016/j.fmre.2024.02.011",
+   "title": "A review of deep learning methods for ligand based drug virtual screening",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hongjie Wu",
+    "Junkai Liu",
+    "Runhua Zhang",
+    "Yaoyao Lu",
+    "Guozeng Cui",
+    "Zhiming Cui",
+    "Yijie Ding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402441163",
+   "doi": "10.1038/s41467-024-52060-8",
+   "title": "Automated design of multi-target ligands by generative deep learning",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laura Isigkeit",
+    "Tim Hörmann",
+    "Espen Schallmayer",
+    "Katharina Scholz",
+    "Felix F. Lillich",
+    "Johanna H. M. Ehrler",
+    "Benedikt Hufnagel",
+    "Jasmin Büchner",
+    "Julian Aurelio Marschner",
+    "Jörg Pabel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404404582",
+   "doi": "10.48550/arxiv.2411.04130",
+   "title": "ShEPhERD: Diffusing shape, electrostatics, and pharmacophores for bioisosteric drug design",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Keir Adams",
+    "Kento Abeywardane",
+    "Jenna C. Fromer",
+    "Connor W. Coley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408184658",
+   "doi": "10.1038/s41467-025-57485-3",
+   "title": "Knowledge-guided diffusion model for 3D ligand-pharmacophore mapping",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jun-Lin Yu",
+    "Zhou Cong",
+    "Xiang-Li Ning",
+    "Jun Mou",
+    "Fan-Bo Meng",
+    "Jing-Wei Wu",
+    "Yi-Ting Chen",
+    "Biao-Dan Tang",
+    "X.F. Liu",
+    "Guo‐Bo Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413705878",
+   "doi": "10.1038/s43588-025-00850-5",
+   "title": "Pharmacophore-oriented 3D molecular generation toward efficient feature-customized drug discovery",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jian Peng",
+    "Jun-Lin Yu",
+    "Zeng-Bao Yang",
+    "Yi-Ting Chen",
+    "Si-Qi Wei",
+    "Fan-Bo Meng",
+    "Yao-Geng Wang",
+    "Xiaotian Huang",
+    "Guo‐Bo Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387788341",
+   "doi": "10.1039/d3sc04091g",
+   "title": "A flexible data-free framework for structure-based de novo drug design with reinforcement learning",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongyan Du",
+    "Dejun Jiang",
+    "Odin Zhang",
+    "Zhenxing Wu",
+    "Junbo Gao",
+    "Xujun Zhang",
+    "Xiaorui Wang",
+    "Yafeng Deng",
+    "Yu Kang",
+    "Dan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3044169888",
+   "doi": "10.1021/acsomega.0c01149",
+   "title": "Generative Model for Proposing Drug Candidates Satisfying Anticancer Properties Using a Conditional Variational Autoencoder",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunghoon Joo",
+    "Min Soo Kim",
+    "Jaeho Yang",
+    "Jeahyun Park"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3122260379",
+   "doi": "10.1016/j.apsb.2021.01.018",
+   "title": "AncPhore: A versatile tool for anchor pharmacophore steered drug discovery with applications in discovery of new inhibitors targeting metallo-β-lactamases and indoleamine/tryptophan 2,3-dioxygenases",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qing-Qing Dai",
+    "Yu‐Hang Yan",
+    "Xiang-Li Ning",
+    "Gen Li",
+    "Junlin Yu",
+    "Ji Wei Deng",
+    "Lingling Yang",
+    "Guo‐Bo Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378227287",
+   "doi": "10.3390/ijms24119226",
+   "title": "Recent Advances in Computer-Aided Structure-Based Drug Design on Ion Channels",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Palina Pliushcheuskaya",
+    "Georg Künze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386148024",
+   "doi": "10.48550/arxiv.2308.11890",
+   "title": "Shape-conditioned 3D Molecule Generation via Equivariant Diffusion Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ziqi Chen",
+    "Bo Peng",
+    "Srinivasan Parthasarathy",
+    "Xia Ning"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2165660985",
+   "doi": "10.2174/157340911796504314",
+   "title": "High Content Pharmacophores from Molecular Fields: A Biologically Relevant Method for Comparing and Understanding Ligands",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Timothy J. Cheeseright",
+    "Mark D. Mackey",
+    "Robert A. Scoffin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311825396",
+   "doi": "10.1021/acs.jcim.2c00814",
+   "title": "Apo2ph4: A Versatile Workflow for the Generation of Receptor-based Pharmacophore Models for Virtual Screening",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jörg Heider",
+    "Jonas Kilian",
+    "Aleksandra I. Garifulina",
+    "Steffen Hering",
+    "Thierry Langer",
+    "Thomas Seidel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041915240",
+   "doi": "10.1021/acs.jcim.0c00121",
+   "title": "AutoPH4: An Automated Method for Generating Pharmacophore Models from Protein Binding Pockets",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Siduo Jiang",
+    "Miklós Fehér",
+    "Chris Williams",
+    "Brian Cole",
+    "David Elliot Shaw"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166171809",
+   "doi": "10.1021/ci600410m",
+   "title": "3D-Pharmacophore Models for Selective A2Aand A2BAdenosine Receptor Antagonists",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jing Wei",
+    "Songqing Wang",
+    "Shaofen Gao",
+    "Xuedong Dai",
+    "Qingzhi Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3134673737",
+   "doi": "10.3389/fcell.2021.649434",
+   "title": "The Discovery of Novel BCR-ABL Tyrosine Kinase Inhibitors Using a Pharmacophore Modeling and Virtual Screening Approach",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tingting Huang",
+    "Xin Wang",
+    "Shaojia Qiang",
+    "Zhennan Zhao",
+    "Zhuo‐Xun Wu",
+    "Charles R. Ashby",
+    "Jiazhong Li",
+    "Zhe‐Sheng Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396513464",
+   "doi": "10.26434/chemrxiv-2024-km0h1",
+   "title": "Diff-Shape: A Novel Constrained Diffusion Model for Shape based De Novo Drug Design",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lin Jie",
+    "Mingyuan Xu",
+    "Hongming Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990710747",
+   "doi": "10.3390/molecules24234351",
+   "title": "Discovery of a Potent PLK1-PBD Small-Molecule Inhibitor as an Anticancer Drug Candidate through Structure-Based Design",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yunjiang Zhou",
+    "Yan Fang",
+    "Xiangyun Huo",
+    "Miaomiao Niu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403746659",
+   "doi": "10.48550/arxiv.2409.12080",
+   "title": "Design of Ligand-Binding Proteins with Atomic Flow Matching",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Junqi Liu",
+    "Shaoning Li",
+    "Chence Shi",
+    "Zhi Yang",
+    "Jian Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7205314784",
+   "doi": "10.48550/arxiv.2406.07266",
+   "title": "SemlaFlow -- Efficient 3D Molecular Generation with Latent Attention and Equivariant Flow Matching",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ross Irwin",
+    "Alessandro Tibo",
+    "Jon Paul Janet",
+    "Simon Olsson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7154135997",
+   "doi": "10.1021/acs.jcim.6c00044",
+   "title": "De Novo Molecular Design via Shape-Constrained Diffusion Models",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bohao Li",
+    "Xinyu Wu",
+    "Yu Cao",
+    "Jie Lin",
+    "Jingpeng Zhong",
+    "Hua Chen",
+    "Yongzhi Lu",
+    "Miru Tang",
+    "Jinping Lei",
+    "Ting Ran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415800542",
+   "doi": "10.52202/079017-4407",
+   "title": "Unified Guidance for Geometry-Conditioned Molecular Generation",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Sirine Ayadi",
+    "Leon Hetzel",
+    "Johanna Sommer",
+    "Fabian Joachim Theis",
+    "Stephan Günnemann"
+   ]
+  }
+ ]
+}

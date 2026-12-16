@@ -1,0 +1,1616 @@
+{
+ "doi": "10.1093/bib/bbag582",
+ "key": "10.1093_bib_bbag582",
+ "field": "biology",
+ "journal": "BRIEFINGS IN BIOINFORMATICS",
+ "title": "Biologically informative not available deconvolution excavates hidden features in proteomics datasets",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Weiheng Guo",
+  "Wenyi Jin",
+  "Jieyi Zheng",
+  "Pan Yilin",
+  "Wang Rui",
+  "Zhang Jian",
+  "Xikang Feng",
+  "Lingxi Chen",
+  "Zhang Liang"
+ ],
+ "openalex_id": "https://openalex.org/W7223665263",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13704793",
+ "words": 7905,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1. Zhang YY, Fonslow BR, Shan B et al. Protein analysis by shotgun/bottom-up proteomics. Chem Rev 2013;113:2343–94. 10.1021/cr3003533",
+   "doi": ""
+  },
+  {
+   "id": "ref2",
+   "text": "2. Li MB, Smyth GK. Neither random nor censored: estimating intensity-dependent probabilities for missing values in label-free proteomics. Bioinformatics 2023;39:btad200. 10.1093/bioinformatics/btad200",
+   "doi": ""
+  },
+  {
+   "id": "ref3",
+   "text": "3. Folch-Fortuny A, Arteaga F, Ferrer A. PCA model building with missing data: new proposals and a comparative study. Chemom Intell Lab Syst 2015;146:77–88. 10.1016/j.chemolab.2015.05.006",
+   "doi": ""
+  },
+  {
+   "id": "ref4",
+   "text": "4. Datta S, Bhattacharjee S, Das S. Clustering with missing features: a penalized dissimilarity measure based approach. Mach Learn 2018;107:1987–2025. 10.1007/s10994-018-5722-4",
+   "doi": ""
+  },
+  {
+   "id": "ref5",
+   "text": "5. Vanderaa C, Gatto L. Revisiting the thorny issue of missing values in single-cell proteomics. J Proteome Res 2023;22:2775–84. 10.1021/acs.jproteome.3c00227",
+   "doi": ""
+  },
+  {
+   "id": "ref6",
+   "text": "6. Pedersen AB, Mikkelsen EM, Cronin-Fenton D et al. Missing data and multiple imputation in clinical epidemiological research. Clin Epidemiol 2017;9:157–66. 10.2147/CLEP.S129785",
+   "doi": ""
+  },
+  {
+   "id": "ref7",
+   "text": "7. Lazar C, Gatto L, Ferro M et al. Accounting for the multiple natures of missing values in label-free quantitative proteomics data sets to compare imputation strategies. J Proteome Res 2016;15:1116–25. 10.1021/acs.jproteome.5b00981",
+   "doi": ""
+  },
+  {
+   "id": "ref8",
+   "text": "8. Gardner ML, Freitas MA. Multiple imputation approaches applied to the missing value problem in bottom-up proteomics. Int J Mol Sci 2021;22. 10.3390/ijms22179650",
+   "doi": ""
+  },
+  {
+   "id": "ref9",
+   "text": "9. Kong WJ, Hui HWH, Peng H et al. Dealing with missing values in proteomics data. Proteomics 2022;22:e2200092. 10.1002/pmic.202200092",
+   "doi": ""
+  },
+  {
+   "id": "ref10",
+   "text": "10. Bramer LM, Irvahn J, Piehowski PD et al. A review of imputation strategies for isobaric labeling-based shotgun proteomics. J Proteome Res 2021;20:1–13. 10.1021/acs.jproteome.0c00123",
+   "doi": ""
+  },
+  {
+   "id": "ref11",
+   "text": "11. Lin MH, Wu PS, Wong TH et al. Benchmarking differential expression, imputation and quantification methods for proteomics data. Brief Bioinform 2022;23:bbac138. 10.1093/bib/bbac138",
+   "doi": ""
+  },
+  {
+   "id": "ref12",
+   "text": "12. Egert J, Brombacher E, Warscheid B et al. DIMA: data-driven selection of an imputation algorithm. J Proteome Res 2021;20:3489–96. 10.1021/acs.jproteome.1c00119",
+   "doi": ""
+  },
+  {
+   "id": "ref13",
+   "text": "13. Webel H, Niu LL, Nielsen AB et al. Imputation of label-free quantitative mass spectrometry-based proteomics data using self-supervised deep learning. Nat Commun 2024;15:5405. 10.1038/s41467-024-48711-5",
+   "doi": ""
+  },
+  {
+   "id": "ref14",
+   "text": "14. McGurk KA, Dagliati A, Chiasserini D et al. The use of missing values in proteomic data-independent acquisition mass spectrometry to enable disease activity discrimination. Bioinformatics 2020;36:2217–23. 10.1093/bioinformatics/btz898",
+   "doi": ""
+  },
+  {
+   "id": "ref15",
+   "text": "15. Hoshino A, Kim HS, Bojmar L et al. Extracellular vesicle and particle biomarkers define multiple human cancers. Cell 2020;182:1044–1061.e18. 10.1016/j.cell.2020.07.009",
+   "doi": ""
+  },
+  {
+   "id": "ref16",
+   "text": "16. Qiu P. Embracing the dropouts in single-cell RNA-seq analysis. Nat Commun 2020;11:1169. 10.1038/s41467-020-14976-9",
+   "doi": ""
+  },
+  {
+   "id": "ref17",
+   "text": "17. Kryszkiewicz M. A new approach to deriving Jaccard similarity and Jaccard distance properties with and without considering feature weights. In: 16th Asian Conference on Intelligent Information and Database Systems (ACIIDS) ; Apr 15–18; Amer Univ Ras Al Khaimah, French SIGAPP Chapter, Ras Al Khaimah, U ARAB EMIRATES , pp. 341–9, 2024.",
+   "doi": ""
+  },
+  {
+   "id": "ref18",
+   "text": "18. Konecny J, Trnecka M. Boolean matrix factorization for symmetric binary variables. Knowl-Based Syst 2023;279:110944. 10.1016/j.knosys.2023.110944",
+   "doi": ""
+  },
+  {
+   "id": "ref19",
+   "text": "19. Feng XK, Chen LX, Wang ZS et al. I-impute: a self-consistent method to impute single cell RNA sequencing data. BMC Genomics 2020;21:21. 10.1186/s12864-020-07007-w",
+   "doi": ""
+  },
+  {
+   "id": "ref20",
+   "text": "20. Chen LS, Buja A. Stress functions for nonlinear dimension reduction, proximity analysis, and graph drawing. J Mach Learn Res 2013;14:1145–73.",
+   "doi": ""
+  },
+  {
+   "id": "ref21",
+   "text": "21. Saleem S, Sajid MS, Varghese RS et al. Phosphopeptidome profiling of human plasma for hepatocellular carcinoma biomarker discovery. J Proteome Res 2025;25:1115–25. 10.1021/acs.jproteome.5c01004",
+   "doi": ""
+  },
+  {
+   "id": "ref22",
+   "text": "22. He L, Sarkar SK. On improving some adaptive BH procedures controlling the FDR under dependence. Electron J Stat 2013;7:2683–701. 10.1214/13-EJS855",
+   "doi": ""
+  },
+  {
+   "id": "ref23",
+   "text": "23. Raffield LM, Dang H, Pratte KA et al. Comparison of proteomic assessment methods in multiple cohort studies. Proteomics 2020;20:e1900278. 10.1002/pmic.201900278",
+   "doi": ""
+  },
+  {
+   "id": "ref24",
+   "text": "24. Eden SK, Li C, Shepherd BE. Nonparametric estimation of Spearman's rank correlation with bivariate survival data. Biometrics 2022;78:421–34. 10.1111/biom.13453",
+   "doi": ""
+  },
+  {
+   "id": "ref25",
+   "text": "25. Du P, Li FL, Shao JL. Multi-agent reinforcement learning clustering algorithm based on silhouette coefficient. Neurocomputing 2024;596:127901. 10.1016/j.neucom.2024.127901",
+   "doi": ""
+  },
+  {
+   "id": "ref26",
+   "text": "26. Sundqvist M, Chiquet J, Rigaill G. Adjusting the adjusted Rand index a multinomial story. Comput Stat 2023;38:327–47. 10.1007/s00180-022-01230-7",
+   "doi": ""
+  },
+  {
+   "id": "ref27",
+   "text": "27. Crosara KTB, Moffa EB, Xiao YZ et al. Merging in-silico and in vitro salivary protein complex partners using the STRING database: a tutorial. J Proteome 2018;171:87–94. 10.1016/j.jprot.2017.08.002",
+   "doi": ""
+  },
+  {
+   "id": "ref28",
+   "text": "28. Goncalves E, Poulos RC, Cai Z et al. Pan-cancer proteomic map of 949 human cell lines. Cancer Cell 2022;40:835–849.e8. 10.1016/j.ccell.2022.06.010",
+   "doi": ""
+  },
+  {
+   "id": "ref29",
+   "text": "29. Gholami AM, Hahne H, Wu ZX et al. Global proteome analysis of the NCI-60 cell line panel. Cell Rep 2013;4:609–20. 10.1016/j.celrep.2013.07.018",
+   "doi": ""
+  },
+  {
+   "id": "ref30",
+   "text": "30. Frejno M, Meng C, Ruprecht B et al. Proteome activity landscapes of tumor cell lines determine drug responses. Nat Commun 2020;11:3639. 10.1038/s41467-020-17336-9",
+   "doi": ""
+  },
+  {
+   "id": "ref31",
+   "text": "31. Jiang Y, Sun AH, Zhao Y et al. Proteomics identifies new therapeutic targets of early-stage hepatocellular carcinoma. Nature 2019;567:257–61. 10.1038/s41586-019-0987-8",
+   "doi": ""
+  },
+  {
+   "id": "ref32",
+   "text": "32. Sanchez-Avila X, Truong T, Xie XF et al. Easy and accessible workflow for label-free single-cell proteomics. J Am Soc Mass Spectrom 2023;34:2374–80. 10.1021/jasms.3c00240",
+   "doi": ""
+  },
+  {
+   "id": "ref33",
+   "text": "33. Yuan YD, Chao M, Lo YC. Automatic skin lesion segmentation using deep fully convolutional networks with Jaccard distance. IEEE Trans Med Imaging 2017;36:1876–86. 10.1109/TMI.2017.2695227",
+   "doi": ""
+  },
+  {
+   "id": "ref34",
+   "text": "34. Wryk G, Gawor A, Bulska E. Comprehensive evaluation of advanced imputation methods for proteomic data acquired via the label-free approach. Int J Mol Sci 2024;25:25. 10.3390/ijms252413491",
+   "doi": ""
+  },
+  {
+   "id": "ref35",
+   "text": "35. Mou XY, Du HY, Qiao GH et al. Evaluation of imputation and imputation-free strategies for differential abundance analysis in metaproteomics data. Brief Bioinform 2025;26:26. 10.1093/bib/bbaf141",
+   "doi": ""
+  },
+  {
+   "id": "ref36",
+   "text": "36. Zhang SC. Nearest neighbor selection for iteratively kNN imputation. J Syst Softw 2012;85:2541–52. 10.1016/j.jss.2012.05.073",
+   "doi": ""
+  },
+  {
+   "id": "ref37",
+   "text": "37. Güngör E, Özmen A. Distance and density based clustering algorithm using Gaussian kernel. Expert Syst Appl 2017;69:10–20. 10.1016/j.eswa.2016.10.022",
+   "doi": ""
+  },
+  {
+   "id": "ref38",
+   "text": "38. Zheng XF, Liu X, Lei YN et al. Glypican-3: a novel and promising target for the treatment of hepatocellular carcinoma. Front Oncol 2022;12. 10.3389/fonc.2022.824208",
+   "doi": ""
+  },
+  {
+   "id": "ref39",
+   "text": "39. Shi DH, Shi YP, Kaseb AO et al. Chimeric antigen receptor-glypican-3 T-cell therapy for advanced hepatocellular carcinoma: results of phase I trials. Clin Cancer Res 2020;26:3979–89. 10.1158/1078-0432.CCR-19-3259",
+   "doi": ""
+  },
+  {
+   "id": "ref40",
+   "text": "40. Liu MY, Dongre A. Proper imputation of missing values in proteomics datasets for differential expression analysis. Brief Bioinform 2021;22:bbaa112. 10.1093/bib/bbaa112",
+   "doi": ""
+  },
+  {
+   "id": "ref41",
+   "text": "41. Lin WQ, Ji JD, Su KJ et al. Deng HW: omicsMIC: a comprehensive benchmarking platform for robust comparison of imputation methods in mass spectrometry-based omics data. Nar Genom Bioinform 2024;6:lqae071. 10.1093/nargab/lqae071",
+   "doi": ""
+  },
+  {
+   "id": "ref42",
+   "text": "42. Lalande F, Doya K. Numerical data imputation: Choose kNN over deep learning. In: 15th International Conference on Similarity Search and Applications (SISAP) ; Oct 05–07 , pp. 3–10. Bologna, ITALY: Univ Bologna, 2022.",
+   "doi": ""
+  },
+  {
+   "id": "ref43",
+   "text": "43. Kong WJ, Wong BJH, Gao HH et al. PROTREC: a probability-based approach for recovering missing proteins based on biological networks. J Proteome 2022;250:104392. 10.1016/j.jprot.2021.104392",
+   "doi": ""
+  },
+  {
+   "id": "ref44",
+   "text": "44. Gromley A, Yeaman C, Rosa J et al. Centriolin anchoring of exocyst and SNARE complexes at the midbody is required for secretory-vesicle-mediated abscission. Cell 2005;123:75–87. 10.1016/j.cell.2005.07.027",
+   "doi": ""
+  },
+  {
+   "id": "ref45",
+   "text": "45. Hamasaki M, Furuta N, Matsuda A et al. Autophagosomes form at ER-mitochondria contact sites. Nature 2013;495:389–93. 10.1038/nature11910",
+   "doi": ""
+  },
+  {
+   "id": "ref46",
+   "text": "46. Zhang YT, Qin PF, Tian LL et al. The role of mediator complex subunit 19 in human diseases. Exp Biol Med 2021;246:1681–7. 10.1177/15353702211011701",
+   "doi": ""
+  },
+  {
+   "id": "ref47",
+   "text": "47. Sun LM, Liu YF, Guo XY et al. Acetylation-dependent regulation of core spliceosome modulates hepatocellular carcinoma cassette exons and sensitivity to PARP inhibitors. Nat Commun 2024;15:5209. 10.1038/s41467-024-49573-7",
+   "doi": ""
+  },
+  {
+   "id": "ref48",
+   "text": "48. Azzariti A, Mancarella S, Porcelli L et al. Hepatic stellate cells induce hepatocellular carcinoma cell resistance to sorafenib through the laminin-332/α3 integrin axis recovery of focal adhesion kinase ubiquitination. Hepatology 2016;64:2103–17. 10.1002/hep.28835",
+   "doi": ""
+  },
+  {
+   "id": "ref49",
+   "text": "49. Tümen D, Heumann P, Gülow K et al. Pathogenesis and current treatment strategies of hepatocellular carcinoma. Biomedicines 2022;10:3202. 10.3390/biomedicines10123202",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026102615135625900_ref1",
+   "doi": "10.1021/cr3003533",
+   "author": "Zhang",
+   "year": "2013",
+   "title": "Protein analysis by shotgun/bottom-up proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026102615135625900_ref2",
+   "doi": "10.1093/bioinformatics/btad200",
+   "author": "Li",
+   "year": "2023",
+   "title": "Neither random nor censored: estimating intensity-dependent probabilities for missing values in label-free proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026102615135625900_ref3",
+   "doi": "10.1016/j.chemolab.2015.05.006",
+   "author": "Folch-Fortuny",
+   "year": "2015",
+   "title": "PCA model building with missing data: new proposals and a comparative study",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026102615135625900_ref4",
+   "doi": "10.1007/s10994-018-5722-4",
+   "author": "Datta",
+   "year": "2018",
+   "title": "Clustering with missing features: a penalized dissimilarity measure based approach",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026102615135625900_ref5",
+   "doi": "10.1021/acs.jproteome.3c00227",
+   "author": "Vanderaa",
+   "year": "2023",
+   "title": "Revisiting the thorny issue of missing values in single-cell proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026102615135625900_ref6",
+   "doi": "10.2147/clep.s129785",
+   "author": "Pedersen",
+   "year": "2017",
+   "title": "Missing data and multiple imputation in clinical epidemiological research",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026102615135625900_ref7",
+   "doi": "10.1021/acs.jproteome.5b00981",
+   "author": "Lazar",
+   "year": "2016",
+   "title": "Accounting for the multiple natures of missing values in label-free quantitative proteomics data sets to compare imputation strategies",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026102615135625900_ref8",
+   "doi": "10.3390/ijms22179650",
+   "author": "Gardner",
+   "year": "2021",
+   "title": "Multiple imputation approaches applied to the missing value problem in bottom-up proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026102615135625900_ref9",
+   "doi": "10.1002/pmic.202200092",
+   "author": "Kong",
+   "year": "2022",
+   "title": "Dealing with missing values in proteomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026102615135625900_ref10",
+   "doi": "10.1021/acs.jproteome.0c00123",
+   "author": "Bramer",
+   "year": "2021",
+   "title": "A review of imputation strategies for isobaric labeling-based shotgun proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026102615135625900_ref11",
+   "doi": "10.1093/bib/bbac138",
+   "author": "Lin",
+   "year": "2022",
+   "title": "Benchmarking differential expression, imputation and quantification methods for proteomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026102615135625900_ref12",
+   "doi": "10.1021/acs.jproteome.1c00119",
+   "author": "Egert",
+   "year": "2021",
+   "title": "DIMA: data-driven selection of an imputation algorithm",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026102615135625900_ref13",
+   "doi": "10.1038/s41467-024-48711-5",
+   "author": "Webel",
+   "year": "2024",
+   "title": "Imputation of label-free quantitative mass spectrometry-based proteomics data using self-supervised deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026102615135625900_ref14",
+   "doi": "10.1093/bioinformatics/btz898",
+   "author": "McGurk",
+   "year": "2020",
+   "title": "The use of missing values in proteomic data-independent acquisition mass spectrometry to enable disease activity discrimination",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026102615135625900_ref15",
+   "doi": "10.1016/j.cell.2020.07.009",
+   "author": "Hoshino",
+   "year": "2020",
+   "title": "Extracellular vesicle and particle biomarkers define multiple human cancers",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026102615135625900_ref16",
+   "doi": "10.1038/s41467-020-14976-9",
+   "author": "Qiu",
+   "year": "2020",
+   "title": "Embracing the dropouts in single-cell RNA-seq analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026102615135625900_ref17",
+   "doi": "",
+   "author": "Kryszkiewicz",
+   "year": "2024",
+   "title": "16th Asian Conference on Intelligent Information and Database Systems (ACIIDS); Apr 15–18; Amer Univ Ras Al Khaimah, French SIGAPP Chapter, Ras Al Khaimah, U ARAB EMIRATES",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026102615135625900_ref18",
+   "doi": "10.1016/j.knosys.2023.110944",
+   "author": "Konecny",
+   "year": "2023",
+   "title": "Boolean matrix factorization for symmetric binary variables",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026102615135625900_ref19",
+   "doi": "10.1186/s12864-020-07007-w",
+   "author": "Feng",
+   "year": "2020",
+   "title": "I-impute: a self-consistent method to impute single cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026102615135625900_ref20",
+   "doi": "",
+   "author": "Chen",
+   "year": "2013",
+   "title": "Stress functions for nonlinear dimension reduction, proximity analysis, and graph drawing",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026102615135625900_ref21",
+   "doi": "10.1021/acs.jproteome.5c01004",
+   "author": "Saleem",
+   "year": "2025",
+   "title": "Phosphopeptidome profiling of human plasma for hepatocellular carcinoma biomarker discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026102615135625900_ref22",
+   "doi": "10.1214/13-ejs855",
+   "author": "He",
+   "year": "2013",
+   "title": "On improving some adaptive BH procedures controlling the FDR under dependence",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026102615135625900_ref23",
+   "doi": "10.1002/pmic.201900278",
+   "author": "Raffield",
+   "year": "2020",
+   "title": "Comparison of proteomic assessment methods in multiple cohort studies",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026102615135625900_ref24",
+   "doi": "10.1111/biom.13453",
+   "author": "Eden",
+   "year": "2022",
+   "title": "Nonparametric estimation of Spearman's rank correlation with bivariate survival data",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026102615135625900_ref25",
+   "doi": "10.1016/j.neucom.2024.127901",
+   "author": "Du",
+   "year": "2024",
+   "title": "Multi-agent reinforcement learning clustering algorithm based on silhouette coefficient",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026102615135625900_ref26",
+   "doi": "10.1007/s00180-022-01230-7",
+   "author": "Sundqvist",
+   "year": "2023",
+   "title": "Adjusting the adjusted Rand index a multinomial story",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026102615135625900_ref27",
+   "doi": "10.1016/j.jprot.2017.08.002",
+   "author": "Crosara",
+   "year": "2018",
+   "title": "Merging in-silico and in vitro salivary protein complex partners using the STRING database: a tutorial",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026102615135625900_ref28",
+   "doi": "10.1016/j.ccell.2022.06.010",
+   "author": "Goncalves",
+   "year": "2022",
+   "title": "Pan-cancer proteomic map of 949 human cell lines",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026102615135625900_ref29",
+   "doi": "10.1016/j.celrep.2013.07.018",
+   "author": "Gholami",
+   "year": "2013",
+   "title": "Global proteome analysis of the NCI-60 cell line panel",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026102615135625900_ref30",
+   "doi": "10.1038/s41467-020-17336-9",
+   "author": "Frejno",
+   "year": "2020",
+   "title": "Proteome activity landscapes of tumor cell lines determine drug responses",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026102615135625900_ref31",
+   "doi": "10.1038/s41586-019-0987-8",
+   "author": "Jiang",
+   "year": "2019",
+   "title": "Proteomics identifies new therapeutic targets of early-stage hepatocellular carcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026102615135625900_ref32",
+   "doi": "10.1021/jasms.3c00240",
+   "author": "Sanchez-Avila",
+   "year": "2023",
+   "title": "Easy and accessible workflow for label-free single-cell proteomics",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026102615135625900_ref33",
+   "doi": "10.1109/tmi.2017.2695227",
+   "author": "Yuan",
+   "year": "2017",
+   "title": "Automatic skin lesion segmentation using deep fully convolutional networks with Jaccard distance",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026102615135625900_ref34",
+   "doi": "10.3390/ijms252413491",
+   "author": "Wryk",
+   "year": "2024",
+   "title": "Comprehensive evaluation of advanced imputation methods for proteomic data acquired via the label-free approach",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026102615135625900_ref35",
+   "doi": "10.1093/bib/bbaf141",
+   "author": "Mou",
+   "year": "2025",
+   "title": "Evaluation of imputation and imputation-free strategies for differential abundance analysis in metaproteomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026102615135625900_ref36",
+   "doi": "10.1016/j.jss.2012.05.073",
+   "author": "Zhang",
+   "year": "2012",
+   "title": "Nearest neighbor selection for iteratively kNN imputation",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026102615135625900_ref37",
+   "doi": "10.1016/j.eswa.2016.10.022",
+   "author": "Güngör",
+   "year": "2017",
+   "title": "Distance and density based clustering algorithm using Gaussian kernel",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026102615135625900_ref38",
+   "doi": "10.3389/fonc.2022.824208",
+   "author": "Zheng",
+   "year": "2022",
+   "title": "Glypican-3: a novel and promising target for the treatment of hepatocellular carcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026102615135625900_ref39",
+   "doi": "10.1158/1078-0432.ccr-19-3259",
+   "author": "Shi",
+   "year": "2020",
+   "title": "Chimeric antigen receptor-glypican-3 T-cell therapy for advanced hepatocellular carcinoma: results of phase I trials",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026102615135625900_ref40",
+   "doi": "10.1093/bib/bbaa112",
+   "author": "Liu",
+   "year": "2021",
+   "title": "Proper imputation of missing values in proteomics datasets for differential expression analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026102615135625900_ref41",
+   "doi": "10.1093/nargab/lqae071",
+   "author": "Lin",
+   "year": "2024",
+   "title": "Deng HW: omicsMIC: a comprehensive benchmarking platform for robust comparison of imputation methods in mass spectrometry-based omics data",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026102615135625900_ref42",
+   "doi": "10.1007/978-3-031-17849-8_1",
+   "author": "Lalande",
+   "year": "2022",
+   "title": "15th International Conference on Similarity Search and Applications (SISAP); Oct 05–07",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026102615135625900_ref43",
+   "doi": "10.1016/j.jprot.2021.104392",
+   "author": "Kong",
+   "year": "2022",
+   "title": "PROTREC: a probability-based approach for recovering missing proteins based on biological networks",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026102615135625900_ref44",
+   "doi": "10.1016/j.cell.2005.07.027",
+   "author": "Gromley",
+   "year": "2005",
+   "title": "Centriolin anchoring of exocyst and SNARE complexes at the midbody is required for secretory-vesicle-mediated abscission",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026102615135625900_ref45",
+   "doi": "10.1038/nature11910",
+   "author": "Hamasaki",
+   "year": "2013",
+   "title": "Autophagosomes form at ER-mitochondria contact sites",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026102615135625900_ref46",
+   "doi": "10.1177/15353702211011701",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "The role of mediator complex subunit 19 in human diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026102615135625900_ref47",
+   "doi": "10.1038/s41467-024-49573-7",
+   "author": "Sun",
+   "year": "2024",
+   "title": "Acetylation-dependent regulation of core spliceosome modulates hepatocellular carcinoma cassette exons and sensitivity to PARP inhibitors",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026102615135625900_ref48",
+   "doi": "10.1002/hep.28835",
+   "author": "Azzariti",
+   "year": "2016",
+   "title": "Hepatic stellate cells induce hepatocellular carcinoma cell resistance to sorafenib through the laminin-332/α3 integrin axis recovery of focal adhesion kinase ubiquitination",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026102615135625900_ref49",
+   "doi": "10.3390/biomedicines10123202",
+   "author": "Tümen",
+   "year": "2022",
+   "title": "Pathogenesis and current treatment strategies of hepatocellular carcinoma",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2094241924",
+   "doi": "10.1038/nature11910",
+   "title": "Autophagosomes form at ER–mitochondria contact sites",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maho Hamasaki",
+    "Nobumichi Furuta",
+    "Atsushi Matsuda",
+    "Akiko Nezu",
+    "Akitsugu Yamamoto",
+    "Naonobu Fujita",
+    "Hiroko Oomori",
+    "Takeshi Noda",
+    "Tokuko Haraguchi",
+    "Yasushi Hiraoka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087481305",
+   "doi": "10.1021/cr3003533",
+   "title": "Protein Analysis by Shotgun/Bottom-up Proteomics",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yaoyang Zhang",
+    "Bryan R. Fonslow",
+    "Bing Shan",
+    "Moon‐Chang Baek",
+    "John R. Yates"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048596299",
+   "doi": "10.1016/j.cell.2020.07.009",
+   "title": "Extracellular Vesicle and Particle Biomarkers Define Multiple Human Cancers",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ayuko Hoshino",
+    "Han Sang Kim",
+    "Linda Bojmar",
+    "Kofi Ennu Gyan",
+    "Michele Cioffi",
+    "Jonathan Matthew Hernandez",
+    "Constantinos Pantelis Zambirinis",
+    "Gonçalo Rodrigues",
+    "Henrik Molina",
+    "Søren Heissel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2607507174",
+   "doi": "10.2147/clep.s129785",
+   "title": "Missing data and multiple imputation in clinical epidemiological research",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alma B Pedersen",
+    "Ellen Margrethe Mikkelsen",
+    "Deirdre P Cronin-Fenton",
+    "Nickolaj Risbo Kristensen",
+    "Tra My Pham",
+    "Lars Henning Pedersen",
+    "Irene Petersen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2918023653",
+   "doi": "10.1038/s41586-019-0987-8",
+   "title": "Proteomics identifies new therapeutic targets of early-stage hepatocellular carcinoma",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ying Jiang",
+    "Aihua Sun",
+    "Yang Chun Zhao",
+    "Wantao Ying",
+    "Hui‐Chuan Sun",
+    "Xin‐Rong Yang",
+    "Baocai Xing",
+    "Wei Sun",
+    "Liangliang Ren",
+    "Bo Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2607363228",
+   "doi": "10.1109/tmi.2017.2695227",
+   "title": "Automatic Skin Lesion Segmentation Using Deep Fully Convolutional Networks With Jaccard Distance",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yading Yuan",
+    "Ming Chao",
+    "Yeh‐Chi Lo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2278988761",
+   "doi": "10.1021/acs.jproteome.5b00981",
+   "title": "Accounting for the Multiple Natures of Missing Values in Label-Free Quantitative Proteomics Data Sets to Compare Imputation Strategies",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cosmin Lazar",
+    "Laurent Gatto",
+    "Myriam Ferro",
+    "Christophe Bruley",
+    "Thomas Bürger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976364950",
+   "doi": "10.1016/j.jss.2012.05.073",
+   "title": "Nearest neighbor selection for iteratively kNN imputation",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shichao Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117571939",
+   "doi": "10.1016/j.cell.2005.07.027",
+   "title": "Centriolin Anchoring of Exocyst and SNARE Complexes at the Midbody Is Required for Secretory-Vesicle-Mediated Abscission",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Adam Gromley",
+    "Charles A. Yeaman",
+    "Jack Rosa",
+    "Sambra D. Redick",
+    "Chun‐Ting Chen",
+    "Stephanie Mirabelle",
+    "Minakshi Guha",
+    "James Sillibourne",
+    "Stephen Doxsey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009609875",
+   "doi": "10.1038/s41467-020-14976-9",
+   "title": "Embracing the dropouts in single-cell RNA-seq analysis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peng Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023954831",
+   "doi": "10.1158/1078-0432.ccr-19-3259",
+   "title": "Chimeric Antigen Receptor-Glypican-3 T-Cell Therapy for Advanced Hepatocellular Carcinoma: Results of Phase I Trials",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Donghua Shi",
+    "Yaoping Shi",
+    "Ahmed Omar Kaseb",
+    "Xingxing Qi",
+    "Yuan Zhang",
+    "Jiachang Chi",
+    "Qing Lü",
+    "Huiping Gao",
+    "Hua Jiang",
+    "Huamao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992014004",
+   "doi": "10.1016/j.celrep.2013.07.018",
+   "title": "Global Proteome Analysis of the NCI-60 Cell Line Panel",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amin Moghaddas Gholami",
+    "Hannes Hahne",
+    "Zhixiang Wu",
+    "Florian Auer",
+    "Chen Meng",
+    "Mathias Wilhelm",
+    "Bernhard Küster"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285404371",
+   "doi": "10.1016/j.ccell.2022.06.010",
+   "title": "Pan-cancer proteomic map of 949 human cell lines",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Emanuel Gonçalves",
+    "Rebecca C. Poulos",
+    "Zhaoxiang Cai",
+    "Syd Barthorpe",
+    "Srikanth Srinivas Manda",
+    "Natasha Lucas",
+    "Alexandra Beck",
+    "Daniel Bucio-Noble",
+    "Michael Dausmann",
+    "Caitlin Hall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312127553",
+   "doi": "10.3390/biomedicines10123202",
+   "title": "Pathogenesis and Current Treatment Strategies of Hepatocellular Carcinoma",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Deniz Tümen",
+    "Philipp Heumann",
+    "Karsten Gülow",
+    "Cagla Nur Demirci",
+    "Lidia-Sabina Cosma",
+    "Martina Müller",
+    "Arne Kandulski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212963658",
+   "doi": "10.3389/fonc.2022.824208",
+   "title": "Glypican-3: A Novel and Promising Target for the Treatment of Hepatocellular Carcinoma",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiufeng Zheng",
+    "Xun Liu",
+    "Yanna Lei",
+    "Gang Wang",
+    "Ming Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1843651808",
+   "doi": "10.1002/ijc.28765",
+   "title": "Genome‐wide DNA methylation patterns in pancreatic ductal adenocarcinoma reveal epigenetic deregulation of SLIT‐ROBO, ITGA2 and MET signaling",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kátia Nones",
+    "Nicola Waddell",
+    "Sarah Song",
+    "Ann‐Marie Patch",
+    "David K. Miller",
+    "Amber L. Johns",
+    "Jianmin Wu",
+    "Karin S. Kassahn",
+    "David Wood",
+    "Peter J. Bailey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3022509738",
+   "doi": "10.1002/pmic.201900278",
+   "title": "Comparison of Proteomic Assessment Methods in Multiple Cohort Studies",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Laura M. Raffield",
+    "Hong Dang",
+    "Katherine Pratte",
+    "Sean R. Jacobson",
+    "Lucas A. Gillenwater",
+    "Elizabeth A. Ampleford",
+    "Igor Barjaktarević",
+    "Patricia V. Basta",
+    "Clary B. Clish",
+    "Alejandro P. Comellas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308605043",
+   "doi": "10.1002/pmic.202200092",
+   "title": "Dealing with missing values in proteomics data",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Weijia Kong",
+    "Harvard Wai Hann Hui",
+    "Hui Peng",
+    "Wilson Wen Bin Goh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135884317",
+   "doi": "10.1111/biom.13453",
+   "title": "Nonparametric estimation of Spearman's rank correlation with bivariate survival data",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Svetlana Eden",
+    "Chun Li",
+    "Bryan E. Shepherd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145187524",
+   "doi": "10.1016/j.chemolab.2015.05.006",
+   "title": "PCA model building with missing data: New proposals and a comparative study",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Abel Folch‐Fortuny",
+    "Francisco Arteaga",
+    "Alberto Ferrer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2520809168",
+   "doi": "10.1002/hep.28835",
+   "title": "Hepatic stellate cells induce hepatocellular carcinoma cell resistance to sorafenib through the laminin‐332/α3 integrin axis recovery of focal adhesion kinase ubiquitination",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Amalia Azzariti",
+    "Serena Mancarella",
+    "Letizia Porcelli",
+    "Anna Elisa Quatrale",
+    "Alessandra Caligiuri",
+    "L. Lupo",
+    "Francesco Dituri",
+    "Gianluigi Giannelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3032989484",
+   "doi": "10.1093/bib/bbaa112",
+   "title": "Proper imputation of missing values in proteomics datasets for differential expression analysis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mingyi Liu",
+    "Ashok R. Dongré"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2532482740",
+   "doi": "10.1016/j.eswa.2016.10.022",
+   "title": "Distance and density based clustering algorithm using Gaussian kernel",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Emre Güngör",
+    "Ahmet Özmen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3042462904",
+   "doi": "10.1038/s41467-020-17336-9",
+   "title": "Proteome activity landscapes of tumor cell lines determine drug responses",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Frejno",
+    "Chen Meng",
+    "Benjamin Ruprecht",
+    "Thomas Oellerich",
+    "Sebastian Scheich",
+    "Karin Kleigrewe",
+    "Enken Drecoll",
+    "Patroklos Samaras",
+    "Alexander Hogrebe",
+    "Dominic Helm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4282972538",
+   "doi": "10.1007/s00180-022-01230-7",
+   "title": "Adjusting the adjusted Rand Index: A multinomial story",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martina Sundqvist",
+    "Julien Chiquet",
+    "Guillem J. Rigaill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385969783",
+   "doi": "10.1021/jasms.3c00240",
+   "title": "Easy and Accessible Workflow for Label-Free Single-Cell Proteomics",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ximena Sanchez-Avila",
+    "Thy X. Truong",
+    "Xiaofeng Xie",
+    "Kei G. I. Webber",
+    "S. Madisyn Johnston",
+    "Hsien‐Jung L. Lin",
+    "Nathaniel B. Axtell",
+    "Verónica Puig-Sanvicens",
+    "Ryan Kelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385469114",
+   "doi": "10.1021/acs.jproteome.3c00227",
+   "title": "Revisiting the Thorny Issue of Missing Values in Single-Cell Proteomics",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christophe Vanderaa",
+    "Laurent Gatto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398765214",
+   "doi": "10.1016/j.neucom.2024.127901",
+   "title": "Multi-agent reinforcement learning clustering algorithm based on silhouette coefficient",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Peng Du",
+    "Fenglian Li",
+    "Jian-Li Shao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158571482",
+   "doi": "10.1038/nm.2958",
+   "title": "Interactions among HCLS1, HAX1 and LEF-1 proteins are essential for G-CSF–triggered granulopoiesis",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Julia Skokowa",
+    "Maksim Klimiankou",
+    "Olga Klimenkova",
+    "Dan Lan",
+    "Kshama Gupta",
+    "Kais Hussein",
+    "Esteban Carrizosa",
+    "Inna Kusnetsova",
+    "Zhixiong Li",
+    "Claudio Sustmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2744076612",
+   "doi": "10.1016/j.jprot.2017.08.002",
+   "title": "Merging in-silico and in vitro salivary protein complex partners using the STRING database: A tutorial",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Karla Tonelli Bicalho Crosara",
+    "Eduardo Buozi Moffa",
+    "Yizhi Xiao",
+    "Walter L. Siqueira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911517195",
+   "doi": "10.1080/15384047.2018.1564558",
+   "title": "Lamc1 promotes the Warburg effect in hepatocellular carcinoma cells by regulating PKM2 expression through AKT pathway",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Guanxiong Ye",
+    "Yong Wen Qin",
+    "Shi Wang",
+    "Debiao Pan",
+    "Shengqian Xu",
+    "Chengjun Wu",
+    "Xinmei Wang",
+    "Jun Wang",
+    "Hailin Ye",
+    "He‐Juan Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120460546",
+   "doi": "10.3390/ijms22020626",
+   "title": "Upregulation of LAMB1 via ERK/c-Jun Axis Promotes Gastric Cancer Growth and Motility",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hana Lee",
+    "Won-Jin Kim",
+    "Hyeon‐Gu Kang",
+    "Jun-Ho Jang",
+    "Il Ju Choi",
+    "Kyung‐Hee Chun",
+    "Seok‐Jun Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197591352",
+   "doi": "10.3390/ijms22179650",
+   "title": "Multiple Imputation Approaches Applied to the Missing Value Problem in Bottom-Up Proteomics",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miranda L. Gardner",
+    "Michael A. Freitas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4328048430",
+   "doi": "10.1084/jem.20221020",
+   "title": "Human PIK3R1 mutations disrupt lymphocyte differentiation to cause activated PI3Kδ syndrome 2",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tina Nguyen",
+    "Anthony Lau",
+    "Julia Bier",
+    "Kristen C. Cooke",
+    "Helen Lenthall",
+    "Stephanie Ruiz‐Diaz",
+    "Danielle T. Avery",
+    "Henry Brigden",
+    "David Zahra",
+    "William A. Sewell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366082755",
+   "doi": "10.1093/bioinformatics/btad200",
+   "title": "Neither random nor censored: estimating intensity-dependent probabilities for missing values in label-free proteomics",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mengbo Li",
+    "Gordon K. Smyth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087749616",
+   "doi": "10.1021/acs.jproteome.0c00123",
+   "title": "A Review of Imputation Strategies for Isobaric Labeling-Based Shotgun Proteomics",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lisa Bramer",
+    "Jan Irvahn",
+    "Paul Piehowski",
+    "Karin Rodland",
+    "Bobbie‐Jo Webb‐Robertson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220948119",
+   "doi": "10.1093/bib/bbac138",
+   "title": "Benchmarking differential expression, imputation and quantification methods for proteomics data",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Miao‐Hsia Lin",
+    "Pei‐Shan Wu",
+    "Tzu-Hsuan Wong",
+    "I‐Ying Lin",
+    "Johnathan Lin",
+    "Jürgen Cox",
+    "Sung‐Huan Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2991843552",
+   "doi": "10.1093/bioinformatics/btz898",
+   "title": "The use of missing values in proteomic data-independent acquisition mass spectrometry to enable disease activity discrimination",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kathryn A. McGurk",
+    "Arianna Dagliati",
+    "Davide Chiasserini",
+    "Dave Chi Hoo Lee",
+    "Darren Plant",
+    "Ivona Baričević-Jones",
+    "Janet Kelsall",
+    "Rachael Eineman",
+    "Rachel Reed",
+    "Bethany Geary"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396799494",
+   "doi": "10.1002/pmic.202300210",
+   "title": "Single‐cell proteomics by mass spectrometry: Advances and implications in cancer research",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yong Chiang Tan",
+    "Teck Yew Low",
+    "Pey Yee Lee",
+    "Lay Cheng Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312579377",
+   "doi": "10.1007/978-3-031-17849-8_1",
+   "title": "Numerical Data Imputation: Choose kNN over Deep Learning",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Florian Lalande",
+    "Kenji Doya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977703159",
+   "doi": "10.1038/gt.2008.184",
+   "title": "Reduced proliferation of CD34+ cells from patients with acute myeloid leukemia after gene transfer of INPP5D",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anja Metzner",
+    "Clarissa Precht",
+    "Boris Fehse",
+    "Walter Fiedler",
+    "Carol Stocking",
+    "Andreas Günther",
+    "Georg W. Mayr",
+    "Manfred Jücker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468132387",
+   "doi": "10.1007/s10994-018-5722-4",
+   "title": "Clustering with missing features: a penalized dissimilarity measure based approach",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Shounak Datta",
+    "Supritam Bhattacharjee",
+    "Swagatam Das"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164532850",
+   "doi": "10.1021/acs.jproteome.1c00119",
+   "title": "DIMA: Data-Driven Selection of an Imputation Algorithm",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Janine Egert",
+    "Eva Brombacher",
+    "Bettina Warscheid",
+    "Clemens Kreutz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170540108",
+   "doi": "",
+   "title": "Stress functions for nonlinear dimension reduction, proximity analysis, and graph drawing",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lisha Chen",
+    "Andreas Buja"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164762035",
+   "doi": "10.1177/15353702211011701",
+   "title": "The role of mediator complex subunit 19 in human diseases",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuting Zhang",
+    "Peifang Qin",
+    "Linlin Tian",
+    "Jianguo Yan",
+    "Yali Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3201962527",
+   "doi": "10.1016/j.jprot.2021.104392",
+   "title": "PROTREC: A probability-based approach for recovering missing proteins based on biological networks",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weijia Kong",
+    "Bertrand Jern Han Wong",
+    "Huanhuan Gao",
+    "Tiannan Guo",
+    "Xianming Liu",
+    "Xiaoxian Du",
+    "Limsoon Wong",
+    "Wilson Wen Bin Goh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012436937",
+   "doi": "10.1038/s41423-020-0398-7",
+   "title": "Ets-2 deletion in myeloid cells attenuates IL-1α-mediated inflammatory disease caused by a Ptpn6 point mutation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sarang Tartey",
+    "Prajwal Gurung",
+    "Rajendra Karki",
+    "Amanda R. Burton",
+    "Paul J. Hertzog",
+    "Thirumala‐Devi Kanneganti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3101251980",
+   "doi": "10.1186/s12864-020-07007-w",
+   "title": "I-Impute: a self-consistent method to impute single cell RNA sequencing data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xikang Feng",
+    "Lingxi Chen",
+    "Zishuai Wang",
+    "Shuai Cheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966728392",
+   "doi": "10.1214/13-ejs855",
+   "title": "On improving some adaptive BH procedures controlling the FDR under dependence",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Li He",
+    "Sanat Kumar Sarkar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386385101",
+   "doi": "10.1016/j.knosys.2023.110944",
+   "title": "Boolean matrix factorization for symmetric binary variables",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jan Konečný",
+    "Martin Trnečka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400045958",
+   "doi": "10.1038/s41467-024-48711-5",
+   "title": "Imputation of label-free quantitative mass spectrometry-based proteomics data using self-supervised deep learning",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Henry Emanuel Webel",
+    "Lili Niu",
+    "Annelaura Bach Nielsen",
+    "Marie Locard‐Paulet",
+    "Matthias Mann",
+    "Lars Juhl Jensen",
+    "Simon Rasmussen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409652250",
+   "doi": "10.1093/bib/bbaf141",
+   "title": "Evaluation of imputation and imputation-free strategies for differential abundance analysis in metaproteomics data",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinyi Mou",
+    "Haoyu Du",
+    "Guanghua Qiao",
+    "Jing Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399766604",
+   "doi": "10.1038/s41467-024-49573-7",
+   "title": "Acetylation-dependent regulation of core spliceosome modulates hepatocellular carcinoma cassette exons and sensitivity to PARP inhibitors",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Linmao Sun",
+    "Yufeng Liu",
+    "Xinyu Guo",
+    "Tianming Cui",
+    "Chenghui Wu",
+    "Jie Tao",
+    "Cheng Cheng",
+    "Qi Chu",
+    "Changyong Ji",
+    "Xianying Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405476132",
+   "doi": "10.3390/ijms252413491",
+   "title": "Comprehensive Evaluation of Advanced Imputation Methods for Proteomic Data Acquired via the Label-Free Approach",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Grzegorz Wryk",
+    "Andrzej Gawor",
+    "Ewa Bulska"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399671165",
+   "doi": "10.1093/nargab/lqae071",
+   "title": "omicsMIC: a comprehensive benchmarking platform for robust comparison of imputation methods in mass spectrometry-based omics data",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Weiqiang Lin",
+    "Jiadong Ji",
+    "Kuan‐Jui Su",
+    "Chuan Qiu",
+    "Qing Tian",
+    "Lan‐Juan Zhao",
+    "Zhe Luo",
+    "Chong Wu",
+    "Hui Shen",
+    "Hong‐Wen Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401519790",
+   "doi": "10.1007/978-981-97-5934-7_29",
+   "title": "A New Approach to Deriving Jaccard Similarity and Jaccard Distance Properties with and without Considering Feature Weights",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marzena Kryszkiewicz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117693352",
+   "doi": "10.1021/acs.jproteome.5c01004",
+   "title": "Phosphopeptidome Profiling of Human Plasma for Hepatocellular Carcinoma Biomarker Discovery",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "S M Saleem",
+    "Muhammad Salman Sajid",
+    "Rency S. Varghese",
+    "Zaki A. Sherif",
+    "Alexander Kroemer",
+    "Habtom W. Ressom"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1698 @@
+{
+ "doi": "10.1038/s12276-026-01815-y",
+ "key": "10.1038_s12276-026-01815-y",
+ "field": "biology",
+ "journal": "EXPERIMENTAL AND MOLECULAR MEDICINE",
+ "title": "TRANsCre-DIONE transdifferentiates scar-forming reactive astrocytes into functional motor neurons",
+ "publication_date": "2026-09-11",
+ "authors": [
+  "Heeyoung An",
+  "Hye-Lan Lee",
+  "Doo‐Wan Cho",
+  "Jinpyo Hong",
+  "Hye Yeong Lee",
+  "Jung Moo Lee",
+  "SunYeong Choi",
+  "In‐Young Hwang",
+  "Junsung Woo",
+  "Jaekwang Lee",
+  "Mingu Park",
+  "Young‐Su Yang",
+  "Su-Cheol Han",
+  "Yoon Ha",
+  "Changjoon Justin Lee"
+ ],
+ "openalex_id": "https://openalex.org/W7212132517",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13633286",
+ "words": 10177,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Cregg, J. M. et al. Functional regeneration beyond the glial scar. Exp Neurol. 253 , 197–207 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Su, Z., Niu, W., Liu, M. L., Zou, Y. & Zhang, C. L. In vivo conversion of astrocytes to neurons in the injured adult spinal cord. Nat Commun. 5 , 3338 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Ahuja, C. S. et al. Traumatic spinal cord injury-repair and regeneration. Neurosurgery 80 , S9–S22 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Alizadeh, A., Dyck, S. M. & Karimi-Abdolrezaee, S. Traumatic spinal cord injury: an overview of pathophysiology, models and acute injury mechanisms. Front Neurol. 10 , 282 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Assinck, P., Duncan, G. J., Hilton, B. J., Plemel, J. R. & Tetzlaff, W. Cell transplantation therapy for spinal cord injury. Nat Neurosci. 20 , 637–647 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Nagoshi, N. & Okano, H. iPSC-derived neural precursor cells: potential for cell transplantation therapy in spinal cord injury. Cell Mol Life Sci. 75 , 989–1000 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Yin, J. C. et al. Chemical conversion of human fetal astrocytes into neurons through modulation of multiple signaling pathways. Stem Cell Rep 12 , 488–501 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Abad, M. et al. Reprogramming in vivo produces teratomas and iPS cells with totipotency features. Nature. 502 , 340–345 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Li, H. & Chen, G. In vivo reprogramming for CNS repair: regenerating neurons from endogenous glial cells. Neuron. 91 , 728–738 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Xu, J., Du, Y. & Deng, H. Direct lineage reprogramming: strategies, mechanisms, and applications. Cell Stem Cell. 16 , 119–134 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Guo, Z. et al. In vivo direct reprogramming of reactive glial cells into functional neurons after brain injury and in an Alzheimer’s disease model. Cell Stem Cell. 14 , 188–202 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Heinrich, C. et al. Directing astroglia from the cerebral cortex into subtype specific functional neurons. PLoS Biol. 8 , e1000373 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Matsuda, T. et al. Pioneer factor NeuroD1 rearranges transcriptional and epigenetic profiles to execute microglia-neuron conversion. Neuron. 101 , 472–485.e7 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Takahashi, K. et al. Induction of pluripotent stem cells from adult human fibroblasts by defined factors. Cell. 131 , 861–872 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Victor, M. B. et al. Generation of human striatal neurons by microRNA-dependent direct conversion of fibroblasts. Neuron. 84 , 311–323 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Barres, B. A. New roles for glia. J Neurosci. 11 , 3685–3694 (1991).",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. De Pitta, M., Volman, V., Berry, H. & Ben-Jacob, E. A tale of two stories: astrocyte regulation of synaptic depression and facilitation. PLoS Comput Biol. 7 , e1002293 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Chun, H. & Lee, C. J. Reactive astrocytes in Alzheimer’s disease: a double-edged sword. Neurosci Res. 126 , 44–52 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Okada, S., Hara, M., Kobayakawa, K., Matsumoto, Y. & Nakashima, Y. Astrocyte reactivity and astrogliosis after spinal cord injury. Neurosci Res. 126 , 39–43 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Anderson, M. A. et al. Astrocyte scar formation aids central nervous system axon regeneration. Nature. 532 , 195–200 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Burda, J. E. & Sofroniew, M. V. Reactive gliosis and the multicellular response to CNS damage and disease. Neuron. 81 , 229–248 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Chun, H. et al. Astrocytic proBDNF and tonic GABA distinguish active versus reactive astrocytes in hippocampus. Exp Neurobiol. 27 , 155–170 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Lee, H. Y. et al. Astrocytic monoamine oxidase B (MAOB)-gamma-aminobutyric acid (GABA) axis as a molecular brake on repair following spinal cord injury. Signal Transduct Target Ther. 10 , 295 (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Brulet, R. et al. NEUROD1 instructs neuronal conversion in non-reactive astrocytes. Stem Cell Rep 8 , 1506–1515 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Mattugini, N. et al. Inducing different neuronal subtypes from astrocytes in the injured mouse cerebral cortex. Neuron. 103 , 1086–1095.e5 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Brenner, M., Kisseberth, W. C., Su, Y., Besnard, F. & Messing, A. GFAP promoter directs astrocyte-specific expression in transgenic mice. J Neurosci. 14 , 1030–1037 (1994).",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Park, Y. M., Chun, H., Shin, J. I. & Lee, C. J. Astrocyte specificity and coverage of hGFAP-CreERT2 [Tg(GFAP-Cre/ERT2)13Kdmc] mouse line in various brain regions. Exp Neurobiol. 27 , 508–525 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Liu, Y. et al. Glial fibrillary acidic protein-expressing neural progenitors give rise to immature neurons via early intermediate progenitors expressing both glial fibrillary acidic protein and neuronal markers in the adult hippocampus. Neuroscience. 166 , 241–251 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Wu, Z. et al. Gene therapy conversion of striatal astrocytes into GABAergic neurons in mouse models of Huntington’s disease. Nat Commun. 11 , 1105 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Bi, F. et al. Reactive astrocytes secrete lcn2 to promote neuron death. Proc Natl Acad Sci USA. 110 , 4069–4074 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Zhao, M. L., Liu, J. S., He, D., Dickson, D. W. & Lee, S. C. Inducible nitric oxide synthase expression is selectively induced in astrocytes isolated from adult human brain. Brain Res. 813 , 402–405 (1998).",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Walsh, K. A. et al. Antioxidant protection from HIV-1 gp120-induced neuroglial toxicity. J Neuroinflamm 1 , 8 (2004).",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Hirrlinger, J. et al. Split-Cre complementation indicates coincident activity of different genes in vivo. PLoS ONE 4 , e4286 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Hirrlinger, J. et al. Split-CreERT2: temporal control of DNA recombination mediated by split-Cre protein fragment complementation. PLoS ONE 4 , e8354 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Tronche, F., Casanova, E., Turiault, M., Sahly, I. & Kellendonk, C. When reverse genetics meets physiology: the use of site-specific recombinases in mice. FEBS Lett. 529 , 116–121 (2002).",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Wang, X. et al. The EF-1alpha promoter maintains high-level transgene expression from episomal vectors in transfected CHO-K1 cells. J Cell Mol Med. 21 , 3044–3054 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Liu, M. L., Zang, T. & Zhang, C. L. Direct lineage reprogramming reveals disease-specific phenotypes of motor neurons from human ALS patients. Cell Rep. 14 , 115–128 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Seo, S., Lim, J. W., Yellajoshyula, D., Chang, L. W. & Kroll, K. L. Neurogenin and NeuroD direct transcriptional targets and their regulatory enhancers. EMBO J. 26 , 5093–5108 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Berninger, B. et al. Functional properties of neurons derived from in vitro reprogrammed postnatal astroglia. J Neurosci. 27 , 8654–8664 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Hulme, A. J., Maksour, S., St-Clair Glover, M., Miellet, S. & Dottori, M. Making neurons, made easy: the use of Neurogenin-2 in neuronal differentiation. Stem Cell Rep 17 , 14–34 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Hu, X. et al. Region-restrict astrocytes exhibit heterogeneous susceptibility to neuronal reprogramming. Stem Cell Rep 12 , 290–304 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Wang, L. L. et al. Revisiting astrocyte to neuron conversion with lineage tracing in vivo. Cell. 184 , 5465–5481.e16 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Tang, Y., Liu, M. L., Zang, T. & Zhang, C. L. Direct reprogramming rather than iPSC-based reprogramming maintains aging hallmarks in human motor neurons. Front Mol Neurosci. 10 , 359 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Tepper, J. M., Tecuapetla, F., Koos, T. & Ibanez-Sandoval, O. Heterogeneity and diversity of striatal GABAergic interneurons. Front Neuroanat. 4 , 150 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Liu, M. H. et al. Differential neuronal reprogramming induced by NeuroD1 from astrocytes in grey matter versus white matter. Neural Regen Res. 15 , 342–351 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. An, H. et al. Differential cellular tropism of lentivirus and adeno-associated virus in the brain of cynomolgus monkey. Exp Neurobiol. 25 , 48–54 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Park, Y. G. et al. Protection of tissue physicochemical properties using polyfunctional crosslinkers. Nat Biotechnol. 37 , 73–83 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Cho, H. H. et al. Isl1 directly controls a cholinergic neuronal identity in the developing forebrain and spinal cord by forming cell type-specific complexes. PLoS Genet. 10 , e1004280 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Russo, A. et al. Pharmacological evaluation of intravenous delivery of 5-bromodeoxyuridine to patients with brain tumors. Cancer Res. 44 , 1702–1705 (1984).",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Roybon, L. et al. The origin, development and molecular diversity of rodent olfactory bulb glutamatergic neurons distinguished by expression of transcription factor NeuroD1. PLoS ONE 10 , e0128035 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Zhou, H. et al. Glia-to-neuron conversion by CRISPR–CasRx alleviates symptoms of neurological disease in mice. Cell. 181 , 590–603.e16 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Qian, H. et al. Reversing a model of Parkinson’s disease with in situ converted nigral neurons. Nature. 582 , 550–556 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Kijima, K. et al. The acute phase serum zinc concentration is a reliable biomarker for predicting the functional outcome after spinal cord injury. eBioMedicine. 41 , 659–669 (2019).",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1815_CR1",
+   "doi": "10.1016/j.expneurol.2013.12.024",
+   "author": "JM Cregg",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Cregg, J. M. et al. Functional regeneration beyond the glial scar. Exp Neurol. 253, 197–207 (2014)."
+  },
+  {
+   "n": 2,
+   "key": "1815_CR2",
+   "doi": "10.1038/ncomms4338",
+   "author": "Z Su",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Su, Z., Niu, W., Liu, M. L., Zou, Y. & Zhang, C. L. In vivo conversion of astrocytes to neurons in the injured adult spinal cord. Nat Commun. 5, 3338 (2014)."
+  },
+  {
+   "n": 3,
+   "key": "1815_CR3",
+   "doi": "10.1093/neuros/nyw080",
+   "author": "CS Ahuja",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Ahuja, C. S. et al. Traumatic spinal cord injury-repair and regeneration. Neurosurgery 80, S9–S22 (2017)."
+  },
+  {
+   "n": 4,
+   "key": "1815_CR4",
+   "doi": "10.3389/fneur.2019.00282",
+   "author": "A Alizadeh",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Alizadeh, A., Dyck, S. M. & Karimi-Abdolrezaee, S. Traumatic spinal cord injury: an overview of pathophysiology, models and acute injury mechanisms. Front Neurol. 10, 282 (2019)."
+  },
+  {
+   "n": 5,
+   "key": "1815_CR5",
+   "doi": "10.1038/nn.4541",
+   "author": "P Assinck",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Assinck, P., Duncan, G. J., Hilton, B. J., Plemel, J. R. & Tetzlaff, W. Cell transplantation therapy for spinal cord injury. Nat Neurosci. 20, 637–647 (2017)."
+  },
+  {
+   "n": 6,
+   "key": "1815_CR6",
+   "doi": "10.1007/s00018-017-2676-9",
+   "author": "N Nagoshi",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Nagoshi, N. & Okano, H. iPSC-derived neural precursor cells: potential for cell transplantation therapy in spinal cord injury. Cell Mol Life Sci. 75, 989–1000 (2018)."
+  },
+  {
+   "n": 7,
+   "key": "1815_CR7",
+   "doi": "10.1016/j.stemcr.2019.01.003",
+   "author": "JC Yin",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Yin, J. C. et al. Chemical conversion of human fetal astrocytes into neurons through modulation of multiple signaling pathways. Stem Cell Rep 12, 488–501 (2019)."
+  },
+  {
+   "n": 8,
+   "key": "1815_CR8",
+   "doi": "10.1038/nature12586",
+   "author": "M Abad",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Abad, M. et al. Reprogramming in vivo produces teratomas and iPS cells with totipotency features. Nature. 502, 340–345 (2013)."
+  },
+  {
+   "n": 9,
+   "key": "1815_CR9",
+   "doi": "10.1016/j.neuron.2016.08.004",
+   "author": "H Li",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Li, H. & Chen, G. In vivo reprogramming for CNS repair: regenerating neurons from endogenous glial cells. Neuron. 91, 728–738 (2016)."
+  },
+  {
+   "n": 10,
+   "key": "1815_CR10",
+   "doi": "10.1016/j.stem.2015.01.013",
+   "author": "J Xu",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Xu, J., Du, Y. & Deng, H. Direct lineage reprogramming: strategies, mechanisms, and applications. Cell Stem Cell. 16, 119–134 (2015)."
+  },
+  {
+   "n": 11,
+   "key": "1815_CR11",
+   "doi": "10.1016/j.stem.2013.12.001",
+   "author": "Z Guo",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Guo, Z. et al. In vivo direct reprogramming of reactive glial cells into functional neurons after brain injury and in an Alzheimer’s disease model. Cell Stem Cell. 14, 188–202 (2014)."
+  },
+  {
+   "n": 12,
+   "key": "1815_CR12",
+   "doi": "10.1371/journal.pbio.1000373",
+   "author": "C Heinrich",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Heinrich, C. et al. Directing astroglia from the cerebral cortex into subtype specific functional neurons. PLoS Biol. 8, e1000373 (2010)."
+  },
+  {
+   "n": 13,
+   "key": "1815_CR13",
+   "doi": "10.1016/j.neuron.2018.12.010",
+   "author": "T Matsuda",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Matsuda, T. et al. Pioneer factor NeuroD1 rearranges transcriptional and epigenetic profiles to execute microglia-neuron conversion. Neuron. 101, 472–485.e7 (2019)."
+  },
+  {
+   "n": 14,
+   "key": "1815_CR14",
+   "doi": "10.1016/j.cell.2007.11.019",
+   "author": "K Takahashi",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Takahashi, K. et al. Induction of pluripotent stem cells from adult human fibroblasts by defined factors. Cell. 131, 861–872 (2007)."
+  },
+  {
+   "n": 15,
+   "key": "1815_CR15",
+   "doi": "10.1016/j.neuron.2014.10.016",
+   "author": "MB Victor",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Victor, M. B. et al. Generation of human striatal neurons by microRNA-dependent direct conversion of fibroblasts. Neuron. 84, 311–323 (2014)."
+  },
+  {
+   "n": 16,
+   "key": "1815_CR16",
+   "doi": "10.1523/jneurosci.11-12-03685.1991",
+   "author": "BA Barres",
+   "year": "1991",
+   "title": "",
+   "unstructured": "Barres, B. A. New roles for glia. J Neurosci. 11, 3685–3694 (1991)."
+  },
+  {
+   "n": 17,
+   "key": "1815_CR17",
+   "doi": "10.1371/journal.pcbi.1002293",
+   "author": "M De Pitta",
+   "year": "2011",
+   "title": "",
+   "unstructured": "De Pitta, M., Volman, V., Berry, H. & Ben-Jacob, E. A tale of two stories: astrocyte regulation of synaptic depression and facilitation. PLoS Comput Biol. 7, e1002293 (2011)."
+  },
+  {
+   "n": 18,
+   "key": "1815_CR18",
+   "doi": "10.1016/j.neures.2017.11.012",
+   "author": "H Chun",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Chun, H. & Lee, C. J. Reactive astrocytes in Alzheimer’s disease: a double-edged sword. Neurosci Res. 126, 44–52 (2018)."
+  },
+  {
+   "n": 19,
+   "key": "1815_CR19",
+   "doi": "10.1016/j.neures.2017.10.004",
+   "author": "S Okada",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Okada, S., Hara, M., Kobayakawa, K., Matsumoto, Y. & Nakashima, Y. Astrocyte reactivity and astrogliosis after spinal cord injury. Neurosci Res. 126, 39–43 (2018)."
+  },
+  {
+   "n": 20,
+   "key": "1815_CR20",
+   "doi": "10.1038/nature17623",
+   "author": "MA Anderson",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Anderson, M. A. et al. Astrocyte scar formation aids central nervous system axon regeneration. Nature. 532, 195–200 (2016)."
+  },
+  {
+   "n": 21,
+   "key": "1815_CR21",
+   "doi": "10.1016/j.neuron.2013.12.034",
+   "author": "JE Burda",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Burda, J. E. & Sofroniew, M. V. Reactive gliosis and the multicellular response to CNS damage and disease. Neuron. 81, 229–248 (2014)."
+  },
+  {
+   "n": 22,
+   "key": "1815_CR22",
+   "doi": "10.5607/en.2018.27.3.155",
+   "author": "H Chun",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Chun, H. et al. Astrocytic proBDNF and tonic GABA distinguish active versus reactive astrocytes in hippocampus. Exp Neurobiol. 27, 155–170 (2018)."
+  },
+  {
+   "n": 23,
+   "key": "1815_CR23",
+   "doi": "10.1038/s41392-025-02398-2",
+   "author": "HY Lee",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Lee, H. Y. et al. Astrocytic monoamine oxidase B (MAOB)-gamma-aminobutyric acid (GABA) axis as a molecular brake on repair following spinal cord injury. Signal Transduct Target Ther. 10, 295 (2025)."
+  },
+  {
+   "n": 24,
+   "key": "1815_CR24",
+   "doi": "10.1016/j.stemcr.2017.04.013",
+   "author": "R Brulet",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Brulet, R. et al. NEUROD1 instructs neuronal conversion in non-reactive astrocytes. Stem Cell Rep 8, 1506–1515 (2017)."
+  },
+  {
+   "n": 25,
+   "key": "1815_CR25",
+   "doi": "10.1016/j.neuron.2019.08.009",
+   "author": "N Mattugini",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Mattugini, N. et al. Inducing different neuronal subtypes from astrocytes in the injured mouse cerebral cortex. Neuron. 103, 1086–1095.e5 (2019)."
+  },
+  {
+   "n": 26,
+   "key": "1815_CR26",
+   "doi": "10.1523/jneurosci.14-03-01030.1994",
+   "author": "M Brenner",
+   "year": "1994",
+   "title": "",
+   "unstructured": "Brenner, M., Kisseberth, W. C., Su, Y., Besnard, F. & Messing, A. GFAP promoter directs astrocyte-specific expression in transgenic mice. J Neurosci. 14, 1030–1037 (1994)."
+  },
+  {
+   "n": 27,
+   "key": "1815_CR27",
+   "doi": "10.5607/en.2018.27.6.508",
+   "author": "YM Park",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Park, Y. M., Chun, H., Shin, J. I. & Lee, C. J. Astrocyte specificity and coverage of hGFAP-CreERT2 [Tg(GFAP-Cre/ERT2)13Kdmc] mouse line in various brain regions. Exp Neurobiol. 27, 508–525 (2018)."
+  },
+  {
+   "n": 28,
+   "key": "1815_CR28",
+   "doi": "10.1016/j.neuroscience.2009.12.026",
+   "author": "Y Liu",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Liu, Y. et al. Glial fibrillary acidic protein-expressing neural progenitors give rise to immature neurons via early intermediate progenitors expressing both glial fibrillary acidic protein and neuronal markers in the adult hippocampus. Neuroscience. 166, 241–251 (2010)."
+  },
+  {
+   "n": 29,
+   "key": "1815_CR29",
+   "doi": "10.1038/s41467-020-14855-3",
+   "author": "Z Wu",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Wu, Z. et al. Gene therapy conversion of striatal astrocytes into GABAergic neurons in mouse models of Huntington’s disease. Nat Commun. 11, 1105 (2020)."
+  },
+  {
+   "n": 30,
+   "key": "1815_CR30",
+   "doi": "10.1073/pnas.1218497110",
+   "author": "F Bi",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Bi, F. et al. Reactive astrocytes secrete lcn2 to promote neuron death. Proc Natl Acad Sci USA. 110, 4069–4074 (2013)."
+  },
+  {
+   "n": 31,
+   "key": "1815_CR31",
+   "doi": "10.1016/s0006-8993(98)01023-3",
+   "author": "ML Zhao",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Zhao, M. L., Liu, J. S., He, D., Dickson, D. W. & Lee, S. C. Inducible nitric oxide synthase expression is selectively induced in astrocytes isolated from adult human brain. Brain Res. 813, 402–405 (1998)."
+  },
+  {
+   "n": 32,
+   "key": "1815_CR32",
+   "doi": "10.1186/1742-2094-1-8",
+   "author": "KA Walsh",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Walsh, K. A. et al. Antioxidant protection from HIV-1 gp120-induced neuroglial toxicity. J Neuroinflamm 1, 8 (2004)."
+  },
+  {
+   "n": 33,
+   "key": "1815_CR33",
+   "doi": "10.1371/journal.pone.0004286",
+   "author": "J Hirrlinger",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Hirrlinger, J. et al. Split-Cre complementation indicates coincident activity of different genes in vivo. PLoS ONE 4, e4286 (2009)."
+  },
+  {
+   "n": 34,
+   "key": "1815_CR34",
+   "doi": "10.1371/journal.pone.0008354",
+   "author": "J Hirrlinger",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Hirrlinger, J. et al. Split-CreERT2: temporal control of DNA recombination mediated by split-Cre protein fragment complementation. PLoS ONE 4, e8354 (2009)."
+  },
+  {
+   "n": 35,
+   "key": "1815_CR35",
+   "doi": "10.1016/s0014-5793(02)03266-0",
+   "author": "F Tronche",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Tronche, F., Casanova, E., Turiault, M., Sahly, I. & Kellendonk, C. When reverse genetics meets physiology: the use of site-specific recombinases in mice. FEBS Lett. 529, 116–121 (2002)."
+  },
+  {
+   "n": 36,
+   "key": "1815_CR36",
+   "doi": "10.1111/jcmm.13216",
+   "author": "X Wang",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Wang, X. et al. The EF-1alpha promoter maintains high-level transgene expression from episomal vectors in transfected CHO-K1 cells. J Cell Mol Med. 21, 3044–3054 (2017)."
+  },
+  {
+   "n": 37,
+   "key": "1815_CR37",
+   "doi": "10.1016/j.celrep.2015.12.018",
+   "author": "ML Liu",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Liu, M. L., Zang, T. & Zhang, C. L. Direct lineage reprogramming reveals disease-specific phenotypes of motor neurons from human ALS patients. Cell Rep. 14, 115–128 (2016)."
+  },
+  {
+   "n": 38,
+   "key": "1815_CR38",
+   "doi": "10.1038/sj.emboj.7601923",
+   "author": "S Seo",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Seo, S., Lim, J. W., Yellajoshyula, D., Chang, L. W. & Kroll, K. L. Neurogenin and NeuroD direct transcriptional targets and their regulatory enhancers. EMBO J. 26, 5093–5108 (2007)."
+  },
+  {
+   "n": 39,
+   "key": "1815_CR39",
+   "doi": "10.1523/jneurosci.1615-07.2007",
+   "author": "B Berninger",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Berninger, B. et al. Functional properties of neurons derived from in vitro reprogrammed postnatal astroglia. J Neurosci. 27, 8654–8664 (2007)."
+  },
+  {
+   "n": 40,
+   "key": "1815_CR40",
+   "doi": "10.1016/j.stemcr.2021.11.015",
+   "author": "AJ Hulme",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Hulme, A. J., Maksour, S., St-Clair Glover, M., Miellet, S. & Dottori, M. Making neurons, made easy: the use of Neurogenin-2 in neuronal differentiation. Stem Cell Rep 17, 14–34 (2022)."
+  },
+  {
+   "n": 41,
+   "key": "1815_CR41",
+   "doi": "10.1016/j.stemcr.2018.12.017",
+   "author": "X Hu",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Hu, X. et al. Region-restrict astrocytes exhibit heterogeneous susceptibility to neuronal reprogramming. Stem Cell Rep 12, 290–304 (2019)."
+  },
+  {
+   "n": 42,
+   "key": "1815_CR42",
+   "doi": "10.1016/j.cell.2021.09.005",
+   "author": "LL Wang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Wang, L. L. et al. Revisiting astrocyte to neuron conversion with lineage tracing in vivo. Cell. 184, 5465–5481.e16 (2021)."
+  },
+  {
+   "n": 43,
+   "key": "1815_CR43",
+   "doi": "10.3389/fnmol.2017.00359",
+   "author": "Y Tang",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Tang, Y., Liu, M. L., Zang, T. & Zhang, C. L. Direct reprogramming rather than iPSC-based reprogramming maintains aging hallmarks in human motor neurons. Front Mol Neurosci. 10, 359 (2017)."
+  },
+  {
+   "n": 44,
+   "key": "1815_CR44",
+   "doi": "10.3389/fnana.2010.00150",
+   "author": "JM Tepper",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Tepper, J. M., Tecuapetla, F., Koos, T. & Ibanez-Sandoval, O. Heterogeneity and diversity of striatal GABAergic interneurons. Front Neuroanat. 4, 150 (2010)."
+  },
+  {
+   "n": 45,
+   "key": "1815_CR45",
+   "doi": "10.4103/1673-5374.265185",
+   "author": "MH Liu",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Liu, M. H. et al. Differential neuronal reprogramming induced by NeuroD1 from astrocytes in grey matter versus white matter. Neural Regen Res. 15, 342–351 (2020)."
+  },
+  {
+   "n": 46,
+   "key": "1815_CR46",
+   "doi": "10.5607/en.2016.25.1.48",
+   "author": "H An",
+   "year": "2016",
+   "title": "",
+   "unstructured": "An, H. et al. Differential cellular tropism of lentivirus and adeno-associated virus in the brain of cynomolgus monkey. Exp Neurobiol. 25, 48–54 (2016)."
+  },
+  {
+   "n": 47,
+   "key": "1815_CR47",
+   "doi": "10.1038/nbt.4281",
+   "author": "YG Park",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Park, Y. G. et al. Protection of tissue physicochemical properties using polyfunctional crosslinkers. Nat Biotechnol. 37, 73–83 (2019)."
+  },
+  {
+   "n": 48,
+   "key": "1815_CR48",
+   "doi": "10.1371/journal.pgen.1004280",
+   "author": "HH Cho",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Cho, H. H. et al. Isl1 directly controls a cholinergic neuronal identity in the developing forebrain and spinal cord by forming cell type-specific complexes. PLoS Genet. 10, e1004280 (2014)."
+  },
+  {
+   "n": 49,
+   "key": "1815_CR49",
+   "doi": "",
+   "author": "A Russo",
+   "year": "1984",
+   "title": "",
+   "unstructured": "Russo, A. et al. Pharmacological evaluation of intravenous delivery of 5-bromodeoxyuridine to patients with brain tumors. Cancer Res. 44, 1702–1705 (1984)."
+  },
+  {
+   "n": 50,
+   "key": "1815_CR50",
+   "doi": "10.1371/journal.pone.0128035",
+   "author": "L Roybon",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Roybon, L. et al. The origin, development and molecular diversity of rodent olfactory bulb glutamatergic neurons distinguished by expression of transcription factor NeuroD1. PLoS ONE 10, e0128035 (2015)."
+  },
+  {
+   "n": 51,
+   "key": "1815_CR51",
+   "doi": "10.1016/j.cell.2020.03.024",
+   "author": "H Zhou",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Zhou, H. et al. Glia-to-neuron conversion by CRISPR–CasRx alleviates symptoms of neurological disease in mice. Cell. 181, 590–603.e16 (2020)."
+  },
+  {
+   "n": 52,
+   "key": "1815_CR52",
+   "doi": "10.1038/s41586-020-2388-4",
+   "author": "H Qian",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Qian, H. et al. Reversing a model of Parkinson’s disease with in situ converted nigral neurons. Nature. 582, 550–556 (2020)."
+  },
+  {
+   "n": 53,
+   "key": "1815_CR53",
+   "doi": "10.1016/j.ebiom.2019.03.003",
+   "author": "K Kijima",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Kijima, K. et al. The acute phase serum zinc concentration is a reliable biomarker for predicting the functional outcome after spinal cord injury. eBioMedicine. 41, 659–669 (2019)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2138977668",
+   "doi": "10.1016/j.cell.2007.11.019",
+   "title": "Induction of Pluripotent Stem Cells from Adult Human Fibroblasts by Defined Factors",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kazutoshi Takahashi",
+    "Koji Tanabe",
+    "Mari Ohnuki",
+    "Megumi Narita",
+    "Tomoko Ichisaka",
+    "Kiichiro Tomoda",
+    "Shinya Yamanaka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2335534790",
+   "doi": "10.1038/nature17623",
+   "title": "Astrocyte scar formation aids central nervous system axon regeneration",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mark A. Anderson",
+    "Joshua E. Burda",
+    "Yilong Ren",
+    "Yan Ao",
+    "Timothy Mark O’Shea",
+    "Riki Kawaguchi",
+    "Giovanni Coppola",
+    "Baljit S. Khakh",
+    "Timothy J. Deming",
+    "Michael V. Sofroniew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2924590879",
+   "doi": "10.3389/fneur.2019.00282",
+   "title": "Traumatic Spinal Cord Injury: An Overview of Pathophysiology, Models and Acute Injury Mechanisms",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arsalan Alizadeh",
+    "Scott M. Dyck",
+    "Soheila Karimi‐Abdolrezaee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2047585900",
+   "doi": "10.1016/j.neuron.2013.12.034",
+   "title": "Reactive Gliosis and the Multicellular Response to CNS Damage and Disease",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Joshua E. Burda",
+    "Michael V. Sofroniew"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2589856153",
+   "doi": "10.1093/neuros/nyw080",
+   "title": "Traumatic Spinal Cord Injury—Repair and Regeneration",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher S. Ahuja",
+    "Satoshi Nori",
+    "Lindsay Tetreault",
+    "Jefferson R. Wilson",
+    "Brian K. Kwon",
+    "James Shields Harrop",
+    "David Choi",
+    "Michael George Fehlings"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2608611322",
+   "doi": "10.1038/nn.4541",
+   "title": "Cell transplantation therapy for spinal cord injury",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peggy Assinck",
+    "Greg J. Duncan",
+    "Brett J. Hilton",
+    "Jason R. Plemel",
+    "Wolfram Tetzlaff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2089771991",
+   "doi": "10.1016/j.stem.2013.12.001",
+   "title": "In Vivo Direct Reprogramming of Reactive Glial Cells into Functional Neurons after Brain Injury and in an Alzheimer’s Disease Model",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ziyuan Guo",
+    "Lei Zhang",
+    "Zheng Wu",
+    "Yu‐Chen Chen",
+    "Fan Wang",
+    "Gong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095263564",
+   "doi": "10.1016/j.expneurol.2013.12.024",
+   "title": "Functional regeneration beyond the glial scar",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jared M. Cregg",
+    "Marc A. DePaul",
+    "Angela R. Filous",
+    "Bradley T. Lang",
+    "Amanda Phuong Tran",
+    "Jerry Silver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051454588",
+   "doi": "10.1038/nature12586",
+   "title": "Reprogramming in vivo produces teratomas and iPS cells with totipotency features",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "María Abad",
+    "Lluc Mosteiro",
+    "Cristina Pantoja",
+    "Marta Cañamero",
+    "Teresa Rayón",
+    "Inmaculada Ors",
+    "Osvaldo Graña‐Castro",
+    "Diego Megías",
+    "Orlando Domínguez",
+    "Dolores Martínez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009876840",
+   "doi": "10.1371/journal.pbio.1000373",
+   "title": "Directing Astroglia from the Cerebral Cortex into Subtype Specific Functional Neurons",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christophe Heinrich",
+    "Robert Blum",
+    "Sergio Gascón",
+    "Giacomo Masserdotti",
+    "Pratibha Tripathi",
+    "Rodrigo Sánchez",
+    "Steffen Tiedt",
+    "Timm Schroeder",
+    "Magdalena Götz",
+    "Benedikt Berninger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2124659766",
+   "doi": "10.3389/fnana.2010.00150",
+   "title": "Heterogeneity and Diversity of Striatal GABAergic Interneurons",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James M. Tepper",
+    "Fatuel Tecuapetla",
+    "Tibor Z. Koós",
+    "Osvaldo Ibáñez-Sandoval"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1904875888",
+   "doi": "10.1523/jneurosci.14-03-01030.1994",
+   "title": "GFAP promoter directs astrocyte-specific expression in transgenic mice",
+   "year": 1994,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael Brenner",
+    "WC Kisseberth",
+    "Y Su",
+    "François Besnard",
+    "Albee Messing"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1542171240",
+   "doi": "10.1523/jneurosci.11-12-03685.1991",
+   "title": "New roles for glia",
+   "year": 1991,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ben A. Barres"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904533595",
+   "doi": "10.1038/nbt.4281",
+   "title": "Protection of tissue physicochemical properties using polyfunctional crosslinkers",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Young-Gyun Park",
+    "Chang Ho Sohn",
+    "Ritchie Chen",
+    "Margaret G. McCue",
+    "Dae Hee Yun",
+    "Gabrielle T Drummond",
+    "Taeyun Ku",
+    "Nicholas B. Evans",
+    "Hayeon Caitlyn Oak",
+    "Wendy Trieu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2023238436",
+   "doi": "10.1016/j.stem.2015.01.013",
+   "title": "Direct Lineage Reprogramming: Strategies, Mechanisms, and Applications",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jun Xu",
+    "Yuanyuan Du",
+    "Hongkui Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2074131381",
+   "doi": "10.1038/ncomms4338",
+   "title": "In vivo conversion of astrocytes to neurons in the injured adult spinal cord",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Zhida Su",
+    "Wenze Niu",
+    "Meng-Lu Liu",
+    "Yuhua Zou",
+    "Chun‐Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110184849",
+   "doi": "10.1523/jneurosci.1615-07.2007",
+   "title": "Functional Properties of Neurons Derived from In Vitro Reprogrammed Postnatal Astroglia",
+   "year": 2007,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benedikt Berninger",
+    "Marcos R. Costa",
+    "Ursula Koch",
+    "Timm Schroeder",
+    "Bernd Sutor",
+    "Benedikt Grothe",
+    "Magdalena Götz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170485551",
+   "doi": "10.1073/pnas.1218497110",
+   "title": "Reactive astrocytes secrete lcn2 to promote neuron death",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fangfang Bi",
+    "Cao Huang",
+    "Jianbin Tong",
+    "Guang Qiu",
+    "Bo Huang",
+    "Qinxue Wu",
+    "Fang Li",
+    "Zuoshang Xu",
+    "Robert P. Bowser",
+    "Xu‐Gang Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765463353",
+   "doi": "10.1016/j.neures.2017.10.004",
+   "title": "Astrocyte reactivity and astrogliosis after spinal cord injury",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seiji Okada",
+    "Masamitsu Hara",
+    "Kazu Kobayakawa",
+    "Yoshihiro Matsumoto",
+    "Yasuharu Nakashima"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048432879",
+   "doi": "10.1016/j.neuron.2014.10.016",
+   "title": "Generation of Human Striatal Neurons by MicroRNA-Dependent Direct Conversion of Fibroblasts",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matheus B. Victor",
+    "Michelle Richner",
+    "Tracey O. Hermanstyne",
+    "Joseph L. Ransdell",
+    "Courtney A. Sobieski",
+    "Pan‐Yue Deng",
+    "Vitaly A. Klyachko",
+    "Jeanne M. Nerbonne",
+    "Andrew S.J. Yoo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2908648017",
+   "doi": "10.1016/j.neuron.2018.12.010",
+   "title": "Pioneer Factor NeuroD1 Rearranges Transcriptional and Epigenetic Profiles to Execute Microglia-Neuron Conversion",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Taito Matsuda",
+    "Takashi Irie",
+    "Shutaro Katsurabayashi",
+    "Yoshinori Hayashi",
+    "Tatsuya Nagai",
+    "Nobuhiko Hamazaki",
+    "Aliya Mari D. Adefuin",
+    "Fumihito Miura",
+    "Takashi Ito",
+    "Hiroshi Kimurâ"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996090115",
+   "doi": "10.1038/sj.emboj.7601923",
+   "title": "Neurogenin and NeuroD direct transcriptional targets and their regulatory enhancers",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Seongjin Seo",
+    "Jong-Won Lim",
+    "Dhananjay Yellajoshyula",
+    "Li-Wei Chang",
+    "Kristen L. Kroll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3009614145",
+   "doi": "10.1038/s41467-020-14855-3",
+   "title": "Gene therapy conversion of striatal astrocytes into GABAergic neurons in mouse models of Huntington’s disease",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zheng Wu",
+    "Matthew W. Parry",
+    "Xiao-Yi Hou",
+    "Min‐Hui Liu",
+    "Hui Wang",
+    "Rachel E. Cain",
+    "Zi-Fei Pei",
+    "Yu‐Chen Chen",
+    "Zi-Yuan Guo",
+    "Abhijeet Sambangi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2771680129",
+   "doi": "10.1016/j.neures.2017.11.012",
+   "title": "Reactive astrocytes in Alzheimer’s disease: A double-edged sword",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Heejung Chun",
+    "Changjoon Justin Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2512418227",
+   "doi": "10.1016/j.neuron.2016.08.004",
+   "title": "In Vivo Reprogramming for CNS Repair: Regenerating Neurons from Endogenous Glial Cells",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hedong Li",
+    "Gong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2971841027",
+   "doi": "10.1016/j.neuron.2019.08.009",
+   "title": "Inducing Different Neuronal Subtypes from Astrocytes in the Injured Mouse Cerebral Cortex",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Nicola Mattugini",
+    "Riccardo Bocchi",
+    "Volker Scheuß",
+    "Gianluca Luigi Russo",
+    "Olof Torper",
+    "Chu Lan Lao",
+    "Magdalena Götz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765408167",
+   "doi": "10.3389/fnmol.2017.00359",
+   "title": "Direct Reprogramming Rather than iPSC-Based Reprogramming Maintains Aging Hallmarks in Human Motor Neurons",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yu Tang",
+    "Meng-Lu Liu",
+    "Tong Zang",
+    "Chun‐Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2212633910",
+   "doi": "10.1016/j.celrep.2015.12.018",
+   "title": "Direct Lineage Reprogramming Reveals Disease-Specific Phenotypes of Motor Neurons from Human ALS Patients",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Meng-Lu Liu",
+    "Tong Zang",
+    "Chun‐Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911755870",
+   "doi": "10.1016/j.stemcr.2019.01.003",
+   "title": "Chemical Conversion of Human Fetal Astrocytes into Neurons through Modulation of Multiple Signaling Pathways",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiu-Chao Yin",
+    "Lei Zhang",
+    "Ningxin Ma",
+    "Yue Wang",
+    "Grace Lee",
+    "Xiao-Yi Hou",
+    "Zhuo-Fan Lei",
+    "Feng-Yu Zhang",
+    "Feng-Ping Dong",
+    "Gang‐Yi Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2070391037",
+   "doi": "10.1371/journal.pone.0004286",
+   "title": "Split-Cre Complementation Indicates Coincident Activity of Different Genes In Vivo",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johannes Hirrlinger",
+    "Anja Scheller",
+    "Petra G. Hirrlinger",
+    "Beate Kellert",
+    "Wannan Tang",
+    "Michael C. Wehr",
+    "Sandra Goebbels",
+    "Andreas Reichenbach",
+    "Rolf Sprengel",
+    "Moritz J. Rossner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045465808",
+   "doi": "10.1371/journal.pcbi.1002293",
+   "title": "A Tale of Two Stories: Astrocyte Regulation of Synaptic Depression and Facilitation",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maurizio De Pittà",
+    "Vladislav Volman",
+    "Hugues Berry",
+    "Eshel Ben‐Jacob"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1986402939",
+   "doi": "10.1016/j.neuroscience.2009.12.026",
+   "title": "Glial fibrillary acidic protein-expressing neural progenitors give rise to immature neurons via early intermediate progenitors expressing both glial fibrillary acidic protein and neuronal markers in the adult hippocampus",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yisheng Liu",
+    "Takashi Namba",
+    "J. Liu",
+    "Ryusuke Suzuki",
+    "Seiji Shioda",
+    "Tatsunori Seki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079742728",
+   "doi": "10.1371/journal.pgen.1004280",
+   "title": "Isl1 Directly Controls a Cholinergic Neuronal Identity in the Developing Forebrain and Spinal Cord by Forming Cell Type-Specific Complexes",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hyong-Ho Cho",
+    "Francesca Cargnin",
+    "Yujin Kim",
+    "Bora Lee",
+    "Ryuk-Jun Kwon",
+    "Heejin Nam",
+    "Rongkun Shen",
+    "Anthony Paul Barnes",
+    "Jae W. Lee",
+    "Seunghee Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2530331783",
+   "doi": "10.1016/j.celrep.2016.09.038",
+   "title": "The p53 Pathway Controls SOX2-Mediated Reprogramming in the Adult Mouse Spinal Cord",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei-Lei Wang",
+    "Zhida Su",
+    "Wenjiao Tai",
+    "Yuhua Zou",
+    "Xiao‐Ming Xu",
+    "Chun‐Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2613092513",
+   "doi": "10.1016/j.stemcr.2017.04.013",
+   "title": "NEUROD1 Instructs Neuronal Conversion in Non-Reactive Astrocytes",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rebecca Brulet",
+    "Taito Matsuda",
+    "Ling Zhang",
+    "Carlos J. Miranda",
+    "Mauro Giacca",
+    "Brian K. Kaspar",
+    "Kinichi Nakashima",
+    "Jenny Hsieh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2618868280",
+   "doi": "10.1111/jcmm.13216",
+   "title": "The EF‐1α promoter maintains high‐level transgene expression from episomal vectors in transfected CHO‐K1 cells",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiao-Yin Wang",
+    "Zhong-Jie Xu",
+    "Zheng‐Wei Tian",
+    "Xi Zhang",
+    "Danhua Xu",
+    "Qin Li",
+    "Junhe Zhang",
+    "Tianyun Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2764092069",
+   "doi": "10.1007/s00018-017-2676-9",
+   "title": "iPSC-derived neural precursor cells: potential for cell transplantation therapy in spinal cord injury",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Narihito Nagoshi",
+    "Hideyuki Okano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104934285",
+   "doi": "",
+   "title": "Pharmacological evaluation of intravenous delivery of 5-bromodeoxyuridine to patients with brain tumors.",
+   "year": 1984,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Angelo Russo",
+    "Luca Gianni",
+    "Timothy James Kinsella",
+    "Raymond W. Klecker",
+    "Jeanne Jenkins",
+    "Jan Rowland",
+    "Eli J. Glatstein",
+    "James B. Mitchell",
+    "Jerry M. Collins",
+    "Charles Edwin Myers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2975922897",
+   "doi": "10.4103/1673-5374.265185",
+   "title": "Differential neuronal reprogramming induced by NeuroD1 from astrocytes in grey matter versus white matter",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wen Li",
+    "Gong Chen",
+    "Min‐Hui Liu",
+    "Jiajun Zheng",
+    "Yu‐Ge Xu",
+    "Qing He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2759022196",
+   "doi": "10.1186/s13287-017-0658-3",
+   "title": "Direct conversion of human fibroblasts to functional excitatory cortical neurons integrating into human neural networks",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Giedre Miskinyte",
+    "Karthikeyan Devaraju",
+    "Marita Grønning Hansen",
+    "Emanuela Monni",
+    "Daniel Tornero",
+    "Niels‐Bjarne Woods",
+    "Johan Bengzon",
+    "Henrik Ahlenius",
+    "Olle Lindvall",
+    "Zaal Kokaia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911583951",
+   "doi": "10.1016/j.stemcr.2018.12.017",
+   "title": "Region-Restrict Astrocytes Exhibit Heterogeneous Susceptibility to Neuronal Reprogramming",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xin Hu",
+    "Shangyao Qin",
+    "Xiao Huang",
+    "Yimin Yuan",
+    "Zijian Tan",
+    "Yakun Gu",
+    "Xue-Yan Cheng",
+    "Dan Wang",
+    "Xiaofeng Lian",
+    "Cheng He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044546427",
+   "doi": "10.1371/journal.pone.0008354",
+   "title": "Split-CreERT2: Temporal Control of DNA Recombination Mediated by Split-Cre Protein Fragment Complementation",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johannes Hirrlinger",
+    "Robert Pascal Requardt",
+    "Ulrike Winkler",
+    "Franziska Wilhelm",
+    "Christine Schulze",
+    "Petra G. Hirrlinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2884062835",
+   "doi": "10.5607/en.2018.27.3.155",
+   "title": "Astrocytic proBDNF and Tonic GABA Distinguish Active versus Reactive Astrocytes in Hippocampus",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Heejung Chun",
+    "Heeyoung An",
+    "Jiwoon Lim",
+    "Junsung Woo",
+    "Jaekwang Lee",
+    "Hoon Ryu",
+    "Changjoon Justin Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2924294387",
+   "doi": "10.1016/j.ebiom.2019.03.003",
+   "title": "The acute phase serum zinc concentration is a reliable biomarker for predicting the functional outcome after spinal cord injury",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ken Kijima",
+    "Kensuke Kubota",
+    "Masamitsu Hara",
+    "Kazu Kobayakawa",
+    "Kazuya Yokota",
+    "Takeyuki Saito",
+    "Shingo Yoshizaki",
+    "Takeshi Maeda",
+    "Daijiro Konno",
+    "Yoshihiro Matsumoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042691848",
+   "doi": "10.1016/s0006-8993(98)01023-3",
+   "title": "Inducible nitric oxide synthase expression is selectively induced in astrocytes isolated from adult human brain",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Meng‐Liang Zhao",
+    "Judy S. H. Liu",
+    "Deke He",
+    "Dennis W. Dickson",
+    "Sunhee C. Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2003507660",
+   "doi": "10.1016/s0014-5793(02)03266-0",
+   "title": "When reverse genetics meets physiology: the use of site‐specific recombinases in mice",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "François Tronche",
+    "Emilio Casanova",
+    "Marc Turiault",
+    "Iman Sahly",
+    "Christoph Kellendonk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2907810313",
+   "doi": "10.5607/en.2018.27.6.508",
+   "title": "Astrocyte Specificity and Coverage of hGFAP-CreERT2 [Tg(GFAP-Cre/ERT2)13Kdmc] Mouse Line in Various Brain Regions",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yongmin Mason Park",
+    "Heejung Chun",
+    "Jeong Im Shin",
+    "Changjoon Justin Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2134387079",
+   "doi": "10.1186/1742-2094-1-8",
+   "title": "Antioxidant protection from HIV-1 gp120-induced neuroglial toxicity.",
+   "year": 2004,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kimberley A Walsh",
+    "Joseph F. Megyesi",
+    "John Xavier Wilson",
+    "Jeff Crukley",
+    "Victor E. Laubach",
+    "Robert R Hammond"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2287251212",
+   "doi": "10.5607/en.2016.25.1.48",
+   "title": "Differential Cellular Tropism of Lentivirus and Adeno-Associated Virus in the Brain of Cynomolgus Monkey",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Heeyoung An",
+    "Doo‐Wan Cho",
+    "Seung Eun Lee",
+    "Young‐Su Yang",
+    "Su-Cheol Han",
+    "Changjoon Justin Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1726762055",
+   "doi": "10.1371/journal.pone.0128035",
+   "title": "The Origin, Development and Molecular Diversity of Rodent Olfactory Bulb Glutamatergic Neurons Distinguished by Expression of Transcription Factor NeuroD1",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laurent Roybon",
+    "Teresa L. Mastracci",
+    "Joyce Li",
+    "Simon Stott",
+    "Andrew B. Leiter",
+    "Lori Sussel",
+    "Patrik Brundin",
+    "Jiayi Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037521146",
+   "doi": "10.1038/s41586-020-2388-4",
+   "title": "Reversing a model of Parkinson’s disease with in situ converted nigral neurons",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hao Qian",
+    "Xinjiang Kang",
+    "Jing Hu",
+    "Dongyang Zhang",
+    "Zhengyu Liang",
+    "Fan Meng",
+    "Xuan Zhang",
+    "Yuanchao Xue",
+    "Roy Maimon",
+    "Steven F. Dowdy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015411398",
+   "doi": "10.1016/j.cell.2020.03.024",
+   "title": "Glia-to-Neuron Conversion by CRISPR-CasRx Alleviates Symptoms of Neurological Disease in Mice",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Haibo Zhou",
+    "Jinlin Su",
+    "Xinde Hu",
+    "Changyang Zhou",
+    "He Li",
+    "Zhaorong Chen",
+    "Qingquan Xiao",
+    "Bo Wang",
+    "Wenyan Wu",
+    "Yidi Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203538421",
+   "doi": "10.1016/j.cell.2021.09.005",
+   "title": "Revisiting astrocyte to neuron conversion with lineage tracing in vivo",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lei-Lei Wang",
+    "Carolina Serrano",
+    "Xiaoling Zhong",
+    "Shuaipeng Ma",
+    "Yuhua Zou",
+    "Chun‐Li Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200373576",
+   "doi": "10.1016/j.stemcr.2021.11.015",
+   "title": "Making neurons, made easy: The use of Neurogenin-2 in neuronal differentiation",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amy E. Hulme",
+    "Simon Maksour",
+    "Mitchell St Clair‐Glover",
+    "Sara Miellet",
+    "Mirella Dottori"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414106123",
+   "doi": "10.1038/s41392-025-02398-2",
+   "title": "Astrocytic monoamine oxidase B (MAOB)–gamma-aminobutyric acid (GABA) axis as a molecular brake on repair following spinal cord injury",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hye Yeong Lee",
+    "Jung Moo Lee",
+    "Hye-Lan Lee",
+    "Jiyeon Park",
+    "Heeyoung An",
+    "Eun Kyung Park",
+    "Sae Yeon Hwang",
+    "Sol lip Yoon",
+    "Gwang Yong Hwang",
+    "Keung Nyun Kim"
+   ]
+  }
+ ]
+}

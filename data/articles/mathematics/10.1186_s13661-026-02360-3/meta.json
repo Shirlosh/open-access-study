@@ -1,0 +1,934 @@
+{
+ "doi": "10.1186/s13661-026-02360-3",
+ "key": "10.1186_s13661-026-02360-3",
+ "field": "mathematics",
+ "journal": "Boundary Value Problems",
+ "title": "A semi-analytical meshless collocation technique for the distributed-order time-fractional cable equation",
+ "publication_date": "2026-09-15",
+ "authors": [
+  "O. Nikan"
+ ],
+ "openalex_id": "https://openalex.org/W7213326592",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "pdf",
+ "fulltext_source": "https://link.springer.com/content/pdf/10.1186/s13661-026-02360-3.pdf",
+ "words": 5674,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Crossref TDM links: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2360_CR1",
+   "doi": "10.1113/jphysiol.1952.sp004764",
+   "author": "A.L. Hodgkin",
+   "year": "1952",
+   "title": "",
+   "unstructured": "Hodgkin, A.L., Huxley, A.F.: A quantitative description of membrane current and its application to conduction and excitation in nerve. J. Physiol. 117(4), 500–544 (1952)"
+  },
+  {
+   "n": 2,
+   "key": "2360_CR2",
+   "doi": "10.1007/s00366-020-01033-8",
+   "author": "O. Nikan",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Nikan, O., Golbabai, A., Machado, J.T., Nikazad, T.: Numerical approximation of the time fractional cable model arising in neuronal dynamics. Eng. Comput. 38(1), 155–173 (2022)"
+  },
+  {
+   "n": 3,
+   "key": "2360_CR3",
+   "doi": "",
+   "author": "M. Caputo",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Caputo, M.: Distributed order differential equations modelling dielectric induction and diffusion. Fract. Calc. Appl. Anal. 4, 421–442 (2001)"
+  },
+  {
+   "n": 4,
+   "key": "2360_CR4",
+   "doi": "",
+   "author": "M. Caputo",
+   "year": "2003",
+   "title": "",
+   "unstructured": "Caputo, M.: Diffusion with space memory modelled with distributed order space fractional differential equations. Ann. Geophys. 46, 223–234 (2003)"
+  },
+  {
+   "n": 5,
+   "key": "2360_CR5",
+   "doi": "10.1155/2015/590435",
+   "author": "X. Wang",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Wang, X., Liu, F., Chen, X.: Novel second-order accurate implicit numerical methods for the Riesz space distributed-order advection–dispersion equations. Adv. Math. Phys. 2015, 590435 (2015)"
+  },
+  {
+   "n": 6,
+   "key": "2360_CR6",
+   "doi": "10.1093/imamat/hxu015",
+   "author": "H. Ye",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Ye, H., Liu, F., Anh, V., Turner, I.: Numerical analysis for the time distributed-order and Riesz space fractional diffusions on bounded domains. IMA J. Appl. Math. 80(3), 531–540 (2015)"
+  },
+  {
+   "n": 7,
+   "key": "2360_CR7",
+   "doi": "10.1016/j.jhydrol.2011.10.025",
+   "author": "N.H. Sun",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Sun, N.H.: Distributed-order infiltration, absorption and water exchange in mobile and immobile zones of swelling soils. J. Hydrol. 468–469, 1–10 (2012)"
+  },
+  {
+   "n": 8,
+   "key": "2360_CR8",
+   "doi": "10.1016/j.jhydrol.2015.09.033",
+   "author": "N.H. Su",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Su, N.H., Nelson, P.N., Connor, S.: The distributed-order fractional diffusion–wave equation of groundwater flow: theory and application to pumping and slug tests. J. Hydrol. 529, 1262–1273 (2015)"
+  },
+  {
+   "n": 9,
+   "key": "2360_CR9",
+   "doi": "10.1007/s11071-017-3525-y",
+   "author": "A.H. Bhrawy",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Bhrawy, A.H., Zaky, M.A.: Numerical simulation of multi-dimensional distributed-order generalized Schrödinger equations. Nonlinear Dyn. 89, 1415–1432 (2017)"
+  },
+  {
+   "n": 10,
+   "key": "2360_CR10",
+   "doi": "10.1103/physreve.83.031136",
+   "author": "C.H. Eab",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Eab, C.H., Lim, S.C.: Fractional Langevin equations of distributed order. Phys. Rev. E 83(3), 031136 (2011)"
+  },
+  {
+   "n": 11,
+   "key": "2360_CR11",
+   "doi": "10.1016/j.asej.2016.03.007",
+   "author": "H. Aminikhah",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Aminikhah, H., Sheikhani, A.H.R., Rezazadeh, H.: Approximate analytical solutions of distributed-order fractional Riccati differential equation. Ain Shams Eng. J. 9, 581–588 (2018)"
+  },
+  {
+   "n": 12,
+   "key": "2360_CR12",
+   "doi": "10.1016/j.aml.2022.108565",
+   "author": "Z. Yue",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Yue, Z., Jiang, W., Liu, Z., Zhang, B.: A meshless method for solving two-dimensional distributed-order time-fractional cable equation. Appl. Math. Lett. 140, 108565 (2023) https://doi.org/10.1016/j.aml.2022.108565"
+  },
+  {
+   "n": 13,
+   "key": "2360_CR13",
+   "doi": "10.1016/j.enganabound.2023.02.015",
+   "author": "A. Habibirad",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Habibirad, A., Hesameddini, E., Azin, H., Heydari, M.H.: The direct meshless local Petrov–Galerkin technique with its error estimate for distributed-order time fractional cable equation. Eng. Anal. Bound. Elem. 150, 342–352 (2023) https://doi.org/10.1016/j.enganabound.2023.02.015"
+  },
+  {
+   "n": 14,
+   "key": "2360_CR14",
+   "doi": "10.1007/s40314-023-02507-3",
+   "author": "N. Biranvand",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Biranvand, N., Ebrahimijahan, A.: Utilizing differential quadrature-based RBF partition of unity collocation method to simulate distributed-order time fractional cable equation. Comput. Appl. Math. 43(1), 52 (2024). https://doi.org/10.1007/s40314-023-02507-3"
+  },
+  {
+   "n": 15,
+   "key": "2360_CR15",
+   "doi": "10.17512/jamcm.2024.2.08",
+   "author": "N.H. Sweilam",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Sweilam, N.H., Ahmed, S.M., AL-Mekhlafi, S.M.: Two-dimensional distributed order cable equation with non-singular kernel: a nonstandard implicit compact finite difference approach. J. Appl. Math. Comput. Mech. 23(2), 93–104 (2024). https://doi.org/10.17512/jamcm.2024.2.08"
+  },
+  {
+   "n": 16,
+   "key": "2360_CR16",
+   "doi": "10.1007/s11075-024-01913-w",
+   "author": "S. Kosari",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Kosari, S., Xu, P., Shafi, J., Derakhshan, M.: An efficient hybrid numerical approach for solving two-dimensional fractional cable model involving time-fractional operator of distributed order with error analysis. Numer. Algorithms 99(3), 1269–1288 (2025). https://doi.org/10.1007/s11075-024-01913-w"
+  },
+  {
+   "n": 17,
+   "key": "2360_CR17",
+   "doi": "10.1002/mma.10696",
+   "author": "M. Haghi",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Haghi, M., Ilati, M.: A radial basis function–Hermite finite difference method for the two-dimensional distributed-order time-fractional cable equation. Math. Methods Appl. Sci. 48(6), 6573–6585 (2025) https://doi.org/10.1002/mma.10696"
+  },
+  {
+   "n": 18,
+   "key": "2360_CR18",
+   "doi": "10.1080/00207160.2025.2575092",
+   "author": "M. Saffarian",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Saffarian, M., Mohebbi, A.: Numerical solution of 2D distributed-order fractional cable equation on regular and irregular domains based on the spectral element method. Int. J. Comput. Math. 103(4), 735–760 (2026) https://doi.org/10.1080/00207160.2025.2575092"
+  },
+  {
+   "n": 19,
+   "key": "2360_CR19",
+   "doi": "10.1016/j.matcom.2025.11.002",
+   "author": "M.H. Derakhshan",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Derakhshan, M.H., Marasi, H.R., Kumar, P.: A numerical method for the solution of the two-dimensional time-fractional cable equation of distributed-order involving Riesz space-fractional operators. Math. Comput. Simul. 242, 230–243 (2026) https://doi.org/10.1016/j.matcom.2025.11.002"
+  },
+  {
+   "n": 20,
+   "key": "2360_CR20",
+   "doi": "",
+   "author": "C. Milici",
+   "year": "2018",
+   "title": "Introduction to Fractional Differential Equations",
+   "unstructured": "Milici, C., Drăgănescu, G., Machado, J.T.: Introduction to Fractional Differential Equations. Springer, Berlin (2018)"
+  },
+  {
+   "n": 21,
+   "key": "2360_CR21",
+   "doi": "10.22436/jmcs.038.03.01",
+   "author": "Y. Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang, Y., Asif, U., Javed, M.Z., Awan, M.U., Meftah, B., Kashuri, A., Noor, M.A.: Numerical and visual analysis of Maclaurin type inequalities in the setting of generalized fractional calculus and applications. J. Math. Comput. Sci. 38(3), 281–297 (2025)"
+  },
+  {
+   "n": 22,
+   "key": "2360_CR22",
+   "doi": "10.1063/5.0189939",
+   "author": "R. Shahabifar",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Shahabifar, R., Molavi-Arabshahi, M., Nikan, O.: Numerical analysis of COVID-19 model with Caputo fractional order derivative. AIP Adv. 14(3), 035202 (2024) https://doi.org/10.1063/5.0189939"
+  },
+  {
+   "n": 23,
+   "key": "2360_CR23",
+   "doi": "10.1016/j.apnum.2025.12.003",
+   "author": "H. Zhang",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Zhang, H., Li, K., Qiu, W.: Two ADI compact difference methods for variable-exponent diffusion wave equations. Appl. Numer. Math. 222, 68–86 (2026) https://doi.org/10.1016/j.apnum.2025.12.003"
+  },
+  {
+   "n": 24,
+   "key": "2360_CR24",
+   "doi": "10.1007/s40314-018-0706-3",
+   "author": "K. Shah",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Shah, K., Akram, M.: Numerical treatment of non-integer order partial differential equations by omitting discretization of data. Comput. Appl. Math. 37(5), 6700–6718 (2018)"
+  },
+  {
+   "n": 25,
+   "key": "2360_CR25",
+   "doi": "10.1155/2017/1535826",
+   "author": "Y. Li",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Li, Y., Shah, K.: Numerical solutions of coupled systems of fractional order partial differential equations. Adv. Math. Phys. 2017, 1535826 (2017)"
+  },
+  {
+   "n": 26,
+   "key": "2360_CR26",
+   "doi": "10.1007/s10915-025-03080-z",
+   "author": "W. Qiu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Qiu, W., Zheng, X.: Numerical analysis of high-order methods for variable-exponent fractional diffusion-wave equation. J. Sci. Comput. 105(2), 53 (2025)"
+  },
+  {
+   "n": 27,
+   "key": "2360_CR27",
+   "doi": "10.1155/2021/4640467",
+   "author": "K.R. Kamran",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kamran, K.R., Rahmat, G., Shah, K.: On the numerical approximation of three-dimensional time fractional convection-diffusion equations. Math. Probl. Eng. 2021, 4640467 (2021)"
+  },
+  {
+   "n": 28,
+   "key": "2360_CR28",
+   "doi": "10.22436/jmcs.034.03.02",
+   "author": "S. Ahmed",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ahmed, S., Jahan, S., Nisar, K.S.: Haar wavelet based numerical technique for the solutions of fractional advection diffusion equations. J. Math. Comput. Sci. 34(3), 217–233 (2024)"
+  },
+  {
+   "n": 29,
+   "key": "2360_CR29",
+   "doi": "10.1016/j.apm.2017.04.015",
+   "author": "I. Siraj-ul-Islam Ahmad",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Siraj-ul-Islam Ahmad, I.: Local meshless method for PDEs arising from models of wound healing. Appl. Math. Model. 48, 688–710 (2017). https://doi.org/10.1016/j.apm.2017.04.015"
+  },
+  {
+   "n": 30,
+   "key": "2360_CR30",
+   "doi": "10.1007/s12190-025-02379-2",
+   "author": "M. Abbaszadeh",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Abbaszadeh, M., Dehghan, M.: Error estimate of virtual element approximation for loaded time-fractional Hallaire’s equation. J. Appl. Math. Comput. 71(3), 4475–4502 (2025)"
+  },
+  {
+   "n": 31,
+   "key": "2360_CR31",
+   "doi": "10.1016/j.enganabound.2022.11.003",
+   "author": "Z. Avazzadeh",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Avazzadeh, Z., Nikan, O., Nguyen, A.T., Nguyen, V.T.: A localized hybrid kernel meshless technique for solving the fractional Rayleigh–Stokes problem for an edge in a viscoelastic fluid. Eng. Anal. Bound. Elem. 146, 695–705 (2023)"
+  },
+  {
+   "n": 32,
+   "key": "2360_CR32",
+   "doi": "10.1016/j.enganabound.2020.01.017",
+   "author": "M. Radmanesh",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Radmanesh, M., Ebadi, M.: A local mesh-less collocation method for solving a class of time-dependent fractional integral equations: 2D fractional evolution equation. Eng. Anal. Bound. Elem. 113, 372–381 (2020)"
+  },
+  {
+   "n": 33,
+   "key": "2360_CR33",
+   "doi": "10.1007/s11071-019-05160-w",
+   "author": "O. Nikan",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Nikan, O., Tenreiro Machado, J., Golbabai, A., Nikazad, T.: Numerical investigation of the nonlinear modified anomalous diffusion process. Nonlinear Dyn. 97(4), 2757–2775 (2019)"
+  },
+  {
+   "n": 34,
+   "key": "2360_CR34",
+   "doi": "10.3390/sym12071195",
+   "author": "I. Ahmad",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Ahmad, I., Ahmad, H., Thounthong, P., Chu, Y.-M., Cesarano, C.: Solution of multi-term time-fractional PDE models arising in mathematical biology and physics by local meshless method. Symmetry 12(7), 1195 (2020)"
+  },
+  {
+   "n": 35,
+   "key": "2360_CR35",
+   "doi": "10.1515/phys-2020-0222",
+   "author": "J.-F. Li",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Li, J.-F., Ahmad, I., Ahmad, H., Shah, D., Chu, Y.-M., Thounthong, P., Ayaz, M.: Numerical solution of two-term time-fractional PDE models arising in mathematical physics using local meshless method. Open Phys. 18(1), 1063–1072 (2020)"
+  },
+  {
+   "n": 36,
+   "key": "2360_CR36",
+   "doi": "10.1016/j.jocs.2025.102610",
+   "author": "O. Nikan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Nikan, O., Rashidinia, J., Jafari, H.: An improved local radial basis function method for pricing options under the time-fractional Black-Scholes model. J. Comput. Sci. 89, 102610 (2025)"
+  },
+  {
+   "n": 37,
+   "key": "2360_CR37",
+   "doi": "10.1007/s11075-019-00866-9",
+   "author": "A. Kumar",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kumar, A., Bhardwaj, A.: A local meshless method for time fractional nonlinear diffusion wave equation. Numer. Algorithms 85(4), 1311–1334 (2020)"
+  },
+  {
+   "n": 38,
+   "key": "2360_CR38",
+   "doi": "10.1016/j.enganabound.2023.05.015",
+   "author": "F. Safari",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Safari, F.: An accurate RBF-based meshless technique for the inverse multi-term time-fractional integro-differential equation. Eng. Anal. Bound. Elem. 153, 116–125 (2023)"
+  },
+  {
+   "n": 39,
+   "key": "2360_CR39",
+   "doi": "10.3390/math10214008",
+   "author": "F. Safari",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Safari, F., Tong, Q., Tang, Z., Lu, J.: A meshfree approach for solving fractional Galilei invariant advection–diffusion equation through weighted–shifted Grünwald operator. Mathematics 10(21), 4008 (2022)"
+  },
+  {
+   "n": 40,
+   "key": "2360_CR40",
+   "doi": "10.1007/s00366-019-00861-7",
+   "author": "M. Abbaszadeh",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Abbaszadeh, M., Dehghan, M.: Meshless upwind local radial basis function-finite difference technique to simulate the time-fractional distributed-order advection–diffusion equation. Eng. Comput. 37(2), 873–889 (2021)"
+  },
+  {
+   "n": 41,
+   "key": "2360_CR41",
+   "doi": "10.1007/978-3-540-71041-7",
+   "author": "J. Shen",
+   "year": "2011",
+   "title": "Spectral Methods: Algorithms, Analysis and Applications",
+   "unstructured": "Shen, J., Tang, T., Wang, L.-L.: Spectral Methods: Algorithms, Analysis and Applications, vol. 41. Springer, Berlin (2011)"
+  },
+  {
+   "n": 42,
+   "key": "2360_CR42",
+   "doi": "",
+   "author": "A. Quarteroni",
+   "year": "2008",
+   "title": "Numerical Approximation of Partial Differential Equations",
+   "unstructured": "Quarteroni, A., Valli, A.: Numerical Approximation of Partial Differential Equations, vol. 23. Springer, Berlin (2008)"
+  },
+  {
+   "n": 43,
+   "key": "2360_CR43",
+   "doi": "10.1016/j.jcp.2014.08.012",
+   "author": "Z. Wang",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Wang, Z., Vong, S.: Compact difference schemes for the modified anomalous fractional sub-diffusion equation and the fractional diffusion-wave equation. J. Comput. Phys. 277, 1–15 (2014)"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1985940938",
+   "doi": "10.1113/jphysiol.1952.sp004764",
+   "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+   "year": 1952,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alan Lloyd Hodgkin",
+    "Andrew Fielding Huxley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4253937035",
+   "doi": "10.1007/978-3-540-71041-7",
+   "title": "Spectral Methods: Algorithms, Analysis and Applications",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jie Shen",
+    "Tao Tang",
+    "Li-Lian Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2086512227",
+   "doi": "10.1016/j.jcp.2014.08.012",
+   "title": "Compact difference schemes for the modified anomalous fractional sub-diffusion equation and the fractional diffusion-wave equation",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhibo Wang",
+    "Seakweng Vong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3042974430",
+   "doi": "10.3390/sym12071195",
+   "title": "Solution of Multi-Term Time-Fractional PDE Models Arising in Mathematical Biology and Physics by Local Meshless Method",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Imtiaz Ahmad",
+    "Hijaz Ahmad",
+    "Phatiphat Thounthong",
+    "Yu‐Ming Chu",
+    "Clemente Cesarano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410465750",
+   "doi": "10.1016/j.jocs.2025.102610",
+   "title": "An improved local radial basis function method for pricing options under the time-fractional Black–Scholes model",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "O. Nikan",
+    "Jalil Rashidinia",
+    "Hossein Jafari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1545737311",
+   "doi": "10.1093/imamat/hxu015",
+   "title": "Numerical analysis for the time distributed-order and Riesz space fractional diffusions on bounded domains",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "H. Ye",
+    "Fawang Liu",
+    "Vo Anh",
+    "Ian Turner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2978937473",
+   "doi": "10.1007/s00366-019-00861-7",
+   "title": "Meshless upwind local radial basis function-finite difference technique to simulate the time- fractional distributed-order advection–diffusion equation",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mostafa Abbaszadeh",
+    "Mehdi Dehghan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1577190993",
+   "doi": "10.4401/ag-3395",
+   "title": "Diffusion with space memory modelled with distributed order space fractional differential equations",
+   "year": 2003,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Michèle Caputo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979587628",
+   "doi": "10.1016/j.jhydrol.2011.10.025",
+   "title": "Toward calibration of regional groundwater models using GRACE data",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexander Y. Sun",
+    "Ronald Green",
+    "Sean Claude Swenson",
+    "Matthew Rodell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2037422518",
+   "doi": "10.1103/physreve.83.031136",
+   "title": "Fractional Langevin equations of distributed order",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chai Hok Eab",
+    "Sungbin Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2173574260",
+   "doi": "10.1155/2015/590435",
+   "title": "Novel Second-Order Accurate Implicit Numerical Methods for the Riesz Space Distributed-Order Advection-Dispersion Equations",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "X. Wang",
+    "Fawang Liu",
+    "Xiaomei Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2190156937",
+   "doi": "10.1016/j.jhydrol.2015.09.033",
+   "title": "The distributed-order fractional diffusion-wave equation of groundwater flow: Theory and application to pumping and slug tests",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ninghu Su",
+    "Paul Netelenbos Nelson",
+    "Sarah Connor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309731561",
+   "doi": "10.1016/j.enganabound.2022.11.003",
+   "title": "A localized hybrid kernel meshless technique for solving the fractional Rayleigh–Stokes problem for an edge in a viscoelastic fluid",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zakieh Avazzadeh",
+    "O. Nikan",
+    "Anh Tuan Nguyen",
+    "Van Tien Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376870336",
+   "doi": "10.1016/j.enganabound.2023.05.015",
+   "title": "An accurate RBF–based meshless technique for the inverse multi-term time-fractional integro-differential equation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Farzaneh Safari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401667274",
+   "doi": "10.1007/s11075-024-01913-w",
+   "title": "An efficient hybrid numerical approach for solving two-dimensional fractional cable model involving time-fractional operator of distributed order with error analysis",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Saeed Kosari",
+    "Peng Xu",
+    "Jana Shafi",
+    "Mohammad Hossein Derakhshan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414777830",
+   "doi": "10.1007/s10915-025-03080-z",
+   "title": "Numerical analysis of high-order methods for variable-exponent fractional diffusion-wave equation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wenlin Qiu",
+    "Xiangcheng Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2606733527",
+   "doi": "10.1007/s11071-017-3525-y",
+   "title": "Numerical simulation of multi-dimensional distributed-order generalized Schrödinger equations",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ali H Bhrawy",
+    "Mahmoud A. Zaky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3029404725",
+   "doi": "10.1007/s00366-020-01033-8",
+   "title": "Numerical approximation of the time fractional cable model arising in neuronal dynamics",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "O. Nikan",
+    "Ahmad Golbabai",
+    "J. A. Tenreiro Machado",
+    "Touraj Nikazad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3120667890",
+   "doi": "10.1515/phys-2020-0222",
+   "title": "Numerical solution of two-term time-fractional PDE models arising in mathematical physics using local meshless method",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junfeng Li",
+    "Imtiaz Ahmad",
+    "Hijaz Ahmad",
+    "Dawood Shah",
+    "Yu‐Ming Chu",
+    "Phatiphat Thounthong",
+    "Muhammad Ayaz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393157161",
+   "doi": "10.22436/jmcs.034.03.02",
+   "title": "Haar wavelet based numerical technique for the solutions of fractional advection diffusion equations",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "S.G. Ahmed",
+    "Shah Md Sarwer Jahan",
+    "Kottakkaran Sooppy Nisar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2607070827",
+   "doi": "10.1016/j.apm.2017.04.015",
+   "title": "Local meshless method for PDEs arising from models of wound healing",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sirajul Islam",
+    "Imtiaz Ahmad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2966084370",
+   "doi": "10.1007/s11071-019-05160-w",
+   "title": "Numerical investigation of the nonlinear modified anomalous diffusion process",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "O. Nikan",
+    "J. A. Tenreiro Machado",
+    "Ahmad Golbabai",
+    "Touraj Nikazad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406810836",
+   "doi": "10.1002/mma.10696",
+   "title": "A Radial Basis Function‐Hermite Finite Difference Method for the Two‐Dimensional Distributed‐Order Time‐Fractional Cable Equation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Majid Haghi",
+    "Mohammad Ilati"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2997778887",
+   "doi": "10.1007/s11075-019-00866-9",
+   "title": "A local meshless method for time fractional nonlinear diffusion wave equation",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alpesh Kumar",
+    "Akanksha Bhardwaj"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3005792479",
+   "doi": "10.1016/j.enganabound.2020.01.017",
+   "title": "A local mesh-less collocation method for solving a class of time-dependent fractional integral equations: 2D fractional evolution equation",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mehdi Radmanesh",
+    "Mohammad Javad Ebadi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2346396804",
+   "doi": "10.1016/j.asej.2016.03.007",
+   "title": "Approximate analytical solutions of distributed order fractional Riccati differential equation",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hossein Aminikhah",
+    "A. H. Refahi Sheikhani",
+    "Hadi Rezazadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204096462",
+   "doi": "10.1155/2021/4640467",
+   "title": "On the Numerical Approximation of Three-Dimensional Time Fractional Convection-Diffusion Equations",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kamran Kamran",
+    "Raheel Kamal",
+    "Gul Rahmat",
+    "Kamal Shah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392363816",
+   "doi": "10.1063/5.0189939",
+   "title": "Numerical analysis of COVID-19 model with Caputo fractional order derivative",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Reza Shahabifar",
+    "Mahboubeh Molavi‐Arabshahi",
+    "O. Nikan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407296580",
+   "doi": "10.1007/s12190-025-02379-2",
+   "title": "Error estimate of virtual element approximation for loaded time-fractional Hallaire’s equation",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mostafa Abbaszadeh",
+    "Mehdi Dehghan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117244205",
+   "doi": "10.1016/j.apnum.2025.12.003",
+   "title": "Two ADI compact difference methods for variable-exponent diffusion wave equations",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hao Zhang",
+    "Kexin Li",
+    "Wenlin Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2892066973",
+   "doi": "10.1007/s40314-018-0706-3",
+   "title": "Numerical treatment of non-integer order partial differential equations by omitting discretization of data",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kamal Shah",
+    "Mohammad Akram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321354497",
+   "doi": "10.1016/j.enganabound.2023.02.015",
+   "title": "The direct meshless local Petrov–Galerkin technique with its error estimate for distributed-order time fractional Cable equation",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ali Habibirad",
+    "Esmail Hesameddini",
+    "Hadis Azin",
+    "Mohammad Heydari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4307941318",
+   "doi": "10.3390/math10214008",
+   "title": "A Meshfree Approach for Solving Fractional Galilei Invariant Advection–Diffusion Equation through Weighted–Shifted Grünwald Operator",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Farzaneh Safari",
+    "Qingshan Tong",
+    "Zhen Tang",
+    "Jun Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390822120",
+   "doi": "10.1007/s40314-023-02507-3",
+   "title": "Utilizing differential quadrature-based RBF partition of unity collocation method to simulate distributed-order time fractional Cable equation",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nader Biranvand",
+    "Ali Ebrahimijahan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2754835566",
+   "doi": "10.1155/2017/1535826",
+   "title": "Numerical Solutions of Coupled Systems of Fractional Order Partial Differential Equations",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongjin Li",
+    "Kamal Shah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415560057",
+   "doi": "10.1080/00207160.2025.2575092",
+   "title": "Numerical solution of 2D distributed-order fractional cable equation on regular and irregular domains based on the spectral element method",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marziyeh Saffarian",
+    "Akbar Mohebbi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416091733",
+   "doi": "10.1016/j.matcom.2025.11.002",
+   "title": "A numerical method for the solution of the two-dimensional time-fractional cable equation of distributed-order involving Riesz space-fractional operators",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mohammad Hossein Derakhshan",
+    "H. R. Marasi",
+    "Pushpendra Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399754254",
+   "doi": "10.17512/jamcm.2024.2.08",
+   "title": "Two-dimensional distributed order Cable equation with non-singular kernel: A nonstandard implicit compact finite difference approach",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nasser Hassan Sweilam",
+    "Shimaa M. Ahmed",
+    "Seham Mahyoub Al-Mekhlafi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313400225",
+   "doi": "10.1016/j.aml.2022.108565",
+   "title": "A meshless method for solving two-dimensional distributed-order time-fractional cable equation",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zihan Yue",
+    "Wei Jiang",
+    "Zhuoyue Liu",
+    "Biao Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405358186",
+   "doi": "10.22436/jmcs.038.03.01",
+   "title": "Numerical and visual analysis of Maclaurin type inequalities in the setting of generalized fractional calculus and applications",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yang Wang",
+    "Usama Asif",
+    "Muhammad Zakria Javed",
+    "Muhammad Uzair Awan",
+    "Badreddine Meftah",
+    "Artion Kashuri",
+    "M. A. Noor"
+   ]
+  }
+ ]
+}

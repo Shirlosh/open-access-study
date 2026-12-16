@@ -1,0 +1,703 @@
+{
+ "doi": "10.33205/cma.1889392",
+ "key": "10.33205_cma.1889392",
+ "field": "mathematics",
+ "journal": "Constructive Mathematical Analysis",
+ "title": "Numerical stability of branched continued fraction expansions of Appell functions $F_2$ and their ratios in special cases",
+ "publication_date": "2026-10-20",
+ "authors": [
+  "Roman Dmytryshyn"
+ ],
+ "openalex_id": "https://openalex.org/W7223043001",
+ "publisher": "Constructive Mathematical Analysis",
+ "fulltext": "pdf",
+ "fulltext_source": "https://dergipark.org.tr/en/download/article-file/5719550",
+ "words": 6013,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: HTTP 429 (OpenAlex daily budget used up? run again later)",
+  "Crossref TDM links: publisher registers no text-mining link in Crossref",
+  "OpenAlex OA PDF: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "ref1",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Abramowitz and I. A. Stegun: Handbook of mathematical functions with formulas, graphs and mathematical tables, U.S. Government Printing Office, NBS, Washington (1964)."
+  },
+  {
+   "n": 2,
+   "key": "ref2",
+   "doi": "10.33205/cma.1817224",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ö. Acar: Uniqueness of fixed points for contractions on perturbed metric spaces associated with directed graphs, Constr. Math. Anal., 8 (2025), 49–56."
+  },
+  {
+   "n": 3,
+   "key": "ref3",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Antonova, C. Cesarano, R. Dmytryshyn and S. Sharyn: An approximation to Appell's hypergeometric function $F_2$ by branched continued fraction, Dolomites Res. Notes Approx., 17 (1) (2024), 22–31."
+  },
+  {
+   "n": 4,
+   "key": "ref4",
+   "doi": "10.33205/cma.1243021",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "T. Antonova, R. Dmytryshyn and S. Sharyn: Branched continued fraction representations of ratios of Horn's confluent function $\\mathrm{H}_6$, Constr. Math. Anal., 6 (1) (2023), 22–37."
+  },
+  {
+   "n": 5,
+   "key": "ref5",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Appell and J. Kampé de Fériet: Fonction hypergéométriques et hypersphériques: polynômes d'Hermite, Gauthier-Villars at Cie, Paris (1926)."
+  },
+  {
+   "n": 6,
+   "key": "ref6",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "P. Appell: Sur les séries hypergéométriques de deux variables et sur des équations différentielles linéaires aux dérivées partielles, C. R. Acad. Sci. Paris, 90 (1880), 296–298, 731–734."
+  },
+  {
+   "n": 7,
+   "key": "ref7",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "G. B. Arfken, H. J. Weber and F. E. Harris: Mathematical Methods for Physicists, Academic Press, Cambridge 2012."
+  },
+  {
+   "n": 8,
+   "key": "ref8",
+   "doi": "10.1007/bf01098839",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. I. Bodnar: Expansion of a ratio of hypergeometric functions of two variables in branching continued fractions, J. Math. Sci., 64 (32) (1993), 1155–1158."
+  },
+  {
+   "n": 9,
+   "key": "ref9",
+   "doi": "10.1007/bf02433965",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "D. I. Bodnar: Multidimensional C-fractions, J. Math. Sci., 90 (5) (1998), 2352–2359."
+  },
+  {
+   "n": 10,
+   "key": "ref10",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. A. M. Cuyt, V. Petersen, B. Verdonk, H. Waadeland and W. B. Jones: Handbook of Continued Fractions for Special Functions, Springer, Dordrecht (2008)."
+  },
+  {
+   "n": 11,
+   "key": "ref11",
+   "doi": "10.30970/ms.64.2.133-143",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. V. Dmytryshyn, C. Cesarano, O. Kondur and I.-A. Lutsiv: On the numerical stability of the branched continued fraction expansion of the ratio $H_4(a,d+1;c,d;\\mathbf{z})/H_4(a,d+2;C,d+1;\\mathbf{z})$, Mat. Stud., 64 (2) (2025), 133–143."
+  },
+  {
+   "n": 12,
+   "key": "ref12",
+   "doi": "10.3390/sym17091442",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Dmytryshyn and V. Hladun: On the sets of stability to perturbations of some continued fraction with applications, Symmetry, 17 (9) (2025), 1442."
+  },
+  {
+   "n": 13,
+   "key": "ref13",
+   "doi": "10.15330/jpnu.13.2.181-197",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "M. Dmytryshyn, T. Goran and M. Danyliuk: Sheep farming in Ukraine: financial, economic, managerial and socio-cultural aspects of sustainable development, J. Vasyl Stefanyk Precarpathian Natl. Univ., 13 (2) (2026), 181–197."
+  },
+  {
+   "n": 14,
+   "key": "ref14",
+   "doi": "10.33205/cma.1545452",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn, T. Antonova and M. Dmytryshyn: On the analytic extension of the Horn's confluent function $\\mathrm{H}_6$ on domain in the space $\\mathbb{C}^2$, Constr. Math. Anal., 7 (2024), 11–26."
+  },
+  {
+   "n": 15,
+   "key": "ref15",
+   "doi": "10.30970/ms.61.1.51-60",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn, C. Cesarano, I.-A. Lutsiv and M. Dmytryshyn: Numerical stability of the branched continued fraction expansion of Horn's hypergeometric function $H_4$, Mat. Stud., 61 (1) (2024), 51–60."
+  },
+  {
+   "n": 16,
+   "key": "ref16",
+   "doi": "10.3390/sym16020220",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn and V. Goran: On the analytic extension of Lauricella–Saran's hypergeometric function $F_K$ to symmetric domains, Symmetry, 16 (2) (2024), 220."
+  },
+  {
+   "n": 17,
+   "key": "ref17",
+   "doi": "10.15330/cmp.16.1.32-39",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn, I.-A. Lutsiv and M. Dmytryshyn: On the analytic extension of the Horn's hypergeometric function $H_4$, Carpathian Math. Publ. 16 (1) (2024), 32–39."
+  },
+  {
+   "n": 18,
+   "key": "ref18",
+   "doi": "10.3390/sym16111480",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn: On the analytic continuation of Appell's hypergeometric function $F_2$ to some symmetric domains in the space $\\mathbb{C}^2$, Symmetry, 16 (11) (2024), 1480."
+  },
+  {
+   "n": 19,
+   "key": "ref19",
+   "doi": "10.3390/sym17081204",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R. Dmytryshyn: Truncation error bounds for branched continued fraction expansions of some Appell's hypergeometric functions $F_2$, Symmetry, 17 (8) (2025), 1204."
+  },
+  {
+   "n": 20,
+   "key": "ref20",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N. Droniuk: Expansion some functions into branched continued fractions, In: Second scientific conference of young mathematicians of Ukraine, Naukova Dumka, Kyiv (1966), 185–189."
+  },
+  {
+   "n": 21,
+   "key": "ref21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "A. Erdélyi, W. Magnus, F. Oberhettinger and F. G. Tricomi: Higher Transcendental Functions, McGraw-Hill Book Co., New York 1 (1953)."
+  },
+  {
+   "n": 22,
+   "key": "ref22",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "H. Exton: Multiple Hypergeometric Functions and Applications, Halsted Press, Chichester (1976)."
+  },
+  {
+   "n": 23,
+   "key": "ref23",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "C. F. Gauss: Disquisitiones generales circa seriem infinitam $1+\\frac{\\alpha\\beta}{1\\cdot\\gamma}x+\\frac{\\alpha(\\alpha+1)\\beta(\\beta+1)}{1\\cdot2\\cdot\\gamma(\\gamma+1)}xx+\\frac{\\alpha(\\alpha+1)(\\alpha+2)\\beta(\\beta+1)(\\beta+2)}{1\\cdot2\\cdot3\\cdot\\gamma(\\gamma+1)(\\gamma+3)}x^3+$etc, In Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores, Classis Mathematicae (1812), H. Dieterich, Gottingae, 2 (1813), 3–46."
+  },
+  {
+   "n": 24,
+   "key": "ref24",
+   "doi": "10.3390/fractalfract10040225",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "L.-J. Guo and M.-J. Luo: Erdélyi-type integrals for $F_K$ function and their $q$-analogues, Fractal Fract. 10 (4) (2026), 225."
+  },
+  {
+   "n": 25,
+   "key": "ref25",
+   "doi": "10.23939/mmc2024.04.1152",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. R. Hladun, M. V. Dmytryshyn, V. V. Kravtsiv and R. S. Rusyn: Numerical stability of the branched continued fraction expansions of the ratios of Horn's confluent hypergeometric functions $\\mathrm{H}_{6}$, Math. Model. Comput., 11 (4) (2024), 1152–1166."
+  },
+  {
+   "n": 26,
+   "key": "ref26",
+   "doi": "10.15330/cmp.17.2.565-578",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. R. Hladun and M. V. Dmytryshyn: On the stability to perturbations of Stieltjes continued fractions with complex elements, Carpathian Math. Publ., 17 (2) (2025), 565–578."
+  },
+  {
+   "n": 27,
+   "key": "ref27",
+   "doi": "10.15421/242525",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. Hladun and M. Dmytryshyn: Stability to perturbations of continued fraction approximants and applications, Res. Math., 33 (3) (2025), 23–42."
+  },
+  {
+   "n": 28,
+   "key": "ref28",
+   "doi": "10.23939/mmc2022.03.767",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. R. Hladun, N. P. Hoyenko, O. S. Manzij and L. Ventyk: On convergence of function $F_4(1,2;2,2;z_1,z_2)$ expansion into a branched continued fraction, Math. Model. Comput., 9 (3) (2022), 767–778."
+  },
+  {
+   "n": 29,
+   "key": "ref29",
+   "doi": "10.30970/ms.62.2.168-183",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. Hladun, V. Kravtsiv, M. Dmytryshyn and R. Rusyn: On numerical stability of continued fractions, Mat. Studii, 62 (2) (2024), 168–183."
+  },
+  {
+   "n": 30,
+   "key": "ref30",
+   "doi": "10.15421/242405",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "V. Hladun, R. Rusyn and M. Dmytryshyn: On the analytic extension of three ratios of Horn's confluent hypergeometric function $\\mathrm{H}_7$, Res. Math., 32 (1) (2024), 60–70."
+  },
+  {
+   "n": 31,
+   "key": "ref31",
+   "doi": "10.2298/fil2522867k",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "K. Kanata, M. S. Aksoya and S. E. Özkan: Stancu-Jakimovski-Leviatan operators involving confluent appell polynomials, Filomat, 39 (22) (2025), 7867–7876."
+  },
+  {
+   "n": 32,
+   "key": "ref32",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "B. P. Lathi and Z. Ding: Modern Digital and Analog Communication Systems, Oxford University Press, New York (1998)."
+  },
+  {
+   "n": 33,
+   "key": "ref33",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. S. Manzii: Investigation of expansion of the ratio of Appel hypergeometric functions $F_3$ into a branching continued fraction, In Approximation Theory and Its Applications, Proc. of Institute of Mathematics of NAS of Ukraine, Institute of Mathematics of NAS of Ukraine, Kyiv, 31 (2000), 344–353."
+  },
+  {
+   "n": 34,
+   "key": "ref34",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "N. P. Molnar and O. S. Manzii: Expansions of the hypergeometric functions Appell $F_1$ and Lauricella $F_D^{(N)}$ into branched continued fractions, Visn. Lviv Univ., Ser. Mech.-Mat., 47 (1997), 17–26."
+  },
+  {
+   "n": 35,
+   "key": "ref35",
+   "doi": "10.1007/978-3-319-76526-6_12",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. M. Muller, N. Brisebarre, F. De Dinechin, C. P. Jeannerod, V. Lefevre, G. Melquiond and S. Torres: Handbook of floating-point arithmetic, Birkhäuser, Cham (2018)."
+  },
+  {
+   "n": 36,
+   "key": "ref36",
+   "doi": "10.64700/mmm.52",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "I. Nyzhnyk, R. Dmytryshyn and T. Antonova: On branched continued fraction expansions of hypergeometric functions $F_M$ and their ratios, Modern Math. Methods, 3 (1) (2025), 1–13."
+  },
+  {
+   "n": 37,
+   "key": "ref37",
+   "doi": "10.1007/978-1-4757-5443-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "J. B. Seaborn: Hypergeometric Functions and Their Applications, Springer, New York (1991)."
+  },
+  {
+   "n": 38,
+   "key": "ref38",
+   "doi": "10.1007/978-3-032-07220-7_8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "O. Tulai, O, Motuzenko, O. Kvasnytsia, M. Dmytryshyn, L. Alekseyenko and N. Karpyshyn: International Relations and Women's Leadership in Financial Management: From Local to Global Socialization, In Strategic Decision-Making in Dynamic Business Environments, Studies in Systems, Decision and Control, Springer, Cham 642 (2026), 85–96."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1483408362",
+   "doi": "",
+   "title": "Fonctions hypergéométriques et hypersphériques : polynomes d'Hermite",
+   "year": 1926,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paul Appell",
+    "J. Kampé de Fériet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297901428",
+   "doi": "10.1007/978-1-4757-5443-8",
+   "title": "Hypergeometric Functions and Their Applications",
+   "year": 1991,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James B. Seaborn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7143337082",
+   "doi": "10.3390/fractalfract10040225",
+   "title": "Erdélyi-Type Integrals for FK Function and Their q-Analogues",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liang-Jia Guo",
+    "Min-Jie Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117975323",
+   "doi": "10.1007/978-3-032-07220-7_8",
+   "title": "International Relations and Women’s Leadership in Financial Management: From Local to Global Socialization",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Оксана Тулай",
+    "Olena Motuzenko",
+    "Оксана Василівна Квасниця",
+    "Marta Dmytryshyn",
+    "Lyudmyla Alekseyenko",
+    "Наталія Іванівна Карпишин"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7167351156",
+   "doi": "10.15330/jpnu.13.2.181-197",
+   "title": "Sheep Farming in Ukraine: Financial, Economic, Managerial and Socio-Cultural Aspects of Sustainable Development",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marta Dmytryshyn",
+    "Tetyana Goran",
+    "Mariia Danyliuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413958480",
+   "doi": "10.3390/sym17091442",
+   "title": "On the Sets of Stability to Perturbations of Some Continued Fraction with Applications",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marta Dmytryshyn",
+    "Volodymyr Hladun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323312881",
+   "doi": "10.33205/cma.1243021",
+   "title": "Branched continued fraction representations of ratios of Horn's confluent function $\\mathrm{H}_6$",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Т. М. Antonova",
+    "Roman Dmytryshyn",
+    "S. V. Sharyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393130643",
+   "doi": "10.15330/cmp.16.1.32-39",
+   "title": "On the analytic extension of the Horn's hypergeometric function $H_4$",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn",
+    "I.-A. Lutsiv",
+    "Marta Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391747159",
+   "doi": "10.3390/sym16020220",
+   "title": "On the Analytic Extension of Lauricella–Saran’s Hypergeometric Function FK to Symmetric Domains",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn",
+    "Vitaliy Goran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400510744",
+   "doi": "10.15421/242405",
+   "title": "On the analytic extension of three ratios of Horn's confluent hypergeometric function $\\mathrm{H}_7$",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "Roman Rusyn",
+    "Marta Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393236125",
+   "doi": "10.30970/ms.61.1.51-60",
+   "title": "Numerical stability of the branched continued fraction expansion of Horn's hypergeometric function $H_4$",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn",
+    "Clemente Cesarano",
+    "I.-A. Lutsiv",
+    "Marta Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405443270",
+   "doi": "10.23939/mmc2024.04.1152",
+   "title": "Numerical stability of the branched continued fraction expansions of the ratios of Horn's confluent hypergeometric functions H6",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "Marta Dmytryshyn",
+    "Viktoriia Kravtsiv",
+    "Roman Rusyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405524831",
+   "doi": "10.30970/ms.62.2.168-183",
+   "title": "On numerical stability of continued fractions",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "Viktoriia Kravtsiv",
+    "Marta Dmytryshyn",
+    "Roman Rusyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405419503",
+   "doi": "10.33205/cma.1545452",
+   "title": "On the analytic extension of the Horn's confluent function $\\mathrm{H}_6$ on domain in the space $\\mathbb{C}^2$",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn",
+    "Т. М. Antonova",
+    "Marta Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296954351",
+   "doi": "10.23939/mmc2022.03.767",
+   "title": "On convergence of function F4(1,2;2,2;z1,z2) expansion into a branched continued fraction",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "N. P. Hoyenko",
+    "Oleksandra Manziy",
+    "Levko Ventyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413317946",
+   "doi": "10.64700/mmm.52",
+   "title": "On branched continued fraction expansions of hypergeometric functions \\(F_M\\) and their ratios",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ivan Nyzhnyk",
+    "Roman Dmytryshyn",
+    "Т. М. Antonova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7127308001",
+   "doi": "10.15421/242525",
+   "title": "Stability to perturbations of continued fraction approximants and applications",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "M. V. Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404114710",
+   "doi": "10.3390/sym16111480",
+   "title": "On the Analytic Continuation of Appell’s Hypergeometric Function F2 to Some Symmetric Domains in the Space C2",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413095862",
+   "doi": "10.3390/sym17081204",
+   "title": "Truncation Error Bounds for Branched Continued Fraction Expansions of Some Appell’s Hypergeometric Functions F2",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roman Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417502416",
+   "doi": "10.15330/cmp.17.2.565-578",
+   "title": "On the stability to perturbations of Stieltjes continued fractions with complex elements",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Volodymyr Hladun",
+    "Marta Dmytryshyn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7116969374",
+   "doi": "10.30970/ms.64.2.133-143",
+   "title": "On the numerical stability of the branched continued fraction expansion of the ratio $H_4(a,d+1;c,d;\\mathbf{z})/H_4(a,d+2;c,d+1;\\mathbf{z})$",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "M. V. Dmytryshyn",
+    "Clemente Cesarano",
+    "Oksana Kondur",
+    "I.-A. Lutsiv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417342927",
+   "doi": "10.33205/cma.1817224",
+   "title": "Uniqueness of fixed points for contractions on perturbed metric spaces associated with directed graphs",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Özlem Acar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093148814",
+   "doi": "10.1007/bf01098839",
+   "title": "Expansion of a ratio of hypergeometric functions of two variables in branching continued fractions",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. I. Bodnar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2995412181",
+   "doi": "10.1007/bf02433965",
+   "title": "MultidimensionalC-fractions",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. I. Bodnar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140079282",
+   "doi": "10.2298/fil2522867k",
+   "title": "Stancu-Jakimovski-Leviatan operators involving confluent appell polynomials",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kadir Kanat",
+    "Melek Sofyalıoğlu",
+    "Selin Erdal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4248542852",
+   "doi": "10.1007/978-3-319-76526-6_12",
+   "title": "Interval Arithmetic",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean‐Michel Muller",
+    "Nicolas Brunie",
+    "Florent Dupont de Dinechin",
+    "Claude-Pierre Jeannerod",
+    "Mioara Joldeş",
+    "Vincent Lefèvre",
+    "Guillaume Melquiond",
+    "Nathalie Revol",
+    "Serge Torres"
+   ]
+  }
+ ]
+}

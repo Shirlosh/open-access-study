@@ -1,0 +1,936 @@
+{
+ "doi": "10.1093/nar/gkag813",
+ "key": "10.1093_nar_gkag813",
+ "field": "biology",
+ "journal": "NUCLEIC ACIDS RESEARCH",
+ "title": "Limits of deep-learning-based RNA prediction methods",
+ "publication_date": "2026-08-24",
+ "authors": [
+  "Marko Ludaic",
+  "Arne Elofsson"
+ ],
+ "openalex_id": "https://openalex.org/W7204121641",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13501138",
+ "words": 6232,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "B1",
+   "text": "1. Damase TR , Sukhovershin R , Boada C et al. The limitless future of RNA therapeutics . Front Bioeng Biotechnol . 2021 ; 9 : 628137 . 10.3389/fbioe.2021.628137 . 33816449 PMC8012680",
+   "doi": "10.3389/fbioe.2021.628137"
+  },
+  {
+   "id": "B2",
+   "text": "2. Ma H , Jia X , Zhang K et al. Cryo-EM advances in RNA structure determination . Signal Transduct Target Ther . 2022 ; 7 : 58 . 10.1038/s41392-022-00916-0 . 35197441 PMC8864457",
+   "doi": "10.1038/s41392-022-00916-0"
+  },
+  {
+   "id": "B3",
+   "text": "3. Zhang J , Fei Y , Sun L et al. Advances and opportunities in RNA structure experimental determination and computational modeling . Nat Methods . 2022 ; 19 : 1193 – 207 . 10.1038/s41592-022-01623-y . 36203019",
+   "doi": "10.1038/s41592-022-01623-y"
+  },
+  {
+   "id": "B4",
+   "text": "4. Baek M , McHugh R , Anishchenko I et al. Accurate prediction of protein–nucleic acid complexes using RoseTTAFoldNA . Nat Methods . 2024 ; 21 : 117 – 21 . 10.1038/s41592-023-02086-5 . 37996753 PMC10776382",
+   "doi": "10.1038/s41592-023-02086-5"
+  },
+  {
+   "id": "B5",
+   "text": "5. Abramson J , Adler J , Dunger J et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3 . Nature . 2024 ; 630 : 493 – 500 . 10.1038/s41586-024-07487-w . 38718835 PMC11168924",
+   "doi": "10.1038/s41586-024-07487-w"
+  },
+  {
+   "id": "B6",
+   "text": "6. Wohlwend J , Corso G , Passaro S et al. Boltz-1 democratizing biomolecular interaction modeling . bioRxiv , 10.1101/2024.11.19.624167 , 6 May 2025, preprint: not peer reviewed .",
+   "doi": "10.1101/2024.11.19.624167"
+  },
+  {
+   "id": "B7",
+   "text": "7. Discovery C , Boitreaud J , Dent J et al. Chai-1: decoding the molecular interactions of life . bioRxiv , 10.1101/2024.10.10.615955 , 15 October 2024, preprint: not peer reviewed .",
+   "doi": "10.1101/2024.10.10.615955"
+  },
+  {
+   "id": "B8",
+   "text": "8. Liu L , Zhang S , Xue Y et al. Technical report of HelixFold3 for biomolecular structure prediction . arXiv , 10.48550/ARXIV.2408.16975 , 23 December 2024, preprint: not peer reviewed .",
+   "doi": "10.48550/arxiv.2408.16975"
+  },
+  {
+   "id": "B9",
+   "text": "9. Shen T , Hu Z , Sun S et al. Accurate RNA 3D structure prediction using a language model-based deep learning approach . Nat Methods . 2024 ; 21 : 2287 – 98 . 10.1038/s41592-024-02487-0 . 39572716 PMC11621015",
+   "doi": "10.1038/s41592-024-02487-0"
+  },
+  {
+   "id": "B10",
+   "text": "10. Bu F , Adam Y , Adamiak RW et al. RNA-puzzles round V: blind predictions of 23 RNA structures . Nat Methods . 2025 ; 22 : 399 – 411 . 10.1038/s41592-024-02543-9 . 39623050 PMC11810798",
+   "doi": "10.1038/s41592-024-02543-9"
+  },
+  {
+   "id": "B11",
+   "text": "11. Kretsch RC , Hummer AM , He S et al. Assessment of Nucleic Acid Structure Prediction in CASP16 . Proteins: Structure, Function, and Bioinformatics . 2026 ; 94 : 192 – 217 . 10.1002/prot.70072 . PMC13185081 41165252",
+   "doi": "10.1002/prot.70072"
+  },
+  {
+   "id": "B12",
+   "text": "12. Bernard C , Postic G , Ghannay S et al. State-of-the-RNArt: benchmarking current methods for RNA 3D structure prediction . NAR Genom Bioinform . 2024 ; 6 : lqae048 . 10.1093/nargab/lqae048 . 38745991 PMC11091930",
+   "doi": "10.1093/nargab/lqae048"
+  },
+  {
+   "id": "B13",
+   "text": "13. Lang M , Litfin T , Chen K et al. Benchmarking the methods for predicting base pairs in RNA–RNA interactions . Bioinformatics . 2025 ; 41 : btaf289 . 10.1093/bioinformatics/btaf289 . 40327448 PMC12141194",
+   "doi": "10.1093/bioinformatics/btaf289"
+  },
+  {
+   "id": "B14",
+   "text": "14. Peng C , Ni W , Liu Q et al. A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions . Brief Bioinform . 2025 ; 26 : bbaf616 . 10.1093/bib/bbaf616 . 41313605 PMC12661943",
+   "doi": "10.1093/bib/bbaf616"
+  },
+  {
+   "id": "B15",
+   "text": "15. Li W , Godzik A . Cd-hit: a fast program for clustering and comparing large sets of protein or nucleotide sequences . Bioinformatics . 2006 ; 22 : 1658 – 9 . 10.1093/bioinformatics/btl158 . 16731699",
+   "doi": "10.1093/bioinformatics/btl158"
+  },
+  {
+   "id": "B16",
+   "text": "16. Gong S , Zhang C , Zhang Y . RNA-align: quick and accurate alignment of RNA 3D structures based on size-independent TM-scoreRNA . Bioinformatics . 2019 ; 35 : 4459 – 61 . 10.1093/bioinformatics/btz282 . 31161212 PMC6821192",
+   "doi": "10.1093/bioinformatics/btz282"
+  },
+  {
+   "id": "B17",
+   "text": "17. van Kempen M , Kim SS , Tumescheit C et al. Steinegger MFast and accurate protein structure search with Foldseek . Nat Biotechnol . 2024 ; 42 : 243 – 6 . 37156916 10.1038/s41587-023-01773-0 PMC10869269",
+   "doi": "10.1038/s41587-023-01773-0"
+  },
+  {
+   "id": "B18",
+   "text": "18. Kagaya Y , Zhang Z , Ibtehaz N et al. NuFold: end-to-end approach for RNA tertiary structure prediction with flexible nucleobase center representation . Nat Commun . 2025 ; 16 : 881 . 10.1038/s41467-025-56261-7 . 39837861 PMC11751094",
+   "doi": "10.1038/s41467-025-56261-7"
+  },
+  {
+   "id": "B19",
+   "text": "19. Wang W , Feng C , Han R et al. trRosettaRNA: automated prediction of RNA 3D structure with transformer network . Nat Commun . 2023 ; 14 : 7266 . 10.1038/s41467-023-42528-4 . 37945552 PMC10636060",
+   "doi": "10.1038/s41467-023-42528-4"
+  },
+  {
+   "id": "B20",
+   "text": "20. Li Y , Zhang C , Feng C et al. Integrating end-to-end learning with deep geometrical potentials for ab initio RNA structure prediction . Nat Commun . 2023 ; 14 : 5745 . 10.1038/s41467-023-41303-9 . 37717036 PMC10505173",
+   "doi": "10.1038/s41467-023-41303-9"
+  },
+  {
+   "id": "B21",
+   "text": "21. Pearce R , Omenn GS , Zhang Y . DE NovoRNA tertiary structure prediction at atomic resolution using geometric potentials from deep learning . bioRxiv , 10.1101/2022.05.15.491755 , 15 May 2022, preprint: not peer reviewed .",
+   "doi": "10.1101/2022.05.15.491755"
+  },
+  {
+   "id": "B22",
+   "text": "22. Zhang C , Zhang Y , Pyle AM . RMSA: A sequence search and alignment algorithm to improve RNA structure modeling . J Mol Biol . 2023 ; 435 : 167904 . 37356900 10.1016/j.jmb.2022.167904",
+   "doi": "10.1016/j.jmb.2022.167904"
+  },
+  {
+   "id": "B23",
+   "text": "23. Steinegger M , Söding J . MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets . Nat Biotechnol . 2017 ; 35 : 1026 – 8 . 10.1038/nbt.3988 . 29035372",
+   "doi": "10.1038/nbt.3988"
+  },
+  {
+   "id": "B24",
+   "text": "24. The RNAcentral Consortium . RNAcentral: a hub of information for non-coding RNA sequences . Nucleic Acids Res . 2019 ; 47 : D221 – 9 . 10.1093/nar/gky1034 . 30395267 PMC6324050",
+   "doi": "10.1093/nar/gky1034"
+  },
+  {
+   "id": "B25",
+   "text": "25. Mirdita M , Schütze K , Moriwaki Y et al. ColabFold: making protein folding accessible to all . Nat Methods . 2022 ; 19 : 679 – 82 . 10.1038/s41592-022-01488-1 . 35637307 PMC9184281",
+   "doi": "10.1038/s41592-022-01488-1"
+  },
+  {
+   "id": "B26",
+   "text": "26. Mariani V , Biasini M , Barbato A et al. lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests . Bioinformatics . 2013 ; 29 : 2722 – 8 . 10.1093/bioinformatics/btt473 . 23986568 PMC3799472",
+   "doi": "10.1093/bioinformatics/btt473"
+  },
+  {
+   "id": "B27",
+   "text": "27. Bernard C , Postic G , Ghannay S et al. RNAdvisor: a comprehensive benchmarking tool for the measure and prediction of RNA structural model quality . Brief Bioinform . 2024 ; 25 : bbae064 . 10.1093/bib/bbae064 . 38436560 PMC10939302",
+   "doi": "10.1093/bib/bbae064"
+  },
+  {
+   "id": "B28",
+   "text": "28. Mirabello C , Wallner B . DockQ v2: improved automatic quality measure for protein multimers, nucleic acids, and small molecules . Bioinformatics . 2024 ; 40 : btae586 . 10.1093/bioinformatics/btae586 . 39348158 PMC11467047",
+   "doi": "10.1093/bioinformatics/btae586"
+  },
+  {
+   "id": "B29",
+   "text": "29. Haghani M , Bhattacharya D , Murali TM . NEFFy: a versatile tool for computing the number of effective sequences . Bioinformatics . 2025 ; 42 : btaf222 . 10.1093/bioinformatics/btaf222 . PMC13242184 40459855",
+   "doi": "10.1093/bioinformatics/btaf222"
+  },
+  {
+   "id": "B30",
+   "text": "30. Kwon D . RNA function follows form—why is it so hard to predict? . Nature . 2025 ; 639 : 1106 – 8 . 10.1038/d41586-025-00920-8 . 40128371",
+   "doi": "10.1038/d41586-025-00920-8"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026082405380523800_B1",
+   "doi": "10.3389/fbioe.2021.628137",
+   "author": "Damase",
+   "year": "2021",
+   "title": "The limitless future of RNA therapeutics",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026082405380523800_B2",
+   "doi": "10.1038/s41392-022-00916-0",
+   "author": "Ma",
+   "year": "2022",
+   "title": "Cryo-EM advances in RNA structure determination",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026082405380523800_B3",
+   "doi": "10.1038/s41592-022-01623-y",
+   "author": "Zhang",
+   "year": "2022",
+   "title": "Advances and opportunities in RNA structure experimental determination and computational modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026082405380523800_B4",
+   "doi": "10.1038/s41592-023-02086-5",
+   "author": "Baek",
+   "year": "2024",
+   "title": "Accurate prediction of protein–nucleic acid complexes using RoseTTAFoldNA",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026082405380523800_B5",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "Abramson",
+   "year": "2024",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026082405380523800_B6",
+   "doi": "10.1101/2024.11.19.624167",
+   "author": "Wohlwend",
+   "year": "",
+   "title": "Boltz-1 democratizing biomolecular interaction modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026082405380523800_B7",
+   "doi": "10.1101/2024.10.10.615955",
+   "author": "Discovery",
+   "year": "",
+   "title": "Chai-1: decoding the molecular interactions of life",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026082405380523800_B8",
+   "doi": "10.48550/arxiv.2408.16975",
+   "author": "Liu",
+   "year": "",
+   "title": "Technical report of HelixFold3 for biomolecular structure prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026082405380523800_B9",
+   "doi": "10.1038/s41592-024-02487-0",
+   "author": "Shen",
+   "year": "2024",
+   "title": "Accurate RNA 3D structure prediction using a language model-based deep learning approach",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026082405380523800_B10",
+   "doi": "10.1038/s41592-024-02543-9",
+   "author": "Bu",
+   "year": "2025",
+   "title": "RNA-puzzles round V: blind predictions of 23 RNA structures",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026082405380523800_B11",
+   "doi": "10.1002/prot.70072",
+   "author": "Kretsch",
+   "year": "2026",
+   "title": "Assessment of Nucleic Acid Structure Prediction in CASP16",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026082405380523800_B12",
+   "doi": "10.1093/nargab/lqae048",
+   "author": "Bernard",
+   "year": "2024",
+   "title": "State-of-the-RNArt: benchmarking current methods for RNA 3D structure prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026082405380523800_B13",
+   "doi": "10.1093/bioinformatics/btaf289",
+   "author": "Lang",
+   "year": "2025",
+   "title": "Benchmarking the methods for predicting base pairs in RNA–RNA interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026082405380523800_B14",
+   "doi": "10.1093/bib/bbaf616",
+   "author": "Peng",
+   "year": "2025",
+   "title": "A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026082405380523800_B15",
+   "doi": "10.1093/bioinformatics/btl158",
+   "author": "Li",
+   "year": "2006",
+   "title": "Cd-hit: a fast program for clustering and comparing large sets of protein or nucleotide sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026082405380523800_B16",
+   "doi": "10.1093/bioinformatics/btz282",
+   "author": "Gong",
+   "year": "2019",
+   "title": "RNA-align: quick and accurate alignment of RNA 3D structures based on size-independent TM-scoreRNA",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026082405380523800_B17",
+   "doi": "10.1038/s41587-023-01773-0",
+   "author": "van Kempen",
+   "year": "2024",
+   "title": "Steinegger MFast and accurate protein structure search with Foldseek",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026082405380523800_B18",
+   "doi": "10.1038/s41467-025-56261-7",
+   "author": "Kagaya",
+   "year": "2025",
+   "title": "NuFold: end-to-end approach for RNA tertiary structure prediction with flexible nucleobase center representation",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026082405380523800_B19",
+   "doi": "10.1038/s41467-023-42528-4",
+   "author": "Wang",
+   "year": "2023",
+   "title": "trRosettaRNA: automated prediction of RNA 3D structure with transformer network",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026082405380523800_B20",
+   "doi": "10.1038/s41467-023-41303-9",
+   "author": "Li",
+   "year": "2023",
+   "title": "Integrating end-to-end learning with deep geometrical potentials for ab initio RNA structure prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026082405380523800_B21",
+   "doi": "10.1101/2022.05.15.491755",
+   "author": "Pearce",
+   "year": "",
+   "title": "DE NovoRNA tertiary structure prediction at atomic resolution using geometric potentials from deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026082405380523800_B22",
+   "doi": "10.1016/j.jmb.2022.167904",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "RMSA: A sequence search and alignment algorithm to improve RNA structure modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026082405380523800_B23",
+   "doi": "10.1038/nbt.3988",
+   "author": "Steinegger",
+   "year": "2017",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026082405380523800_B24",
+   "doi": "10.1093/nar/gky1034",
+   "author": "The RNAcentral Consortium",
+   "year": "2019",
+   "title": "RNAcentral: a hub of information for non-coding RNA sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026082405380523800_B25",
+   "doi": "10.1038/s41592-022-01488-1",
+   "author": "Mirdita",
+   "year": "2022",
+   "title": "ColabFold: making protein folding accessible to all",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026082405380523800_B26",
+   "doi": "10.1093/bioinformatics/btt473",
+   "author": "Mariani",
+   "year": "2013",
+   "title": "lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026082405380523800_B27",
+   "doi": "10.1093/bib/bbae064",
+   "author": "Bernard",
+   "year": "2024",
+   "title": "RNAdvisor: a comprehensive benchmarking tool for the measure and prediction of RNA structural model quality",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026082405380523800_B28",
+   "doi": "10.1093/bioinformatics/btae586",
+   "author": "Mirabello",
+   "year": "2024",
+   "title": "DockQ v2: improved automatic quality measure for protein multimers, nucleic acids, and small molecules",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026082405380523800_B29",
+   "doi": "10.1093/bioinformatics/btaf222",
+   "author": "Haghani",
+   "year": "2025",
+   "title": "NEFFy: a versatile tool for computing the number of effective sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026082405380523800_B30",
+   "doi": "10.1038/d41586-025-00920-8",
+   "author": "Kwon",
+   "year": "2025",
+   "title": "RNA function follows form—why is it so hard to predict?",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156125289",
+   "doi": "10.1093/bioinformatics/btl158",
+   "title": "Cd-hit: a fast program for clustering and comparing large sets of protein or nucleotide sequences",
+   "year": 2006,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weizhong Li",
+    "Adam Godzik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281790889",
+   "doi": "10.1038/s41592-022-01488-1",
+   "title": "ColabFold: making protein folding accessible to all",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Milot Mirdita",
+    "Konstantin Schütze",
+    "Yoshitaka Moriwaki",
+    "Lim Heo",
+    "Sergey Ovchinnikov",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950954328",
+   "doi": "10.1038/nbt.3988",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Steinegger",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4375858802",
+   "doi": "10.1038/s41587-023-01773-0",
+   "title": "Fast and accurate protein structure search with Foldseek",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michel van Kempen",
+    "Stephanie S. Kim",
+    "Charlotte Tumescheit",
+    "Milot Mirdita",
+    "Jeong-Jae Lee",
+    "Cameron L. M. Gilchrist",
+    "Johannes Söding",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140673705",
+   "doi": "10.1093/bioinformatics/btt473",
+   "title": "lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Valerio Mariani",
+    "Marco Biasini",
+    "Alessandro Barbato",
+    "Torsten F. Schwede"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404565424",
+   "doi": "10.1101/2024.11.19.624167",
+   "title": "Boltz-1 Democratizing Biomolecular Interaction Modeling",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeremy Wohlwend",
+    "Gabriele Corso",
+    "Saro Passaro",
+    "Noah Getz",
+    "Mateo Reveiz",
+    "Ken Leidal",
+    "Wojtek Swiderski",
+    "Liam Atkinson",
+    "Tally Portnoi",
+    "Itamar Chinn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403324307",
+   "doi": "10.1101/2024.10.10.615955",
+   "title": "Chai-1: Decoding the molecular interactions of life",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chai Discovery",
+    "Jacques Boitreaud",
+    "Jack Dent",
+    "Matt McPartlon",
+    "Joshua Meier",
+    "Vinicius Reis",
+    "Alex Rogozhnikov",
+    "Kevin Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137008460",
+   "doi": "10.3389/fbioe.2021.628137",
+   "title": "The Limitless Future of RNA Therapeutics",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tulsi Ram Damase",
+    "Roman A. Sukhovershin",
+    "Christian Boada",
+    "Francesca Taraballi",
+    "Roderic Ivan Pettigrew",
+    "John P. Cooke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388946853",
+   "doi": "10.1038/s41592-023-02086-5",
+   "title": "Accurate prediction of protein–nucleic acid complexes using RoseTTAFoldNA",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Minkyung Baek",
+    "Ryan McHugh",
+    "Ivan V. Anishchenko",
+    "Hanlun Jiang",
+    "David A. Baker",
+    "Frank DiMaio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404595545",
+   "doi": "10.1038/s41592-024-02487-0",
+   "title": "Accurate RNA 3D structure prediction using a language model-based deep learning approach",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tao Shen",
+    "Zhihang Hu",
+    "Siqi Sun",
+    "Di Liu",
+    "Felix J. Wong",
+    "Jiuming Wang",
+    "Jiayang Chen",
+    "Yixuan Wang",
+    "Liang Hong",
+    "Jin Xiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899798803",
+   "doi": "10.1093/nar/gky1034",
+   "title": "RNAcentral: a hub of information for non-coding RNA sequences",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Blake Sweeney",
+    "Anton I. Petrov",
+    "Boris Burkov",
+    "Robert D. Finn",
+    "Alex G. Bateman",
+    "Maciej Szymanski",
+    "Wojciech M Karlowski",
+    "Jan Gorodkin",
+    "Stefan E. Seemann",
+    "Jamie J. Cannone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388520896",
+   "doi": "10.1038/s41467-023-42528-4",
+   "title": "trRosettaRNA: automated prediction of RNA 3D structure with transformer network",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenkai Wang",
+    "Chenjie Feng",
+    "Renmin Han",
+    "Ziyi Wang",
+    "Lisha Ye",
+    "Zongyang Du",
+    "Hong Wei",
+    "Fa Zhang",
+    "Zhenling Peng",
+    "Jianyi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4302362590",
+   "doi": "10.1038/s41592-022-01623-y",
+   "title": "Advances and opportunities in RNA structure experimental determination and computational modeling",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinsong Zhang",
+    "Yuhan Fei",
+    "Lei Sun",
+    "Qiangfeng Cliff Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214725635",
+   "doi": "10.1038/s41392-022-00916-0",
+   "title": "Cryo-EM advances in RNA structure determination",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Haiyun Ma",
+    "Xinyu Jia",
+    "Kaiming Zhang",
+    "Zhaoming Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402967140",
+   "doi": "10.1093/bioinformatics/btae586",
+   "title": "DockQ v2: improved automatic quality measure for protein multimers, nucleic acids, and small molecules",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Claudio Mirabello",
+    "Björn Wallner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386804219",
+   "doi": "10.1038/s41467-023-41303-9",
+   "title": "Integrating end-to-end learning with deep geometrical potentials for ab initio RNA structure prediction",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yang Li",
+    "Chengxin Zhang",
+    "Chenjie Feng",
+    "Robin Pearce",
+    "Lydia Freddolino",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406636378",
+   "doi": "10.1038/s41467-025-56261-7",
+   "title": "NuFold: end-to-end approach for RNA tertiary structure prediction with flexible nucleobase center representation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuki Kagaya",
+    "Zicong Zhang",
+    "Nabil Ibtehaz",
+    "Xiao Wang",
+    "Tsukasa Nakamura",
+    "Pranav Deep Punuru",
+    "Daisuke Kihara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404929008",
+   "doi": "10.1038/s41592-024-02543-9",
+   "title": "RNA-Puzzles Round V: blind predictions of 23 RNA structures",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Fan Bu",
+    "Yagoub Adam",
+    "Ryszard W. Adamiak",
+    "Maciej Antczak",
+    "Belisa R. H. de Aquino",
+    "Nagendar Goud Badepally",
+    "Robert Batey",
+    "Eugene F. Baulin",
+    "Paweł Boiński",
+    "Michal J. Boniecki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415699195",
+   "doi": "10.1002/prot.70072",
+   "title": "Assessment of Nucleic Acid Structure Prediction in CASP16",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rachael C. Kretsch",
+    "Alissa M. Hummer",
+    "Shujun He",
+    "Rongqing Yuan",
+    "Jing Zhang",
+    "Thomas Karagianes",
+    "Qian Cong",
+    "Andriy Kryshtafovych",
+    "Rhiju Das"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416815594",
+   "doi": "10.1093/bib/bbaf616",
+   "title": "A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunxiang Peng",
+    "Wentao Ni",
+    "Quancheng Liu",
+    "Gang Hu",
+    "Wei Hui Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4280513900",
+   "doi": "10.1101/2022.05.15.491755",
+   "title": "De Novo RNA Tertiary Structure Prediction at Atomic Resolution Using Geometric Potentials from Deep Learning",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robin Pearce",
+    "Gilbert S. Omenn",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403585608",
+   "doi": "10.48550/arxiv.2408.16975",
+   "title": "Technical Report of HelixFold3 for Biomolecular Structure Prediction",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lihang Liu",
+    "Shanzhuo Zhang",
+    "Yang Xue",
+    "Xianbin Ye",
+    "Kunrui Zhu",
+    "Yuxin Li",
+    "Yang Liu",
+    "Jie Gao",
+    "Wenlai Zhao",
+    "Haiyang Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396908238",
+   "doi": "10.1093/nargab/lqae048",
+   "title": "State-of-the-RNArt: benchmarking current methods for RNA 3D structure prediction",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Clément Bernard",
+    "Guillaume Postic",
+    "Sahar Ghannay",
+    "Fariza Tahi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399996647",
+   "doi": "10.1093/nar/gkae541",
+   "title": "Comparative analysis of RNA 3D structure prediction methods: towards enhanced modeling of RNA–ligand interactions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chandran Nithin",
+    "Sebastian Kmiecik",
+    "Roman Błaszczyk",
+    "Julita Nowicka",
+    "Irina Tuszyńska"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408771310",
+   "doi": "10.1038/d41586-025-00920-8",
+   "title": "RNA function follows form – why is it so hard to predict?",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Diana Kwon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2941779667",
+   "doi": "10.1093/bioinformatics/btz282",
+   "title": "RNA-align: quick and accurate alignment of RNA 3D structures based on size-independent TM-scoreRNA",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sha Gong",
+    "Chengxin Zhang",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311276451",
+   "doi": "10.1016/j.jmb.2022.167904",
+   "title": "rMSA: A Sequence Search and Alignment Algorithm to Improve RNA Structure Modeling",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chengxin Zhang",
+    "Yang Zhang",
+    "Anna Marie Pyle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410991889",
+   "doi": "10.1093/bioinformatics/btaf222",
+   "title": "NEFFy: a versatile tool for computing the number of effective sequences",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maryam Haghani",
+    "Debswapna Bhattacharya",
+    "T. M. Murali"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410117713",
+   "doi": "10.1093/bioinformatics/btaf289",
+   "title": "Benchmarking the methods for predicting base pairs in RNA–RNA interactions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mei Lang",
+    "Thomas Litfin",
+    "Ke Chen",
+    "Jian Zhan",
+    "Yaoqi Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392393183",
+   "doi": "10.1093/bib/bbae064",
+   "title": "RNAdvisor: a comprehensive benchmarking tool for the measure and prediction of RNA structural model quality",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Clément Bernard",
+    "Guillaume Postic",
+    "Sahar Ghannay",
+    "Fariza Tahi"
+   ]
+  }
+ ]
+}

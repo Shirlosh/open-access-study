@@ -1,0 +1,2721 @@
+{
+ "doi": "10.1093/nar/gkag975",
+ "key": "10.1093_nar_gkag975",
+ "field": "biology",
+ "journal": "NUCLEIC ACIDS RESEARCH",
+ "title": "Fast, flexible gene cluster family delineation with IGUA",
+ "publication_date": "2026-10-13",
+ "authors": [
+  "Martin Larralde",
+  "J. Blom",
+  "Hadrien Gourlé",
+  "Hale-Seda Radoykova",
+  "Lucas Paoli",
+  "Georg Zeller",
+  "Laura M. Carroll"
+ ],
+ "openalex_id": "https://openalex.org/W7221726287",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13659240",
+ "words": 9457,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "B1",
+   "text": "1. Fischbach M , Voigt CA . Prokaryotic gene clusters: a rich toolbox for synthetic biology . Biotechnol J . 2010 ; 5 : 1277 – 96 . 10.1002/biot.201000181 PMC3904232 21154668",
+   "doi": "10.1002/biot.201000181"
+  },
+  {
+   "id": "B2",
+   "text": "2. Fischbach MA , Walsh CT , Clardy J . The evolution of gene collectives: how natural selection drives chemical innovation . Proc Natl Acad Sci USA . 2008 ; 105 : 4601 – 8 . 10.1073/pnas.0709132105 PMC2290807 18216259",
+   "doi": "10.1073/pnas.0709132105"
+  },
+  {
+   "id": "B3",
+   "text": "3. Gilchrist CLM , Booth TJ , van Wersch B et al. cblaster: a remote search tool for rapid identification and visualization of homologous gene clusters . Bioinform Adv . 2021 ; 1 : vbab016 . 10.1093/bioadv/vbab016 PMC9710679 36700093",
+   "doi": "10.1093/bioadv/vbab016"
+  },
+  {
+   "id": "B4",
+   "text": "4. Medema MH , Takano E , Breitling R . Detecting sequence homology at the gene cluster level with MultiGeneBlast . Mol Biol Evol . 2013 ; 30 : 1218 – 23 . 10.1093/molbev/mst025 PMC3670737 23412913",
+   "doi": "10.1093/molbev/mst025"
+  },
+  {
+   "id": "B5",
+   "text": "5. Zhang R , Mirdita M , Söding J . De novo discovery of conserved gene clusters in microbial genomes with Spacedust . Nat Methods . 2025 ; 22 : 2065 – 73 . 10.1038/s41592-025-02816-x PMC12510874 40954296",
+   "doi": "10.1038/s41592-025-02816-x"
+  },
+  {
+   "id": "B6",
+   "text": "6. Banerjee P , Eulenstein O , Friedberg I . Discovering genomic islands in unannotated bacterial genomes using sequence embedding . Bioinform Adv . 2024 ; 4 : vbae089 . 10.1093/bioadv/vbae089 PMC11193100 38911822",
+   "doi": "10.1093/bioadv/vbae089"
+  },
+  {
+   "id": "B7",
+   "text": "7. Bertelli C , Laird MR , Williams KP et al. IslandViewer 4: expanded prediction of genomic islands for larger-scale datasets . Nucleic Acids Res . 2017 ; 45 : W30 – 5 . 10.1093/nar/gkx343 PMC5570257 28472413",
+   "doi": "10.1093/nar/gkx343"
+  },
+  {
+   "id": "B8",
+   "text": "8. Soares SC , Geyik H , Ramos RTJ et al. GIPSy: genomic island prediction software . J Biotechnol . 2016 ; 232 : 2 – 11 . 10.1016/j.jbiotec.2015.09.008 26376473",
+   "doi": "10.1016/j.jbiotec.2015.09.008"
+  },
+  {
+   "id": "B9",
+   "text": "9. da Silva Filho AC , Raittz RT , Guizelini D et al. Comparative analysis of genomic island prediction tools . FRONT Genet . 2018 ; 9 : 619 . 10.3389/fgene.2018.00619 PMC6315130 30631340",
+   "doi": "10.3389/fgene.2018.00619"
+  },
+  {
+   "id": "B10",
+   "text": "10. Abby SS , Cury J , Guglielmini J et al. Identification of protein secretion systems in bacterial genomes . Sci Rep . 2016 ; 6 : 1 – 14 . 10.1038/srep23080 PMC4793230 26979785",
+   "doi": "10.1038/srep23080"
+  },
+  {
+   "id": "B11",
+   "text": "11. Larralde M , Albrecht F , Blom J et al. Scalable and interpretable secretion system annotation with Sismis . bioRxiv , 10.1101/2025.09.09.675188 , 9 September 2025, preprint: not peer reviewed .",
+   "doi": "10.1101/2025.09.09.675188"
+  },
+  {
+   "id": "B12",
+   "text": "12. Wishart DS , Han S , Saha S et al. PHASTEST: faster than PHASTER, better than PHAST . Nucleic Acids Res . 2023 ; 51 : W443 – 50 . 10.1093/nar/gkad382 . PMC10320120 37194694",
+   "doi": "10.1093/nar/gkad382"
+  },
+  {
+   "id": "B13",
+   "text": "13. Zhou Y , Liang Y , Lynch KH et al. PHAST: a fast phage search tool . Nucleic Acids Res . 2011 ; 39 : W347 – 52 . 10.1093/nar/gkr485 PMC3125810 21672955",
+   "doi": "10.1093/nar/gkr485"
+  },
+  {
+   "id": "B14",
+   "text": "14. Song W , Sun H-X , Zhang C et al. Prophage Hunter: an integrative hunting tool for active prophages . Nucleic Acids Res . 2019 ; 47 : W74 – 80 . 10.1093/nar/gkz380 PMC6602508 31114893",
+   "doi": "10.1093/nar/gkz380"
+  },
+  {
+   "id": "B15",
+   "text": "15. Camargo AP , Roux S , Schulz F et al. Identification of mobile genetic elements with geNomad . Nat Biotechnol . 2023 ; 42 : 1303 – 12 . 10.1038/s41587-023-01953-y PMC11324519 37735266",
+   "doi": "10.1038/s41587-023-01953-y"
+  },
+  {
+   "id": "B16",
+   "text": "16. Fouts DE . Phage_Finder: automated identification and classification of prophage regions in complete bacterial genome sequences . Nucleic Acids Res . 2006 ; 34 : 5839 – 51 . 10.1093/nar/gkl732 PMC1635311 17062630",
+   "doi": "10.1093/nar/gkl732"
+  },
+  {
+   "id": "B17",
+   "text": "17. Starikova EV , Tikhonova PO , Prianichnikov NA et al. Phigaro: high-throughput prophage sequence annotation . Bioinformatics . 2020 ; 36 : 3882 – 4 . 10.1093/bioinformatics/btaa250 32311023",
+   "doi": "10.1093/bioinformatics/btaa250"
+  },
+  {
+   "id": "B18",
+   "text": "18. Doron S , Melamed S , Ofir G et al. Systematic discovery of antiphage defense systems in the microbial pangenome . Science . 2018 ; 359 : eaar4120 . 10.1126/science.aar4120 PMC6387622 29371424",
+   "doi": "10.1126/science.aar4120"
+  },
+  {
+   "id": "B19",
+   "text": "19. Payne LJ , Todeschini TC , Wu Y et al. Identification and classification of antiviral defence systems in bacteria and archaea with PADLOC reveals new system types . Nucleic Acids Res . 2021 ; 49 : 10868 – 78 . 10.1093/nar/gkab883 PMC8565338 34606606",
+   "doi": "10.1093/nar/gkab883"
+  },
+  {
+   "id": "B20",
+   "text": "20. Tesson F , Hervé A , Mordret E et al. Systematic and quantitative view of the antiviral arsenal of prokaryotes . Nat Commun . 2022 ; 13 : 1 – 10 . 10.1038/s41467-022-30269-9 PMC9090908 35538097",
+   "doi": "10.1038/s41467-022-30269-9"
+  },
+  {
+   "id": "B21",
+   "text": "21. Huang L , Zhang H , Wu P et al. dbCAN-seq: a database of carbohydrate-active enzyme (CAZyme) sequence and annotation . Nucleic Acids Res . 2018 ; 46 : D516 – 21 . 10.1093/nar/gkx894 PMC5753378 30053267",
+   "doi": "10.1093/nar/gkx894"
+  },
+  {
+   "id": "B22",
+   "text": "22. Medema MH , Blin K , Cimermancic P et al. antiSMASH: rapid identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genome sequences . Nucleic Acids Res . 2011 ; 39 : W339 – 46 . 10.1093/nar/gkr466 PMC3125804 21672958",
+   "doi": "10.1093/nar/gkr466"
+  },
+  {
+   "id": "B23",
+   "text": "23. Carroll LM , Larralde M , Fleck JS et al. Accurate de novo identification of biosynthetic gene clusters with GECCO . bioRxiv , 10.1101/2021.05.03.442509 , 4 May 2021, preprint: not peer reviewed .",
+   "doi": "10.1101/2021.05.03.442509"
+  },
+  {
+   "id": "B24",
+   "text": "24. Hannigan GD , Prihoda D , Palicka A et al. A deep learning genome-mining strategy for biosynthetic gene cluster prediction . Nucleic Acids Res . 2019 ; 47 : e110 . 10.1093/nar/gkz654 . PMC6765103 31400112",
+   "doi": "10.1093/nar/gkz654"
+  },
+  {
+   "id": "B25",
+   "text": "25. Skinnider MA , Johnston CW , Gunabalasingam M et al. Comprehensive prediction of secondary metabolite structure and biological activity from microbial genome sequences . Nat Commun . 2020 ; 11 : 1 – 9 . 10.1038/s41467-020-19986-1 PMC7699628 33247171",
+   "doi": "10.1038/s41467-020-19986-1"
+  },
+  {
+   "id": "B26",
+   "text": "26. Cimermancic P , Medema MH , Claesen J et al. Insights into secondary metabolism from a global analysis of prokaryotic biosynthetic gene clusters . Cell . 2014 ; 158 : 412 – 21 . 10.1016/j.cell.2014.06.034 PMC4123684 25036635",
+   "doi": "10.1016/j.cell.2014.06.034"
+  },
+  {
+   "id": "B27",
+   "text": "27. Li W , O’Neill KR , Haft DH et al. RefSeq: expanding the Prokaryotic Genome Annotation Pipeline reach with protein family model curation . Nucleic Acids Res . 2021 ; 49 : D1020 – 8 . 10.1093/nar/gkaa1105 PMC7779008 33270901",
+   "doi": "10.1093/nar/gkaa1105"
+  },
+  {
+   "id": "B28",
+   "text": "28. Bağcı C , Nuhamunada M , Goyat H et al. BGC Atlas: a web resource for exploring the global chemical diversity encoded in bacterial genomes . Nucleic Acids Res . 2024 ; 53 : D618 – 24 . 10.1093/nar/gkae953 PMC11701567 39470730",
+   "doi": "10.1093/nar/gkae953"
+  },
+  {
+   "id": "B29",
+   "text": "29. Udwary DW , Doering DT , Foster B et al. The secondary metabolism collaboratory: a database and web discussion portal for secondary metabolite biosynthetic gene clusters . Nucleic Acids Res . 2025 ; 53 : D717 – 23 . 10.1093/nar/gkae1060 PMC11701679 39540430",
+   "doi": "10.1093/nar/gkae1060"
+  },
+  {
+   "id": "B30",
+   "text": "30. Dieppa-Colón E , Martin C , Anantharaman K . Prophage-DB: a comprehensive database to explore diversity, distribution, and ecology of prophages . Environ Microbiome . 2025 ; 20 : 5 . 10.1186/s40793-024-00659-1 PMC11730488 39806487",
+   "doi": "10.1186/s40793-024-00659-1"
+  },
+  {
+   "id": "B31",
+   "text": "31. Fullam A , Letunic I , Schmidt TSB et al. proGenomes3: approaching one million accurately and consistently annotated high-quality prokaryotic genomes . Nucleic Acids Res . 2022 ; 51 : D760 – 6 . 10.1093/nar/gkac1078 . PMC9825469 36408900",
+   "doi": "10.1093/nar/gkac1078"
+  },
+  {
+   "id": "B32",
+   "text": "32. Navarro-Muñoz JC , Selem-Mojica N , Mullowney MW et al. A computational framework to explore large-scale biosynthetic diversity . Nat Chem Biol . 2020 ; 16 : 60 – 8 . 10.1038/s41589-019-0400-9 PMC6917865 31768033",
+   "doi": "10.1038/s41589-019-0400-9"
+  },
+  {
+   "id": "B33",
+   "text": "33. Kautsar SA , van der Hooft JJJ , de Ridder D et al. BiG-SLiCE: a highly scalable tool maps the diversity of 1.2 million biosynthetic gene clusters . Gigascience . 2021 ; 10 : giaa154 . 10.1093/gigascience/giaa154 PMC7804863 33438731",
+   "doi": "10.1093/gigascience/giaa154"
+  },
+  {
+   "id": "B34",
+   "text": "34. Draisma A , Loureiro C , Louwen NLL et al. BiG-SCAPE 2.0 and BiG-SLiCE 2.0: scalable, accurate and interactive sequence clustering of metabolic gene clusters . Nat Commun . 2026 ; 17 : 2000 . 10.1038/s41467-026-68733-5 PMC12936217 41580412",
+   "doi": "10.1038/s41467-026-68733-5"
+  },
+  {
+   "id": "B35",
+   "text": "35. Carroll LM , Piacenza N , Cheng RA et al. A multidrug-resistant Salmonella enterica Typhimurium DT104 complex lineage circulating among humans and cattle in the USA lost the ability to produce pertussis-like toxin ArtAB . Microb Genom . 2023 ; 9 : mgen001050 . 10.1099/mgen.0.001050 PMC10438809 37402177",
+   "doi": "10.1099/mgen.0.001050"
+  },
+  {
+   "id": "B36",
+   "text": "36. Liao H , Liu C , Zhou S et al. Prophage-encoded antibiotic resistance genes are enriched in human-impacted environments . Nat Commun . 2024 ; 15 : 8315 . 10.1038/s41467-024-52450-y PMC11437078 39333115",
+   "doi": "10.1038/s41467-024-52450-y"
+  },
+  {
+   "id": "B37",
+   "text": "37. Schroven K , Aertsen A , Lavigne R . Bacteriophages as drivers of bacterial virulence and their potential for biotechnological exploitation . FEMS Microbiol Rev . 2021 ; 45 : fuaa041 . 10.1093/femsre/fuaa041 32897318",
+   "doi": "10.1093/femsre/fuaa041"
+  },
+  {
+   "id": "B38",
+   "text": "38. Yates CR , Nguyen A , Liao J et al. What’s on a prophage: analysis of Salmonella spp. prophages identifies a diverse range of cargo with multiple virulence- and metabolism-associated functions . mSphere . 2024 ; 9 : e0003124 . 10.1128/msphere.00031-24 PMC11332146 38775467",
+   "doi": "10.1128/msphere.00031-24"
+  },
+  {
+   "id": "B39",
+   "text": "39. Paccagnella D , Bağcı C , Gavriilidou A et al. PanBGC: a pangenome-inspired framework for comparative analysis of biosynthetic gene clusters . ISME Commun . 2025 ; 5 : ycaf225 . 10.1093/ismeco/ycaf225 PMC12704434 41403705",
+   "doi": "10.1093/ismeco/ycaf225"
+  },
+  {
+   "id": "B40",
+   "text": "40. Audrey B , Cellier N , White F et al. A systematic approach to classify and characterize genomic islands driven by conjugative mobility using protein signatures . Nucleic Acids Res . 2023 ; 51 : 8402 – 12 . 10.1093/nar/gkad644 PMC10484663 37526274",
+   "doi": "10.1093/nar/gkad644"
+  },
+  {
+   "id": "B41",
+   "text": "41. Camacho C , Coulouris G , Avagyan V et al. BLAST+: architecture and applications . BMC Bioinf . 2009 ; 10 : 421 . 10.1186/1471-2105-10-421 PMC2803857 20003500",
+   "doi": "10.1186/1471-2105-10-421"
+  },
+  {
+   "id": "B42",
+   "text": "42. Steinegger M , Söding J . MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets . Nat Biotechnol . 2017 ; 35 : 1026 – 8 . 10.1038/nbt.3988 29035372",
+   "doi": "10.1038/nbt.3988"
+  },
+  {
+   "id": "B43",
+   "text": "43. Fu L , Niu B , Zhu Z et al. CD-HIT: accelerated for clustering the next-generation sequencing data . Bioinformatics . 2012 ; 28 : 3150 – 2 . 10.1093/bioinformatics/bts565 PMC3516142 23060610",
+   "doi": "10.1093/bioinformatics/bts565"
+  },
+  {
+   "id": "B44",
+   "text": "44. Buchfink B , Reuter K , Drost H-G . Sensitive protein alignments at tree-of-life scale using DIAMOND . Nat Methods . 2021 ; 18 : 366 – 8 . 10.1038/s41592-021-01101-x PMC8026399 33828273",
+   "doi": "10.1038/s41592-021-01101-x"
+  },
+  {
+   "id": "B45",
+   "text": "45. Doroghazi JR , Albright JC , Goering AW et al. A roadmap for natural product discovery based on large-scale genomics and metabolomics . Nat Chem Biol . 2014 ; 10 : 963 – 8 . 10.1038/nchembio.1659 PMC4201863 25262415",
+   "doi": "10.1038/nchembio.1659"
+  },
+  {
+   "id": "B46",
+   "text": "46. Medema MH , Kottmann R , Yilmaz P et al. Minimum information about a biosynthetic gene cluster . Nat Chem Biol . 2015 ; 11 : 625 – 31 . 10.1038/nchembio.1890 PMC5714517 26284661",
+   "doi": "10.1038/nchembio.1890"
+  },
+  {
+   "id": "B47",
+   "text": "47. Mistry J , Chuguransky S , Williams L et al. Pfam: the protein families database in 2021 . Nucleic Acids Res . 2021 ; 49 : D412 – 9 . 10.1093/nar/gkaa913 PMC7779014 33125078",
+   "doi": "10.1093/nar/gkaa913"
+  },
+  {
+   "id": "B48",
+   "text": "48. R Core Team 2026 ; R: A language and environment for statistical computing .",
+   "doi": ""
+  },
+  {
+   "id": "B49",
+   "text": "49. Kitts PA , Church DM , Thibaud-Nissen F et al. Assembly: a resource for assembled genomes at NCBI . Nucleic Acids Res . 2015 ; 44 : D73 – 80 . 10.1093/nar/gkv1226 . PMC4702866 26578580",
+   "doi": "10.1093/nar/gkv1226"
+  },
+  {
+   "id": "B50",
+   "text": "50. Blin K , Shaw S , Kloosterman AM et al. antiSMASH 6.0: improving cluster detection and comparison capabilities . Nucleic Acids Res . 2021 ; 49 : W29 – 35 . 10.1093/nar/gkab335 PMC8262755 33978755",
+   "doi": "10.1093/nar/gkab335"
+  },
+  {
+   "id": "B51",
+   "text": "51. Hyatt D , Chen G-L , LoCascio PF et al. Prodigal: prokaryotic gene recognition and translation initiation site identification . BMC Bioinf . 2010 ; 11 : 1 – 11 . 10.1186/1471-2105-11-119 PMC2848648 20211023",
+   "doi": "10.1186/1471-2105-11-119"
+  },
+  {
+   "id": "B52",
+   "text": "52. Terlouw BR , Blin K , Navarro-Muñoz JC et al. MIBiG 3.0: a community-driven effort to annotate experimentally validated biosynthetic gene clusters . Nucleic Acids Res . 2023 ; 51 : D603 – 10 . 10.1093/nar/gkac1049 PMC9825592 36399496",
+   "doi": "10.1093/nar/gkac1049"
+  },
+  {
+   "id": "B53",
+   "text": "53. Di Tommaso P , Chatzou M , Floden EW et al. Nextflow enables reproducible computational workflows . Nat Biotechnol . 2017 ; 35 : 316 – 9 . 10.1038/nbt.3820 28398311",
+   "doi": "10.1038/nbt.3820"
+  },
+  {
+   "id": "B54",
+   "text": "54. Parks DH , Chuvochina M , Rinke C et al. GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy . Nucleic Acids Res . 2021 ; 50 : D785 – 94 . 10.1093/nar/gkab776 PMC8728215 34520557",
+   "doi": "10.1093/nar/gkab776"
+  },
+  {
+   "id": "B55",
+   "text": "55. Mende DR , Sunagawa S , Zeller G et al. Accurate and universal delineation of prokaryotic species . Nat Methods . 2013 ; 10 : 881 – 4 . 10.1038/nmeth.2575 23892899",
+   "doi": "10.1038/nmeth.2575"
+  },
+  {
+   "id": "B56",
+   "text": "56. McInnes L , Healy J , Saul N et al. UMAP: Uniform Manifold Approximation and Projection . JOSS . 2018 ; 3 : 861 . 10.21105/joss.00861",
+   "doi": "10.21105/joss.00861"
+  },
+  {
+   "id": "B57",
+   "text": "57. Larralde M , Zeller G . PyHMMER: a Python library binding to HMMER for efficient sequence analysis . Bioinformatics . 2023 ; 39 : btad214 . 10.1093/bioinformatics/btad214 PMC10159651 37074928",
+   "doi": "10.1093/bioinformatics/btad214"
+  },
+  {
+   "id": "B58",
+   "text": "58. Hao Y , Stuart T , Kowalski MH et al. Dictionary learning for integrative, multimodal and scalable single-cell analysis . Nat Biotechnol . 2024 ; 42 : 293 – 304 . 10.1038/s41587-023-01767-y PMC10928517 37231261",
+   "doi": "10.1038/s41587-023-01767-y"
+  },
+  {
+   "id": "B59",
+   "text": "59. Stuart T , Srivastava A , Madad S et al. Single-cell chromatin state analysis with Signac . Nat Methods . 2021 ; 18 : 1333 – 41 . 10.1038/s41592-021-01282-5 PMC9255697 34725479",
+   "doi": "10.1038/s41592-021-01282-5"
+  },
+  {
+   "id": "B60",
+   "text": "60. Zappia L , Oshlack A . Clustering trees: a visualization for evaluating clusterings at multiple resolutions . Gigascience . 2018 ; 7 : giy083 . 10.1093/gigascience/giy083 PMC6057528 30010766",
+   "doi": "10.1093/gigascience/giy083"
+  },
+  {
+   "id": "B61",
+   "text": "61. Winter DJ . rentrez: an R package for the NCBI eUtils API . R J . 2017 ; 9 : 520 – 6 . 10.32614/RJ-2017-058",
+   "doi": "10.32614/rj-2017-058"
+  },
+  {
+   "id": "B62",
+   "text": "62. Sayers EW , Bolton EE , Brister JR et al. Database resources of the national center for biotechnology information . Nucleic Acids Res . 2021 ; 50 : D20 – 6 . 10.1093/nar/gkab1112 PMC8728269 34850941",
+   "doi": "10.1093/nar/gkab1112"
+  },
+  {
+   "id": "B63",
+   "text": "63. Cock PJA , Antao T , Chang JT et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics . Bioinformatics . 2009 ; 25 : 1422 – 3 . 10.1093/bioinformatics/btp163 PMC2682512 19304878",
+   "doi": "10.1093/bioinformatics/btp163"
+  },
+  {
+   "id": "B64",
+   "text": "64. Chaumeil P-A , Mussig AJ , Hugenholtz P et al. GTDB-Tk v2: memory friendly classification with the genome taxonomy database . Bioinformatics . 2022 ; 38 : 5315 – 6 . 10.1093/bioinformatics/btac672 PMC9710552 36218463",
+   "doi": "10.1093/bioinformatics/btac672"
+  },
+  {
+   "id": "B65",
+   "text": "65. Seemann T . Prokka: rapid prokaryotic genome annotation . Bioinformatics . 2014 ; 30 : 2068 – 9 . 10.1093/bioinformatics/btu153 24642063",
+   "doi": "10.1093/bioinformatics/btu153"
+  },
+  {
+   "id": "B66",
+   "text": "66. Langille MGI , Hsiao WWL , Brinkman FSL . Evaluation of genomic island predictors using a comparative genomics approach . BMC Bioinf . 2008 ; 9 : 329 . 10.1186/1471-2105-9-329 PMC2518932 18680607",
+   "doi": "10.1186/1471-2105-9-329"
+  },
+  {
+   "id": "B67",
+   "text": "67. Hsiao W , Wan I , Jones SJ et al. IslandPath: aiding detection of genomic islands in prokaryotes . Bioinformatics . 2003 ; 19 : 418 – 20 . 10.1093/bioinformatics/btg004 12584130",
+   "doi": "10.1093/bioinformatics/btg004"
+  },
+  {
+   "id": "B68",
+   "text": "68. Waack S , Keller O , Asper R et al. Score-based prediction of genomic islands in prokaryotic genomes using hidden Markov models . BMC Bioinf . 2006 ; 7 : 142 . 10.1186/1471-2105-7-142 PMC1489950 16542435",
+   "doi": "10.1186/1471-2105-7-142"
+  },
+  {
+   "id": "B69",
+   "text": "69. Hudson CM , Lau BY , Williams KP . Islander: a database of precisely mapped genomic islands in tRNA and tmRNA genes . Nucleic Acids Res . 2015 ; 43 : D48 – 53 . 10.1093/nar/gku1072 PMC4383910 25378302",
+   "doi": "10.1093/nar/gku1072"
+  },
+  {
+   "id": "B70",
+   "text": "70. Pfeifer E , Rocha EPC . Phage-plasmids promote recombination and emergence of phages and plasmids . Nat Commun . 2024 ; 15 : 1545 . 10.1038/s41467-024-45757-3 PMC10879196 38378896",
+   "doi": "10.1038/s41467-024-45757-3"
+  },
+  {
+   "id": "B71",
+   "text": "71. Richardson L , Allen B , Baldi G et al. MGnify: the microbiome sequence data analysis resource in 2023 . Nucleic Acids Res . 2023 ; 51 : D753 – 9 . 10.1093/nar/gkac1080 PMC9825492 36477304",
+   "doi": "10.1093/nar/gkac1080"
+  },
+  {
+   "id": "B72",
+   "text": "72. Zheng J , Ge Q , Yan Y et al. dbCAN3: automated carbohydrate-active enzyme and substrate annotation . Nucleic Acids Res . 2023 ; 51 : W115 – 21 . 10.1093/nar/gkad328 PMC10320055 37125649",
+   "doi": "10.1093/nar/gkad328"
+  },
+  {
+   "id": "B73",
+   "text": "73. Ausland C , Zheng J , Yi H et al. dbCAN-PUL: a database of experimentally characterized CAZyme gene clusters and their substrates . Nucleic Acids Res . 2021 ; 49 : D523 – 8 . 10.1093/nar/gkaa742 PMC7778981 32941621",
+   "doi": "10.1093/nar/gkaa742"
+  },
+  {
+   "id": "B74",
+   "text": "74. Wickham H , Averick M , Bryan J et al. Welcome to the Tidyverse . JOSS . 2019 ; 4 : 1686 . 10.21105/joss.01686",
+   "doi": "10.21105/joss.01686"
+  },
+  {
+   "id": "B75",
+   "text": "75. Gu Z , Eils R , Schlesner M . Complex heatmaps reveal patterns and correlations in multidimensional genomic data . Bioinformatics . 2016 ; 32 : 2847 – 9 . 10.1093/bioinformatics/btw313 27207943",
+   "doi": "10.1093/bioinformatics/btw313"
+  },
+  {
+   "id": "B76",
+   "text": "76. Ahlmann-Eltze C , Patil I . 2021 ; ggsignif: r Package for Displaying Significance Brackets for ‘ggplot2 .",
+   "doi": ""
+  },
+  {
+   "id": "B77",
+   "text": "77. Gilchrist CLM , Chooi Y-H . clinker & clustermap.js: automatic generation of gene cluster comparison figures . Bioinformatics . 2021 ; 37 : 2473 – 5 . 10.1093/bioinformatics/btab007 . 33459763",
+   "doi": "10.1093/bioinformatics/btab007"
+  },
+  {
+   "id": "B78",
+   "text": "78. Green ER , Mecsas J . Bacterial secretion systems: an overview . Microbiol Spectr . 2016 ; 4 : 10.1128/microbiolspec.vmbf – 0012-2015 . 10.1128/microbiolspec.vmbf-0012-2015 PMC4804464 26999395",
+   "doi": "10.1128/microbiolspec.vmbf-0012-2015"
+  },
+  {
+   "id": "B79",
+   "text": "79. Diepold A , Armitage JP . Type III secretion systems: the bacterial flagellum and the injectisome . Phil Trans R Soc B . 2015 ; 370 : 20150020 . 10.1098/rstb.2015.0020 , . PMC4632597 26370933",
+   "doi": "10.1098/rstb.2015.0020"
+  },
+  {
+   "id": "B80",
+   "text": "80. Worrall LJ , Majewski DD , Strynadka NCJ . Structural insights into type III secretion systems of the bacterial flagellum and injectisome . Annu Rev Microbiol . 2023 ; 77 : 669 – 98 . 10.1146/annurev-micro-032521-025503 37713458",
+   "doi": "10.1146/annurev-micro-032521-025503"
+  },
+  {
+   "id": "B81",
+   "text": "81. Denise R , Abby SS , Rocha EPC . Diversification of the type IV filament superfamily into machines for adhesion, protein secretion, DNA uptake, and motility . PLoS Biol . 2019 ; 17 : e3000390 . 10.1371/journal.pbio.3000390 PMC6668835 31323028",
+   "doi": "10.1371/journal.pbio.3000390"
+  },
+  {
+   "id": "B82",
+   "text": "82. Tassinari M , Rudzite M , Filloux A et al. Assembly mechanism of a Tad secretion system secretin-pilotin complex . Nat Commun . 2023 ; 14 : 1 – 13 . 10.1038/s41467-023-41200-1 PMC10499894 37704603",
+   "doi": "10.1038/s41467-023-41200-1"
+  },
+  {
+   "id": "B83",
+   "text": "83. Whitfield GB , Brun YV . The type IVc pilus: just a Tad different . Curr Opin Microbiol . 2024 ; 79 : 102468 . 10.1016/j.mib.2024.102468 38579360",
+   "doi": "10.1016/j.mib.2024.102468"
+  },
+  {
+   "id": "B84",
+   "text": "84. Mullowney MW , Duncan KR , Elsayed SS et al. Artificial intelligence for natural product drug discovery . Nat Rev Drug Discov . 2023 ; 22 : 895 – 916 . 10.1038/s41573-023-00774-7 PMC13118512 37697042",
+   "doi": "10.1038/s41573-023-00774-7"
+  },
+  {
+   "id": "B85",
+   "text": "85. Grüning B , Dale R , Sjödin A et al. Bioconda: sustainable and comprehensive software distribution for the life sciences . Nat Methods . 2018 ; 15 : 475 – 6 . 10.1038/s41592-018-0046-7 PMC11070151 29967506",
+   "doi": "10.1038/s41592-018-0046-7"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026101304473553000_B1",
+   "doi": "10.1002/biot.201000181",
+   "author": "Fischbach",
+   "year": "2010",
+   "title": "Prokaryotic gene clusters: a rich toolbox for synthetic biology",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026101304473553000_B2",
+   "doi": "10.1073/pnas.0709132105",
+   "author": "Fischbach",
+   "year": "2008",
+   "title": "The evolution of gene collectives: how natural selection drives chemical innovation",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026101304473553000_B3",
+   "doi": "10.1093/bioadv/vbab016",
+   "author": "Gilchrist",
+   "year": "2021",
+   "title": "cblaster: a remote search tool for rapid identification and visualization of homologous gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026101304473553000_B4",
+   "doi": "10.1093/molbev/mst025",
+   "author": "Medema",
+   "year": "2013",
+   "title": "Detecting sequence homology at the gene cluster level with MultiGeneBlast",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026101304473553000_B5",
+   "doi": "10.1038/s41592-025-02816-x",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "De novo discovery of conserved gene clusters in microbial genomes with Spacedust",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026101304473553000_B6",
+   "doi": "10.1093/bioadv/vbae089",
+   "author": "Banerjee",
+   "year": "2024",
+   "title": "Discovering genomic islands in unannotated bacterial genomes using sequence embedding",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026101304473553000_B7",
+   "doi": "10.1093/nar/gkx343",
+   "author": "Bertelli",
+   "year": "2017",
+   "title": "IslandViewer 4: expanded prediction of genomic islands for larger-scale datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026101304473553000_B8",
+   "doi": "10.1016/j.jbiotec.2015.09.008",
+   "author": "Soares",
+   "year": "2016",
+   "title": "GIPSy: genomic island prediction software",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026101304473553000_B9",
+   "doi": "10.3389/fgene.2018.00619",
+   "author": "da Silva Filho",
+   "year": "2018",
+   "title": "Comparative analysis of genomic island prediction tools",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026101304473553000_B10",
+   "doi": "10.1038/srep23080",
+   "author": "Abby",
+   "year": "2016",
+   "title": "Identification of protein secretion systems in bacterial genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026101304473553000_B11",
+   "doi": "10.1101/2025.09.09.675188",
+   "author": "Larralde",
+   "year": "",
+   "title": "Scalable and interpretable secretion system annotation with Sismis",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026101304473553000_B12",
+   "doi": "10.1093/nar/gkad382",
+   "author": "Wishart",
+   "year": "2023",
+   "title": "PHASTEST: faster than PHASTER, better than PHAST",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026101304473553000_B13",
+   "doi": "10.1093/nar/gkr485",
+   "author": "Zhou",
+   "year": "2011",
+   "title": "PHAST: a fast phage search tool",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026101304473553000_B14",
+   "doi": "10.1093/nar/gkz380",
+   "author": "Song",
+   "year": "2019",
+   "title": "Prophage Hunter: an integrative hunting tool for active prophages",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026101304473553000_B15",
+   "doi": "10.1038/s41587-023-01953-y",
+   "author": "Camargo",
+   "year": "2023",
+   "title": "Identification of mobile genetic elements with geNomad",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026101304473553000_B16",
+   "doi": "10.1093/nar/gkl732",
+   "author": "Fouts",
+   "year": "2006",
+   "title": "Phage_Finder: automated identification and classification of prophage regions in complete bacterial genome sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026101304473553000_B17",
+   "doi": "10.1093/bioinformatics/btaa250",
+   "author": "Starikova",
+   "year": "2020",
+   "title": "Phigaro: high-throughput prophage sequence annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026101304473553000_B18",
+   "doi": "10.1126/science.aar4120",
+   "author": "Doron",
+   "year": "2018",
+   "title": "Systematic discovery of antiphage defense systems in the microbial pangenome",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026101304473553000_B19",
+   "doi": "10.1093/nar/gkab883",
+   "author": "Payne",
+   "year": "2021",
+   "title": "Identification and classification of antiviral defence systems in bacteria and archaea with PADLOC reveals new system types",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026101304473553000_B20",
+   "doi": "10.1038/s41467-022-30269-9",
+   "author": "Tesson",
+   "year": "2022",
+   "title": "Systematic and quantitative view of the antiviral arsenal of prokaryotes",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026101304473553000_B21",
+   "doi": "10.1093/nar/gkx894",
+   "author": "Huang",
+   "year": "2018",
+   "title": "dbCAN-seq: a database of carbohydrate-active enzyme (CAZyme) sequence and annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026101304473553000_B22",
+   "doi": "10.1093/nar/gkr466",
+   "author": "Medema",
+   "year": "2011",
+   "title": "antiSMASH: rapid identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genome sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026101304473553000_B23",
+   "doi": "10.1101/2021.05.03.442509",
+   "author": "Carroll",
+   "year": "",
+   "title": "Accurate de novo identification of biosynthetic gene clusters with GECCO",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026101304473553000_B24",
+   "doi": "10.1093/nar/gkz654",
+   "author": "Hannigan",
+   "year": "2019",
+   "title": "A deep learning genome-mining strategy for biosynthetic gene cluster prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026101304473553000_B25",
+   "doi": "10.1038/s41467-020-19986-1",
+   "author": "Skinnider",
+   "year": "2020",
+   "title": "Comprehensive prediction of secondary metabolite structure and biological activity from microbial genome sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026101304473553000_B26",
+   "doi": "10.1016/j.cell.2014.06.034",
+   "author": "Cimermancic",
+   "year": "2014",
+   "title": "Insights into secondary metabolism from a global analysis of prokaryotic biosynthetic gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026101304473553000_B27",
+   "doi": "10.1093/nar/gkaa1105",
+   "author": "Li",
+   "year": "2021",
+   "title": "RefSeq: expanding the Prokaryotic Genome Annotation Pipeline reach with protein family model curation",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026101304473553000_B28",
+   "doi": "10.1093/nar/gkae953",
+   "author": "Bağcı",
+   "year": "2024",
+   "title": "BGC Atlas: a web resource for exploring the global chemical diversity encoded in bacterial genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026101304473553000_B29",
+   "doi": "10.1093/nar/gkae1060",
+   "author": "Udwary",
+   "year": "2025",
+   "title": "The secondary metabolism collaboratory: a database and web discussion portal for secondary metabolite biosynthetic gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026101304473553000_B30",
+   "doi": "10.1186/s40793-024-00659-1",
+   "author": "Dieppa-Colón",
+   "year": "2025",
+   "title": "Prophage-DB: a comprehensive database to explore diversity, distribution, and ecology of prophages",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026101304473553000_B31",
+   "doi": "10.1093/nar/gkac1078",
+   "author": "Fullam",
+   "year": "2022",
+   "title": "proGenomes3: approaching one million accurately and consistently annotated high-quality prokaryotic genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026101304473553000_B32",
+   "doi": "10.1038/s41589-019-0400-9",
+   "author": "Navarro-Muñoz",
+   "year": "2020",
+   "title": "A computational framework to explore large-scale biosynthetic diversity",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026101304473553000_B33",
+   "doi": "10.1093/gigascience/giaa154",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kautsar SA, van der Hooft JJJ, de Ridder D  et al.  BiG-SLiCE: a highly scalable tool maps the diversity of 1.2 million biosynthetic gene clusters. Gigascience. 2021;10:giaa154. 10.1093/gigascience/giaa154"
+  },
+  {
+   "n": 34,
+   "key": "2026101304473553000_B34",
+   "doi": "10.1038/s41467-026-68733-5",
+   "author": "Draisma",
+   "year": "2026",
+   "title": "BiG-SCAPE 2.0 and BiG-SLiCE 2.0: scalable, accurate and interactive sequence clustering of metabolic gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026101304473553000_B35",
+   "doi": "10.1099/mgen.0.001050",
+   "author": "Carroll",
+   "year": "2023",
+   "title": "A multidrug-resistant Salmonella enterica Typhimurium DT104 complex lineage circulating among humans and cattle in the USA lost the ability to produce pertussis-like toxin ArtAB",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026101304473553000_B36",
+   "doi": "10.1038/s41467-024-52450-y",
+   "author": "Liao",
+   "year": "2024",
+   "title": "Prophage-encoded antibiotic resistance genes are enriched in human-impacted environments",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026101304473553000_B37",
+   "doi": "10.1093/femsre/fuaa041",
+   "author": "Schroven",
+   "year": "2021",
+   "title": "Bacteriophages as drivers of bacterial virulence and their potential for biotechnological exploitation",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026101304473553000_B38",
+   "doi": "10.1128/msphere.00031-24",
+   "author": "Yates",
+   "year": "2024",
+   "title": "What’s on a prophage: analysis of Salmonella spp. prophages identifies a diverse range of cargo with multiple virulence- and metabolism-associated functions",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026101304473553000_B39",
+   "doi": "10.1093/ismeco/ycaf225",
+   "author": "Paccagnella",
+   "year": "2025",
+   "title": "PanBGC: a pangenome-inspired framework for comparative analysis of biosynthetic gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026101304473553000_B40",
+   "doi": "10.1093/nar/gkad644",
+   "author": "Audrey",
+   "year": "2023",
+   "title": "A systematic approach to classify and characterize genomic islands driven by conjugative mobility using protein signatures",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026101304473553000_B41",
+   "doi": "10.1186/1471-2105-10-421",
+   "author": "Camacho",
+   "year": "2009",
+   "title": "BLAST+: architecture and applications",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026101304473553000_B42",
+   "doi": "10.1038/nbt.3988",
+   "author": "Steinegger",
+   "year": "2017",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026101304473553000_B43",
+   "doi": "10.1093/bioinformatics/bts565",
+   "author": "Fu",
+   "year": "2012",
+   "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026101304473553000_B44",
+   "doi": "10.1038/s41592-021-01101-x",
+   "author": "Buchfink",
+   "year": "2021",
+   "title": "Sensitive protein alignments at tree-of-life scale using DIAMOND",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026101304473553000_B45",
+   "doi": "10.1038/nchembio.1659",
+   "author": "Doroghazi",
+   "year": "2014",
+   "title": "A roadmap for natural product discovery based on large-scale genomics and metabolomics",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026101304473553000_B46",
+   "doi": "10.1038/nchembio.1890",
+   "author": "Medema",
+   "year": "2015",
+   "title": "Minimum information about a biosynthetic gene cluster",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026101304473553000_B47",
+   "doi": "10.1093/nar/gkaa913",
+   "author": "Mistry",
+   "year": "2021",
+   "title": "Pfam: the protein families database in 2021",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026101304473553000_B48",
+   "doi": "",
+   "author": "R Core Team",
+   "year": "2026",
+   "title": "R: A language and environment for statistical computing",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026101304473553000_B49",
+   "doi": "10.1093/nar/gkv1226",
+   "author": "Kitts",
+   "year": "2015",
+   "title": "Assembly: a resource for assembled genomes at NCBI",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "2026101304473553000_B50",
+   "doi": "10.1093/nar/gkab335",
+   "author": "Blin",
+   "year": "2021",
+   "title": "antiSMASH 6.0: improving cluster detection and comparison capabilities",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "2026101304473553000_B51",
+   "doi": "10.1186/1471-2105-11-119",
+   "author": "Hyatt",
+   "year": "2010",
+   "title": "Prodigal: prokaryotic gene recognition and translation initiation site identification",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "2026101304473553000_B52",
+   "doi": "10.1093/nar/gkac1049",
+   "author": "Terlouw",
+   "year": "2023",
+   "title": "MIBiG 3.0: a community-driven effort to annotate experimentally validated biosynthetic gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "2026101304473553000_B53",
+   "doi": "10.1038/nbt.3820",
+   "author": "Di Tommaso",
+   "year": "2017",
+   "title": "Nextflow enables reproducible computational workflows",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "2026101304473553000_B54",
+   "doi": "10.1093/nar/gkab776",
+   "author": "Parks",
+   "year": "2021",
+   "title": "GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "2026101304473553000_B55",
+   "doi": "10.1038/nmeth.2575",
+   "author": "Mende",
+   "year": "2013",
+   "title": "Accurate and universal delineation of prokaryotic species",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "2026101304473553000_B56",
+   "doi": "10.21105/joss.00861",
+   "author": "McInnes",
+   "year": "2018",
+   "title": "UMAP: Uniform Manifold Approximation and Projection",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "2026101304473553000_B57",
+   "doi": "10.1093/bioinformatics/btad214",
+   "author": "Larralde",
+   "year": "2023",
+   "title": "PyHMMER: a Python library binding to HMMER for efficient sequence analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "2026101304473553000_B58",
+   "doi": "10.1038/s41587-023-01767-y",
+   "author": "Hao",
+   "year": "2024",
+   "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "2026101304473553000_B59",
+   "doi": "10.1038/s41592-021-01282-5",
+   "author": "Stuart",
+   "year": "2021",
+   "title": "Single-cell chromatin state analysis with Signac",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "2026101304473553000_B60",
+   "doi": "10.1093/gigascience/giy083",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zappia L, Oshlack A. Clustering trees: a visualization for evaluating clusterings at multiple resolutions. Gigascience. 2018;7:giy083. 10.1093/gigascience/giy083"
+  },
+  {
+   "n": 61,
+   "key": "2026101304473553000_B61",
+   "doi": "10.32614/rj-2017-058",
+   "author": "Winter",
+   "year": "2017",
+   "title": "rentrez: an R package for the NCBI eUtils API",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "2026101304473553000_B62",
+   "doi": "10.1093/nar/gkab1112",
+   "author": "Sayers",
+   "year": "2021",
+   "title": "Database resources of the national center for biotechnology information",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "2026101304473553000_B63",
+   "doi": "10.1093/bioinformatics/btp163",
+   "author": "Cock",
+   "year": "2009",
+   "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "2026101304473553000_B64",
+   "doi": "10.1093/bioinformatics/btac672",
+   "author": "Chaumeil",
+   "year": "2022",
+   "title": "GTDB-Tk v2: memory friendly classification with the genome taxonomy database",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "2026101304473553000_B65",
+   "doi": "10.1093/bioinformatics/btu153",
+   "author": "Seemann",
+   "year": "2014",
+   "title": "Prokka: rapid prokaryotic genome annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "2026101304473553000_B66",
+   "doi": "10.1186/1471-2105-9-329",
+   "author": "Langille",
+   "year": "2008",
+   "title": "Evaluation of genomic island predictors using a comparative genomics approach",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "2026101304473553000_B67",
+   "doi": "10.1093/bioinformatics/btg004",
+   "author": "Hsiao",
+   "year": "2003",
+   "title": "IslandPath: aiding detection of genomic islands in prokaryotes",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "2026101304473553000_B68",
+   "doi": "10.1186/1471-2105-7-142",
+   "author": "Waack",
+   "year": "2006",
+   "title": "Score-based prediction of genomic islands in prokaryotic genomes using hidden Markov models",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "2026101304473553000_B69",
+   "doi": "10.1093/nar/gku1072",
+   "author": "Hudson",
+   "year": "2015",
+   "title": "Islander: a database of precisely mapped genomic islands in tRNA and tmRNA genes",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "2026101304473553000_B70",
+   "doi": "10.1038/s41467-024-45757-3",
+   "author": "Pfeifer",
+   "year": "2024",
+   "title": "Phage-plasmids promote recombination and emergence of phages and plasmids",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "2026101304473553000_B71",
+   "doi": "10.1093/nar/gkac1080",
+   "author": "Richardson",
+   "year": "2023",
+   "title": "MGnify: the microbiome sequence data analysis resource in 2023",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "2026101304473553000_B72",
+   "doi": "10.1093/nar/gkad328",
+   "author": "Zheng",
+   "year": "2023",
+   "title": "dbCAN3: automated carbohydrate-active enzyme and substrate annotation",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "2026101304473553000_B73",
+   "doi": "10.1093/nar/gkaa742",
+   "author": "Ausland",
+   "year": "2021",
+   "title": "dbCAN-PUL: a database of experimentally characterized CAZyme gene clusters and their substrates",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "2026101304473553000_B74",
+   "doi": "10.21105/joss.01686",
+   "author": "Wickham",
+   "year": "2019",
+   "title": "Welcome to the Tidyverse",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "2026101304473553000_B75",
+   "doi": "10.1093/bioinformatics/btw313",
+   "author": "Gu",
+   "year": "2016",
+   "title": "Complex heatmaps reveal patterns and correlations in multidimensional genomic data",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "2026101304473553000_B76",
+   "doi": "10.31234/osf.io/7awm6",
+   "author": "Ahlmann-Eltze",
+   "year": "2021",
+   "title": "ggsignif: r Package for Displaying Significance Brackets for ‘ggplot2",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "2026101304473553000_B77",
+   "doi": "10.1093/bioinformatics/btab007",
+   "author": "Gilchrist",
+   "year": "2021",
+   "title": "clinker & clustermap.js: automatic generation of gene cluster comparison figures",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "2026101304473553000_B78",
+   "doi": "10.1128/microbiolspec.vmbf-0012-2015",
+   "author": "Green",
+   "year": "2016",
+   "title": "Bacterial secretion systems: an overview",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "2026101304473553000_B79",
+   "doi": "10.1098/rstb.2015.0020",
+   "author": "Diepold",
+   "year": "2015",
+   "title": "Type III secretion systems: the bacterial flagellum and the injectisome",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "2026101304473553000_B80",
+   "doi": "10.1146/annurev-micro-032521-025503",
+   "author": "Worrall",
+   "year": "2023",
+   "title": "Structural insights into type III secretion systems of the bacterial flagellum and injectisome",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "2026101304473553000_B81",
+   "doi": "10.1371/journal.pbio.3000390",
+   "author": "Denise",
+   "year": "2019",
+   "title": "Diversification of the type IV filament superfamily into machines for adhesion, protein secretion, DNA uptake, and motility",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "2026101304473553000_B82",
+   "doi": "10.1038/s41467-023-41200-1",
+   "author": "Tassinari",
+   "year": "2023",
+   "title": "Assembly mechanism of a Tad secretion system secretin-pilotin complex",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "2026101304473553000_B83",
+   "doi": "10.1016/j.mib.2024.102468",
+   "author": "Whitfield",
+   "year": "2024",
+   "title": "The type IVc pilus: just a Tad different",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "2026101304473553000_B84",
+   "doi": "10.1038/s41573-023-00774-7",
+   "author": "Mullowney",
+   "year": "2023",
+   "title": "Artificial intelligence for natural product drug discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "2026101304473553000_B85",
+   "doi": "10.1038/s41592-018-0046-7",
+   "author": "Grüning",
+   "year": "2018",
+   "title": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2582743722",
+   "doi": "10.32614/r.manuals",
+   "title": "R: A Language and Environment for Statistical Computing",
+   "year": 2000,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "R Core Team"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990427812",
+   "doi": "10.21105/joss.01686",
+   "title": "Welcome to the Tidyverse",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hadley Wickham",
+    "Mara Averick",
+    "Jennifer Bryan",
+    "Winston Chang",
+    "Lucy D’Agostino McGowan",
+    "Romain François",
+    "Garrett Grolemund",
+    "Alex Hayes",
+    "Lionel Henry",
+    "Jim Hester"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142678478",
+   "doi": "10.1186/1471-2105-10-421",
+   "title": "BLAST+: architecture and applications",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Camacho Christiam",
+    "George Coulouris",
+    "Vahram Avagyan",
+    "Ning Ma",
+    "Jason S. Papadopoulos",
+    "Kevin Bealer",
+    "Thomas Madden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096093282",
+   "doi": "10.1093/bioinformatics/btu153",
+   "title": "Prokka: rapid prokaryotic genome annotation",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Torsten Seemann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143485490",
+   "doi": "10.1186/1471-2105-11-119",
+   "title": "Prodigal: prokaryotic gene recognition and translation initiation site identification",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Doug Hyatt",
+    "Gwo-Liang Chen",
+    "Philip F. LoCascio",
+    "Miriam Land",
+    "Frank W. Larimer",
+    "Loren Hauser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2889326414",
+   "doi": "10.21105/joss.00861",
+   "title": "UMAP: Uniform Manifold Approximation and Projection",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Leland McInnes",
+    "John Healy",
+    "Nathaniel Saul",
+    "Lukas Großberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2549976854",
+   "doi": "10.1038/s41598-016-0001-8",
+   "title": "Ultrastructural Characterization of the Lower Motor System in a Mouse Model of Krabbe Disease",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Valentina Cappello",
+    "Laura Marchetti",
+    "Paola Parlanti",
+    "Silvia Landi",
+    "Ilaria Tonazzini",
+    "Marco G. Cecchini",
+    "Vincenzo Piazza",
+    "Mauro Gemmi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170747616",
+   "doi": "10.1093/bioinformatics/bts565",
+   "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "LiMin Fu",
+    "Beifang Niu",
+    "Zhengwei Zhu",
+    "Sitao Wu",
+    "Weizhong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2406250479",
+   "doi": "10.1093/bioinformatics/btw313",
+   "title": "Complex heatmaps reveal patterns and correlations in multidimensional genomic data",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Zuguang Gu",
+    "Roland Eils",
+    "Matthias Schlesner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011366455",
+   "doi": "10.1021/acs.jnatprod.9b01285",
+   "title": "Natural Products as Sources of New Drugs over the Nearly Four Decades from 01/1981 to 09/2019",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David J. Newman",
+    "Gordon M. L. Cragg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114850508",
+   "doi": "10.1093/bioinformatics/btp163",
+   "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Peter Cock",
+    "Tiago Antão",
+    "Jeffrey T. Chang",
+    "Brad Chapman",
+    "Cymon J. Cox",
+    "Andrew Dalke",
+    "Iddo Friedberg",
+    "Thomas Hamelryck",
+    "Frank Kauff",
+    "Bartek Wilczyński"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095583226",
+   "doi": "10.1093/nar/gkaa913",
+   "title": "Pfam: The protein families database in 2021",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jaina Mistry",
+    "Sara Chuguransky",
+    "Lowri Williams",
+    "Matloob Qureshi",
+    "Gustavo A Salazar",
+    "Erik L. L. Sonnhammer",
+    "Silvio C. E. Tosatto",
+    "Lisanna Paladin",
+    "Shriya Raj",
+    "Lorna Richardson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998840182",
+   "doi": "10.1038/s41467-019-13993-7",
+   "title": "U1 snRNP regulates cancer cell migration and invasion in vitro",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jung‐Min Oh",
+    "Christopher C. Venters",
+    "Chao Di",
+    "Anna Maria Pinto",
+    "Lili Wan",
+    "Ihab Younis",
+    "Zhiqiang Cai",
+    "Chie Arai",
+    "Byung Ran So",
+    "Jingqi Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950954328",
+   "doi": "10.1038/nbt.3988",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Steinegger",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605897695",
+   "doi": "10.1038/nbt.3820",
+   "title": "Nextflow enables reproducible computational workflows",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paolo Di Tommaso",
+    "Maria Chatzou",
+    "Evan W. Floden",
+    "Pablo Prieto",
+    "Emilio Palumbo",
+    "Cédric Notredame"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135639274",
+   "doi": "10.1093/nar/gkr466",
+   "title": "antiSMASH: rapid identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genome sequences",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marnix H. Medema",
+    "Kai Blin",
+    "Peter Cimermančič",
+    "Victor de Jager",
+    "Piotr Zakrzewski",
+    "Michael Andrew Fischbach",
+    "Tilmann Weber",
+    "Eriko Takano",
+    "Rainer Breitling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100363512",
+   "doi": "10.1093/nar/gkr485",
+   "title": "PHAST: A Fast Phage Search Tool",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "You Lang Zhou",
+    "Yong Liang",
+    "Karlene H. Lynch",
+    "Jonathan J. Dennis",
+    "David Scott Wishart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765745983",
+   "doi": "10.1038/s41592-018-0046-7",
+   "title": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "The Bioconda Team",
+    "Björn Grüning",
+    "Ryan Dale",
+    "Andreas Sjödin",
+    "Brad Chapman",
+    "Jillian Rowe",
+    "Christopher H. Tomkins-Tinch",
+    "Renan Valieris",
+    "Johannes Köster"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2610656577",
+   "doi": "10.1093/nar/gkx343",
+   "title": "IslandViewer 4: expanded prediction of genomic islands for larger-scale datasets",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Claire Bertelli",
+    "Matthew R. Laird",
+    "Kelly Porter Williams",
+    "Britney Y. Lau",
+    "Gemma R Hoad",
+    "Geoffrey L. Winsor",
+    "Fiona S. L. Brinkman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2308145610",
+   "doi": "10.1128/microbiolspec.vmbf-0012-2015",
+   "title": "Bacterial Secretion Systems: An Overview",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erin R. Green",
+    "Joan C. Mecsas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2784532673",
+   "doi": "10.1126/science.aar4120",
+   "title": "Systematic discovery of antiphage defense systems in the microbial pangenome",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shany Doron",
+    "Sarah Melamed",
+    "Gal Ofir",
+    "Azita Leavitt",
+    "Anna Lopatina",
+    "Mai Keren",
+    "Gil Amitai",
+    "Rotem Sorek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3109735703",
+   "doi": "10.1093/nar/gkaa1105",
+   "title": "RefSeq: expanding the Prokaryotic Genome Annotation Pipeline reach with protein family model curation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenjun Li",
+    "Kathleen O’Neill",
+    "Daniel H. Haft",
+    "Michael N. DiCuccio",
+    "Vyacheslav Chetvernin",
+    "Azat J. Badretdin",
+    "George Coulouris",
+    "Farideh Chitsaz",
+    "Myra K. Derbyshire",
+    "A. Scott Durkin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990471452",
+   "doi": "10.1038/s41589-019-0400-9",
+   "title": "A computational framework to explore large-scale biosynthetic diversity",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jorge Carlos Navarro-Muñoz",
+    "Nelly Selem Mojica",
+    "Michael W. Mullowney",
+    "Satria Ardhe Kautsar",
+    "James H. Tryon",
+    "Elizabeth I. Parkinson",
+    "Emmanuel L. C. de los Santos",
+    "Marley Yeong",
+    "Pablo Cruz‐Morales",
+    "Sahar Abubucker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2009257824",
+   "doi": "10.1016/j.cell.2014.06.034",
+   "title": "Insights into Secondary Metabolism from a Global Analysis of Prokaryotic Biosynthetic Gene Clusters",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Peter Cimermančič",
+    "Marnix H. Medema",
+    "Jan Claesen",
+    "Kenji L. Kurita",
+    "Laura C. Wieland Brown",
+    "Konstantinos Mavrommatis",
+    "Amrita Pati",
+    "Paul A. Godfrey",
+    "Michael Koehrsen",
+    "Jon Clardy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952100718",
+   "doi": "10.1093/gigascience/giy083",
+   "title": "Clustering trees: a visualization for evaluating clusterings at multiple resolutions",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Luke Zappia",
+    "Alicia Oshlack"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2187341651",
+   "doi": "10.1038/nchembio.1890",
+   "title": "Minimum Information about a Biosynthetic Gene cluster",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marnix H. Medema",
+    "Renzo Kottmann",
+    "Pelin Yilmaz",
+    "Matthew Cummings",
+    "John B. Biggins",
+    "Kai Blin",
+    "Irene de Bruijn",
+    "Yit‐Heng Chooi",
+    "Jan Claesen",
+    "Robert Cameron Coates"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2038492487",
+   "doi": "10.1186/1471-2105-11-1",
+   "title": "Detection of gene pathways with predictive power for breast cancer prognosis",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuangge Ma",
+    "Michael R. Kosorok"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041537722",
+   "doi": "10.1038/nchembio.1659",
+   "title": "A roadmap for natural product discovery based on large-scale genomics and metabolomics",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "James R. Doroghazi",
+    "Jessica C. Albright",
+    "Anthony W. Goering",
+    "Kou‐San Ju",
+    "Robert Richard Haines",
+    "Konstantin Tchalukov",
+    "David P. Labeda",
+    "Neil L. Kelleher",
+    "William W. Metcalf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2299009003",
+   "doi": "10.1038/srep23080",
+   "title": "Identification of protein secretion systems in bacterial genomes",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sophie S. Abby",
+    "Jean Cury",
+    "Julien Guglielmini",
+    "Bertrand Néron",
+    "Marie Touchon",
+    "Eduardo P. C. Rocha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2967688728",
+   "doi": "10.1093/nar/gkz654",
+   "title": "A deep learning genome-mining strategy for biosynthetic gene cluster prediction",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Geoffrey D. Hannigan",
+    "David Příhoda",
+    "Andrej Palička",
+    "Jindřich Soukup",
+    "Ondřej Klempíř",
+    "Lena Rampula",
+    "Jindrich Durcak",
+    "Michael Wurst",
+    "Jakub Kotowski",
+    "Dan Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107629351",
+   "doi": "10.1038/s41467-020-19986-1",
+   "title": "Comprehensive prediction of secondary metabolite structure and biological activity from microbial genome sequences",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael A. Skinnider",
+    "Chad W. Johnston",
+    "Mathusan Gunabalasingam",
+    "Nishanth J. Merwin",
+    "Agata Kieliszek",
+    "Robyn J. MacLellan",
+    "Haoxin Li",
+    "Michael R. M. Ranieri",
+    "Andrew Webster",
+    "My P. T. Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1553112231",
+   "doi": "10.1186/1471-2105-7-142",
+   "title": "Score-based prediction of genomic islands in prokaryotic genomes using hidden Markov models",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephan Waack",
+    "Oliver Keller",
+    "Roman Asper",
+    "Thomas Brodag",
+    "Carsten Damm",
+    "W. Florian Fricke",
+    "Katharina Surovcik",
+    "Peter Meinicke",
+    "Rainer Merkl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2225557190",
+   "doi": "10.1093/nar/gkv1226",
+   "title": "Assembly: a resource for assembled genomes at NCBI",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Paul Kitts",
+    "Deanna M. Church",
+    "Françoise Thibaud‐Nissen",
+    "Jinna Choi",
+    "Vichet Hem",
+    "Victor Sapojnikov",
+    "Robert G. Smith",
+    "Tatiana A. Tatusova",
+    "Charlie C. Xiang",
+    "Andrey Zherikov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171908015",
+   "doi": "10.1093/molbev/mst025",
+   "title": "Detecting Sequence Homology at the Gene Cluster Level with MultiGeneBlast",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marnix H. Medema",
+    "Eriko Takano",
+    "Rainer Breitling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2014874550",
+   "doi": "10.1073/pnas.0709132105",
+   "title": "The evolution of gene collectives: How natural selection drives chemical innovation",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael Andrew Fischbach",
+    "Christopher T. Walsh",
+    "Jon Clardy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051838613",
+   "doi": "10.1038/nmeth.2575",
+   "title": "Accurate and universal delineation of prokaryotic species",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel R. Mende",
+    "Shinichi Sunagawa",
+    "Georg Zeller",
+    "Peer Bork"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2761566426",
+   "doi": "10.1093/nar/gkx894",
+   "title": "dbCAN-seq: a database of carbohydrate-active enzyme (CAZyme) sequence and annotation",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Le Huang",
+    "Han Zhang",
+    "Peizhi Wu",
+    "Sarah Entwistle",
+    "Xueqiong Li",
+    "Tanner Yohe",
+    "Haidong Yi",
+    "Zhenglu Yang",
+    "Yanbin Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2179902466",
+   "doi": "10.1098/rstb.2015.0020",
+   "title": "Type III secretion systems: the bacterial flagellum and the injectisome",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andreas Diepold",
+    "Judith P. Armitage"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017386511",
+   "doi": "10.1093/bioinformatics/btaa250",
+   "title": "Phigaro: high-throughput prophage sequence annotation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elizaveta V. Starikova",
+    "Polina Tikhonova",
+    "Nikita A. Prianichnikov",
+    "Chris M. Rands",
+    "Evgeny M. Zdobnov",
+    "Elena N. Ilina",
+    "Vadim Markovich Govorun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944870141",
+   "doi": "10.1093/nar/gkz380",
+   "title": "Prophage Hunter: an integrative hunting tool for active prophages",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenchen Song",
+    "Hai‐Xi Sun",
+    "Carolyn Zhang",
+    "Cheng Li",
+    "Ye Peng",
+    "Ziqing Deng",
+    "Dan Wang",
+    "Yun Wang",
+    "Ming Hu",
+    "Wenen Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962685397",
+   "doi": "10.1371/journal.pbio.3000390",
+   "title": "Diversification of the type IV filament superfamily into machines for adhesion, protein secretion, DNA uptake, and motility",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rémi Denise",
+    "Sophie S. Abby",
+    "Eduardo P. C. Rocha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121621283",
+   "doi": "10.1093/bioinformatics/btg004",
+   "title": "IslandPath: aiding detection of genomic islands in prokaryotes",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "William Hsiao",
+    "Ivan Wan",
+    "Steven J.M. Jones",
+    "Fiona S. L. Brinkman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158406706",
+   "doi": "10.1093/nar/gkl732",
+   "title": "Phage_Finder: Automated identification and classification of prophage regions in complete bacterial genome sequences",
+   "year": 2006,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Derrick E. Fouts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129978006",
+   "doi": "10.1186/1471-2105-9-329",
+   "title": "Evaluation of genomic island predictors using a comparative genomics approach",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Morgan G. I. Langille",
+    "William Hsiao",
+    "Fiona S. L. Brinkman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1819081776",
+   "doi": "10.1016/j.jbiotec.2015.09.008",
+   "title": "GIPSy: Genomic island prediction software",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Siomar de Castro Soares",
+    "Hakan Geyik",
+    "Rommel Thiago Jucá Ramos",
+    "Pablo Henrique Caracciolo Gomes de Sá",
+    "Eudes G. V. Barbosa",
+    "Jan Baumbach",
+    "Henrique César Pereira Figueiredo",
+    "Anderson Miyoshi",
+    "Andreas Tauch",
+    "Artur Silva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158847524",
+   "doi": "10.1093/nar/gku1072",
+   "title": "Islander: a database of precisely mapped genomic islands in tRNA and tmRNA genes",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Corey M Hudson",
+    "Britney Y. Lau",
+    "Kelly Porter Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087570014",
+   "doi": "10.1093/nar/gkaa742",
+   "title": "dbCAN-PUL: a database of experimentally characterized CAZyme gene clusters and their substrates",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Catherine Ausland",
+    "Jinfang Zheng",
+    "Haidong Yi",
+    "Bowen Yang",
+    "Li Tang",
+    "Xuehuan Feng",
+    "Bo Zheng",
+    "Yanbin Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084094242",
+   "doi": "10.1093/femsre/fuaa041",
+   "title": "Bacteriophages as drivers of bacterial virulence and their potential for biotechnological exploitation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaat Schroven",
+    "Abram Aertsen",
+    "Rob Lavigne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2012801512",
+   "doi": "10.1002/biot.201000181",
+   "title": "Prokaryotic gene clusters: A rich toolbox for synthetic biology",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael Andrew Fischbach",
+    "Christopher A. Voigt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904921467",
+   "doi": "10.3389/fgene.2018.00619",
+   "title": "Comparative Analysis of Genomic Island Prediction Tools",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Camilo da Silva Filho",
+    "Roberto Tadeu Raittz",
+    "Dieval Guizelini",
+    "Camilla Reginatto De Pierri",
+    "Diônata Willian Augusto",
+    "Izabella Castilhos Ribeiro dos Santos-Weiss",
+    "Jeroniza Nunes Marchaukoski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119952098",
+   "doi": "10.1038/s41573-020-00114-z",
+   "title": "Natural products in drug discovery: advances and opportunities",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Atanas G. Atanasov",
+    "Sergey B. Zotchev",
+    "Verena Maria Dirsch",
+    "the International Natural Product Sciences Taskforce",
+    "İlkay Erdoğan Orhan",
+    "Maciej Banach",
+    "Judith Maria Rollinger",
+    "Davide Barreca",
+    "Wolfram Weckwerth",
+    "Rudolf Bauer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378212544",
+   "doi": "10.1038/s41587-023-01767-y",
+   "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuhan Hao",
+    "Tim Stuart",
+    "Madeline H. Kowalski",
+    "Saket Choudhary",
+    "Paul Hoffman",
+    "Austin Hartman",
+    "Avi Srivastava",
+    "Gesmira Molla",
+    "Shaista Madad",
+    "Carlos Fernandez‐Granda"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3143063265",
+   "doi": "10.1038/s41592-021-01101-x",
+   "title": "Sensitive protein alignments at tree-of-life scale using DIAMOND",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin J. Buchfink",
+    "Klaus Reuter",
+    "Hajk‐Georg Drost"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289274885",
+   "doi": "10.1093/nar/gkab1112",
+   "title": "Database resources of the national center for biotechnology information",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eric W Sayers",
+    "Evan Bolton",
+    "James Rodney Brister",
+    "Kathi Canese",
+    "Jessica Chan",
+    "Donald C. Comeau",
+    "Ryan P. Connor",
+    "Kathryn Funk",
+    "Chris Kelly",
+    "Sunghwan Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3161596995",
+   "doi": "10.1093/nar/gkab335",
+   "title": "antiSMASH 6.0: improving cluster detection and comparison capabilities",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kai Blin",
+    "Simon Shaw",
+    "Alexander Kloosterman",
+    "Zachary Charlop–Powers",
+    "Gilles P. van Wezel",
+    "Marnix H. Medema",
+    "Tilmann Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3200103613",
+   "doi": "10.1093/nar/gkab776",
+   "title": "GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Donovan H. Parks",
+    "Maria S. Chuvochina",
+    "Christian Rinke",
+    "Aaron James Mussig",
+    "Pierre-Alain Chaumeil",
+    "Philip Hugenholtz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4304481015",
+   "doi": "10.1093/bioinformatics/btac672",
+   "title": "GTDB-Tk v2: memory friendly classification with the genome taxonomy database",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pierre-Alain Chaumeil",
+    "Aaron James Mussig",
+    "Philip Hugenholtz",
+    "Donovan H. Parks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3210860076",
+   "doi": "10.1038/s41592-021-01282-5",
+   "title": "Single-cell chromatin state analysis with Signac",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tim Stuart",
+    "Avi Srivastava",
+    "Shaista Madad",
+    "Caleb A. Lareau",
+    "Rahul Satija"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121652846",
+   "doi": "10.1093/bioinformatics/btab007",
+   "title": "clinker & clustermap.js: automatic generation of gene cluster comparison figures",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Cameron L. M. Gilchrist",
+    "Yit‐Heng Chooi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367598489",
+   "doi": "10.1093/nar/gkad328",
+   "title": "dbCAN3: automated carbohydrate-active enzyme and substrate annotation",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jinfang Zheng",
+    "Qiwei Ge",
+    "Yuchen Yan",
+    "Xinpeng Zhang",
+    "Le Huang",
+    "Yanbin Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386923826",
+   "doi": "10.1038/s41587-023-01953-y",
+   "title": "Identification of mobile genetic elements with geNomad",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Antônio Pedro Camargo",
+    "Simon Roux",
+    "Frederik Schulz",
+    "Michal Babinski",
+    "Yan Xu",
+    "Bin Hu",
+    "Patrick S. G. Chain",
+    "Stephen Nayfach",
+    "Nikos C. Kyrpides"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229443239",
+   "doi": "10.1038/s41467-022-30269-9",
+   "title": "Systematic and quantitative view of the antiviral arsenal of prokaryotes",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Florian Tesson",
+    "Alexandre Hervé",
+    "Ernest Mordret",
+    "Marie Touchon",
+    "Camille d’Humières",
+    "Jean Cury",
+    "Aude G. Bernheim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376871556",
+   "doi": "10.1093/nar/gkad382",
+   "title": "PHASTEST: faster than PHASTER, better than PHAST",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David Scott Wishart",
+    "Scott Han",
+    "Sukanta Saha",
+    "Eponine Oler",
+    "Harrison Peters",
+    "Jason R. Grant",
+    "Paul Stothard",
+    "Vasuk Gautam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386607677",
+   "doi": "10.1038/s41573-023-00774-7",
+   "title": "Artificial intelligence for natural product drug discovery",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael W. Mullowney",
+    "Katherine Duncan",
+    "Somayah S. Elsayed",
+    "Neha Garg",
+    "Justin J. J. van der Hooft",
+    "Nathaniel I. Martin",
+    "David Meijer",
+    "Barbara R. Terlouw",
+    "Friederike Biermann",
+    "Kai Blin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310957810",
+   "doi": "10.1093/nar/gkac1080",
+   "title": "MGnify: the microbiome sequence data analysis resource in 2023",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lorna Richardson",
+    "Ben Allen",
+    "Germana Baldi",
+    "Martín Beracochea",
+    "Maxwell L. Bileschi",
+    "Tony Burdett",
+    "Josephine Burgin",
+    "Juan Caballero-Pérez",
+    "Guy R. Cochrane",
+    "Lucy J. Colwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309305948",
+   "doi": "10.1093/nar/gkac1049",
+   "title": "MIBiG 3.0: a community-driven effort to annotate experimentally validated biosynthetic gene clusters",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barbara R. Terlouw",
+    "Kai Blin",
+    "Jorge Carlos Navarro-Muñoz",
+    "Nicole E. Avalon",
+    "Marc G. Chevrette",
+    "Susan Egbert",
+    "Sang Hyeon Lee",
+    "David Meijer",
+    "Michael J. J. Recchia",
+    "Zachary L. Reitz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3160158271",
+   "doi": "10.31234/osf.io/7awm6",
+   "title": "ggsignif: R Package for Displaying Significance Brackets for 'ggplot2'",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Constantin Ahlmann-Eltze",
+    "Indrajeet Patil"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205771756",
+   "doi": "10.1038/s41467-021-27699-2",
+   "title": "Author Correction: Visualizing group II intron dynamics between the first and second steps of splicing",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jacopo Manigrasso",
+    "Isabel Chillón",
+    "Vito Genna",
+    "Pietro Vidossich",
+    "Srinivas Somarowthu",
+    "Anna Marie Pyle",
+    "Marco De Vivo",
+    "Marco Marcia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313506857",
+   "doi": "10.1038/s41467-022-34464-6",
+   "title": "The splanchnic mesenchyme is the tissue of origin for pancreatic fibroblasts during homeostasis and tumorigenesis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lu Han",
+    "Yongxia Wu",
+    "Kun Fang",
+    "Sean Sweeney",
+    "Ulyss Roesner",
+    "Melodie Parrish",
+    "Khushbu Patel",
+    "Tom Walter",
+    "Julia Piermattei",
+    "Anthony J. Trimboli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3192040753",
+   "doi": "10.1093/bioadv/vbab016",
+   "title": "cblaster: a remote search tool for rapid identification and visualization of homologous gene clusters",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cameron L. M. Gilchrist",
+    "Thomas Booth",
+    "Bram van Wersch",
+    "Liana van Grieken",
+    "Marnix H. Medema",
+    "Yit‐Heng Chooi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4251447235",
+   "doi": "10.32614/rj-2017-058",
+   "title": "rentrez: An R package for the NCBI eUtils API",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "J. Winter David"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204025149",
+   "doi": "10.1093/nar/gkab883",
+   "title": "Identification and classification of antiviral defence systems in bacteria and archaea with PADLOC reveals new system types",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Leighton J. Payne",
+    "Thomas C. Todeschini",
+    "Yi Wu",
+    "Benjamin J. Perry",
+    "Clive W. Ronson",
+    "Peter C. Fineran",
+    "Franklin L. Nóbrega",
+    "Simon A. Jackson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121081543",
+   "doi": "10.1093/gigascience/giaa154",
+   "title": "BiG-SLiCE: A highly scalable tool maps the diversity of 1.2 million biosynthetic gene clusters",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Satria Ardhe Kautsar",
+    "Justin J. J. van der Hooft",
+    "Dick de Ridder",
+    "Marnix H. Medema"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4298006042",
+   "doi": "10.1093/nsr/nwac206",
+   "title": "Natural products and drug discovery",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David J. Newman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366352204",
+   "doi": "10.1093/bioinformatics/btad214",
+   "title": "PyHMMER: a Python library binding to HMMER for efficient sequence analysis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Larralde",
+    "Georg Zeller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402923088",
+   "doi": "10.1038/s41467-024-52450-y",
+   "title": "Prophage-encoded antibiotic resistance genes are enriched in human-impacted environments",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hanpeng Liao",
+    "Chen Liu",
+    "Shungui Zhou",
+    "Chunqin Liu",
+    "David John Eldridge",
+    "Chaofan Ai",
+    "Steven W. Wilhelm",
+    "Brajesh Kumar Singh",
+    "Xiaolong Liang",
+    "Mark A. Radosevich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391954555",
+   "doi": "10.1038/s41467-024-45757-3",
+   "title": "Phage-plasmids promote recombination and emergence of phages and plasmids",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eugen Pfeifer",
+    "Eduardo P. C. Rocha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125601577",
+   "doi": "10.1038/s41467-026-68733-5",
+   "title": "BiG-SCAPE 2.0 and BiG-SLiCE 2.0: scalable, accurate and interactive sequence clustering of metabolic gene clusters",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arjan Draisma",
+    "Catarina Loureiro",
+    "Nico L L Louwen",
+    "Satria Ardhe Kautsar",
+    "Jorge Carlos Navarro-Muñoz",
+    "Drew T. Doering",
+    "Nigel J. Mouncey",
+    "Marnix H. Medema"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3158368350",
+   "doi": "10.1101/2021.05.03.442509",
+   "title": "Accurate de novo identification of biosynthetic gene clusters with GECCO",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Laura M. Carroll",
+    "Martin Larralde",
+    "Jonas Simon Fleck",
+    "Ruby Ponnudurai",
+    "Alessio Milanese",
+    "Elisa Cappio Barazzone",
+    "Georg Zeller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309506970",
+   "doi": "10.1093/nar/gkac1078",
+   "title": "proGenomes3: approaching one million accurately and consistently annotated high-quality prokaryotic genomes",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anthony Fullam",
+    "Ivica Letunić",
+    "Thomas Schmidt",
+    "Quinten R. Ducarmon",
+    "Nicolai Karcher",
+    "Supriya Khedkar",
+    "Michael Kuhn",
+    "Martin Larralde",
+    "Oleksandr M. Maistrenko",
+    "Lukas Malfertheiner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386766625",
+   "doi": "10.1146/annurev-micro-032521-025503",
+   "title": "Structural Insights into Type III Secretion Systems of the Bacterial Flagellum and Injectisome",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "L.J. Worrall",
+    "D.D. Majewski",
+    "Natalie C. J. Strynadka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403924741",
+   "doi": "10.1093/nar/gkae953",
+   "title": "BGC Atlas: a web resource for exploring the global chemical diversity encoded in bacterial genomes",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Caner Bağcı",
+    "Matin Nuhamunada",
+    "Hemant Goyat",
+    "Casimir Ladanyi",
+    "Luděk Sehnal",
+    "Kai Blin",
+    "Satria Ardhe Kautsar",
+    "Azat Tagirdzhanov",
+    "Alexey A. Gurevich",
+    "Shrikant Subhash Mantri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406306461",
+   "doi": "10.1186/s40793-024-00659-1",
+   "title": "Prophage-DB: a comprehensive database to explore diversity, distribution, and ecology of prophages",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Etan Dieppa-Colón",
+    "Cody Martin",
+    "James C. Kosmopoulos",
+    "Karthik Anantharaman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393965257",
+   "doi": "10.1016/j.mib.2024.102468",
+   "title": "The type IVc pilus: just a Tad different",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gregory B. Whitfield",
+    "Yves V. Brun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404432370",
+   "doi": "10.1093/nar/gkae1060",
+   "title": "The secondary metabolism collaboratory: a database and web discussion portal for secondary metabolite biosynthetic gene clusters",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Udwary",
+    "Drew T. Doering",
+    "Bryce Foster",
+    "Tatyana Smirnova",
+    "Satria Ardhe Kautsar",
+    "Nigel J. Mouncey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414183190",
+   "doi": "10.1038/s41592-025-02816-x",
+   "title": "De novo discovery of conserved gene clusters in microbial genomes with Spacedust",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ruoshi Zhang",
+    "Milot Mirdita",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385442729",
+   "doi": "10.1093/nar/gkad644",
+   "title": "A systematic approach to classify and characterize genomic islands driven by conjugative mobility using protein signatures",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Audrey Bioteau",
+    "Nicolas Cellier",
+    "Frédérique White",
+    "Pierre‐Étienne Jacques",
+    "Vincent Burrus"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398206047",
+   "doi": "10.1128/msphere.00031-24",
+   "title": "What’s on a prophage: analysis of Salmonella spp. prophages identifies a diverse range of cargo with multiple virulence- and metabolism-associated functions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Caroline R. Yates",
+    "Anthony Nguyen",
+    "Jingqiu Liao",
+    "Rachel A. Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416759958",
+   "doi": "10.1093/ismeco/ycaf225",
+   "title": "PanBGC: a pangenome-inspired framework for comparative analysis of biosynthetic gene clusters",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Paccagnella",
+    "Caner Bağcı",
+    "Athina Gavriilidou",
+    "Nadine Ziemert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386710757",
+   "doi": "10.1038/s41467-023-41200-1",
+   "title": "Assembly mechanism of a Tad secretion system secretin-pilotin complex",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matteo Tassinari",
+    "Marta Rudzite",
+    "Alain Filloux",
+    "Harry H. Low"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399724813",
+   "doi": "10.1093/bioadv/vbae089",
+   "title": "Discovering genomic islands in unannotated bacterial genomes using sequence embedding",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Priyanka Banerjee",
+    "Oliver Eulenstein",
+    "Iddo Friedberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4245044541",
+   "doi": "10.7287/peerj.preprints.3179",
+   "title": "rentrez: An R package for the NCBI eUtils API",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David J. Winter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414087430",
+   "doi": "10.1101/2025.09.09.675188",
+   "title": "Scalable and interpretable secretion system annotation with Sismis",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Larralde",
+    "Florian Albrecht",
+    "J. Blom",
+    "Johan Henriksson",
+    "Laura M. Carroll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383066544",
+   "doi": "10.1099/mgen.0.001050",
+   "title": "A multidrug-resistant Salmonella enterica Typhimurium DT104 complex lineage circulating among humans and cattle in the USA lost the ability to produce pertussis-like toxin ArtAB",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laura M. Carroll",
+    "Nicolo Piacenza",
+    "Rachel A. Cheng",
+    "Martin Wiedmann",
+    "Claudia Guldimann"
+   ]
+  }
+ ]
+}
