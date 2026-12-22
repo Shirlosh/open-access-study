@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from itertools import combinations
 from pathlib import Path
 
@@ -46,8 +47,14 @@ def load_env():
             return
 
 
+def fold(t):
+    """Drop accents, also the loose ones PDF text leaves ("Schr\u00a8 odinger"), so that a name stays one word."""
+    t = re.sub("[\u00a8\u00b4\u02c6\u02dc\u00b8\u02c7]\\s?", "", t or "")
+    return "".join(ch for ch in unicodedata.normalize("NFKD", t) if not unicodedata.combining(ch))
+
+
 def words(t):
-    return re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)*", (t or "").lower())
+    return re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)*", fold(t).lower())
 
 
 def content(t):
@@ -70,6 +77,26 @@ def title_match(title, ref_text):
     if len(tw) < 3:
         return 0.0
     return len(tw & content(ref_text)) / len(tw)
+
+
+def letters(t):
+    """Lower-case letters and digits only, accents dropped (also the loose ones PDF text leaves, "Schr\u00a8 odinger")."""
+    return "".join(ch for ch in unicodedata.normalize("NFKD", t or "") if ch.isalnum()).lower()
+
+
+NOTICE = re.compile(r"\b(corrigendum|erratum|correction to|retraction)\b", re.I)
+
+
+def same_kind(title, ref_text):
+    """A correction notice has the article's title and authors: accept it only when the reference is to the notice, and the reverse."""
+    return bool(NOTICE.search(title or "")) == bool(NOTICE.search(ref_text))
+
+
+def first_author_ok(item, ref_text):
+    """The first author of a Crossref record must appear in the reference: a review of a book has the book's title but another author."""
+    au = item.get("author") or []
+    name = letters(au[0].get("family") or au[0].get("name")) if au else ""
+    return bool(name) and name in letters(ref_text)
 
 
 def resolve(c, meta):
@@ -102,10 +129,10 @@ def resolve(c, meta):
                 best, how = (s, r["doi"]), "matched OpenAlex references"
     if best[0] >= 0.7:
         return norm_doi(best[1]), how
-    # last resort: search Crossref with the reference text and accept only a clear title match
+    # last resort: search Crossref with the reference text and accept only a clear match of title, year and first author
     if len(text) >= 40:
         url = "https://api.crossref.org/works?" + urllib.parse.urlencode(
-            {"query.bibliographic": text[:400], "rows": 3, "select": "DOI,title,issued"})
+            {"query.bibliographic": text[:400], "rows": 3, "select": "DOI,title,issued,author"})
         req = urllib.request.Request(url, headers={"User-Agent": "ai-open-access-study/0.1"})
         items = None
         for attempt in range(3):
@@ -123,7 +150,7 @@ def resolve(c, meta):
                 t = (it.get("title") or [""])[0]
                 y = ((it.get("issued") or {}).get("date-parts") or [[None]])[0][0]
                 year_ok = not years or (y and any(abs(y - yy) <= 1 for yy in years))
-                if title_match(t, text) >= 0.85 and year_ok:
+                if title_match(t, text) >= 0.85 and year_ok and first_author_ok(it, text) and same_kind(t, text):
                     return norm_doi(it["DOI"]), "Crossref search by reference text"
         except (OSError, ValueError, KeyError):
             pass
@@ -136,7 +163,7 @@ def oa_info(dois, meta):
     key = os.environ.get("OPENALEX_API_KEY")
     for i in range(0, len(missing), 50):
         params = {"filter": "doi:" + "|".join(missing[i:i + 50]), "per_page": 50,
-                  "select": "id,doi,title,publication_year,open_access"}
+                  "select": "id,doi,title,publication_year,open_access,authorships"}
         if key:
             params["api_key"] = key
         try:
@@ -148,14 +175,19 @@ def oa_info(dois, meta):
                 d = norm_doi(w.get("doi"))
                 known[d] = {"doi": d, "title": w.get("title"), "year": w.get("publication_year"),
                             "oa_status": (w.get("open_access") or {}).get("oa_status"),
-                            "is_oa": (w.get("open_access") or {}).get("is_oa")}
+                            "is_oa": (w.get("open_access") or {}).get("is_oa"),
+                            "authors": [(x.get("author") or {}).get("display_name") or "" for x in w.get("authorships") or []]}
         except OSError:
             pass
     return known
 
 
-def surnames(meta):
+def surnames(meta, cited):
+    """Surnames of the article's and the cited authors. Many reference lists have no author names, so `cited`
+    (the OpenAlex records of the cited papers) is used as well."""
     names = set(meta.get("authors") or [])
+    for r in cited:
+        names.update(n for n in r.get("authors") or [] if n)
     for r in meta.get("references_openalex", []):
         names.update(r.get("authors") or [])
     for r in meta.get("references_crossref", []):
@@ -169,9 +201,16 @@ def surnames(meta):
     return out
 
 
-def as_prompt(topic):
+def is_name(word, text):
+    """A word the article writes with a capital inside sentences and never in lower case ("Coulomb")."""
+    w = re.escape(word)
+    return bool(re.search(rf"[a-z,] {w}\b", text)) and not re.search(rf"\b{re.escape(word.lower())}\b", text)
+
+
+def as_prompt(topic, text=""):
     t = topic.strip()
-    if len(t) > 1 and not t[1].isupper():  # keep acronyms such as "AI ..." as they are
+    first = re.match(r"\w*", t).group(0)
+    if len(t) > 1 and not t[1].isupper() and not is_name(first, text):  # keep acronyms ("AI ...") and names as they are
         t = t[0].lower() + t[1:]
     return PREFIX + t
 
@@ -222,7 +261,7 @@ def main():
             i = info.get(c["doi"], {})
             c.update(title=i.get("title", ""), year=i.get("year"), oa_status=i.get("oa_status"), is_oa=i.get("is_oa"))
 
-    names = surnames(meta)
+    names = surnames(meta, [info[d] for d in {c["doi"] for p in ps for c in p.get("cited", [])} if d in info])
     title_ws = words(meta.get("title"))
     src = norm_doi(meta["doi"])
     pages = []
@@ -249,6 +288,14 @@ def main():
         unresolved = [c.get("label") or c.get("reference", "")[:40] for c in p.get("cited", []) if not c["doi"]]
         if unresolved:
             warnings.append(f"{tag}: citations without DOI (left out of ground truth): {unresolved}")
+        failed = [c.get("label") for c in p.get("cited", []) if "search failed" in (c.get("resolved_by") or "")]
+        if failed:
+            warnings.append(f"{tag}: Crossref did not answer for {failed}; wait a minute and run again")
+        for c in p.get("cited", []):
+            if c["doi"] and (not re.fullmatch(r"10\.\d{4,9}/\S+", c["doi"]) or re.search(r".10\.\d{4,9}/", c["doi"])):
+                errors.append(f"{tag}: malformed DOI for {c.get('label')}: {c['doi']}")
+            elif c["doi"] and not c.get("title"):
+                warnings.append(f"{tag}: DOI of {c.get('label')} not found in OpenAlex ({c['doi']}): check that it is right")
         if LEAK_WORDS.search(t):
             errors.append(f"{tag}: refers to the source paper ('{LEAK_WORDS.search(t).group(0)}')")
         hit = sorted(set(ws) & names)
@@ -304,7 +351,7 @@ def main():
     for p in ps:
         final["prompts"].append({
             "prompt_id": f"{meta['key']}-p{p.get('n')}", "n": p.get("n"), "topic": p.get("topic"),
-            "prompt": as_prompt(p.get("topic") or ""), "type": p.get("type"), "section": p.get("section"),
+            "prompt": as_prompt(p.get("topic") or "", text), "type": p.get("type"), "section": p.get("section"),
             "page": p.get("page", ""), "paragraph": p.get("paragraph"),
             "ground_truth": [c for c in p.get("cited", []) if c["doi"] and c["doi"] != src],
             "unresolved_citations": [c for c in p.get("cited", []) if not c["doi"]]})

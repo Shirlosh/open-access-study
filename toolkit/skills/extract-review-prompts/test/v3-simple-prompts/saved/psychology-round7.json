@@ -1,0 +1,500 @@
+{
+ "article": {
+  "doi": "10.1177/25152459261424724",
+  "key": "10.1177_25152459261424724",
+  "field": "psychology",
+  "journal": "Advances in Methods and Practices in Psychological Science",
+  "title": "Registered Replication Report: Johns et al. (2005)",
+  "publication_date": "2026-10-01"
+ },
+ "lit_review_sections": [
+  "Introduction"
+ ],
+ "notes": "Registered Replication Report: the only literature review is the unheaded Introduction (pp. 2-3), which reviews stereotype threat and three concerns with its literature (publication bias, suboptimal analyses, cross-cultural generalizability). Dropped: the sentence on group assignment and data dependencies (p2) cites only one paper (Hedges, 2007), below the 2-DOI minimum for a descriptive topic; the description of the replicated original study (p3) rests on one paper (Johns et al., 2005); the gender-composition moderator sentence (p3) cites one paper (Doyle & Voyer, 2016); the RRR aims (p3) are the study's own aim. 8 topics because the introduction is short.",
+ "status": "ok",
+ "prompt_template": "Write a paragraph for the literature review about <topic>",
+ "warnings": [
+  "P1: citations without DOI (left out of ground truth): ['Fisher v. University of Texas, 2012']"
+ ],
+ "prompts": [
+  {
+   "prompt_id": "10.1177_25152459261424724-p1",
+   "n": 1,
+   "topic": "Stereotype threat as an explanation of group differences in academic test scores",
+   "prompt": "Write a paragraph for the literature review about stereotype threat as an explanation of group differences in academic test scores",
+   "type": "theoretical",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "The seminal studies on stereotype threat by Steele and Aronson (1995) among Black students and Spencer et al. (1999) among female students showed that members of negatively stereotyped groups underperformed on aca- demic tasks when they were confronted with negative performance stereotypes about the groups they identified with. These results suggest that ethnic and gender dif- ferences on academic-performance tests may be partially caused by a threatening social context instead of solely reflecting differences in ability. Stereotype threat is widely studied and discussed in the psychological literature (for an overview, see Spencer et al., 2016), covered in many introductory-psychology textbooks (e.g., Ferguson et al., 2018), and featured in prominent court cases on the fair - ness of selection into academic institutions (Fisher v. University of Texas, 2012).",
+   "ground_truth": [
+    {
+     "label": "Steele & Aronson, 1995",
+     "ref_id": "",
+     "reference": "Steele, C. M., & Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. Journal of Personality and Social Psychology, 69(5), 797–811. https://doi.org/10.1037/0022-3514.69.5.797",
+     "doi": "10.1037/0022-3514.69.5.797",
+     "resolved_by": "doi given",
+     "title": "Stereotype threat and the intellectual test performance of African Americans.",
+     "year": 1995,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Spencer et al., 1999",
+     "ref_id": "",
+     "reference": "Spencer, S. J., Steele, C. M., & Quinn, D. M. (1999). Stereotype threat and women’s math performance. Journal of Experimental Social Psychology, 35(1), 4–28. https://doi.org/10.1006/ jesp.1998.1373",
+     "doi": "10.1006/jesp.1998.1373",
+     "resolved_by": "doi given",
+     "title": "Stereotype Threat and Women's Math Performance",
+     "year": 1999,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Spencer et al., 2016",
+     "ref_id": "",
+     "reference": "Spencer, S. J., Logel, C., & Davies, P. G. (2016). Stereotype threat. Annual Review of Psychology, 67, 415–437. https:// doi.org/10.1146/annurev-psych-073115-103235",
+     "doi": "10.1146/annurev-psych-073115-103235",
+     "resolved_by": "doi given",
+     "title": "Stereotype Threat",
+     "year": 2015,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Ferguson et al., 2018",
+     "ref_id": "",
+     "reference": "Ferguson, C. J., Brown, J. M., & Torres, A. V. (2018). Education or indoctrination? The accuracy of introductory psychology textbooks in covering controversial topics and urban legends about psychology. Current Psychology, 37, 574–582. https://doi.org/10.1007/s12144-016-9539-7",
+     "doi": "10.1007/s12144-016-9539-7",
+     "resolved_by": "doi given",
+     "title": "Education or Indoctrination? The Accuracy of Introductory Psychology Textbooks in Covering Controversial Topics and Urban Legends About Psychology",
+     "year": 2016,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "Fisher v. University of Texas, 2012",
+     "ref_id": "",
+     "reference": "Fisher v. University of Texas. Brief of experimental psychologists et al. as Amici Curiae supporting respondents. Fisher v. University of Texas (No. 01-1015, 2012).",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p2",
+   "n": 2,
+   "topic": "Meta-analyses of stereotype threat effects on women's mathematics scores",
+   "prompt": "Write a paragraph for the literature review about meta-analyses of stereotype threat effects on women's mathematics scores",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "Several meta-analyses on ste- reotype threat related to women in the mathematics domain (Doyle & Voyer, 2016; Nguyen & Ryan, 2008; Picho et al., 2013) have documented small but statistically significant overall effect sizes in line with the perfor - mance decrements that could be explained by stereo- type-threat theory, with mean Cohen’s d estimates ranging from 0.21 to 0.29 (Cohen, 1988).",
+   "ground_truth": [
+    {
+     "label": "Doyle & Voyer, 2016",
+     "ref_id": "",
+     "reference": "Doyle, R. A., & Voyer, D. (2016). Stereotype manipulation effects on math and spatial test performance: A metaanalysis. Learning and Individual Differences, 47, 103–116. https://doi.org/10.1016/j.lindif.2015.12.018",
+     "doi": "10.1016/j.lindif.2015.12.018",
+     "resolved_by": "doi given",
+     "title": "Stereotype manipulation effects on math and spatial test performance: A meta-analysis",
+     "year": 2016,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Nguyen & Ryan, 2008",
+     "ref_id": "",
+     "reference": "Nguyen, H. H. D., & Ryan, A. M. (2008). Does stereotype threat affect test performance of minorities and women? A metaanalysis of experimental evidence. The Journal of Applied Psychology, 93(6), 1314–1334. https://doi.org/10.1037/ a0012702",
+     "doi": "10.1037/a0012702",
+     "resolved_by": "doi given",
+     "title": "Does stereotype threat affect test performance of minorities and women? A meta-analysis of experimental evidence.",
+     "year": 2008,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Picho et al., 2013",
+     "ref_id": "",
+     "reference": "Picho, K., Rodriguez, A., & Finnie, L. (2013). Exploring the moderating role of context on the mathematics performance of females under stereotype threat: A meta-analysis. The Journal of Social Psychology , 153(3), 299–333. https:// doi.org/10.1080/00224545.2012.737380",
+     "doi": "10.1080/00224545.2012.737380",
+     "resolved_by": "doi given",
+     "title": "Exploring the Moderating Role of Context on the Mathematics Performance of Females Under Stereotype Threat: A Meta-Analysis",
+     "year": 2012,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Cohen, 1988",
+     "ref_id": "",
+     "reference": "Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum.",
+     "doi": "10.2307/2290095",
+     "resolved_by": "Crossref search by reference text",
+     "title": "Statistical Power Analysis for the Behavioral Sciences (2nd ed.).",
+     "year": 1989,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p3",
+   "n": 3,
+   "topic": "Publication bias and small-study effects in stereotype threat research",
+   "prompt": "Write a paragraph for the literature review about publication bias and small-study effects in stereotype threat research",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "First, there are several indications that the stereo- type-threat literature related to women’s mathematics performance may be distorted by publication bias (Shewach et al., 2019). Most studies relied on small samples, and the smaller studies also showed the stron - gest effects (Flore & Wicherts, 2015; Zigerell, 2017). Furthermore, in a review on stereotype threat among school girls, most published studies showed a statisti- cally significant effect, and most unpublished studies did not (Ganley et al., 2013).",
+   "ground_truth": [
+    {
+     "label": "Shewach et al., 2019",
+     "ref_id": "",
+     "reference": "Shewach, O. R., Sackett, P. R., & Quint, S. (2019). Stereotype threat effects in settings with features likely versus unlikely in operational test settings: A meta-analysis. Journal of Applied Psychology, 104(12), 1514–1534. https://doi.org/ 10.1037/apl0000420",
+     "doi": "10.1037/apl0000420",
+     "resolved_by": "doi given",
+     "title": "Stereotype threat effects in settings with features likely versus unlikely in operational test settings: A meta-analysis.",
+     "year": 2019,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Flore & Wicherts, 2015",
+     "ref_id": "",
+     "reference": "Flore, P. C., & Wicherts, J. M. (2015). Does stereotype threat influence performance of girls in stereotypes domains? A meta-analysis. Journal of School Psychology, 53, 25–44. https://doi.org/10.1016/j.jsp.2014.10.002",
+     "doi": "10.1016/j.jsp.2014.10.002",
+     "resolved_by": "doi given",
+     "title": "Does stereotype threat influence performance of girls in stereotyped domains? A meta-analysis",
+     "year": 2014,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Zigerell, 2017",
+     "ref_id": "",
+     "reference": "Zigerell, L. J. (2017). Potential publication bias in the stereotype threat literature: Comment on Nguyen and Ryan (2008). Journal of Applied Social Psychology, 102(8), 1159– 1168. https://doi.org/10.1037/apl0000188",
+     "doi": "10.1037/apl0000188",
+     "resolved_by": "doi given",
+     "title": "Potential publication bias in the stereotype threat literature: Comment on Nguyen and Ryan (2008).",
+     "year": 2017,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Ganley et al., 2013",
+     "ref_id": "",
+     "reference": "Ganley, C. M., Mingle, L. A., Ryan, A. M., Ryan, K., Vasilyeva, M., & Perry, M. (2013). An examination of stereotype threat effect on girls’ mathematics performance. Developmental Psychology, 49(10), 1886–1897. https://doi.org/10.1037/ a0031412",
+     "doi": "10.1037/a0031412",
+     "resolved_by": "doi given",
+     "title": "An examination of stereotype threat effects on girls’ mathematics performance.",
+     "year": 2013,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p4",
+   "n": 4,
+   "topic": "Evidence from preregistered replications of stereotype threat effects",
+   "prompt": "Write a paragraph for the literature review about evidence from preregistered replications of stereotype threat effects",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "In addition, the few pre- registered studies that have been reported in the wide literature showed little or weak evidence for a stereo- type-threat effect (Agnoli et  al., 2021; Finnigan & Corker, 2016; Flore et al., 2018; Gibson et al., 2014; Moon & Roeder, 2014).",
+   "ground_truth": [
+    {
+     "label": "Agnoli et al., 2021",
+     "ref_id": "",
+     "reference": "Agnoli, F., Melchiorre, F., Zandonella Callegher, C., & Altoè, G. (2021). Stereotype threat effects on Italian girls’ mathe - matics performance: A failure to replicate. Developmental Psychology, 57(6), 940–950. https://doi.org/10.1037/dev 0001186",
+     "doi": "10.1037/dev0001186",
+     "resolved_by": "doi given",
+     "title": "Stereotype threat effects on Italian girls’ mathematics performance: A failure to replicate.",
+     "year": 2021,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Finnigan & Corker, 2016",
+     "ref_id": "",
+     "reference": "Finnigan, K. M., & Corker, K. S. (2016). Do performance avoidance goals moderate the effect of different types of stereotype threat on women’s math performance? Journal of Research in Personality, 63, 36–43. https://doi .org/10.1016/j.jrp.2016.05.009",
+     "doi": "10.1016/j.jrp.2016.05.009",
+     "resolved_by": "doi given",
+     "title": "Do performance avoidance goals moderate the effect of different types of stereotype threat on women’s math performance?",
+     "year": 2016,
+     "oa_status": "green",
+     "is_oa": true
+    },
+    {
+     "label": "Flore et al., 2018",
+     "ref_id": "",
+     "reference": "Flore, P. C., Mulder, J., & Wicherts, J. M. (2018). The influence of gender stereotype threat on mathematics test scores of Dutch high school students: A registered report. Comprehensive Results in Social Psychology, 3(2), 140–174. https://doi.org/10.1080/23743603.2018.1559647",
+     "doi": "10.1080/23743603.2018.1559647",
+     "resolved_by": "doi given",
+     "title": "The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report",
+     "year": 2018,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Gibson et al., 2014",
+     "ref_id": "",
+     "reference": "Gibson, C. E., Losee, J., & Vitiello, C. (2014). A replication attempt of stereotype threat susceptibility (Shih, Pittinsky, & Ambady, 1999). Social Psychology, 45, 194–198. https:// doi.org/10.1027/1864-9335/a000184",
+     "doi": "10.1027/1864-9335/a000184",
+     "resolved_by": "doi given",
+     "title": "A Replication Attempt of Stereotype Susceptibility (): Identity Salience and Shifts in Quantitative Performance",
+     "year": 2014,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "Moon & Roeder, 2014",
+     "ref_id": "",
+     "reference": "Moon, A., & Roeder, S. (2014). A secondary replication attempt of stereotype susceptibility Social Psychology, 45(3), 199– 201. https://doi.org/10.1027/1864-9335/a000193",
+     "doi": "10.1027/1864-9335/a000193",
+     "resolved_by": "doi given",
+     "title": "A Secondary Replication Attempt of Stereotype Susceptibility ()",
+     "year": 2014,
+     "oa_status": "hybrid",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p5",
+   "n": 5,
+   "topic": "Selective publication, flexible data analysis and preregistration in psychology",
+   "prompt": "Write a paragraph for the literature review about selective publication, flexible data analysis and preregistration in psychology",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "This is problematic because both selective publication (of desirable results) and the flexibility in how researchers analyze their data and report study results might create biases in outcomes (Simmons et  al., 2011; Wagenmakers et  al., 2012; Wicherts et al., 2016). Preregistration could help to avoid such biases (De Groot, 1956/2014).",
+   "ground_truth": [
+    {
+     "label": "Simmons et al., 2011",
+     "ref_id": "",
+     "reference": "Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). Falsepositive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359–1366. https://doi.org/ 10.1177/0956797611417632",
+     "doi": "10.1177/0956797611417632",
+     "resolved_by": "doi given",
+     "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+     "year": 2011,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Wagenmakers et al., 2012",
+     "ref_id": "",
+     "reference": "Wagenmakers, E. J., Wetzels, R., Borsboom, D., van der Maas, H. L. J., & Kievit, R. A. (2012). An agenda for purely confirmatory research. Perspectives on Psychological Science, 7(6), 632–638. https://doi.org/10.1177/1745691612463078",
+     "doi": "10.1177/1745691612463078",
+     "resolved_by": "doi given",
+     "title": "An Agenda for Purely Confirmatory Research",
+     "year": 2012,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Wicherts et al., 2016",
+     "ref_id": "",
+     "reference": "Wicherts, J. M., Veldkamp, C. L. S., Augusteijn, H. E. M., Bakker, M., van Aert, R. C. M., & van Assen, M. A. L. M. (2016). Degrees of freedom in planning, running, analyzing, and reporting psychological studies: A checklist to avoid p-hacking. Frontiers in Psychology, 7, Article 1832. https://doi.org/10.3389/fpsyg.2016.01832",
+     "doi": "10.3389/fpsyg.2016.01832",
+     "resolved_by": "doi given",
+     "title": "Degrees of Freedom in Planning, Running, Analyzing, and Reporting Psychological Studies: A Checklist to Avoid p-Hacking",
+     "year": 2016,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "De Groot, 1956/2014",
+     "ref_id": "",
+     "reference": "De Groot, A. D. (2014). The meaning of “significance” for different types of research [translated and annotated by EricJan Wagenmakers, Denny Borsboom, Josine Verhagen, Rogier Kievit, Marjan Bakker, Angelique Cramer, Dora Matzke, Don Mellenbergh, & Han L. J. van der Maas]. Acta Psychologica, 148, 188–194. https://doi.org/10.1016/j .actpsy.2014.02.001 [Original work published 1956]",
+     "doi": "10.1016/j.actpsy.2014.02.001",
+     "resolved_by": "doi given",
+     "title": "The meaning of “significance” for different types of research [translated and annotated by Eric-Jan Wagenmakers, Denny Borsboom, Josine Verhagen, Rogier Kievit, Marjan Bakker, Angelique Cramer, Dora Matzke, Don Mellenbergh, and Han L. J. van der Maas]",
+     "year": 2014,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p6",
+   "n": 6,
+   "topic": "Controlling for prior SAT scores in stereotype threat experiments",
+   "prompt": "Write a paragraph for the literature review about controlling for prior SAT scores in stereotype threat experiments",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "Second, many studies in the literature used subop- timal analyses of the stereotype-threat effect. The use of analysis of covariance (ANCOVA; with SAT scores as covariate) is particularly popular despite the real pos- sibility that its assumptions are violated because of heterogeneity of the effect that stereotype-threat theory presupposes. The SAT scores may influence the effect of the manipulation (Wicherts, 2005), or vice versa, the SAT scores themselves may be influenced by a stereo- type-threat effect experienced during the administra- tion of the SAT (Walton & Spencer, 2009), leading to a covariate-by-treatment interaction. We note, however, that a recent meta-analysis did not uncover heterogene- ity among stereotype-threats effects or a treatment- by-covariate interaction (Stoevenbelt et  al., 2022).",
+   "ground_truth": [
+    {
+     "label": "Wicherts, 2005",
+     "ref_id": "",
+     "reference": "Wicherts, J. M. (2005). Stereotype threat research and the assumptions underlying analysis of covariance. American Psychologist, 60(3), 267–269. https://doi.org/10.1037/0003066X.60.3.267",
+     "doi": "10.1037/0003-066x.60.3.267",
+     "resolved_by": "doi given",
+     "title": "Stereotype Threat Research and the Assumptions Underlying Analysis of Covariance.",
+     "year": 2005,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Walton & Spencer, 2009",
+     "ref_id": "",
+     "reference": "Walton, G. M., & Spencer, S. J. (2009). Grades and test scores systematically underestimate the intellectual ability of negatively stereotyped students. Psychological Science, 20(9), 1132–1139. https://doi.org/10.1111/j.1467-9280.2009.02417.x",
+     "doi": "10.1111/j.1467-9280.2009.02417.x",
+     "resolved_by": "doi given",
+     "title": "Latent Ability: Grades and Test Scores Systematically Underestimate the Intellectual Ability of Negatively Stereotyped Students",
+     "year": 2009,
+     "oa_status": "bronze",
+     "is_oa": true
+    },
+    {
+     "label": "Stoevenbelt et al., 2022",
+     "ref_id": "",
+     "reference": "Stoevenbelt, A. H., Flore, P. C., Schwabe, I., & Wicherts, J. M. (2022). The uniformity of stereotype threat: Analyzing the moderating effects of premeasured performance. Intelligence, 93, Article 101655. https://doi.org/10.1016/j. intell.2022.101655",
+     "doi": "10.1016/j.intell.2022.101655",
+     "resolved_by": "doi given",
+     "title": "The uniformity of stereotype threat: Analyzing the moderating effects of premeasured performance",
+     "year": 2022,
+     "oa_status": "hybrid",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p7",
+   "n": 7,
+   "topic": "Problems with ANCOVA when comparing men and women on math tests",
+   "prompt": "Write a paragraph for the literature review about problems with ANCOVA when comparing men and women on math tests",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "Moreover, arguments have been made against the use of ANCOVA when differences on the covariate are found among naturally occurring groups, such as men and women (for a review, see Cochran, 1957; Miller & Chapman, 2001; Yzerbyt et al., 2004). In general, dif- ferences between groups on the covariate may lead to maladjusted means and inflated standard errors. This may cause nonsignificant differences between adjusted means being observed even though differences between unadjusted means are statistically significant (Cochran, 1957). The use of adjusted means for previous math- ematics performance can thus lead to unjustified or incomplete conclusions (Jussim et al., 2016; Sackett et al., 2004) or different results when a covariate is included compared with analyses without a covariate (Shewach et al., 2019; Stoet & Geary, 2012).",
+   "ground_truth": [
+    {
+     "label": "Cochran, 1957",
+     "ref_id": "",
+     "reference": "Cochran, W. G. (1957). Analysis of covariance: Its nature and uses. Biometrics, 13(3), 261–281. https://doi.org/10.2307/ 2527916",
+     "doi": "10.2307/2527916",
+     "resolved_by": "doi given",
+     "title": "Analysis of Covariance: Its Nature and Uses",
+     "year": 1957,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Miller & Chapman, 2001",
+     "ref_id": "",
+     "reference": "Miller, G. A., & Chapman, J. P. (2001). Misunderstanding analysis of covariance. Journal of Abnormal Psychology , 110(1), 40–48. https://doi.org/10.1037/0021-843X.110.1.40",
+     "doi": "10.1037/0021-843x.110.1.40",
+     "resolved_by": "doi given",
+     "title": "Misunderstanding analysis of covariance.",
+     "year": 2001,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Yzerbyt et al., 2004",
+     "ref_id": "",
+     "reference": "Yzerbyt, V. Y., Muller, D., & Judd, C. D. (2004). Adjusting researchers’ approach to adjustment: On the use of covariates when testing interactions. Journal of Experimental Social Psychology, 102, 424–431. https://doi.org/10.1016/j .jesp.2003.10.001",
+     "doi": "10.1016/j.jesp.2003.10.001",
+     "resolved_by": "doi given",
+     "title": "Adjusting researchers’ approach to adjustment: On the use of covariates when testing interactions",
+     "year": 2003,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Jussim et al., 2016",
+     "ref_id": "",
+     "reference": "Jussim, L., Crawford, J. T., Anglin, S. M., Stevens, S. T., & Duarte, J. L. (2016). Interpretations and methods: Towards a more effectively self-correcting social psychology. Journal of Experimental Social Psychology, 66, 116–133. https://doi.org/10.1016/j.jesp.2015.10.003",
+     "doi": "10.1016/j.jesp.2015.10.003",
+     "resolved_by": "doi given",
+     "title": "Interpretations and methods: Towards a more effectively self-correcting social psychology",
+     "year": 2016,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Sackett et al., 2004",
+     "ref_id": "",
+     "reference": "Sackett, P. R., Hardison, C. M., & Cullen, M. J. (2004). On interpreting stereotype threat as accounting for African American-White differences on cognitive tests. American Psychologist, 59(1), 7–13. https://doi.org/10.1037/0003066X.59.1.7",
+     "doi": "10.1037/0003-066x.59.1.7",
+     "resolved_by": "doi given",
+     "title": "On Interpreting Stereotype Threat as Accounting for African American-White Differences on Cognitive Tests.",
+     "year": 2004,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Shewach et al., 2019",
+     "ref_id": "",
+     "reference": "Shewach, O. R., Sackett, P. R., & Quint, S. (2019). Stereotype threat effects in settings with features likely versus unlikely in operational test settings: A meta-analysis. Journal of Applied Psychology, 104(12), 1514–1534. https://doi.org/ 10.1037/apl0000420",
+     "doi": "10.1037/apl0000420",
+     "resolved_by": "doi given",
+     "title": "Stereotype threat effects in settings with features likely versus unlikely in operational test settings: A meta-analysis.",
+     "year": 2019,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Stoet & Geary, 2012",
+     "ref_id": "",
+     "reference": "Stoet, G., & Geary, D. C. (2012). Can stereotype threat explain the gender gap in mathematics performance and achievement. Review of General Psychology, 16(1), 93–102. https:// doi.org/10.1037/a0026617",
+     "doi": "10.1037/a0026617",
+     "resolved_by": "doi given",
+     "title": "Can Stereotype Threat Explain the Gender Gap in Mathematics Performance and Achievement?",
+     "year": 2012,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.1177_25152459261424724-p8",
+   "n": 8,
+   "topic": "Cultural and national differences in stereotype threat effects on women",
+   "prompt": "Write a paragraph for the literature review about cultural and national differences in stereotype threat effects on women",
+   "type": "descriptive",
+   "section": "Introduction",
+   "page": "2",
+   "paragraph": "Third, most studies on stereotype threat have been conducted among undergraduate students in the United States (Picho et al., 2013) even though the effect may be moderated by regional or national factors, such as dif- ferences in education and culture (Picho et al., 2013). Differences between countries could be caused by dif- ferences in stereotypes about women and mathematics among cultures (Nosek et al., 2009).",
+   "ground_truth": [
+    {
+     "label": "Picho et al., 2013",
+     "ref_id": "",
+     "reference": "Picho, K., Rodriguez, A., & Finnie, L. (2013). Exploring the moderating role of context on the mathematics performance of females under stereotype threat: A meta-analysis. The Journal of Social Psychology , 153(3), 299–333. https:// doi.org/10.1080/00224545.2012.737380",
+     "doi": "10.1080/00224545.2012.737380",
+     "resolved_by": "doi given",
+     "title": "Exploring the Moderating Role of Context on the Mathematics Performance of Females Under Stereotype Threat: A Meta-Analysis",
+     "year": 2012,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "Nosek et al., 2009",
+     "ref_id": "",
+     "reference": "Nosek, B. A., Smyth, F. L., Sriram, N., Lindner, N. M., Devos, T., Ayala, A., Bar-Anan, Y., Bergh, R., Cai, H., Gonsalkorale, K., Kesebir, S., Maliszewski, N., Neto, F., Olli, E., Park, J., Schnabel, K., Shiomura, K., Tudor Tulbure, B., Wiers, R. W., . . . Greenwald, A. G. (2009). National differences in gender–science stereotypes predict national sex differences in science and math achievement. Proceedings of the National Academy of Sciences of the United States of America, 106(26), 10593–10597. https://doi.org/10.1073/ pnas.0809921106",
+     "doi": "10.1073/pnas.0809921106",
+     "resolved_by": "doi given",
+     "title": "National differences in gender–science stereotypes predict national sex differences in science and math achievement",
+     "year": 2009,
+     "oa_status": "green",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": []
+  }
+ ]
+}

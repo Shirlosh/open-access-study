@@ -21,15 +21,14 @@ GPT_ROWS = {  # mentor's GPT topics, only for the pilot article
     "education": [
         {"o": 1, "g": ["Generative AI, academic integrity, assessment, and authorship"]},
         {"o": 2, "g": ["The evolution of AI applications in higher education"]},
-        {"o": 3, "none": True},
-        {"o": 4, "g": ["Generative AI adoption, benefits, and risks in higher education", "Student attitudes and ambivalence toward generative AI"]},
+        {"o": 3, "g": ["Generative AI adoption, benefits, and risks in higher education", "Student attitudes and ambivalence toward generative AI"]},
         {"o": 0, "g": ["Differences in AI adoption across students with different academic characteristics"], "gap": True},
-        {"o": 5, "g": ["Academic achievement, academic self-concept, and motivation"]},
-        {"o": 6, "g": ["Student identity, possible selves, and identity-based motivation"]},
-        {"o": 7, "g": ["Self-authorship and intellectual independence in AI-supported learning"]},
-        {"o": 8, "g": ["Epistemic agency in human–AI learning interactions"]},
-        {"o": 9, "g": ["Learner autonomy, competence, motivation, and engagement in AI-supported education"], "span": 2, "also": [10]},
-        {"o": 10},
+        {"o": 4, "g": ["Academic achievement, academic self-concept, and motivation"]},
+        {"o": 5, "g": ["Student identity, possible selves, and identity-based motivation"]},
+        {"o": 6, "g": ["Self-authorship and intellectual independence in AI-supported learning"]},
+        {"o": 7, "g": ["Epistemic agency in human–AI learning interactions"]},
+        {"o": 8, "g": ["Learner autonomy, competence, motivation, and engagement in AI-supported education"], "span": 2, "also": [9]},
+        {"o": 9},
     ]
 }
 GAP = {"education": ("As the literature matures, the more interesting question is how that ambivalence is distributed. "

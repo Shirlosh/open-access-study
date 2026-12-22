@@ -196,6 +196,65 @@ Compared with round 4:
 - Engagement and disaffection now gets the angle "in student AI use", although the article says this theory is not its main frame.
 - Same 25 cited papers (19 OA) as round 4.
 
+## Round 7: outside reviewer's comments (22 Dec 2026)
+
+A colleague of the mentor read the pilot topics (they did not really check physics, mathematics and biology, which are outside their field). Four topics were reworded by hand; paragraphs and cited papers did not change. The earlier files are `saved/*-round6*`.
+
+| Topic | Before | After | Why |
+|---|---|---|---|
+| Computer science 4 | Deep learning object detection for fruit and tree monitoring in orchards | Uses and limitations of deep learning object detection in orchards | the paragraph ends with a cited limitation |
+| Biology 1 | The role of cancer stem cells in aggressive breast tumors | The role of cancer stem cells in the aggressiveness of triple-negative breast cancer | the text and both cited papers are about triple-negative breast cancer |
+| Education 1 | The impact of generative AI on assessment and student success in higher education | The impact of generative AI on what counts as student learning and achievement | "student success" did not match the passages |
+| Education 2 | The evolution of AI in higher education before and after generative AI | AI applications in higher education before generative AI | the passages are mainly about the earlier period |
+
+The reviewer also said a topic is missing in education, without naming it. Decision: no topic added.
+
+SKILL.md got three rules: cover the paragraph's whole cited message (Step 4), keep the specific subject (Step 4), and join passages from different pages only when they make the same point (Step 3).
+
+Physics, mathematics and psychology were re-read against these rules. Open: physics 9 names "vanadium oxide devices", which comes from the titles of its cited papers; its paragraph does not mention vanadium oxide.
+
+
+## Round 8: all pilot articles re-run with the new rules (22 Dec 2026)
+
+All 6 articles were run again from scratch with the round 7 SKILL.md, each by a new agent told to read only SKILL.md and a clean copy of its article (no earlier topics, no reviewer comments). The round 7 files are `saved/*-round7*`.
+
+| Field | Topics (was) | Main change |
+|---|---|---|
+| Education | 10 (10) | old 1 split into identity/achievement and assessment; old 3 and 4 merged |
+| Biology | 9 (9) | wording |
+| Computer science | 8 (9) | old 8 and 9 merged |
+| Physics | 10 (10) | old 1 split; old 3 and 4 merged; topic 9 no longer names vanadium oxide |
+| Psychology | 8 (8) | wording |
+| Mathematics | 6 (8) | old 5 and 6 merged; the "for further recent studies, we refer to ..." sentence gives no topic |
+
+- None of the reviewer's four problems came back. The rules were written from comments on these same articles, so this is not an independent test: try the skill on unseen articles before the full run.
+- Cited papers are the same in five articles; mathematics has 4 fewer (the dropped sentence).
+- Weaker than before: computer science 8 joins lightweight models and knowledge distillation; psychology 2 no longer says "meta-analyses".
+- One change by hand: Cohen (1988) removed from psychology 2. It is a statistics book, and the DOI found for it belongs to a review of the book.
+
+
+## Rounds 9-11: tie-break rules, author check, repeated runs (22 Dec 2026), current topics
+
+Rules added to SKILL.md: count the papers when unsure whether to split or merge (also for two problems with the same method); name the kind of evidence only when the evidence is the point; "see also" sentences give no topic. All runs were blind (a new agent, only SKILL.md and a clean copy of the article). The round 8 files are `saved/*-round8*`.
+
+- **Round 9** (computer science, psychology, twice each): both runs gave the same groups of papers.
+- **Round 10** (all 6, once): 47 of 51 topics rest on the same papers as round 8.
+- **Round 11** (psychology, mathematics, twice each, after the last two rules): mathematics 6 and 6 topics, same groups as round 8; psychology 8 and 9 topics (one topic split in two), same 30 papers.
+
+**Current topics:** education, biology, physics and computer science from round 10; mathematics and psychology from round 11, run A. The psychology grouping is the one 4 of 6 runs gave. Education, biology, physics and computer science were not re-run with the last two rules.
+
+| Field | Topics (round 8) | Main change |
+|---|---|---|
+| Education | 9 (10) | achievement/identity and assessment are one topic again: the assessment part has no cited paper of its own |
+| Biology | 9 (9) | wording |
+| Computer science | 9 (8) | lightweight models and knowledge distillation are separate again |
+| Physics | 10 (10) | wording |
+| Psychology | 8 (8) | topic 2 says "meta-analyses" again |
+| Mathematics | 6 (6) | wording |
+
+- The cited papers of every article are the same as in round 8. What varies between runs is how finely a passage is split, not which papers are found.
+- `finalize_prompts.py`: a Crossref match must have the reference's first author (this stopped Cohen 1988 being matched to a book review) and must not be a correction notice unless the reference is; cited authors' surnames are now checked also when the reference list has no author names; malformed DOIs are errors, DOIs missing from OpenAlex are warnings; accented names count as one word; names keep their capital in the prompt.
+
 ## Open questions (education pilot vs the mentor's GPT list, 11 Dec 2026)
 
 These were notes on the prompts checker page; they are kept here instead. Topic numbers are round 6.
