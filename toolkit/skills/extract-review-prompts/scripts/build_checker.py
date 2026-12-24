@@ -16,6 +16,10 @@ ARTICLES = [  # id, tab label, folder; PDFs also: where the review starts and en
          start=r"Abstract$", end=r"Method$", shown="Abstract and introduction"),
     dict(id="mathematics", tab="Mathematics", folder="data/articles/mathematics/10.1142_s1664360726500281",
          start=r"1\. Introduction", end=r"2\. Preliminaries$", shown="Section 1 (introduction and related work)"),
+    dict(id="puremath", tab="Pure mathematics", folder="data/articles/mathematics/10.33205_cma.1893230",
+         start=r"1\.2\. Background on the Walsh system", end=r"Theorem 1\.3\. Suppose", shown="Background sections 1.2 and 1.3 (without the proofs)", by="Goginava and Mukhamedov",
+         note=" Formulas are approximate; see the article for the exact ones.",
+         cut=[(r"Proof\. \(a\)", r"Remark 1\.1\."), (r"Proof\. The norm", r"Condition \(1\.8\) was generalized")]),
 ]
 GPT_ROWS = {  # mentor's GPT topics, only for the pilot article
     "education": [
@@ -38,6 +42,7 @@ GAP = {"education": ("As the literature matures, the more interesting question i
 
 
 def fix(t):
+    t = re.sub(r"/x([0-7][0-9a-f])", lambda m: chr(int(m.group(1), 16)), t)  # glyph codes some PDFs leave
     t = re.sub(r" ref:[A-Za-z0-9_-]+", "", t)
     t = re.sub(r"(\w) - (\w)", r"\1\2", t)
     t = re.sub(r"(\w)- (\w)", r"\1-\2", t)
@@ -98,9 +103,25 @@ def blocks_xml(lines):
     return blocks
 
 
+def clean(l):
+    """Some maths PDFs give symbols as control characters; keep the known ones, drop the rest (\\x01 and \\x02 are our page marks)."""
+    return re.sub(r"[\x00-\x08\x0b-\x1f]", lambda m: {"\x14": "≤", "\x15": "≥", "\x00": "−"}.get(m.group(0), ""), l)
+
+
+def cut_lines(lines, cuts):
+    """Leave out the article's own proofs: each cut runs from the first line matching `a` to the next line matching `b`."""
+    for a, b in cuts:
+        i = next(n for n, l in enumerate(lines) if re.match(a, l.strip()))
+        j = next(n for n in range(i + 1, len(lines)) if re.match(b, lines[n].strip()))
+        marks = [l for l in lines[i:j] if l.startswith("<!-- page")][-1:]
+        lines = lines[:i] + ["[Proof left out.]"] + marks + lines[j:]
+    return lines
+
+
 def build(art):
     aid, d = art["id"], root / art["folder"]
-    lines = (d / "text.md").read_text(encoding="utf-8").splitlines()
+    lines = [clean(l) for l in (d / "text.md").read_text(encoding="utf-8").split("\n")]
+    lines = cut_lines(lines, art.get("cut", []))
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
     prompts = json.loads((d / "prompts.json").read_text(encoding="utf-8"))["prompts"]
     is_pdf = any(l.startswith("<!-- page") for l in lines)
@@ -123,7 +144,7 @@ def build(art):
     marks, missed = {}, []
 
     def mark(text, tag):
-        for sent in re.split(r"(?<=[.?!\]])\s+(?=[A-Z])", fix(re.sub(r"\s+", " ", text))):
+        for sent in re.split(r"(?<=[.?!\]])\s+(?=[A-Z])", fix(re.sub(r"\s+", " ", clean(text)))):
             n = norm(sent)
             if len(n) < 12: continue
             i = S.find(n); L = len(n)
@@ -189,9 +210,10 @@ def build(art):
                "refs": [{"label": g["label"], "title": g.get("title") or "", "oa": g.get("oa_status") or ""} for g in p["ground_truth"]]}
               for p in prompts]
     first_author = (meta.get("authors") or [""])[0].split(",")[0].split()[-1] if meta.get("authors") else ""
-    src = (f"{html.escape(first_author)} et al. ({meta.get('publication_date', '')[:4]}), {html.escape(meta.get('journal') or '')}. "
+    by = art.get("by") or f"{first_author} et al."
+    src = (f"{html.escape(by)} ({meta.get('publication_date', '')[:4]}), {html.escape(meta.get('journal') or '')}. "
            f'<a href="https://doi.org/{html.escape(meta["doi"])}">doi.org/{html.escape(meta["doi"])}</a>. '
-           f"{art['shown']} only; text from the {'PDF' if is_pdf else 'Europe PMC XML'}.")
+           f"{art['shown']} only; text from the {'PDF' if is_pdf else 'Europe PMC XML'}.{art.get('note', '')}")
     oa_total = sum(t["oa"] for t in topics); c_total = sum(t["cited"] for t in topics)
     return {"id": aid, "title": meta["title"], "src": src, "body": body, "topics": topics,
             "rows": GPT_ROWS.get(aid), "summary": f"{len(topics)} topics, {c_total} cited papers, {oa_total} open access"}

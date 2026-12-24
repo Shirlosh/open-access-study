@@ -1,0 +1,608 @@
+{
+ "article": {
+  "doi": "10.33205/cma.1893230",
+  "key": "10.33205_cma.1893230",
+  "field": "mathematics",
+  "journal": "Constructive Mathematical Analysis",
+  "title": "Weak-Type Inequalities for Maximal Operators Associated with Sequences on Bounded Vilenkin Groups",
+  "publication_date": "2026-10-21"
+ },
+ "lit_review_sections": [
+  "1. Introduction (1.2 Background on the Walsh system, 1.3 Background on the Vilenkin system)"
+ ],
+ "notes": "Only an Introduction (Section 1) reviews earlier work; read up to the proof of Theorem 1.3. Dense citations, few separate ideas, so 6 topics. Dropped: definitions with textbook citations on p3 ([1, 20, 28]); Theorems 1.1-1.3 and their proofs, including tools cited only there ([13], [27], [29], p9-10); the aims (p1, p9). Partial sums ([20, 28]) are joined with Fejér means, and the classical Vilenkin-system theorem ([1, 25]) with means without monotone coefficients ([5]), because each has fewer than 2 papers with a DOI alone.",
+ "status": "ok",
+ "prompt_template": "Write a paragraph for the literature review about <topic>",
+ "warnings": [
+  "P1: citations without DOI (left out of ground truth): ['[28]']",
+  "P3: citations without DOI (left out of ground truth): ['[12]', '[17]']",
+  "P4: citations without DOI (left out of ground truth): ['[17]']",
+  "P5: citations without DOI (left out of ground truth): ['[17]']",
+  "P6: citations without DOI (left out of ground truth): ['[1]']",
+  "P2 and P3 share most of their cited papers; fine if they are different ideas",
+  "P2 and P4 share most of their cited papers; fine if they are different ideas",
+  "P2 and P5 share most of their cited papers; fine if they are different ideas",
+  "P3 and P4 share most of their cited papers; fine if they are different ideas",
+  "P4 and P5 share most of their cited papers; fine if they are different ideas"
+ ],
+ "prompts": [
+  {
+   "prompt_id": "10.33205_cma.1893230-p1",
+   "n": 1,
+   "topic": "Convergence of partial sums and Fejér means of Walsh-Fourier series",
+   "prompt": "Write a paragraph for the literature review about convergence of partial sums and Fejér means of Walsh-Fourier series",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system",
+   "page": "4",
+   "paragraph": "The study of the behavior of the sequence of operators\ndeﬁned in ( 1.1) has a long history , originating with the introduction of the Walsh system. The\nﬁrst and most fundamental case corresponds to the sequence of partial sums, obtained when\ntk,n = /x31 {k=n}, where /x31 {k=n} denotes the indicator function. In this case, necessary and sufﬁ-\ncient conditions for convergence in the norms of C (G2) andL1 (G2) were established in terms\nof the modulus of continuity (see [ 20, 28]).\nA particularly signiﬁcant case arises with the Fejér means, deﬁned by tk,n = 1/(n + 1) for\n0 \u0014k \u0014n. The approximation properties of this sequence of operators were ﬁrst investigated\nby Fine [10, 11], with further contributions found in the monographs [ 20, 28].",
+   "ground_truth": [
+    {
+     "label": "[10]",
+     "ref_id": "",
+     "reference": "N. J. Fine: On the Walsh functions, Trans. Amer. Math. Soc., 65 (1949), 372-414.",
+     "doi": "10.1090/s0002-9947-1949-0032833-2",
+     "resolved_by": "doi given",
+     "title": "On the Walsh Functions",
+     "year": 1949,
+     "oa_status": "bronze",
+     "is_oa": true
+    },
+    {
+     "label": "[11]",
+     "ref_id": "",
+     "reference": "N. J. Fine: Cesàro summability of Walsh-Fourier series, Proc. Nat. Acad. Sci. U.S.A., 41 (1955), 588-591.",
+     "doi": "10.1073/pnas.41.8.588",
+     "resolved_by": "doi given",
+     "title": "CESARO SUMMABILITY OF WALSH-FOURIER SERIES",
+     "year": 1955,
+     "oa_status": "green",
+     "is_oa": true
+    },
+    {
+     "label": "[20]",
+     "ref_id": "",
+     "reference": "B. Golubov, A. Efimov and V. Skvortsov: Walsh series and transforms, Mathematics and its Applications (Soviet Series), Vol. 64, Kluwer Academic Publishers Group, Dordrecht (1991). Theory and applications, Translated from the 1987 Russian original by W. R. Wade.",
+     "doi": "10.1007/978-94-011-3288-6",
+     "resolved_by": "doi given",
+     "title": "Walsh Series and Transforms: Theory and Applications",
+     "year": 1991,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "[28]",
+     "ref_id": "",
+     "reference": "F. Schipp, W. R. Wade, P. Simon and J. Pál: Walsh Series: An Introduction to Dyadic Harmonic Analysis, Adam Hilger (IOP Publishing) (1990).",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  },
+  {
+   "prompt_id": "10.33205_cma.1893230-p2",
+   "n": 2,
+   "topic": "Summability and approximation by Cesàro means of Walsh-Fourier series",
+   "prompt": "Write a paragraph for the literature review about summability and approximation by Cesàro means of Walsh-Fourier series",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system",
+   "page": "4-5",
+   "paragraph": "Another classical example is given by the Cesàro means of order α> 0, corresponding to\n(1.5) tk,n = 1Aαn /x31 {k≤n}Aα−1n−k, A αn :=\u0012 α +nn \u0013,α> 0.\n\nThe approximation and summability properties of Cesàro means have been studied extensively\nby many authors, including Watari [ 32], Weisz [33–38], Blahota, Gát, Nagy , Goginava [3, 4, 6–9,\n18, 19], V olosivets, Likhacheva, Mingachev , Agafonova [2, 21, 31], Tian, Zhou [ 30], Oniani [ 23],\nScheckter, Sukochev [ 26], Goginava, Mukhamedov [ 14–16], Persson, Tephnadze, Wall, Weisz\n[24, 25].",
+   "ground_truth": [
+    {
+     "label": "[32]",
+     "ref_id": "",
+     "reference": "C. Watari: Mean convergence of Walsh-Fourier series, Tohoku Math. J. (2), 16 (1964), 183-188.",
+     "doi": "10.2748/tmj/1178243704",
+     "resolved_by": "doi given",
+     "title": "Mean convergence of Walsh-Fourier series",
+     "year": 1964,
+     "oa_status": "bronze",
+     "is_oa": true
+    },
+    {
+     "label": "[33]",
+     "ref_id": "",
+     "reference": "F. Weisz: Martingale Hardy spaces and their applications in Fourier analysis, Lecture Notes in Mathematics, Vol. 1568, Springer-Verlag, Berlin (1994).",
+     "doi": "10.1007/bfb0073448",
+     "resolved_by": "doi given",
+     "title": "Martingale Hardy Spaces and their Applications in Fourier Analysis",
+     "year": 1994,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[34]",
+     "ref_id": "",
+     "reference": "F. Weisz: Cesàro summability of one- and two-dimensional Walsh-Fourier series, Anal. Math., 22 (3) (1996), 229-242.",
+     "doi": "10.1007/bf02205221",
+     "resolved_by": "doi given",
+     "title": "Cesàro summability of one- and two-dimensional Walsh-Fourier series",
+     "year": 1996,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[35]",
+     "ref_id": "",
+     "reference": "F. Weisz: $(C,\\alpha)$ summability of Walsh-Fourier series, Anal. Math., 27 (2) (2001), 141-155.",
+     "doi": "10.1023/a:1014364010470",
+     "resolved_by": "doi given",
+     "title": "(C,α) Summability of Walsh—Fourier Series",
+     "year": 2001,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[36]",
+     "ref_id": "",
+     "reference": "F. Weisz: Summability of multi-dimensional Fourier series and Hardy spaces, Mathematics and its Applications, Vol. 541, Kluwer Academic Publishers, Dordrecht (2002).",
+     "doi": "10.1007/978-94-017-3183-6",
+     "resolved_by": "doi given",
+     "title": "Summability of Multi-Dimensional Fourier Series and Hardy Spaces",
+     "year": 2002,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[37]",
+     "ref_id": "",
+     "reference": "F. Weisz: Cesàro and Riesz summability with varying parameters of multi-dimensional Walsh-Fourier series, Acta Math. Hungar., 161 (1) (2020), 292-312.",
+     "doi": "10.1007/s10474-020-01024-7",
+     "resolved_by": "doi given",
+     "title": "Cesàro and Riesz summability with varying parameters of multi-dimensional Walsh–Fourier series",
+     "year": 2020,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[38]",
+     "ref_id": "",
+     "reference": "F. Weisz: Convergence of Vilenkin-Fourier series in variable Hardy spaces, Math. Nachr., 295 (9) (2022), 1812-1839.",
+     "doi": "10.1002/mana.202000248",
+     "resolved_by": "doi given",
+     "title": "Convergence of Vilenkin–Fourier series in variable Hardy spaces",
+     "year": 2022,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "[3]",
+     "ref_id": "",
+     "reference": "I. Blahota: On a divergence result for a subsequence of matrix transform means of Walsh-Fourier series, Novi Sad Journal of Mathematics, 54 (1) (2024), 1-12. Published online January 22, 2024.",
+     "doi": "10.30755/nsjom.15942",
+     "resolved_by": "doi given",
+     "title": "On a divergence result for a subsequence of matrix transform means of Walsh-Fourier series",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[4]",
+     "ref_id": "",
+     "reference": "I. Blahota and G. Gát: Approximation by subsequences of matrix transform means of some two-dimensional rectangle Walsh-Fourier series, J. Fourier Anal. Appl., 30 (5) (2024), Paper No. 51, 35.",
+     "doi": "10.1007/s00041-024-10106-x",
+     "resolved_by": "doi given",
+     "title": "Approximation by Subsequences of Matrix Transform Means of Some Two-Dimensional Rectangle Walsh–Fourier Series",
+     "year": 2024,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "[6]",
+     "ref_id": "",
+     "reference": "I. Blahota and D. Nagy: Approximation by a special de la vallée Poussin type matrix transform mean of Vilenkin–Fourier series, Anal. Math., 50 (3) (2024), 939-957.",
+     "doi": "10.1007/s10476-024-00049-2",
+     "resolved_by": "doi given",
+     "title": "Approximation by a special de la Vallée Poussin type matrix transform mean of Vilenkin–Fourier series",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[7]",
+     "ref_id": "",
+     "reference": "I. Blahota and K. Nagy: Approximation by $\\Theta$-means of Walsh-Fourier series, Anal. Math., 44 (1) (2018), 57-71.",
+     "doi": "10.1007/s10476-018-0106-3",
+     "resolved_by": "doi given",
+     "title": "Approximation by Θ-Means of Walsh–Fourier Series",
+     "year": 2018,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[8]",
+     "ref_id": "",
+     "reference": "I. Blahota and K. Nagy: Approximation by matrix transform of Vilenkin–Fourier series, Publ. Math. Debrecen, 99 (1-2) (2021), 223-242.",
+     "doi": "10.5486/pmd.2021.9001",
+     "resolved_by": "doi given",
+     "title": "Approximation by matrix transform of Vilenkin--Fourier series",
+     "year": 2021,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[9]",
+     "ref_id": "",
+     "reference": "I. Blahota, K. Nagy and M. Salim: Approximation by $\\Theta$-means of Walsh–Fourier series in dyadic Hardy spaces and dyadic homogeneous Banach spaces, Anal. Math., 47 (2) (2021), 285-309.",
+     "doi": "10.1007/s10476-021-0083-9",
+     "resolved_by": "doi given",
+     "title": "Approximation by Θ-Means of Walsh—Fourier Series in Dyadic Hardy Spaces and Dyadic Homogeneous Banach Spaces",
+     "year": 2021,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[18]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Matrix summability of Walsh–Fourier series, Mathematics, 10 (14) (2022), Paper No. 2458, 14.",
+     "doi": "10.3390/math10142458",
+     "resolved_by": "doi given",
+     "title": "Matrix Summability of Walsh–Fourier Series",
+     "year": 2022,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "[19]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Some properties of the Walsh–Nörlund means, Quaest. Math., 46 (2) (2023), 301-334.",
+     "doi": "10.2989/16073606.2021.2014594",
+     "resolved_by": "doi given",
+     "title": "Some properties of the Walsh-Nörlund means",
+     "year": 2022,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[2]",
+     "ref_id": "",
+     "reference": "N. Yu. Agafonova and S. S. Volosivets: Approximation by general means of Vilenkin–Fourier series in classical spaces, p-Adic Numbers Ultrametric Anal. Appl., 17 (3) (2025), 233-242.",
+     "doi": "10.1134/s207004662503001x",
+     "resolved_by": "doi given",
+     "title": "Approximation by General Means of Vilenkin-Fourier Series in Classical Spaces",
+     "year": 2025,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[21]",
+     "ref_id": "",
+     "reference": "A. N. Mingachev and S. S. Volosivets: Approximation by linear means of Vilenkin–Fourier series in Stepanets spaces, Eur. J. Math., 10 (3) (2024), Paper No. 45, 14.",
+     "doi": "10.1007/s40879-024-00758-w",
+     "resolved_by": "doi given",
+     "title": "Approximation by linear means of Vilenkin–Fourier series in Stepanets spaces",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[31]",
+     "ref_id": "",
+     "reference": "S. S. Volosivets and T. V. Likhacheva: Sidon-type inequalities and strong approximation by Fourier sums in multiplicative systems, Sib. Math. J., 57 (3) (2016), 486-497. Translated from Sibirsk. Mat. Zh. 57 (2016), no. 3, 617-631.",
+     "doi": "10.1134/s0037446616030095",
+     "resolved_by": "doi given",
+     "title": "Sidon-type inequalities and strong approximation by Fourier sums in multiplicative systems",
+     "year": 2016,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[30]",
+     "ref_id": "",
+     "reference": "C. Tian and D. Zhou: Weak type estimate for the partial sums of noncommutative Vilenkin-Fourier series, Proc. Amer. Math. Soc., 152 (3) (2024), 1153-1167.",
+     "doi": "10.1090/proc/16634",
+     "resolved_by": "doi given",
+     "title": "Weak type estimate for the partial sums of Noncommutative Vilenkin-Fourier series",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[23]",
+     "ref_id": "",
+     "reference": "G. Oniani: On Sjölin–Soria–Antonov type extrapolation for locally compact groups and a.e. convergence of Vilenkin–Fourier series, Acta Math. Hungar., 163 (2) (2021), 429-436.",
+     "doi": "10.1007/s10474-020-01090-x",
+     "resolved_by": "doi given",
+     "title": "On Sjölin–Soria–Antonov type extrapolation for locally compact groups and a.e. convergence of Vilenkin–Fourier series",
+     "year": 2020,
+     "oa_status": "green",
+     "is_oa": true
+    },
+    {
+     "label": "[26]",
+     "ref_id": "",
+     "reference": "T. T. Scheckter and F. Sukochev: Weak type estimates for the noncommutative Vilenkin–Fourier series, Integral Equations Operator Theory, 90 (6) (2018), Paper No. 64, 25.",
+     "doi": "10.1007/s00020-018-2489-8",
+     "resolved_by": "doi given",
+     "title": "Weak Type Estimates for the Noncommutative Vilenkin–Fourier Series",
+     "year": 2018,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[14]",
+     "ref_id": "",
+     "reference": "U. Goginava: Maximal operators of $(C,\\alpha)$-means of cubic partial sums of $d$-dimensional Walsh-Fourier series, Anal. Math., 33 (4) (2007), 263-286.",
+     "doi": "10.1007/s10476-007-0402-9",
+     "resolved_by": "doi given",
+     "title": "Maximal operators of (C,α)-means of cubic partial sums of d-dimensional Walsh-Fourier series",
+     "year": 2007,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[15]",
+     "ref_id": "",
+     "reference": "U. Goginava: The weak type inequality for the Walsh system, Studia Math., 185 (1) (2008), 35-48.",
+     "doi": "10.4064/sm185-1-2",
+     "resolved_by": "doi given",
+     "title": "The weak type inequality for the Walsh system",
+     "year": 2008,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[16]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Uniform boundedness of sequence of operators associated with the Walsh system and their pointwise convergence, J. Fourier Anal. Appl., 30 (2) (2024), Paper No. 24, 21.",
+     "doi": "10.1007/s00041-024-10081-3",
+     "resolved_by": "doi given",
+     "title": "Uniform Boundedness of Sequence of Operators Associated with the Walsh System and Their Pointwise Convergence",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[24]",
+     "ref_id": "",
+     "reference": "L.-E. Persson, G. Tephnadze and P. Wall: On the Nörlund logarithmic means with respect to Vilenkin system in the martingale Hardy space $H_1$, Acta Math. Hungar., 154 (2) (2018), 289-301.",
+     "doi": "10.1007/s10474-017-0773-8",
+     "resolved_by": "doi given",
+     "title": "On the Nörlund logarithmic means with respect to Vilenkin system in the martingale Hardy space H 1",
+     "year": 2017,
+     "oa_status": "green",
+     "is_oa": true
+    },
+    {
+     "label": "[25]",
+     "ref_id": "",
+     "reference": "L.-E. Persson, G. Tephnadze and F. Weisz: Martingale Hardy spaces and summability of one-dimensional Vilenkin-Fourier series, Birkhäuser/Springer, Cham (2022).",
+     "doi": "10.1007/978-3-031-14459-2",
+     "resolved_by": "doi given",
+     "title": "Martingale Hardy Spaces and Summability of One-Dimensional Vilenkin-Fourier Series",
+     "year": 2022,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": []
+  },
+  {
+   "prompt_id": "10.33205_cma.1893230-p3",
+   "n": 3,
+   "topic": "Norm convergence of Nörlund means of Walsh-Fourier series with monotone coefficients",
+   "prompt": "Write a paragraph for the literature review about norm convergence of Nörlund means of Walsh-Fourier series with monotone coefficients",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system",
+   "page": "5, 8",
+   "paragraph": "Later developments focused on the Nörlund means, which also appear as a special case of\n(1.6) tk,n = 1Qn /x31 {k≤n}qn−k, Q n :=\nnX\nk=0\nqk,\nwhere fqk :k 2 Ng is a sequence of non-negative coefﬁcients and q0 > 0.\nIn 1992, Móricz and Siddiqi [ 22] investigated the norm convergence of Nörlund means ( 1.6)\nof Walsh–Fourier series. In particular, they proved that if the sequencefqk :k 2 Ng is monotone\nand there exists a parameter γ 2 (1, 2] such that\n(1.7) k(qk)nk=0kℓγ = O\n\u0012 Qn\nn1/γ′\n\u0013\n, 1/γ + 1/γ′ = 1,\nthen the sequence of operators deﬁned in ( 1.6) converges in the norms of both C (Gm) and\nL1 (Gm). Moreover, they established corresponding estimates for the rate of convergence.\nSubsequently , this result was generalized by Fridli, Manchanda, and Siddiqi [ 12], who con-\nsidered related conditions, though their analysis was restricted to the case where the sequence\nfqk :k 2 Ng remains monotone.\nIn [ 19], a necessary and sufﬁcient condition was obtained for convergence in the norms of\nbothC (Gm) andL1 (Gm) when the sequence fqk :k 2 Ng is monotone. The condition is\n(1.8) k(Q2k )nk=0kℓ1 =O (Q2n ).\n\nRemark 1.1. The classical condition (1.7) has been extensively applied in numerous works, whereas\nthe condition (1.8) was introduced recently in [ 19]. It is worth emphasizing that, for non-increasing se-\nquences fqk :k 2 Ng, condition (1.8) is both necessary and sufﬁcient to guarantee norm convergence as\nwell as almost everywhere convergence [ 17–19].",
+   "ground_truth": [
+    {
+     "label": "[22]",
+     "ref_id": "",
+     "reference": "F. Móricz and A. H. Siddiqi: Approximation by Nörlund means of Walsh-Fourier series, J. Approx. Theory, 70 (3) (1992), 375-389.",
+     "doi": "10.1016/0021-9045(92)90067-x",
+     "resolved_by": "doi given",
+     "title": "Approximation by Nörlund means of Walsh-Fourier series",
+     "year": 1992,
+     "oa_status": "bronze",
+     "is_oa": true
+    },
+    {
+     "label": "[19]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Some properties of the Walsh–Nörlund means, Quaest. Math., 46 (2) (2023), 301-334.",
+     "doi": "10.2989/16073606.2021.2014594",
+     "resolved_by": "doi given",
+     "title": "Some properties of the Walsh-Nörlund means",
+     "year": 2022,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[18]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Matrix summability of Walsh–Fourier series, Mathematics, 10 (14) (2022), Paper No. 2458, 14.",
+     "doi": "10.3390/math10142458",
+     "resolved_by": "doi given",
+     "title": "Matrix Summability of Walsh–Fourier Series",
+     "year": 2022,
+     "oa_status": "gold",
+     "is_oa": true
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "[12]",
+     "ref_id": "",
+     "reference": "S. Fridli, P. Manchanda and A. H. Siddiqi: Approximation by Walsh–Nörlund means, Acta Sci. Math. (Szeged), 74 (3-4) (2008), 593-608.",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    },
+    {
+     "label": "[17]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Lebesgue constant and almost everywhere convergence of Fourier series, Russ. Math. Surv., (2026), to appear.",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  },
+  {
+   "prompt_id": "10.33205_cma.1893230-p4",
+   "n": 4,
+   "topic": "Almost everywhere convergence of Nörlund means of Walsh-Fourier series",
+   "prompt": "Write a paragraph for the literature review about almost everywhere convergence of Nörlund means of Walsh-Fourier series",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system",
+   "page": "5, 8",
+   "paragraph": "In [16, 18, 19], the almost everywhere convergence of the sequence of operators ( 1.1), where\ntk,n is deﬁned by (1.6), was also investigated. More precisely , it was proved that condition (1.8)\nguarantees almost everywhere convergence of the sequence ( 1.1). On the other hand, in [ 17] it\nwas shown that condition ( 1.8) is also necessary from the point of view of almost everywhere\nconvergence.\n\nRemark 1.1. The classical condition (1.7) has been extensively applied in numerous works, whereas\nthe condition (1.8) was introduced recently in [ 19]. It is worth emphasizing that, for non-increasing se-\nquences fqk :k 2 Ng, condition (1.8) is both necessary and sufﬁcient to guarantee norm convergence as\nwell as almost everywhere convergence [ 17–19].",
+   "ground_truth": [
+    {
+     "label": "[16]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Uniform boundedness of sequence of operators associated with the Walsh system and their pointwise convergence, J. Fourier Anal. Appl., 30 (2) (2024), Paper No. 24, 21.",
+     "doi": "10.1007/s00041-024-10081-3",
+     "resolved_by": "doi given",
+     "title": "Uniform Boundedness of Sequence of Operators Associated with the Walsh System and Their Pointwise Convergence",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    },
+    {
+     "label": "[18]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Matrix summability of Walsh–Fourier series, Mathematics, 10 (14) (2022), Paper No. 2458, 14.",
+     "doi": "10.3390/math10142458",
+     "resolved_by": "doi given",
+     "title": "Matrix Summability of Walsh–Fourier Series",
+     "year": 2022,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "[19]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Some properties of the Walsh–Nörlund means, Quaest. Math., 46 (2) (2023), 301-334.",
+     "doi": "10.2989/16073606.2021.2014594",
+     "resolved_by": "doi given",
+     "title": "Some properties of the Walsh-Nörlund means",
+     "year": 2022,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "[17]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Lebesgue constant and almost everywhere convergence of Fourier series, Russ. Math. Surv., (2026), to appear.",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  },
+  {
+   "prompt_id": "10.33205_cma.1893230-p5",
+   "n": 5,
+   "topic": "Convergence of general matrix transform means with monotone coefficients in Walsh-Fourier analysis",
+   "prompt": "Write a paragraph for the literature review about convergence of general matrix transform means with monotone coefficients in Walsh-Fourier analysis",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system",
+   "page": "8",
+   "paragraph": "Condition (1.8) was generalized in [ 18] to the framework of the more general matrix trans-\nformations (1.1), still under the monotonicity restriction\n(1.15) tk,n \u0014tk+1,n (k = 0,...,n \u0000 1,n 2 P).\nIn particular, the following condition was introduced:\n(1.16) sup\nn∈P\n\n\n\n(T2s,n)|n|s=0\n\n\nℓ1 < 1, 2|n| \u0014n< 2|n|+1\nwhere\nT2s,n :=\n2sX\nl=0\ntn−l,n.\nIn the results quoted below, the matrix is assumed to be triangular, non-negative, non-decreasing\nink, and normalized:\ntk,n \u0015 0, t k,n \u0014tk+1,n,\nnX\nk=0\ntk,n = 1.\nUnder these assumptions, tk,n ! 0 for each ﬁxed k, and hence the matrix method is regular.\nWe now collect the following known results:\n(A1) Condition (1.16) is necessary and sufﬁcient for the uniform convergence (respectively ,\nL1-convergence) of the sequence ( 1.1) on the class of continuous functions (respec-\ntively , onL1) (see [18]).\n(A2) Condition (1.16) is sufﬁcient to guarantee almost everywhere convergence of the se-\nquence (1.1) for all integrable functions (see [ 16–18]).",
+   "ground_truth": [
+    {
+     "label": "[18]",
+     "ref_id": "",
+     "reference": "U. Goginava and K. Nagy: Matrix summability of Walsh–Fourier series, Mathematics, 10 (14) (2022), Paper No. 2458, 14.",
+     "doi": "10.3390/math10142458",
+     "resolved_by": "doi given",
+     "title": "Matrix Summability of Walsh–Fourier Series",
+     "year": 2022,
+     "oa_status": "gold",
+     "is_oa": true
+    },
+    {
+     "label": "[16]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Uniform boundedness of sequence of operators associated with the Walsh system and their pointwise convergence, J. Fourier Anal. Appl., 30 (2) (2024), Paper No. 24, 21.",
+     "doi": "10.1007/s00041-024-10081-3",
+     "resolved_by": "doi given",
+     "title": "Uniform Boundedness of Sequence of Operators Associated with the Walsh System and Their Pointwise Convergence",
+     "year": 2024,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "[17]",
+     "ref_id": "",
+     "reference": "U. Goginava and F. Mukhamedov: Lebesgue constant and almost everywhere convergence of Fourier series, Russ. Math. Surv., (2026), to appear.",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  },
+  {
+   "prompt_id": "10.33205_cma.1893230-p6",
+   "n": 6,
+   "topic": "The role of coefficient monotonicity and positivity in convergence of Walsh and Vilenkin summability methods",
+   "prompt": "Write a paragraph for the literature review about the role of coefficient monotonicity and positivity in convergence of Walsh and Vilenkin summability methods",
+   "type": "descriptive",
+   "section": "1. Introduction, 1.2 Background on the Walsh system; 1.3 Background on the Vilenkin system",
+   "page": "9",
+   "paragraph": "Recently , Gát and Blahota [5] investigated matrix transform means with nonnegative coefﬁ-\ncients without a monotonicity assumption. Their almost everywhere convergence theorem is\nformulated along a lacunary sequence (dj). More precisely , if\ntk,dj \u0015 0,\ndjX\nk=0\ntk,dj = 1,\nand\n(1.17)\n\n\n\n(tk,dj )djk=0\n\n\nℓ2 = O\u0010d−1/2j \u0011,\nthen Tdjf ! f almost everywhere for every f 2 L1(G2). Thus their cited theorem concerns\nnormalized rows along a lacunary subsequence, rather than the unrestricted full sequence.\n\nFor the bounded Vilenkin system, a signiﬁcant re-\nsult was established in the monograph [ 1].\nTheorem V. Suppose that the rows are normalized,\nnX\nk=0\ntk,n = 1,\nand that, for some γ 2 (1, 2],\n(1.18) k(tk,n)nk=0kℓγ = O\u0010n−1/γ′\u0011.\nThen the regular summability method deﬁned by ( 1.1) converges inLp(Gm) for 1 \u0014p< 1 and\nconverges uniformly for f 2C(Gm).\nWe emphasize that in Theorem V neither monotonicity nor positivity of the coefﬁcients tk,n\nis required. The condition ( 1.18) is more general than the condition ( 1.17). Furthermore, certain\nresults concerning almost everywhere convergence of the sequence ( 1.1) under the monotonic-\nity and positivity assumption on tk,n are presented in [ 25].",
+   "ground_truth": [
+    {
+     "label": "[5]",
+     "ref_id": "",
+     "reference": "I. Blahota and G. Gát: Norm and almost everywhere convergence and divergence of matrix transform means of Walsh-Fourier series, J. Geom. Anal., 35 (11) (2025), Paper No. 180, 20. Published online 2025.",
+     "doi": "10.1007/s12220-025-02180-4",
+     "resolved_by": "doi given",
+     "title": "Norm and almost everywhere convergence and divergence of matrix transform means of Walsh-Fourier series",
+     "year": 2025,
+     "oa_status": "hybrid",
+     "is_oa": true
+    },
+    {
+     "label": "[25]",
+     "ref_id": "",
+     "reference": "L.-E. Persson, G. Tephnadze and F. Weisz: Martingale Hardy spaces and summability of one-dimensional Vilenkin-Fourier series, Birkhäuser/Springer, Cham (2022).",
+     "doi": "10.1007/978-3-031-14459-2",
+     "resolved_by": "doi given",
+     "title": "Martingale Hardy Spaces and Summability of One-Dimensional Vilenkin-Fourier Series",
+     "year": 2022,
+     "oa_status": "closed",
+     "is_oa": false
+    }
+   ],
+   "unresolved_citations": [
+    {
+     "label": "[1]",
+     "ref_id": "",
+     "reference": "G. N. Agaev, N. Ya. Vilenkin, G. M. Dzhafarli and A. I. Rubinshtejn: Multiplicative Systems of Functions and Harmonic Analysis on Zero-Dimensional Groups, Ehlm, Baku (1981) (in Russian).",
+     "doi": "",
+     "resolved_by": "not resolved",
+     "title": "",
+     "year": null,
+     "oa_status": null,
+     "is_oa": null
+    }
+   ]
+  }
+ ]
+}

@@ -255,6 +255,14 @@ Rules added to SKILL.md: count the papers when unsure whether to split or merge 
 - The cited papers of every article are the same as in round 8. What varies between runs is how finely a passage is split, not which papers are found.
 - `finalize_prompts.py`: a Crossref match must have the reference's first author (this stopped Cohen 1988 being matched to a book review) and must not be a correction notice unless the reference is; cited authors' surnames are now checked also when the reference list has no author names; malformed DOIs are errors, DOIs missing from OpenAlex are warnings; accented names count as one word; names keep their capital in the prompt.
 
+## Added example: a pure mathematics article (24 Dec 2026)
+
+The first mathematics article is close to physics, so a second one was added to the prompts checker: Goginava and Mukhamedov (2026), "Weak-type inequalities for maximal operators associated with sequences on bounded Vilenkin groups", Constructive Mathematical Analysis, 10.33205/cma.1893230. The Journal of Algebra is not in our journal list. One blind run with the current skill: 6 topics, 39 citations (31 different papers, 10 OA).
+
+- Topic 2 (Cesaro means) has 26 of the 39 citations: they come from one "studied by many authors, including ..." sentence.
+- Four old or unpublished references have no DOI and are left out of the ground truth.
+- The skill has no rule for theorems and proofs inside the Introduction; the run skipped them and kept reading to the end of Section 1.
+
 ## Open questions (education pilot vs the mentor's GPT list, 11 Dec 2026)
 
 These were notes on the prompts checker page; they are kept here instead. Topic numbers are round 6.
