@@ -33,14 +33,31 @@ Use the `extract-review-prompts` skill from Step 2 on, one article at a time. Th
   It is one message with two lines. In a chat box Enter sends the message, so use Shift+Enter for the line break, and check that both lines are in the box before sending.
 - **ChatGPT free** is included: use it logged out, so there is no account and no memory.
 - **Start with the pilot:** one topic in each tool, then the 7 articles that already have prompts, then the rest.
-- Tools: see `docs/model-cutoffs.md`. Write down the model name shown on the screen each time.
+- Tools and addresses: the table below. Models: `docs/model-cutoffs.md`. Write down the model name shown on the screen each time.
 - The user signs in and accepts any terms. If a tool shows a CAPTCHA, a usage limit or a block, stop and tell the user; never try to get around it.
+
+### The tools and their addresses
+
+| `<tool>` folder | Tool | Address | Sign-in |
+|---|---|---|---|
+| `chatgpt-paid` | ChatGPT, paid plan | https://chatgpt.com/ | paid account; use a temporary chat |
+| `chatgpt-free` | ChatGPT, free | https://chatgpt.com/ | none: logged out, in a private window |
+| `claude` | Claude | https://claude.ai/new | account; use an incognito chat |
+| `gemini` | Google Gemini | https://gemini.google.com/app | Google account; use a temporary chat |
+| `perplexity` | Perplexity | https://www.perplexity.ai/ | check in the pilot |
+| `google-ai-mode` | Google Search, AI Mode | https://www.google.com/ai | works without an account |
+| `google-ai-overviews` | Google Search, AI Overviews | https://www.google.com/ | none; the box above the normal results. It does not appear for every search: save `no_papers` and write "no AI Overview" in `notes` |
+| `scholar-labs` | Google Scholar Labs | https://scholar.google.com/scholar_labs/search | Google account |
+| `scopus-ai` | Scopus AI | https://www.scopus.com/ , tab "Scopus AI" | university; the library must subscribe to Scopus AI, not only Scopus |
+| `wos-assistant` | Web of Science Research Assistant | https://www.webofscience.com/wos/research-assistant | university; the library must have it |
+
+Addresses written down on 27 Dec 2026. Gemini and Perplexity could not be opened from the computer they were checked on (blocked network): confirm them in the pilot. For Scopus and Web of Science, enter through the university library's database list if the direct address does not open.
 
 ## Step C. Save each answer
 
 One file per tool and topic, written straight after the answer: `data/answers/<tool>/<field>/<key>/p<n>.json`
 
-`<tool>`: `chatgpt-paid`, `chatgpt-free`, `claude`, `gemini`, `perplexity`, `google-ai-mode`, `google-ai-overviews`, `scholar-labs`, `scopus-ai`, `wos-assistant`.
+`<tool>`: the folder name from the table in Step B.
 
 ```json
 {
