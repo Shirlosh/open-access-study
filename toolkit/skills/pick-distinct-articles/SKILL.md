@@ -15,8 +15,10 @@ Script: `toolkit/skills/pick-distinct-articles/scripts/pick_distinct.py` (Python
 
 2. **Run:**
    ```
-   python toolkit/skills/pick-distinct-articles/scripts/pick_distinct.py data/articles/candidates data/articles/selected [--per-field 100] [--max-per-journal 15] [--seed 0]
+   python toolkit/skills/pick-distinct-articles/scripts/pick_distinct.py data/articles/candidates data/articles/selected [--per-field 100] [--max-per-journal 15] [--seed 0] [--keep]
    ```
+
+   `--keep`: after articles were dropped from the candidates, keep the rest of the earlier selection and fill only the free places, each with the remaining article least similar to those already chosen.
 
 3. **What it does per field:**
    - makes a topic fingerprint of each article: TF-IDF of title (counted twice), abstract and OpenAlex topic, reduced with SVD;

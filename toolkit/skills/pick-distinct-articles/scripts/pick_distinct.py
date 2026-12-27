@@ -1,7 +1,7 @@
 """Pick the most distinct (topic-diverse) articles per field from the collect-articles output.
 
 Usage:
-  python pick_distinct.py <candidates_dir> <out_dir> [--per-field 100] [--max-per-journal 15] [--seed 0]
+  python pick_distinct.py <candidates_dir> <out_dir> [--per-field 100] [--max-per-journal 15] [--seed 0] [--keep]
 
 <candidates_dir>: one <field>.xlsx per field from collect-articles (uses rows with chosen = yes).
 
@@ -13,6 +13,9 @@ Method, per field:
    most cited article (newer first on ties) whose journal is still under --max-per-journal.
 4. Groups whose articles are all blocked by the journal limit are filled with the
    remaining article farthest from everything already picked.
+
+--keep: keep the articles already selected in <out_dir> that are still candidates, and fill only the
+free places, each with the remaining article farthest from everything already picked (as in 4).
 
 Writes <out_dir>/<field>.xlsx (every candidate, selected yes/no, cluster, reason),
 <out_dir>/selected.xlsx (all selected articles, all fields) and <out_dir>/report.md.
@@ -63,6 +66,32 @@ def mean_similarity(x, idx):
     return float((s.sum() - n) / (n * (n - 1)))
 
 
+def farthest(arts, x, chosen, per_journal, cap):
+    """The article least similar to all those already chosen, from a journal still under the limit."""
+    rest = [i for i in range(len(arts)) if i not in chosen and per_journal[arts[i]["journal"]] < cap]
+    if not rest:
+        return None
+    return rest[int(np.argmin((x[rest] @ x[chosen].T).max(axis=1)))]
+
+
+def keep_and_fill(arts, x, k, cap, path):
+    """Keep the earlier selection where still possible and fill the free places."""
+    rows = list(load_workbook(path, read_only=True).active.iter_rows(values_only=True))
+    old = {r["doi"]: r for r in (dict(zip(rows[0], r)) for r in rows[1:])}
+    labels = [old.get(a["doi"], {}).get("topic_group", "") for a in arts]
+    chosen = [i for i, a in enumerate(arts) if old.get(a["doi"], {}).get("selected") == "yes"]
+    reason = {i: old[arts[i]["doi"]]["selection_reason"] for i in chosen}
+    per_journal = Counter(arts[i]["journal"] for i in chosen)
+    while len(chosen) < k:
+        best = farthest(arts, x, chosen, per_journal, cap)
+        if best is None:
+            break
+        chosen.append(best)
+        per_journal[arts[best]["journal"]] += 1
+        reason[best] = "replacement for a dropped article: farthest remaining article"
+    return chosen, labels, reason
+
+
 def pick(arts, x, k, cap, seed):
     n = len(arts)
     if n <= k:
@@ -80,12 +109,10 @@ def pick(arts, x, k, cap, seed):
         chosen.append(ok)
         per_journal[arts[ok]["journal"]] += 1
         reason[ok] = f"most cited in topic group {c} ({len(members)} articles)"
-    for c in empty:  # fill with the article farthest from those already chosen
-        rest = [i for i in range(n) if i not in chosen and per_journal[arts[i]["journal"]] < cap]
-        if not rest:
+    for c in empty:
+        best = farthest(arts, x, chosen, per_journal, cap)
+        if best is None:
             break
-        sim = (x[rest] @ x[chosen].T).max(axis=1)
-        best = rest[int(np.argmin(sim))]
         chosen.append(best)
         per_journal[arts[best]["journal"]] += 1
         reason[best] = f"topic group {c} full by journal limit: farthest remaining article"
@@ -99,6 +126,7 @@ def main():
     ap.add_argument("--per-field", type=int, default=100)
     ap.add_argument("--max-per-journal", type=int, default=15)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--keep", action="store_true", help="keep the earlier selection, fill only the free places")
     a = ap.parse_args()
     out = Path(a.out_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -114,7 +142,10 @@ def main():
         if not arts:
             continue
         x = fingerprints(arts, a.seed)
-        chosen, labels, reason = pick(arts, x, a.per_field, a.max_per_journal, a.seed)
+        if a.keep and (out / f"{field}.xlsx").exists():
+            chosen, labels, reason = keep_and_fill(arts, x, a.per_field, a.max_per_journal, out / f"{field}.xlsx")
+        else:
+            chosen, labels, reason = pick(arts, x, a.per_field, a.max_per_journal, a.seed)
         chosen_set = set(chosen)
 
         # how distinct: mean cosine similarity of the selection vs. simply the most cited
@@ -138,7 +169,7 @@ def main():
         for i, art in enumerate(arts):
             row = dict(art, field=field, selected="yes" if i in chosen_set else "no",
                        selection_reason=reason.get(i, "another article in its topic group was more cited"),
-                       topic_group=int(labels[i]))
+                       topic_group=int(labels[i]) if labels[i] not in ("", None) else "")
             ws.append([row.get(c, "") for c in cols])
             if i in chosen_set:
                 all_selected.append(row)

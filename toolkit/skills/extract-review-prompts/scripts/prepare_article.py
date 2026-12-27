@@ -304,6 +304,22 @@ def openalex_refs(work_ids):
 
 # ---------- main ----------
 
+CUTOFF = "2026-08-01"  # same as collect-articles
+
+
+def preprint_stamp(text):
+    """(date, id) if the text itself is a preprint, from the stamp preprint servers print on the pages; else None."""
+    m = re.search(r"arXiv:\s?(\d{2})(\d{2})\.\d{4,5}v\d+", text[:5000])
+    if m:
+        return f"20{m.group(1)}-{m.group(2)}-01", m.group(0)
+    if len(re.findall(r"(?:bio|med)Rxiv (?:preprint|a license)", text)) >= 3:  # printed on every page
+        ids = re.findall(r"10\.(?:1101|64898)/(20\d\d)\.(\d\d)\.(\d\d)\.\d+", text)
+        if ids:
+            top = max(set(ids), key=ids.count)
+            return "-".join(top), "bioRxiv/medRxiv preprint"
+    return None
+
+
 def read_selected(path):
     rows = list(load_workbook(path, read_only=True).active.iter_rows(values_only=True))
     h = list(rows[0])
@@ -376,6 +392,11 @@ def prepare(doi, sel, articles_dir, force):
             text = html_to_md(data)
         (folder / "text.md").write_text(text, encoding="utf-8", errors="replace")
         meta.update(fulltext=kind, fulltext_source=src, words=len(text.split()))
+        stamp = preprint_stamp(text)
+        if stamp:
+            meta["text_is_preprint"] = f"{stamp[1]} ({stamp[0]})"
+            if stamp[0] < CUTOFF:
+                print(f"!! {doi}: the text is a preprint from {stamp[0]} ({stamp[1]}), before the cutoff: drop this article")
     else:
         meta.update(fulltext="missing", fulltext_source="",
                     note="No route worked (see fulltext_tried). Add the publisher's key to .env, or save the PDF here as source.pdf, and run again.")

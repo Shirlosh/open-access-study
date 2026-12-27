@@ -1,0 +1,1316 @@
+{
+ "doi": "10.1155/hbe2/4663853",
+ "key": "10.1155_hbe2_4663853",
+ "field": "psychology",
+ "journal": "Human Behavior and Emerging Technologies",
+ "title": "An Explainable Machine Learning Approach to Predict Suicidal Thoughts in University Students: The SMS‐ME Project",
+ "publication_date": "2026-01-01",
+ "authors": [
+  "Francesco Prinzi",
+  "Giada Tripoli",
+  "Nicole Bonaccorso",
+  "Eleonora Bongiorno",
+  "Marco Daino",
+  "Roman Byrtus",
+  "Caterina La Cascia",
+  "Tiziana Currieri",
+  "Giuseppe Maniaci",
+  "Ilaria Vella",
+  "Elisa Galatà",
+  "Giulia Ferrara",
+  "Fabio Seminerio",
+  "Crocettarachele Sartorio",
+  "Alessandra Scaglione",
+  "Alessandra Giammanco",
+  "Rosa Lo Baido",
+  "Maria Rosaria Anna Muscatello",
+  "Carmela Mento",
+  "Clara Lombardo",
+  "Maria Salvina Signorelli",
+  "Maria Stella Epifanio",
+  "Gaia Albano",
+  "Francesco Maria Vitale",
+  "Daniele La Barbera",
+  "Walter Mazzucco",
+  "Claudio Costantino",
+  "Diego Quattrone",
+  "Salvatore Vitabile",
+  "Laura Ferraro"
+ ],
+ "openalex_id": "https://openalex.org/W7203596762",
+ "publisher": "Wiley",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7203596762.pdf",
+ "words": 9374,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "e_1_2_9_1_2",
+   "doi": "",
+   "author": "World Health Organization",
+   "year": "2019",
+   "title": "Suicide Worldwide in 2019: Global Health Estimates",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "e_1_2_9_2_2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "World Health Organization Suicide 2024 https://www.who.int/news-room/fact-sheets/detail/suicide."
+  },
+  {
+   "n": 3,
+   "key": "e_1_2_9_3_2",
+   "doi": "10.1016/j.lanhl.2025.100719",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "e_1_2_9_4_2",
+   "doi": "10.1038/s44220-025-00474-8",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "e_1_2_9_5_2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "ISTAT Suicidi - Popolazione di 15 Anni e Oltre 2024 http://dati.istat.it/Index.aspx?DataSetCode=DCIS_SUICIDI."
+  },
+  {
+   "n": 6,
+   "key": "e_1_2_9_6_2",
+   "doi": "10.1037/abn0000362",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "e_1_2_9_7_2",
+   "doi": "",
+   "author": "Dar S.",
+   "year": "2022",
+   "title": "Psychosocial Factors and Suicidal Ideation in Medical Students",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "e_1_2_9_8_2",
+   "doi": "10.1027/0227-5910/a000678",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "e_1_2_9_9_2",
+   "doi": "10.1080/20009666.2021.1918475",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "e_1_2_9_10_2",
+   "doi": "10.2147/amep.s137384",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "e_1_2_9_11_2",
+   "doi": "10.3390/ijerph16152735",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "e_1_2_9_12_2",
+   "doi": "10.1001/jama.2016.17324",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "e_1_2_9_13_2",
+   "doi": "10.1186/1472-6920-7-26/tables/4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "e_1_2_9_14_2",
+   "doi": "10.1007/s11126-020-09844-0",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "e_1_2_9_15_2",
+   "doi": "",
+   "author": "McGorry P. D.",
+   "year": "2019",
+   "title": "Early Intervention in Youth Mental Health: Progress and Future Directions",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "e_1_2_9_16_2",
+   "doi": "10.1192/bjp.bp.116.182717",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "e_1_2_9_17_2",
+   "doi": "10.1037/bul0000084",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "e_1_2_9_18_2",
+   "doi": "10.1371/journal.pone.0180793",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "e_1_2_9_19_2",
+   "doi": "10.1017/s0033291715001804",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "e_1_2_9_20_2",
+   "doi": "10.1192/bjp.2018.27",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "e_1_2_9_21_2",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "RibeiroM. T. SinghS. andGuestrinC. Model-Agnostic Interpretability of Machine Learning 2016 https://arxiv.org/abs/1606.05386v1 https://doi.org/10.48550/arXiv.1606.05386."
+  },
+  {
+   "n": 22,
+   "key": "e_1_2_9_22_2",
+   "doi": "10.1016/j.chb.2021.107095",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "e_1_2_9_23_2",
+   "doi": "10.1177/2167702617691560",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "e_1_2_9_24_2",
+   "doi": "10.1111/jcpp.12916",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "e_1_2_9_25_2",
+   "doi": "10.1016/j.psychres.2023.115258",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "e_1_2_9_26_2",
+   "doi": "10.1016/j.psychres.2020.113515",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "e_1_2_9_27_2",
+   "doi": "10.1016/j.psychres.2023.115446",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "e_1_2_9_28_2",
+   "doi": "10.1192/bjp.124.5.460",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "e_1_2_9_29_2",
+   "doi": "10.1097/00004850-200103002-00002",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "e_1_2_9_30_2",
+   "doi": "10.5617/suicidologi.1517",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "e_1_2_9_31_2",
+   "doi": "10.1186/s41747-024-00428-2",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "e_1_2_9_32_2",
+   "doi": "10.1186/s12911-020-01332-6/peer-review",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "e_1_2_9_33_2",
+   "doi": "10.1109/access.2023.3327808",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "e_1_2_9_34_2",
+   "doi": "10.1016/j.jadr.2024.100834",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "e_1_2_9_35_2",
+   "doi": "10.2196/55913",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "e_1_2_9_36_2",
+   "doi": "",
+   "author": "Lovibond S. H.",
+   "year": "1995",
+   "title": "Manual for the Depression Anxiety Stress Scales",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "e_1_2_9_37_2",
+   "doi": "10.1017/s0033291700049163",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "e_1_2_9_38_2",
+   "doi": "10.1016/j.comppsych.2015.04.005",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "e_1_2_9_39_2",
+   "doi": "10.13133/2724-2943/17834",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "e_1_2_9_40_2",
+   "doi": "",
+   "author": "IBM",
+   "year": "2019",
+   "title": "SPSS Statistics",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "e_1_2_9_41_2",
+   "doi": "10.1007/978-3-031-24801-6_11",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "e_1_2_9_42_2",
+   "doi": "10.1016/j.inffus.2021.11.011",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "e_1_2_9_43_2",
+   "doi": "10.1007/11538059_91",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "e_1_2_9_44_2",
+   "doi": "10.1038/s42256-019-0138-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "e_1_2_9_45_2",
+   "doi": "",
+   "author": "Lundberg S. M.",
+   "year": "2017",
+   "title": "31st Conference on Neural Information Processing Systems",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "e_1_2_9_46_2",
+   "doi": "10.1016/j.cedpsych.2020.101907",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "e_1_2_9_47_2",
+   "doi": "10.1007/s00787-018-01270-9",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "e_1_2_9_48_2",
+   "doi": "10.1037/a0014732",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "e_1_2_9_49_2",
+   "doi": "10.1177/0033294120984441",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "e_1_2_9_50_2",
+   "doi": "10.1186/s43045-021-00158-w/tables/5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "e_1_2_9_51_2",
+   "doi": "10.1097/00001888-199706000-00022",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "e_1_2_9_52_2",
+   "doi": "10.1348/147608308x379806",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "e_1_2_9_53_2",
+   "doi": "10.1007/s12144-019-00401-y",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "e_1_2_9_54_2",
+   "doi": "10.1007/s12144-021-01614-w",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "e_1_2_9_55_2",
+   "doi": "10.1007/s10802-017-0365-7",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "e_1_2_9_56_2",
+   "doi": "10.1037/0003-066x.58.1.5",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "e_1_2_9_57_2",
+   "doi": "10.1016/j.is.2024.102465",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2999615587",
+   "doi": "10.1038/s42256-019-0138-9",
+   "title": "From local explanations to global understanding with explainable AI for trees",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Scott M. Lundberg",
+    "Gabriel Erion",
+    "Hugh Chen",
+    "Alex J. DeGrave",
+    "Jordan M. Prutkin",
+    "Bala G. Nair",
+    "Ronit Katz",
+    "Jonathan Himmelfarb",
+    "Nisha Bansal",
+    "Su‐In Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2955473053",
+   "doi": "",
+   "title": "Manual for the Depression Anxiety Stress Scales. 2",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sydney H Lovibond",
+    "PF Lovibond",
+    "Syd H. Lovibond"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087822915",
+   "doi": "10.1017/s0033291700049163",
+   "title": "The Eating Attitudes Test: psychometric features and clinical correlates",
+   "year": 1982,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David M. Garner",
+    "Marion Patricia Olmsted",
+    "Yvonne M. Bohr",
+    "Paul E. Garfinkel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132791018",
+   "doi": "10.1007/11538059_91",
+   "title": "Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hui Han",
+    "Wenyuan Wang",
+    "Binghuan Mao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2554980225",
+   "doi": "10.1037/bul0000084",
+   "title": "Risk factors for suicidal thoughts and behaviors: A meta-analysis of 50 years of research.",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joseph C. Franklin",
+    "Jessica D. Ribeiro",
+    "Kathryn R. Fox",
+    "Kate H. Bentley",
+    "Evan M. Kleiman",
+    "Xieyining Huang",
+    "Katherine Musacchio Schafer",
+    "Adam C. Jaroszewski",
+    "Bernard Chang",
+    "Matthew K. Nock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156759043",
+   "doi": "10.1037/0003-066x.58.1.5",
+   "title": "Men, masculinity, and the contexts of help seeking.",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael E. Addis",
+    "James R. Mahalik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3172701880",
+   "doi": "10.1016/j.inffus.2021.11.011",
+   "title": "Tabular data: Deep learning is not all you need",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ravid Shwartz-Ziv",
+    "Amitai Armon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2891230948",
+   "doi": "10.1037/abn0000362",
+   "title": "WHO World Mental Health Surveys International College Student Project: Prevalence and distribution of mental disorders.",
+   "year": 2018,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Randy Patrick Auerbach",
+    "Philippe Mortier",
+    "Ronny Bruffaerts",
+    "Jordi Alonso",
+    "Corina L. Benjet",
+    "Pim J. Cuijpers",
+    "Koen Demyttenaere",
+    "David Daniel Ebert",
+    "Jennifer Greif Green",
+    "Penelope Anne Hasking"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3109650690",
+   "doi": "10.1186/s12911-020-01332-6",
+   "title": "Explainability for artificial intelligence in healthcare: a multidisciplinary perspective",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julia Amann",
+    "Alessandro Blasimme",
+    "Effy Vayena",
+    "Dietmar Frey",
+    "Vince Istvan Madai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2560290367",
+   "doi": "10.1001/jama.2016.17324",
+   "title": "Prevalence of Depression, Depressive Symptoms, and Suicidal Ideation Among Medical Students: A Systematic Review and Meta-Analysis",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lisa S. Rotenstein",
+    "Marco Antonio Ramos",
+    "Matthew Torre",
+    "Jacob Segal",
+    "Michael J. Peluso",
+    "Constance Guille",
+    "Srijan Sen",
+    "Douglas A. Mata"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1893670457",
+   "doi": "10.1017/s0033291715001804",
+   "title": "Self-injurious thoughts and behaviors as risk factors for future suicide ideation, attempts, and death: a meta-analysis of longitudinal studies",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jessica D. Ribeiro",
+    "Joseph C. Franklin",
+    "Kathryn R. Fox",
+    "Kate H. Bentley",
+    "Evan M. Kleiman",
+    "Bernard Chang",
+    "Matthew K. Nock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2420245003",
+   "doi": "10.48550/arxiv.1606.05386",
+   "title": "Model-Agnostic Interpretability of Machine Learning",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marco Túlio Ribeiro",
+    "Sameer Singh",
+    "Carlos Guestrin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965255255",
+   "doi": "10.3390/ijerph16152735",
+   "title": "The Global Prevalence of Anxiety Among Medical Students: A Meta-Analysis",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Travis T. C. Quek",
+    "Wilson Wai San Tam",
+    "Bach Xuan Tran",
+    "Min Zhang",
+    "Zhisong Zhang",
+    "Cyrus S. H. Ho",
+    "Roger Chun-Man Ho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2794821097",
+   "doi": "10.1192/bjp.2018.27",
+   "title": "Depression and hopelessness as risk factors for suicide ideation, attempts and death: meta-analysis of longitudinal studies",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jessica D. Ribeiro",
+    "Xieyining Huang",
+    "Kathryn R. Fox",
+    "Joseph C. Franklin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121796784",
+   "doi": "10.1192/bjp.124.5.460",
+   "title": "Suicidal Feelings in the General Population: A Prevalence Study",
+   "year": 1974,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eugene S. Paykel",
+    "Jerome K. Myers",
+    "Jacob Jay Lindenthal",
+    "J. Tanner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152467814",
+   "doi": "10.1016/j.comppsych.2015.04.005",
+   "title": "The Italian version of the Depression Anxiety Stress Scales-21: Factor structure and psychometric properties on community and clinical samples",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gioia Bottesi",
+    "Marta Ghisi",
+    "Gianmarco Altoè",
+    "Erica Conforti",
+    "Gabriele Melli",
+    "Claudio Sica"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2605512411",
+   "doi": "10.1177/2167702617691560",
+   "title": "Predicting Risk of Suicide Attempts Over Time Through Machine Learning",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Colin G. Walsh",
+    "Jessica D. Ribeiro",
+    "Joseph C. Franklin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2035296800",
+   "doi": "10.1097/00001888-199706000-00022",
+   "title": "A longitudinal study of studentsʼ depression at one medical school",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Milagros C. Rosal",
+    "Ira S. Ockene",
+    "Judith K. Ockene",
+    "S V Barrett",
+    "Yunsheng Ma",
+    "James R. Hébert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913167052",
+   "doi": "10.1007/s00787-018-01270-9",
+   "title": "Psychosocial risk factors for suicidality in children and adolescents",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Juan Jose Carballo",
+    "Carlos de Miguel Llorente",
+    "L. Kehrmann",
+    "Itziar Flamarique",
+    "Alessandro Zuddas",
+    "Diane Purper‐Ouakil",
+    "Pieter J. Hoekstra",
+    "David Coghill",
+    "Ulrike Schulze",
+    "Regina Dittmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2897508754",
+   "doi": "10.1136/ebmental-2018-300060",
+   "title": "Early intervention in youth mental health: progress and future directions",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Patrick D. McGorry",
+    "Cristina Mei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2596790840",
+   "doi": "10.1192/bjp.bp.116.182717",
+   "title": "Predicting suicidal behaviours using clinical instruments: Systematic review and meta-analysis of positive predictive values for risk scales",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Gregory Leigh Carter",
+    "Allison Joy Milner",
+    "Katie McGill",
+    "Jane Pirkis",
+    "Navneet Kapur",
+    "Matthew John Spittal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2801248593",
+   "doi": "10.2147/amep.s137384",
+   "title": "Depression in medical students: current insights",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fiona Moir",
+    "Jill Yielder",
+    "Jasmine Sanson",
+    "Yan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2801632865",
+   "doi": "10.1111/jcpp.12916",
+   "title": "Predicting suicide attempts in adolescents with longitudinal clinical data and machine learning",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Colin G. Walsh",
+    "Jessica D. Ribeiro",
+    "Joseph C. Franklin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392756306",
+   "doi": "10.1186/s41747-024-00428-2",
+   "title": "Shallow and deep learning classifiers in medical image analysis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesco Prinzi",
+    "Tiziana Currieri",
+    "Salvatore Gaglio",
+    "Salvatore Vitabile"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145458661",
+   "doi": "10.1348/147608308x379806",
+   "title": "The dark side of competition: How competitive behaviour and striving to avoid inferiority are linked to depression, anxiety, stress and self‐harm",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Paul Gilbert",
+    "Kirsten McEwan",
+    "Rebecca Bellew",
+    "Alison Mills",
+    "Corinne Gale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078220592",
+   "doi": "10.1037/a0014732",
+   "title": "Psychiatric diagnoses as contemporaneous risk factors for suicide attempts among adolescents and young adults: Developmental changes.",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David B. Goldston",
+    "Stephanie Sergent Daniel",
+    "Alaattin Erkanli",
+    "Beth A. Reboussin",
+    "Andrew M. Mayfield",
+    "Patricia H. Frazier",
+    "S. Lyn Treadway"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2766821950",
+   "doi": "10.1007/s10802-017-0365-7",
+   "title": "Differences in Emotion Regulation Difficulties Across Types of Eating Disorders During Adolescence",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Noam Weinbach",
+    "Helene Sher",
+    "Cara Bohon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2736007626",
+   "doi": "10.1371/journal.pone.0180793",
+   "title": "Demographics as predictors of suicidal thoughts and behaviors: A meta-analysis",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xieyining Huang",
+    "Jessica D. Ribeiro",
+    "Katherine Musacchio Schafer",
+    "Joseph C. Franklin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386214297",
+   "doi": "10.1016/j.psychres.2023.115446",
+   "title": "Machine learning-based prediction for self-harm and suicide attempts in adolescents",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Raymond Su",
+    "James Rufus John",
+    "Ping‐I Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4397023180",
+   "doi": "10.2196/55913",
+   "title": "Machine Learning–Based Prediction of Suicidal Thinking in Adolescents by Derivation and Validation in 3 Independent Worldwide Cohorts: Algorithm Development and Validation Study",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hyejun Kim",
+    "Yejun Son",
+    "Hojae Lee",
+    "Jiseung Kang",
+    "Ahmed Hammoodi",
+    "Yujin Choi",
+    "Hyeon Jin Kim",
+    "Hayeon Lee",
+    "Guillaume B. Fond",
+    "Laurent Boyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412463268",
+   "doi": "10.1016/j.lanhl.2025.100719",
+   "title": "Method-specific suicide mortality rates among older adults in 47 countries and territories, 1996–2021, with projections to 2050: a global time series and modelling study",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hanseul Cho",
+    "Soeun Kim",
+    "Yejun Son",
+    "Wonwoo Jang",
+    "Hyeon Jin Kim",
+    "Ha-Yeon Lee",
+    "Sooji Lee",
+    "Jiyeon Oh",
+    "Jiseung Kang",
+    "Alexander C. Tsai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3162251384",
+   "doi": "10.1080/20009666.2021.1918475",
+   "title": "COVID-19 mental health consequences on medical students worldwide",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rea Mittal",
+    "Lilly Su",
+    "Rohit Jain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3211766580",
+   "doi": "10.1016/j.chb.2021.107095",
+   "title": "Machine learning for suicidal ideation identification: A systematic literature review",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wesllei Felipe Heckler",
+    "Juliano Varella de Carvalho",
+    "Jorge Luís Victória Barbosa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3162332604",
+   "doi": "10.1007/s12144-021-01614-w",
+   "title": "The impact of healthy lifestyles on academic achievement among Italian adolescents",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giuseppe Maniaci",
+    "Caterina La Cascia",
+    "Alessandra Giammanco",
+    "Laura Ferraro",
+    "Alessia Palummo",
+    "Giovanni Francesco Saia",
+    "Gaia Pinetti",
+    "Manuela Zarbo",
+    "Daniele La Barbera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3049437803",
+   "doi": "10.1016/j.cedpsych.2020.101907",
+   "title": "Trajectories of motivation and their academic correlates over the first year of college",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jennifer Henderlong Corpus",
+    "Kristy A. Robinson",
+    "Stephanie V. Wormington"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413290914",
+   "doi": "10.1038/s44220-025-00474-8",
+   "title": "Global, regional and national trends in suicide mortality rates across 102 countries from 1990 to 2021 with projections up to 2050",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Soeun Kim",
+    "Selin Woo",
+    "Namwoo Kim",
+    "Hyeri Lee",
+    "Jaeyu Park",
+    "Tae Kim",
+    "Guillaume B. Fond",
+    "Laurent Boyer",
+    "Masoud Rahmati",
+    "Lee Smith"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388206773",
+   "doi": "10.1109/access.2023.3327808",
+   "title": "Explainable Machine-Learning Models for COVID-19 Prognosis Prediction Using Clinical, Laboratory and Radiomic Features",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesco Prinzi",
+    "Carmelo Militello",
+    "Nicola Scichilone",
+    "Salvatore Gaglio",
+    "Salvatore Vitabile"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3117880792",
+   "doi": "10.1177/0033294120984441",
+   "title": "Depression, Suicidal Ideation and Perceived Stress in Italian Humanities Students: A Cross-Sectional Study",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fabrizio Bert",
+    "Maria Ferrara",
+    "Edoardo Boietti",
+    "Elisa Langiano",
+    "Armando Savatteri",
+    "Marco Scattaglia",
+    "Giuseppina Lo Moro",
+    "Paolo Leombruni",
+    "Elisabetta De Vito",
+    "Roberta Siliquini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093944260",
+   "doi": "10.1016/j.psychres.2020.113515",
+   "title": "Using Machine Learning to Predict Suicide Attempts in Military Personnel",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David Charles Rozek",
+    "William C. Andres",
+    "Noelle Bassi Smith",
+    "Feea R. Leifker",
+    "Kim Arne",
+    "Greg Jennings",
+    "Nate Dartnell",
+    "Craig J. Bryan",
+    "Michael David Rudd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150960602",
+   "doi": "10.1097/00004850-200103002-00002",
+   "title": "Suicide in adolescents",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cees Van Heeringen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318822329",
+   "doi": "10.1007/978-3-031-24801-6_11",
+   "title": "ML-Based Radiomics Analysis for Breast Cancer Classification in DCE-MRI",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Francesco Prinzi",
+    "Alessia Angela Maria Orlando",
+    "Salvatore Gaglio",
+    "Massimo Midiri",
+    "Salvatore Vitabile"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2980622921",
+   "doi": "10.1007/s12144-019-00401-y",
+   "title": "Healthy lifestyles and academic success in a sample of Italian university students",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Caterina La Cascia",
+    "Giuseppe Maniaci",
+    "Alessia Palummo",
+    "Giovanni Francesco Saia",
+    "Gaia Pinetti",
+    "Manuela Zarbo",
+    "Laura Ferraro",
+    "Daniele La Barbera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377694823",
+   "doi": "10.1016/j.psychres.2023.115258",
+   "title": "Suicide risk classification with machine learning techniques in a large Brazilian community sample",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thiago Henrique Roza",
+    "Gabriel de Souza Seibel",
+    "Mariana Recamonde‐Mendoza",
+    "Paulo Andrade Lotufo",
+    "Isabela M. Benseñor",
+    "Ives Cavalcante Passos",
+    "André R. Brunoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401819778",
+   "doi": "10.1016/j.jadr.2024.100834",
+   "title": "Psychological distress and suicidal ideation in Sicilian Medical Students: The SMS-ME project",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicole Bonaccorso",
+    "Giada Tripoli",
+    "Ilaria Vella",
+    "Caterina La Cascia",
+    "Emanuele Amodio",
+    "Eleonora Bongiorno",
+    "Dario Genovese",
+    "Giuseppe Maniaci",
+    "Martina Sciortino",
+    "Elisa Galatà"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3017939037",
+   "doi": "10.1027/0227-5910/a000678",
+   "title": "The Role of Personal Factors and Learning Environment in Suicidal Ideation Among Tunisian Medical Students",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Feten Fekih‐Romdhane",
+    "Chams ElKhouni",
+    "Hadhami Sassi",
+    "Majda Cheour"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402955848",
+   "doi": "10.1016/j.is.2024.102465",
+   "title": "Using AI explainable models and handwriting/drawing tasks for psychological well-being",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Francesco Prinzi",
+    "Pietro Barbiero",
+    "Claudia Greco",
+    "Terry Amorese",
+    "Gennaro Cordasco",
+    "Píetro Lió",
+    "Salvatore Vitabile",
+    "Anna Aurelia Esposito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084354817",
+   "doi": "10.1007/s11126-020-09844-0",
+   "title": "The Hippocratic Risk: Epidemiology of Suicide in a Sample of Medical Undergraduates",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Livio Tarchi",
+    "Matteo Moretti",
+    "Antonio Marco Maria Osculati",
+    "Pierluigi Politi",
+    "Stefano Damiani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2287151700",
+   "doi": "10.5617/suicidologi.1517",
+   "title": "Kees van Heeringen (ed.): Understanding suicidal behaviour: the suicidal process approach to research, treatment and prevention",
+   "year": 2002,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Fredrik Andreas Walby"
+   ]
+  }
+ ]
+}

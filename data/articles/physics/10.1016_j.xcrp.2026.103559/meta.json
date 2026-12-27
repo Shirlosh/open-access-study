@@ -1,0 +1,880 @@
+{
+ "doi": "10.1016/j.xcrp.2026.103559",
+ "key": "10.1016_j.xcrp.2026.103559",
+ "field": "physics",
+ "journal": "Cell Reports Physical Science",
+ "title": "Physics-informed coarse-mesh framework predicts oxidation-corrosion-deposition in lead-bismuth eutectic systems",
+ "publication_date": "2026-09-22",
+ "authors": [
+  "Shuo Wang",
+  "Guanqun Ding",
+  "Yubo Sun",
+  "SHANG Jiaming",
+  "Junsen Fu",
+  "Yao Xiao",
+  "Hanyang Gu"
+ ],
+ "openalex_id": "https://openalex.org/W7213965675",
+ "publisher": "Elsevier BV",
+ "fulltext": "missing",
+ "fulltext_source": "",
+ "note": "No route worked (see fulltext_tried). Add the publisher's key to .env, or save the PDF here as source.pdf, and run again.",
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Elsevier API: Elsevier API HTTP 403 (key not accepted)",
+  "Crossref TDM links: Elsevier links need the API key (see elsevier route)",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): no other PDF link in Crossref",
+  "article web page: no full text (blocked or abstract only)"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.xcrp.2026.103559_bib1",
+   "doi": "",
+   "author": "Dave",
+   "year": "2023",
+   "title": "Thermodynamic analysis of a zero-emission combustion cycle for energy transition",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.xcrp.2026.103559_bib2",
+   "doi": "",
+   "author": "Acharya",
+   "year": "2025",
+   "title": "Roadmap to reach global net-zero emissions for developing regions by 2085",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.xcrp.2026.103559_bib3",
+   "doi": "",
+   "author": "Krishnamurthi",
+   "year": "2024",
+   "title": "A toolbox for investigating liquid metal systems",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.xcrp.2026.103559_bib4",
+   "doi": "10.1016/j.solener.2013.03.025",
+   "author": "Pacio",
+   "year": "2013",
+   "title": "Assessment of liquid metal technology status and research paths for their use as efficient heat transfer fluids in solar central receiver systems",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.xcrp.2026.103559_bib5",
+   "doi": "10.1016/j.eng.2016.01.023",
+   "author": "Wu",
+   "year": "2016",
+   "title": "Design and R&D Progress of China Lead-Based Reactor for ADS Research Facility",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.xcrp.2026.103559_bib6",
+   "doi": "10.1038/srep35268",
+   "author": "Ye",
+   "year": "2016",
+   "title": "Oxidation mechanism of T91 steel in liquid lead-bismuth eutectic: with consideration of internal oxidation",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.xcrp.2026.103559_bib7",
+   "doi": "",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Kriging to Kolmogorov-Arnold Network model accelerated discovery of oxygen control strategy in lead-based fast reactors",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.xcrp.2026.103559_bib8",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Fazio, C., Sobolev, V.P., Aerts, A., Gavrilov, S., Lambrinou, K., Schuurmans, P., Gessi, A., Agostini, P., Ciampichetti, A., Martinelli, L., et al. (2024). Handbook on Lead-bismuth Eutectic Alloy and Lead Properties, Materials Compatibility, Thermal- hydraulics and Technologies - 2015 Edition."
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.xcrp.2026.103559_bib9",
+   "doi": "10.1016/j.eng.2017.04.016",
+   "author": "Touran",
+   "year": "2017",
+   "title": "Computational Tools for the Integrated Design of Advanced Nuclear Reactors",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.xcrp.2026.103559_bib10",
+   "doi": "10.1016/j.nucengdes.2023.112566",
+   "author": "Lu",
+   "year": "2023",
+   "title": "Challenges of high-fidelity virtual reactor for exascale computing and research progress of China Virtual Reactor",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.xcrp.2026.103559_bib11",
+   "doi": "10.1016/j.anucene.2024.110491",
+   "author": "Mengyan",
+   "year": "2024",
+   "title": "Current status of digital twin architecture and application in nuclear energy field",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.xcrp.2026.103559_bib12",
+   "doi": "10.1016/j.nucengdes.2015.05.035",
+   "author": "Fiorina",
+   "year": "2015",
+   "title": "GeN-Foam: a novel OpenFOAM® based multi-physics solver for 2D/3D transient analysis of nuclear reactors",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.xcrp.2026.103559_bib13",
+   "doi": "10.1016/j.anucene.2015.03.023",
+   "author": "Chen",
+   "year": "2015",
+   "title": "Coupling a CFD code with neutron kinetics and pin thermal models for nuclear reactor safety analyses",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.xcrp.2026.103559_bib14",
+   "doi": "10.1016/j.anucene.2018.03.032",
+   "author": "Toti",
+   "year": "2018",
+   "title": "Coupled system thermal-hydraulic/CFD analysis of a protected loss of flow transient in the MYRRHA reactor",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.xcrp.2026.103559_bib15",
+   "doi": "10.1016/j.corsci.2008.06.049",
+   "author": "Martinelli",
+   "year": "2008",
+   "title": "Oxidation mechanism of a Fe-9Cr-1Mo steel by liquid Pb–Bi eutectic alloy (Part III)",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.xcrp.2026.103559_bib16",
+   "doi": "10.1016/j.jnucmat.2011.11.014",
+   "author": "Schroer",
+   "year": "2012",
+   "title": "Corrosion kinetics of Steel T91 in flowing oxygen-containing lead–bismuth eutectic at 450 °C",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.xcrp.2026.103559_bib17",
+   "doi": "10.1016/j.corsci.2020.108852",
+   "author": "Tsisar",
+   "year": "2020",
+   "title": "Long-term corrosion performance of T91 ferritic/martensitic steel at 400 °C in flowing Pb-Bi eutectic with 2 × 10−7 mass% dissolved oxygen",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.xcrp.2026.103559_bib18",
+   "doi": "10.1016/j.jnucmat.2017.07.031",
+   "author": "Tsisar",
+   "year": "2017",
+   "title": "Characterization of corrosion phenomena and kinetics on T91 ferritic/martensitic steel exposed at 450 and 550 °C to flowing Pb-Bi eutectic with 10−7 mass% dissolved oxygen",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.xcrp.2026.103559_bib19",
+   "doi": "10.1016/j.actamat.2020.05.010",
+   "author": "Shen",
+   "year": "2020",
+   "title": "Microstructural understanding of the oxidation of an austenitic stainless steel in high-temperature steam through advanced characterization",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.xcrp.2026.103559_bib20",
+   "doi": "10.1016/j.corsci.2023.111169",
+   "author": "Wang",
+   "year": "2023",
+   "title": "Corrosion resistance of 15–15Ti and 316Ti austenitic steels as fuel cladding in liquid lead-bismuth eutectic at 550 °C: The dominant role of grain structure",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.xcrp.2026.103559_bib21",
+   "doi": "10.1016/j.corsci.2021.109708",
+   "author": "Feng",
+   "year": "2021",
+   "title": "Development of oxygen/corrosion product mass transfer model and oxidation-corrosion model in the lead-alloy cooled reactor core",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.xcrp.2026.103559_bib22",
+   "doi": "10.1016/j.net.2019.10.026",
+   "author": "Feng",
+   "year": "2020",
+   "title": "Simulation of oxygen mass transfer in fuel assemblies under flowing lead-bismuth eutectic",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.xcrp.2026.103559_bib23",
+   "doi": "10.1016/j.nucengdes.2024.113519",
+   "author": "Ji",
+   "year": "2024",
+   "title": "Numerical investigation on the Multi-Physics coupling characteristics of Lead-Bismuth reactor fuel assembly based on oxidation corrosion behaviors",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.xcrp.2026.103559_bib24",
+   "doi": "10.1016/j.jnucmat.2022.154195",
+   "author": "Lu",
+   "year": "2023",
+   "title": "Numerical simulation of corrosion phenomena in oxygen-controlled environment for a horizontal lead-bismuth reactor core",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.xcrp.2026.103559_bib25",
+   "doi": "10.1016/j.corsci.2024.112075",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Multi-physical effects induced by spatiotemporal corrosion of T91 cladding in oxygen-controlled LBE environment",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.xcrp.2026.103559_bib26",
+   "doi": "10.1016/j.apenergy.2025.125847",
+   "author": "Ding",
+   "year": "2025",
+   "title": "Development of a physics-informed coarse-mesh method and applications to the thermohydraulic analysis of rod bundles with mixing vane spacers",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.xcrp.2026.103559_bib27",
+   "doi": "",
+   "author": "Greenshields",
+   "year": "2025",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.xcrp.2026.103559_bib28",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Coppa, G., Solis, A.H., Fiorito, L., and Barale, H. Application of the SERPENT2 Code to Neutronic Analyses of the MYRRHA Core: A Sensitivity approach."
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.xcrp.2026.103559_bib29",
+   "doi": "10.1016/j.nucengdes.2014.02.020",
+   "author": "Pacio",
+   "year": "2014",
+   "title": "Heavy-liquid metal heat transfer experiment in a 19-rod bundle with grid spacers",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.xcrp.2026.103559_bib30",
+   "doi": "10.1146/annurev.fluid.40.111406.102220",
+   "author": "Guha",
+   "year": "2008",
+   "title": "Transport and deposition of particles in turbulent and laminar flow",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.xcrp.2026.103559_bib31",
+   "doi": "10.1016/j.nucengdes.2016.08.023",
+   "author": "Pacio",
+   "year": "2017",
+   "title": "Thermal-hydraulic study of the LBE-cooled fuel assembly in the MYRRHA reactor: Experiments and simulations",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.xcrp.2026.103559_bib32",
+   "doi": "10.1016/j.nucengdes.2012.05.029",
+   "author": "Roelofs",
+   "year": "2012",
+   "title": "Simulating fuel assemblies with low resolution CFD approaches",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.xcrp.2026.103559_bib33",
+   "doi": "10.1016/j.nucengdes.2019.110318",
+   "author": "Liu",
+   "year": "2019",
+   "title": "Sub-channel CFD for nuclear fuel bundles",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.xcrp.2026.103559_bib34",
+   "doi": "10.1016/j.corsci.2008.06.051",
+   "author": "Martinelli",
+   "year": "2008",
+   "title": "Oxidation mechanism of an Fe–9Cr–1Mo steel by liquid Pb–Bi eutectic alloy at 470 °C (Part II)",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.xcrp.2026.103559_bib35",
+   "doi": "10.1002/maco.201005871",
+   "author": "Martinelli",
+   "year": "2011",
+   "title": "Modelling of the oxide scale formation on Fe-Cr steel during exposure in liquid lead-bismuth eutectic in the 450–600 °C temperature range",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.xcrp.2026.103559_bib36",
+   "doi": "10.1038/nmeth.2089",
+   "author": "Schneider",
+   "year": "2012",
+   "title": "NIH Image to ImageJ: 25 years of image analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.xcrp.2026.103559_bib37",
+   "doi": "",
+   "author": "Martynov",
+   "year": "2015",
+   "title": "Filtration Purification of Heavy Liquid Metal Coolants from Impurities",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.xcrp.2026.103559_bib38",
+   "doi": "10.1016/0021-8502(74)90046-9",
+   "author": "Liu",
+   "year": "1974",
+   "title": "Experimental observation of aerosol deposition in turbulent flow",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2099540110",
+   "doi": "10.1038/nmeth.2089",
+   "title": "NIH Image to ImageJ: 25 years of image analysis",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Caroline A Schneider",
+    "Wayne S. Rasband",
+    "Kevin W. Eliceiri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018910712",
+   "doi": "10.1016/0021-8502(74)90046-9",
+   "title": "Experimental observation of aerosol deposition in turbulent flow",
+   "year": 1974,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Benjamin Y. H. Liu",
+    "J. K. Agarwal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2120086620",
+   "doi": "10.1146/annurev.fluid.40.111406.102220",
+   "title": "Transport and Deposition of Particles in Turbulent and Laminar Flow",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Abhijit Guha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073250831",
+   "doi": "10.1016/j.solener.2013.03.025",
+   "title": "Assessment of liquid metal technology status and research paths for their use as efficient heat transfer fluids in solar central receiver systems",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Pacio",
+    "Thomas Wetzel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2072015186",
+   "doi": "10.1016/j.corsci.2008.06.051",
+   "title": "Oxidation mechanism of an Fe–9Cr–1Mo steel by liquid Pb–Bi eutectic alloy at 470°C (Part II)",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laure Martinelli",
+    "Fanny Balbaud‐Célérier",
+    "Anne Terlain",
+    "Sophie Bosonnet",
+    "Gérard S. Picard",
+    "G. Santarini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1762943956",
+   "doi": "10.1016/j.nucengdes.2015.05.035",
+   "title": "GeN-Foam: a novel OpenFOAM® based multi-physics solver for 2D/3D transient analysis of nuclear reactors",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carlo Fiorina",
+    "Ivor Clifford",
+    "Manuele Aufiero",
+    "Konstantin Mikityuk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4232274099",
+   "doi": "10.1016/j.corsci.2008.06.049",
+   "title": "Oxidation mechanism of a Fe-9Cr-1Mo steel by liquid Pb–Bi eutectic alloy (Part III)",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laure Martinelli",
+    "Fanny Balbaud‐Célérier",
+    "Gérard S. Picard",
+    "G. Santarini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2340345969",
+   "doi": "10.1016/j.eng.2016.01.023",
+   "title": "Design and R&D Progress of China Lead-Based Reactor for ADS Research Facility",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yican Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2735529203",
+   "doi": "10.1016/j.jnucmat.2017.07.031",
+   "title": "Characterization of corrosion phenomena and kinetics on T91 ferritic/martensitic steel exposed at 450 and 550 °C to flowing Pb-Bi eutectic with 10−7 mass% dissolved oxygen",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Valentyn Tsisar",
+    "Carsten Schroer",
+    "Olaf Wedemeyer",
+    "Aleksandr Skrypnik",
+    "Jürgen Konys"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3025185465",
+   "doi": "10.1016/j.actamat.2020.05.010",
+   "title": "Microstructural understanding of the oxidation of an austenitic stainless steel in high-temperature steam through advanced characterization",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zhao Shen",
+    "David Tweddle",
+    "Hongbing Yu",
+    "Guanze He",
+    "Aakash Varambhia",
+    "Phani Karamched",
+    "Felix Hofmann",
+    "Angus J. Wilkinson",
+    "Michael P. Moody",
+    "Lefu Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393177442",
+   "doi": "10.1016/j.anucene.2024.110491",
+   "title": "Current status of digital twin architecture and application in nuclear energy field",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hu Mengyan",
+    "Zhang Xueyan",
+    "Peng Cuiting",
+    "Yixuan Zhang",
+    "Yang Jun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362663807",
+   "doi": "10.1016/j.corsci.2023.111169",
+   "title": "Corrosion resistance of 15–15Ti and 316Ti austenitic steels as fuel cladding in liquid lead-bismuth eutectic at 550 ℃: The dominant role of grain structure",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Da Wang",
+    "Sirui Liu",
+    "Changquan Xiao",
+    "Xianfeng Ma",
+    "Yulin Sun",
+    "Ganfeng Yuan",
+    "Jun Zeng",
+    "Yuqiang Liang",
+    "Yanying Hu",
+    "Fenglei Niu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2082397434",
+   "doi": "10.1016/j.nucengdes.2014.02.020",
+   "title": "Heavy-liquid metal heat transfer experiment in a 19-rod bundle with grid spacers",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "J. Pacio",
+    "Markus Daubner",
+    "Frank Fellmoser",
+    "Karsten Litfin",
+    "Luca Davide Marocco",
+    "Robert Stieglitz",
+    "Simon Taufall",
+    "Thomas Wetzel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2520757542",
+   "doi": "10.1016/j.nucengdes.2016.08.023",
+   "title": "Thermal-hydraulic study of the LBE-cooled fuel assembly in the MYRRHA reactor: Experiments and simulations",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "J. Pacio",
+    "Thomas Wetzel",
+    "Heleen Uitslag-Doolaard",
+    "Ferry Roelofs",
+    "Katrien Van Tichelen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406903590",
+   "doi": "10.1016/j.crsus.2025.100306",
+   "title": "Roadmap to reach global net-zero emissions for developing regions by 2085",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Garima Acharya",
+    "Pramish Paudel",
+    "Douglas J Arent",
+    "Elena I. Gaura",
+    "Shukra Raj Paudel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2024964513",
+   "doi": "10.1016/j.jnucmat.2011.11.014",
+   "title": "Corrosion kinetics of Steel T91 in flowing oxygen-containing lead–bismuth eutectic at 450°C",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carsten Schroer",
+    "Olaf Wedemeyer",
+    "Aleksandr Skrypnik",
+    "Josef Novotný",
+    "Jürgen Konys"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2530063706",
+   "doi": "10.1038/srep35268",
+   "title": "Oxidation mechanism of T91 steel in liquid lead-bismuth eutectic: with consideration of internal oxidation",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhongfei Ye",
+    "Pei Wang",
+    "Hong Ying Dong",
+    "Dianzhong Li",
+    "Yutuo Zhang",
+    "Yiyi Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3040617907",
+   "doi": "10.1016/j.corsci.2020.108852",
+   "title": "Long-term corrosion performance of T91 ferritic/martensitic steel at 400 °C in flowing Pb-Bi eutectic with 2 × 10−7 mass% dissolved oxygen",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Valentyn Tsisar",
+    "Serguei Gavrilov",
+    "Carsten Schroer",
+    "Erich Stergar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033726243",
+   "doi": "10.1002/maco.201005871",
+   "title": "Modelling of the oxide scale formation on Fe‐Cr steel during exposure in liquid lead‐bismuth eutectic in the 450–600 °C temperature range",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laure Martinelli",
+    "Fanny Balbaud‐Célérier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3190659417",
+   "doi": "10.1016/j.corsci.2021.109708",
+   "title": "Development of oxygen/corrosion product mass transfer model and oxidation-corrosion model in the lead-alloy cooled reactor core",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wenpei Feng",
+    "Xue Zhang",
+    "Liankai Cao",
+    "Shuai Wang",
+    "Hongli Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391615618",
+   "doi": "10.1016/j.xcrp.2024.101820",
+   "title": "A toolbox for investigating liquid metal systems",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vaishnavi Krishnamurthi",
+    "Caiden J. Parker",
+    "Chung Kim Nguyen",
+    "Pierre H. A. Vaillant",
+    "Rosalie K. Hocking",
+    "Benedikt Haas",
+    "Andrew Joseph Christofferson",
+    "Salvy P. Russo",
+    "Ken Chiang",
+    "Aaron James Elbourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799896690",
+   "doi": "10.1016/j.anucene.2018.03.032",
+   "title": "Coupled system thermal-hydraulic/CFD analysis of a protected loss of flow transient in the MYRRHA reactor",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Antonio Toti",
+    "Jan Vierendeels",
+    "Francesco Belloni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972622088",
+   "doi": "10.1016/j.nucengdes.2019.110318",
+   "title": "Sub-channel CFD for nuclear fuel bundles",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Bo Liu",
+    "Shuisheng He",
+    "Charles Moulinec",
+    "Juan Uribe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081516800",
+   "doi": "10.1016/j.anucene.2015.03.023",
+   "title": "Coupling a CFD code with neutron kinetics and pin thermal models for nuclear reactor safety analyses",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chen Zhao",
+    "Xue-Nong Chen",
+    "Andrei Rineiski",
+    "Pengcheng Zhao",
+    "Hongli Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409425655",
+   "doi": "10.1016/j.apenergy.2025.125847",
+   "title": "Development of a physics-informed coarse-mesh method and applications to the thermohydraulic analysis of rod bundles with mixing vane spacers",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guanqun Ding",
+    "Yao Xiao",
+    "Hanyang Gu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415924591",
+   "doi": "10.1038/s41467-025-64747-7",
+   "title": "Kriging to Kolmogorov-Arnold Network model accelerated discovery of oxygen control strategy in lead-based fast reactors",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shiwei Wang",
+    "Jiajie Chen",
+    "Xiaojing Liu",
+    "Tengfei Zhang",
+    "Xiang Chai",
+    "Qi Lu",
+    "Danhong Shen",
+    "Hui Zhu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2760427750",
+   "doi": "10.1016/j.eng.2017.04.016",
+   "title": "Computational Tools for the Integrated Design of Advanced Nuclear Reactors",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicholas W. Touran",
+    "J.R. Gilleland",
+    "Graham T. Malmgren",
+    "Charles Whitmer",
+    "William H. Gates III"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1989564106",
+   "doi": "10.1016/j.nucengdes.2012.05.029",
+   "title": "Simulating fuel assemblies with low resolution CFD approaches",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ferry Roelofs",
+    "Vinay R. Gopala",
+    "Laltu Chandra",
+    "Mathias Viellieber",
+    "Andreas G. Class"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311058884",
+   "doi": "10.1016/j.jnucmat.2022.154195",
+   "title": "Numerical simulation of corrosion phenomena in oxygen-controlled environment for a horizontal lead-bismuth reactor core",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dingsheng Lu",
+    "Chen Wang",
+    "Chenglong Wang",
+    "Wenxi Tian",
+    "Suizheng Qiu",
+    "G.H. Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401658363",
+   "doi": "10.1016/j.nucengdes.2024.113519",
+   "title": "Numerical investigation on the Multi-Physics coupling characteristics of Lead-Bismuth reactor fuel assembly based on oxidation corrosion behaviors",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xu Ji",
+    "Xiaojing Liu",
+    "Tengfei Zhang",
+    "Hui Zhu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2985642310",
+   "doi": "10.1016/j.net.2019.10.026",
+   "title": "Simulation of oxygen mass transfer in fuel assemblies under flowing lead-bismuth eutectic",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenpei Feng",
+    "Xue Zhang",
+    "Hongli Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395053355",
+   "doi": "10.1016/j.corsci.2024.112075",
+   "title": "Multi-physical effects induced by spatiotemporal corrosion of T91 cladding in oxygen-controlled LBE environment",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shiwei Wang",
+    "Jiajie Chen",
+    "Xiaojing Liu",
+    "Tengfei Zhang",
+    "Xiang Chai",
+    "Hui Zhu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386820183",
+   "doi": "10.1016/j.nucengdes.2023.112566",
+   "title": "Challenges of high-fidelity virtual reactor for exascale computing and research progress of China Virtual Reactor",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xu Lu",
+    "Yang Li",
+    "Dandan Chen",
+    "Genshen Chu",
+    "An Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384938924",
+   "doi": "10.1016/j.xcrp.2023.101514",
+   "title": "Thermodynamic analysis of a zero-emission combustion cycle for energy transition",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kaushal A. Dave",
+    "Arvind Gangoli Rao"
+   ]
+  }
+ ]
+}

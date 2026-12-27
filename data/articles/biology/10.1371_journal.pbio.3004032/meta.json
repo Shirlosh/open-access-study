@@ -1,0 +1,1468 @@
+{
+ "doi": "10.1371/journal.pbio.3004032",
+ "key": "10.1371_journal.pbio.3004032",
+ "field": "biology",
+ "journal": "PLOS BIOLOGY",
+ "title": "Oxidative signaling thresholds shape vulnerability in the central and peripheral nervous systems",
+ "publication_date": "2026-10-19",
+ "authors": [
+  "Shuji Wakatsuki",
+  "Toshiyuki Araki"
+ ],
+ "openalex_id": "https://openalex.org/W7222928356",
+ "publisher": "Public Library of Science (PLoS)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13679830",
+ "words": 5459,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "pbio.3004032.ref001",
+   "text": "1 Bredesen DE , Rao RV , Mehlen P . Cell death in the nervous system . Nature . 2006 ; 443 ( 7113 ): 796 – 802 . doi: 10.1038/nature05293 17051206 PMC3970704",
+   "doi": "10.1038/nature05293"
+  },
+  {
+   "id": "pbio.3004032.ref002",
+   "text": "2 Coleman M . Axon degeneration mechanisms: commonality amid diversity . Nat Rev Neurosci . 2005 ; 6 ( 11 ): 889 – 98 . doi: 10.1038/nrn1788 16224497",
+   "doi": "10.1038/nrn1788"
+  },
+  {
+   "id": "pbio.3004032.ref003",
+   "text": "3 Silver J , Miller JH . Regeneration beyond the glial scar . Nat Rev Neurosci . 2004 ; 5 ( 2 ): 146 – 56 . doi: 10.1038/nrn1326 14735117",
+   "doi": "10.1038/nrn1326"
+  },
+  {
+   "id": "pbio.3004032.ref004",
+   "text": "4 Cobley JN , Fiorello ML , Bailey DM . 13 reasons why the brain is susceptible to oxidative stress . Redox Biol . 2018 ; 15 : 490 – 503 . doi: 10.1016/j.redox.2018.01.008 29413961 PMC5881419",
+   "doi": "10.1016/j.redox.2018.01.008"
+  },
+  {
+   "id": "pbio.3004032.ref005",
+   "text": "5 Tedeschi A , Bradke F . The DLK signalling pathway--a double-edged sword in neural development and regeneration . EMBO Rep . 2013 ; 14 ( 7 ): 605 – 14 . doi: 10.1038/embor.2013.64 23681442 PMC3701236",
+   "doi": "10.1038/embor.2013.64"
+  },
+  {
+   "id": "pbio.3004032.ref006",
+   "text": "6 Watkins TA , Wang B , Huntwork-Rodriguez S , Yang J , Jiang Z , Eastham-Anderson J , et al . DLK initiates a transcriptional program that couples apoptotic and regenerative responses to axonal injury . Proc Natl Acad Sci U S A . 2013 ; 110 ( 10 ): 4039 – 44 . doi: 10.1073/pnas.1211074110 23431164 PMC3593899",
+   "doi": "10.1073/pnas.1211074110"
+  },
+  {
+   "id": "pbio.3004032.ref007",
+   "text": "7 Ma Q . Role of nrf2 in oxidative stress and toxicity . Annu Rev Pharmacol Toxicol . 2013 ; 53 : 401 – 26 . doi: 10.1146/annurev-pharmtox-011112-140320 23294312 PMC4680839",
+   "doi": "10.1146/annurev-pharmtox-011112-140320"
+  },
+  {
+   "id": "pbio.3004032.ref008",
+   "text": "8 Ganesh Yerra V , Negi G , Sharma SS , Kumar A . Potential therapeutic effects of the simultaneous targeting of the Nrf2 and NF-κB pathways in diabetic neuropathy . Redox Biol . 2013 ; 1 ( 1 ): 394 – 7 . doi: 10.1016/j.redox.2013.07.005 24024177 PMC3757712",
+   "doi": "10.1016/j.redox.2013.07.005"
+  },
+  {
+   "id": "pbio.3004032.ref009",
+   "text": "9 Halliwell B . Reactive oxygen species and the central nervous system . J Neurochem . 1992 ; 59 ( 5 ): 1609 – 23 . doi: 10.1111/j.1471-4159.1992.tb10990.x 1402908",
+   "doi": "10.1111/j.1471-4159.1992.tb10990.x"
+  },
+  {
+   "id": "pbio.3004032.ref010",
+   "text": "10 Akçimen F , Lopez ER , Landers JE , Nath A , Chiò A , Chia R , et al . Amyotrophic lateral sclerosis: translating genetic discoveries into therapies . Nat Rev Genet . 2023 ; 24 ( 9 ): 642 – 58 . doi: 10.1038/s41576-023-00592-y 37024676 PMC10611979",
+   "doi": "10.1038/s41576-023-00592-y"
+  },
+  {
+   "id": "pbio.3004032.ref011",
+   "text": "11 Lin MT , Beal MF . Mitochondrial dysfunction and oxidative stress in neurodegenerative diseases . Nature . 2006 ; 443 ( 7113 ): 787 – 95 . doi: 10.1038/nature05292 17051205",
+   "doi": "10.1038/nature05292"
+  },
+  {
+   "id": "pbio.3004032.ref012",
+   "text": "12 Sies H , Jones DP . Reactive oxygen species (ROS) as pleiotropic physiological signalling agents . Nat Rev Mol Cell Biol . 2020 ; 21 ( 7 ): 363 – 83 . doi: 10.1038/s41580-020-0230-3 32231263",
+   "doi": "10.1038/s41580-020-0230-3"
+  },
+  {
+   "id": "pbio.3004032.ref013",
+   "text": "13 Persson T , Popescu BO , Cedazo-Minguez A . Oxidative stress in Alzheimer’s disease: why did antioxidant therapy fail? . Oxid Med Cell Longev . 2014 ; 2014 : 427318 . doi: 10.1155/2014/427318 24669288 PMC3941783",
+   "doi": "10.1155/2014/427318"
+  },
+  {
+   "id": "pbio.3004032.ref014",
+   "text": "14 Finkel T , Holbrook NJ . Oxidants, oxidative stress and the biology of ageing . Nature . 2000 ; 408 ( 6809 ): 239 – 47 . doi: 10.1038/35041687 11089981",
+   "doi": "10.1038/35041687"
+  },
+  {
+   "id": "pbio.3004032.ref015",
+   "text": "15 Schieber M , Chandel NS . ROS function in redox signaling and oxidative stress . Curr Biol . 2014 ; 24 ( 10 ):R453-62. doi: 10.1016/j.cub.2014.03.034 24845678 PMC4055301",
+   "doi": "10.1016/j.cub.2014.03.034"
+  },
+  {
+   "id": "pbio.3004032.ref016",
+   "text": "16 Holmström KM , Finkel T . Cellular mechanisms and physiological consequences of redox-dependent signalling . Nat Rev Mol Cell Biol . 2014 ; 15 ( 6 ): 411 – 21 . doi: 10.1038/nrm3801 24854789",
+   "doi": "10.1038/nrm3801"
+  },
+  {
+   "id": "pbio.3004032.ref017",
+   "text": "17 Paulsen CE , Carroll KS . Orchestrating redox signaling networks through regulatory cysteine switches . ACS Chem Biol . 2010 ; 5 ( 1 ): 47 – 62 . doi: 10.1021/cb900258z 19957967 PMC4537063",
+   "doi": "10.1021/cb900258z"
+  },
+  {
+   "id": "pbio.3004032.ref018",
+   "text": "18 Rhee SG . Cell signaling. H2O2, a necessary evil for cell signaling . Science . 2006 ; 312 ( 5782 ): 1882 – 3 . doi: 10.1126/science.1130481 16809515",
+   "doi": "10.1126/science.1130481"
+  },
+  {
+   "id": "pbio.3004032.ref019",
+   "text": "19 West AP , Shadel GS , Ghosh S . Mitochondria in innate immune responses . Nat Rev Immunol . 2011 ; 11 ( 6 ): 389 – 402 . doi: 10.1038/nri2975 21597473 PMC4281487",
+   "doi": "10.1038/nri2975"
+  },
+  {
+   "id": "pbio.3004032.ref020",
+   "text": "20 Murphy MP . How mitochondria produce reactive oxygen species . Biochem J . 2009 ; 417 ( 1 ): 1 – 13 . doi: 10.1042/BJ20081386 19061483 PMC2605959",
+   "doi": "10.1042/bj20081386"
+  },
+  {
+   "id": "pbio.3004032.ref021",
+   "text": "21 Sena LA , Chandel NS . Physiological roles of mitochondrial reactive oxygen species . Mol Cell . 2012 ; 48 ( 2 ): 158 – 67 . doi: 10.1016/j.molcel.2012.09.025 23102266 PMC3484374",
+   "doi": "10.1016/j.molcel.2012.09.025"
+  },
+  {
+   "id": "pbio.3004032.ref022",
+   "text": "22 Scherz-Shouval R , Elazar Z . Regulation of autophagy by ROS: physiology and pathology . Trends Biochem Sci . 2011 ; 36 ( 1 ): 30 – 8 . doi: 10.1016/j.tibs.2010.07.007 20728362",
+   "doi": "10.1016/j.tibs.2010.07.007"
+  },
+  {
+   "id": "pbio.3004032.ref023",
+   "text": "23 Purvis JE , Karhohs KW , Mock C , Batchelor E , Loewer A , Lahav G . p53 dynamics control cell fate . Science . 2012 ; 336 ( 6087 ): 1440 – 4 . doi: 10.1126/science.1218351 22700930 PMC4162876",
+   "doi": "10.1126/science.1218351"
+  },
+  {
+   "id": "pbio.3004032.ref024",
+   "text": "24 Harton MD , Koh WS , Bunker AD , Singh A , Batchelor E . p53 pulse modulation differentially regulates target gene promoters to regulate cell fate decisions . Mol Syst Biol . 2019 ; 15 ( 9 ):e8685. doi: 10.15252/msb.20188685 31556489 PMC6761572",
+   "doi": "10.15252/msb.20188685"
+  },
+  {
+   "id": "pbio.3004032.ref025",
+   "text": "25 Gallagher MP , Conley JM , Vangala P , Garber M , Reboldi A , Berg LJ . Hierarchy of signaling thresholds downstream of the T cell receptor and the Tec kinase ITK . Proc Natl Acad Sci U S A . 2021 ; 118 ( 35 ):e2025825118. doi: 10.1073/pnas.2025825118 34452995 PMC8536361",
+   "doi": "10.1073/pnas.2025825118"
+  },
+  {
+   "id": "pbio.3004032.ref026",
+   "text": "26 Pollak N , Dölle C , Ziegler M . The power to reduce: pyridine nucleotides--small molecules with a multitude of functions . Biochem J . 2007 ; 402 ( 2 ): 205 – 18 . doi: 10.1042/bj20061638 17295611 PMC1798440",
+   "doi": "10.1042/bj20061638"
+  },
+  {
+   "id": "pbio.3004032.ref027",
+   "text": "27 Jones DP , Sies H . The redox code . Antioxid Redox Signal . 2015 ; 23 ( 9 ): 734 – 46 . doi: 10.1089/ars.2015.6247 25891126 PMC4580308",
+   "doi": "10.1089/ars.2015.6247"
+  },
+  {
+   "id": "pbio.3004032.ref028",
+   "text": "28 Bell KFS , Al-Mubarak B , Martel M-A , McKay S , Wheelan N , Hasel P , et al . Neuronal development is promoted by weakened intrinsic antioxidant defences due to epigenetic repression of Nrf2 . Nat Commun . 2015 ; 6 : 7066 . doi: 10.1038/ncomms8066 25967870 PMC4441249",
+   "doi": "10.1038/ncomms8066"
+  },
+  {
+   "id": "pbio.3004032.ref029",
+   "text": "29 McGann JC , Mandel G . Neuronal activity induces glutathione metabolism gene expression in astrocytes . Glia . 2018 ; 66 ( 9 ): 2024 – 39 . doi: 10.1002/glia.23455 30043519 PMC6185788",
+   "doi": "10.1002/glia.23455"
+  },
+  {
+   "id": "pbio.3004032.ref030",
+   "text": "30 Tian R , Abarientos A , Hong J , Hashemi SH , Yan R , Dräger N , et al . Genome-wide CRISPRi/a screens in human neurons link lysosomal failure to ferroptosis . Nat Neurosci . 2021 ; 24 ( 7 ): 1020 – 34 . doi: 10.1038/s41593-021-00862-0 34031600 PMC8254803",
+   "doi": "10.1038/s41593-021-00862-0"
+  },
+  {
+   "id": "pbio.3004032.ref031",
+   "text": "31 De Logu F , Nassini R , Materazzi S , Carvalho Gonçalves M , Nosi D , Rossi Degl’Innocenti D , et al . Schwann cell TRPA1 mediates neuroinflammation that sustains macrophage-dependent neuropathic pain in mice . Nat Commun . 2017 ; 8 ( 1 ): 1887 . doi: 10.1038/s41467-017-01739-2 29192190 PMC5709495",
+   "doi": "10.1038/s41467-017-01739-2"
+  },
+  {
+   "id": "pbio.3004032.ref032",
+   "text": "32 Levinthal DJ , Defranco DB . Reversible oxidation of ERK-directed protein phosphatases drives oxidative toxicity in neurons . J Biol Chem . 2005 ; 280 ( 7 ): 5875 – 83 . doi: 10.1074/jbc.M410771200 15579467",
+   "doi": "10.1074/jbc.m410771200"
+  },
+  {
+   "id": "pbio.3004032.ref033",
+   "text": "33 Wakatsuki S , Yumoto A , Suzuki T , Dohmae N , Araki T . Redox-dependent S-glutathionylation of Aurora-A kinase by Gstp promotes postsynaptic maturation . J Cell Biol . 2026 ; 225 ( 8 ):e202509200. doi: 10.1083/jcb.202509200 42283724",
+   "doi": "10.1083/jcb.202509200"
+  },
+  {
+   "id": "pbio.3004032.ref034",
+   "text": "34 Yao D , Gu Z , Nakamura T , Shi Z-Q , Ma Y , Gaston B , et al . Nitrosative stress linked to sporadic Parkinson’s disease: S-nitrosylation of parkin regulates its E3 ubiquitin ligase activity . Proc Natl Acad Sci U S A . 2004 ; 101 ( 29 ): 10810 – 4 . doi: 10.1073/pnas.0404161101 15252205 PMC490016",
+   "doi": "10.1073/pnas.0404161101"
+  },
+  {
+   "id": "pbio.3004032.ref035",
+   "text": "35 Meng F , Yao D , Shi Y , Kabakoff J , Wu W , Reicher J , et al . Oxidation of the cysteine-rich regions of parkin perturbs its E3 ligase activity and contributes to protein aggregation . Mol Neurodegener . 2011 ; 6 : 34 . doi: 10.1186/1750-1326-6-34 21595948 PMC3120712",
+   "doi": "10.1186/1750-1326-6-34"
+  },
+  {
+   "id": "pbio.3004032.ref036",
+   "text": "36 Wakatsuki S , Furuno A , Ohshima M , Araki T . Oxidative stress-dependent phosphorylation activates ZNRF1 to induce neuronal/axonal degeneration . J Cell Biol . 2015 ; 211 ( 4 ): 881 – 96 . doi: 10.1083/jcb.201506102 26572622 PMC4657170",
+   "doi": "10.1083/jcb.201506102"
+  },
+  {
+   "id": "pbio.3004032.ref037",
+   "text": "37 Wakatsuki S , Saitoh F , Araki T . ZNRF1 promotes Wallerian degeneration by degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation . Nat Cell Biol . 2011 ; 13 ( 12 ): 1415 – 23 . doi: 10.1038/ncb2373 22057101",
+   "doi": "10.1038/ncb2373"
+  },
+  {
+   "id": "pbio.3004032.ref038",
+   "text": "38 Summers DW , DiAntonio A , Milbrandt J . Mitochondrial dysfunction induces Sarm1-dependent cell death in sensory neurons . J Neurosci . 2014 ; 34 ( 28 ): 9338 – 50 . doi: 10.1523/JNEUROSCI.0877-14.2014 25009267 PMC4087211",
+   "doi": "10.1523/jneurosci.0877-14.2014"
+  },
+  {
+   "id": "pbio.3004032.ref039",
+   "text": "39 Tortosa E , Sengupta Ghosh A , Li Q , Wong WR , Hinkle T , Sandoval W , et al . Stress-induced vesicular assemblies of dual leucine zipper kinase are signaling hubs involved in kinase activation and neurodegeneration . EMBO J . 2022 ; 41 ( 14 ):e110155. doi: 10.15252/embj.2021110155 35611591 PMC9289706",
+   "doi": "10.15252/embj.2021110155"
+  },
+  {
+   "id": "pbio.3004032.ref040",
+   "text": "40 Loreto A , Hill CS , Hewitt VL , Orsomando G , Angeletti C , Gilley J , et al . Mitochondrial impairment activates the Wallerian pathway through depletion of NMNAT2 leading to SARM1-dependent axon degeneration . Neurobiol Dis . 2020 ; 134 : 104678 . doi: 10.1016/j.nbd.2019.104678 31740269 PMC7611775",
+   "doi": "10.1016/j.nbd.2019.104678"
+  },
+  {
+   "id": "pbio.3004032.ref041",
+   "text": "41 Figley MD , Gu W , Nanson JD , Shi Y , Sasaki Y , Cunnea K , et al . SARM1 is a metabolic sensor activated by an increased NMN/NAD+ ratio to trigger axon degeneration . Neuron . 2021 ; 109 ( 7 ):1118-1136.e11. doi: 10.1016/j.neuron.2021.02.009 33657413 PMC8174188",
+   "doi": "10.1016/j.neuron.2021.02.009"
+  },
+  {
+   "id": "pbio.3004032.ref042",
+   "text": "42 Ko KW , Milbrandt J , DiAntonio A . SARM1 acts downstream of neuroinflammatory and necroptotic signaling to induce axon degeneration . J Cell Biol . 2020 ; 219 ( 8 ):e201912047. doi: 10.1083/jcb.201912047 32609299 PMC7401797",
+   "doi": "10.1083/jcb.201912047"
+  },
+  {
+   "id": "pbio.3004032.ref043",
+   "text": "43 Conforti L , Gilley J , Coleman MP . Wallerian degeneration: an emerging axon death pathway linking injury and disease . Nat Rev Neurosci . 2014 ; 15 ( 6 ): 394 – 409 . doi: 10.1038/nrn3680 24840802",
+   "doi": "10.1038/nrn3680"
+  },
+  {
+   "id": "pbio.3004032.ref044",
+   "text": "44 Avraham O , Feng R , Ewan EE , Rustenhoven J , Zhao G , Cavalli V . Profiling sensory neuron microenvironment after peripheral and central axon injury reveals key pathways for neural repair . Elife . 2021 ; 10 :e68457. doi: 10.7554/eLife.68457 34586065 PMC8480984",
+   "doi": "10.7554/elife.68457"
+  },
+  {
+   "id": "pbio.3004032.ref045",
+   "text": "45 Chen S , Chang Y , Li L , Acosta D , Li Y , Guo Q , et al . Spatially resolved transcriptomics reveals genes associated with the vulnerability of middle temporal gyrus in Alzheimer’s disease . Acta Neuropathol Commun . 2022 ; 10 ( 1 ): 188 . doi: 10.1186/s40478-022-01494-6 36544231 PMC9773466",
+   "doi": "10.1186/s40478-022-01494-6"
+  },
+  {
+   "id": "pbio.3004032.ref046",
+   "text": "46 Wakatsuki S , Takahashi Y , Shibata M , Araki T . Selective phosphorylation of serine 345 on p47-phox serves as a priming signal of ROS-mediated axonal degeneration . Exp Neurol . 2022 ; 352 : 114024 . doi: 10.1016/j.expneurol.2022.114024 35218706",
+   "doi": "10.1016/j.expneurol.2022.114024"
+  },
+  {
+   "id": "pbio.3004032.ref047",
+   "text": "47 Bratkowski M , Burdett TC , Danao J , Wang X , Mathur P , Gu W , et al . Uncompetitive, adduct-forming SARM1 inhibitors are neuroprotective in preclinical models of nerve injury and disease . Neuron . 2022 ; 110 ( 22 ):3711-3726.e16. doi: 10.1016/j.neuron.2022.08.017 36087583",
+   "doi": "10.1016/j.neuron.2022.08.017"
+  },
+  {
+   "id": "pbio.3004032.ref048",
+   "text": "48 Bosanac T , Hughes RO , Engber T , Devraj R , Brearley A , Danker K , et al . Pharmacological SARM1 inhibition protects axon structure and function in paclitaxel-induced peripheral neuropathy . Brain . 2021 ; 144 ( 10 ): 3226 – 38 . doi: 10.1093/brain/awab184 33964142 PMC8634121",
+   "doi": "10.1093/brain/awab184"
+  },
+  {
+   "id": "pbio.3004032.ref049",
+   "text": "49 Katz JS , Rothstein JD , Cudkowicz ME , Genge A , Oskarsson B , Hains AB , et al . A Phase 1 study of GDC-0134, a dual leucine zipper kinase inhibitor, in ALS . Ann Clin Transl Neurol . 2022 ; 9 ( 1 ): 50 – 66 . doi: 10.1002/acn3.51491 35014217 PMC8791798",
+   "doi": "10.1002/acn3.51491"
+  },
+  {
+   "id": "pbio.3004032.ref050",
+   "text": "50 Zhang X , Jeong H , Niu J , Holland SM , Rotanz BN , Gordon J , et al . Inhibiting acute, axonal DLK palmitoylation is neuroprotective and avoids deleterious effects of cell-wide DLK inhibition . Nat Commun . 2025 ; 16 ( 1 ): 3031 . doi: 10.1038/s41467-025-58036-6 40180913 PMC11968826",
+   "doi": "10.1038/s41467-025-58036-6"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "pbio.3004032.ref001",
+   "doi": "10.1038/nature05293",
+   "author": "DE Bredesen",
+   "year": "2006",
+   "title": "Cell death in the nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "pbio.3004032.ref002",
+   "doi": "10.1038/nrn1788",
+   "author": "M Coleman",
+   "year": "2005",
+   "title": "Axon degeneration mechanisms: commonality amid diversity",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "pbio.3004032.ref003",
+   "doi": "10.1038/nrn1326",
+   "author": "J Silver",
+   "year": "2004",
+   "title": "Regeneration beyond the glial scar",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "pbio.3004032.ref004",
+   "doi": "10.1016/j.redox.2018.01.008",
+   "author": "JN Cobley",
+   "year": "2018",
+   "title": "13 reasons why the brain is susceptible to oxidative stress",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "pbio.3004032.ref005",
+   "doi": "10.1038/embor.2013.64",
+   "author": "A Tedeschi",
+   "year": "2013",
+   "title": "The DLK signalling pathway--a double-edged sword in neural development and regeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "pbio.3004032.ref006",
+   "doi": "10.1073/pnas.1211074110",
+   "author": "TA Watkins",
+   "year": "2013",
+   "title": "DLK initiates a transcriptional program that couples apoptotic and regenerative responses to axonal injury",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "pbio.3004032.ref007",
+   "doi": "10.1146/annurev-pharmtox-011112-140320",
+   "author": "Q Ma",
+   "year": "2013",
+   "title": "Role of nrf2 in oxidative stress and toxicity",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "pbio.3004032.ref008",
+   "doi": "10.1016/j.redox.2013.07.005",
+   "author": "V Ganesh Yerra",
+   "year": "2013",
+   "title": "Potential therapeutic effects of the simultaneous targeting of the Nrf2 and NF-κB pathways in diabetic neuropathy",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "pbio.3004032.ref009",
+   "doi": "10.1111/j.1471-4159.1992.tb10990.x",
+   "author": "B Halliwell",
+   "year": "1992",
+   "title": "Reactive oxygen species and the central nervous system",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "pbio.3004032.ref010",
+   "doi": "10.1038/s41576-023-00592-y",
+   "author": "F Akçimen",
+   "year": "2023",
+   "title": "Amyotrophic lateral sclerosis: translating genetic discoveries into therapies",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "pbio.3004032.ref011",
+   "doi": "10.1038/nature05292",
+   "author": "MT Lin",
+   "year": "2006",
+   "title": "Mitochondrial dysfunction and oxidative stress in neurodegenerative diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "pbio.3004032.ref012",
+   "doi": "10.1038/s41580-020-0230-3",
+   "author": "H Sies",
+   "year": "2020",
+   "title": "Reactive oxygen species (ROS) as pleiotropic physiological signalling agents",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "pbio.3004032.ref013",
+   "doi": "10.1155/2014/427318",
+   "author": "T Persson",
+   "year": "2014",
+   "title": "Oxidative stress in Alzheimer’s disease: why did antioxidant therapy fail?",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "pbio.3004032.ref014",
+   "doi": "10.1038/35041687",
+   "author": "T Finkel",
+   "year": "2000",
+   "title": "Oxidants, oxidative stress and the biology of ageing",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "pbio.3004032.ref015",
+   "doi": "10.1016/j.cub.2014.03.034",
+   "author": "M Schieber",
+   "year": "2014",
+   "title": "ROS function in redox signaling and oxidative stress",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "pbio.3004032.ref016",
+   "doi": "10.1038/nrm3801",
+   "author": "KM Holmström",
+   "year": "2014",
+   "title": "Cellular mechanisms and physiological consequences of redox-dependent signalling",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "pbio.3004032.ref017",
+   "doi": "10.1021/cb900258z",
+   "author": "CE Paulsen",
+   "year": "2010",
+   "title": "Orchestrating redox signaling networks through regulatory cysteine switches",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "pbio.3004032.ref018",
+   "doi": "10.1126/science.1130481",
+   "author": "SG Rhee",
+   "year": "2006",
+   "title": "Cell signaling. H2O2, a necessary evil for cell signaling",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "pbio.3004032.ref019",
+   "doi": "10.1038/nri2975",
+   "author": "AP West",
+   "year": "2011",
+   "title": "Mitochondria in innate immune responses",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "pbio.3004032.ref020",
+   "doi": "10.1042/bj20081386",
+   "author": "MP Murphy",
+   "year": "2009",
+   "title": "How mitochondria produce reactive oxygen species",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "pbio.3004032.ref021",
+   "doi": "10.1016/j.molcel.2012.09.025",
+   "author": "LA Sena",
+   "year": "2012",
+   "title": "Physiological roles of mitochondrial reactive oxygen species",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "pbio.3004032.ref022",
+   "doi": "10.1016/j.tibs.2010.07.007",
+   "author": "R Scherz-Shouval",
+   "year": "2011",
+   "title": "Regulation of autophagy by ROS: physiology and pathology",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "pbio.3004032.ref023",
+   "doi": "10.1126/science.1218351",
+   "author": "JE Purvis",
+   "year": "2012",
+   "title": "p53 dynamics control cell fate",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "pbio.3004032.ref024",
+   "doi": "10.15252/msb.20188685",
+   "author": "MD Harton",
+   "year": "2019",
+   "title": "p53 pulse modulation differentially regulates target gene promoters to regulate cell fate decisions",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "pbio.3004032.ref025",
+   "doi": "10.1073/pnas.2025825118",
+   "author": "MP Gallagher",
+   "year": "2021",
+   "title": "Hierarchy of signaling thresholds downstream of the T cell receptor and the Tec kinase ITK",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "pbio.3004032.ref026",
+   "doi": "10.1042/bj20061638",
+   "author": "N Pollak",
+   "year": "2007",
+   "title": "The power to reduce: pyridine nucleotides--small molecules with a multitude of functions",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "pbio.3004032.ref027",
+   "doi": "10.1089/ars.2015.6247",
+   "author": "DP Jones",
+   "year": "2015",
+   "title": "The redox code",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "pbio.3004032.ref028",
+   "doi": "10.1038/ncomms8066",
+   "author": "KFS Bell",
+   "year": "2015",
+   "title": "Neuronal development is promoted by weakened intrinsic antioxidant defences due to epigenetic repression of Nrf2",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "pbio.3004032.ref029",
+   "doi": "10.1002/glia.23455",
+   "author": "JC McGann",
+   "year": "2018",
+   "title": "Neuronal activity induces glutathione metabolism gene expression in astrocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "pbio.3004032.ref030",
+   "doi": "10.1038/s41593-021-00862-0",
+   "author": "R Tian",
+   "year": "2021",
+   "title": "Genome-wide CRISPRi/a screens in human neurons link lysosomal failure to ferroptosis",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "pbio.3004032.ref031",
+   "doi": "10.1038/s41467-017-01739-2",
+   "author": "F De Logu",
+   "year": "2017",
+   "title": "Schwann cell TRPA1 mediates neuroinflammation that sustains macrophage-dependent neuropathic pain in mice",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "pbio.3004032.ref032",
+   "doi": "10.1074/jbc.m410771200",
+   "author": "DJ Levinthal",
+   "year": "2005",
+   "title": "Reversible oxidation of ERK-directed protein phosphatases drives oxidative toxicity in neurons",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "pbio.3004032.ref033",
+   "doi": "10.1083/jcb.202509200",
+   "author": "S Wakatsuki",
+   "year": "2026",
+   "title": "Redox-dependent S-glutathionylation of Aurora-A kinase by Gstp promotes postsynaptic maturation",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "pbio.3004032.ref034",
+   "doi": "10.1073/pnas.0404161101",
+   "author": "D Yao",
+   "year": "2004",
+   "title": "Nitrosative stress linked to sporadic Parkinson’s disease: S-nitrosylation of parkin regulates its E3 ubiquitin ligase activity",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "pbio.3004032.ref035",
+   "doi": "10.1186/1750-1326-6-34",
+   "author": "F Meng",
+   "year": "2011",
+   "title": "Oxidation of the cysteine-rich regions of parkin perturbs its E3 ligase activity and contributes to protein aggregation",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "pbio.3004032.ref036",
+   "doi": "10.1083/jcb.201506102",
+   "author": "S Wakatsuki",
+   "year": "2015",
+   "title": "Oxidative stress-dependent phosphorylation activates ZNRF1 to induce neuronal/axonal degeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "pbio.3004032.ref037",
+   "doi": "10.1038/ncb2373",
+   "author": "S Wakatsuki",
+   "year": "2011",
+   "title": "ZNRF1 promotes Wallerian degeneration by degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "pbio.3004032.ref038",
+   "doi": "10.1523/jneurosci.0877-14.2014",
+   "author": "DW Summers",
+   "year": "2014",
+   "title": "Mitochondrial dysfunction induces Sarm1-dependent cell death in sensory neurons",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "pbio.3004032.ref039",
+   "doi": "10.15252/embj.2021110155",
+   "author": "E Tortosa",
+   "year": "2022",
+   "title": "Stress-induced vesicular assemblies of dual leucine zipper kinase are signaling hubs involved in kinase activation and neurodegeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "pbio.3004032.ref040",
+   "doi": "10.1016/j.nbd.2019.104678",
+   "author": "A Loreto",
+   "year": "2020",
+   "title": "Mitochondrial impairment activates the Wallerian pathway through depletion of NMNAT2 leading to SARM1-dependent axon degeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "pbio.3004032.ref041",
+   "doi": "10.1016/j.neuron.2021.02.009",
+   "author": "MD Figley",
+   "year": "2021",
+   "title": "SARM1 is a metabolic sensor activated by an increased NMN/NAD+ ratio to trigger axon degeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "pbio.3004032.ref042",
+   "doi": "",
+   "author": "KW Ko",
+   "year": "2020",
+   "title": "SARM1 acts downstream of neuroinflammatory and necroptotic signaling to induce axon degeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "pbio.3004032.ref043",
+   "doi": "10.1038/nrn3680",
+   "author": "L Conforti",
+   "year": "2014",
+   "title": "Wallerian degeneration: an emerging axon death pathway linking injury and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "pbio.3004032.ref044",
+   "doi": "10.7554/elife.68457",
+   "author": "O Avraham",
+   "year": "2021",
+   "title": "Profiling sensory neuron microenvironment after peripheral and central axon injury reveals key pathways for neural repair",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "pbio.3004032.ref045",
+   "doi": "10.1186/s40478-022-01494-6",
+   "author": "S Chen",
+   "year": "2022",
+   "title": "Spatially resolved transcriptomics reveals genes associated with the vulnerability of middle temporal gyrus in Alzheimer’s disease",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "pbio.3004032.ref046",
+   "doi": "10.1016/j.expneurol.2022.114024",
+   "author": "S Wakatsuki",
+   "year": "2022",
+   "title": "Selective phosphorylation of serine 345 on p47-phox serves as a priming signal of ROS-mediated axonal degeneration",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "pbio.3004032.ref047",
+   "doi": "10.1016/j.neuron.2022.08.017",
+   "author": "M Bratkowski",
+   "year": "2022",
+   "title": "Uncompetitive, adduct-forming SARM1 inhibitors are neuroprotective in preclinical models of nerve injury and disease",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "pbio.3004032.ref048",
+   "doi": "10.1093/brain/awab184",
+   "author": "T Bosanac",
+   "year": "2021",
+   "title": "Pharmacological SARM1 inhibition protects axon structure and function in paclitaxel-induced peripheral neuropathy",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "pbio.3004032.ref049",
+   "doi": "10.1002/acn3.51491",
+   "author": "JS Katz",
+   "year": "2022",
+   "title": "A Phase 1 study of GDC-0134, a dual leucine zipper kinase inhibitor, in ALS",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "pbio.3004032.ref050",
+   "doi": "10.1038/s41467-025-58036-6",
+   "author": "X Zhang",
+   "year": "2025",
+   "title": "Inhibiting acute, axonal DLK palmitoylation is neuroprotective and avoids deleterious effects of cell-wide DLK inhibition",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2101861123",
+   "doi": "10.1038/35041687",
+   "title": "Oxidants, oxidative stress and the biology of ageing",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Toren Finkel",
+    "Nikki J. Holbrook"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122341467",
+   "doi": "10.1042/bj20081386",
+   "title": "How mitochondria produce reactive oxygen species",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael P. Murphy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976599392",
+   "doi": "10.1016/j.cub.2014.03.034",
+   "title": "ROS Function in Redox Signaling and Oxidative Stress",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael Schieber",
+    "Navdeep S. Chandel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2152165298",
+   "doi": "10.1038/nature05292",
+   "title": "Mitochondrial dysfunction and oxidative stress in neurodegenerative diseases",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael T. S. Lin",
+    "M. Flint Beal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013352992",
+   "doi": "10.1038/s41580-020-0230-3",
+   "title": "Reactive oxygen species (ROS) as pleiotropic physiological signalling agents",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Helmut Sies",
+    "Dean P. Jones"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117800935",
+   "doi": "10.1146/annurev-pharmtox-011112-140320",
+   "title": "Role of Nrf2 in Oxidative Stress and Toxicity",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qiang Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104968232",
+   "doi": "10.1038/nrn1326",
+   "title": "Regeneration beyond the glial scar",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jerry Silver",
+    "Jared H. Miller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133451731",
+   "doi": "10.1111/j.1471-4159.1992.tb10990.x",
+   "title": "Reactive Oxygen Species and the Central Nervous System",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Barry B. Halliwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2017275974",
+   "doi": "10.1016/j.molcel.2012.09.025",
+   "title": "Physiological Roles of Mitochondrial Reactive Oxygen Species",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Laura A. Sena",
+    "Navdeep S. Chandel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1921965616",
+   "doi": "10.1126/science.1130481",
+   "title": "H 2 O 2, a Necessary Evil for Cell Signaling",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sue Goo Rhee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2007636933",
+   "doi": "10.1038/nrm3801",
+   "title": "Cellular mechanisms and physiological consequences of redox-dependent signalling",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kira M. Holmström",
+    "Toren Finkel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033448006",
+   "doi": "10.1038/nri2975",
+   "title": "Mitochondria in innate immune responses",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew Phillip West",
+    "Gerald S. Shadel",
+    "Sankar Ghosh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2788048790",
+   "doi": "10.1016/j.redox.2018.01.008",
+   "title": "13 reasons why the brain is susceptible to oxidative stress",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "James Nathan Cobley",
+    "Maria Luisa Fiorello",
+    "Damian Miles Bailey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2078184099",
+   "doi": "10.1016/j.tibs.2010.07.007",
+   "title": "Regulation of autophagy by ROS: physiology and pathology",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ruth Scherz‐Shouval",
+    "Zvulun Elazar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042991032",
+   "doi": "10.1038/nrn1788",
+   "title": "Axon degeneration mechanisms: commonality amid diversity",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Michael P. Coleman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2066218351",
+   "doi": "10.1126/science.1218351",
+   "title": "p53 Dynamics Control Cell Fate",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeremy E. Purvis",
+    "Kyle W. Karhohs",
+    "Caroline S. Mock",
+    "Eric Batchelor",
+    "Alexander Loewer",
+    "Galit Lahav"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2014880757",
+   "doi": "10.1042/bj20061638",
+   "title": "The power to reduce: pyridine nucleotides – small molecules with a multitude of functions",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nadine Pollak",
+    "Christian Dölle",
+    "Mathias Ziegler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2045497115",
+   "doi": "10.1038/nature05293",
+   "title": "Cell death in the nervous system",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dale E. Bredesen",
+    "Rammohan V. Rao",
+    "Patrick Mehlen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033007699",
+   "doi": "10.1089/ars.2015.6247",
+   "title": "The Redox Code",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dean P. Jones",
+    "Helmut Sies"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042776153",
+   "doi": "10.1038/nrn3680",
+   "title": "Wallerian degeneration: an emerging axon death pathway linking injury and disease",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Laura Conforti",
+    "Jonathan Gilley",
+    "Michael P. Coleman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2077351642",
+   "doi": "10.1021/cb900258z",
+   "title": "Orchestrating Redox Signaling Networks through Regulatory Cysteine Switches",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Candice E. Paulsen",
+    "Kate S. Carroll"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105970121",
+   "doi": "10.1073/pnas.0404161101",
+   "title": "Nitrosative stress linked to sporadic Parkinson's disease: S-nitrosylation of parkin regulates its E3 ubiquitin ligase activity",
+   "year": 2004,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dongdong Yao",
+    "Zezong Gu",
+    "Tomohiro Nakamura",
+    "Zhongqing Shi",
+    "Yuliang Ma",
+    "Benjamin M Gaston",
+    "Lisa A. Palmer",
+    "Edward M. Rockenstein",
+    "Zhuohua Zhang",
+    "Eliezer Masliah"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2085203929",
+   "doi": "10.1016/j.redox.2013.07.005",
+   "title": "Potential therapeutic effects of the simultaneous targeting of the Nrf2 and NF-κB pathways in diabetic neuropathy",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Veera Ganesh Yerra",
+    "Geeta Negi",
+    "Shyam Sunder Sharma",
+    "Ashutosh Kumar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164329676",
+   "doi": "10.1038/s41593-021-00862-0",
+   "title": "Genome-wide CRISPRi/a screens in human neurons link lysosomal failure to ferroptosis",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ruilin Tian",
+    "Anthony B. Abarientos",
+    "Jason Y. Hong",
+    "Sayed Hadi Hashemi",
+    "Rui Yan",
+    "Nina M. Dräger",
+    "Kun Leng",
+    "Mike A. Nalls",
+    "Andrew Singleton",
+    "Ke Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997288864",
+   "doi": "10.1155/2014/427318",
+   "title": "Oxidative Stress in Alzheimer’s Disease: Why Did Antioxidant Therapy Fail?",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Torbjörn Persson",
+    "Bogdan Ovidiu Popescu",
+    "Ángel Cedazo-Mínguez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068539809",
+   "doi": "10.1073/pnas.1211074110",
+   "title": "DLK initiates a transcriptional program that couples apoptotic and regenerative responses to axonal injury",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Trent A. Watkins",
+    "Bei Wang",
+    "Sarah Huntwork",
+    "Jing Hui Yang",
+    "Zhiyu Jiang",
+    "Jeffrey Eastham‐Anderson",
+    "Zora D. Modrusan",
+    "Joshua S. Kaminker",
+    "Marc Tessier‐Lavigne",
+    "Joseph W. Lewcock"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133905451",
+   "doi": "10.1016/j.neuron.2021.02.009",
+   "title": "SARM1 is a metabolic sensor activated by an increased NMN/NAD+ ratio to trigger axon degeneration",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matthew D. Figley",
+    "Weixi Gu",
+    "Jeffrey D. Nanson",
+    "Yun Yu Shi",
+    "Yo Sasaki",
+    "Katie Cunnea",
+    "Alpeshkumar K. Malde",
+    "Xinying Jia",
+    "Zhenyao Luo",
+    "Forhad Karim Saikot"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2770446525",
+   "doi": "10.1038/s41467-017-01739-2",
+   "title": "Schwann cell TRPA1 mediates neuroinflammation that sustains macrophage-dependent neuropathic pain in mice",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesco De Logu",
+    "Romina Nassini",
+    "Serena Materazzi",
+    "Muryel Carvalho Gonçalves",
+    "Daniele Nosi",
+    "Duccio Rossi Degl’Innocenti",
+    "Ilaria Maddalena Marone",
+    "Juliano Ferreira",
+    "Simone Li Puma",
+    "Silvia Benemei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362665505",
+   "doi": "10.1038/s41576-023-00592-y",
+   "title": "Amyotrophic lateral sclerosis: translating genetic discoveries into therapies",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fulya Akçimen",
+    "Elia R. Lopez",
+    "John Edward Landers",
+    "Avindra Nath",
+    "Adriano Chiò",
+    "Ruth Chia",
+    "Bryan J. Traynor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312128822",
+   "doi": "10.1186/s40478-022-01494-6",
+   "title": "Spatially resolved transcriptomics reveals genes associated with the vulnerability of middle temporal gyrus in Alzheimer’s disease",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shuo Chen",
+    "Yuzhou Chang",
+    "Liangping Li",
+    "Diana M. Acosta",
+    "Yang Li",
+    "Qi Guo",
+    "Cankun Wang",
+    "Emir Turkes",
+    "Cody T. Morrison",
+    "Dominic L. Julian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1823204572",
+   "doi": "10.1038/ncomms8066",
+   "title": "Neuronal development is promoted by weakened intrinsic antioxidant defences due to epigenetic repression of Nrf2",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Karen F. S. Bell",
+    "Bashayer R Al-Mubarak",
+    "Marc‐André Martel",
+    "Sean McKay",
+    "Nicola Wheelan",
+    "Philip Hasel",
+    "Nóra M. Márkus",
+    "Paul S. Baxter",
+    "Ruth F. Deighton",
+    "Andrea Serio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061076314",
+   "doi": "10.1523/jneurosci.0877-14.2014",
+   "title": "Mitochondrial Dysfunction Induces Sarm1-Dependent Cell Death in Sensory Neurons",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Daniel W. Summers",
+    "Aaron DiAntonio",
+    "Jeffrey Milbrandt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2162305076",
+   "doi": "10.1186/1750-1326-6-34",
+   "title": "Oxidation of the cysteine-rich regions of parkin perturbs its E3 ligase activity and contributes to protein aggregation",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fanjun Meng",
+    "Dongdong Yao",
+    "Yang Shi",
+    "Jonathan Kabakoff",
+    "Wei Wu",
+    "Joshua Jay Reicher",
+    "Yuliang Ma",
+    "Bernd Moosmann",
+    "Eliezer Masliah",
+    "Stuart A. Lipton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3163504032",
+   "doi": "10.1093/brain/awab184",
+   "title": "Pharmacological SARM1 inhibition protects axon structure and function in paclitaxel-induced peripheral neuropathy",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Todd Bosanac",
+    "Robert O Hughes",
+    "Thomas M. Engber",
+    "Rajesh V. Devraj",
+    "Andrew Brearley",
+    "Kerstin Danker",
+    "Kenneth W. Young",
+    "Jens Kopatz",
+    "Melanie Hermann",
+    "Antoine Berthemy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073168231",
+   "doi": "10.1038/ncb2373",
+   "title": "ZNRF1 promotes Wallerian degeneration by degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuji Wakatsuki",
+    "Fuminori Saitoh",
+    "Toshiyuki Araki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3201742690",
+   "doi": "10.7554/elife.68457",
+   "title": "Profiling sensory neuron microenvironment after peripheral and central axon injury reveals key pathways for neural repair",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Oshri Avraham",
+    "Rui Feng",
+    "Eric Edward Ewan",
+    "Justin Rustenhoven",
+    "Guoyan Zhao",
+    "Valeria Cavalli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3038722185",
+   "doi": "10.1083/jcb.201912047",
+   "title": "SARM1 acts downstream of neuroinflammatory and necroptotic signaling to induce axon degeneration",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kwang Woo Ko",
+    "Jeffrey Milbrandt",
+    "Aaron DiAntonio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149745285",
+   "doi": "10.1038/embor.2013.64",
+   "title": "The DLK signalling pathway—a double‐edged sword in neural development and regeneration",
+   "year": 2013,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrea Tedeschi",
+    "Frank Bradke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2984519822",
+   "doi": "10.1016/j.nbd.2019.104678",
+   "title": "Mitochondrial impairment activates the Wallerian pathway through depletion of NMNAT2 leading to SARM1-dependent axon degeneration",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andrea Loreto",
+    "Ciaran Scott Hill",
+    "Victoria L. Hewitt",
+    "Giuseppe Orsomando",
+    "Carlo Alberto Angeletti",
+    "Jonathan Gilley",
+    "Cristiano Lucci",
+    "Álvaro Sánchez-Martínez",
+    "Alexander J. Whitworth",
+    "Laura Conforti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295027538",
+   "doi": "10.1016/j.neuron.2022.08.017",
+   "title": "Uncompetitive, adduct-forming SARM1 inhibitors are neuroprotective in preclinical models of nerve injury and disease",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matthew A. Bratkowski",
+    "Thomas C. Burdett",
+    "Jean Danao",
+    "Xidao Wang",
+    "Prakhyat Mathur",
+    "Weijing Gu",
+    "Jennifer A. Beckstead",
+    "Santosh Talreja",
+    "Yu-San Yang",
+    "Gregory Danko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409152849",
+   "doi": "10.1038/s41467-025-58036-6",
+   "title": "Inhibiting acute, axonal DLK palmitoylation is neuroprotective and avoids deleterious effects of cell-wide DLK inhibition",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaotian Zhang",
+    "Hey‐Kyeong Jeong",
+    "Jingwen Niu",
+    "Sabrina M. Holland",
+    "Brittany N. Rotanz",
+    "John D.M. Gordon",
+    "Margret B. Einarson",
+    "Wayne E. Childers",
+    "Gareth M. Thomas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020583309",
+   "doi": "10.1074/jbc.m410771200",
+   "title": "Reversible Oxidation of ERK-directed Protein Phosphatases Drives Oxidative Toxicity in Neurons",
+   "year": 2004,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David J. Levinthal",
+    "Donald Benedict DeFranco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205131389",
+   "doi": "10.1002/acn3.51491",
+   "title": "A Phase 1 study of GDC‐0134, a dual leucine zipper kinase inhibitor, in ALS",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Katz",
+    "Jeffrey D. Rothstein",
+    "Merit Cudkowicz",
+    "Angela L. Genge",
+    "Björn Oskarsson",
+    "Avis Brennan Hains",
+    "Chen Chen",
+    "Joshua Galanter",
+    "Braydon L. Burgess",
+    "William Cho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2176436851",
+   "doi": "10.1083/jcb.201506102",
+   "title": "Oxidative stress–dependent phosphorylation activates ZNRF1 to induce neuronal/axonal degeneration",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shuji Wakatsuki",
+    "Akiko Furuno",
+    "Makiko Ohshima",
+    "Toshiyuki Araki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3194459937",
+   "doi": "10.1073/pnas.2025825118",
+   "title": "Hierarchy of signaling thresholds downstream of the T cell receptor and the Tec kinase ITK",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael P. Gallagher",
+    "James M. Conley",
+    "Pranitha Vangala",
+    "Manuel G. Garber",
+    "Andrea Reboldi",
+    "Leslie J. Berg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164517865",
+   "doi": "10.1083/jcb.202509200",
+   "title": "Redox-dependent S -glutathionylation of Aurora-A kinase by Gstp promotes postsynaptic maturation",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuji Wakatsuki",
+    "Akiko Yumoto",
+    "Takehiro Suzuki",
+    "Naoshi Dohmae",
+    "Toshiyuki Araki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2976277219",
+   "doi": "10.15252/msb.20188685",
+   "title": "p53 pulse modulation differentially regulates target gene promoters to regulate cell fate decisions",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marie D. Harton",
+    "Woo Seuk Koh",
+    "Amie D Bunker",
+    "Abhyudai Singh",
+    "Eric Batchelor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2883441729",
+   "doi": "10.1002/glia.23455",
+   "title": "Neuronal activity induces glutathione metabolism gene expression in astrocytes",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "James C. McGann",
+    "Gail Mandel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281491151",
+   "doi": "10.15252/embj.2021110155",
+   "title": "Stress‐induced vesicular assemblies of dual leucine zipper kinase are signaling hubs involved in kinase activation and neurodegeneration",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Elena Tortosa",
+    "Arundhati Sengupta Ghosh",
+    "Qingling Li",
+    "Weng Ruh Wong",
+    "Trent B. Hinkle",
+    "Wendy N. Sandoval",
+    "Christopher M. Rose",
+    "Casper C. Hoogenraad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4212860519",
+   "doi": "10.1016/j.expneurol.2022.114024",
+   "title": "Selective phosphorylation of serine 345 on p47-phox serves as a priming signal of ROS-mediated axonal degeneration",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuji Wakatsuki",
+    "Yoko Kobayashi Takahashi",
+    "Megumi Shibata",
+    "Toshiyuki Araki"
+   ]
+  }
+ ]
+}

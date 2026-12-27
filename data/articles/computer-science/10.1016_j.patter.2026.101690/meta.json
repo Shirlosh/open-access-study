@@ -1,0 +1,992 @@
+{
+ "doi": "10.1016/j.patter.2026.101690",
+ "key": "10.1016_j.patter.2026.101690",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "The prior misalignment problem of human self-misalignment and the challenge of AI alignment",
+ "publication_date": "2026-11-13",
+ "authors": [
+  "Eleftherios A. Makris"
+ ],
+ "openalex_id": "https://openalex.org/W7226028615",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13898482",
+ "words": 3463,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1. Russell S. Viking; 2019. Human Compatible: Artificial Intelligence and the Problem of Control.",
+   "doi": ""
+  },
+  {
+   "id": "bib2",
+   "text": "2. Christian B. W.W. Norton; 2020. The Alignment Problem: Machine Learning and Human Values.",
+   "doi": ""
+  },
+  {
+   "id": "bib3",
+   "text": "3. Bostrom N. Oxford University Press; 2014. Superintelligence: Paths, Dangers, Strategies.",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4. Ord T. Hachette Books; 2020. The Precipice: Existential Risk and the Future of Humanity.",
+   "doi": ""
+  },
+  {
+   "id": "bib5",
+   "text": "5. Grace K., Stein-Perlman Z., Weinstein-Raun B., Salvatier J. AI Impacts; 2022. 2022 Expert Survey on Progress in AI.",
+   "doi": ""
+  },
+  {
+   "id": "bib6",
+   "text": "6. Gabriel I. Artificial intelligence, values, and alignment. Minds Mach. 2020;30:411–437. doi: 10.1007/s11023-020-09539-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib7",
+   "text": "7. Haidt J. Vintage; 2012. The Righteous Mind: Why Good People Are Divided by Politics and Religion.",
+   "doi": ""
+  },
+  {
+   "id": "bib8",
+   "text": "8. Bonnefon J.F., Rahwan I., Shariff A. The moral psychology of artificial intelligence. Annu. Rev. Psychol. 2024;75:653–675. doi: 10.1146/annurev-psych-030123-113559.",
+   "doi": ""
+  },
+  {
+   "id": "bib9",
+   "text": "9. Kahneman D., Tversky A. Prospect theory: an analysis of decision under risk. Econometrica. 1979;47:263–291. doi: 10.2307/1914185.",
+   "doi": ""
+  },
+  {
+   "id": "bib10",
+   "text": "10. Kahneman D. Farrar, Straus and Giroux; 2011. Thinking, Fast and Slow.",
+   "doi": ""
+  },
+  {
+   "id": "bib11",
+   "text": "11. World Health Organization . WHO Press; 2009. Global Health Risks: Mortality and Burden of Disease Attributable to Selected Major Risks.",
+   "doi": ""
+  },
+  {
+   "id": "bib12",
+   "text": "12. Pew Research Center . Pew Research Center; 2023. Climate Change and Energy Issues.",
+   "doi": ""
+  },
+  {
+   "id": "bib13",
+   "text": "13. Kollmuss A., Agyeman J. Mind the gap: why do people act environmentally and what are the barriers to pro-environmental behavior? Environ. Educ. Res. 2002;8:239–260. doi: 10.1080/13504620220145401.",
+   "doi": ""
+  },
+  {
+   "id": "bib14",
+   "text": "14. ElHaffar G., Durif F., Dube L. Towards closing the attitude-intention-behavior gap in green consumption. J. Clean. Prod. 2020;275 doi: 10.1016/j.jclepro.2020.122556.",
+   "doi": ""
+  },
+  {
+   "id": "bib15",
+   "text": "15. Blake J. Overcoming the value-action gap in environmental policy. Local Environ. 1999;4:257–278. doi: 10.1080/13549839908725599.",
+   "doi": ""
+  },
+  {
+   "id": "bib16",
+   "text": "16. Klöckner C.A. A comprehensive model of the psychology of environmental behaviour: a meta-analysis. Glob. Environ. Change. 2013;23:1028–1038. doi: 10.1016/j.gloenvcha.2013.05.014.",
+   "doi": ""
+  },
+  {
+   "id": "bib17",
+   "text": "17. Frederick S., Loewenstein G., O’donoghue T. Time discounting and time preference: a critical review. J. Econ. Lit. 2002;40:351–401. doi: 10.1257/002205102320161311.",
+   "doi": ""
+  },
+  {
+   "id": "bib18",
+   "text": "18. Thaler R.H., Sunstein C.R. Yale University Press; 2008. Nudge: Improving Decisions about Health, Wealth, and Happiness.",
+   "doi": ""
+  },
+  {
+   "id": "bib19",
+   "text": "19. Johansson-Stenman O., Svedsäter H. Self-image and valuation of moral goods: stated versus actual willingness to pay. J. Econ. Behav. Organ. 2012;84:879–891. doi: 10.1016/j.jebo.2012.10.006.",
+   "doi": ""
+  },
+  {
+   "id": "bib20",
+   "text": "20. Kahneman D., Knetsch J.L. Valuing public goods: the purchase of moral satisfaction. J. Environ. Econ. Manage. 1992;22:57–70. doi: 10.1016/0095-0696(92)90019-S.",
+   "doi": ""
+  },
+  {
+   "id": "bib21",
+   "text": "21. Amodei D., Olah C., Steinhardt J., Christiano P., Schulman J., Mané D. Concrete problems in AI safety. arXiv. 2016 doi: 10.48550/arXiv.1606.06565. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib22",
+   "text": "22. Ngo R., Chan L., Mindermann S. The alignment problem from a deep learning perspective. arXiv. 2022 doi: 10.48550/arXiv.2209.00626. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib23",
+   "text": "23. Christiano P., Leike J., Brown T., Martic M., Legg S., Amodei D. Deep reinforcement learning from human preferences. Adv. Neural Inf. Process. Syst. 2017;30:4299-4307.",
+   "doi": ""
+  },
+  {
+   "id": "bib24",
+   "text": "24. Bai Y., Kadavath S., Kundu S., Askell A., Kernion J., Jones A., Chen A., Goldie A., Mirhoseini A., McKinnon C., et al. Constitutional AI: harmlessness from AI feedback. arXiv. 2022 doi: 10.48550/arXiv.2212.08073. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib25",
+   "text": "25. Pinker S. Viking; 2011. The Better Angels of Our Nature: Why Violence Has Declined.",
+   "doi": ""
+  },
+  {
+   "id": "bib26",
+   "text": "26. Ryan R.M., Deci E.L. Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. Am. Psychol. 2000;55:68–78. doi: 10.1037/0003-066X.55.1.68.",
+   "doi": ""
+  },
+  {
+   "id": "bib27",
+   "text": "27. Deci E.L., Ryan R.M. The “what” and “why” of goal pursuits: human needs and the self-determination of behavior. Psychol. Inq. 2000;11:227–268. doi: 10.1207/S15327965PLI1104_01.",
+   "doi": ""
+  },
+  {
+   "id": "bib28",
+   "text": "28. Ryan R.M., Deci E.L. Guilford Press; 2017. Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness.",
+   "doi": ""
+  },
+  {
+   "id": "bib29",
+   "text": "29. Shulman C., Bostrom N. In: Rethinking Moral Status. Clarke S., editor. Oxford University Press; 2021. Sharing the world with digital minds.",
+   "doi": ""
+  },
+  {
+   "id": "bib30",
+   "text": "30. Kirk H.R., Gabriel I., Summerfield C., Vidgen B., Hale S.A. Why human-AI relationships need socioaffective alignment. Hum. Soc. Sci. Commun. 2025;12:728. doi: 10.1057/s41599-025-04532-5.",
+   "doi": ""
+  },
+  {
+   "id": "bib31",
+   "text": "31. Klingefjord O., Lowe R., Chao J. What are human values, and how do we align AI to them? arXiv. 2024 doi: 10.48550/arXiv.2404.10636. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib32",
+   "text": "32. Ji J., Qiu T., Chen B., Zhang B., Lou H., Wang K., Duan Y., He Z., Vierling L., Hong D., et al. AI alignment: a comprehensive survey. arXiv. 2024 doi: 10.48550/arXiv.2310.19852. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib33",
+   "text": "33. Anthropic (2023). Core Views on AI Safety: When, Why, What, and How. https://www.anthropic.com/news/core-views-on-ai-safety .",
+   "doi": ""
+  },
+  {
+   "id": "bib34",
+   "text": "34. Markus D.K., Gilardi F., Stetsenko D. Societal AI research has become less interdisciplinary. arXiv. 2025 doi: 10.48550/arXiv.2506.08738. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib35",
+   "text": "35. Bengio Y., Hinton G., Yao A., Song D., Abbeel P., Darrell T., Harari Y.N., Zhang Y.Q., Xue L., Shalev-Shwartz S., et al. Managing extreme AI risks amid rapid progress. Science. 2024;384:842–845. doi: 10.1126/science.adn0117.",
+   "doi": ""
+  },
+  {
+   "id": "bib36",
+   "text": "36. Leike J., Krueger D., Everitt T., Martic M., Maini V., Legg S. Scalable agent alignment via reward modeling: a research direction. arXiv. 2018 doi: 10.48550/arXiv.1811.07871. Preprint at.",
+   "doi": ""
+  },
+  {
+   "id": "bib37",
+   "text": "37. Hadfield-Menell D., Milli S., Abbeel P., Russell S., Dragan A. Inverse reward design. Adv. Neural Inf. Process. Syst. 2017;30:6765-6774.",
+   "doi": ""
+  },
+  {
+   "id": "bib38",
+   "text": "38. Awad E., Levine S., Anderson M., Anderson S.L., Conitzer V., Crockett M.J., Everett J.A.C., Evgeniou T., Gopnik A., Jamison J.C., et al. Computational ethics. Trends Cogn. Sci. 2022;26:388–405. doi: 10.1016/j.tics.2022.02.009.",
+   "doi": ""
+  },
+  {
+   "id": "bib39",
+   "text": "39. Hoes E., Gilardi F. Existential risk narratives about AI do not distract from its immediate harms. Proc. Natl. Acad. Sci. USA. 2025;122 doi: 10.1073/pnas.2419055122.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101690_bib1",
+   "doi": "",
+   "author": "Russell",
+   "year": "2019",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101690_bib2",
+   "doi": "",
+   "author": "Christian",
+   "year": "2020",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101690_bib3",
+   "doi": "",
+   "author": "Bostrom",
+   "year": "2014",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101690_bib4",
+   "doi": "",
+   "author": "Ord",
+   "year": "2020",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101690_bib5",
+   "doi": "",
+   "author": "Grace",
+   "year": "2022",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101690_bib6",
+   "doi": "10.1007/s11023-020-09539-2",
+   "author": "Gabriel",
+   "year": "2020",
+   "title": "Artificial intelligence, values, and alignment",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101690_bib7",
+   "doi": "",
+   "author": "Haidt",
+   "year": "2012",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101690_bib8",
+   "doi": "10.1146/annurev-psych-030123-113559",
+   "author": "Bonnefon",
+   "year": "2024",
+   "title": "The moral psychology of artificial intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101690_bib9",
+   "doi": "10.2307/1914185",
+   "author": "Kahneman",
+   "year": "1979",
+   "title": "Prospect theory: an analysis of decision under risk",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101690_bib10",
+   "doi": "",
+   "author": "Kahneman",
+   "year": "2011",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101690_bib11",
+   "doi": "",
+   "author": "",
+   "year": "2009",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101690_bib12",
+   "doi": "",
+   "author": "",
+   "year": "2023",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101690_bib13",
+   "doi": "10.1080/13504620220145401",
+   "author": "Kollmuss",
+   "year": "2002",
+   "title": "Mind the gap: why do people act environmentally and what are the barriers to pro-environmental behavior?",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101690_bib14",
+   "doi": "10.1016/j.jclepro.2020.122556",
+   "author": "ElHaffar",
+   "year": "2020",
+   "title": "Towards closing the attitude-intention-behavior gap in green consumption",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101690_bib15",
+   "doi": "10.1080/13549839908725599",
+   "author": "Blake",
+   "year": "1999",
+   "title": "Overcoming the value-action gap in environmental policy",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101690_bib16",
+   "doi": "10.1016/j.gloenvcha.2013.05.014",
+   "author": "Klöckner",
+   "year": "2013",
+   "title": "A comprehensive model of the psychology of environmental behaviour: a meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101690_bib17",
+   "doi": "10.1257/jel.40.2.351",
+   "author": "Frederick",
+   "year": "2002",
+   "title": "Time discounting and time preference: a critical review",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101690_bib18",
+   "doi": "",
+   "author": "Thaler",
+   "year": "2008",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101690_bib19",
+   "doi": "10.1016/j.jebo.2012.10.006",
+   "author": "Johansson-Stenman",
+   "year": "2012",
+   "title": "Self-image and valuation of moral goods: stated versus actual willingness to pay",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101690_bib20",
+   "doi": "10.1016/0095-0696(92)90019-s",
+   "author": "Kahneman",
+   "year": "1992",
+   "title": "Valuing public goods: the purchase of moral satisfaction",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101690_bib21",
+   "doi": "",
+   "author": "Amodei",
+   "year": "2016",
+   "title": "Concrete problems in AI safety",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101690_bib22",
+   "doi": "",
+   "author": "Ngo",
+   "year": "2022",
+   "title": "The alignment problem from a deep learning perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101690_bib23",
+   "doi": "",
+   "author": "Christiano",
+   "year": "2017",
+   "title": "Deep reinforcement learning from human preferences",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101690_bib24",
+   "doi": "",
+   "author": "Bai",
+   "year": "2022",
+   "title": "Constitutional AI: harmlessness from AI feedback",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101690_bib25",
+   "doi": "",
+   "author": "Pinker",
+   "year": "2011",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101690_bib26",
+   "doi": "10.1037/0003-066x.55.1.68",
+   "author": "Ryan",
+   "year": "2000",
+   "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101690_bib27",
+   "doi": "10.1207/s15327965pli1104_01",
+   "author": "Deci",
+   "year": "2000",
+   "title": "The “what” and “why” of goal pursuits: human needs and the self-determination of behavior",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101690_bib28",
+   "doi": "",
+   "author": "Ryan",
+   "year": "2017",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101690_bib29",
+   "doi": "",
+   "author": "Shulman",
+   "year": "2021",
+   "title": "Sharing the world with digital minds",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101690_bib30",
+   "doi": "",
+   "author": "Kirk",
+   "year": "2025",
+   "title": "Why human-AI relationships need socioaffective alignment",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101690_bib31",
+   "doi": "",
+   "author": "Klingefjord",
+   "year": "2024",
+   "title": "What are human values, and how do we align AI to them?",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101690_bib32",
+   "doi": "",
+   "author": "Ji",
+   "year": "2024",
+   "title": "AI alignment: a comprehensive survey",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101690_bib33",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Anthropic (2023). Core Views on AI Safety: When, Why, What, and How. https://www.anthropic.com/news/core-views-on-ai-safety."
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101690_bib34",
+   "doi": "",
+   "author": "Markus",
+   "year": "2025",
+   "title": "Societal AI research has become less interdisciplinary",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101690_bib35",
+   "doi": "10.1126/science.adn0117",
+   "author": "Bengio",
+   "year": "2024",
+   "title": "Managing extreme AI risks amid rapid progress",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101690_bib36",
+   "doi": "",
+   "author": "Leike",
+   "year": "2018",
+   "title": "Scalable agent alignment via reward modeling: a research direction",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101690_bib37",
+   "doi": "",
+   "author": "Hadfield-Menell",
+   "year": "2017",
+   "title": "Inverse reward design",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101690_bib38",
+   "doi": "10.1016/j.tics.2022.02.009",
+   "author": "Awad",
+   "year": "2022",
+   "title": "Computational ethics",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.patter.2026.101690_bib39",
+   "doi": "10.1073/pnas.2419055122",
+   "author": "Hoes",
+   "year": "2025",
+   "title": "Existential risk narratives about AI do not distract from its immediate harms",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4242883546",
+   "doi": "10.1037/0003-066x.55.1.68",
+   "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard M. Ryan",
+    "Edward L. Deci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011865677",
+   "doi": "10.2307/1914185",
+   "title": "Prospect Theory: An Analysis of Decision under Risk",
+   "year": 1979,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Kahneman",
+    "Amos Tversky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122517769",
+   "doi": "10.1207/s15327965pli1104_01",
+   "title": "The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Edward L. Deci",
+    "Richard M. Ryan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2902999784",
+   "doi": "10.1521/978.14625/28806",
+   "title": "Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard M. Ryan",
+    "Edward L. Deci"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2752099845",
+   "doi": "",
+   "title": "Thinking, Fast and Slow",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel J. Kahneman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170488209",
+   "doi": "10.1080/13504620220145401",
+   "title": "Mind the Gap: Why do people act environmentally and what are the barriers to pro-environmental behavior?",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anja Kollmuss",
+    "Julian Agyeman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2626804490",
+   "doi": "10.48550/arxiv.1706.03741",
+   "title": "Deep reinforcement learning from human preferences",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Paul F. Christiano",
+    "Jan Leike",
+    "Brown, Tom B.",
+    "Miljan Martic",
+    "Shane Legg",
+    "Dario Amodei"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311991106",
+   "doi": "10.48550/arxiv.2212.08073",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuntao Bai",
+    "Saurav Kadavath",
+    "Sandipan Kundu",
+    "Amanda Askell",
+    "Jackson Kernion",
+    "Andy Jones",
+    "Chen, Anna",
+    "Anna Goldie",
+    "Azalia Mirhoseini",
+    "Cameron McKinnon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2145107370",
+   "doi": "10.1257/jel.40.2.351",
+   "title": "Time Discounting and Time Preference: A Critical Review",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shane Frederick",
+    "George F. Loewenstein",
+    "Ted O’Donoghue"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2462906003",
+   "doi": "10.48550/arxiv.1606.06565",
+   "title": "Concrete Problems in AI Safety",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dario Amodei",
+    "Chris Olah",
+    "Jacob Steinhardt",
+    "Paul F. Christiano",
+    "John Schulman",
+    "Dan Mané"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034344071",
+   "doi": "",
+   "title": "Human Compatible: Artificial Intelligence and the Problem of Control",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stuart J. Russell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083722668",
+   "doi": "10.1016/0095-0696(92)90019-s",
+   "title": "Valuing public goods: The purchase of moral satisfaction",
+   "year": 1992,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel J. Kahneman",
+    "Jack L. Knetsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056753197",
+   "doi": "10.1016/j.gloenvcha.2013.05.014",
+   "title": "A comprehensive model of the psychology of environmental behaviour—A meta-analysis",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian Andreas Klöckner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002093512",
+   "doi": "10.1007/s11023-020-09539-2",
+   "title": "Artificial Intelligence, Values, and Alignment",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Iason Gabriel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2049996352",
+   "doi": "10.1080/13549839908725599",
+   "title": "Overcoming the ‘value‐action gap’ in environmental policy: Tensions between national policy and local experience",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "James Blake"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3178799710",
+   "doi": "",
+   "title": "The Precipice: Existential Risk and the Future of Humanity",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Toby Ord"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036225339",
+   "doi": "10.1016/j.jclepro.2020.122556",
+   "title": "Towards closing the attitude-intention-behavior gap in green consumption: A narrative review of the literature and an overview of future research directions",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ghina El Haffar",
+    "Fabien Durif",
+    "Laurette Dubé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398133596",
+   "doi": "10.1126/science.adn0117",
+   "title": "Managing extreme AI risks amid rapid progress",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yoshua Bengio",
+    "Geoffrey E. Hinton",
+    "Andrew Chi-Chih Yao",
+    "Dawn Xiaodong Song",
+    "Pieter Abbeel",
+    "Trevor Darrell",
+    "Yuval Noah Harari",
+    "Ya-Qin Zhang",
+    "Xue Lan",
+    "Shai Shalev‐Shwartz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901707424",
+   "doi": "10.48550/arxiv.1811.07871",
+   "title": "Scalable agent alignment via reward modeling: a research direction",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jan Leike",
+    "David Krueger",
+    "Tom Everitt",
+    "Miljan Martic",
+    "Vishal Maini",
+    "Shane Legg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415207023",
+   "doi": "10.1145/3770749",
+   "title": "AI Alignment: A Contemporary Survey",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jiaming Ji",
+    "Tianyi Qiu",
+    "Boyuan Chen",
+    "Jiayi Zhou",
+    "Borong Zhang",
+    "Donghai Hong",
+    "Hantao Lou",
+    "Kaile Wang",
+    "Yawen Duan",
+    "Zhonghao He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294435850",
+   "doi": "10.48550/arxiv.2209.00626",
+   "title": "The Alignment Problem from a Deep Learning Perspective",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ngo, Richard",
+    "Chan, Lawrence",
+    "Sören Mindermann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410827098",
+   "doi": "10.1057/s41599-025-04532-5",
+   "title": "Why human–AI relationships need socioaffective alignment",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hannah Rose Kirk",
+    "Iason Gabriel",
+    "Chris Summerfield",
+    "Bertie Vidgen",
+    "Scott A. Hale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2750866482",
+   "doi": "10.48550/arxiv.1711.02827",
+   "title": "Inverse Reward Design",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Dylan Hadfield-Menell",
+    "Smitha Milli",
+    "Pieter Abbeel",
+    "Stuart J. Russell",
+    "Anca D. Dragan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386820363",
+   "doi": "10.21428/cb6ab371.bb6401ed",
+   "title": "The Moral Psychology of Artificial Intelligence",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jean‐François Bonnefon",
+    "Iyad Rahwan",
+    "Azim Shariff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312236423",
+   "doi": "10.56315/pscf12-21christian",
+   "title": "The Alignment Problem: Machine Learning and Human Values",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brian Christian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224023100",
+   "doi": "10.1016/j.tics.2022.02.009",
+   "title": "Computational ethics",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Edmond Awad",
+    "Sydney Levine",
+    "Michael Anderson",
+    "Susan Leigh Anderson",
+    "Vincent Conitzer",
+    "Molly J. Crockett",
+    "Jim A. C. Everett",
+    "Theodoros Evgeniou",
+    "Alison Gopnik",
+    "Julian C. Jamison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3193747385",
+   "doi": "10.1093/oso/9780192894076.003.0018",
+   "title": "Sharing the World with Digital Minds",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Carl Shulman",
+    "Nick Bostrom"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394946880",
+   "doi": "10.48550/arxiv.2404.10636",
+   "title": "What are human values, and how do we align AI to them?",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Oliver Klingefjord",
+    "Ryan Lowe",
+    "Joe Edelman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409538649",
+   "doi": "10.1073/pnas.2419055122",
+   "title": "Existential risk narratives about AI do not distract from its immediate harms",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Emma Hoes",
+    "Fabrizio Gilardi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094700254",
+   "doi": "10.1016/j.jebo.2012.10.006",
+   "title": "Self-image and valuation of moral goods: Stated versus actual willingness to pay",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Olof Johansson‐Stenman",
+    "Henrik Svedsäter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417257702",
+   "doi": "10.48550/arxiv.2506.08738",
+   "title": "Societal AI Research Has Become Less Interdisciplinary",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dror Kris Markus",
+    "Fabrizio Gilardi",
+    "Daria Stetsenko"
+   ]
+  }
+ ]
+}

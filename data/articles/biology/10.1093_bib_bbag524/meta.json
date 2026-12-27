@@ -1,0 +1,2796 @@
+{
+ "doi": "10.1093/bib/bbag524",
+ "key": "10.1093_bib_bbag524",
+ "field": "biology",
+ "journal": "BRIEFINGS IN BIOINFORMATICS",
+ "title": "DeOPUS: cellular deconvolution via optimized power-transformed unmixing with shrinkage",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Ha Nguyen",
+  "Khoi Nguyen",
+  "Phi Bya",
+  "Tarik Alafif",
+  "Tho T. Quan",
+  "Tin Chi Nguyen"
+ ],
+ "openalex_id": "https://openalex.org/W7214543648",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13615545",
+ "words": 10701,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1. Li T , Fan J , Wang B et al . TIMER: a web server for comprehensive analysis of tumor-infiltrating immune cells . Cancer Res 2017 ; 77 : e108 – 10 . 10.1158/0008-5472.CAN-17-0307 PMC6042652 29092952",
+   "doi": "10.1158/0008-5472.can-17-0307"
+  },
+  {
+   "id": "ref2",
+   "text": "2. Rooney MS , Shukla SA , Wu CJ et al . Molecular and genetic properties of tumors associated with local immune cytolytic activity . Cell 2015 ; 160 : 48 – 61 . 10.1016/j.cell.2014.12.033 PMC4856474 25594174",
+   "doi": "10.1016/j.cell.2014.12.033"
+  },
+  {
+   "id": "ref3",
+   "text": "3. Gentles AJ , Newman AM , Liu CL et al . The prognostic landscape of genes and infiltrating immune cells across human cancers . Nat Med 2015 ; 21 : 938 – 45 . 10.1038/nm.3909 PMC4852857 26193342",
+   "doi": "10.1038/nm.3909"
+  },
+  {
+   "id": "ref4",
+   "text": "4. Mahmoud SMA , Lee AHS , Paish EC et al . Tumour-infiltrating macrophages and clinical outcome in breast cancer . J Clin Pathol 2012 ; 65 : 159 – 63 . 10.1136/jclinpath-2011-200355 22049225",
+   "doi": "10.1136/jclinpath-2011-200355"
+  },
+  {
+   "id": "ref5",
+   "text": "5. Denisenko E , Guo BB , Jones M et al . Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows . Genome Biol 2020 ; 21 : 30 . 10.1186/s13059-020-02048-6 PMC7265231 32487174",
+   "doi": "10.1186/s13059-020-02048-6"
+  },
+  {
+   "id": "ref6",
+   "text": "6. Nguyen H , Tran D , Tran B et al . A comprehensive survey of regulatory network inference methods using single-cell RNA sequencing data . Brief Bioinform 2021 ; 22 : 1 – 15 . 10.1093/bib/bbaa190 PMC8138892 34020546",
+   "doi": "10.1093/bib/bbaa190"
+  },
+  {
+   "id": "ref7",
+   "text": "7. Roerink SF , Sasaki N , Lee-Six H et al . Intra-tumour diversification in colorectal cancer at the single-cell level . Nature 2018 ; 556 : 457 – 62 . 10.1038/s41586-018-0024-3 29643510",
+   "doi": "10.1038/s41586-018-0024-3"
+  },
+  {
+   "id": "ref8",
+   "text": "8. Patel AP , Tirosh I , Trombetta JJ et al . Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma . Science 2014 ; 344 : 1396 – 401 . 10.1126/science.1254257 PMC4123637 24925914",
+   "doi": "10.1126/science.1254257"
+  },
+  {
+   "id": "ref9",
+   "text": "9. Puram SV , Tirosh I , Parikh AS et al . Single-cell transcriptomic analysis of primary and metastatic tumor ecosystems in head and neck cancer . Cell 2017 ; 171 : 1611 – 24 . 10.1016/j.cell.2017.10.044 PMC5878932 29198524",
+   "doi": "10.1016/j.cell.2017.10.044"
+  },
+  {
+   "id": "ref10",
+   "text": "10. Li B , Severson E , Pignon J-C et al . Comprehensive analyses of tumor immunity: implications for cancer immunotherapy . Genome Biol 2016 ; 17 : 174 . 10.1186/s13059-016-1028-7 PMC4993001 27549193",
+   "doi": "10.1186/s13059-016-1028-7"
+  },
+  {
+   "id": "ref11",
+   "text": "11. Maghsoudi Z , Nguyen H , Tavakkoli A et al . A comprehensive survey of the approaches for pathway analysis using multi-omics data integration . Brief Bioinform 2022 ; 23 : bbac435 . 10.1093/bib/bbac435 PMC9677478 36252928",
+   "doi": "10.1093/bib/bbac435"
+  },
+  {
+   "id": "ref12",
+   "text": "12. Yazar S , Alquicira-Hernandez J , Wing K et al . Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease . Science 2022 ; 376 : eabf3041 . 10.1126/science.abf3041 35389779",
+   "doi": "10.1126/science.abf3041"
+  },
+  {
+   "id": "ref13",
+   "text": "13. Perez RK , Grace Gordon M , Subramaniam M et al . Single-cell RNA-seq reveals cell type-specific molecular and genetic associations to lupus . Science 2022 ; 376 : eabf1970 . 10.1126/science.abf1970 PMC9297655 35389781",
+   "doi": "10.1126/science.abf1970"
+  },
+  {
+   "id": "ref14",
+   "text": "14. Mathys H , Peng Z , Boix CA et al . Single-cell atlas reveals correlates of high cognitive function, dementia, and resilience to Alzheimer’s disease pathology . Cell 2023 ; 186 : 4365 – 85 . 10.1016/j.cell.2023.08.039 PMC10601493 37774677",
+   "doi": "10.1016/j.cell.2023.08.039"
+  },
+  {
+   "id": "ref15",
+   "text": "15. Tran D , Nguyen H , Tran B et al . Fast and precise single-cell data analysis using hierarchical autoencoder . Nat Commun 2021 ; 12 : 1029 . 10.1038/s41467-021-21312-2 PMC7884436 33589635",
+   "doi": "10.1038/s41467-021-21312-2"
+  },
+  {
+   "id": "ref16",
+   "text": "16. Nguyen H , Nguyen H , Tran D et al . Fourteen years of cellular deconvolution: methodology, applications, technical evaluation and outstanding challenges . Nucleic Acids Res 2024 ; 52 : 4761 – 83 . 10.1093/nar/gkae267 PMC11109966 38619038",
+   "doi": "10.1093/nar/gkae267"
+  },
+  {
+   "id": "ref17",
+   "text": "17. Grossman RL , Heath AP , Ferretti V et al . Toward a shared vision for cancer genomic data . N Engl J Med 2016 ; 375 : 1109 – 12 . 10.1056/NEJMp1607591 PMC6309165 27653561",
+   "doi": "10.1056/nejmp1607591"
+  },
+  {
+   "id": "ref18",
+   "text": "18. Edgar R , Domrachev M , Lash AE . Gene expression omnibus: NCBI gene expression and hybridization array data repository . Nucleic Acids Res 2002 ; 30 : 207 – 10 . 10.1093/nar/30.1.207 PMC99122 11752295",
+   "doi": "10.1093/nar/30.1.207"
+  },
+  {
+   "id": "ref19",
+   "text": "19. Barrett T , Wilhite SE , Ledoux P et al . NCBI GEO: archive for functional genomics data sets—update . Nucleic Acids Res 2013 ; 41 : D991 – 5 . 10.1093/nar/gks1193 PMC3531084 23193258",
+   "doi": "10.1093/nar/gks1193"
+  },
+  {
+   "id": "ref20",
+   "text": "20. Brazma A , Parkinson H , Sarkans U et al . ArrayExpress—a public repository for microarray gene expression data at the EBI . Nucleic Acids Res 2003 ; 31 : 68 – 71 . 10.1093/nar/gkg091 PMC165538 12519949",
+   "doi": "10.1093/nar/gkg091"
+  },
+  {
+   "id": "ref21",
+   "text": "21. Rustici G , Kolesnikov N , Brandizi M et al . ArrayExpress update–trends in database growth and links to data analysis tools . Nucleic Acids Res 2013 ; 41 : D987 – 90 . 10.1093/nar/gks1174 PMC3531147 23193272",
+   "doi": "10.1093/nar/gks1174"
+  },
+  {
+   "id": "ref22",
+   "text": "22. Zaitsev K , Bambouskova M , Swain A et al . Complete deconvolution of cellular mixtures based on linearity of transcriptional signatures . Nat Commun 2019 ; 10 : 2209 . 10.1038/s41467-019-09990-5 PMC6525259 31101809",
+   "doi": "10.1038/s41467-019-09990-5"
+  },
+  {
+   "id": "ref23",
+   "text": "23. Chen L , Chiung-Ting W , Wang N et al . debCAM: a bioconductor R package for fully unsupervised deconvolution of complex tissues . Bioinformatics 2020 ; 36 : 3927 – 9 . 10.1093/bioinformatics/btaa205 PMC7320609 32219387",
+   "doi": "10.1093/bioinformatics/btaa205"
+  },
+  {
+   "id": "ref24",
+   "text": "24. Li Z , Hao W . TOAST: improving reference-free cell composition estimation by cross-cell type differential analysis . Genome Biol 2019 ; 20 : 190 . 10.1186/s13059-019-1778-0 PMC6727351 31484546",
+   "doi": "10.1186/s13059-019-1778-0"
+  },
+  {
+   "id": "ref25",
+   "text": "25. Li Z , Guo Z , Cheng Y et al . Robust partial reference-free cell composition estimation from tissue expression . Bioinformatics 2020 ; 36 : 3431 – 8 . 10.1093/bioinformatics/btaa184 PMC7267823 32167531",
+   "doi": "10.1093/bioinformatics/btaa184"
+  },
+  {
+   "id": "ref26",
+   "text": "26. Xie F , Zhou M , Yanxun X . BayCount: a Bayesian decomposition method for inferring tumor heterogeneity using RNA-Seq counts . Ann Appl Stat 2018 ; 12 : 1605 – 27 .",
+   "doi": ""
+  },
+  {
+   "id": "ref27",
+   "text": "27. Rahmani E , Zaitlen N , Baran Y et al . Sparse PCA corrects for cell type heterogeneity in epigenome-wide association studies . Nat Methods 2016 ; 13 : 443 – 5 . 10.1038/nmeth.3809 PMC5548182 27018579",
+   "doi": "10.1038/nmeth.3809"
+  },
+  {
+   "id": "ref28",
+   "text": "28. Dimitrakopoulou K , Wik E , Akslen LA et al . Deblender: a semi-/unsupervised multi-operational computational method for complete deconvolution of expression data from heterogeneous samples . BMC Bioinformatics 2018 ; 19 : 408 . 10.1186/s12859-018-2442-5 PMC6223087 30404611",
+   "doi": "10.1186/s12859-018-2442-5"
+  },
+  {
+   "id": "ref29",
+   "text": "29. Becht E , Giraldo NA , Lacroix L et al . Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression . Genome Biol 2016 ; 17 : 218 . 10.1186/s13059-016-1070-5 PMC5073889 27765066",
+   "doi": "10.1186/s13059-016-1070-5"
+  },
+  {
+   "id": "ref30",
+   "text": "30. Zhong Y , Wan Y-W , Pang K et al . Digital sorting of complex tissues for cell type-specific gene expression profiles . BMC Bioinformatics 2013 ; 14 : 89 . 10.1186/1471-2105-14-89 PMC3626856 23497278",
+   "doi": "10.1186/1471-2105-14-89"
+  },
+  {
+   "id": "ref31",
+   "text": "31. Li H , Sharma A , Luo K et al . DeconPeaker, a deconvolution model to identify cell types based on chromatin accessibility in ATAC-Seq data of mixture samples . Front Genet 2020 ; 11 : 392 . 10.3389/fgene.2020.00392 PMC7269180 32547592",
+   "doi": "10.3389/fgene.2020.00392"
+  },
+  {
+   "id": "ref32",
+   "text": "32. Jew B , Alvarez M , Rahmani E et al . Accurate estimation of cell composition in bulk expression through robust integration of single-cell information . Nat Commun 2020 ; 11 : 1971 . 10.1038/s41467-020-15816-6 PMC7181686 32332754",
+   "doi": "10.1038/s41467-020-15816-6"
+  },
+  {
+   "id": "ref33",
+   "text": "33. Arneson D , Yang X , Wang K . MethylResolver–a method for deconvoluting bulk DNA methylation profiles into known and unknown cell contents . Commun Biol 2020 ; 3 : 422 . 10.1038/s42003-020-01146-2 PMC7400544 32747663",
+   "doi": "10.1038/s42003-020-01146-2"
+  },
+  {
+   "id": "ref34",
+   "text": "34. Hao Y , Yan M , Heath BR et al . Fast and robust deconvolution of tumor infiltrating lymphocyte from expression profiles using least trimmed squares . PLoS Comput Biol 2019 ; 15 : e1006976 . 10.1371/journal.pcbi.1006976 PMC6522071 31059559",
+   "doi": "10.1371/journal.pcbi.1006976"
+  },
+  {
+   "id": "ref35",
+   "text": "35. Finotello F , Mayer C , Plattner C et al . Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data . Genome Med 2019 ; 11 : 34 . 10.1186/s13073-019-0638-6 PMC6534875 31126321",
+   "doi": "10.1186/s13073-019-0638-6"
+  },
+  {
+   "id": "ref36",
+   "text": "36. Gong T , Szustakowski JD . DeconRNASeq: a statistical framework for deconvolution of heterogeneous tissue samples based on mRNA-Seq data . Bioinformatics 2013 ; 29 : 1083 – 5 . 10.1093/bioinformatics/btt090 23428642",
+   "doi": "10.1093/bioinformatics/btt090"
+  },
+  {
+   "id": "ref37",
+   "text": "37. Wang X , Park J , Susztak K et al . Bulk tissue cell type deconvolution with multi-subject single-cell expression reference . Nat Commun 2019 ; 10 : 380 . 10.1038/s41467-018-08023-x PMC6342984 30670690",
+   "doi": "10.1038/s41467-018-08023-x"
+  },
+  {
+   "id": "ref38",
+   "text": "38. Tsoucas D , Dong R , Chen H et al . Accurate estimation of cell-type composition from gene expression data . Nat Commun 2019 ; 10 : 2975 . 10.1038/s41467-019-10802-z PMC6611906 31278265",
+   "doi": "10.1038/s41467-019-10802-z"
+  },
+  {
+   "id": "ref39",
+   "text": "39. Dong R , Yuan G-C . SpatialDWLS: accurate deconvolution of spatial transcriptomic data . Genome Biol 2021 ; 22 : 145 . 10.1186/s13059-021-02362-7 PMC8108367 33971932",
+   "doi": "10.1186/s13059-021-02362-7"
+  },
+  {
+   "id": "ref40",
+   "text": "40. Li H , Sharma A , Ming W et al . A deconvolution method and its application in analyzing the cellular fractions in acute myeloid leukemia samples . BMC Genomics 2020 ; 21 : 652 . 10.1186/s12864-020-06888-1 PMC7510109 32967610",
+   "doi": "10.1186/s12864-020-06888-1"
+  },
+  {
+   "id": "ref41",
+   "text": "41. Racle J , de Jonge , Baumgaertner P et al . Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data . eLife 2017 ; 6 : e26476 . 10.7554/eLife.26476 PMC5718706 29130882",
+   "doi": "10.7554/elife.26476"
+  },
+  {
+   "id": "ref42",
+   "text": "42. Newman AM , Liu CL , Green MR et al . Robust enumeration of cell subsets from tissue expression profiles . Nat Methods 2015 ; 12 : 453 – 7 . 10.1038/nmeth.3337 PMC4739640 25822800",
+   "doi": "10.1038/nmeth.3337"
+  },
+  {
+   "id": "ref43",
+   "text": "43. Zhang W , Hanwen X , Qiao R et al . ARIC: accurate and robust inference of cell type proportions from bulk gene expression or DNA methylation data . Brief Bioinform 2022 ; 23 : bbab362 . 10.1093/bib/bbab362 34472588",
+   "doi": "10.1093/bib/bbab362"
+  },
+  {
+   "id": "ref44",
+   "text": "44. Aliee H , Theis FJ . AutoGeneS: automatic gene selection using multi-objective optimization for RNA-seq deconvolution . Cell Syst 2021 ; 12 : 706 – 15 . 10.1016/j.cels.2021.05.006 34293324",
+   "doi": "10.1016/j.cels.2021.05.006"
+  },
+  {
+   "id": "ref45",
+   "text": "45. Frishberg A , Peshes-Yaloz N , Cohn O et al . Cell composition analysis of bulk genomics using single-cell data . Nat Methods 2019 ; 16 : 327 – 32 . 10.1038/s41592-019-0355-5 PMC6443043 30886410",
+   "doi": "10.1038/s41592-019-0355-5"
+  },
+  {
+   "id": "ref46",
+   "text": "46. Fernández EA , Mahmoud YD , Veigas F et al . Unveiling the immune infiltrate modulation in cancer and response to immunotherapy by MIXTURE-aAn enhanced deconvolution method . Brief Bioinform 2021 ; 22 : bbaa317 . 10.1093/bib/bbaa317 PMC8294562 33320931",
+   "doi": "10.1093/bib/bbaa317"
+  },
+  {
+   "id": "ref47",
+   "text": "47. Newman AM , Steen CB , Liu CL et al . Determining cell type abundance and expression from bulk tissues with digital cytometry . Nat Biotechnol 2019 ; 37 : 773 – 82 . 10.1038/s41587-019-0114-2 PMC6610714 31061481",
+   "doi": "10.1038/s41587-019-0114-2"
+  },
+  {
+   "id": "ref48",
+   "text": "48. Nadel BB , Lopez D , Montoya DJ et al . The gene expression deconvolution interactive tool (GEDIT): accurate cell type quantification from gene expression data . GigaScience 2021 ; 10 : giab002 . 10.1093/gigascience/giab002 PMC7931818 33590863",
+   "doi": "10.1093/gigascience/giab002"
+  },
+  {
+   "id": "ref49",
+   "text": "49. Wang L , Izadmehr S , Sfakianos JP et al . Single-cell transcriptomic-informed deconvolution of bulk data identifies immune checkpoint blockade resistance in urothelial cancer . iScience 2024 ; 27 :109928. 10.1016/j.isci.2024.109928 PMC11133924 38812546",
+   "doi": "10.1016/j.isci.2024.109928"
+  },
+  {
+   "id": "ref50",
+   "text": "50. O’Neill NK , Stein TD , Junming H et al . Bulk brain tissue cell-type deconvolution with bias correction for single-nuclei RNA sequencing data using DeTREM . BMC Bioinformatics 2023 ; 24 : 349 . 10.1186/s12859-023-05476-w PMC10507917 37726653",
+   "doi": "10.1186/s12859-023-05476-w"
+  },
+  {
+   "id": "ref51",
+   "text": "51. Nozari Z , Hüttl P , Simeth J et al . Harp: data harmonization for computational tissue deconvolution across diverse transcriptomics platforms . Bioinformatics 2025 ; 41 : btaf455 . 10.1093/bioinformatics/btaf455 PMC12448907 40857392",
+   "doi": "10.1093/bioinformatics/btaf455"
+  },
+  {
+   "id": "ref52",
+   "text": "52. Songjian L , Yang J , Yan L et al . Transcriptome size matters for single-cell RNA-seq normalization and bulk deconvolution . Nat Commun 2025 ; 16 : 1246 . 10.1038/s41467-025-56623-1 PMC11787294 39893178",
+   "doi": "10.1038/s41467-025-56623-1"
+  },
+  {
+   "id": "ref53",
+   "text": "53. Erdmann-Pham DD , Fischer J , Hong J et al . Likelihood-based deconvolution of bulk gene expression data using single-cell references . Genome Res 2021 ; 31 : 1794 – 806 . 10.1101/gr.272344.120 PMC8494215 34301624",
+   "doi": "10.1101/gr.272344.120"
+  },
+  {
+   "id": "ref54",
+   "text": "54. Wang Z , Cao S , Morris JS et al . Transcriptome deconvolution of heterogeneous tumor samples with immune infiltration . IScience 2018 ; 9 : 451 – 60 . 10.1016/j.isci.2018.10.028 PMC6249353 30469014",
+   "doi": "10.1016/j.isci.2018.10.028"
+  },
+  {
+   "id": "ref55",
+   "text": "55. Tai A-S , Tseng GC , Hsieh W-P . BayICE: a Bayesian hierarchical model for semireference-based deconvolution of bulk transcriptomic data . Ann Appl Stat 2021 ; 15 : 391 – 411 .",
+   "doi": ""
+  },
+  {
+   "id": "ref56",
+   "text": "56. Chu T , Wang Z , Pe’er D et al . Cell type and gene expression deconvolution with BayesPrism enables Bayesian integrative analysis across bulk and single-cell RNA sequencing in oncology . Nat Cancer 2022 ; 3 : 505 – 17 . 10.1038/s43018-022-00356-3 PMC9046084 35469013",
+   "doi": "10.1038/s43018-022-00356-3"
+  },
+  {
+   "id": "ref57",
+   "text": "57. Huang P , Cai M , McKennan C et al . BLEND: probabilistic cellular deconvolution with individualized single-cell reference integration . Genome Biol 2025 ; 26 : 328 . 10.1186/s13059-025-03765-6 PMC12492694 41039482",
+   "doi": "10.1186/s13059-025-03765-6"
+  },
+  {
+   "id": "ref58",
+   "text": "58. Cheng Y , Lin C , Li H et al . UBD: incorporating uncertainty in cell type proportion estimates from bulk samples to infer cell-type-specific profiles . Brief Bioinform 2026 ; 27 : bbaf711 . 10.1093/bib/bbaf711 PMC12895075 41520227",
+   "doi": "10.1093/bib/bbaf711"
+  },
+  {
+   "id": "ref59",
+   "text": "59. Torroja C , Sanchez-Cabo F . Digitaldlsorter: deep-learning on scRNA-Seq to deconvolute gene expression data . Front Genet 2019 ; 10 : 978 . 10.3389/fgene.2019.00978 PMC6824295 31708961",
+   "doi": "10.3389/fgene.2019.00978"
+  },
+  {
+   "id": "ref60",
+   "text": "60. Lin Y , Haojun Li X , Xiao LZ et al . DAISM-DNNXMBD: highly accurate cell type proportion estimation with in silico data augmentation and deep neural networks . Patterns 2022 ; 3 : 100440 . 10.1016/j.patter.2022.100440 PMC9058910 35510186",
+   "doi": "10.1016/j.patter.2022.100440"
+  },
+  {
+   "id": "ref61",
+   "text": "61. Menden K , Marouf M , Oller S et al . Deep learning-based cell composition analysis from tissue expression profiles . Sci Adv 2020 ; 6 : eaba2619 . 10.1126/sciadv.aba2619 PMC7439569 32832661",
+   "doi": "10.1126/sciadv.aba2619"
+  },
+  {
+   "id": "ref62",
+   "text": "62. Chen Y , Wang Y , Chen Y et al . Deep autoencoder for interpretable tissue-adaptive deconvolution and cell-type-specific gene analysis . Nat Commun 2022 ; 13 : 6735 . 10.1038/s41467-022-34550-9 PMC9641692 36347853",
+   "doi": "10.1038/s41467-022-34550-9"
+  },
+  {
+   "id": "ref63",
+   "text": "63. Zhao T , Liu R , Sun Y et al . DECODE: deep learning-based common deconvolution framework for various omics data . Nat Methods 2026 ; 23 : 596 – 608 . 10.1038/s41592-026-03007-y PMC12982128 41772096",
+   "doi": "10.1038/s41592-026-03007-y"
+  },
+  {
+   "id": "ref64",
+   "text": "64. Guo X , Huang Z , Fen J et al . Highly accurate estimation of cell type abundance in bulk tissues based on single-cell reference and domain adaptive matching . Adv Sci 2024 ; 11 : 2306329 . 10.1002/advs.202306329 PMC10870031 38072669",
+   "doi": "10.1002/advs.202306329"
+  },
+  {
+   "id": "ref65",
+   "text": "65. Yang X , Zhao F , Ren T et al . OmicsTweezer: a distribution-independent cell deconvolution model for multi-omics data . Cell Genom 2025 ; 5 :100950. 10.1016/j.xgen.2025.100950 PMC12534704 40675159",
+   "doi": "10.1016/j.xgen.2025.100950"
+  },
+  {
+   "id": "ref66",
+   "text": "66. Nishikawa T , Lee M , Amau M . New generative methods for single-cell transcriptome data in bulk RNA sequence deconvolution . Sci Rep 2024 ; 14 : 4156 . 10.1038/s41598-024-54798-z PMC10879528 38378978",
+   "doi": "10.1038/s41598-024-54798-z"
+  },
+  {
+   "id": "ref67",
+   "text": "67. Zhu S , Wang Z , Bunting KD et al . Deconvolving cell-type-specific gene expression profiles from bulk RNA-seq samples . PLoS Comput Biol 2026 ; 22 : e1014101 . 10.1371/journal.pcbi.1014101 PMC13038110 41886524",
+   "doi": "10.1371/journal.pcbi.1014101"
+  },
+  {
+   "id": "ref68",
+   "text": "68. Liu Y , Sun J , Li H et al . A transformer-based deep diffusion model for bulk RNA-Seq deconvolution . Biology 2025 ; 14 : 1150 . 10.3390/biology14091150 PMC12467303 41007295",
+   "doi": "10.3390/biology14091150"
+  },
+  {
+   "id": "ref69",
+   "text": "69. Bayat F , Libbrecht M . VSS: variance-stabilized signals for sequencing-based genomic signals . Bioinformatics 2021 ; 37 : 4383 – 91 . 10.1093/bioinformatics/btab457 PMC8652025 34165492",
+   "doi": "10.1093/bioinformatics/btab457"
+  },
+  {
+   "id": "ref70",
+   "text": "70. Zhu C , Byrd RH , Peihuang L et al . Algorithm 778: L-BFGS-B: fortran subroutines for large-scale bound-constrained optimization . ACM Trans Math Softw 1997 ; 23 : 550 – 60 .",
+   "doi": ""
+  },
+  {
+   "id": "ref71",
+   "text": "71. Wolfram-Schauerte M , Vogel T , Tuoken H et al . Approaching the holistic transcriptome—convolution and deconvolution in transcriptomics . Brief Bioinform 2025 ; 26 : bbaf388 . 10.1093/bib/bbaf388 PMC12318476 40753537",
+   "doi": "10.1093/bib/bbaf388"
+  },
+  {
+   "id": "ref72",
+   "text": "72. Farahbod M , Pavlidis P . Untangling the effects of cellular composition on coexpression analysis . Genome Res 2020 ; 30 : 849 – 59 . 10.1101/gr.256735.119 PMC7370889 32580998",
+   "doi": "10.1101/gr.256735.119"
+  },
+  {
+   "id": "ref73",
+   "text": "73. CZI Cell Science Program , Abdulla S , Aevermann B et al . CZ CELLxGENE discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data . Nucleic Acids Res 2025 ; 53 : D886 – 900 . 10.1093/nar/gkae1142 PMC11701654 39607691",
+   "doi": "10.1093/nar/gkae1142"
+  },
+  {
+   "id": "ref74",
+   "text": "74. Ritchie ME , Phipson B , Di W et al . Limma powers differential expression analyses for RNA-sequencing and microarray studies . Nucleic Acids Res 2015 ; 43 : e47 . 10.1093/nar/gkv007 PMC4402510 25605792",
+   "doi": "10.1093/nar/gkv007"
+  },
+  {
+   "id": "ref75",
+   "text": "75. Robinson MD , McCarthy DJ , Smyth GK . edgeR: a Bioconductor package for differential expression analysis of digital gene expression data . Bioinformatics 2010 ; 26 : 139 – 40 . 10.1093/bioinformatics/btp616 PMC2796818 19910308",
+   "doi": "10.1093/bioinformatics/btp616"
+  },
+  {
+   "id": "ref76",
+   "text": "76. Yang T , Alessandri-Haber N , Fury W et al . AdRoit is an accurate and robust method to infer complex transcriptome composition . Commun Biol 2021 ; 4 : 1218 . 10.1038/s42003-021-02739-1 PMC8536787 34686758",
+   "doi": "10.1038/s42003-021-02739-1"
+  },
+  {
+   "id": "ref77",
+   "text": "77. White BS , de Reyniès , Newman AM et al . Gentles, and tumor deconvolution DREAM challenge consortium. Community assessment of methods to deconvolve cellular composition from bulk gene expression . Nat Commun 2024 ; 15 : 7362 . 10.1038/s41467-024-50618-0 PMC11350143 39191725",
+   "doi": "10.1038/s41467-024-50618-0"
+  },
+  {
+   "id": "ref78",
+   "text": "78. Abbas AR , Wolslegel K , Seshasayee D et al . Deconvolution of blood microarray data identifies cellular activation patterns in systemic lupus erythematosus . PLoS One 2009 ; 4 : e6098 . 10.1371/journal.pone.0006098 PMC2699551 19568420",
+   "doi": "10.1371/journal.pone.0006098"
+  },
+  {
+   "id": "ref79",
+   "text": "79. Shen-Orr SS , Tibshirani R , Khatri P et al . Cell type-specific gene expression differences in complex tissues . Nat Methods 2010 ; 7 : 287 – 9 . 10.1038/nmeth.1439 PMC3699332 20208531",
+   "doi": "10.1038/nmeth.1439"
+  },
+  {
+   "id": "ref80",
+   "text": "80. Hoek KL , Samir P , Howard LM et al . A cell-based systems biology assessment of human blood to monitor immune responses after influenza vaccination . PLoS One 2015 ; 10 : e0118528 . 10.1371/journal.pone.0118528 PMC4338067 25706537",
+   "doi": "10.1371/journal.pone.0118528"
+  },
+  {
+   "id": "ref81",
+   "text": "81. Shannon CP , Balshaw R , Chen V et al . Enumerateblood–an R package to estimate the cellular composition of whole blood from Affymetrix gene ST gene expression profiles . BMC Genomics 2017 ; 18 : 43 . 10.1186/s12864-016-3460-1 PMC5219701 28061752",
+   "doi": "10.1186/s12864-016-3460-1"
+  },
+  {
+   "id": "ref82",
+   "text": "82. Monaco G , Lee B , Weili X et al . RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types . Cell Rep 2019 ; 26 : 1627 – 40 . 10.1016/j.celrep.2019.01.041 PMC6367568 30726743",
+   "doi": "10.1016/j.celrep.2019.01.041"
+  },
+  {
+   "id": "ref83",
+   "text": "83. Tsang JS , Schwartzberg PL , Kotliarov Y et al . Global analyses of human immune variation reveal baseline predictors of postvaccination responses . Cell 2014 ; 157 : 499 – 513 . 10.1016/j.cell.2014.03.031 PMC4139290 24725414",
+   "doi": "10.1016/j.cell.2014.03.031"
+  },
+  {
+   "id": "ref84",
+   "text": "84. Wu SZ , Al-Eryani G , Roden DL et al . A single-cell and spatially resolved atlas of human breast cancers . Nat Genet 2021 ; 53 : 1334 – 47 . 10.1038/s41588-021-00911-1 PMC9044823 34493872",
+   "doi": "10.1038/s41588-021-00911-1"
+  },
+  {
+   "id": "ref85",
+   "text": "85. Cobos FA , Alquicira-Hernandez J , Powell JE et al . Benchmarking of cell type deconvolution pipelines for transcriptomics data . Nat Commun 2020 ; 11 : 1 – 14 . 10.1038/s41467-020-19015-1 PMC7648640 33159064",
+   "doi": "10.1038/s41467-020-19015-1"
+  },
+  {
+   "id": "ref86",
+   "text": "86. Li M , Yuqing S , Tang Y et al . Evaluating deconvolution methods using real bulk RNA-expression data for robust prognostic insights across cancer types . Genome Biol 2026 ; 27 : 38 . 10.1186/s13059-026-03942-1 PMC12906006 41566530",
+   "doi": "10.1186/s13059-026-03942-1"
+  },
+  {
+   "id": "ref87",
+   "text": "87. Maden SK , Kwon SH , Huuki-Myers L et al . Challenges and opportunities to computationally deconvolve heterogeneous tissue with varying cell sizes using single-cell RNA-sequencing datasets . Genome Biol 2023 ; 24 : 288 . 10.1186/s13059-023-03123-4 PMC10722720 38098055",
+   "doi": "10.1186/s13059-023-03123-4"
+  },
+  {
+   "id": "ref88",
+   "text": "88. Ivich A , Davidson NR , Grieshober L et al . Missing cell types in single-cell references impact deconvolution of bulk data but are detectable . Genome Biol 2025 ; 26 : 86 . 10.1186/s13059-025-03506-9 PMC11974051 40197327",
+   "doi": "10.1186/s13059-025-03506-9"
+  },
+  {
+   "id": "ref89",
+   "text": "89. Luo S , Zhu M , Lin L et al . DECA: harnessing interpretable transformer model for cellular deconvolution of chromatin accessibility profile . Brief Bioinform 2025 ; 26 : bbaf069 . 10.1093/bib/bbaf069 PMC11847511 39987573",
+   "doi": "10.1093/bib/bbaf069"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026092608232516900_ref1",
+   "doi": "10.1158/0008-5472.can-17-0307",
+   "author": "Li",
+   "year": "2017",
+   "title": "TIMER: a web server for comprehensive analysis of tumor-infiltrating immune cells",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026092608232516900_ref2",
+   "doi": "10.1016/j.cell.2014.12.033",
+   "author": "Rooney",
+   "year": "2015",
+   "title": "Molecular and genetic properties of tumors associated with local immune cytolytic activity",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026092608232516900_ref3",
+   "doi": "10.1038/nm.3909",
+   "author": "Gentles",
+   "year": "2015",
+   "title": "The prognostic landscape of genes and infiltrating immune cells across human cancers",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026092608232516900_ref4",
+   "doi": "10.1136/jclinpath-2011-200355",
+   "author": "Mahmoud",
+   "year": "2012",
+   "title": "Tumour-infiltrating macrophages and clinical outcome in breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026092608232516900_ref5",
+   "doi": "10.1186/s13059-020-02048-6",
+   "author": "Denisenko",
+   "year": "2020",
+   "title": "Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026092608232516900_ref6",
+   "doi": "10.1093/bib/bbaa190",
+   "author": "Nguyen",
+   "year": "2021",
+   "title": "A comprehensive survey of regulatory network inference methods using single-cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026092608232516900_ref7",
+   "doi": "10.1038/s41586-018-0024-3",
+   "author": "Roerink",
+   "year": "2018",
+   "title": "Intra-tumour diversification in colorectal cancer at the single-cell level",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026092608232516900_ref8",
+   "doi": "10.1126/science.1254257",
+   "author": "Patel",
+   "year": "2014",
+   "title": "Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026092608232516900_ref9",
+   "doi": "10.1016/j.cell.2017.10.044",
+   "author": "Puram",
+   "year": "2017",
+   "title": "Single-cell transcriptomic analysis of primary and metastatic tumor ecosystems in head and neck cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026092608232516900_ref10",
+   "doi": "10.1186/s13059-016-1028-7",
+   "author": "Li",
+   "year": "2016",
+   "title": "Comprehensive analyses of tumor immunity: implications for cancer immunotherapy",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026092608232516900_ref11",
+   "doi": "10.1093/bib/bbac435",
+   "author": "Maghsoudi",
+   "year": "2022",
+   "title": "A comprehensive survey of the approaches for pathway analysis using multi-omics data integration",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026092608232516900_ref12",
+   "doi": "10.1126/science.abf3041",
+   "author": "Yazar",
+   "year": "2022",
+   "title": "Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026092608232516900_ref13",
+   "doi": "10.1126/science.abf1970",
+   "author": "Perez",
+   "year": "2022",
+   "title": "Single-cell RNA-seq reveals cell type-specific molecular and genetic associations to lupus",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026092608232516900_ref14",
+   "doi": "10.1016/j.cell.2023.08.039",
+   "author": "Mathys",
+   "year": "2023",
+   "title": "Single-cell atlas reveals correlates of high cognitive function, dementia, and resilience to Alzheimer’s disease pathology",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026092608232516900_ref15",
+   "doi": "10.1038/s41467-021-21312-2",
+   "author": "Tran",
+   "year": "2021",
+   "title": "Fast and precise single-cell data analysis using hierarchical autoencoder",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026092608232516900_ref16",
+   "doi": "10.1093/nar/gkae267",
+   "author": "Nguyen",
+   "year": "2024",
+   "title": "Fourteen years of cellular deconvolution: methodology, applications, technical evaluation and outstanding challenges",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026092608232516900_ref17",
+   "doi": "10.1056/nejmp1607591",
+   "author": "Grossman",
+   "year": "2016",
+   "title": "Toward a shared vision for cancer genomic data",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026092608232516900_ref18",
+   "doi": "10.1093/nar/30.1.207",
+   "author": "Edgar",
+   "year": "2002",
+   "title": "Gene expression omnibus: NCBI gene expression and hybridization array data repository",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026092608232516900_ref19",
+   "doi": "10.1093/nar/gks1193",
+   "author": "Barrett",
+   "year": "2013",
+   "title": "NCBI GEO: archive for functional genomics data sets—update",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026092608232516900_ref20",
+   "doi": "10.1093/nar/gkg091",
+   "author": "Brazma",
+   "year": "2003",
+   "title": "ArrayExpress—a public repository for microarray gene expression data at the EBI",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026092608232516900_ref21",
+   "doi": "10.1093/nar/gks1174",
+   "author": "Rustici",
+   "year": "2013",
+   "title": "ArrayExpress update–trends in database growth and links to data analysis tools",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026092608232516900_ref22",
+   "doi": "10.1038/s41467-019-09990-5",
+   "author": "Zaitsev",
+   "year": "2019",
+   "title": "Complete deconvolution of cellular mixtures based on linearity of transcriptional signatures",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026092608232516900_ref23",
+   "doi": "10.1093/bioinformatics/btaa205",
+   "author": "Chen",
+   "year": "2020",
+   "title": "debCAM: a bioconductor R package for fully unsupervised deconvolution of complex tissues",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026092608232516900_ref24",
+   "doi": "10.1186/s13059-019-1778-0",
+   "author": "Li",
+   "year": "2019",
+   "title": "TOAST: improving reference-free cell composition estimation by cross-cell type differential analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026092608232516900_ref25",
+   "doi": "10.1093/bioinformatics/btaa184",
+   "author": "Li",
+   "year": "2020",
+   "title": "Robust partial reference-free cell composition estimation from tissue expression",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026092608232516900_ref26",
+   "doi": "10.1214/17-aoas1123",
+   "author": "Xie",
+   "year": "2018",
+   "title": "BayCount: a Bayesian decomposition method for inferring tumor heterogeneity using RNA-Seq counts",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026092608232516900_ref27",
+   "doi": "10.1038/nmeth.3809",
+   "author": "Rahmani",
+   "year": "2016",
+   "title": "Sparse PCA corrects for cell type heterogeneity in epigenome-wide association studies",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026092608232516900_ref28",
+   "doi": "10.1186/s12859-018-2442-5",
+   "author": "Dimitrakopoulou",
+   "year": "2018",
+   "title": "Deblender: a semi-/unsupervised multi-operational computational method for complete deconvolution of expression data from heterogeneous samples",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026092608232516900_ref29",
+   "doi": "10.1186/s13059-016-1070-5",
+   "author": "Becht",
+   "year": "2016",
+   "title": "Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026092608232516900_ref30",
+   "doi": "10.1186/1471-2105-14-89",
+   "author": "Zhong",
+   "year": "2013",
+   "title": "Digital sorting of complex tissues for cell type-specific gene expression profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026092608232516900_ref31",
+   "doi": "10.3389/fgene.2020.00392",
+   "author": "Li",
+   "year": "2020",
+   "title": "DeconPeaker, a deconvolution model to identify cell types based on chromatin accessibility in ATAC-Seq data of mixture samples",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026092608232516900_ref32",
+   "doi": "10.1038/s41467-020-15816-6",
+   "author": "Jew",
+   "year": "2020",
+   "title": "Accurate estimation of cell composition in bulk expression through robust integration of single-cell information",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026092608232516900_ref33",
+   "doi": "10.1038/s42003-020-01146-2",
+   "author": "Arneson",
+   "year": "2020",
+   "title": "MethylResolver–a method for deconvoluting bulk DNA methylation profiles into known and unknown cell contents",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026092608232516900_ref34",
+   "doi": "10.1371/journal.pcbi.1006976",
+   "author": "Hao",
+   "year": "2019",
+   "title": "Fast and robust deconvolution of tumor infiltrating lymphocyte from expression profiles using least trimmed squares",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026092608232516900_ref35",
+   "doi": "10.1186/s13073-019-0638-6",
+   "author": "Finotello",
+   "year": "2019",
+   "title": "Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026092608232516900_ref36",
+   "doi": "10.1093/bioinformatics/btt090",
+   "author": "Gong",
+   "year": "2013",
+   "title": "DeconRNASeq: a statistical framework for deconvolution of heterogeneous tissue samples based on mRNA-Seq data",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026092608232516900_ref37",
+   "doi": "10.1038/s41467-018-08023-x",
+   "author": "Wang",
+   "year": "2019",
+   "title": "Bulk tissue cell type deconvolution with multi-subject single-cell expression reference",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026092608232516900_ref38",
+   "doi": "10.1038/s41467-019-10802-z",
+   "author": "Tsoucas",
+   "year": "2019",
+   "title": "Accurate estimation of cell-type composition from gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026092608232516900_ref39",
+   "doi": "10.1186/s13059-021-02362-7",
+   "author": "Dong",
+   "year": "2021",
+   "title": "SpatialDWLS: accurate deconvolution of spatial transcriptomic data",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026092608232516900_ref40",
+   "doi": "10.1186/s12864-020-06888-1",
+   "author": "Li",
+   "year": "2020",
+   "title": "A deconvolution method and its application in analyzing the cellular fractions in acute myeloid leukemia samples",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026092608232516900_ref41",
+   "doi": "10.7554/elife.26476",
+   "author": "Racle",
+   "year": "2017",
+   "title": "Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026092608232516900_ref42",
+   "doi": "10.1038/nmeth.3337",
+   "author": "Newman",
+   "year": "2015",
+   "title": "Robust enumeration of cell subsets from tissue expression profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026092608232516900_ref43",
+   "doi": "10.1093/bib/bbab362",
+   "author": "Zhang",
+   "year": "2022",
+   "title": "ARIC: accurate and robust inference of cell type proportions from bulk gene expression or DNA methylation data",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026092608232516900_ref44",
+   "doi": "10.1016/j.cels.2021.05.006",
+   "author": "Aliee",
+   "year": "2021",
+   "title": "AutoGeneS: automatic gene selection using multi-objective optimization for RNA-seq deconvolution",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026092608232516900_ref45",
+   "doi": "10.1038/s41592-019-0355-5",
+   "author": "Frishberg",
+   "year": "2019",
+   "title": "Cell composition analysis of bulk genomics using single-cell data",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026092608232516900_ref46",
+   "doi": "10.1093/bib/bbaa317",
+   "author": "Fernández",
+   "year": "2021",
+   "title": "Unveiling the immune infiltrate modulation in cancer and response to immunotherapy by MIXTURE-aAn enhanced deconvolution method",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026092608232516900_ref47",
+   "doi": "10.1038/s41587-019-0114-2",
+   "author": "Newman",
+   "year": "2019",
+   "title": "Determining cell type abundance and expression from bulk tissues with digital cytometry",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026092608232516900_ref48",
+   "doi": "10.1093/gigascience/giab002",
+   "author": "Nadel",
+   "year": "2021",
+   "title": "The gene expression deconvolution interactive tool (GEDIT): accurate cell type quantification from gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026092608232516900_ref49",
+   "doi": "",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Single-cell transcriptomic-informed deconvolution of bulk data identifies immune checkpoint blockade resistance in urothelial cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "2026092608232516900_ref50",
+   "doi": "10.1186/s12859-023-05476-w",
+   "author": "O’Neill",
+   "year": "2023",
+   "title": "Bulk brain tissue cell-type deconvolution with bias correction for single-nuclei RNA sequencing data using DeTREM",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "2026092608232516900_ref51",
+   "doi": "10.1093/bioinformatics/btaf455",
+   "author": "Nozari",
+   "year": "2025",
+   "title": "Harp: data harmonization for computational tissue deconvolution across diverse transcriptomics platforms",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "2026092608232516900_ref52",
+   "doi": "10.1038/s41467-025-56623-1",
+   "author": "Songjian",
+   "year": "2025",
+   "title": "Transcriptome size matters for single-cell RNA-seq normalization and bulk deconvolution",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "2026092608232516900_ref53",
+   "doi": "10.1101/gr.272344.120",
+   "author": "Erdmann-Pham",
+   "year": "2021",
+   "title": "Likelihood-based deconvolution of bulk gene expression data using single-cell references",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "2026092608232516900_ref54",
+   "doi": "10.1016/j.isci.2018.10.028",
+   "author": "Wang",
+   "year": "2018",
+   "title": "Transcriptome deconvolution of heterogeneous tumor samples with immune infiltration",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "2026092608232516900_ref55",
+   "doi": "10.1214/20-aoas1376",
+   "author": "Tai",
+   "year": "2021",
+   "title": "BayICE: a Bayesian hierarchical model for semireference-based deconvolution of bulk transcriptomic data",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "2026092608232516900_ref56",
+   "doi": "10.1038/s43018-022-00356-3",
+   "author": "Chu",
+   "year": "2022",
+   "title": "Cell type and gene expression deconvolution with BayesPrism enables Bayesian integrative analysis across bulk and single-cell RNA sequencing in oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "2026092608232516900_ref57",
+   "doi": "10.1186/s13059-025-03765-6",
+   "author": "Huang",
+   "year": "2025",
+   "title": "BLEND: probabilistic cellular deconvolution with individualized single-cell reference integration",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "2026092608232516900_ref58",
+   "doi": "10.1093/bib/bbaf711",
+   "author": "Cheng",
+   "year": "2026",
+   "title": "UBD: incorporating uncertainty in cell type proportion estimates from bulk samples to infer cell-type-specific profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "2026092608232516900_ref59",
+   "doi": "10.3389/fgene.2019.00978",
+   "author": "Torroja",
+   "year": "2019",
+   "title": "Digitaldlsorter: deep-learning on scRNA-Seq to deconvolute gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "2026092608232516900_ref60",
+   "doi": "10.1016/j.patter.2022.100440",
+   "author": "Lin",
+   "year": "2022",
+   "title": "DAISM-DNNXMBD: highly accurate cell type proportion estimation with in silico data augmentation and deep neural networks",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "2026092608232516900_ref61",
+   "doi": "10.1126/sciadv.aba2619",
+   "author": "Menden",
+   "year": "2020",
+   "title": "Deep learning-based cell composition analysis from tissue expression profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "2026092608232516900_ref62",
+   "doi": "10.1038/s41467-022-34550-9",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Deep autoencoder for interpretable tissue-adaptive deconvolution and cell-type-specific gene analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "2026092608232516900_ref63",
+   "doi": "10.1038/s41592-026-03007-y",
+   "author": "Zhao",
+   "year": "2026",
+   "title": "DECODE: deep learning-based common deconvolution framework for various omics data",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "2026092608232516900_ref64",
+   "doi": "10.1002/advs.202306329",
+   "author": "Guo",
+   "year": "2024",
+   "title": "Highly accurate estimation of cell type abundance in bulk tissues based on single-cell reference and domain adaptive matching",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "2026092608232516900_ref65",
+   "doi": "",
+   "author": "Yang",
+   "year": "2025",
+   "title": "OmicsTweezer: a distribution-independent cell deconvolution model for multi-omics data",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "2026092608232516900_ref66",
+   "doi": "10.1038/s41598-024-54798-z",
+   "author": "Nishikawa",
+   "year": "2024",
+   "title": "New generative methods for single-cell transcriptome data in bulk RNA sequence deconvolution",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "2026092608232516900_ref67",
+   "doi": "10.1371/journal.pcbi.1014101",
+   "author": "Zhu",
+   "year": "2026",
+   "title": "Deconvolving cell-type-specific gene expression profiles from bulk RNA-seq samples",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "2026092608232516900_ref68",
+   "doi": "10.3390/biology14091150",
+   "author": "Liu",
+   "year": "2025",
+   "title": "A transformer-based deep diffusion model for bulk RNA-Seq deconvolution",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "2026092608232516900_ref69",
+   "doi": "10.1093/bioinformatics/btab457",
+   "author": "Bayat",
+   "year": "2021",
+   "title": "VSS: variance-stabilized signals for sequencing-based genomic signals",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "2026092608232516900_ref70",
+   "doi": "10.1145/279232.279236",
+   "author": "Zhu",
+   "year": "1997",
+   "title": "Algorithm 778: L-BFGS-B: fortran subroutines for large-scale bound-constrained optimization",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "2026092608232516900_ref71",
+   "doi": "10.1093/bib/bbaf388",
+   "author": "Wolfram-Schauerte",
+   "year": "2025",
+   "title": "Approaching the holistic transcriptome—convolution and deconvolution in transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "2026092608232516900_ref72",
+   "doi": "10.1101/gr.256735.119",
+   "author": "Farahbod",
+   "year": "2020",
+   "title": "Untangling the effects of cellular composition on coexpression analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "2026092608232516900_ref73",
+   "doi": "10.1093/nar/gkae1142",
+   "author": "CZI Cell Science Program",
+   "year": "2025",
+   "title": "CZ CELLxGENE discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data",
+   "unstructured": ""
+  },
+  {
+   "n": 74,
+   "key": "2026092608232516900_ref74",
+   "doi": "10.1093/nar/gkv007",
+   "author": "Ritchie",
+   "year": "2015",
+   "title": "Limma powers differential expression analyses for RNA-sequencing and microarray studies",
+   "unstructured": ""
+  },
+  {
+   "n": 75,
+   "key": "2026092608232516900_ref75",
+   "doi": "10.1093/bioinformatics/btp616",
+   "author": "Robinson",
+   "year": "2010",
+   "title": "edgeR: a Bioconductor package for differential expression analysis of digital gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 76,
+   "key": "2026092608232516900_ref76",
+   "doi": "10.1038/s42003-021-02739-1",
+   "author": "Yang",
+   "year": "2021",
+   "title": "AdRoit is an accurate and robust method to infer complex transcriptome composition",
+   "unstructured": ""
+  },
+  {
+   "n": 77,
+   "key": "2026092608232516900_ref77",
+   "doi": "10.1038/s41467-024-50618-0",
+   "author": "White",
+   "year": "2024",
+   "title": "Gentles, and tumor deconvolution DREAM challenge consortium. Community assessment of methods to deconvolve cellular composition from bulk gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 78,
+   "key": "2026092608232516900_ref78",
+   "doi": "10.1371/journal.pone.0006098",
+   "author": "Abbas",
+   "year": "2009",
+   "title": "Deconvolution of blood microarray data identifies cellular activation patterns in systemic lupus erythematosus",
+   "unstructured": ""
+  },
+  {
+   "n": 79,
+   "key": "2026092608232516900_ref79",
+   "doi": "10.1038/nmeth.1439",
+   "author": "Shen-Orr",
+   "year": "2010",
+   "title": "Cell type-specific gene expression differences in complex tissues",
+   "unstructured": ""
+  },
+  {
+   "n": 80,
+   "key": "2026092608232516900_ref80",
+   "doi": "10.1371/journal.pone.0118528",
+   "author": "Hoek",
+   "year": "2015",
+   "title": "A cell-based systems biology assessment of human blood to monitor immune responses after influenza vaccination",
+   "unstructured": ""
+  },
+  {
+   "n": 81,
+   "key": "2026092608232516900_ref81",
+   "doi": "10.1186/s12864-016-3460-1",
+   "author": "Shannon",
+   "year": "2017",
+   "title": "Enumerateblood–an R package to estimate the cellular composition of whole blood from Affymetrix gene ST gene expression profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 82,
+   "key": "2026092608232516900_ref82",
+   "doi": "10.1016/j.celrep.2019.01.041",
+   "author": "Monaco",
+   "year": "2019",
+   "title": "RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types",
+   "unstructured": ""
+  },
+  {
+   "n": 83,
+   "key": "2026092608232516900_ref83",
+   "doi": "10.1016/j.cell.2014.03.031",
+   "author": "Tsang",
+   "year": "2014",
+   "title": "Global analyses of human immune variation reveal baseline predictors of postvaccination responses",
+   "unstructured": ""
+  },
+  {
+   "n": 84,
+   "key": "2026092608232516900_ref84",
+   "doi": "10.1038/s41588-021-00911-1",
+   "author": "Wu",
+   "year": "2021",
+   "title": "A single-cell and spatially resolved atlas of human breast cancers",
+   "unstructured": ""
+  },
+  {
+   "n": 85,
+   "key": "2026092608232516900_ref85",
+   "doi": "10.1038/s41467-020-20288-9",
+   "author": "Cobos",
+   "year": "2020",
+   "title": "Benchmarking of cell type deconvolution pipelines for transcriptomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 86,
+   "key": "2026092608232516900_ref86",
+   "doi": "10.1186/s13059-026-03942-1",
+   "author": "Li",
+   "year": "2026",
+   "title": "Evaluating deconvolution methods using real bulk RNA-expression data for robust prognostic insights across cancer types",
+   "unstructured": ""
+  },
+  {
+   "n": 87,
+   "key": "2026092608232516900_ref87",
+   "doi": "10.1186/s13059-023-03123-4",
+   "author": "Maden",
+   "year": "2023",
+   "title": "Challenges and opportunities to computationally deconvolve heterogeneous tissue with varying cell sizes using single-cell RNA-sequencing datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 88,
+   "key": "2026092608232516900_ref88",
+   "doi": "10.1186/s13059-025-03506-9",
+   "author": "Ivich",
+   "year": "2025",
+   "title": "Missing cell types in single-cell references impact deconvolution of bulk data but are detectable",
+   "unstructured": ""
+  },
+  {
+   "n": 89,
+   "key": "2026092608232516900_ref89",
+   "doi": "10.1093/bib/bbaf069",
+   "author": "Luo",
+   "year": "2025",
+   "title": "DECA: harnessing interpretable transformer model for cellular deconvolution of chromatin accessibility profile",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2114104545",
+   "doi": "10.1093/bioinformatics/btp616",
+   "title": "edgeR: a Bioconductor package for differential expression analysis of digital gene expression data",
+   "year": 2009,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mark D. Robinson",
+    "Davis James McCarthy",
+    "Gordon K. Smyth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2146512944",
+   "doi": "10.1093/nar/gkv007",
+   "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthew E. Ritchie",
+    "Belinda Phipson",
+    "Di Wu",
+    "Yifang Hu",
+    "Charity W. Law",
+    "Wei Shi",
+    "Gordon K. Smyth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2020541351",
+   "doi": "10.1093/nar/30.1.207",
+   "title": "Gene Expression Omnibus: NCBI gene expression and hybridization array data repository",
+   "year": 2002,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ron Edgar",
+    "Michael Domrachev",
+    "Alex E. Lash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1985987855",
+   "doi": "10.1038/nmeth.3337",
+   "title": "Robust enumeration of cell subsets from tissue expression profiles",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron M. Newman",
+    "Chih Long Liu",
+    "Michael R. Green",
+    "Andrew J. Gentles",
+    "Weiguo Feng",
+    "Yue Xu",
+    "Chuong D. Hoang",
+    "Maximilian Diehn",
+    "Ash A. Alizadeh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118258530",
+   "doi": "10.1093/nar/gks1193",
+   "title": "NCBI GEO: archive for functional genomics data sets—update",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tanya Barrett",
+    "Stephen E. Wilhite",
+    "Pierre Ledoux",
+    "Carlos C. Evangelista",
+    "Irene F. Kim",
+    "Maxim Tomashevsky",
+    "Kimberly A. Marshall",
+    "Katherine H. Phillippy",
+    "Patti M. Sherman",
+    "Michelle Holko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765224588",
+   "doi": "10.1158/0008-5472.can-17-0307",
+   "title": "TIMER: A Web Server for Comprehensive Analysis of Tumor-Infiltrating Immune Cells",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Taiwen Li",
+    "Jing‐Yu Fan",
+    "Binbin Wang",
+    "Nicole C. Traugh",
+    "Qianming Chen",
+    "Jun S. Liu",
+    "Bo Li",
+    "Xiaole Shirley Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1792532087",
+   "doi": "10.1126/science.1254257",
+   "title": "Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anoop P. Patel",
+    "Itay Tirosh",
+    "John J. Trombetta",
+    "Alex K. Shalek",
+    "Shawn M. Gillespie",
+    "Hiroaki Wakimoto",
+    "Daniel P. Cahill",
+    "Brian Vala Nahed",
+    "William T. Curry",
+    "Robert L. Martuza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2942610007",
+   "doi": "10.1038/s41587-019-0114-2",
+   "title": "Determining cell type abundance and expression from bulk tissues with digital cytometry",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron M. Newman",
+    "Chloé Beate Steen",
+    "Chih Long Liu",
+    "Andrew J. Gentles",
+    "Arka Sen Chaudhuri",
+    "Florian Scherer",
+    "Michael Siavash Khodadoust",
+    "Mohammad Shahrokh Esfahani",
+    "Bogdan A. Luca",
+    "David F. Steiner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005126631",
+   "doi": "10.1145/279232.279236",
+   "title": "Algorithm 778: L-BFGS-B",
+   "year": 1997,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ciyou Zhu",
+    "Richard H. Byrd",
+    "Peihuang Lu",
+    "Jorge M. Nocedal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028433016",
+   "doi": "10.1016/j.cell.2014.12.033",
+   "title": "Molecular and Genetic Properties of Tumors Associated with Local Immune Cytolytic Activity",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael S. Rooney",
+    "Sachet Ashok Shukla",
+    "Catherine J. Wu",
+    "Gad A. Getz",
+    "Nir Hacohen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2533508881",
+   "doi": "10.1186/s13059-016-1070-5",
+   "title": "Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Étienne Becht",
+    "Nicolás A. Giraldo",
+    "Laetitia Lacroix",
+    "Bénédicte Buttard",
+    "Nabila Elarouci",
+    "Florent Petitprez",
+    "Janick Sèlves",
+    "Pierre Laurent‐Puig",
+    "Catherine Sautès‐Fridman",
+    "Wolf H. Fridman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1107917109",
+   "doi": "10.1038/nm.3909",
+   "title": "The prognostic landscape of genes and infiltrating immune cells across human cancers",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew J. Gentles",
+    "Aaron M. Newman",
+    "Chih Long Liu",
+    "Scott Victor Bratman",
+    "Weiguo Feng",
+    "Dongkyoon Kim",
+    "Viswam S. Nair",
+    "Yue Xu",
+    "Amanda Khuong",
+    "Chuong D. Hoang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2771542157",
+   "doi": "10.1016/j.cell.2017.10.044",
+   "title": "Single-Cell Transcriptomic Analysis of Primary and Metastatic Tumor Ecosystems in Head and Neck Cancer",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sidharth V. Puram",
+    "Itay Tirosh",
+    "Anuraag S. Parikh",
+    "Anoop P. Patel",
+    "Keren Yizhak",
+    "Shawn M. Gillespie",
+    "Christopher Rodman",
+    "Christina L. Luo",
+    "Edmund A. Mroz",
+    "Kevin S. Emerick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2507880739",
+   "doi": "10.1186/s13059-016-1028-7",
+   "title": "Comprehensive analyses of tumor immunity: implications for cancer immunotherapy",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bo Li",
+    "Eric Allan Severson",
+    "Jean‐Christophe Pignon",
+    "Haoquan Zhao",
+    "Taiwen Li",
+    "Jesse S. S. Novak",
+    "Peng Jiang",
+    "Hui Shen",
+    "Jon Christopher Aster",
+    "Scott J. Rodig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2521492299",
+   "doi": "10.1056/nejmp1607591",
+   "title": "Toward a Shared Vision for Cancer Genomic Data",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Robert L. Grossman",
+    "Allison P. Heath",
+    "Vincent Ferretti",
+    "Harold E. Varmus",
+    "Douglas R. Lowy",
+    "Warren Alden Kibbe",
+    "Louis M. Staudt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947554843",
+   "doi": "10.1186/s13073-019-0638-6",
+   "title": "Molecular and pharmacological modulators of the tumor immune contexture revealed by deconvolution of RNA-seq data",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francesca Finotello",
+    "Clemens Mayer",
+    "Christina Plattner",
+    "Gerhard Thomas Laschober",
+    "Dietmar Rieder",
+    "Hubert Hackl",
+    "Anne Krogsdam",
+    "Zuzana Loncová",
+    "Wilfried Posch",
+    "Doris Wilflingseder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2600132724",
+   "doi": "10.7554/elife.26476",
+   "title": "Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Julien Racle",
+    "Kaat de Jonge",
+    "Petra Baumgaertner",
+    "Daniel E. Speiser",
+    "David Gfeller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911922390",
+   "doi": "10.1016/j.celrep.2019.01.041",
+   "title": "RNA-Seq Signatures Normalized by mRNA Abundance Allow Absolute Deconvolution of Human Immune Cell Types",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gianni Monaco",
+    "Bernett Teck Kwong Lee",
+    "Weili Xu",
+    "Seri Mustafah",
+    "You Yi Hwang",
+    "Christophe Carré",
+    "Nicolas Burdin",
+    "Lucian Visan",
+    "Michele Ceccarelli",
+    "Michael Poidinger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952240309",
+   "doi": "10.1038/s41467-018-08023-x",
+   "title": "Bulk tissue cell type deconvolution with multi-subject single-cell expression reference",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuran Wang",
+    "Jihwan Park",
+    "Katalin Suszták",
+    "Nancy Ruonan Zhang",
+    "Mingyao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030739213",
+   "doi": "10.1186/s13059-020-02048-6",
+   "title": "Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elena Denisenko",
+    "Belinda B. Guo",
+    "Matthew E. Jones",
+    "Rui Hou",
+    "Leanne de Kock",
+    "Timo Lassmann",
+    "Daniel Poppe",
+    "Olivier Clément",
+    "Rebecca K. Simmons",
+    "Ryan Lister"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2798041799",
+   "doi": "10.1038/s41586-018-0024-3",
+   "title": "Intra-tumour diversification in colorectal cancer at the single-cell level",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sophie F. Roerink",
+    "Nobuo Sasaki",
+    "Henry Lee-Six",
+    "Matthew D. Young",
+    "Ludmil B. Alexandrov",
+    "Sam Behjati",
+    "Thomas J. Mitchell",
+    "Sebastian Großmann",
+    "Howard W. Lightfoot",
+    "David A. Egan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155388222",
+   "doi": "10.1038/nmeth.1439",
+   "title": "Cell type–specific gene expression differences in complex tissues",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shai S. Shen-Orr",
+    "Robert John Tibshirani",
+    "Purvesh Khatri",
+    "Dale L. Bodian",
+    "Frank Staedtler",
+    "Nicholas M Perry",
+    "Trevor J. Hastie",
+    "Minnie Sarwal",
+    "Mark M. Davis",
+    "Atul Janardhan Butte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3096486123",
+   "doi": "10.1038/s41467-020-19015-1",
+   "title": "Benchmarking of cell type deconvolution pipelines for transcriptomics data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francisco Avila Cobos",
+    "José Alquicira-Hernández",
+    "Joseph E. Powell",
+    "Pieter Mestdagh",
+    "Katleen De Preter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3019556496",
+   "doi": "10.1038/s41467-020-15816-6",
+   "title": "Accurate estimation of cell composition in bulk expression through robust integration of single-cell information",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brandon Jew",
+    "Marcus Alvarez",
+    "Elior Rahmani",
+    "Zong Miao",
+    "Arthur Ko",
+    "Kristina M. Garske",
+    "Jae Hoon Sul",
+    "Kirsi Hannele Pietiläinen",
+    "Päivi Pajukanta",
+    "Eran Halperin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160395304",
+   "doi": "10.1016/j.cell.2014.03.031",
+   "title": "Global Analyses of Human Immune Variation Reveal Baseline Predictors of Postvaccination Responses",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "John S. Tsang",
+    "Pamela L. Schwartzberg",
+    "Yuri Kotliarov",
+    "Angélique Biancotto",
+    "Zhi Xie",
+    "Ronald N. Germain",
+    "Ena Wang",
+    "Matthew J. Olnes",
+    "Manikandan Narayanan",
+    "Hana Golding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028426093",
+   "doi": "10.1371/journal.pone.0006098",
+   "title": "Deconvolution of Blood Microarray Data Identifies Cellular Activation Patterns in Systemic Lupus Erythematosus",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alexander R. Abbas",
+    "Kristen Wolslegel",
+    "Dhaya Seshasayee",
+    "Zora D. Modrusan",
+    "Hilary F. Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2094953050",
+   "doi": "10.1093/nar/gks1174",
+   "title": "ArrayExpress update—trends in database growth and links to data analysis tools",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gabriella Rustici",
+    "Nikolay N. Kolesnikov",
+    "Marco Brandizi",
+    "Tony Burdett",
+    "Miroslaw Dylag",
+    "Ibrahim Emam",
+    "Anna Farne",
+    "Emma Hastings",
+    "Jon C. Ison",
+    "Maria Keays"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2120206884",
+   "doi": "10.1136/jclinpath-2011-200355",
+   "title": "Tumour-infiltrating macrophages and clinical outcome in breast cancer",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sahar Mahmoud",
+    "A H S Lee",
+    "Emma C. Paish",
+    "R. Douglas Macmillan",
+    "Ian Ogilvie Ellis",
+    "Andrew R. Green"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2158549544",
+   "doi": "10.1093/bioinformatics/btt090",
+   "title": "DeconRNASeq: a statistical framework for deconvolution of heterogeneous tissue samples based on mRNA-Seq data",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ting Gong",
+    "Joseph D. Szustakowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953866345",
+   "doi": "10.1038/s41467-019-10802-z",
+   "title": "Accurate estimation of cell-type composition from gene expression data",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daphne M. Tsoucas",
+    "Rui Dong",
+    "Haide Chen",
+    "Qian Zhu",
+    "Guoji Guo",
+    "Guo‐Cheng Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3044352330",
+   "doi": "10.1126/sciadv.aba2619",
+   "title": "Deep learning–based cell composition analysis from tissue expression profiles",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kevin Menden",
+    "Matteo Marouf",
+    "Sergio Oller",
+    "Anupriya Dalmia",
+    "Daniel Sumner Magruder",
+    "Karin Kloiber",
+    "Peter Heutink",
+    "Stefan Bonn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2309685155",
+   "doi": "10.1038/nmeth.3809",
+   "title": "Sparse PCA corrects for cell type heterogeneity in epigenome-wide association studies",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elior Rahmani",
+    "Noah A. Zaitlen",
+    "Yael Baran",
+    "Celeste S. Eng",
+    "Donglei Hu",
+    "Joshua Galanter",
+    "Sam S. Oh",
+    "Esteban G. Burchard",
+    "Eleazar Eskin",
+    "James Y. Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2090384073",
+   "doi": "10.1186/1471-2105-14-89",
+   "title": "Digital sorting of complex tissues for cell type-specific gene expression profiles",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "義夫 田中",
+    "Ying‐Wooi Wan",
+    "Kaifang Pang",
+    "Lionel M.L. Chow",
+    "Zhandong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093153369",
+   "doi": "10.1093/bib/bbaa190",
+   "title": "A comprehensive survey of regulatory network inference methods using single cell RNA sequencing data",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hung Nguyen",
+    "Duc Tran",
+    "Bang Tran",
+    "Bahadir A. Pehlivan",
+    "Tin Chi Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2945415170",
+   "doi": "10.1038/s41467-019-09990-5",
+   "title": "Complete deconvolution of cellular mixtures based on linearity of transcriptional signatures",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Konstantin Zaitsev",
+    "Monika Bambousková",
+    "Amanda Swain",
+    "Maxim N. Artyomov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2921330004",
+   "doi": "10.1038/s41592-019-0355-5",
+   "title": "Cell composition analysis of bulk genomics using single-cell data",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amit Frishberg",
+    "Naama Peshes‐Yaloz",
+    "Ofir Cohn",
+    "Diana C. Rosentul",
+    "Yael Steuerman",
+    "Liran Valadarsky",
+    "Gal Yankovitz",
+    "Michal Mandelboim",
+    "Fuad A. Iraqi",
+    "Ido Amit"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2953365463",
+   "doi": "10.1371/journal.pcbi.1006976",
+   "title": "Fast and robust deconvolution of tumor infiltrating lymphocyte from expression profiles using least trimmed squares",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuning Hao",
+    "Ming Yan",
+    "Blake R. Heath",
+    "Yu L. Lei",
+    "Yuying Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972265392",
+   "doi": "10.1186/s13059-019-1778-0",
+   "title": "TOAST: improving reference-free cell composition estimation by cross-cell type differential analysis",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ziyi Li",
+    "Hao Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949158283",
+   "doi": "10.1016/j.isci.2018.10.028",
+   "title": "Transcriptome Deconvolution of Heterogeneous Tumor Samples with Immune Infiltration",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zeya Wang",
+    "Shaolong Cao",
+    "Jeffrey S. Morris",
+    "Jaeil Ahn",
+    "Rongjie Liu",
+    "Svitlana Tyekucheva",
+    "Fan Gao",
+    "Bo Li",
+    "Wei Lü",
+    "Ximing Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3046260387",
+   "doi": "10.1038/s42003-020-01146-2",
+   "title": "MethylResolver—a method for deconvoluting bulk DNA methylation profiles into known and unknown cell contents",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Douglas V. Arneson",
+    "Xia Yang",
+    "Kai Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979743922",
+   "doi": "10.1371/journal.pone.0118528",
+   "title": "A Cell-Based Systems Biology Assessment of Human Blood to Monitor Immune Responses after Influenza Vaccination",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kristen L. Hoek",
+    "Parimal Samir",
+    "Leigh M. Howard",
+    "Xinnan Niu",
+    "Nripesh Prasad",
+    "Allison C. Galassie",
+    "Qi Liu",
+    "Tara M. Allos",
+    "Kyle A. Floyd",
+    "Yan Ping Guo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037641286",
+   "doi": "10.1101/gr.256735.119",
+   "title": "Untangling the effects of cellular composition on coexpression analysis",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marjan Farahbod",
+    "Paul Pavlidis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2981732942",
+   "doi": "10.3389/fgene.2019.00978",
+   "title": "Digitaldlsorter: Deep-Learning on scRNA-Seq to Deconvolute Gene Expression Data",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlos Torroja",
+    "Fátima Sánchez‐Cabo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023976137",
+   "doi": "10.3389/fgene.2020.00392",
+   "title": "DeconPeaker, a Deconvolution Model to Identify Cell Types Based on Chromatin Accessibility in ATAC-Seq Data of Mixture Samples",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huamei Li",
+    "Amit Sharma",
+    "Kun Luo",
+    "Zhaohui Steve Qin",
+    "Xiao Song Sun",
+    "Hongde Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013579737",
+   "doi": "10.1093/bioinformatics/btaa205",
+   "title": "debCAM: a bioconductor R package for fully unsupervised deconvolution of complex tissues",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lulu Chen",
+    "Chiung-Ting Wu",
+    "Niya Wang",
+    "David M. Herrington",
+    "Robert C. Clarke",
+    "Yue Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088428354",
+   "doi": "10.1186/s12864-020-06888-1",
+   "title": "A deconvolution method and its application in analyzing the cellular fractions in acute myeloid leukemia samples",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Huamei Li",
+    "Amit Sharma",
+    "Wenglong Ming",
+    "Xiao Song Sun",
+    "Hongde Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2899896156",
+   "doi": "10.1186/s12859-018-2442-5",
+   "title": "Deblender: a semi−/unsupervised multi-operational computational method for complete deconvolution of expression data from heterogeneous samples",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Konstantina Dimitrakopoulou",
+    "Elisabeth Wik",
+    "Lars Andreas Akslen",
+    "Inge Jonassen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012143942",
+   "doi": "10.1093/bioinformatics/btaa184",
+   "title": "Robust partial reference-free cell composition estimation from tissue expression",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ziyi Li",
+    "Zhenxing Guo",
+    "Ying Cheng",
+    "Peng Jin",
+    "Hao Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2568498638",
+   "doi": "10.1186/s12864-016-3460-1",
+   "title": "Enumerateblood – an R package to estimate the cellular composition of whole blood from Affymetrix Gene ST gene expression profiles",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Casey P. Shannon",
+    "Robert F Balshaw",
+    "Virginia Chen",
+    "Zsuzsanna Hollander",
+    "Mustafa Toma",
+    "Bruce M. McManus",
+    "J. Mark FitzGerald",
+    "Don D. Sin",
+    "Raymond T. Ng",
+    "Scott J. Tebbutt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951090197",
+   "doi": "10.1214/17-aoas1123",
+   "title": "BayCount: A Bayesian decomposition method for inferring tumor heterogeneity using RNA-Seq counts",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fangzheng Xie",
+    "Mingyuan Zhou",
+    "Yanxun Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198511950",
+   "doi": "10.1038/s41588-021-00911-1",
+   "title": "A single-cell and spatially resolved atlas of human breast cancers",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sunny Z. Wu",
+    "Ghamdan Al‐Eryani",
+    "Daniel Lee Roden",
+    "Simon R. Junankar",
+    "Kate Harvey",
+    "Alma Andersson",
+    "Aatish Thennavan",
+    "Chenfei Wang",
+    "James R. Torpy",
+    "Nenad Bartoniček"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4253759977",
+   "doi": "10.1093/nar/gkg091",
+   "title": "ArrayExpress--a public repository for microarray gene expression data at the EBI",
+   "year": 2003,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alvis Brāzma",
+    "Helen Parkinson",
+    "Uğis Sarkans",
+    "Mohammadreza Shojatalab",
+    "Jaak Vilo",
+    "Niran Abeygunawardena",
+    "Ele Holloway",
+    "Misha Kapushesky",
+    "Patrick Kemmeren",
+    "Gonzalo Garcia Lara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404793799",
+   "doi": "10.1093/nar/gkae1142",
+   "title": "CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "CZI Cell Science Program",
+    "Shibla Abdulla",
+    "Brian D. Aevermann",
+    "Pedro Assis",
+    "Seve Badajoz",
+    "Sidney M. Bell",
+    "Emanuele Bezzi",
+    "Batuhan Çakır",
+    "Jim Chaffer",
+    "Signe Chambers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4223893712",
+   "doi": "10.1126/science.abf3041",
+   "title": "Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Seyhan Yazar",
+    "José Alquicira-Hernández",
+    "Kristof Wing",
+    "Anne Senabouth",
+    "M. Grace Gordon",
+    "Stacey B. Andersen",
+    "Qinyi Lu",
+    "Antonia C. Rowson",
+    "Thomas R. P. Taylor",
+    "Linda Clarke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224470052",
+   "doi": "10.1038/s43018-022-00356-3",
+   "title": "Cell type and gene expression deconvolution with BayesPrism enables Bayesian integrative analysis across bulk and single-cell RNA sequencing in oncology",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tinyi Chu",
+    "Zhong Wang",
+    "Dana Pe’er",
+    "Charles G. Danko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387142593",
+   "doi": "10.1016/j.cell.2023.08.039",
+   "title": "Single-cell atlas reveals correlates of high cognitive function, dementia, and resilience to Alzheimer’s disease pathology",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hansruedi Mathys",
+    "Zhuyu Peng",
+    "Carles A. Boix",
+    "Matheus B. Victor",
+    "Noelle Leary",
+    "Sudhagar Babu",
+    "Ghada Abdelhady",
+    "Xueqiao Jiang",
+    "Ayesha P. Ng",
+    "Kimia Ghafari"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4223992851",
+   "doi": "10.1126/science.abf1970",
+   "title": "Single-cell RNA-seq reveals cell type–specific molecular and genetic associations to lupus",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard K. Perez",
+    "M. Grace Gordon",
+    "Meena Subramaniam",
+    "Min Cheol Kim",
+    "George C. Hartoularos",
+    "Sasha Targ",
+    "Yang Sun",
+    "Anton Ogorodnikov",
+    "Raymund Bueno",
+    "Andrew C. Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3161009639",
+   "doi": "10.1186/s13059-021-02362-7",
+   "title": "SpatialDWLS: accurate deconvolution of spatial transcriptomic data",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rui Dong",
+    "Guo‐Cheng Yuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394819521",
+   "doi": "10.1093/nar/gkae267",
+   "title": "Fourteen years of cellular deconvolution: methodology, applications, technical evaluation and outstanding challenges",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hung Nguyen",
+    "Ha Nguyen",
+    "Duc Tran",
+    "Sorin Drăghici",
+    "Tin Chi Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401914352",
+   "doi": "10.1038/s41467-024-50618-0",
+   "title": "Community assessment of methods to deconvolve cellular composition from bulk gene expression",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brian S. White",
+    "Aurélien de Reyniès",
+    "Aaron M. Newman",
+    "Joshua J. Waterfall",
+    "Andrew E. Lamb",
+    "Florent Petitprez",
+    "Yating Lin",
+    "Rongshan Yu",
+    "Martin E. Guerrero-Gimenez",
+    "Sergii Domanskyi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133202447",
+   "doi": "10.1038/s41592-026-03007-y",
+   "title": "DECODE: deep learning-based common deconvolution framework for various omics data",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Tianyi Zhao",
+    "Renjie Liu",
+    "Yuzhi Sun",
+    "Bingtian Wang",
+    "Liyuan Zhang",
+    "Qiuhao Chen",
+    "Ruibang Luo",
+    "Zhiyuan Yuan",
+    "Guohua Wang",
+    "Liang Cheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3130814454",
+   "doi": "10.1038/s41467-021-21312-2",
+   "title": "Fast and precise single-cell data analysis using a hierarchical autoencoder",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Duc Tran",
+    "Hung Nguyen",
+    "Bang Tran",
+    "Carlo La Vecchia",
+    "Hung Nguyen Luu",
+    "Tin Chi Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3167821357",
+   "doi": "10.1016/j.cels.2021.05.006",
+   "title": "AutoGeneS: Automatic gene selection using multi-objective optimization for RNA-seq deconvolution",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hananeh Aliee",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4308589388",
+   "doi": "10.1038/s41467-022-34550-9",
+   "title": "Deep autoencoder for interpretable tissue-adaptive deconvolution and cell-type-specific gene analysis",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yanshuo Chen",
+    "Yixuan Wang",
+    "Yuelong Chen",
+    "Yuqi Cheng",
+    "Yumeng Wei",
+    "Yunxiang Li",
+    "Jiuming Wang",
+    "Yingying Wei",
+    "Ting‐Fung Chan",
+    "Yu Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389526560",
+   "doi": "10.1002/advs.202306329",
+   "title": "Highly Accurate Estimation of Cell Type Abundance in Bulk Tissues Based on Single‐Cell Reference and Domain Adaptive Matching",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinyang Guo",
+    "Zhaoyang Huang",
+    "Fen Ju",
+    "Chenguang Zhao",
+    "Liang Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306640162",
+   "doi": "10.1093/bib/bbac435",
+   "title": "A comprehensive survey of the approaches for pathway analysis using multi-omics data integration",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Zeynab Maghsoudi",
+    "Ha Nguyen",
+    "Alireza Tavakkoli",
+    "Tin Chi Nguyen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377564316",
+   "doi": "10.1186/s13059-023-03123-4",
+   "title": "Challenges and opportunities to computationally deconvolve heterogeneous tissue with varying cell sizes using single-cell RNA-sequencing datasets",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sean K. Maden",
+    "Sang Ho Kwon",
+    "Louise A. Huuki-Myers",
+    "Leonardo Collado‐Torres",
+    "Stephanie C. Hicks",
+    "Kristen R. Maynard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412478510",
+   "doi": "10.1016/j.xgen.2025.100950",
+   "title": "OmicsTweezer: A distribution-independent cell deconvolution model for multi-omics Data",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xinxing Yang",
+    "Faming Zhao",
+    "Tao Ren",
+    "Canping Chen",
+    "Katelyn T. Byrne",
+    "Alexey Valeryevich Danilov",
+    "Rosalie C. Sears",
+    "Peter S. Nelson",
+    "Lisa M. Coussens",
+    "Gordon Brent Mills"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407065962",
+   "doi": "10.1038/s41467-025-56623-1",
+   "title": "Transcriptome size matters for single-cell RNA-seq normalization and bulk deconvolution",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Songjian Lu",
+    "Jiyuan Yang",
+    "Lei Yan",
+    "Jingjing Liu",
+    "Judy Jiaru Wang",
+    "Rhea Jain",
+    "Jiyang Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409237284",
+   "doi": "10.1186/s13059-025-03506-9",
+   "title": "Missing cell types in single-cell references impact deconvolution of bulk data but are detectable",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Adriana Ivich",
+    "Natalie R. Davidson",
+    "Laurie Grieshober",
+    "Weishan Li",
+    "Stephanie C. Hicks",
+    "Jennifer Anne Doherty",
+    "Casey S. Greene"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125223413",
+   "doi": "10.1186/s13059-026-03942-1",
+   "title": "Evaluating deconvolution methods using real bulk RNA-expression data for robust prognostic insights across cancer types",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Minghan Li",
+    "Yuqing Su",
+    "Yizhou Tang",
+    "Yuehfan Lee",
+    "Weidong Tian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7140523373",
+   "doi": "10.1371/journal.pcbi.1014101",
+   "title": "Deconvolving cell-type-specific gene expression profiles from bulk RNA-seq samples",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Si-Chen Zhu",
+    "Zhengqi Wang",
+    "Kevin D. Bunting",
+    "Peng Qiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7121228036",
+   "doi": "10.1093/bib/bbaf711",
+   "title": "UBD: incorporating uncertainty in cell type proportion estimates from bulk samples to infer cell-type-specific profiles",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Youshu Cheng",
+    "Chen Lin",
+    "Hongyu Li",
+    "Ke Xu",
+    "Hongyu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129869677",
+   "doi": "10.1093/gigascience/giab002",
+   "title": "The Gene Expression Deconvolution Interactive Tool (GEDIT): accurate cell type quantification from gene expression data",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Brian B. Nadel",
+    "David Lopez",
+    "Dennis J. Montoya",
+    "Feiyang Ma",
+    "Hannah B. Waddel",
+    "Misha M. Khan",
+    "Serghei Mangul",
+    "Matteo A. Pellegrini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412869991",
+   "doi": "10.1093/bib/bbaf388",
+   "title": "Approaching the holistic transcriptome—convolution and deconvolution in transcriptomics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maik Wolfram-Schauerte",
+    "Thomas Vogel",
+    "Hanati Tuoken",
+    "Maria Fälth Savitski",
+    "Eric Simon",
+    "Kay Nieselt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3186021169",
+   "doi": "10.1101/gr.272344.120",
+   "title": "Likelihood-based deconvolution of bulk gene expression data using single-cell references",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dan D. Erdmann-Pham",
+    "Jonathan D. Fischer",
+    "Justin Hong",
+    "Yun S. Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396703792",
+   "doi": "10.1016/j.isci.2024.109928",
+   "title": "Single-cell transcriptomic-informed deconvolution of bulk data identifies immune checkpoint blockade resistance in urothelial cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Li Wang",
+    "Sudeh Izadmehr",
+    "John P. Sfakianos",
+    "Michelle A. Tran",
+    "Kristin G. Beaumont",
+    "Rachel Brody",
+    "Carlos Cordon‐Cardo",
+    "Amir Horowitz",
+    "Robert P. Sebra",
+    "William K. Oh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3111936105",
+   "doi": "10.1093/bib/bbaa317",
+   "title": "Unveiling the immune infiltrate modulation in cancer and response to immunotherapy by MIXTURE—an enhanced deconvolution method",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elmer A. Fernández",
+    "Yamil Damian Mahmoud",
+    "Florencia Veigas",
+    "Darío Rocha",
+    "Matías Miranda",
+    "Joaquin Pedro Merlo",
+    "Mónica Graciela Balzarini",
+    "Hugo Daniel Luján",
+    "Gabriel A. Rabinovich",
+    "María Romina Girotti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3205429975",
+   "doi": "10.1038/s42003-021-02739-1",
+   "title": "AdRoit is an accurate and robust method to infer complex transcriptome composition",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tao Yang",
+    "Nicole Alessandri‐Haber",
+    "Wen Fury",
+    "Michael Schaner",
+    "Robert Breese",
+    "Michael L. LaCroix‐Fralish",
+    "Jinrang Kim",
+    "Christina Adler",
+    "Lynn E. Macdonald",
+    "Gurinder Singh Atwal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210712647",
+   "doi": "10.1016/j.patter.2022.100440",
+   "title": "DAISM-DNNXMBD: Highly accurate cell type proportion estimation with in silico data augmentation and deep neural networks",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yating Lin",
+    "Haojun Li",
+    "Xiao Xu",
+    "Lei Zhang",
+    "Kejia Wang",
+    "Jingbo Zhao",
+    "Minshu Wang",
+    "Frank Zheng",
+    "Minwei Zhang",
+    "Wenxian Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197442769",
+   "doi": "10.1093/bib/bbab362",
+   "title": "ARIC: accurate and robust inference of cell type proportions from bulk gene expression or DNA methylation data",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wei Zhang",
+    "Hanwen Xu",
+    "Rong Qiao",
+    "Bixi Zhong",
+    "Xianglin Zhang",
+    "Jin Gu",
+    "Xuegong Zhang",
+    "Lei Wei",
+    "Xiaowo Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107828244",
+   "doi": "10.1038/s41467-020-20288-9",
+   "title": "Author Correction: Benchmarking of cell type deconvolution pipelines for transcriptomics data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Francisco Avila Cobos",
+    "José Alquicira-Hernández",
+    "Joseph E. Powell",
+    "Pieter Mestdagh",
+    "Katleen De Preter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386864438",
+   "doi": "10.1186/s12859-023-05476-w",
+   "title": "Bulk brain tissue cell-type deconvolution with bias correction for single-nuclei RNA sequencing data using DeTREM",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicholas K. O’Neill",
+    "Thor D. Stein",
+    "Junming Hu",
+    "Habbiburr Rehman",
+    "Joshua David Campbell",
+    "Masanao Yajima",
+    "Xiaoling Zhang",
+    "Lindsay A. Farrer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413637227",
+   "doi": "10.1093/bioinformatics/btaf455",
+   "title": "Harp: data harmonization for computational tissue deconvolution across diverse transcriptomics platforms",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zahra Nozari",
+    "Paul Hüttl",
+    "Jakob Simeth",
+    "Marian Schön",
+    "James A. Hutchinson",
+    "Rainer Spang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414752605",
+   "doi": "10.1186/s13059-025-03765-6",
+   "title": "BLEND: probabilistic cellular deconvolution with individualized single-cell reference integration",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Penghui Huang",
+    "Manqi Cai",
+    "Chris G. McKennan",
+    "Jiebiao Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3136741255",
+   "doi": "10.1214/20-aoas1376",
+   "title": "BayICE: A Bayesian hierarchical model for semireference-based deconvolution of bulk transcriptomic data",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "An‐Shun Tai",
+    "George C. Tseng",
+    "Wen‐Ping Hsieh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174345118",
+   "doi": "10.1093/bioinformatics/btab457",
+   "title": "VSS: variance-stabilized signals for sequencing-based genomic signals",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Faezeh Bayat",
+    "Maxwell W. Libbrecht"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391967630",
+   "doi": "10.1038/s41598-024-54798-z",
+   "title": "New generative methods for single-cell transcriptome data in bulk RNA sequence deconvolution",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Toui Nishikawa",
+    "M.F.R. Lee",
+    "Masataka Amau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407863440",
+   "doi": "10.1093/bib/bbaf069",
+   "title": "DECA: harnessing interpretable transformer model for cellular deconvolution of chromatin accessibility profile",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shijie Luo",
+    "Ming Zhu",
+    "Liquan Lin",
+    "Jiajing Xie",
+    "Shihao Lin",
+    "Ying Chen",
+    "Jiali Zhu",
+    "Jialiang Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413894945",
+   "doi": "10.3390/biology14091150",
+   "title": "A Transformer-Based Deep Diffusion Model for Bulk RNA-Seq Deconvolution",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yunqing Liu",
+    "Jinlei Sun",
+    "Huanli Li",
+    "Wenfei Zhang",
+    "Jinying Sheng",
+    "Guoqiang Wang",
+    "Jianwei Wu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2284 @@
+{
+ "doi": "10.1038/s42003-026-10776-x",
+ "key": "10.1038_s42003-026-10776-x",
+ "field": "biology",
+ "journal": "Communications Biology",
+ "title": "Thrombopoietin signaling and a dedicated cytoskeleton regulate murine hematopoietic stem cell motility",
+ "publication_date": "2026-08-19",
+ "authors": [
+  "Germán Camargo Ortega",
+  "Timosh Rueff",
+  "Melinda Kondorosy",
+  "Anna Konturek-Cieśla",
+  "Kai-Ling K. Wang",
+  "Fiona Buchli",
+  "Tom T. A. Lummen",
+  "Weijia Yu",
+  "Michael A. Rieger",
+  "Philippe Roudot",
+  "Gaudenz M. Danuser",
+  "Timm Schroeder"
+ ],
+ "openalex_id": "https://openalex.org/W7203744063",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13820685",
+ "words": 10716,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Gazit, R. et al. Fgd5 identifies hematopoietic stem cells in the murine bone marrow. J. Exp. Med. 211 , 1315–1331 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Acar, M. et al. Deep imaging of bone marrow shows non-dividing stem cells are mainly perisinusoidal. Nature 526 , 126–130 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Matsubara, A. et al. Endomucin, a CD34-like sialomucin, marks hematopoietic stem cells throughout development. J. Exp. Med. 202 , 1483–1492 (2005).",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Buggenthin, F. et al. Prospective identification of hematopoietic lineage choice by deep learning. Nat. Methods 14 , 403–406 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Dykstra, B. et al. High-resolution video monitoring of hematopoietic stem cells cultured in single-cell arrays identifies new features of self-renewal. Proc. Natl. Acad. Sci. USA 103 , 8185–8190 (2006).",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Camargo Ortega, G. & Götz, M. Centrosome heterogeneity in stem cells regulates cell diversity. Trends Cell Biol. 32 , 707–719 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Upadhaya, S. et al. Intravital imaging reveals motility of adult hematopoietic stem cells in the bone marrow niche. Cell Stem Cell 27 , 336–345.e4 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Lo Celso, C. et al. Live-animal tracking of individual haematopoietic stem/progenitor cells in their niche. Nature 457 , 92–96 (2009).",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Christodoulou, C. et al. Live-animal imaging of native haematopoietic stem and progenitor cells. Nature 578 , 278–283 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Foster, K. et al. Different motile behaviors of human hematopoietic stem versus progenitor cells at the osteoblastic niche. Stem Cell Rep. 5 , 690–701 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Rashidi, N. M. et al. In vivo time-lapse imaging shows diverse niche engagement by quiescent and naturally activated hematopoietic stem cells. Blood 124 , 79–83 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Takihara, Y. et al. Bone marrow imaging reveals the migration dynamics of neonatal hematopoietic stem cells. Commun. Biol. 5 , 776 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Scanlon, V. M. et al. Multiparameter analysis of timelapse imaging reveals kinetics of megakaryocytic erythroid progenitor clonal expansion and differentiation. Sci. Rep. 12 , 16218 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Loeffler, D. et al. Asymmetric lysosome inheritance predicts activation of haematopoietic stem cells. Nature 573 , 426–429 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Li, L. et al. FSCN1 promotes proliferation, invasion and glycolysis via the IRF4/AKT signaling pathway in oral squamous cell carcinoma. BMC Oral. Health 23 , 519 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Kimmel, J. C., Chang, A. Y., Brack, A. S. & Marshall, W. F. Inferring cell state by quantitative motility analysis reveals a dynamic state system and broken detailed balance. PLoS Comput. Biol. 14 , e1005927 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Cabezas-Wallscheid, N. et al. Vitamin A-retinoic acid signaling regulates hematopoietic stem. Cell Dormancy. Cell 169 , 807–823.e19 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Loeffler, D. et al. Mouse and human HSPC immobilization in liquid culture by CD43- or CD44-antibody coating. Blood 131 , 1425–1429 (2018).",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Wehling, A. et al. Combined single-cell tracking and omics improves blood stem cell fate regulator identification. Blood 10.1182/blood.2022016880 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Kokkaliaris, K. D. et al. Identification of factors promoting ex vivo maintenance of mouse hematopoietic stem cells by long-term single-cell quantification. Blood 128 , 1181–1192 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Wilson, A. et al. Hematopoietic Stem. Cells Reversibly Switch Dormancy Self-Renew. Homeost. Repair. Cell 135 , 1118–1129 (2008).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Sommerkamp, P. et al. Mouse multipotent progenitor 5 cells are located at the interphase between hematopoietic stem and progenitor cells. Blood 137 , 3218–3224 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Maiuri, P. et al. Actin flows mediate a universal coupling between cell speed and cell persistence. Cell 161 , 374–386 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Maiuri, P. et al. The first World Cell Race. Curr. Biol. 22 , R673–R675 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Kopf, A. et al. Microtubules control cellular shape and coherence in amoeboid migrating cells. J. Cell Biol. 219 , e201907154 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Renkawitz, J. et al. Nuclear positioning facilitates amoeboid migration along the path of least resistance. Nature 568 , 546–550 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Laurenti, E. et al. CDK6 levels regulate quiescence exit in human hematopoietic stem cells. Cell Stem Cell 16 , 302–313 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Chen, J. Y. et al. Hoxb5 marks long-term haematopoietic stem cells and reveals a homogenous perivascular niche. Nature 530 , 223–227 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Kucinski, I. et al. A time- and single-cell-resolved model of murine bone marrow hematopoiesis. Cell Stem Cell 31 , 244–259.e10 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Morita, Y., Ema, H. & Nakauchi, H. Heterogeneity and hierarchy within the most primitive hematopoietic stem cell compartment. J. Exp. Med. 207 , 1173–1182 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Zhang, Q., Olofzon, R., Konturek-Ciesla, A., Yuan, O. & Bryder, D. Ex vivo expansion potential of murine hematopoietic stem cells is a rare property only partially predicted by phenotype. Elife 12 , 91826 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Che, J. L. C. et al. Identification and characterization of in vitro expanded hematopoietic stem cells. EMBO Rep . 23 , e55502 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Sakamaki, T. et al. Hoxb5 defines the heterogeneity of self-renewal capacity in the hematopoietic stem cell compartment. Biochem. Biophys. Res. Commun. 539 , 34–41 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Becker, H. J. et al. Controlling genetic heterogeneity in gene-edited hematopoietic stem cells by single-cell expansion. Cell Stem Cell 30 , 987–1000.e8 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Camargo Ortega, G. et al. The centrosome protein AKNA regulates neurogenesis via microtubule organization. Nature 567 , 113–117 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Roudot, P. et al. u-track3D: Measuring, navigating, and validating dense particle trajectories in three dimensions. Cell Rep. Methods 3 , 100655 (2023).",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Zaro, B. W. et al. Proteomic analysis of young and old mouse hematopoietic stem cells and their progenitors reveals post-transcriptional regulation in stem cells. Elife 9 , 62210 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Riedl, J. et al. Lifeact mice for studying F-actin dynamics. Nat. Methods 7 , 168–169 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Lämmermann, T. et al. Rapid leukocyte migration by integrin-independent flowing and squeezing. Nature 453 , 51–55 (2008).",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Cabezas-Wallscheid, N. et al. Identification of regulatory networks in HSCs and their immediate progeny via integrated proteome, transcriptome, and DNA methylome analysis. Cell Stem Cell 15 , 507–522 (2014).",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Rodriguez-Fraticelli, A. E. et al. Single-cell lineage tracing unveils a role for TCF15 in haematopoiesis. Nature 583 , 585–589 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Zhang, Q. et al. PTENε suppresses tumor metastasis through regulation of filopodia formation. EMBO J . 40 , 105806 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Lamb, M. C. & Tootle, T. L. Fascin in cell migration: more than an actin bundling protein. Biology 9 , 403 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Wu, F., Chen, Z., Liu, J. & Hou, Y. The Akt–mTOR network at the interface of hematopoietic stem cell homeostasis. Exp. Hematol. 103 , 15–23 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Gan, B. et al. mTORC1-dependent and -independent regulation of stem cell renewal, differentiation, and mobilization. Proc. Natl. Acad. Sci. USA 105 , 19384–19389 (2008).",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Francis, S. et al. Structure-based design, synthesis and biological evaluation of a novel series of isoquinolone and pyrazolo[4,3-c]pyridine inhibitors of fascin 1 as potential anti-metastatic agents. Bioorg. Med. Chem. Lett. 29 , 1023–1029 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Liu, Z. et al. Deficiency of SIAH1 promotes the formation of filopodia by increasing the accumulation of FASN in liver cancer. Cell Death Dis. 15 , 537 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Oedekoven, C. A. et al. Hematopoietic stem cells retain functional potential and molecular identity in hibernation cultures. Stem Cell Rep. 16 , 1614–1628 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Kobayashi, H. et al. Environmental optimization enables maintenance of quiescent hematopoietic stem cells ex vivo. Cell Rep. 28 , 145–158.e9 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Juntilla, M. M. et al. AKT1 and AKT2 maintain hematopoietic stem cell function by regulating reactive oxygen species. Blood 115 , 4030–4038 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Corre, E. et al. Differential prognostic values of the three AKT isoforms in acute myeloid leukemia. Sci. Rep. 14 , 7070 (2024).",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Kokkaliaris, K. D. et al. Adult blood stem cell localization reflects the abundance of reported bone marrow niche cell types and their combinations. Blood 136 , 2296–2307 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Yoshihara, H. et al. Thrombopoietin/MPL signaling regulates hematopoietic stem cell quiescence and interaction with the osteoblastic niche. Cell Stem Cell 1 , 685–697 (2007).",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Ding, L., Saunders, T. L., Enikolopov, G. & Morrison, S. J. Endothelial and perivascular cells maintain haematopoietic stem cells. Nature 481 , 457–462 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Méndez-Ferrer, S. et al. Mesenchymal and haematopoietic stem cells form a unique bone marrow niche. Nature 466 , 829–834 (2010).",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Kunisaki, Y. et al. Arteriolar niches maintain haematopoietic stem cell quiescence. Nature 502 , 637–643 (2013).",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Kunz, L. & Schroeder, T. A 3D tissue-wide digital imaging pipeline for quantitation of secreted molecules shows absence of CXCL12 gradients in bone marrow. Cell Stem Cell 25 , 846–854.e4 (2019).",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Weksberg, D. C., Chambers, S. M., Boles, N. C. & Goodell, M. A. CD150− side population cells represent a functionally distinct population of long-term hematopoietic stem cells. Blood 111 , 2444–2451 (2008).",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Dorfman, A., Hills, T. T. & Scharf, I. A guide to area-restricted search: a foundational foraging behaviour. Biol. Rev. 97 , 2076–2089 (2022).",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Rajendiran, S. et al. Ubiquitous overexpression of CXCL12 confers radiation protection and enhances mobilization of hematopoietic stem and progenitor cells. Stem Cells 10.1002/stem.3205 (2020).",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Smith-Berdan, S. et al. Robo4 cooperates with Cxcr4 to specify hematopoietic stem cell localization to bone marrow niches. Cell Stem Cell 8 , 72–83 (2011).",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Hao, J. et al. Membrane-bound SCF and VCAM-1 synergistically regulate the morphology of hematopoietic stem cells. J. Cell Biol. 220 , e202010118 (2021).",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Nozumi, M., Nakatsu, F., Katoh, K. & Igarashi, M. Coordinated movement of vesicles and actin bundles during nerve growth revealed by superresolution microscopy. Cell Rep. 18 , 2203–2216 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Lang, M., Rudolf, F. & Stelling, J. Use of youscope to implement systematic microscopy protocols. Curr. Protoc. Mol. Biol . 98 , 4121 (2012).",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Peng, T. et al. A BaSiC tool for background and shading correction of optical microscopy images. Nat. Commun. 8 , 14836 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Hilsenbeck, O. et al. fastER: a user-friendly tool for ultrafast and robust cell segmentation in large-scale microscopy. Bioinformatics 33 , 2020–2028 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Magnusson, K. E. G., Jalden, J., Gilbert, P. M. & Blau, H. M. Global linking of cell tracks using the viterbi algorithm. IEEE Trans. Med. Imaging 34 , 911–929 (2015).",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Hilsenbeck, O. et al. Software tools for single-cell tracking and quantification of cellular and molecular properties. Nat. Biotechnol. 34 , 703–706 (2016).",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Muroyama, A. & Lechler, T. A transgenic toolkit for visualizing and perturbing microtubules reveals unexpected functions in the epidermis. Elife 6 , 1–19 (2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Driscoll, M. K. et al. Robust and automated detection of subcellular morphological motifs in 3D microscopy images. Nat. Methods 16 , 1037–1044 (2019).",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10776_CR1",
+   "doi": "10.1084/jem.20130428",
+   "author": "R Gazit",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Gazit, R. et al. Fgd5 identifies hematopoietic stem cells in the murine bone marrow. J. Exp. Med. 211, 1315–1331 (2014)."
+  },
+  {
+   "n": 2,
+   "key": "10776_CR2",
+   "doi": "10.1038/nature15250",
+   "author": "M Acar",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Acar, M. et al. Deep imaging of bone marrow shows non-dividing stem cells are mainly perisinusoidal. Nature 526, 126–130 (2015)."
+  },
+  {
+   "n": 3,
+   "key": "10776_CR3",
+   "doi": "10.1084/jem.20051325",
+   "author": "A Matsubara",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Matsubara, A. et al. Endomucin, a CD34-like sialomucin, marks hematopoietic stem cells throughout development. J. Exp. Med. 202, 1483–1492 (2005)."
+  },
+  {
+   "n": 4,
+   "key": "10776_CR4",
+   "doi": "10.1038/nmeth.4182",
+   "author": "F Buggenthin",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Buggenthin, F. et al. Prospective identification of hematopoietic lineage choice by deep learning. Nat. Methods 14, 403–406 (2017)."
+  },
+  {
+   "n": 5,
+   "key": "10776_CR5",
+   "doi": "10.1073/pnas.0602548103",
+   "author": "B Dykstra",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Dykstra, B. et al. High-resolution video monitoring of hematopoietic stem cells cultured in single-cell arrays identifies new features of self-renewal. Proc. Natl. Acad. Sci. USA 103, 8185–8190 (2006)."
+  },
+  {
+   "n": 6,
+   "key": "10776_CR6",
+   "doi": "10.1016/j.tcb.2022.03.004",
+   "author": "G Camargo Ortega",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Camargo Ortega, G. & Götz, M. Centrosome heterogeneity in stem cells regulates cell diversity. Trends Cell Biol. 32, 707–719 (2022)."
+  },
+  {
+   "n": 7,
+   "key": "10776_CR7",
+   "doi": "10.1016/j.stem.2020.06.003",
+   "author": "S Upadhaya",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Upadhaya, S. et al. Intravital imaging reveals motility of adult hematopoietic stem cells in the bone marrow niche. Cell Stem Cell 27, 336–345.e4 (2020)."
+  },
+  {
+   "n": 8,
+   "key": "10776_CR8",
+   "doi": "10.1038/nature07434",
+   "author": "C Lo Celso",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Lo Celso, C. et al. Live-animal tracking of individual haematopoietic stem/progenitor cells in their niche. Nature 457, 92–96 (2009)."
+  },
+  {
+   "n": 9,
+   "key": "10776_CR9",
+   "doi": "10.1038/s41586-020-1971-z",
+   "author": "C Christodoulou",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Christodoulou, C. et al. Live-animal imaging of native haematopoietic stem and progenitor cells. Nature 578, 278–283 (2020)."
+  },
+  {
+   "n": 10,
+   "key": "10776_CR10",
+   "doi": "10.1016/j.stemcr.2015.09.003",
+   "author": "K Foster",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Foster, K. et al. Different motile behaviors of human hematopoietic stem versus progenitor cells at the osteoblastic niche. Stem Cell Rep. 5, 690–701 (2015)."
+  },
+  {
+   "n": 11,
+   "key": "10776_CR11",
+   "doi": "10.1182/blood-2013-10-534859",
+   "author": "NM Rashidi",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Rashidi, N. M. et al. In vivo time-lapse imaging shows diverse niche engagement by quiescent and naturally activated hematopoietic stem cells. Blood 124, 79–83 (2014)."
+  },
+  {
+   "n": 12,
+   "key": "10776_CR12",
+   "doi": "10.1038/s42003-022-03733-x",
+   "author": "Y Takihara",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Takihara, Y. et al. Bone marrow imaging reveals the migration dynamics of neonatal hematopoietic stem cells. Commun. Biol. 5, 776 (2022)."
+  },
+  {
+   "n": 13,
+   "key": "10776_CR13",
+   "doi": "10.1038/s41598-022-19013-x",
+   "author": "VM Scanlon",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Scanlon, V. M. et al. Multiparameter analysis of timelapse imaging reveals kinetics of megakaryocytic erythroid progenitor clonal expansion and differentiation. Sci. Rep. 12, 16218 (2022)."
+  },
+  {
+   "n": 14,
+   "key": "10776_CR14",
+   "doi": "10.1038/s41586-019-1531-6",
+   "author": "D Loeffler",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Loeffler, D. et al. Asymmetric lysosome inheritance predicts activation of haematopoietic stem cells. Nature 573, 426–429 (2019)."
+  },
+  {
+   "n": 15,
+   "key": "10776_CR15",
+   "doi": "10.1186/s12903-023-03191-9",
+   "author": "L Li",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Li, L. et al. FSCN1 promotes proliferation, invasion and glycolysis via the IRF4/AKT signaling pathway in oral squamous cell carcinoma. BMC Oral. Health 23, 519 (2023)."
+  },
+  {
+   "n": 16,
+   "key": "10776_CR16",
+   "doi": "10.1371/journal.pcbi.1005927",
+   "author": "JC Kimmel",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Kimmel, J. C., Chang, A. Y., Brack, A. S. & Marshall, W. F. Inferring cell state by quantitative motility analysis reveals a dynamic state system and broken detailed balance. PLoS Comput. Biol. 14, e1005927 (2018)."
+  },
+  {
+   "n": 17,
+   "key": "10776_CR17",
+   "doi": "",
+   "author": "N Cabezas-Wallscheid",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Cabezas-Wallscheid, N. et al. Vitamin A-retinoic acid signaling regulates hematopoietic stem. Cell Dormancy. Cell 169, 807–823.e19 (2017)."
+  },
+  {
+   "n": 18,
+   "key": "10776_CR18",
+   "doi": "10.1182/blood-2017-07-794131",
+   "author": "D Loeffler",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Loeffler, D. et al. Mouse and human HSPC immobilization in liquid culture by CD43- or CD44-antibody coating. Blood 131, 1425–1429 (2018)."
+  },
+  {
+   "n": 19,
+   "key": "10776_CR19",
+   "doi": "10.1182/blood.2022016880",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wehling, A. et al. Combined single-cell tracking and omics improves blood stem cell fate regulator identification. Blood https://doi.org/10.1182/blood.2022016880 (2022)."
+  },
+  {
+   "n": 20,
+   "key": "10776_CR20",
+   "doi": "10.1182/blood-2016-03-705590",
+   "author": "KD Kokkaliaris",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Kokkaliaris, K. D. et al. Identification of factors promoting ex vivo maintenance of mouse hematopoietic stem cells by long-term single-cell quantification. Blood 128, 1181–1192 (2016)."
+  },
+  {
+   "n": 21,
+   "key": "10776_CR21",
+   "doi": "",
+   "author": "A Wilson",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Wilson, A. et al. Hematopoietic Stem. Cells Reversibly Switch Dormancy Self-Renew. Homeost. Repair. Cell 135, 1118–1129 (2008)."
+  },
+  {
+   "n": 22,
+   "key": "10776_CR22",
+   "doi": "10.1182/blood.2020007876",
+   "author": "P Sommerkamp",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sommerkamp, P. et al. Mouse multipotent progenitor 5 cells are located at the interphase between hematopoietic stem and progenitor cells. Blood 137, 3218–3224 (2021)."
+  },
+  {
+   "n": 23,
+   "key": "10776_CR23",
+   "doi": "10.1016/j.cell.2015.01.056",
+   "author": "P Maiuri",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Maiuri, P. et al. Actin flows mediate a universal coupling between cell speed and cell persistence. Cell 161, 374–386 (2015)."
+  },
+  {
+   "n": 24,
+   "key": "10776_CR24",
+   "doi": "10.1016/j.cub.2012.07.052",
+   "author": "P Maiuri",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Maiuri, P. et al. The first World Cell Race. Curr. Biol. 22, R673–R675 (2012)."
+  },
+  {
+   "n": 25,
+   "key": "10776_CR25",
+   "doi": "10.1083/jcb.201907154",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kopf, A. et al. Microtubules control cellular shape and coherence in amoeboid migrating cells. J. Cell Biol. 219, e201907154 (2020)."
+  },
+  {
+   "n": 26,
+   "key": "10776_CR26",
+   "doi": "10.1038/s41586-019-1087-5",
+   "author": "J Renkawitz",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Renkawitz, J. et al. Nuclear positioning facilitates amoeboid migration along the path of least resistance. Nature 568, 546–550 (2019)."
+  },
+  {
+   "n": 27,
+   "key": "10776_CR27",
+   "doi": "10.1016/j.stem.2015.01.017",
+   "author": "E Laurenti",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Laurenti, E. et al. CDK6 levels regulate quiescence exit in human hematopoietic stem cells. Cell Stem Cell 16, 302–313 (2015)."
+  },
+  {
+   "n": 28,
+   "key": "10776_CR28",
+   "doi": "10.1038/nature16943",
+   "author": "JY Chen",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Chen, J. Y. et al. Hoxb5 marks long-term haematopoietic stem cells and reveals a homogenous perivascular niche. Nature 530, 223–227 (2016)."
+  },
+  {
+   "n": 29,
+   "key": "10776_CR29",
+   "doi": "10.1016/j.stem.2023.12.001",
+   "author": "I Kucinski",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Kucinski, I. et al. A time- and single-cell-resolved model of murine bone marrow hematopoiesis. Cell Stem Cell 31, 244–259.e10 (2024)."
+  },
+  {
+   "n": 30,
+   "key": "10776_CR30",
+   "doi": "10.1084/jem.20091318",
+   "author": "Y Morita",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Morita, Y., Ema, H. & Nakauchi, H. Heterogeneity and hierarchy within the most primitive hematopoietic stem cell compartment. J. Exp. Med. 207, 1173–1182 (2010)."
+  },
+  {
+   "n": 31,
+   "key": "10776_CR31",
+   "doi": "10.7554/elife.91826.3",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, Q., Olofzon, R., Konturek-Ciesla, A., Yuan, O. & Bryder, D. Ex vivo expansion potential of murine hematopoietic stem cells is a rare property only partially predicted by phenotype. Elife 12, 91826 (2024)."
+  },
+  {
+   "n": 32,
+   "key": "10776_CR32",
+   "doi": "10.15252/embr.202255502",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Che, J. L. C. et al. Identification and characterization of in vitro expanded hematopoietic stem cells. EMBO Rep. 23, e55502 (2022)."
+  },
+  {
+   "n": 33,
+   "key": "10776_CR33",
+   "doi": "10.1016/j.bbrc.2020.12.077",
+   "author": "T Sakamaki",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Sakamaki, T. et al. Hoxb5 defines the heterogeneity of self-renewal capacity in the hematopoietic stem cell compartment. Biochem. Biophys. Res. Commun. 539, 34–41 (2021)."
+  },
+  {
+   "n": 34,
+   "key": "10776_CR34",
+   "doi": "10.1016/j.stem.2023.06.002",
+   "author": "HJ Becker",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Becker, H. J. et al. Controlling genetic heterogeneity in gene-edited hematopoietic stem cells by single-cell expansion. Cell Stem Cell 30, 987–1000.e8 (2023)."
+  },
+  {
+   "n": 35,
+   "key": "10776_CR35",
+   "doi": "10.1038/s41586-019-0962-4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Camargo Ortega, G. et al. The centrosome protein AKNA regulates neurogenesis via microtubule organization. Nature 567, 113–117 (2019)."
+  },
+  {
+   "n": 36,
+   "key": "10776_CR36",
+   "doi": "10.1016/j.crmeth.2023.100655",
+   "author": "P Roudot",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Roudot, P. et al. u-track3D: Measuring, navigating, and validating dense particle trajectories in three dimensions. Cell Rep. Methods 3, 100655 (2023)."
+  },
+  {
+   "n": 37,
+   "key": "10776_CR37",
+   "doi": "10.7554/elife.62210",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zaro, B. W. et al. Proteomic analysis of young and old mouse hematopoietic stem cells and their progenitors reveals post-transcriptional regulation in stem cells. Elife 9, 62210 (2020)."
+  },
+  {
+   "n": 38,
+   "key": "10776_CR38",
+   "doi": "10.1038/nmeth0310-168",
+   "author": "J Riedl",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Riedl, J. et al. Lifeact mice for studying F-actin dynamics. Nat. Methods 7, 168–169 (2010)."
+  },
+  {
+   "n": 39,
+   "key": "10776_CR39",
+   "doi": "10.1038/nature06887",
+   "author": "T Lämmermann",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Lämmermann, T. et al. Rapid leukocyte migration by integrin-independent flowing and squeezing. Nature 453, 51–55 (2008)."
+  },
+  {
+   "n": 40,
+   "key": "10776_CR40",
+   "doi": "10.1016/j.stem.2014.07.005",
+   "author": "N Cabezas-Wallscheid",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Cabezas-Wallscheid, N. et al. Identification of regulatory networks in HSCs and their immediate progeny via integrated proteome, transcriptome, and DNA methylome analysis. Cell Stem Cell 15, 507–522 (2014)."
+  },
+  {
+   "n": 41,
+   "key": "10776_CR41",
+   "doi": "10.1038/s41586-020-2503-6",
+   "author": "AE Rodriguez-Fraticelli",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Rodriguez-Fraticelli, A. E. et al. Single-cell lineage tracing unveils a role for TCF15 in haematopoiesis. Nature 583, 585–589 (2020)."
+  },
+  {
+   "n": 42,
+   "key": "10776_CR42",
+   "doi": "10.15252/embj.2020105806",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, Q. et al. PTENε suppresses tumor metastasis through regulation of filopodia formation. EMBO J. 40, 105806 (2021)."
+  },
+  {
+   "n": 43,
+   "key": "10776_CR43",
+   "doi": "10.3390/biology9110403",
+   "author": "MC Lamb",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Lamb, M. C. & Tootle, T. L. Fascin in cell migration: more than an actin bundling protein. Biology 9, 403 (2020)."
+  },
+  {
+   "n": 44,
+   "key": "10776_CR44",
+   "doi": "10.1016/j.exphem.2021.08.009",
+   "author": "F Wu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Wu, F., Chen, Z., Liu, J. & Hou, Y. The Akt–mTOR network at the interface of hematopoietic stem cell homeostasis. Exp. Hematol. 103, 15–23 (2021)."
+  },
+  {
+   "n": 45,
+   "key": "10776_CR45",
+   "doi": "10.1073/pnas.0810584105",
+   "author": "B Gan",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Gan, B. et al. mTORC1-dependent and -independent regulation of stem cell renewal, differentiation, and mobilization. Proc. Natl. Acad. Sci. USA 105, 19384–19389 (2008)."
+  },
+  {
+   "n": 46,
+   "key": "10776_CR46",
+   "doi": "10.1016/j.bmcl.2019.01.035",
+   "author": "S Francis",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Francis, S. et al. Structure-based design, synthesis and biological evaluation of a novel series of isoquinolone and pyrazolo[4,3-c]pyridine inhibitors of fascin 1 as potential anti-metastatic agents. Bioorg. Med. Chem. Lett. 29, 1023–1029 (2019)."
+  },
+  {
+   "n": 47,
+   "key": "10776_CR47",
+   "doi": "10.1038/s41419-024-06929-7",
+   "author": "Z Liu",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Liu, Z. et al. Deficiency of SIAH1 promotes the formation of filopodia by increasing the accumulation of FASN in liver cancer. Cell Death Dis. 15, 537 (2024)."
+  },
+  {
+   "n": 48,
+   "key": "10776_CR48",
+   "doi": "10.1016/j.stemcr.2021.04.002",
+   "author": "CA Oedekoven",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Oedekoven, C. A. et al. Hematopoietic stem cells retain functional potential and molecular identity in hibernation cultures. Stem Cell Rep. 16, 1614–1628 (2021)."
+  },
+  {
+   "n": 49,
+   "key": "10776_CR49",
+   "doi": "10.1016/j.celrep.2019.06.008",
+   "author": "H Kobayashi",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Kobayashi, H. et al. Environmental optimization enables maintenance of quiescent hematopoietic stem cells ex vivo. Cell Rep. 28, 145–158.e9 (2019)."
+  },
+  {
+   "n": 50,
+   "key": "10776_CR50",
+   "doi": "10.1182/blood-2009-09-241000",
+   "author": "MM Juntilla",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Juntilla, M. M. et al. AKT1 and AKT2 maintain hematopoietic stem cell function by regulating reactive oxygen species. Blood 115, 4030–4038 (2010)."
+  },
+  {
+   "n": 51,
+   "key": "10776_CR51",
+   "doi": "10.1038/s41598-024-57578-x",
+   "author": "E Corre",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Corre, E. et al. Differential prognostic values of the three AKT isoforms in acute myeloid leukemia. Sci. Rep. 14, 7070 (2024)."
+  },
+  {
+   "n": 52,
+   "key": "10776_CR52",
+   "doi": "10.1182/blood.2020006574",
+   "author": "KD Kokkaliaris",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kokkaliaris, K. D. et al. Adult blood stem cell localization reflects the abundance of reported bone marrow niche cell types and their combinations. Blood 136, 2296–2307 (2020)."
+  },
+  {
+   "n": 53,
+   "key": "10776_CR53",
+   "doi": "10.1016/j.stem.2007.10.020",
+   "author": "H Yoshihara",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Yoshihara, H. et al. Thrombopoietin/MPL signaling regulates hematopoietic stem cell quiescence and interaction with the osteoblastic niche. Cell Stem Cell 1, 685–697 (2007)."
+  },
+  {
+   "n": 54,
+   "key": "10776_CR54",
+   "doi": "10.1038/nature10783",
+   "author": "L Ding",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Ding, L., Saunders, T. L., Enikolopov, G. & Morrison, S. J. Endothelial and perivascular cells maintain haematopoietic stem cells. Nature 481, 457–462 (2012)."
+  },
+  {
+   "n": 55,
+   "key": "10776_CR55",
+   "doi": "10.1038/nature09262",
+   "author": "S Méndez-Ferrer",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Méndez-Ferrer, S. et al. Mesenchymal and haematopoietic stem cells form a unique bone marrow niche. Nature 466, 829–834 (2010)."
+  },
+  {
+   "n": 56,
+   "key": "10776_CR56",
+   "doi": "10.1038/nature12612",
+   "author": "Y Kunisaki",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Kunisaki, Y. et al. Arteriolar niches maintain haematopoietic stem cell quiescence. Nature 502, 637–643 (2013)."
+  },
+  {
+   "n": 57,
+   "key": "10776_CR57",
+   "doi": "10.1016/j.stem.2019.10.003",
+   "author": "L Kunz",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Kunz, L. & Schroeder, T. A 3D tissue-wide digital imaging pipeline for quantitation of secreted molecules shows absence of CXCL12 gradients in bone marrow. Cell Stem Cell 25, 846–854.e4 (2019)."
+  },
+  {
+   "n": 58,
+   "key": "10776_CR58",
+   "doi": "10.1182/blood-2007-09-115006",
+   "author": "DC Weksberg",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Weksberg, D. C., Chambers, S. M., Boles, N. C. & Goodell, M. A. CD150− side population cells represent a functionally distinct population of long-term hematopoietic stem cells. Blood 111, 2444–2451 (2008)."
+  },
+  {
+   "n": 59,
+   "key": "10776_CR59",
+   "doi": "10.1111/brv.12883",
+   "author": "A Dorfman",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Dorfman, A., Hills, T. T. & Scharf, I. A guide to area-restricted search: a foundational foraging behaviour. Biol. Rev. 97, 2076–2089 (2022)."
+  },
+  {
+   "n": 60,
+   "key": "10776_CR60",
+   "doi": "10.1002/stem.3205",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Rajendiran, S. et al. Ubiquitous overexpression of CXCL12 confers radiation protection and enhances mobilization of hematopoietic stem and progenitor cells. Stem Cells https://doi.org/10.1002/stem.3205 (2020)."
+  },
+  {
+   "n": 61,
+   "key": "10776_CR61",
+   "doi": "10.1016/j.stem.2010.11.030",
+   "author": "S Smith-Berdan",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Smith-Berdan, S. et al. Robo4 cooperates with Cxcr4 to specify hematopoietic stem cell localization to bone marrow niches. Cell Stem Cell 8, 72–83 (2011)."
+  },
+  {
+   "n": 62,
+   "key": "10776_CR62",
+   "doi": "10.1083/jcb.202010118",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hao, J. et al. Membrane-bound SCF and VCAM-1 synergistically regulate the morphology of hematopoietic stem cells. J. Cell Biol. 220, e202010118 (2021)."
+  },
+  {
+   "n": 63,
+   "key": "10776_CR63",
+   "doi": "10.1016/j.celrep.2017.02.008",
+   "author": "M Nozumi",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Nozumi, M., Nakatsu, F., Katoh, K. & Igarashi, M. Coordinated movement of vesicles and actin bundles during nerve growth revealed by superresolution microscopy. Cell Rep. 18, 2203–2216 (2017)."
+  },
+  {
+   "n": 64,
+   "key": "10776_CR64",
+   "doi": "10.1002/0471142727.mb1421s98",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lang, M., Rudolf, F. & Stelling, J. Use of youscope to implement systematic microscopy protocols. Curr. Protoc. Mol. Biol. 98, 4121 (2012)."
+  },
+  {
+   "n": 65,
+   "key": "10776_CR65",
+   "doi": "10.1038/ncomms14836",
+   "author": "T Peng",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Peng, T. et al. A BaSiC tool for background and shading correction of optical microscopy images. Nat. Commun. 8, 14836 (2017)."
+  },
+  {
+   "n": 66,
+   "key": "10776_CR66",
+   "doi": "10.1093/bioinformatics/btx107",
+   "author": "O Hilsenbeck",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Hilsenbeck, O. et al. fastER: a user-friendly tool for ultrafast and robust cell segmentation in large-scale microscopy. Bioinformatics 33, 2020–2028 (2017)."
+  },
+  {
+   "n": 67,
+   "key": "10776_CR67",
+   "doi": "10.1109/tmi.2014.2370951",
+   "author": "KEG Magnusson",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Magnusson, K. E. G., Jalden, J., Gilbert, P. M. & Blau, H. M. Global linking of cell tracks using the viterbi algorithm. IEEE Trans. Med. Imaging 34, 911–929 (2015)."
+  },
+  {
+   "n": 68,
+   "key": "10776_CR68",
+   "doi": "10.1038/nbt.3626",
+   "author": "O Hilsenbeck",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Hilsenbeck, O. et al. Software tools for single-cell tracking and quantification of cellular and molecular properties. Nat. Biotechnol. 34, 703–706 (2016)."
+  },
+  {
+   "n": 69,
+   "key": "10776_CR69",
+   "doi": "10.7554/elife.29834",
+   "author": "A Muroyama",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Muroyama, A. & Lechler, T. A transgenic toolkit for visualizing and perturbing microtubules reveals unexpected functions in the epidermis. Elife 6, 1–19 (2017)."
+  },
+  {
+   "n": 70,
+   "key": "10776_CR70",
+   "doi": "10.1038/s41592-019-0539-z",
+   "author": "MK Driscoll",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Driscoll, M. K. et al. Robust and automated detection of subcellular morphological motifs in 3D microscopy images. Nat. Methods 16, 1037–1044 (2019)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1968628080",
+   "doi": "10.1038/nature09262",
+   "title": "Mesenchymal and haematopoietic stem cells form a unique bone marrow niche",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Simón Méndez‐Ferrer",
+    "Tatyana V. Michurina",
+    "Francesca Ferraro",
+    "Amin R. Mazloom",
+    "Ben D. MacArthur",
+    "Sérgio A. Lira",
+    "David T. Scadden",
+    "Avi Ma’ayan",
+    "Grigori Enikolopov",
+    "Paul S. Frenette"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2070154483",
+   "doi": "10.1016/j.cell.2008.10.048",
+   "title": "Hematopoietic Stem Cells Reversibly Switch from Dormancy to Self-Renewal during Homeostasis and Repair",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Anne Wilson",
+    "Elisa Laurenti",
+    "Gabriela Oser",
+    "Richard C. van der Wath",
+    "William E. Blanco-Bose",
+    "Maike Jaworski",
+    "Sandra Offner",
+    "Cyrille F. Dunant",
+    "Leonid G. Eshkind",
+    "Ernesto Bockamp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041357218",
+   "doi": "10.1038/nature10783",
+   "title": "Endothelial and perivascular cells maintain haematopoietic stem cells",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lei Ding",
+    "Thomas L. Saunders",
+    "Grigori Enikolopov",
+    "Sean J. Morrison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2035538295",
+   "doi": "10.1038/nature06887",
+   "title": "Rapid leukocyte migration by integrin-independent flowing and squeezing",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tim Lämmermann",
+    "B. Bader",
+    "Susan J. Monkley",
+    "Tim Worbs",
+    "Roland Wedlich‐Söldner",
+    "Karin Hirsch",
+    "Markus Keller",
+    "Reinhold Förster",
+    "David R. Critchley",
+    "Reinhard Fässler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060930865",
+   "doi": "10.1038/nature12612",
+   "title": "Arteriolar niches maintain haematopoietic stem cell quiescence",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuya Kunisaki",
+    "Ingmar B. Bruns",
+    "Christoph Scheiermann",
+    "Jalal Uddin Ahmed",
+    "Sandra Pinho",
+    "Dachuan Zhang",
+    "Toshihide Mizoguchi",
+    "Qiaozhi Wei",
+    "Daniel Lucas",
+    "Keisuke Ito"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2030956730",
+   "doi": "10.1038/nature07434",
+   "title": "Live-animal tracking of individual haematopoietic stem/progenitor cells in their niche",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cristina Lo Celso",
+    "Heather E. Fleming",
+    "Juwell W. Wu",
+    "Cher X. Zhao",
+    "Sam Miake-Lye",
+    "Joji Fujisaki",
+    "Daniel C. Côté",
+    "David W. Rowe",
+    "Charles P. Lin",
+    "David T. Scadden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018420076",
+   "doi": "10.1016/j.stem.2007.10.020",
+   "title": "Thrombopoietin/MPL Signaling Regulates Hematopoietic Stem Cell Quiescence and Interaction with the Osteoblastic Niche",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hiroki Yoshihara",
+    "Fumio Arai",
+    "Kentaro Hosokawa",
+    "Tetsuya Hagiwara",
+    "Keiyo Takubo",
+    "Yuka Nakamura",
+    "Yumiko Gomei",
+    "Hiroko Iwasaki",
+    "Sahoko Matsuoka",
+    "Kana Miyamoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2193032347",
+   "doi": "10.1038/nature15250",
+   "title": "Deep imaging of bone marrow shows non-dividing stem cells are mainly perisinusoidal",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Melih Acar",
+    "Kiranmai S. Kocherlakota",
+    "Malea M. Murphy",
+    "James G. Peyer",
+    "Hideyuki Oguro",
+    "Christopher N. Inra",
+    "Christabel Jaiyeola",
+    "Zhiyu Zhao",
+    "Katherine Luby‐Phelps",
+    "Sean J. Morrison"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103121534",
+   "doi": "10.1016/j.stem.2014.07.005",
+   "title": "Identification of Regulatory Networks in HSCs and Their Immediate Progeny via Integrated Proteome, Transcriptome, and DNA Methylome Analysis",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nina Cabezas‐Wallscheid",
+    "Daniel Klimmeck",
+    "Jenny Hansson",
+    "Daniel B. Lipka",
+    "Alejandro Reyes",
+    "Qi Wang",
+    "Dieter Weichenhan",
+    "Amelie Lier",
+    "Lisa von Paleske",
+    "Simon Renders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141874645",
+   "doi": "10.1084/jem.20091318",
+   "title": "Heterogeneity and hierarchy within the most primitive hematopoietic stem cell compartment",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yohei Morita",
+    "Hideo Ema",
+    "Hiromitsu Nakauchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988642695",
+   "doi": "10.1016/j.cell.2015.01.056",
+   "title": "Actin Flows Mediate a Universal Coupling between Cell Speed and Cell Persistence",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Paolo Maiuri",
+    "Jean-François Rupprecht",
+    "Stefan Wieser",
+    "Verena Ruprecht",
+    "Olivier Bénichou",
+    "Nicolas Carpi",
+    "Mathieu Coppey",
+    "Simon de Beco",
+    "Nir S. Gov",
+    "Carl‐Philipp Heisenberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2610808603",
+   "doi": "10.1016/j.cell.2017.04.018",
+   "title": "Vitamin A-Retinoic Acid Signaling Regulates Hematopoietic Stem Cell Dormancy",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Nina Cabezas‐Wallscheid",
+    "Florian Buettner",
+    "Pia Sommerkamp",
+    "Daniel Klimmeck",
+    "Luisa Ladel",
+    "Frederic B. Thalheimer",
+    "Daniel Pastor‐Flores",
+    "Letícia Prates Roma",
+    "Simon Renders",
+    "Petra Zeisberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2622865236",
+   "doi": "10.1038/ncomms14836",
+   "title": "A BaSiC tool for background and shading correction of optical microscopy images",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tingying Peng",
+    "Kurt S. Thorn",
+    "Timm Schroeder",
+    "Lichao Wang",
+    "Fabian Joachim Theis",
+    "Carsten Marr",
+    "Nassir Navab"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967114867",
+   "doi": "10.1016/j.stem.2015.01.017",
+   "title": "CDK6 Levels Regulate Quiescence Exit in Human Hematopoietic Stem Cells",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Elisa Laurenti",
+    "Catherine Frelin",
+    "Stephanie Zhi-Juan Xie",
+    "Robin Ferrari",
+    "Cyrille F. Dunant",
+    "Sasan Zandi",
+    "Andrea L. Neumann",
+    "Ian Plumb",
+    "Sergei R. Doulatov",
+    "Jing Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2261428502",
+   "doi": "10.1038/nature16943",
+   "title": "Hoxb5 marks long-term haematopoietic stem cells and reveals a homogenous perivascular niche",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "James Y. Chen",
+    "Masanori Miyanishi",
+    "Sean K. Wang",
+    "Satoshi Yamazaki",
+    "Rahul Sinha",
+    "Kevin Shuolong Kao",
+    "Jun Seita",
+    "Debashis Sahoo",
+    "Hiromitsu Nakauchi",
+    "Irving L. Weissman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093351508",
+   "doi": "10.1038/nmeth0310-168",
+   "title": "Lifeact mice for studying F-actin dynamics",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Julia Riedl",
+    "Kevin C. Flynn",
+    "Aurelia Raducanu",
+    "Florian Gärtner",
+    "Gisela Beck",
+    "Michael R. Bösl",
+    "Frank Bradke",
+    "Steffen Maßberg",
+    "Attila Aszódi",
+    "Michael Sixt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2931582083",
+   "doi": "10.1038/s41586-019-1087-5",
+   "title": "Nuclear positioning facilitates amoeboid migration along the path of least resistance",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jörg Renkawitz",
+    "Aglaja Kopf",
+    "Julian Stopp",
+    "Ingrid de Vries",
+    "Meghan K. Driscoll",
+    "Jack Merrin",
+    "Robert Hauschild",
+    "Erik S. Welf",
+    "Gaudenz M. Danuser",
+    "Reto Paul Fiolka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2040595174",
+   "doi": "10.1182/blood-2009-09-241000",
+   "title": "AKT1 and AKT2 maintain hematopoietic stem cell function by regulating reactive oxygen species",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marisa M. Juntilla",
+    "Vineet Patil",
+    "Marco Calamito",
+    "Rohan Prakash Joshi",
+    "Morris J. Birnbaum",
+    "Gary A. Koretzky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3004951630",
+   "doi": "10.1038/s41586-020-1971-z",
+   "title": "Live-animal imaging of native haematopoietic stem and progenitor cells",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Constantina Christodoulou",
+    "Joel A. Spencer",
+    "Shu-Chi Allison Yeh",
+    "Raphaël Turcotte",
+    "Konstantinos D. Kokkaliaris",
+    "Riccardo Panero",
+    "Azucena Ramos",
+    "Guoji Guo",
+    "Negar Seyedhassantehrani",
+    "Tatiana V. Esipova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3043399522",
+   "doi": "10.1038/s41586-020-2503-6",
+   "title": "Single-cell lineage tracing unveils a role for TCF15 in haematopoiesis",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alejo Rodriguez-Fraticelli",
+    "Caleb Weinreb",
+    "Shou‐Wen Wang",
+    "Rosa Portero Migueles",
+    "Maja Jankovic",
+    "Marc Usart",
+    "Allon Moshe Klein",
+    "Sally Lowell",
+    "Fernando D. Camargo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2129223507",
+   "doi": "10.1109/tmi.2014.2370951",
+   "title": "Global Linking of Cell Tracks Using the Viterbi Algorithm",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Klas E. G. Magnusson",
+    "Joakim Jaldén",
+    "Penney M. Gilbert",
+    "Helen M. Blau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2591514928",
+   "doi": "10.1038/nmeth.4182",
+   "title": "Prospective identification of hematopoietic lineage choice by deep learning",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Felix Buggenthin",
+    "Florian Buettner",
+    "Philipp S. Hoppe",
+    "Max Endele",
+    "Manuel Kroiss",
+    "Michael K. Strasser",
+    "Michael Schwarzfischer",
+    "Dirk Loeffler",
+    "Konstantinos D. Kokkaliaris",
+    "Oliver Hilsenbeck"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2112643617",
+   "doi": "10.1084/jem.20130428",
+   "title": "Fgd5 identifies hematopoietic stem cells in the murine bone marrow",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Roi Gazit",
+    "Pankaj Kumar Mandal",
+    "Wataru Ebina",
+    "Ayal Ben‐Zvi",
+    "César Nombela‐Arrieta",
+    "Leslie E. Silberstein",
+    "Derrick J. Rossi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1992920115",
+   "doi": "10.1073/pnas.0810584105",
+   "title": "mTORC1-dependent and -independent regulation of stem cell renewal, differentiation, and mobilization",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Boyi Gan",
+    "Ergün Sahin",
+    "Shan Jiang",
+    "Abel Sánchez‐Aguilera",
+    "Kenneth L. Scott",
+    "Lynda Chin",
+    "David A. Williams",
+    "David J. Kwiatkowski",
+    "Ronald Anthony DePinho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2088404888",
+   "doi": "10.1016/j.cub.2012.07.052",
+   "title": "The first World Cell Race",
+   "year": 2012,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Paolo Maiuri",
+    "Emmanuel Terriac",
+    "Perrine Paul‐Gilloteaux",
+    "Timothée Vignaud",
+    "Krista A. McNally",
+    "James Onuffer",
+    "Kurt S. Thorn",
+    "Phuong Anh H. Nguyen",
+    "Nefeli Georgoulia",
+    "Daniel Y. H. Soong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2971867169",
+   "doi": "10.1038/s41586-019-1531-6",
+   "title": "Asymmetric lysosome inheritance predicts activation of haematopoietic stem cells",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dirk Loeffler",
+    "Arne Wehling",
+    "Florin Schneiter",
+    "Yang Zhang",
+    "Niklas Müller‐Bötticher",
+    "Philipp S. Hoppe",
+    "Oliver Hilsenbeck",
+    "Konstantinos D. Kokkaliaris",
+    "Max Endele",
+    "Timm Schroeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2468991623",
+   "doi": "10.1038/nbt.3626",
+   "title": "Software tools for single-cell tracking and quantification of cellular and molecular properties",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Oliver Hilsenbeck",
+    "Michael Schwarzfischer",
+    "Stavroula Skylaki",
+    "Bernhard Schauberger",
+    "Philipp S. Hoppe",
+    "Dirk Loeffler",
+    "Konstantinos D. Kokkaliaris",
+    "Simon Hastreiter",
+    "Eleni Skylaki",
+    "Adam A. Filipczyk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995701551",
+   "doi": "10.1016/j.stem.2010.11.030",
+   "title": "Robo4 Cooperates with Cxcr4 to Specify Hematopoietic Stem Cell Localization to Bone Marrow Niches",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Stephanie Smith‐Berdan",
+    "Andrew Nguyen",
+    "Deena Hassanein",
+    "Matthew Zimmer",
+    "Fernando Ugarte",
+    "Jesús Ciriza",
+    "Dean Li",
+    "Marcos E. García‐Ojeda",
+    "Lindsay Hinck",
+    "E. Camilla Forsberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023247597",
+   "doi": "10.1083/jcb.201907154",
+   "title": "Microtubules control cellular shape and coherence in amoeboid migrating cells",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Aglaja Kopf",
+    "Jörg Renkawitz",
+    "Robert Hauschild",
+    "Irute Girkontaite",
+    "Kerry Tedford",
+    "Jack Merrin",
+    "Oliver Thorn‐Seshold",
+    "Dirk H. Trauner",
+    "Hans Häcker",
+    "Klaus‐Dieter Fischer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2916431834",
+   "doi": "10.1038/s41586-019-0962-4",
+   "title": "The centrosome protein AKNA regulates neurogenesis via microtubule organization",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Germán Camargo Ortega",
+    "Sven Falk",
+    "Pia Annette Johansson",
+    "Elise Peyre",
+    "Loïc Broix",
+    "Sanjeeb Kumar Sahu",
+    "William Graham Hirst",
+    "Thomas Schlichthaerle",
+    "Camino de Juan Romero",
+    "Kalina Draganova"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3048219096",
+   "doi": "10.1182/blood.2020006574",
+   "title": "Adult blood stem cell localization reflects the abundance of reported bone marrow niche cell types and their combinations",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Konstantinos D. Kokkaliaris",
+    "Leo Kunz",
+    "Nina Cabezas‐Wallscheid",
+    "Constantina Christodoulou",
+    "Simon Renders",
+    "Fernando D. Camargo",
+    "Andreas Trumpp",
+    "David T. Scadden",
+    "Timm Schroeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2085188150",
+   "doi": "10.1182/blood-2007-09-115006",
+   "title": "CD150− side population cells represent a functionally distinct population of long-term hematopoietic stem cells",
+   "year": 2007,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "David C. Weksberg",
+    "Stuart M. Chambers",
+    "Nathan C. Boles",
+    "Margaret A. Goodell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2018776134",
+   "doi": "10.1073/pnas.0602548103",
+   "title": "High-resolution video monitoring of hematopoietic stem cells cultured in single-cell arrays identifies new features of self-renewal",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brad J. Dykstra",
+    "John Ramunas",
+    "David G. Kent",
+    "Lindsay McCaffrey",
+    "Erin Szumsky",
+    "Liam Kelly",
+    "Kristen Farn",
+    "April Blaylock",
+    "Connie J. Eaves",
+    "Eric J. Jervis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972502550",
+   "doi": "10.1038/s41592-019-0539-z",
+   "title": "Robust and automated detection of subcellular morphological motifs in 3D microscopy images",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Meghan K. Driscoll",
+    "Erik S. Welf",
+    "Andrew R. Jamieson",
+    "Kevin M. Dean",
+    "Tadamoto Isogai",
+    "Reto Paul Fiolka",
+    "Gaudenz M. Danuser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2955243605",
+   "doi": "10.1016/j.celrep.2019.06.008",
+   "title": "Environmental Optimization Enables Maintenance of Quiescent Hematopoietic Stem Cells Ex Vivo",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hiroshi Kobayashi",
+    "Takayuki Morikawa",
+    "Ayumi Okinaga",
+    "Fumie Hamano",
+    "Tomomi Hashidate‐Yoshida",
+    "Shintaro Watanuki",
+    "Daisuke Hishikawa",
+    "Hideo Shindou",
+    "Fumio Arai",
+    "Yasuaki Kabe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037229000",
+   "doi": "10.1016/j.stem.2020.06.003",
+   "title": "Intravital Imaging Reveals Motility of Adult Hematopoietic Stem Cells in the Bone Marrow Niche",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Samik K. Upadhaya",
+    "Oleg Krichevsky",
+    "Ilseyar Akhmetzyanova",
+    "Catherine M. Sawai",
+    "David Fooksman",
+    "Boris Reizis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3105827167",
+   "doi": "10.3390/biology9110403",
+   "title": "Fascin in Cell Migration: More Than an Actin Bundling Protein",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maureen C. Lamb",
+    "Tina L. Tootle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2592920807",
+   "doi": "10.1093/bioinformatics/btx107",
+   "title": "fastER: a user-friendly tool for ultrafast and robust cell segmentation in large-scale microscopy",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oliver Hilsenbeck",
+    "Michael Schwarzfischer",
+    "Dirk Loeffler",
+    "Sotiris Dimopoulos",
+    "Simon Hastreiter",
+    "Carsten Marr",
+    "Fabian Joachim Theis",
+    "Timm Schroeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3107946367",
+   "doi": "10.7554/elife.62210",
+   "title": "Proteomic analysis of young and old mouse hematopoietic stem cells and their progenitors reveals post-transcriptional regulation in stem cells",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Balyn W. Zaro",
+    "Joseph J. Noh",
+    "Victoria L. Mascetti",
+    "János Demeter",
+    "Benson M. George",
+    "Monika Żukowska",
+    "Gunsagar Singh Gulati",
+    "Rahul Sinha",
+    "Ryan A. Flynn",
+    "Allison M. Banuelos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2166749566",
+   "doi": "10.1084/jem.20051325",
+   "title": "Endomucin, a CD34-like sialomucin, marks hematopoietic stem cells throughout development",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Azusa Matsubara",
+    "Atsushi Iwama",
+    "Satoshi Yamazaki",
+    "Chie Furuta",
+    "Ryutaro Hirasawa",
+    "Yohei Morita",
+    "Mitsujiro Osawa",
+    "Tsutomu Motohashi",
+    "Koji Eto",
+    "Hideo Ema"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2065156534",
+   "doi": "10.1182/blood-2013-10-534859",
+   "title": "In vivo time-lapse imaging shows diverse niche engagement by quiescent and naturally activated hematopoietic stem cells",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Narges M. Rashidi",
+    "Mark Scott",
+    "Nico Scherf",
+    "Axel Krinner",
+    "Jens Kalchschmidt",
+    "Kleoniki Gounaris",
+    "Murray E. Selkirk",
+    "Ingo Roeder",
+    "Cristina Lo Celso"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2591660462",
+   "doi": "10.1016/j.celrep.2017.02.008",
+   "title": "Coordinated Movement of Vesicles and Actin Bundles during Nerve Growth Revealed by Superresolution Microscopy",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Motohiro Nozumi",
+    "Fubito Nakatsu",
+    "Kaoru Katoh",
+    "Michihiro Igarashi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950070192",
+   "doi": "10.1371/journal.pcbi.1005927",
+   "title": "Inferring cell state by quantitative motility analysis reveals a dynamic state system and broken detailed balance",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jacob C. Kimmel",
+    "Amy Y. Chang",
+    "Andrew S. Brack",
+    "Wallace F. Marshall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2710687000",
+   "doi": "10.7554/elife.29834",
+   "title": "A transgenic toolkit for visualizing and perturbing microtubules reveals unexpected functions in the epidermis",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Andrew Muroyama",
+    "Terry Lechler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2993674825",
+   "doi": "10.1016/j.stem.2019.10.003",
+   "title": "A 3D Tissue-wide Digital Imaging Pipeline for Quantitation of Secreted Molecules Shows Absence of CXCL12 Gradients in Bone Marrow",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Leo Kunz",
+    "Timm Schroeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2461236319",
+   "doi": "10.1182/blood-2016-03-705590",
+   "title": "Identification of factors promoting ex vivo maintenance of mouse hematopoietic stem cells by long-term single-cell quantification",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Konstantinos D. Kokkaliaris",
+    "Erin Drew",
+    "Max Endele",
+    "Dirk Loeffler",
+    "Philipp S. Hoppe",
+    "Oliver Hilsenbeck",
+    "Bernhard Schauberger",
+    "Christoph Hinzen",
+    "Stavroula Skylaki",
+    "Marina Theodorou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791981702",
+   "doi": "10.1182/blood-2017-07-794131",
+   "title": "Mouse and human HSPC immobilization in liquid culture by CD43- or CD44-antibody coating",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dirk Loeffler",
+    "Weijia Wang",
+    "Alois Hopf",
+    "Oliver Hilsenbeck",
+    "Paul Emile Bourgine",
+    "Fabian Rudolf",
+    "Iván Martín",
+    "Timm Schroeder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1525553888",
+   "doi": "10.1002/0471142727.mb1421s98",
+   "title": "Use of YouScope to Implement Systematic Microscopy Protocols",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Moritz Lang",
+    "Fabian Rudolf",
+    "Jörg Stelling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1877475121",
+   "doi": "10.1016/j.stemcr.2015.09.003",
+   "title": "Different Motile Behaviors of Human Hematopoietic Stem versus Progenitor Cells at the Osteoblastic Niche",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katie Foster",
+    "François Lassailly",
+    "Fernando Anjos‐Afonso",
+    "Erin Currie",
+    "Kevin Rouault‐Pierre",
+    "Dominique A. Bonnet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3027944362",
+   "doi": "10.1002/stem.3205",
+   "title": "Ubiquitous overexpression of CXCL12 confers radiation protection and enhances mobilization of hematopoietic stem and progenitor cells",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Smrithi Rajendiran",
+    "Stephanie Smith‐Berdan",
+    "Leo Kunz",
+    "Maurizio Risolino",
+    "Licia Selleri",
+    "Timm Schroeder",
+    "E. Camilla Forsberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390618996",
+   "doi": "10.1016/j.stem.2023.12.001",
+   "title": "A time- and single-cell-resolved model of murine bone marrow hematopoiesis",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Iwo Kuciński",
+    "Joana Campos",
+    "Melania Barile",
+    "Francesco Severi",
+    "Natacha Bohin",
+    "Pedro Nuno Moreira",
+    "Lewis Allen",
+    "Hannah Lawson",
+    "Myriam Luydmila Rachelle Haltalli",
+    "Sarah J. Kinston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285090966",
+   "doi": "10.1111/brv.12883",
+   "title": "A guide to area‐restricted search: a foundational foraging behaviour",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Arik Dorfman",
+    "Thomas Trenholm Hills",
+    "Inon Scharf"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3139116235",
+   "doi": "10.1182/blood.2020007876",
+   "title": "Mouse multipotent progenitor 5 cells are located at the interphase between hematopoietic stem and progenitor cells",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pia Sommerkamp",
+    "Mari Carmen Romero-Mulero",
+    "Andreas Narr",
+    "Luisa Ladel",
+    "Lucie S. P. Hustin",
+    "Katharina Schönberger",
+    "Simon Renders",
+    "Sandro Altamura",
+    "Petra Zeisberger",
+    "Karin Jäcklein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389222076",
+   "doi": "10.1016/j.crmeth.2023.100655",
+   "title": "u-track3D: Measuring, navigating, and validating dense particle trajectories in three dimensions",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Philippe Roudot",
+    "Wesley R. Legant",
+    "Qiongjing Zou",
+    "Kevin M. Dean",
+    "Tadamoto Isogai",
+    "Erik S. Welf",
+    "Ana Filipa David",
+    "Daniel Wolfram Gerlich",
+    "Reto Paul Fiolka",
+    "Eric Betzig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293063328",
+   "doi": "10.15252/embr.202255502",
+   "title": "Identification and characterization of in vitro expanded hematopoietic stem cells",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "L C James",
+    "Daniel Bode",
+    "Iwo Kuciński",
+    "Alyssa H. Cull",
+    "Fiona Bain",
+    "Hans Jiro Becker",
+    "Maria Jassinskaja",
+    "Melania Barile",
+    "Grace Boyd",
+    "Miriam Belmonte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382394135",
+   "doi": "10.1016/j.stem.2023.06.002",
+   "title": "Controlling genetic heterogeneity in gene-edited hematopoietic stem cells by single-cell expansion",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hans Jiro Becker",
+    "Reiko Ishida",
+    "Adam C. Wilkinson",
+    "Takaharu Kimura",
+    "Michelle Sue Jann Lee",
+    "Cevayir Coban",
+    "Yasunori Ota",
+    "Yosuke Tanaka",
+    "Meike Maria Roskamp",
+    "Tsubasa Sano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4254524067",
+   "doi": "10.1016/j.bmcl.2019.01.035",
+   "title": "Structure-based design, synthesis and biological evaluation of a novel series of isoquinolone and pyrazolo[4,3-c]pyridine inhibitors of fascin 1 as potential anti-metastatic agents",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stuart Francis",
+    "Daniel R. Croft",
+    "Alexander W. Schüttelkopf",
+    "Charles Parry",
+    "Angelo Pugliese",
+    "Ken Cameron",
+    "Sophie Claydon",
+    "Martin J. Drysdale",
+    "Claire Gardner",
+    "Andrea Gohlke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196967738",
+   "doi": "10.1016/j.exphem.2021.08.009",
+   "title": "The Akt–mTOR network at the interface of hematopoietic stem cell homeostasis",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Feng Wu",
+    "Zhe Chen",
+    "Jingbo Liu",
+    "Yu Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388455487",
+   "doi": "10.7554/elife.91826.3",
+   "title": "Ex vivo expansion potential of murine hematopoietic stem cells is a rare property only partially predicted by phenotype",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qinyu Zhang",
+    "Rasmus Olofzon",
+    "Anna Konturek-Cieśla",
+    "Ouyang Yuan",
+    "David Bryder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285091897",
+   "doi": "10.1182/blood.2022016880",
+   "title": "Combining single-cell tracking and omics improves blood stem cell fate regulator identification",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Arne Wehling",
+    "Dirk Loeffler",
+    "Yang Zhang",
+    "Tobías Kull",
+    "Cinzia Donato",
+    "Barbara Maria Szczerba",
+    "Germán Camargo Ortega",
+    "Minkyoung Lee",
+    "Andreas E. Moor",
+    "Berthold Göttgens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393163441",
+   "doi": "10.1038/s41598-024-57578-x",
+   "title": "Differential prognostic values of the three AKT isoforms in acute myeloid leukemia",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eulalie Corre",
+    "Cécile Soum",
+    "Romain Pfeifer",
+    "Chloé Bessière",
+    "Sandra Dailhau",
+    "Catherine Marbœuf",
+    "Fabienne Meggetto",
+    "Christian Touriol",
+    "Christian Récher",
+    "Marina Bousquet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3137335307",
+   "doi": "10.15252/embj.2020105806",
+   "title": "PTENε suppresses tumor metastasis through regulation of filopodia formation",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Qiaoling Zhang",
+    "Hui Liang",
+    "Xuyang Zhao",
+    "Lin Zheng",
+    "Yunqiao Li",
+    "Jingjing Gong",
+    "Yizhang Zhu",
+    "Yan Jin",
+    "Yuxin Yin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3159064086",
+   "doi": "10.1016/j.stemcr.2021.04.002",
+   "title": "Hematopoietic stem cells retain functional potential and molecular identity in hibernation cultures",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Caroline Anna Oedekoven",
+    "Miriam Belmonte",
+    "Daniel Bode",
+    "Fiona Kathryn Hamey",
+    "Mairi S. Shepherd",
+    "James Lok Chi Che",
+    "Grace Boyd",
+    "Craig McDonald",
+    "Serena Belluschi",
+    "Evangelia Diamanti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401101681",
+   "doi": "10.1038/s41419-024-06929-7",
+   "title": "Deficiency of SIAH1 promotes the formation of filopodia by increasing the accumulation of FASN in liver cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhiyi Liu",
+    "Qinghe Hu",
+    "Kuan Cao",
+    "Jun Sun",
+    "Licheng Cui",
+    "Mengxuan Ji",
+    "Wengang Shan",
+    "Weichao Yang",
+    "Guowei Zhang",
+    "Zilu Tian"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195186524",
+   "doi": "10.1083/jcb.202010118",
+   "title": "Membrane-bound SCF and VCAM-1 synergistically regulate the morphology of hematopoietic stem cells",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jia Hao",
+    "Hao Zhou",
+    "Kristen Nemes",
+    "Daniel P. Yen",
+    "Winfield Zhao",
+    "Charles S. Bramlett",
+    "Bowen Wang",
+    "Rong Lu",
+    "Keyue Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3118318869",
+   "doi": "10.1016/j.bbrc.2020.12.077",
+   "title": "Hoxb5 defines the heterogeneity of self-renewal capacity in the hematopoietic stem cell compartment",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Taro Sakamaki",
+    "Kevin Shuolong Kao",
+    "Katsuyuki Nishi",
+    "James Y. Chen",
+    "Kay Sadaoka",
+    "Momo Fujii",
+    "Akifumi Takaori‐Kondo",
+    "Irving L. Weissman",
+    "Masanori Miyanishi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283274924",
+   "doi": "10.1016/j.tcb.2022.03.004",
+   "title": "Centrosome heterogeneity in stem cells regulates cell diversity",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Germán Camargo Ortega",
+    "Magdalena Götz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385240265",
+   "doi": "10.1186/s12903-023-03191-9",
+   "title": "FSCN1 promotes proliferation, invasion and glycolysis via the IRF4/AKT signaling pathway in oral squamous cell carcinoma",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liang Li",
+    "Lihui Chen",
+    "Zhangwei Li",
+    "Shiqin Huang",
+    "Yaoyao Chen",
+    "Zhiyong Li",
+    "Wenkuan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297494771",
+   "doi": "10.1038/s41598-022-19013-x",
+   "title": "Multiparameter analysis of timelapse imaging reveals kinetics of megakaryocytic erythroid progenitor clonal expansion and differentiation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vanessa M. Scanlon",
+    "Evrett N. Thompson",
+    "Betty R. Lawton",
+    "Maria P. Kochugaeva",
+    "Kevinminh Ta",
+    "Madeline Y. Mayday",
+    "Juliana M. Xavier-Ferrucio",
+    "Elaine Y. Kang",
+    "Nicole M. Eskow",
+    "Yi-Chien Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289523702",
+   "doi": "10.1038/s42003-022-03733-x",
+   "title": "Bone marrow imaging reveals the migration dynamics of neonatal hematopoietic stem cells",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuji Takihara",
+    "Takumi Higaki",
+    "Tomomasa Yokomizo",
+    "Terumasa Umemoto",
+    "Kazunori Ariyoshi",
+    "Michihiro Hashimoto",
+    "Maiko Sezaki",
+    "Hitoshi Takizawa",
+    "Toshihiro Inoue",
+    "Toshio Suda"
+   ]
+  }
+ ]
+}

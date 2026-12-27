@@ -1,0 +1,1889 @@
+{
+ "doi": "10.1093/bib/bbag505",
+ "key": "10.1093_bib_bbag505",
+ "field": "biology",
+ "journal": "BRIEFINGS IN BIOINFORMATICS",
+ "title": "HighFold4: extending AlphaFold3 to accurate cyclic peptide conformation prediction via custom chemical connectivity",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Chengyun Zhang",
+  "Wentong Wang",
+  "Renjie Zhu",
+  "Sen Cao",
+  "Yiqi Xu",
+  "Zhu Ning",
+  "Yaling Wu",
+  "Jingjing Guo",
+  "Hongliang Duan"
+ ],
+ "openalex_id": "https://openalex.org/W7213330102",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13577668",
+ "words": 8630,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1. Jumper J , Evans R , Pritzel A , et al. Highly accurate protein structure prediction with AlphaFold . Nature 2021 ; 596 : 583 – 9 . 10.1038/s41586-021-03819-2 34265844 PMC8371605",
+   "doi": "10.1038/s41586-021-03819-2"
+  },
+  {
+   "id": "ref2",
+   "text": "2. Mirdita M , Ovchinnikov S , Steinegger M . ColabFold - making protein folding accessible to all . Nat Methods 2022; 19 :679–82. 10.1038/s41592-022-01488-1 PMC9184281 35637307",
+   "doi": "10.1038/s41592-022-01488-1"
+  },
+  {
+   "id": "ref3",
+   "text": "3. Wang G , Fang X , Wu Z et al . HelixFold: an efficient implementation of AlphaFold2 using PaddlePaddle . arXiv 2022. 10.48550/ARXIV.2207.05477",
+   "doi": "10.48550/arxiv.2207.05477"
+  },
+  {
+   "id": "ref4",
+   "text": "4. Li Z , Liu X , Chen W , et al. Uni-fold: an open-source platform for developing protein folding models beyond AlphaFold . bioRxiv 2022 . 10.1101/2022.08.04.502811",
+   "doi": "10.1101/2022.08.04.502811"
+  },
+  {
+   "id": "ref5",
+   "text": "5. Goverde CA , Wolf B , Khakzad H , et al. De novo protein design by inversion of the AlphaFold structure prediction network . Protein Sci 2023 ; 32 : e4653 . 10.1002/pro.4653 37165539 PMC10204179",
+   "doi": "10.1002/pro.4653"
+  },
+  {
+   "id": "ref6",
+   "text": "6. Lin Z , Akin H , Rao R , et al. Evolutionary-scale prediction of atomic-level protein structure with a language model . Science 2023 ; 379 : 1123 – 30 . 10.1126/science.ade2574 36927031",
+   "doi": "10.1126/science.ade2574"
+  },
+  {
+   "id": "ref7",
+   "text": "7. Rennie ML , Oliver MR . Emerging Frontiers in protein structure prediction following the AlphaFold revolution . J R Soc Interface 2025 ; 22 : 20240886 . 10.1098/rsif.2024.0886 40233800 PMC11999738",
+   "doi": "10.1098/rsif.2024.0886"
+  },
+  {
+   "id": "ref8",
+   "text": "8. Meng Y , Zhang Z , Zhou C , et al. Protein structure prediction via deep learning: an in-depth review . Front Pharmacol 2025 ; 16 : 1498662 . 10.3389/fphar.2025.1498662 40248099 PMC12003282",
+   "doi": "10.3389/fphar.2025.1498662"
+  },
+  {
+   "id": "ref9",
+   "text": "9. Jendrusch MA , Yang ALJ , Cacace E , et al. AlphaDesign: a de novo protein design framework based on AlphaFold . Mol Syst Biol 2025 ; 21 : 1166 – 89 . 10.1038/s44320-025-00119-z 40527958 PMC12405559",
+   "doi": "10.1038/s44320-025-00119-z"
+  },
+  {
+   "id": "ref10",
+   "text": "10. Yin T , Chen Y , Wang Y , et al. Protein structure prediction powered by artificial intelligence: from biochemical foundations to practical applications . Front Mol Biosci 2026 ; 13 : 1767821 . 10.3389/fmolb.2026.1767821 41878008 PMC13006253",
+   "doi": "10.3389/fmolb.2026.1767821"
+  },
+  {
+   "id": "ref11",
+   "text": "11. Abramson J , Adler J , Dunger J , et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3 . Nature 2024 ; 630 : 493 – 500 . 10.1038/s41586-024-07487-w 38718835 PMC11168924",
+   "doi": "10.1038/s41586-024-07487-w"
+  },
+  {
+   "id": "ref12",
+   "text": "12. Liu CC , Schultz PG . Adding new chemistries to the genetic code . Annu Rev Biochem 2010 ; 79 : 413 – 44 . 10.1146/annurev.biochem.052308.105824 20307192",
+   "doi": "10.1146/annurev.biochem.052308.105824"
+  },
+  {
+   "id": "ref13",
+   "text": "13. Chen Y , Jin S , Zhang M , et al. Unleashing the potential of noncanonical amino acid biosynthesis to create cells with precision tyrosine sulfation . Nat Commun 2022 ; 13 : 5434 . 10.1038/s41467-022-33111-4 36114189 PMC9481576",
+   "doi": "10.1038/s41467-022-33111-4"
+  },
+  {
+   "id": "ref14",
+   "text": "14. Sharma KK , Sharma K , Rao K , et al. Unnatural amino acids: strategies, designs, and applications in medicinal chemistry and drug discovery . J Med Chem 2024 ; 67 : 19932 – 65 . 10.1021/acs.jmedchem.4c00110 39527066 PMC11901032",
+   "doi": "10.1021/acs.jmedchem.4c00110"
+  },
+  {
+   "id": "ref15",
+   "text": "15. Hou Z , Tuo J , Ma X , et al. Recent advances in biosynthesis of non-canonical amino acids and their potentials in strain engineering . Results Eng 2025 ; 25 : 103641 . 10.1016/j.rineng.2024.103641",
+   "doi": "10.1016/j.rineng.2024.103641"
+  },
+  {
+   "id": "ref16",
+   "text": "16. Aguilar Troyano FJ , Merkens K , Anwar K , et al. Radical-based synthesis and modification of amino acids . Angew Chem Int Ed 2021 ; 60 : 1098 – 115 . 10.1002/anie.202010157 PMC7820943 32841470",
+   "doi": "10.1002/anie.202010157"
+  },
+  {
+   "id": "ref17",
+   "text": "17. Hari Babu M , Sim J . Radical-mediated C−H alkylation of glycine derivatives: a straightforward strategy for diverse α-unnatural amino acids . Eur J Org Chem 2022 ; 2022 : e202200859 . 10.1002/ejoc.202200859",
+   "doi": "10.1002/ejoc.202200859"
+  },
+  {
+   "id": "ref18",
+   "text": "18. Zhou M , Feng Z , Zhang X . Recent advances in the synthesis of fluorinated amino acids and peptides . Chem Commun 2023 ; 59 : 1434 – 48 . 10.1039/D2CC06787K 36651307",
+   "doi": "10.1039/d2cc06787k"
+  },
+  {
+   "id": "ref19",
+   "text": "19. Chai Discovery , Boitreaud J , Dent J , et al. Chai-1: decoding the molecular interactions of life . bioRxiv 2024 . 10.1101/2024.10.10.615955",
+   "doi": "10.1101/2024.10.10.615955"
+  },
+  {
+   "id": "ref20",
+   "text": "20. Wohlwend J , Corso G , Passaro S , et al. Boltz-1 democratizing biomolecular interaction Modeling . bioRxiv 2024 . 10.1101/2024.11.19.624167",
+   "doi": "10.1101/2024.11.19.624167"
+  },
+  {
+   "id": "ref21",
+   "text": "21. Liu L , Zhang S , Xue Y et al . Technical report of HelixFold3 for biomolecular structure prediction . arXiv 2024. 10.48550/ARXIV.2408.16975",
+   "doi": "10.48550/arxiv.2408.16975"
+  },
+  {
+   "id": "ref22",
+   "text": "22. Passaro S , Corso G , Wohlwend J , et al. Boltz-2: towards accurate and efficient binding affinity prediction . bioRxiv 2025 . 10.1101/2025.06.14.659707",
+   "doi": "10.1101/2025.06.14.659707"
+  },
+  {
+   "id": "ref23",
+   "text": "23. ByteDance AML , AI4Science Team , Chen X , et al. Protenix - advancing structure prediction through a comprehensive AlphaFold3 reproduction . bioRxiv 2025 . 10.1101/2025.01.08.631967",
+   "doi": "10.1101/2025.01.08.631967"
+  },
+  {
+   "id": "ref24",
+   "text": "24. Peng C , Ni W , Liu Q , et al. A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions . Brief Bioinform 2025 ; 26 : bbaf616 . 10.1093/bib/bbaf616 41313605 PMC12661943",
+   "doi": "10.1093/bib/bbaf616"
+  },
+  {
+   "id": "ref25",
+   "text": "25. Cho Y , Pacesa M , Zhang Z , et al. Boltzdesign1: inverting all-atom structure prediction model for generalized biomolecular binder design molecular biology . bioRxiv 2025 . 10.1101/2025.04.06.647261",
+   "doi": "10.1101/2025.04.06.647261"
+  },
+  {
+   "id": "ref26",
+   "text": "26. Buckton LK , Rahimi MN , McAlpine SR . Cyclic peptides as drugs for intracellular targets: the next frontier in peptide therapeutic development . Chemistry A European J 2021 ; 27 : 1487 – 513 . 10.1002/chem.201905385 32875673",
+   "doi": "10.1002/chem.201905385"
+  },
+  {
+   "id": "ref27",
+   "text": "27. González-Muñiz R , Bonache MÁ , Pérez De Vega MJ . Modulating protein–protein interactions by cyclic and macrocyclic peptides. Prominent strategies and examples . Molecules 2021 ; 26 : 445 . 10.3390/molecules26020445 33467010 PMC7830901",
+   "doi": "10.3390/molecules26020445"
+  },
+  {
+   "id": "ref28",
+   "text": "28. Ji X , Nielsen AL , Heinis C . Cyclic peptides for drug development . Angew Chem Int Ed 2024 ; 63 : e202308251 . 10.1002/anie.202308251 37870189",
+   "doi": "10.1002/anie.202308251"
+  },
+  {
+   "id": "ref29",
+   "text": "29. Swenson CS , Mandava G , Thomas DM , et al. Tackling undruggable targets with designer peptidomimetics and synthetic biologics . Chem Rev 2024 ; 124 : 13020 – 93 . 10.1021/acs.chemrev.4c00423 39540650 PMC12036645",
+   "doi": "10.1021/acs.chemrev.4c00423"
+  },
+  {
+   "id": "ref30",
+   "text": "30. Kim T , Baek E , Kim J . Exploring macrocyclic chemical space: strategies and Technologies for Drug Discovery . Pharmaceuticals 2025 ; 18 : 617 . 10.3390/ph18050617 40430438 PMC12114740",
+   "doi": "10.3390/ph18050617"
+  },
+  {
+   "id": "ref31",
+   "text": "31. Zhang C , Wang W , Zhu N , et al. AlphaFold3 for noncanonical cyclic peptide Modeling: hierarchical benchmarking reveals accuracy and practical guidelines . J Chem Inf Model 2025 ; 65 : 9777 – 89 . 10.1021/acs.jcim.5c01393 40878049",
+   "doi": "10.1021/acs.jcim.5c01393"
+  },
+  {
+   "id": "ref32",
+   "text": "32. Rettie SA , Juergens D , Adebomi V , et al. Accurate de novo Design of High-Affinity Protein-Binding Macrocycles Using Deep Learning . Nat Chem Biol 2025 ; 21 : 1948 – 56 . 10.1038/s41589-025-01929-w 40542165 PMC12643943",
+   "doi": "10.1038/s41589-025-01929-w"
+  },
+  {
+   "id": "ref33",
+   "text": "33. Zhang C , Xu Z , Lin K , et al. CycleDesigner: leveraging CycRFdiffusion and HighFold to design cyclic peptide binders for specific targets . J Chem Inf Model 2025 ; 65 : 6155 – 65 . 10.1021/acs.jcim.5c00227 40495275",
+   "doi": "10.1021/acs.jcim.5c00227"
+  },
+  {
+   "id": "ref34",
+   "text": "34. Rettie SA , Campbell KV , Bera AK , et al. Cyclic peptide structure prediction and design using AlphaFold2 . Nat Commun 2025 ; 16 : 4730 . 10.1038/s41467-025-59940-7 40399308 PMC12095755",
+   "doi": "10.1038/s41467-025-59940-7"
+  },
+  {
+   "id": "ref35",
+   "text": "35. Watson JL , Juergens D , Bennett NR , et al. Novo Design of Protein Structure and Function with RFdiffusion . Nature 2023 ; 620 : 1089 – 100 . 10.1038/s41586-023-06415-8 37433327 PMC10468394",
+   "doi": "10.1038/s41586-023-06415-8"
+  },
+  {
+   "id": "ref36",
+   "text": "36. Cao S , Zhu C , Mao Q , et al. Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3 . Brief Bioinform 2025 ; 26 : bbaf488 . 10.1093/bib/bbaf488 40975836 PMC12450345",
+   "doi": "10.1093/bib/bbaf488"
+  },
+  {
+   "id": "ref37",
+   "text": "37. Rosengren KJ , Clark RJ , Daly NL , et al. Microcin J25 has a threaded sidechain-to-backbone ring structure and not a head-to-tail cyclized backbone . J Am Chem Soc 2003 ; 125 : 12464 – 74 . 10.1021/ja0367703 14531690",
+   "doi": "10.1021/ja0367703"
+  },
+  {
+   "id": "ref38",
+   "text": "38. Chen J , Tsai Y-H . Applications of genetic code expansion in studying protein post-translational modification . J Mol Biol 2022 ; 434 : 167424 . 10.1016/j.jmb.2021.167424 34971673",
+   "doi": "10.1016/j.jmb.2021.167424"
+  },
+  {
+   "id": "ref39",
+   "text": "39. Zhang Y , Sanner MF . AutoDock CrankPep: combining folding and docking to predict protein-peptide complexes . Bioinformatics 2019 ; 35 : 5121 – 7 . 10.1093/bioinformatics/btz459 31161213 PMC6954657",
+   "doi": "10.1093/bioinformatics/btz459"
+  },
+  {
+   "id": "ref40",
+   "text": "40. Berman HM . The protein data Bank . Nucleic Acids Res 2000 ; 28 : 235 – 42 . 10.1093/nar/28.1.235 10592235 PMC102472",
+   "doi": "10.1093/nar/28.1.235"
+  },
+  {
+   "id": "ref41",
+   "text": "41. Burley SK , Bhikadiya C , Bi C , et al. RCSB protein data Bank (RCSB.Org): delivery of experimentally-determined PDB structures alongside one million computed structure models of proteins from artificial intelligence/machine learning . Nucleic Acids Res 2023 ; 51 : D488 – 508 . 10.1093/nar/gkac1077 36420884 PMC9825554",
+   "doi": "10.1093/nar/gkac1077"
+  },
+  {
+   "id": "ref42",
+   "text": "42. Bhardwaj G , O’Connor J , Rettie S , et al. Accurate de novo Design of Membrane-Traversing Macrocycles . Cell 2022 ; 185 : 3520 – 3532.e26 . 10.1016/j.cell.2022.07.019 36041435 PMC9490236",
+   "doi": "10.1016/j.cell.2022.07.019"
+  },
+  {
+   "id": "ref43",
+   "text": "43. Conlan BF , Gillon AD , Craik DJ , et al. Circular proteins and mechanisms of cyclization . Biopolymers 2010 ; 94 : 573 – 83 . 10.1002/bip.21422 20564019",
+   "doi": "10.1002/bip.21422"
+  },
+  {
+   "id": "ref44",
+   "text": "44. Hyun Y . Cyclotides as novel plant-derived scaffolds for orally active cyclic peptide therapeutics . Molecules and Cells 2025 ; 48 : 100252 . 10.1016/j.mocell.2025.100252 40619067 PMC12302265",
+   "doi": "10.1016/j.mocell.2025.100252"
+  },
+  {
+   "id": "ref45",
+   "text": "45. Warshall S . A theorem on Boolean matrices . J ACM 1962 ; 9 : 11 – 2 . 10.1145/321105.321107",
+   "doi": "10.1145/321105.321107"
+  },
+  {
+   "id": "ref46",
+   "text": "46. Senior AW , Evans R , Jumper J , et al. Improved protein structure prediction using potentials from deep learning . Nature 2020 ; 577 : 706 – 10 . 10.1038/s41586-019-1923-7 31942072",
+   "doi": "10.1038/s41586-019-1923-7"
+  },
+  {
+   "id": "ref47",
+   "text": "47. Zhang Y , Skolnick J . Scoring function for automated assessment of protein structure template quality . Proteins 2004 ; 57 : 702 – 10 . 10.1002/prot.20264 15476259",
+   "doi": "10.1002/prot.20264"
+  },
+  {
+   "id": "ref48",
+   "text": "48. Shah A , Guntuboina C , Farimani AB . Peptide-GPT: generative Design of Peptides Using Generative pre-trained transformers and bio-informatic supervision . arXiv 2024. 10.48550/ARXIV.2410.19222",
+   "doi": "10.48550/arxiv.2410.19222"
+  },
+  {
+   "id": "ref49",
+   "text": "49. Melnyk I , Lozano A , Das P , et al. AlphaFold distillation for inverse protein design . Sci Rep 2025 ; 15 : 21743 . 10.1038/s41598-025-00436-1 40595650 PMC12216305",
+   "doi": "10.1038/s41598-025-00436-1"
+  },
+  {
+   "id": "ref50",
+   "text": "50. Asgary AH , Aleyasin A , Mehl JA , et al. PMGen: from peptide-MHC structure prediction to peptide generation . Bioinformatics 2026 ; 42 : btag381 . 10.1093/bioinformatics/btag381 42289978 PMC13308714",
+   "doi": "10.1093/bioinformatics/btag381"
+  },
+  {
+   "id": "ref51",
+   "text": "51. Bret H , Gao J , Zea DJ , et al. From interaction networks to interfaces, scanning intrinsically disordered regions using AlphaFold2 . Nat Commun 2024 ; 15 : 597 . 10.1038/s41467-023-44288-7 38238291 PMC10796318",
+   "doi": "10.1038/s41467-023-44288-7"
+  },
+  {
+   "id": "ref52",
+   "text": "52. Pándy-Szekeres G , Taracena Herrera LP , Caroli J , et al. GproteinDb in 2024: new G protein-GPCR couplings, AlphaFold2-multimer models and Interface interactions . Nucleic Acids Res 2024 ; 52 : D466 – 75 . 10.1093/nar/gkad1089 38000391 PMC10767870",
+   "doi": "10.1093/nar/gkad1089"
+  },
+  {
+   "id": "ref53",
+   "text": "53. Ren M , Sun J , Guan J , et al. Protenix team. PXDesign: fast, modular, and accurate De novo design of protein binders . bioRxiv 2025 . 10.1101/2025.08.15.670450",
+   "doi": "10.1101/2025.08.15.670450"
+  },
+  {
+   "id": "ref54",
+   "text": "54. Lin H , Zhu C , Shang T , et al. HighPlay: cyclic peptide sequence design based on reinforcement learning and protein structure prediction . J Med Chem 2025 ; 68 :12047–57. 10.1021/acs.jmedchem.5c00896 40406858",
+   "doi": "10.1021/acs.jmedchem.5c00896"
+  },
+  {
+   "id": "ref55",
+   "text": "55. Tselios T , Probert L , Daliani I , et al. Design and synthesis of a potent cyclic analogue of the myelin basic protein epitope MBP 72-85 : importance of the Ala 81 carboxyl group and of a cyclic conformation for induction of experimental allergic encephalomyelitis . J Med Chem 1999 ; 42 : 1170 – 7 . 10.1021/jm980250e 10197961",
+   "doi": "10.1021/jm980250e"
+  },
+  {
+   "id": "ref56",
+   "text": "56. Brown P , Dawson MJ . Development of new polymyxin derivatives for multi-drug resistant gram-negative infections . J Antibiot 2017 ; 70 : 386 – 94 . 10.1038/ja.2016.146 28074057",
+   "doi": "10.1038/ja.2016.146"
+  },
+  {
+   "id": "ref57",
+   "text": "57. Emmanouil M , Tseveleki V , Triantafyllakou I , et al. A cyclic altered peptide analogue based on myelin basic protein 87–99 provides lasting prophylactic and therapeutic protection against acute experimental autoimmune encephalomyelitis . Molecules 2018 ; 23 : 304 . 10.3390/molecules23020304 29385090 PMC6017753",
+   "doi": "10.3390/molecules23020304"
+  },
+  {
+   "id": "ref58",
+   "text": "58. Keramida MK , Tselios T , Mantzourani E , et al. Design, synthesis, and molecular Modeling of a novel amide-linked cyclic GnRH analogue Cyclo(4−9)[Lys 4 , d -Trp 6 , Glu 9 ]GnRH: stimulation of gonadotropin gene expression . J Med Chem 2006 ; 49 : 105 – 10 . 10.1021/jm050683z 16392796",
+   "doi": "10.1021/jm050683z"
+  },
+  {
+   "id": "ref59",
+   "text": "59. Pacesa M , Nickel L , Schellhaas C , et al. BindCraft: one-shot Design of Functional Protein Binders . bioRxiv 2024 . 10.1101/2024.09.30.615802 PMC12507698 40866699",
+   "doi": "10.1101/2024.09.30.615802"
+  },
+  {
+   "id": "ref60",
+   "text": "60. Xu A , Salzberg S . Testing the reliability of AI-generated protein structures bioinformatics . bioRxiv 2026 . 10.64898/2026.06.11.731682",
+   "doi": "10.64898/2026.06.11.731682"
+  },
+  {
+   "id": "ref61",
+   "text": "61. Tang H , Wang J . Accurate site-specific folding via conditional diffusion based on AlphaFold3 . Proc Natl Acad Sci USA 2025 ; 122 : e2521048122 . 10.1073/pnas.2521048122 41166421 PMC12595467",
+   "doi": "10.1073/pnas.2521048122"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026091517562293700_ref1",
+   "doi": "10.1038/s41586-021-03819-2",
+   "author": "Jumper",
+   "year": "2021",
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026091517562293700_ref2",
+   "doi": "10.1038/s41592-022-01488-1",
+   "author": "Mirdita",
+   "year": "",
+   "title": "ColabFold - making protein folding accessible to all",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026091517562293700_ref3",
+   "doi": "10.48550/arxiv.2207.05477",
+   "author": "Wang",
+   "year": "",
+   "title": "HelixFold: an efficient implementation of AlphaFold2 using PaddlePaddle",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026091517562293700_ref4",
+   "doi": "10.1101/2022.08.04.502811",
+   "author": "Li",
+   "year": "2022",
+   "title": "Uni-fold: an open-source platform for developing protein folding models beyond AlphaFold",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026091517562293700_ref5",
+   "doi": "10.1002/pro.4653",
+   "author": "Goverde",
+   "year": "2023",
+   "title": "De novo protein design by inversion of the AlphaFold structure prediction network",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026091517562293700_ref6",
+   "doi": "10.1126/science.ade2574",
+   "author": "Lin",
+   "year": "2023",
+   "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026091517562293700_ref7",
+   "doi": "10.1098/rsif.2024.0886",
+   "author": "Rennie",
+   "year": "2025",
+   "title": "Emerging Frontiers in protein structure prediction following the AlphaFold revolution",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026091517562293700_ref8",
+   "doi": "10.3389/fphar.2025.1498662",
+   "author": "Meng",
+   "year": "2025",
+   "title": "Protein structure prediction via deep learning: an in-depth review",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026091517562293700_ref9",
+   "doi": "10.1038/s44320-025-00119-z",
+   "author": "Jendrusch",
+   "year": "2025",
+   "title": "AlphaDesign: a de novo protein design framework based on AlphaFold",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026091517562293700_ref10",
+   "doi": "10.3389/fmolb.2026.1767821",
+   "author": "Yin",
+   "year": "2026",
+   "title": "Protein structure prediction powered by artificial intelligence: from biochemical foundations to practical applications",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026091517562293700_ref11",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "Abramson",
+   "year": "2024",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026091517562293700_ref12",
+   "doi": "10.1146/annurev.biochem.052308.105824",
+   "author": "Liu",
+   "year": "2010",
+   "title": "Adding new chemistries to the genetic code",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026091517562293700_ref13",
+   "doi": "10.1038/s41467-022-33111-4",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Unleashing the potential of noncanonical amino acid biosynthesis to create cells with precision tyrosine sulfation",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026091517562293700_ref14",
+   "doi": "10.1021/acs.jmedchem.4c00110",
+   "author": "Sharma",
+   "year": "2024",
+   "title": "Unnatural amino acids: strategies, designs, and applications in medicinal chemistry and drug discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026091517562293700_ref15",
+   "doi": "10.1016/j.rineng.2024.103641",
+   "author": "Hou",
+   "year": "2025",
+   "title": "Recent advances in biosynthesis of non-canonical amino acids and their potentials in strain engineering",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026091517562293700_ref16",
+   "doi": "10.1002/anie.202010157",
+   "author": "Aguilar Troyano",
+   "year": "2021",
+   "title": "Radical-based synthesis and modification of amino acids",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026091517562293700_ref17",
+   "doi": "10.1002/ejoc.202200859",
+   "author": "Hari Babu",
+   "year": "2022",
+   "title": "Radical-mediated C−H alkylation of glycine derivatives: a straightforward strategy for diverse α-unnatural amino acids",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026091517562293700_ref18",
+   "doi": "10.1039/d2cc06787k",
+   "author": "Zhou",
+   "year": "2023",
+   "title": "Recent advances in the synthesis of fluorinated amino acids and peptides",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026091517562293700_ref19",
+   "doi": "10.1101/2024.10.10.615955",
+   "author": "Chai Discovery",
+   "year": "2024",
+   "title": "Chai-1: decoding the molecular interactions of life",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026091517562293700_ref20",
+   "doi": "10.1101/2024.11.19.624167",
+   "author": "Wohlwend",
+   "year": "2024",
+   "title": "Boltz-1 democratizing biomolecular interaction Modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026091517562293700_ref21",
+   "doi": "10.48550/arxiv.2408.16975",
+   "author": "Liu",
+   "year": "",
+   "title": "Technical report of HelixFold3 for biomolecular structure prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026091517562293700_ref22",
+   "doi": "10.1101/2025.06.14.659707",
+   "author": "Passaro",
+   "year": "2025",
+   "title": "Boltz-2: towards accurate and efficient binding affinity prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026091517562293700_ref23",
+   "doi": "10.1101/2025.01.08.631967",
+   "author": "ByteDance",
+   "year": "2025",
+   "title": "Protenix - advancing structure prediction through a comprehensive AlphaFold3 reproduction",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026091517562293700_ref24",
+   "doi": "10.1093/bib/bbaf616",
+   "author": "Peng",
+   "year": "2025",
+   "title": "A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026091517562293700_ref25",
+   "doi": "10.1101/2025.04.06.647261",
+   "author": "Cho",
+   "year": "2025",
+   "title": "Boltzdesign1: inverting all-atom structure prediction model for generalized biomolecular binder design molecular biology",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026091517562293700_ref26",
+   "doi": "10.1002/chem.201905385",
+   "author": "Buckton",
+   "year": "2021",
+   "title": "Cyclic peptides as drugs for intracellular targets: the next frontier in peptide therapeutic development",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026091517562293700_ref27",
+   "doi": "10.3390/molecules26020445",
+   "author": "González-Muñiz",
+   "year": "2021",
+   "title": "Modulating protein–protein interactions by cyclic and macrocyclic peptides. Prominent strategies and examples",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026091517562293700_ref28",
+   "doi": "10.1002/anie.202308251",
+   "author": "Ji",
+   "year": "2024",
+   "title": "Cyclic peptides for drug development",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026091517562293700_ref29",
+   "doi": "10.1021/acs.chemrev.4c00423",
+   "author": "Swenson",
+   "year": "2024",
+   "title": "Tackling undruggable targets with designer peptidomimetics and synthetic biologics",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026091517562293700_ref30",
+   "doi": "10.3390/ph18050617",
+   "author": "Kim",
+   "year": "2025",
+   "title": "Exploring macrocyclic chemical space: strategies and Technologies for Drug Discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026091517562293700_ref31",
+   "doi": "10.1021/acs.jcim.5c01393",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "AlphaFold3 for noncanonical cyclic peptide Modeling: hierarchical benchmarking reveals accuracy and practical guidelines",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026091517562293700_ref32",
+   "doi": "10.1038/s41589-025-01929-w",
+   "author": "Rettie",
+   "year": "2025",
+   "title": "Accurate de novo Design of High-Affinity Protein-Binding Macrocycles Using Deep Learning",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026091517562293700_ref33",
+   "doi": "10.1021/acs.jcim.5c00227",
+   "author": "Zhang",
+   "year": "2025",
+   "title": "CycleDesigner: leveraging CycRFdiffusion and HighFold to design cyclic peptide binders for specific targets",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026091517562293700_ref34",
+   "doi": "10.1038/s41467-025-59940-7",
+   "author": "Rettie",
+   "year": "2025",
+   "title": "Cyclic peptide structure prediction and design using AlphaFold2",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026091517562293700_ref35",
+   "doi": "10.1038/s41586-023-06415-8",
+   "author": "Watson",
+   "year": "2023",
+   "title": "Novo Design of Protein Structure and Function with RFdiffusion",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026091517562293700_ref36",
+   "doi": "10.1093/bib/bbaf488",
+   "author": "Cao",
+   "year": "2025",
+   "title": "Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026091517562293700_ref37",
+   "doi": "10.1021/ja0367703",
+   "author": "Rosengren",
+   "year": "2003",
+   "title": "Microcin J25 has a threaded sidechain-to-backbone ring structure and not a head-to-tail cyclized backbone",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026091517562293700_ref38",
+   "doi": "10.1016/j.jmb.2021.167424",
+   "author": "Chen",
+   "year": "2022",
+   "title": "Applications of genetic code expansion in studying protein post-translational modification",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026091517562293700_ref39",
+   "doi": "10.1093/bioinformatics/btz459",
+   "author": "Zhang",
+   "year": "2019",
+   "title": "AutoDock CrankPep: combining folding and docking to predict protein-peptide complexes",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026091517562293700_ref40",
+   "doi": "10.1093/nar/28.1.235",
+   "author": "Berman",
+   "year": "2000",
+   "title": "The protein data Bank",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026091517562293700_ref41",
+   "doi": "10.1093/nar/gkac1077",
+   "author": "Burley",
+   "year": "2023",
+   "title": "RCSB protein data Bank (RCSB.Org): delivery of experimentally-determined PDB structures alongside one million computed structure models of proteins from artificial intelligence/machine learning",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026091517562293700_ref42",
+   "doi": "10.1016/j.cell.2022.07.019",
+   "author": "Bhardwaj",
+   "year": "2022",
+   "title": "Accurate de novo Design of Membrane-Traversing Macrocycles",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026091517562293700_ref43",
+   "doi": "10.1002/bip.21422",
+   "author": "Conlan",
+   "year": "2010",
+   "title": "Circular proteins and mechanisms of cyclization",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026091517562293700_ref44",
+   "doi": "10.1016/j.mocell.2025.100252",
+   "author": "Hyun",
+   "year": "2025",
+   "title": "Cyclotides as novel plant-derived scaffolds for orally active cyclic peptide therapeutics",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026091517562293700_ref45",
+   "doi": "10.1145/321105.321107",
+   "author": "Warshall",
+   "year": "1962",
+   "title": "A theorem on Boolean matrices",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026091517562293700_ref46",
+   "doi": "10.1038/s41586-019-1923-7",
+   "author": "Senior",
+   "year": "2020",
+   "title": "Improved protein structure prediction using potentials from deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026091517562293700_ref47",
+   "doi": "10.1002/prot.20264",
+   "author": "Zhang",
+   "year": "2004",
+   "title": "Scoring function for automated assessment of protein structure template quality",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026091517562293700_ref48",
+   "doi": "10.48550/arxiv.2410.19222",
+   "author": "Shah",
+   "year": "",
+   "title": "Peptide-GPT: generative Design of Peptides Using Generative pre-trained transformers and bio-informatic supervision",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026091517562293700_ref49",
+   "doi": "10.1038/s41598-025-00436-1",
+   "author": "Melnyk",
+   "year": "2025",
+   "title": "AlphaFold distillation for inverse protein design",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "2026091517562293700_ref50",
+   "doi": "10.1093/bioinformatics/btag381",
+   "author": "Asgary",
+   "year": "2026",
+   "title": "PMGen: from peptide-MHC structure prediction to peptide generation",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "2026091517562293700_ref51",
+   "doi": "10.1038/s41467-023-44288-7",
+   "author": "Bret",
+   "year": "2024",
+   "title": "From interaction networks to interfaces, scanning intrinsically disordered regions using AlphaFold2",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "2026091517562293700_ref52",
+   "doi": "10.1093/nar/gkad1089",
+   "author": "Pándy-Szekeres",
+   "year": "2024",
+   "title": "GproteinDb in 2024: new G protein-GPCR couplings, AlphaFold2-multimer models and Interface interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "2026091517562293700_ref53",
+   "doi": "10.1101/2025.08.15.670450",
+   "author": "Ren",
+   "year": "2025",
+   "title": "Protenix team. PXDesign: fast, modular, and accurate De novo design of protein binders",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "2026091517562293700_ref54",
+   "doi": "10.1021/acs.jmedchem.5c00896",
+   "author": "Lin",
+   "year": "2025",
+   "title": "HighPlay: cyclic peptide sequence design based on reinforcement learning and protein structure prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "2026091517562293700_ref55",
+   "doi": "10.1021/jm980250e",
+   "author": "Tselios",
+   "year": "1999",
+   "title": "Design and synthesis of a potent cyclic analogue of the myelin basic protein epitope MBP72-85 : importance of the Ala81 carboxyl group and of a cyclic conformation for induction of experimental allergic encephalomyelitis",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "2026091517562293700_ref56",
+   "doi": "10.1038/ja.2016.146",
+   "author": "Brown",
+   "year": "2017",
+   "title": "Development of new polymyxin derivatives for multi-drug resistant gram-negative infections",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "2026091517562293700_ref57",
+   "doi": "10.3390/molecules23020304",
+   "author": "Emmanouil",
+   "year": "2018",
+   "title": "A cyclic altered peptide analogue based on myelin basic protein 87–99 provides lasting prophylactic and therapeutic protection against acute experimental autoimmune encephalomyelitis",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "2026091517562293700_ref58",
+   "doi": "10.1021/jm050683z",
+   "author": "Keramida",
+   "year": "2006",
+   "title": "Design, synthesis, and molecular Modeling of a novel amide-linked cyclic GnRH analogue Cyclo(4−9)[Lys4, d -Trp6, Glu9 ]GnRH: stimulation of gonadotropin gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "2026091517562293700_ref59",
+   "doi": "10.1101/2024.09.30.615802",
+   "author": "Pacesa",
+   "year": "2024",
+   "title": "BindCraft: one-shot Design of Functional Protein Binders",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "2026091517562293700_ref60",
+   "doi": "10.64898/2026.06.11.731682",
+   "author": "Xu",
+   "year": "2026",
+   "title": "Testing the reliability of AI-generated protein structures bioinformatics",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "2026091517562293700_ref61",
+   "doi": "10.1073/pnas.2521048122",
+   "author": "Tang",
+   "year": "2025",
+   "title": "Accurate site-specific folding via conditional diffusion based on AlphaFold3",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3177828909",
+   "doi": "10.1038/s41586-021-03819-2",
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "John Jumper",
+    "Richard Evans",
+    "Alexander Pritzel",
+    "Tim Green",
+    "Michael Figurnov",
+    "Olaf Ronneberger",
+    "Kathryn Tunyasuvunakool",
+    "Russ Bates",
+    "Augustin Žídek",
+    "Anna Potapenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130479394",
+   "doi": "10.1093/nar/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helen Miriam Berman",
+    "John Westbrook",
+    "Zukang Feng",
+    "Gary L. Gilliland",
+    "Talapady N. Bhat",
+    "H Weissig",
+    "I N Shindyalov",
+    "P E Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281790889",
+   "doi": "10.1038/s41592-022-01488-1",
+   "title": "ColabFold: making protein folding accessible to all",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Milot Mirdita",
+    "Konstantin Schütze",
+    "Yoshitaka Moriwaki",
+    "Lim Heo",
+    "Sergey Ovchinnikov",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327550249",
+   "doi": "10.1126/science.ade2574",
+   "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zeming Lin",
+    "Halil Akin",
+    "Roshan Rao",
+    "Brian L. Hie",
+    "Zhongkai Zhu",
+    "Wenting Lu",
+    "Nikita Smetanin",
+    "Robert Verkuil",
+    "Ori Kabeli",
+    "Yaniv Shmueli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999044305",
+   "doi": "10.1038/s41586-019-1923-7",
+   "title": "Improved protein structure prediction using potentials from deep learning",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew W. Senior",
+    "Richard Evans",
+    "John Jumper",
+    "James Kirkpatrick",
+    "Laurent Sifre",
+    "Tim Green",
+    "Chongli Qin",
+    "Augustin Žídek",
+    "Alexander W. R. Nelson",
+    "Alex Bridgland"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383957026",
+   "doi": "10.1038/s41586-023-06415-8",
+   "title": "De novo design of protein structure and function with RFdiffusion",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joseph L. Watson",
+    "David Juergens",
+    "Nathaniel R. Bennett",
+    "Brian L. Trippe",
+    "Jason Yim",
+    "Helen E. Eisenach",
+    "Woody Ahern",
+    "Andrew J. Borst",
+    "Robert J. Ragotte",
+    "Lukas Frederik Milles"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2161151688",
+   "doi": "10.1002/prot.20264",
+   "title": "Scoring function for automated assessment of protein structure template quality",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yang Zhang",
+    "Jeffrey Skolnick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104734478",
+   "doi": "10.1145/321105.321107",
+   "title": "A Theorem on Boolean Matrices",
+   "year": 1962,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Stephen Warshall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148313902",
+   "doi": "10.1146/annurev.biochem.052308.105824",
+   "title": "Adding New Chemistries to the Genetic Code",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chang C. Liu",
+    "Peter G. Schultz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411463597",
+   "doi": "10.1101/2025.06.14.659707",
+   "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Saro Passaro",
+    "Gabriele Corso",
+    "Jeremy Wohlwend",
+    "Mateo Reveiz",
+    "Stephan Thaler",
+    "Vignesh Ram Somnath",
+    "Noah Getz",
+    "Tally Portnoi",
+    "Julien Roy",
+    "Hannes Stark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309908854",
+   "doi": "10.1093/nar/gkac1077",
+   "title": "RCSB Protein Data Bank (RCSB.org): delivery of experimentally-determined PDB structures alongside one million computed structure models of proteins from artificial intelligence/machine learning",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephen Kevin Burley",
+    "Charmi Bhikadiya",
+    "Chunxiao Bi",
+    "Sebastian Bittrich",
+    "Henry Chao",
+    "Li Chen",
+    "P. Craig",
+    "G.V. Crichlow",
+    "Kenneth Dalenberg",
+    "Jose Manuel Duarte"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404565424",
+   "doi": "10.1038/s41592-026-03389-z",
+   "title": "Boltz-1: democratizing biomolecular interaction modeling",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jeremy Wohlwend",
+    "Gabriele Corso",
+    "Saro Passaro",
+    "Noah Getz",
+    "Mateo Reveiz",
+    "Menghua Wu",
+    "Ken Leidal",
+    "Wojtek Swiderski",
+    "Liam Atkinson",
+    "Tally Portnoi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403324307",
+   "doi": "10.1101/2024.10.10.615955",
+   "title": "Chai-1: Decoding the molecular interactions of life",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chai Discovery",
+    "Jacques Boitreaud",
+    "Jack Dent",
+    "Matt McPartlon",
+    "Joshua Meier",
+    "Vinicius Reis",
+    "Alex Rogozhnikov",
+    "Kevin E. Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387865628",
+   "doi": "10.1002/anie.202308251",
+   "title": "Cyclic Peptides for Drug Development",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xinjian Ji",
+    "Alexander L. Nielsen",
+    "Christian Heinis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406274436",
+   "doi": "10.1101/2025.01.08.631967",
+   "title": "Protenix - Advancing Structure Prediction Through a Comprehensive AlphaFold3 Reproduction",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "ByteDance AML AI4Science Team",
+    "Xinshi Chen",
+    "Yuxuan Zhang",
+    "Chan Lu",
+    "Wenzhi Ma",
+    "Jiaqi Guan",
+    "Chengyue Gong",
+    "Jincai Yang",
+    "Hanyu Zhang",
+    "Ke Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948988173",
+   "doi": "10.1093/bioinformatics/btz459",
+   "title": "AutoDock CrankPep: combining folding and docking to predict protein–peptide complexes",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yuqi Zhang",
+    "Michel F. Sanner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410552412",
+   "doi": "10.1038/s41467-025-59940-7",
+   "title": "Cyclic peptide structure prediction and design using AlphaFold2",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stephen A. Rettie",
+    "Katelyn V. Campbell",
+    "Asim K. Bera",
+    "Alex Kang",
+    "Simon Kozlov",
+    "Yensi Flores Bueso",
+    "Joshmyn De La Cruz",
+    "Maggie Ahlrichs",
+    "Suna Cheng",
+    "Stacey Gerben"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4293461777",
+   "doi": "10.1016/j.cell.2022.07.019",
+   "title": "Accurate de novo design of membrane-traversing macrocycles",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Gaurav Bhardwaj",
+    "Jacob O’Connor",
+    "Stephen A. Rettie",
+    "Yen‐Hua Huang",
+    "Theresa A. Ramelot",
+    "Vikram Khipple Mulligan",
+    "Gizem Gokce Alpkilic",
+    "Jonathan M. Palmer",
+    "Asim K. Bera",
+    "Matthew J. Bick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411497336",
+   "doi": "10.1038/s41589-025-01929-w",
+   "title": "Accurate de novo design of high-affinity protein-binding macrocycles using deep learning",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stephen A. Rettie",
+    "David Juergens",
+    "Victor Adebomi",
+    "Yensi Flores Bueso",
+    "Qinqin Zhao",
+    "Alexandria N. Leveille",
+    "Andi Liu",
+    "Asim K. Bera",
+    "Joana Alessandra Wilms",
+    "Alina Üffing"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404240157",
+   "doi": "10.1021/acs.jmedchem.4c00110",
+   "title": "Unnatural Amino Acids: Strategies, Designs, and Applications in Medicinal Chemistry and Drug Discovery",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Krishna Kishore Sharma",
+    "Komal Sharma",
+    "Kamya Rao",
+    "Anku Sharma",
+    "Gajanan K. Rathod",
+    "Shams Aaghaz",
+    "Naina Sehra",
+    "Rajesh Parmar",
+    "Brett VanVeller",
+    "Rahul Jain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4376131109",
+   "doi": "10.1002/pro.4653",
+   "title": "De novo protein design by inversion of the AlphaFold structure prediction network",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Casper A. Goverde",
+    "Benedict Wolf",
+    "Hamed Khakzad",
+    "Stéphane Rosset",
+    "Bruno E. Correia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390986414",
+   "doi": "10.1038/s41467-023-44288-7",
+   "title": "From interaction networks to interfaces, scanning intrinsically disordered regions using AlphaFold2",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hélène Bret",
+    "Jinmei Gao",
+    "Diego Javier Zea",
+    "Jessica Andréani",
+    "Raphaël Guérois"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411382243",
+   "doi": "10.1038/s44320-025-00119-z",
+   "title": "AlphaDesign: a de novo protein design framework based on AlphaFold",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael Jendrusch",
+    "Alessio Ling Jie Yang",
+    "Elisabetta Cacace",
+    "Jacob Bobonis",
+    "Carlos Geert Pieter Voogdt",
+    "Sarah Kaspar",
+    "Kristian Schweimer",
+    "Cecilia Perez-Borrajero",
+    "Karine Lapouge",
+    "Jacob Scheurich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409206492",
+   "doi": "10.1101/2025.04.06.647261",
+   "title": "Boltzdesign1: Inverting All-Atom Structure Prediction Model for Generalized Biomolecular Binder Design",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yehlin Cho",
+    "Martin Pačesa",
+    "Zhidian Zhang",
+    "Bruno E. Correia",
+    "Sergey Ovchinnikov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409112594",
+   "doi": "10.3389/fphar.2025.1498662",
+   "title": "Protein structure prediction via deep learning: an in-depth review",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yajie Meng",
+    "Zhuang Zhang",
+    "Chang Zhou",
+    "Xianfang Tang",
+    "Xinrong Hu",
+    "Geng Tian",
+    "Jialiang Yang",
+    "Yuhua Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2136496532",
+   "doi": "10.1021/ja0367703",
+   "title": "Microcin J25 Has a Threaded Sidechain-to-Backbone Ring Structure and Not a Head-to-Tail Cyclized Backbone",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "K. Johan Rosengren",
+    "Richard J. Clark",
+    "Norelle L. Daly",
+    "Ulf Göransson",
+    "Alun Jones",
+    "David J. Craik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3082499071",
+   "doi": "10.1002/chem.201905385",
+   "title": "Cyclic Peptides as Drugs for Intracellular Targets: The Next Frontier in Peptide Therapeutic Development",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Laura K. Buckton",
+    "Marwa Nadia Rahimi",
+    "Shelli R. McAlpine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3080278675",
+   "doi": "10.1002/anie.202010157",
+   "title": "Radical‐Based Synthesis and Modification of Amino Acids",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Francisco José Aguilar Troyano",
+    "Kay Merkens",
+    "Khadijah Anwar",
+    "Adrián Gómez‐Suárez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4290005562",
+   "doi": "10.1101/2022.08.04.502811",
+   "title": "Uni-Fold: An Open-Source Platform for Developing Protein Folding Models beyond AlphaFold",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ziyao Li",
+    "Xuyang Liu",
+    "Weijie Chen",
+    "Fan Shen",
+    "Hangrui Bi",
+    "Guolin Ke",
+    "Linfeng Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296164994",
+   "doi": "10.1038/s41467-022-33111-4",
+   "title": "Unleashing the potential of noncanonical amino acid biosynthesis to create cells with precision tyrosine sulfation",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuda Chen",
+    "Shikai Jin",
+    "Mengxi Zhang",
+    "Yu Hu",
+    "Kuan‐Lin Wu",
+    "Anna Y. Chung",
+    "Shichao Wang",
+    "Zeru Tian",
+    "Yixian Wang",
+    "Peter Guy Wolynes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403585608",
+   "doi": "10.48550/arxiv.2408.16975",
+   "title": "Technical Report of HelixFold3 for Biomolecular Structure Prediction",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Lihang Liu",
+    "Shanzhuo Zhang",
+    "Yang Xue",
+    "Xianbin Ye",
+    "Kunrui Zhu",
+    "Yuxin Li",
+    "Yang Liu",
+    "Jie Gao",
+    "Wenlai Zhao",
+    "Hongkun Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4315777081",
+   "doi": "10.1039/d2cc06787k",
+   "title": "Recent advances in the synthesis of fluorinated amino acids and peptides",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Minqi Zhou",
+    "Feng Zhang",
+    "Xingang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404378421",
+   "doi": "10.1021/acs.chemrev.4c00423",
+   "title": "Tackling Undruggable Targets with Designer Peptidomimetics and Synthetic Biologics",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Colin S. Swenson",
+    "Gunasheil Mandava",
+    "Deborah M. Thomas",
+    "Raymond E. Moellering"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409451936",
+   "doi": "10.1098/rsif.2024.0886",
+   "title": "Emerging frontiers in protein structure prediction following the AlphaFold revolution",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Martin Luke Rennie",
+    "Michael R. Oliver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409767372",
+   "doi": "10.3390/ph18050617",
+   "title": "Exploring Macrocyclic Chemical Space: Strategies and Technologies for Drug Discovery",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Taegwan Kim",
+    "Eunbee Baek",
+    "Jonghoon Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2576205983",
+   "doi": "10.1038/ja.2016.146",
+   "title": "Development of new polymyxin derivatives for multi-drug resistant Gram-negative infections",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pamela Brown",
+    "Michael J. Dawson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410695808",
+   "doi": "10.1021/acs.jmedchem.5c00896",
+   "title": "HighPlay: Cyclic Peptide Sequence Design Based on Reinforcement Learning and Protein Structure Prediction",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Huitian Lin",
+    "Cheng Zhu",
+    "Tianfeng Shang",
+    "Zhu Ning",
+    "Kang Lin",
+    "Chengyun Zhang",
+    "Xiang Shao",
+    "Xudong Wang",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411210758",
+   "doi": "10.1021/acs.jcim.5c00227",
+   "title": "CycleDesigner: Leveraging CycRFdiffusion and HighFold to Design Cyclic Peptide Binders for Specific Targets",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chenhao Zhang",
+    "Zhenyu Xu",
+    "Kang Lin",
+    "Zhu Ning",
+    "Chengyun Zhang",
+    "Wen Xu",
+    "Jingjing Guo",
+    "An Su",
+    "Chengxi Li",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170566642",
+   "doi": "10.1002/bip.21422",
+   "title": "Circular proteins and mechanisms of cyclization",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brendon Conlan",
+    "Amanda D. Gillon",
+    "David J. Craik",
+    "Marilyn A. Anderson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4200524331",
+   "doi": "10.1016/j.jmb.2021.167424",
+   "title": "Applications of Genetic Code Expansion in Studying Protein Post-translational Modification",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinghao Chen",
+    "Yu‐Hsuan Tsai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4285483966",
+   "doi": "10.48550/arxiv.2207.05477",
+   "title": "HelixFold: An Efficient Implementation of AlphaFold2 using PaddlePaddle",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guoxia Wang",
+    "Xiaomin Fang",
+    "Zhihua Wu",
+    "Yiqun Liu",
+    "Yang Xue",
+    "Yingfei Xiang",
+    "Dianhai Yu",
+    "Fan Wang",
+    "Yanjun Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389004876",
+   "doi": "10.1093/nar/gkad1089",
+   "title": "GproteinDb in 2024: new G protein-GPCR couplings, AlphaFold2-multimer models and interface interactions",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gáspár Pándy‐Szekeres",
+    "Luis P Taracena Herrera",
+    "Jimmy Caroli",
+    "Ali A. Kermani",
+    "Yashraj S. Kulkarni",
+    "György Miklós Keserű",
+    "David E.I. Gloriam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3119740754",
+   "doi": "10.3390/molecules26020445",
+   "title": "Modulating Protein–Protein Interactions by Cyclic and Macrocyclic Peptides. Prominent Strategies and Examples",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rosario González‐Muñiz",
+    "M. Ángeles Bonache",
+    "M. Jesús Pérez de Vega"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404311021",
+   "doi": "10.48550/arxiv.2410.19222",
+   "title": "Peptide-GPT: Generative Design of Peptides using Generative Pre-trained Transformers and Bio-informatic Supervision",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aayush Shah",
+    "Chakradhar Guntuboina",
+    "Amir Barati Farimani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295007464",
+   "doi": "10.1002/ejoc.202200859",
+   "title": "Radical‐Mediated C−H Alkylation of Glycine Derivatives: A Straightforward Strategy for Diverse α‐Unnatural Amino Acids",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Madala Hari Babu",
+    "Jaehoon Sim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405024058",
+   "doi": "10.1016/j.rineng.2024.103641",
+   "title": "Recent advances in biosynthesis of non-canonical amino acids and their potentials in strain engineering",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhen Hou",
+    "Junkai Tuo",
+    "Xiaoyan Ma",
+    "Yi‐Xin Huo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996052275",
+   "doi": "10.1021/jm980250e",
+   "title": "Design and Synthesis of a Potent Cyclic Analogue of the Myelin Basic Protein Epitope MBP72-85: Importance of the Ala81Carboxyl Group and of a Cyclic Conformation for Induction of Experimental Allergic Encephalomyelitis",
+   "year": 1999,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Theodore V. Tselios",
+    "Lesley Probert",
+    "Ioanna Daliani",
+    "Elizabeth Matsoukas",
+    "Anastasios N. Troganis",
+    "Ioannis P. Gerothanassis",
+    "Thomas Mavromoustakos",
+    "Graham J. Moore",
+    "John Matsoukas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789956596",
+   "doi": "10.3390/molecules23020304",
+   "title": "A Cyclic Altered Peptide Analogue Based on Myelin Basic Protein 87–99 Provides Lasting Prophylactic and Therapeutic Protection Against Acute Experimental Autoimmune Encephalomyelitis",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mary Emmanouil",
+    "Vivian Tseveleki",
+    "Iro Triantafyllakou",
+    "Agathi Nteli",
+    "Theodore V. Tselios",
+    "Lesley Probert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1967703969",
+   "doi": "10.1021/jm050683z",
+   "title": "Design, Synthesis, and Molecular Modeling of a Novel Amide-Linked Cyclic GnRH Analogue Cyclo(4−9)[Lys4, d-Trp6,Glu9]GnRH: Stimulation of Gonadotropin Gene Expression",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maria K. Keramida",
+    "Theodore V. Tselios",
+    "Efi Mantzourani",
+    "Kostas Papazisis",
+    "Thomas Mavromoustakos",
+    "Christian Klaussen",
+    "George Agelis",
+    "Spyros Deraos",
+    "Irene Friligou",
+    "Hamid Reza Habibi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413759428",
+   "doi": "10.1038/s41586-025-09429-6",
+   "title": "One-shot design of functional protein binders with BindCraft",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Martin Pačesa",
+    "Lennart Nickel",
+    "Christian Schellhaas",
+    "Joseph H. Schmidt",
+    "Ekaterina Pyatova",
+    "Lucas Kissling",
+    "Patrick Barendse",
+    "Jagrity Choudhury",
+    "Srajan Kapoor",
+    "Ana Alcaraz‐Serna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416815594",
+   "doi": "10.1093/bib/bbaf616",
+   "title": "A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunxiang Peng",
+    "Wentao Ni",
+    "Quancheng Liu",
+    "Gang Hu",
+    "Wei Hui Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413345305",
+   "doi": "10.1101/2025.08.15.670450",
+   "title": "PXDesign: Fast, Modular, and Accurate De Novo Design of Protein Binders",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Protenix Team",
+    "Milong Ren",
+    "Jinyuan Sun",
+    "Jiaqi Guan",
+    "Cong Liu",
+    "Chengyue Gong",
+    "Y.X. Wang",
+    "Lan Wang",
+    "Qixu Cai",
+    "Wenzhi Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7134282961",
+   "doi": "10.3389/fmolb.2026.1767821",
+   "title": "Protein structure prediction powered by artificial intelligence: from biochemical foundations to practical applications",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianxiang Yin",
+    "Yunxuan Chen",
+    "Yuhang Wang",
+    "Hui Su",
+    "Chengxu Duan",
+    "Jingrui Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414382530",
+   "doi": "10.1093/bib/bbaf488",
+   "title": "Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sen Cao",
+    "Cheng Zhu",
+    "Qingyi Mao",
+    "Jingjing Guo",
+    "Zhu Ning",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164839354",
+   "doi": "10.1093/bioinformatics/btag381",
+   "title": "PMGen: from peptide-MHC structure prediction to peptide generation",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amirhossein Hajialiasgary Najafabadi",
+    "Amirreza Aleyasin",
+    "Jonas Arne Mehl",
+    "Salman Soleiman Fallah",
+    "Hasmig Aintablian",
+    "Burkhard Ludewig",
+    "Michele Mishto",
+    "Juliane Liepe",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412021113",
+   "doi": "10.1016/j.mocell.2025.100252",
+   "title": "Cyclotides as novel plant-derived scaffolds for orally active cyclic peptide therapeutics",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Youbong Hyun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413802983",
+   "doi": "10.1021/acs.jcim.5c01393",
+   "title": "AlphaFold3 for Noncanonical Cyclic Peptide Modeling: Hierarchical Benchmarking Reveals Accuracy and Practical Guidelines",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chengyun Zhang",
+    "Wentong Wang",
+    "Zhu Ning",
+    "Zhigang Cao",
+    "Yaling Wu",
+    "Qingyi Mao",
+    "Cheng Zhu",
+    "Chenhao Zhang",
+    "Jingjing Guo",
+    "Hongliang Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415706875",
+   "doi": "10.1073/pnas.2521048122",
+   "title": "Accurate site-specific folding via conditional diffusion based on AlphaFold3",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Haocheng Tang",
+    "Junmei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411847548",
+   "doi": "10.1038/s41598-025-00436-1",
+   "title": "AlphaFold distillation for inverse protein design",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Igor Melnyk",
+    "Aurelie C. Lozano",
+    "Payel Das",
+    "Vijil Chenthamarakshan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7164742360",
+   "doi": "10.64898/2026.06.11.731682",
+   "title": "Testing the reliability of AI-generated protein structures",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Amanda Xu",
+    "Steven L. Salzberg"
+   ]
+  }
+ ]
+}

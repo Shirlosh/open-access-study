@@ -1,0 +1,1468 @@
+{
+ "doi": "10.1016/j.mcpro.2026.101652",
+ "key": "10.1016_j.mcpro.2026.101652",
+ "field": "biology",
+ "journal": "MOLECULAR & CELLULAR PROTEOMICS",
+ "title": "Mass Spectrometry-Based De Novo Sequencing of N-Glycosylated Light Chains: Linking Urinary Proteoforms to In Situ Renal Amyloid Deposits",
+ "publication_date": "2026-09-02",
+ "authors": [
+  "Yueyue Zhu",
+  "Xin Wang",
+  "Xinyue Zhou",
+  "Shuang Wang",
+  "Peifeng Ji",
+  "Zidi Yan",
+  "Kai Chen",
+  "Xiaojuan Yu",
+  "Gang Liu",
+  "Li Yang",
+  "Yi Liu",
+  "Suxia Wang"
+ ],
+ "openalex_id": "https://openalex.org/W7204878597",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13635717",
+ "words": 7372,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Sanchorawala V. Systemic light chain amyloidosis N. Engl. J. Med. 390 2024 2295 2307 10.1056/NEJMra2304088 38924733",
+   "doi": "10.1056/nejmra2304088"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Lebedin M. De La Rosa K. Diversification of antibodies: from V(D)J recombination to somatic exon shuffling Annu. Rev. Cell Dev. Biol. 40 2024 265 281 10.1146/annurev-cellbio-112122-030835 39356809",
+   "doi": "10.1146/annurev-cellbio-112122-030835"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Murphy K.M. Weaver C. Janeway's Immunobiology 9th ed. 2017 Garland Science, Taylor & Francis Group, New York, NY",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4 Garofalo M. Piccoli L. Romeo M. Barzago M.M. Ravasio S. Foglierini M. Machine learning analyses of antibody somatic mutations predict immunoglobulin light chain toxicity Nat. Commun. 12 2021 3532 10.1038/s41467-021-23880-9 PMC8192768 34112780",
+   "doi": "10.1038/s41467-021-23880-9"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Klimtchuk E.S. Peterle D. Bullitt E. Connors L.H. Engen J.R. Gursky O. Role of complementarity-determining regions 1 and 3 in pathologic amyloid formation by human immunoglobulin κ1 light chains Amyloid 30 2023 364 378 10.1080/13506129.2023.2212397 PMC10663386 37216473",
+   "doi": "10.1080/13506129.2023.2212397"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Karimi-Farsijani S. Pfeiffer P.B. Banerjee S. Baur J. Kuhn L. Kupfer N. Light chain mutations contribute to defining the fibril morphology in systemic AL amyloidosis Nat. Commun. 15 2024 5121 10.1038/s41467-024-49520-6 PMC11180120 38879609",
+   "doi": "10.1038/s41467-024-49520-6"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Schulte T. Chaves-Sanjuan A. Speranzini V. Sicking K. Milazzo M. Mazzini G. Helical superstructures between amyloid and collagen in cardiac fibrils from a patient with AL amyloidosis Nat. Commun. 15 2024 6359 10.1038/s41467-024-50686-2 PMC11284220 39069558",
+   "doi": "10.1038/s41467-024-50686-2"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Radamaker L. Karimi-Farsijani S. Andreotti G. Baur J. Neumann M. Schreiner S. Role of mutations and post-translational modifications in systemic AL amyloidosis studied by cryo-EM Nat. Commun. 12 2021 6434 10.1038/s41467-021-26553-9 PMC8571268 34741031",
+   "doi": "10.1038/s41467-021-26553-9"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Kumar S. Murray D. Dasari S. Milani P. Barnidge D. Madden B. Assay to rapidly screen for immunoglobulin light chain glycosylation: a potential path to earlier AL diagnosis for a subset of patients Leukemia 33 2019 254 257 10.1038/s41375-018-0194-x 29977017",
+   "doi": "10.1038/s41375-018-0194-x"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Mellors P.W. Dasari S. Kohlhagen M.C. Kourelis T. Go R.S. Muchtar E. MASS-FIX for the detection of monoclonal proteins and light chain N-glycosylation in routine clinical practice: a cross-sectional study of 6315 patients Blood Cancer J. 11 2021 50 10.1038/s41408-021-00444-0 PMC7933343 33664227",
+   "doi": "10.1038/s41408-021-00444-0"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Nevone A. Girelli M. Mangiacavalli S. Paiva B. Milani P. Cascino P. An N-glycosylation hotspot in immunoglobulin κ light chains is associated with AL amyloidosis Leukemia 36 2022 2076 2085 10.1038/s41375-022-01599-w 35610346",
+   "doi": "10.1038/s41375-022-01599-w"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Dispenzieri A. Larson D.R. Rajkumar S.V. Kyle R.A. Kumar S.K. Kourelis T. N-glycosylation of monoclonal light chains on routine MASS-FIX testing is a risk factor for MGUS progression Leukemia 34 2020 2749 2753 10.1038/s41375-020-0940-8 PMC7529948 32594098",
+   "doi": "10.1038/s41375-020-0940-8"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Kourelis T. Murray D.L. Dasari S. Kumar S. Barnidge D. Madden B. MASS-FIX may allow identification of patients at risk for light chain amyloidosis before the onset of symptoms Am. J. Hematol. 93 2018 E368 E370 10.1002/ajh.25244 30105838",
+   "doi": "10.1002/ajh.25244"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Javaugue V. Pascal V. Bender S. Nasraddine S. Dargelos M. Alizadeh M. RNA-based immunoglobulin repertoire sequencing is a new tool for the management of monoclonal gammopathy of renal (kidney) significance Kidney Int. 101 2022 331 337 10.1016/j.kint.2021.10.017 34767830",
+   "doi": "10.1016/j.kint.2021.10.017"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Baur J. Berghaus N. Schreiner S. Hegenbart U. Schönland S.O. Wiese S. Identification of AL proteins from 10 λ-AL amyloidosis patients by mass spectrometry extracted from abdominal fat and heart tissue Amyloid 30 2023 27 37 10.1080/13506129.2022.2095618 35792725",
+   "doi": "10.1080/13506129.2022.2095618"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Dupré M. Duchateau M. Sternke-Hoffmann R. Boquoi A. Malosse C. Fenk R. De Novo sequencing of antibody light chain proteoforms from patients with multiple myeloma Anal. Chem. 93 2021 10627 10634 10.1021/acs.analchem.1c01955 34292722",
+   "doi": "10.1021/acs.analchem.1c01955"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Wang X. Liu Y. Yong Z. Yu X. Zhou F. Zhao M. Immunoglobulin repertoire sequencing and de novo sequencing – powerful tools for identifying free light chains from patients with light chain cast nephropathy Int. Immunopharmacol. 135 2024 112302 10.1016/j.intimp.2024.112302 38772298",
+   "doi": "10.1016/j.intimp.2024.112302"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Gao J. Chen H. Yin H. Chen X. Yang Z. Wang Y. Decoding protein glycosylation by an integrative mass spectrometry-based de novo sequencing strategy JACS Au 5 2025 702 713 10.1021/jacsau.4c00960 PMC11863158 40017757",
+   "doi": "10.1021/jacsau.4c00960"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Palladini G. Hegenbart U. Milani P. Kimmich C. Foli A. Ho A.D. A staging system for renal outcome and early markers of renal response to chemotherapy in AL amyloidosis Blood 124 2014 2325 2332 10.1182/blood-2014-04-570010 25115890",
+   "doi": "10.1182/blood-2014-04-570010"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Rey M. Yang M. Burns K.M. Yu Y. Lees-Miller S.P. Schriemer D.C. Nepenthesin from monkey cups for hydrogen/deuterium exchange mass spectrometry Mol. Cell. Proteomics 12 2013 464 472 10.1074/mcp.M112.025221 PMC3567866 23197791",
+   "doi": "10.1074/mcp.m112.025221"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Wheeler S.F. Harvey D.J. Extension of the in-gel release method for structural analysis of neutral and sialylated N-linked glycans to the analysis of sulfated glycans: application to the glycans from bovine thyroid-stimulating hormone Anal. Biochem. 296 2001 92 100 10.1006/abio.2001.5199 11520036",
+   "doi": "10.1006/abio.2001.5199"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Küster B. Wheeler S.F. Hunter A.P. Dwek R.A. Harvey D.J. Sequencing of N-linked oligosaccharides directly from protein gels: in-gel deglycosylation followed by matrix-assisted laser desorption/ionization mass spectrometry and normal-phase high-performance liquid chromatography Anal. Biochem. 250 1997 82 101 10.1006/abio.1997.2199 9234902",
+   "doi": "10.1006/abio.1997.2199"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Poston C.N. Higgs R.E. You J. Gelfanova V. Hale J.E. Knierman M.D. A quantitative tool to distinguish isobaric leucine and isoleucine residues for mass spectrometry-based de novo monoclonal antibody sequencing J. Am. Soc. Mass Spectrom. 25 2014 1228 1236 10.1007/s13361-014-0892-1 24845350",
+   "doi": "10.1007/s13361-014-0892-1"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Morgan G.J. Nau A.N. Wong S. Spencer B.H. Shen Y. Hua A. An updated AL-base reveals ranked enrichment of immunoglobulin light chain variable genes in AL amyloidosis Amyloid 32 2025 129 138 10.1080/13506129.2024.2434899 PMC12068999 39641756",
+   "doi": "10.1080/13506129.2024.2434899"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Ma B. Novor: real-time peptide de novo sequencing software J. Am. Soc. Mass Spectrom. 26 2015 1885 1894 10.1007/s13361-015-1204-0 PMC4604512 26122521",
+   "doi": "10.1007/s13361-015-1204-0"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Wang S. Li D. Liu D. Zhang X. Zhu Y. Wang H. Clarifying the immunoglobulin light chain variable gene usage in Chinese patients with renal AL amyloidosis Amyloid 33 2026 168 179 10.1080/13506129.2026.2619419 41589690",
+   "doi": "10.1080/13506129.2026.2619419"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Brademan D.R. Riley N.M. Kwiecien N.W. Coon J.J. Interactive peptide spectral annotator: a versatile web-based tool for proteomic applications Mol. Cell. Proteomics 18 2019 S193 S201 10.1074/mcp.TIR118.001209 PMC6692776 31088857",
+   "doi": "10.1074/mcp.tir118.001209"
+  },
+  {
+   "id": "bib28",
+   "text": "28 Wang X. Wang S. Wang C. Zhu Y. Zhang X. Xu J. Cathepsin resistance mediated by key amino acid substitutions drives intracellular crystallization in light chain proximal tubulopathy Commun. Biol. 2026 10.1038/s42003-026-10589-y PMC13720156 42414595",
+   "doi": "10.1038/s42003-026-10589-y"
+  },
+  {
+   "id": "bib29",
+   "text": "29 Kohlhagen M.C. Barnidge D.R. Mills J.R. Stoner J. Gurtner K.M. Liptac A.M. Screening method for M-Proteins in serum using nanobody enrichment coupled to MALDI-TOF mass spectrometry Clin. Chem. 62 2016 1345 1352 10.1373/clinchem.2015.253781 27515443",
+   "doi": "10.1373/clinchem.2015.253781"
+  },
+  {
+   "id": "bib30",
+   "text": "30 Miller I.D. Kohlhagen M.C. Ladwig P.M. Dasari S. Kumar S. Dispenzieri A. Characterizing M-protein light chain glycosylation via mass spectrometry Clin. Biochem. 109–110 2022 11 16 10.1016/j.clinbiochem.2022.09.004 36113628",
+   "doi": "10.1016/j.clinbiochem.2022.09.004"
+  },
+  {
+   "id": "bib31",
+   "text": "31 Campbell M.P. Zhao S. Abrahams J.L. Nguyen-Khuong T. Rudd P.M. GlycoStore: a platform for H/UPLC and capillary electrophoresis Glycan data Methods Mol. Biol. 2370 2022 25 40 10.1007/978-1-0716-1685-7_2 34611863",
+   "doi": "10.1007/978-1-0716-1685-7_2"
+  },
+  {
+   "id": "bib32",
+   "text": "32 Guthals A. Gan Y. Murray L. Chen Y. Stinson J. Nakamura G. De Novo MS/MS Sequencing of Native Human Antibodies J. Proteome Res. 16 2017 45 54 10.1021/acs.jproteome.6b00608 PMC5574256 27779884",
+   "doi": "10.1021/acs.jproteome.6b00608"
+  },
+  {
+   "id": "bib33",
+   "text": "33 Morgan G.J. Yung Z. Spencer B.H. Sanchorawala V. Prokaeva T. Predicting structural consequences of antibody light chain N-Glycosylation in AL amyloidosis Pharmaceuticals 17 2024 1542 10.3390/ph17111542 PMC11597191 39598451",
+   "doi": "10.3390/ph17111542"
+  },
+  {
+   "id": "bib34",
+   "text": "34 Puri S. Speranzini V. Russo M. Nevone A. Petralia U. Sriramoju M.K. Multifaceted effects of N-glycosylation on amyloidogenic κ light chains in AL amyloidosis Structure 2026 10.1016/j.str.2026.05.011 42330951",
+   "doi": "10.1016/j.str.2026.05.011"
+  },
+  {
+   "id": "bib35",
+   "text": "35 Bondt A. Hoek M. Tamara S. De Graaf B. Peng W. Schulte D. Human plasma IgG1 repertoires are simple, unique, and dynamic Cell Syst 12 2021 1131 1143.e5 10.1016/j.cels.2021.08.008 PMC8691384 34613904",
+   "doi": "10.1016/j.cels.2021.08.008"
+  },
+  {
+   "id": "bib36",
+   "text": "36 Peng W. Pronker M.F. Snijder J. Mass spectrometry-based de novo sequencing of monoclonal antibodies using multiple proteases and a dual fragmentation scheme J. Proteome Res. 20 2021 3559 3566 10.1021/acs.jproteome.1c00169 PMC8256418 34121409",
+   "doi": "10.1021/acs.jproteome.1c00169"
+  },
+  {
+   "id": "bib37",
+   "text": "37 Peng W. Den Boer M.A. Tamara S. Mokiem N.J. Van Der Lans S.P.A. Bondt A. Direct mass spectrometry-based detection and antibody sequencing of monoclonal gammopathy of undetermined significance from patient serum: a case Study J. Proteome Res. 22 2023 3022 3028 10.1021/acs.jproteome.3c00330 PMC10476240 37499263",
+   "doi": "10.1021/acs.jproteome.3c00330"
+  },
+  {
+   "id": "bib38",
+   "text": "38 Liyasova M. McDonald Z. Taylor P. Gorospe K. Xu X. Yao C. A personalized mass spectrometry–based assay to monitor M-protein in patients with multiple myeloma (EasyM) Clin. Cancer Res. 27 2021 5028 5037 10.1158/1078-0432.CCR-21-0649 PMC9401514 34210683",
+   "doi": "10.1158/1078-0432.ccr-21-0649"
+  },
+  {
+   "id": "bib39",
+   "text": "39 Fan H. Wang B. Shi L. Pan N. Yan W. Xu J. Monitoring minimal residual disease in patients with multiple myeloma by targeted tracking serum M-Protein using mass spectrometry (EasyM) Clin. Cancer Res. 30 2024 1131 1142 10.1158/1078-0432.CCR-23-2767 PMC10940853 38170583",
+   "doi": "10.1158/1078-0432.ccr-23-2767"
+  },
+  {
+   "id": "bib40",
+   "text": "40 Yu C. Ma Y. Li H. Liu K. Huang H. Zhao K. Cryo-EM structure of renal AL amyloid fibrils from a patient with λ1 light chain amyloidosis Nat. Commun. 17 2025 848 10.1038/s41467-025-67556-0 PMC12827339 41402326",
+   "doi": "10.1038/s41467-025-67556-0"
+  },
+  {
+   "id": "bib41",
+   "text": "41 Yao Y. Zhao Q. Yao S. Xu Y. Liu K. Cao T. Biopsy-resolved cryo-EM structures of amyloid fibrils provide molecular insights into AL amyloidosis Proc. Natl. Acad. Sci. U. S. A. 123 2026 e2515454123 10.1073/pnas.2515454123 PMC12799124 41493812",
+   "doi": "10.1073/pnas.2515454123"
+  },
+  {
+   "id": "bib42",
+   "text": "42 Mazzini G. Ricagno S. Caminito S. Rognoni P. Milani P. Nuvolone M. Protease-sensitive regions in amyloid light chains: what a common pattern of fragmentation across organs suggests about aggregation FEBS J. 289 2022 494 506 10.1111/febs.16182 PMC9292950 34482629",
+   "doi": "10.1111/febs.16182"
+  },
+  {
+   "id": "bib43",
+   "text": "43 Vrana J.A. Gamez J.D. Madden B.J. Theis J.D. Bergen H.R. Dogan A. Classification of amyloidosis by laser microdissection and mass spectrometry–based proteomic analysis in clinical biopsy specimens Blood 114 2009 4957 4959 10.1182/blood-2009-07-230722 19797517",
+   "doi": "10.1182/blood-2009-07-230722"
+  },
+  {
+   "id": "bib44",
+   "text": "44 Van De Bovenkamp F.S. Derksen N.I.L. Ooijevaar-de Heer P. Van Schie K.A. Kruithof S. Berkowska M.A. Adaptive antibody diversification through N -linked glycosylation of the immunoglobulin variable region Proc. Natl. Acad. Sci. U. S. A. 115 2018 1901 1906 10.1073/pnas.1711720115 PMC5828577 29432186",
+   "doi": "10.1073/pnas.1711720115"
+  },
+  {
+   "id": "bib45",
+   "text": "45 Murray D.L. Puig N. Kristinsson S. Usmani S.Z. Dispenzieri A. Bianchi G. Mass spectrometry for the evaluation of monoclonal proteins in multiple myeloma and related disorders: an International Myeloma Working Group Mass Spectrometry Committee Report Blood Cancer J. 11 2021 24 10.1038/s41408-021-00408-4 PMC7873248 33563895",
+   "doi": "10.1038/s41408-021-00408-4"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.mcpro.2026.101652_bib1",
+   "doi": "10.1056/nejmra2304088",
+   "author": "Sanchorawala",
+   "year": "2024",
+   "title": "Systemic light chain amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.mcpro.2026.101652_bib2",
+   "doi": "10.1146/annurev-cellbio-112122-030835",
+   "author": "Lebedin",
+   "year": "2024",
+   "title": "Diversification of antibodies: from V(D)J recombination to somatic exon shuffling",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.mcpro.2026.101652_bib3",
+   "doi": "",
+   "author": "Murphy",
+   "year": "2017",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.mcpro.2026.101652_bib4",
+   "doi": "10.1038/s41467-021-23880-9",
+   "author": "Garofalo",
+   "year": "2021",
+   "title": "Machine learning analyses of antibody somatic mutations predict immunoglobulin light chain toxicity",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.mcpro.2026.101652_bib5",
+   "doi": "10.1080/13506129.2023.2212397",
+   "author": "Klimtchuk",
+   "year": "2023",
+   "title": "Role of complementarity-determining regions 1 and 3 in pathologic amyloid formation by human immunoglobulin κ1 light chains",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.mcpro.2026.101652_bib6",
+   "doi": "10.1038/s41467-024-49520-6",
+   "author": "Karimi-Farsijani",
+   "year": "2024",
+   "title": "Light chain mutations contribute to defining the fibril morphology in systemic AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.mcpro.2026.101652_bib7",
+   "doi": "10.1038/s41467-024-50686-2",
+   "author": "Schulte",
+   "year": "2024",
+   "title": "Helical superstructures between amyloid and collagen in cardiac fibrils from a patient with AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.mcpro.2026.101652_bib8",
+   "doi": "10.1038/s41467-021-26553-9",
+   "author": "Radamaker",
+   "year": "2021",
+   "title": "Role of mutations and post-translational modifications in systemic AL amyloidosis studied by cryo-EM",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.mcpro.2026.101652_bib9",
+   "doi": "10.1038/s41375-018-0194-x",
+   "author": "Kumar",
+   "year": "2019",
+   "title": "Assay to rapidly screen for immunoglobulin light chain glycosylation: a potential path to earlier AL diagnosis for a subset of patients",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.mcpro.2026.101652_bib10",
+   "doi": "10.1038/s41408-021-00444-0",
+   "author": "Mellors",
+   "year": "2021",
+   "title": "MASS-FIX for the detection of monoclonal proteins and light chain N-glycosylation in routine clinical practice: a cross-sectional study of 6315 patients",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.mcpro.2026.101652_bib11",
+   "doi": "10.1038/s41375-022-01599-w",
+   "author": "Nevone",
+   "year": "2022",
+   "title": "An N-glycosylation hotspot in immunoglobulin κ light chains is associated with AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.mcpro.2026.101652_bib12",
+   "doi": "10.1038/s41375-020-0940-8",
+   "author": "Dispenzieri",
+   "year": "2020",
+   "title": "N-glycosylation of monoclonal light chains on routine MASS-FIX testing is a risk factor for MGUS progression",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.mcpro.2026.101652_bib13",
+   "doi": "10.1002/ajh.25244",
+   "author": "Kourelis",
+   "year": "2018",
+   "title": "MASS-FIX may allow identification of patients at risk for light chain amyloidosis before the onset of symptoms",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.mcpro.2026.101652_bib14",
+   "doi": "10.1016/j.kint.2021.10.017",
+   "author": "Javaugue",
+   "year": "2022",
+   "title": "RNA-based immunoglobulin repertoire sequencing is a new tool for the management of monoclonal gammopathy of renal (kidney) significance",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.mcpro.2026.101652_bib15",
+   "doi": "10.1080/13506129.2022.2095618",
+   "author": "Baur",
+   "year": "2023",
+   "title": "Identification of AL proteins from 10 λ-AL amyloidosis patients by mass spectrometry extracted from abdominal fat and heart tissue",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.mcpro.2026.101652_bib16",
+   "doi": "10.1021/acs.analchem.1c01955",
+   "author": "Dupré",
+   "year": "2021",
+   "title": "De Novo sequencing of antibody light chain proteoforms from patients with multiple myeloma",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.mcpro.2026.101652_bib17",
+   "doi": "10.1016/j.intimp.2024.112302",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Immunoglobulin repertoire sequencing and de novo sequencing – powerful tools for identifying free light chains from patients with light chain cast nephropathy",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.mcpro.2026.101652_bib18",
+   "doi": "10.1021/jacsau.4c00960",
+   "author": "Gao",
+   "year": "2025",
+   "title": "Decoding protein glycosylation by an integrative mass spectrometry-based de novo sequencing strategy",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.mcpro.2026.101652_bib19",
+   "doi": "10.1182/blood-2014-04-570010",
+   "author": "Palladini",
+   "year": "2014",
+   "title": "A staging system for renal outcome and early markers of renal response to chemotherapy in AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.mcpro.2026.101652_bib20",
+   "doi": "10.1074/mcp.m112.025221",
+   "author": "Rey",
+   "year": "2013",
+   "title": "Nepenthesin from monkey cups for hydrogen/deuterium exchange mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.mcpro.2026.101652_bib21",
+   "doi": "10.1006/abio.2001.5199",
+   "author": "Wheeler",
+   "year": "2001",
+   "title": "Extension of the in-gel release method for structural analysis of neutral and sialylated N-linked glycans to the analysis of sulfated glycans: application to the glycans from bovine thyroid-stimulating hormone",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.mcpro.2026.101652_bib22",
+   "doi": "10.1006/abio.1997.2199",
+   "author": "Küster",
+   "year": "1997",
+   "title": "Sequencing of N-linked oligosaccharides directly from protein gels: in-gel deglycosylation followed by matrix-assisted laser desorption/ionization mass spectrometry and normal-phase high-performance liquid chromatography",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.mcpro.2026.101652_bib23",
+   "doi": "10.1007/s13361-014-0892-1",
+   "author": "Poston",
+   "year": "2014",
+   "title": "A quantitative tool to distinguish isobaric leucine and isoleucine residues for mass spectrometry-based de novo monoclonal antibody sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.mcpro.2026.101652_bib24",
+   "doi": "10.1080/13506129.2024.2434899",
+   "author": "Morgan",
+   "year": "2025",
+   "title": "An updated AL-base reveals ranked enrichment of immunoglobulin light chain variable genes in AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.mcpro.2026.101652_bib25",
+   "doi": "10.1007/s13361-015-1204-0",
+   "author": "Ma",
+   "year": "2015",
+   "title": "Novor: real-time peptide de novo sequencing software",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.mcpro.2026.101652_bib26",
+   "doi": "10.1080/13506129.2026.2619419",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Clarifying the immunoglobulin light chain variable gene usage in Chinese patients with renal AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.mcpro.2026.101652_bib27",
+   "doi": "10.1074/mcp.tir118.001209",
+   "author": "Brademan",
+   "year": "2019",
+   "title": "Interactive peptide spectral annotator: a versatile web-based tool for proteomic applications",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.mcpro.2026.101652_bib28",
+   "doi": "",
+   "author": "Wang",
+   "year": "2026",
+   "title": "Cathepsin resistance mediated by key amino acid substitutions drives intracellular crystallization in light chain proximal tubulopathy",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.mcpro.2026.101652_bib29",
+   "doi": "10.1373/clinchem.2015.253781",
+   "author": "Kohlhagen",
+   "year": "2016",
+   "title": "Screening method for M-Proteins in serum using nanobody enrichment coupled to MALDI-TOF mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.mcpro.2026.101652_bib30",
+   "doi": "10.1016/j.clinbiochem.2022.09.004",
+   "author": "Miller",
+   "year": "2022",
+   "title": "Characterizing M-protein light chain glycosylation via mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.mcpro.2026.101652_bib31",
+   "doi": "10.1007/978-1-0716-1685-7_2",
+   "author": "Campbell",
+   "year": "2022",
+   "title": "GlycoStore: a platform for H/UPLC and capillary electrophoresis Glycan data",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.mcpro.2026.101652_bib32",
+   "doi": "10.1021/acs.jproteome.6b00608",
+   "author": "Guthals",
+   "year": "2017",
+   "title": "De Novo MS/MS Sequencing of Native Human Antibodies",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.mcpro.2026.101652_bib33",
+   "doi": "10.3390/ph17111542",
+   "author": "Morgan",
+   "year": "2024",
+   "title": "Predicting structural consequences of antibody light chain N-Glycosylation in AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.mcpro.2026.101652_bib34",
+   "doi": "10.1016/j.str.2026.05.011",
+   "author": "Puri",
+   "year": "2026",
+   "title": "Multifaceted effects of N-glycosylation on amyloidogenic κ light chains in AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.mcpro.2026.101652_bib35",
+   "doi": "10.1016/j.cels.2021.08.008",
+   "author": "Bondt",
+   "year": "2021",
+   "title": "Human plasma IgG1 repertoires are simple, unique, and dynamic",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.mcpro.2026.101652_bib36",
+   "doi": "10.1021/acs.jproteome.1c00169",
+   "author": "Peng",
+   "year": "2021",
+   "title": "Mass spectrometry-based de novo sequencing of monoclonal antibodies using multiple proteases and a dual fragmentation scheme",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.mcpro.2026.101652_bib37",
+   "doi": "10.1021/acs.jproteome.3c00330",
+   "author": "Peng",
+   "year": "2023",
+   "title": "Direct mass spectrometry-based detection and antibody sequencing of monoclonal gammopathy of undetermined significance from patient serum: a case Study",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.mcpro.2026.101652_bib38",
+   "doi": "10.1158/1078-0432.ccr-21-0649",
+   "author": "Liyasova",
+   "year": "2021",
+   "title": "A personalized mass spectrometry–based assay to monitor M-protein in patients with multiple myeloma (EasyM)",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.mcpro.2026.101652_bib39",
+   "doi": "10.1158/1078-0432.ccr-23-2767",
+   "author": "Fan",
+   "year": "2024",
+   "title": "Monitoring minimal residual disease in patients with multiple myeloma by targeted tracking serum M-Protein using mass spectrometry (EasyM)",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.mcpro.2026.101652_bib40",
+   "doi": "10.1038/s41467-025-67556-0",
+   "author": "Yu",
+   "year": "2025",
+   "title": "Cryo-EM structure of renal AL amyloid fibrils from a patient with λ1 light chain amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.mcpro.2026.101652_bib41",
+   "doi": "10.1073/pnas.2515454123",
+   "author": "Yao",
+   "year": "2026",
+   "title": "Biopsy-resolved cryo-EM structures of amyloid fibrils provide molecular insights into AL amyloidosis",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.mcpro.2026.101652_bib42",
+   "doi": "10.1111/febs.16182",
+   "author": "Mazzini",
+   "year": "2022",
+   "title": "Protease-sensitive regions in amyloid light chains: what a common pattern of fragmentation across organs suggests about aggregation",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.mcpro.2026.101652_bib43",
+   "doi": "10.1182/blood-2009-07-230722",
+   "author": "Vrana",
+   "year": "2009",
+   "title": "Classification of amyloidosis by laser microdissection and mass spectrometry–based proteomic analysis in clinical biopsy specimens",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.mcpro.2026.101652_bib44",
+   "doi": "10.1073/pnas.1711720115",
+   "author": "Van De Bovenkamp",
+   "year": "2018",
+   "title": "Adaptive antibody diversification through N -linked glycosylation of the immunoglobulin variable region",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.mcpro.2026.101652_bib45",
+   "doi": "10.1038/s41408-021-00408-4",
+   "author": "Murray",
+   "year": "2021",
+   "title": "Mass spectrometry for the evaluation of monoclonal proteins in multiple myeloma and related disorders: an International Myeloma Working Group Mass Spectrometry Committee Report",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W1520434148",
+   "doi": "10.1201/9781315533247",
+   "title": "Janeway's Immunobiology",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kenneth M. M. Murphy",
+    "Casey Todd Weaver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2046882226",
+   "doi": "10.1182/blood-2009-07-230722",
+   "title": "Classification of amyloidosis by laser microdissection and mass spectrometry–based proteomic analysis in clinical biopsy specimens",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Julie A. Vrana",
+    "Jeffrey D. Gamez",
+    "Benjamin J. Madden",
+    "Jason David Theis",
+    "H. Robert Bergen",
+    "Ahmet Doǧan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976601231",
+   "doi": "10.1182/blood-2014-04-570010",
+   "title": "A staging system for renal outcome and early markers of renal response to chemotherapy in AL amyloidosis",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Giovanni O. Palladini",
+    "Ute Hegenbart",
+    "Paolo Milani",
+    "Christoph Richard Kimmich",
+    "Andrea Foli",
+    "Anthony Dick Ho",
+    "Marta Vidus Rosin",
+    "Riccardo Albertini",
+    "Remigio Moratti",
+    "Giampaolo Merlini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W752259472",
+   "doi": "10.1007/s13361-015-1204-0",
+   "title": "Novor: Real-Time Peptide de Novo Sequencing Software",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bin Ma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400063024",
+   "doi": "10.1056/nejmra2304088",
+   "title": "Systemic Light Chain Amyloidosis",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vaishali Sanchorawala"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3128280352",
+   "doi": "10.1038/s41408-021-00408-4",
+   "title": "Mass spectrometry for the evaluation of monoclonal proteins in multiple myeloma and related disorders: an International Myeloma Working Group Mass Spectrometry Committee Report",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "David L. Murray",
+    "Noemí Puig",
+    "Sigurdur Yngvi Kristinsson",
+    "Saad Z. Usmani",
+    "Angela A. Dispenzieri",
+    "Giada Bianchi",
+    "Shaji Kunnathu Kumar",
+    "Wee Joo Chng",
+    "Roman Hájek",
+    "Bruno Paiva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2091538590",
+   "doi": "10.1006/abio.1997.2199",
+   "title": "Sequencing of N-Linked Oligosaccharides Directly from Protein Gels: In-Gel Deglycosylation Followed by Matrix-Assisted Laser Desorption/Ionization Mass Spectrometry and Normal-Phase High-Performance Liquid Chromatography",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bernhard Küster",
+    "Susan F. Wheeler",
+    "Ann P. Hunter",
+    "Raymond Allen Dwek",
+    "David John Harvey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2945463821",
+   "doi": "10.1074/mcp.tir118.001209",
+   "title": "Interactive Peptide Spectral Annotator: A Versatile Web-based Tool for Proteomic Applications",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dain R. Brademan",
+    "Nicholas McIlvain Riley",
+    "Nicholas W. Kwiecien",
+    "Joshua Jeremiah Coon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2789361433",
+   "doi": "10.1073/pnas.1711720115",
+   "title": "Adaptive antibody diversification through N -linked glycosylation of the immunoglobulin variable region",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fleur S. van de Bovenkamp",
+    "Ninotska I. L. Derksen",
+    "Pleuni Ooijevaar‐de Heer",
+    "Karin Anna van Schie",
+    "Simone Kruithof",
+    "Magdalena A. Berkowska",
+    "C. Ellen van der Schoot",
+    "Hanna IJspeert",
+    "Mirjam van der Burg",
+    "Ann Gils"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3208325682",
+   "doi": "10.1038/s41467-021-26553-9",
+   "title": "Role of mutations and post-translational modifications in systemic AL amyloidosis studied by cryo-EM",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lynn Radamaker",
+    "Sara Karimi-Farsijani",
+    "Giada Andreotti",
+    "Julian Baur",
+    "Matthias Neumann",
+    "Sarah Schreiner",
+    "Natalie Berghaus",
+    "Raoul Motika",
+    "Christian Haupt",
+    "Paul Walther"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401062583",
+   "doi": "10.1038/s41467-024-50686-2",
+   "title": "Helical superstructures between amyloid and collagen in cardiac fibrils from a patient with AL amyloidosis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tim Schulte",
+    "Antonio Chaves-Sanjuán",
+    "Valentina Speranzini",
+    "Kevin Sicking",
+    "Melissa Milazzo",
+    "Giulia Mazzini",
+    "Paola Rognoni",
+    "Serena Caminito",
+    "Paolo Milani",
+    "Chiara Marabelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7119047028",
+   "doi": "10.1073/pnas.2515454123",
+   "title": "Biopsy-resolved cryo-EM structures of amyloid fibrils provide molecular insights into AL amyloidosis",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yuxuan Yao",
+    "Qinyue Zhao",
+    "Shun Yao",
+    "Yamei Xu",
+    "Kaien Liu",
+    "Tianyi Cao",
+    "Bo Sun",
+    "Jingmin Zhou",
+    "Cong Liu",
+    "Dan Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3037113704",
+   "doi": "10.1038/s41375-020-0940-8",
+   "title": "N-glycosylation of monoclonal light chains on routine MASS-FIX testing is a risk factor for MGUS progression",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Angela A. Dispenzieri",
+    "Dirk R. Larson",
+    "S. Vincent Rajkumar",
+    "Robert A. Kyle",
+    "Shaji Kunnathu Kumar",
+    "Taxiarchis Kourelis",
+    "Bonnie Kaye Arendt",
+    "Maria Willrcih",
+    "Surendra Dasari",
+    "David L. Murray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198971958",
+   "doi": "10.1016/j.cels.2021.08.008",
+   "title": "Human plasma IgG1 repertoires are simple, unique, and dynamic",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Albert Bondt",
+    "Max Hoek",
+    "Sem Tamara",
+    "Sebastiaan C. de Graaf",
+    "Weiwei Peng",
+    "Douwe Schulte",
+    "Danique M.H. van Rijswijck",
+    "Maurits A. den Boer",
+    "Jean‐François Greisch",
+    "Meri R.J. Varkila"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2837054479",
+   "doi": "10.1038/s41375-018-0194-x",
+   "title": "Assay to rapidly screen for immunoglobulin light chain glycosylation: a potential path to earlier AL diagnosis for a subset of patients",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sanjay Kumar",
+    "David L. Murray",
+    "Surendra Dasari",
+    "Paolo Milani",
+    "David R. Barnidge",
+    "Benjamin J. Madden",
+    "Taxiarchis Kourelis",
+    "Bonnie Kaye Arendt",
+    "Giampaolo Merlini",
+    "Marina Ramírez-Alvarado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3171709084",
+   "doi": "10.1021/acs.jproteome.1c00169",
+   "title": "Mass Spectrometry-Based De Novo Sequencing of Monoclonal Antibodies Using Multiple Proteases and a Dual Fragmentation Scheme",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weiwei Peng",
+    "Matti F. Pronker",
+    "Joost Snijder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7165573035",
+   "doi": "10.1016/j.str.2026.05.011",
+   "title": "Multifaceted effects of N-glycosylation on amyloidogenic κ light chains in AL amyloidosis",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sarita Puri",
+    "Valentina Speranzini",
+    "Monica Russo",
+    "Alice Nevone",
+    "Uriel Petralia",
+    "Manoj Kumar Sriramoju",
+    "Yong‐Sheng Wang",
+    "Luca Broggini",
+    "Giovanni O. Palladini",
+    "Giampaolo Merlini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133921525",
+   "doi": "10.1038/s41408-021-00444-0",
+   "title": "MASS-FIX for the detection of monoclonal proteins and light chain N-glycosylation in routine clinical practice: a cross-sectional study of 6315 patients",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patrick W. Mellors",
+    "Surendra Dasari",
+    "Mindy Kohlhagen",
+    "Taxiarchis Kourelis",
+    "Ronald S. Go",
+    "Eli Muchtar",
+    "Morie Abraham Gertz",
+    "Shaji Kunnathu Kumar",
+    "Francis K. Buadi",
+    "Maria Alice V. Willrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3171096554",
+   "doi": "10.1038/s41467-021-23880-9",
+   "title": "Machine learning analyses of antibody somatic mutations predict immunoglobulin light chain toxicity",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maura Garofalo",
+    "Luca Piccoli",
+    "Margherita Romeo",
+    "Maria Monica Barzago",
+    "Sara Ravasio",
+    "Mathilde Foglierini",
+    "Milos Matkovic",
+    "Jacopo Sgrignani",
+    "Raoul De Gasparo",
+    "Marco Prunotto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281394609",
+   "doi": "10.1038/s41375-022-01599-w",
+   "title": "An N-glycosylation hotspot in immunoglobulin κ light chains is associated with AL amyloidosis",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alice Nevone",
+    "Maria Girelli",
+    "Silvia Mangiacavalli",
+    "Bruno Paiva",
+    "Paolo Milani",
+    "Pasquale Cascino",
+    "Maggie Piscitelli",
+    "Valentina Speranzini",
+    "Claudio Salvatore Cartia",
+    "Pietro Benvenuti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405107819",
+   "doi": "10.1080/13506129.2024.2434899",
+   "title": "An updated AL-base reveals ranked enrichment of immunoglobulin light chain variable genes in AL amyloidosis",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gareth J. Morgan",
+    "Allison N. Nau",
+    "Sherry Wong",
+    "Brian Spencer",
+    "Yun Shen",
+    "Axin Hua",
+    "Matthew J. Bullard",
+    "Vaishali Sanchorawala",
+    "Tatiana B. Prokaeva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390535711",
+   "doi": "10.1158/1078-0432.ccr-23-2767",
+   "title": "Monitoring Minimal Residual Disease in Patients with Multiple Myeloma by Targeted Tracking Serum M-Protein Using Mass Spectrometry (EasyM)",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Huishou Fan",
+    "Bing Wang",
+    "Lihui Shi",
+    "Ni Pan",
+    "Wenqiang Yan",
+    "Jingyu Xu",
+    "Lixin Gong",
+    "Lingna Li",
+    "Yuntong Liu",
+    "Chenxing Du"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125827492",
+   "doi": "10.1080/13506129.2026.2619419",
+   "title": "Clarifying the immunoglobulin light chain variable gene usage in Chinese patients with renal AL amyloidosis",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Shuang Wang",
+    "Dan-yang Li",
+    "Dan Liu",
+    "Xu Zhang",
+    "Yue-yue Zhu",
+    "Hui Wang",
+    "Xiao-juan Yu",
+    "Fude Zhou",
+    "Gang Liu",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7167644584",
+   "doi": "10.1038/s42003-026-10589-y",
+   "title": "Cathepsin resistance mediated by key amino acid substitutions drives intracellular crystallization in light chain proximal tubulopathy",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xin Wang",
+    "Shuang Wang",
+    "Chu-qiao Wang",
+    "Y Y Zhu",
+    "Xin Zhang",
+    "Jin Xu",
+    "Ying Liu",
+    "Xiaojuan Yu",
+    "Suxia Wang",
+    "Li Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2111848211",
+   "doi": "10.1074/mcp.m112.025221",
+   "title": "Nepenthesin from Monkey Cups for Hydrogen/Deuterium Exchange Mass Spectrometry",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Martial Rey",
+    "Menglin Yang",
+    "Kyle M. Burns",
+    "Yaping Yu",
+    "Susan P. Lees‐Miller",
+    "David C. Schriemer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2510280804",
+   "doi": "10.1373/clinchem.2015.253781",
+   "title": "Screening Method for M-Proteins in Serum Using Nanobody Enrichment Coupled to MALDI-TOF Mass Spectrometry",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mindy Kohlhagen",
+    "David R. Barnidge",
+    "John R. Mills",
+    "Joshua Stoner",
+    "Kari M. Gurtner",
+    "Andrea M Liptac",
+    "Denise I Lofgren",
+    "Patrick M. Vanderboom",
+    "Angela A. Dispenzieri",
+    "Jerry A. Katzmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2534641525",
+   "doi": "10.1021/acs.jproteome.6b00608",
+   "title": "De Novo MS/MS Sequencing of Native Human Antibodies",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Adrian Guthals",
+    "Yutian Gan",
+    "Laura A. Murray‐Nerger",
+    "Yongmei Chen",
+    "Jeremy Stinson",
+    "Gerald R. Nakamura",
+    "Jennie Rebecca Lill",
+    "Wendy N. Sandoval",
+    "Nuno A. G. Bandeira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174618187",
+   "doi": "10.1158/1078-0432.ccr-21-0649",
+   "title": "A Personalized Mass Spectrometry–Based Assay to Monitor M-Protein in Patients with Multiple Myeloma (EasyM)",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mariya Liyasova",
+    "Zac McDonald",
+    "Paul Taylor",
+    "Kathleen Gorospe",
+    "Xin Xu",
+    "Chenyu Yao",
+    "Qixin Liu",
+    "Liqiang Yang",
+    "Eshetu G. Atenafu",
+    "Giovanni Piza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399704609",
+   "doi": "10.1038/s41467-024-49520-6",
+   "title": "Light chain mutations contribute to defining the fibril morphology in systemic AL amyloidosis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sara Karimi-Farsijani",
+    "Peter Benedikt Pfeiffer",
+    "Sambhasan Banerjee",
+    "Julian Baur",
+    "Lukas Kuhn",
+    "Niklas Kupfer",
+    "Ute Hegenbart",
+    "Stefan Olaf Schönland",
+    "Sebastian Wiese",
+    "Christian Haupt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197781012",
+   "doi": "10.1111/febs.16182",
+   "title": "Protease‐sensitive regions in amyloid light chains: what a common pattern of fragmentation across organs suggests about aggregation",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giulia Mazzini",
+    "Stéfano Ricagno",
+    "Serena Caminito",
+    "Paola Rognoni",
+    "Paolo Milani",
+    "Mario Nuvolone",
+    "Marco Basset",
+    "Andrea Foli",
+    "Rosaria Russo",
+    "Giampaolo Merlini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406715125",
+   "doi": "10.1021/jacsau.4c00960",
+   "title": "Decoding Protein Glycosylation by an Integrative Mass Spectrometry-Based De Novo Sequencing Strategy",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jing Gao",
+    "Hong‐Xu Chen",
+    "Hongrui Yin",
+    "Xin Chen",
+    "Zhicheng Yang",
+    "Yuqiu Wang",
+    "Jianhong Wu",
+    "Yinping Tian",
+    "Hong Shao",
+    "Liuqing Wen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2885356711",
+   "doi": "10.1002/ajh.25244",
+   "title": "MASS‐FIX may allow identification of patients at risk for light chain amyloidosis before the onset of symptoms",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Taxiarchis Kourelis",
+    "David L. Murray",
+    "Surendra Dasari",
+    "Sanjay Kumar",
+    "David R. Barnidge",
+    "Benjamin J. Madden",
+    "Bonnie Kaye Arendt",
+    "Paolo Milani",
+    "Giampaolo Merlini",
+    "Marina Ramírez-Alvarado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212539554",
+   "doi": "10.1016/j.kint.2021.10.017",
+   "title": "RNA-based immunoglobulin repertoire sequencing is a new tool for the management of monoclonal gammopathy of renal (kidney) significance",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Vincent Javaugue",
+    "Virginie Pascal",
+    "Sébastien Bender",
+    "Sarah Nasraddine",
+    "Mathilde Dargelos",
+    "Mehdi Alizadeh",
+    "Alexis Saintamand",
+    "Matthieu Filloux",
+    "Paco Derouault",
+    "Sabrina Bouyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164279786",
+   "doi": "10.1021/acs.analchem.1c01955",
+   "title": "De Novo Sequencing of Antibody Light Chain Proteoforms from Patients with Multiple Myeloma",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mathieu Dupré",
+    "Magalie Duchateau",
+    "Rebecca Sternke‐Hoffmann",
+    "Amelie Boquoi",
+    "Christian Malosse",
+    "Roland R. Fenk",
+    "Rainer R. Haas",
+    "Alexander Kai Buell",
+    "Martial Rey",
+    "Julia Chamot‐Rooke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385301605",
+   "doi": "10.1021/acs.jproteome.3c00330",
+   "title": "Direct Mass Spectrometry-Based Detection and Antibody Sequencing of Monoclonal Gammopathy of Undetermined Significance from Patient Serum: A Case Study",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weiwei Peng",
+    "Maurits A. den Boer",
+    "Sem Tamara",
+    "Nadia J. Mokiem",
+    "Sjors P. A. van der Lans",
+    "Albert Bondt",
+    "Douwe Schulte",
+    "Pieter‐Jan Haas",
+    "Monique C. Minnema",
+    "Suzan H. M. Rooijakkers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417412953",
+   "doi": "10.1038/s41467-025-67556-0",
+   "title": "Cryo-EM structure of renal AL amyloid fibrils from a patient with λ1 light chain amyloidosis",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenyue Yu",
+    "Yeyang Ma",
+    "Heng Li",
+    "Kai Liu",
+    "He Huang",
+    "Kun Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016008184",
+   "doi": "10.1006/abio.2001.5199",
+   "title": "Extension of the In-Gel Release Method for Structural Analysis of Neutral and Sialylated N-Linked Glycans to the Analysis of Sulfated Glycans: Application to the Glycans from Bovine Thyroid-Stimulating Hormone",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Susan F. Wheeler",
+    "David John Harvey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283823826",
+   "doi": "10.1080/13506129.2022.2095618",
+   "title": "Identification of AL proteins from 10 λ-AL amyloidosis patients by mass spectrometry extracted from abdominal fat and heart tissue",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Julian Baur",
+    "Natalie Berghaus",
+    "Sarah Schreiner",
+    "Ute Hegenbart",
+    "Stefan Olaf Schönland",
+    "Sebastian Wiese",
+    "Stefanie Huhn",
+    "Christian Haupt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4295346555",
+   "doi": "10.1016/j.clinbiochem.2022.09.004",
+   "title": "Characterizing M-protein light chain glycosylation via mass spectrometry",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ira D Miller",
+    "Mindy Kohlhagen",
+    "Paula M. Ladwig",
+    "Surendra Dasari",
+    "Shaji Kunnathu Kumar",
+    "Angela A. Dispenzieri",
+    "Maria Alice V. Willrich",
+    "David L. Murray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377232549",
+   "doi": "10.1080/13506129.2023.2212397",
+   "title": "Role of complementarity-determining regions 1 and 3 in pathologic amyloid formation by human immunoglobulin κ1 light chains",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elena S. Klimtchuk",
+    "Daniele Peterle",
+    "Esther Bullitt",
+    "Lawreen Heller Connors",
+    "John R. Engen",
+    "Olga Gursky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404460763",
+   "doi": "10.3390/ph17111542",
+   "title": "Predicting Structural Consequences of Antibody Light Chain N-Glycosylation in AL Amyloidosis",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gareth J. Morgan",
+    "Zach Yung",
+    "Brian Spencer",
+    "Vaishali Sanchorawala",
+    "Tatiana B. Prokaeva"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2084278576",
+   "doi": "10.1007/s13361-014-0892-1",
+   "title": "A Quantitative Tool to Distinguish Isobaric Leucine and Isoleucine Residues for Mass Spectrometry-Based De Novo Monoclonal Antibody Sequencing",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chloe N. Poston",
+    "Richard E. Higgs",
+    "Jinsam You",
+    "Valentina Gelfanova",
+    "John E. Hale",
+    "Michael D. Knierman",
+    "Robert W. Siegel",
+    "Jesus A. Gutierrez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403052666",
+   "doi": "10.1146/annurev-cellbio-112122-030835",
+   "title": "Diversification of Antibodies: From V(D)J Recombination to Somatic Exon Shuffling",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mikhail Y. Lebedin",
+    "Kathrin de la Rosa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3202870104",
+   "doi": "10.1007/978-1-0716-1685-7_2",
+   "title": "GlycoStore: A Platform for H/UPLC and Capillary Electrophoresis Glycan Data",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Matthew P. Campbell",
+    "Sophie Zhao",
+    "Jodie L. Abrahams",
+    "Terry Nguyen‐Khuong",
+    "Pauline Mary Rudd"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398131018",
+   "doi": "10.1016/j.intimp.2024.112302",
+   "title": "Immunoglobulin repertoire sequencing and de novo sequencing – Powerful tools for identifying free light chains from patients with light chain cast nephropathy",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xin Wang",
+    "Yi Liu",
+    "Zi-hao Yong",
+    "Xiaojuan Yu",
+    "Fude Zhou",
+    "Ming‐Hui Zhao"
+   ]
+  }
+ ]
+}

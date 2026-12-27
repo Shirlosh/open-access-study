@@ -1,0 +1,986 @@
+{
+ "doi": "10.1093/bib/bbag484",
+ "key": "10.1093_bib_bbag484",
+ "field": "biology",
+ "journal": "BRIEFINGS IN BIOINFORMATICS",
+ "title": "Machine learning-based prediction of cross-immunity",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Vivien Erzsébet Resch",
+  "László Tóth",
+  "Anita Rácz",
+  "Dezső Péter Virok",
+  "Gábor Paragi"
+ ],
+ "openalex_id": "https://openalex.org/W7212175649",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13561412",
+ "words": 5223,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1. Trolle T, McMurtrey CP, Sidney J et al. The length distribution of class I-restricted T-cell epitopes is determined by both peptide supply and MHC allele-specific binding preference. J Immunol 2016;196:1480–7. 10.4049/jimmunol.1501721",
+   "doi": ""
+  },
+  {
+   "id": "ref2",
+   "text": "2. Qi Q, Yi L, Cheng Y et al. Diversity and clonal selection in the human T-cell repertoire. Proc Natl Acad Sci U S A 2014;111:13136–44. 10.1073/pnas.1409155111",
+   "doi": ""
+  },
+  {
+   "id": "ref3",
+   "text": "3. Gouttefangeas C, Klein R, Maia A. The good and the bad of T-cell cross-reactivity: challenges and opportunities for novel therapeutics in autoimmunity and cancer. Front Immunol 2023;14:1212546. 10.3389/fimmu.2023.1212546",
+   "doi": ""
+  },
+  {
+   "id": "ref4",
+   "text": "4. Calis JJA, de Boer RJ, Keşmir C. Degenerate T-cell recognition of peptides on MHC molecules creates large holes in the T-cell repertoire. PLoS Comput Biol 2012;8:e1002412. 10.1371/journal.pcbi.1002412",
+   "doi": ""
+  },
+  {
+   "id": "ref5",
+   "text": "5. Bradley P. Structure-based prediction of T-cell receptor:peptide-MHC interactions. Elife 2023;20:82813. 10.7554/eLife.82813",
+   "doi": ""
+  },
+  {
+   "id": "ref6",
+   "text": "6. Wongklaew P, Sriswasdi S, Chuangsuwanich E. MHCSeqNet2—improved peptide-class I MHC binding prediction for alleles with low data. Bioinformatics 2023;40:780. 10.1093/bioinformatics/btad780",
+   "doi": ""
+  },
+  {
+   "id": "ref7",
+   "text": "7. Zhang H, Lund O, Nielsen M. The PickPocket method for predicting binding specificities for receptors based on receptor pocket similarities: application to MHC-peptide binding. Bioinformatics 2009;25:1293–9. 10.1093/bioinformatics/btp137",
+   "doi": ""
+  },
+  {
+   "id": "ref8",
+   "text": "8. Fonseca AF, Antunes DA. CrossDome: an interactive R package to predict cross-reactivity risk using immunopeptidomics databases. Front Immunol 2023;14:1142573. 10.3389/fimmu.2023.1142573",
+   "doi": ""
+  },
+  {
+   "id": "ref9",
+   "text": "9. Hall-Swan S, Slone J, Rigo MM et al. PepSim: T-cell cross-reactivity prediction via comparison of peptide sequence and peptide-HLA structure. Front Immunol 2023;14:1108303. 10.3389/fimmu.2023.1108303",
+   "doi": ""
+  },
+  {
+   "id": "ref10",
+   "text": "10. Zantvoort K, Nacke B, Görlich D et al. Estimation of minimal data sets sizes for machine learning predictions in digital mental health intervention. NPJ Digit Med 2024;7:361. 10.1038/s41746-024-01360-w",
+   "doi": ""
+  },
+  {
+   "id": "ref11",
+   "text": "11. Shang C, Chan KC, Zhou R. Decoding TCR recognition via geometric deep learning of immunological fingerprints. Brief Bioinform 2026;27:bbag048. 10.1093/bib/bbag048",
+   "doi": ""
+  },
+  {
+   "id": "ref12",
+   "text": "12. Karapetyan AR, Chaipan C, Winkelbach K et al. TCR fingerprinting and off-target peptide identification. Front Immunol 2019;10:2501. 10.3389/fimmu.2019.02501",
+   "doi": ""
+  },
+  {
+   "id": "ref13",
+   "text": "13. Cai L, Caraballo LD, Galva YP et al. Preclinical studies of the off-target reactivity of AFP158-specific TCR engineered T-cells. Front Immunol 2020;11:607. 10.3389/fimmu.2020.00607",
+   "doi": ""
+  },
+  {
+   "id": "ref14",
+   "text": "14. Bishop CM. Neural Networks for Pattern Recognition. Oxford: Oxford University Press (Clarendon Press), 1995.",
+   "doi": ""
+  },
+  {
+   "id": "ref15",
+   "text": "15. Breiman L. Random forests. Mach Learn 2001;45:5–32. 10.1023/A:1010933404324",
+   "doi": ""
+  },
+  {
+   "id": "ref16",
+   "text": "16. Pedregosa F, Varoquaux G, Gramfort A et al. Scikit-learn: machine learning in python. J Mach Learn Res 2011;12:2825–30.",
+   "doi": ""
+  },
+  {
+   "id": "ref17",
+   "text": "17. Cortes C, Vapnik V. Support-vector networks. Mach Learn 1995;20:273–97. 10.1007/BF00994018",
+   "doi": ""
+  },
+  {
+   "id": "ref18",
+   "text": "18. Heinkoff S, Heinkoff JG. Amino acid substitution matrices from protein blocks. Proc Natl Acad Sci U S A 1992;89:10915–9. 10.1073/pnas.89.22.10915",
+   "doi": ""
+  },
+  {
+   "id": "ref19",
+   "text": "19. Ben-Hur A, Ong CS, Sonnenburg S et al. Support vector machines and kernels for computational biology. PLoS Comput Biol 2008;4:e1000173. 10.1371/journal.pcbi.1000173",
+   "doi": ""
+  },
+  {
+   "id": "ref20",
+   "text": "20. Dayhoff MO, Schwartz RM, Orcutt BC. A Model of Evolutionary Change in Proteins, Vol. 5. Silver Spring, MDSilver Spring, MD: National Biomedical Research Foundation, 1978.",
+   "doi": ""
+  },
+  {
+   "id": "ref21",
+   "text": "21. Giordano D, Biancaniello C, Argenio MA et al. Drug design by pharmacophore and virtual screening approach. Pharmaceuticals 2022;15:646. 10.3390/ph15050646",
+   "doi": ""
+  },
+  {
+   "id": "ref22",
+   "text": "22. Abramson J, Adler J, Dunger J et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 2024;630:493–500. 10.1038/s41586-024-07487-w",
+   "doi": ""
+  },
+  {
+   "id": "ref23",
+   "text": "23. Berman HM, Westbrook J, Feng Z et al. The Protein Data Bank. Nucleic Acids Res 2000;28:235–42. 10.1093/nar/28.1.235",
+   "doi": ""
+  },
+  {
+   "id": "ref24",
+   "text": "24. Schrödinger Release 2025–1: Protein Preparation Workflow. Schrödinger, LLC, New York, NY, USA, 2025.",
+   "doi": ""
+  },
+  {
+   "id": "ref25",
+   "text": "25. Thomsen MCF, Nielsen M. Seq2Logo: a method for construction and visualization of amino acid binding motifs and sequence profiles including sequence weighting, pseudo counts and two-sided representation of amino acid enrichment and depletion. Nucleic Acids Res 2012;40:281–7. 10.1093/nar/gks469",
+   "doi": ""
+  },
+  {
+   "id": "ref26",
+   "text": "26. Mauri A, Consonni V, Pavan M et al. Dragon software: an easy approach to molecular descriptor calculations. MATCH Commun Math Comput Chem 2006;56:237–48.",
+   "doi": ""
+  },
+  {
+   "id": "ref27",
+   "text": "27. Schrödinger Release 2025–1: Canvas, Schrödinger, LLC, New York, NY, USA, 2025.",
+   "doi": ""
+  },
+  {
+   "id": "ref28",
+   "text": "28. Abu-Mostafa YS, Magdon-Ismail M, Lin H-T. Learning from Data. n.p: AMLBook, 2012.",
+   "doi": ""
+  },
+  {
+   "id": "ref29",
+   "text": "29. Berthold MR, Cebron N, Dill F et al. Knime: The Konstanz Information Miner, version 2024. 2007.",
+   "doi": ""
+  },
+  {
+   "id": "ref30",
+   "text": "30. Das A. Logistic regression. In: Michalos AC (ed.), Encyclopedia of Quality of Life and Well-Being Research. Dordrecht: Springer Netherlands, 2014, 3680–2. 10.1007/978-94-007-0753-5_1689",
+   "doi": ""
+  },
+  {
+   "id": "ref31",
+   "text": "31. Valsecchi C, Grisoni F, Consonni V et al. Consensus versus individual QSARs in classification: comparison on a large-scale case study. J Chem Inf Model 2020;60:1215–23. 10.1021/acs.jcim.9b01057",
+   "doi": ""
+  },
+  {
+   "id": "ref32",
+   "text": "32. Jiao Y, Pufeng D. Performance measures in evaluating machine learning based bioinformatics predictors for classifications. Quant Biol 2016;4:320–30. 10.1007/s40484-016-0081-2",
+   "doi": ""
+  },
+  {
+   "id": "ref33",
+   "text": "33. Van Rijsbergen CJ. Information Retrieval, Vol. 6, 2nd edn. n.p: Butterworths, 1979.",
+   "doi": ""
+  },
+  {
+   "id": "ref34",
+   "text": "34. McHugh ML. Interrater reliability: the kappa statistic. Biochem Med (Zagreb) 2012;22:276–82. 10.11613/BM.2012.031",
+   "doi": ""
+  },
+  {
+   "id": "ref35",
+   "text": "35. Bradley AP. The use of the area under the ROC curve in the evaluation of machine learning algorithms. Pattern Recogn 1997;30:1145–59. 10.1016/S0031-3203(96)00142-2",
+   "doi": ""
+  },
+  {
+   "id": "ref36",
+   "text": "36. Libbrecht MW, Noble WS. Machine learning applications in genetics and genomics. Nat Rev Genet 2015;16:321–32. 10.1038/nrg3920",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026091015403420500_ref1",
+   "doi": "10.4049/jimmunol.1501721",
+   "author": "Trolle",
+   "year": "2016",
+   "title": "The length distribution of class I-restricted T-cell epitopes is determined by both peptide supply and MHC allele-specific binding preference",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026091015403420500_ref2",
+   "doi": "10.1073/pnas.1409155111",
+   "author": "Qi",
+   "year": "2014",
+   "title": "Diversity and clonal selection in the human T-cell repertoire",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026091015403420500_ref3",
+   "doi": "10.3389/fimmu.2023.1212546",
+   "author": "Gouttefangeas",
+   "year": "2023",
+   "title": "The good and the bad of T-cell cross-reactivity: challenges and opportunities for novel therapeutics in autoimmunity and cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026091015403420500_ref4",
+   "doi": "10.1371/journal.pcbi.1002412",
+   "author": "Calis",
+   "year": "2012",
+   "title": "Degenerate T-cell recognition of peptides on MHC molecules creates large holes in the T-cell repertoire",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026091015403420500_ref5",
+   "doi": "10.7554/elife.82813",
+   "author": "Bradley",
+   "year": "2023",
+   "title": "Structure-based prediction of T-cell receptor:peptide-MHC interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026091015403420500_ref6",
+   "doi": "10.1093/bioinformatics/btad780",
+   "author": "Wongklaew",
+   "year": "2023",
+   "title": "MHCSeqNet2—improved peptide-class I MHC binding prediction for alleles with low data",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026091015403420500_ref7",
+   "doi": "10.1093/bioinformatics/btp137",
+   "author": "Zhang",
+   "year": "2009",
+   "title": "The PickPocket method for predicting binding specificities for receptors based on receptor pocket similarities: application to MHC-peptide binding",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026091015403420500_ref8",
+   "doi": "10.3389/fimmu.2023.1142573",
+   "author": "Fonseca",
+   "year": "2023",
+   "title": "CrossDome: an interactive R package to predict cross-reactivity risk using immunopeptidomics databases",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026091015403420500_ref9",
+   "doi": "10.3389/fimmu.2023.1108303",
+   "author": "Hall-Swan",
+   "year": "2023",
+   "title": "PepSim: T-cell cross-reactivity prediction via comparison of peptide sequence and peptide-HLA structure",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026091015403420500_ref10",
+   "doi": "10.1038/s41746-024-01360-w",
+   "author": "Zantvoort",
+   "year": "2024",
+   "title": "Estimation of minimal data sets sizes for machine learning predictions in digital mental health intervention",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026091015403420500_ref11",
+   "doi": "10.1093/bib/bbag048",
+   "author": "Shang",
+   "year": "2026",
+   "title": "Decoding TCR recognition via geometric deep learning of immunological fingerprints",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026091015403420500_ref12",
+   "doi": "10.3389/fimmu.2019.02501",
+   "author": "Karapetyan",
+   "year": "2019",
+   "title": "TCR fingerprinting and off-target peptide identification",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026091015403420500_ref13",
+   "doi": "10.3389/fimmu.2020.00607",
+   "author": "Cai",
+   "year": "2020",
+   "title": "Preclinical studies of the off-target reactivity of AFP158-specific TCR engineered T-cells",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026091015403420500_ref14",
+   "doi": "10.1093/oso/9780198538493.001.0001",
+   "author": "Bishop",
+   "year": "1995",
+   "title": "Neural Networks for Pattern Recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026091015403420500_ref15",
+   "doi": "10.1023/a:1010933404324",
+   "author": "Breiman",
+   "year": "2001",
+   "title": "Random forests",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026091015403420500_ref16",
+   "doi": "",
+   "author": "Pedregosa",
+   "year": "2011",
+   "title": "Scikit-learn: machine learning in python",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026091015403420500_ref17",
+   "doi": "10.1007/bf00994018",
+   "author": "Cortes",
+   "year": "1995",
+   "title": "Support-vector networks",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026091015403420500_ref18",
+   "doi": "10.1073/pnas.89.22.10915",
+   "author": "Heinkoff",
+   "year": "1992",
+   "title": "Amino acid substitution matrices from protein blocks",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026091015403420500_ref19",
+   "doi": "10.1371/journal.pcbi.1000173",
+   "author": "Ben-Hur",
+   "year": "2008",
+   "title": "Support vector machines and kernels for computational biology",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026091015403420500_ref20",
+   "doi": "",
+   "author": "Dayhoff",
+   "year": "1978",
+   "title": "A Model of Evolutionary Change in Proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026091015403420500_ref21",
+   "doi": "10.3390/ph15050646",
+   "author": "Giordano",
+   "year": "2022",
+   "title": "Drug design by pharmacophore and virtual screening approach",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026091015403420500_ref22",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "Abramson",
+   "year": "2024",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026091015403420500_ref23",
+   "doi": "10.1093/nar/28.1.235",
+   "author": "Berman",
+   "year": "2000",
+   "title": "The Protein Data Bank",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026091015403420500_ref24",
+   "doi": "",
+   "author": "",
+   "year": "2025",
+   "title": "Schrödinger Release 2025–1",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026091015403420500_ref25",
+   "doi": "10.1093/nar/gks469",
+   "author": "Thomsen",
+   "year": "2012",
+   "title": "Seq2Logo: a method for construction and visualization of amino acid binding motifs and sequence profiles including sequence weighting, pseudo counts and two-sided representation of amino acid enrichment and depletion",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026091015403420500_ref26",
+   "doi": "",
+   "author": "Mauri",
+   "year": "2006",
+   "title": "Dragon software: an easy approach to molecular descriptor calculations",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026091015403420500_ref27",
+   "doi": "",
+   "author": "",
+   "year": "2025",
+   "title": "Schrödinger Release 2025–1",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026091015403420500_ref28",
+   "doi": "",
+   "author": "Abu-Mostafa",
+   "year": "2012",
+   "title": "Learning from Data",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026091015403420500_ref29",
+   "doi": "",
+   "author": "Berthold",
+   "year": "2007",
+   "title": "Knime: The Konstanz Information Miner",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026091015403420500_ref30",
+   "doi": "10.1007/978-94-007-0753-5_1689",
+   "author": "Das",
+   "year": "2014",
+   "title": "Encyclopedia of Quality of Life and Well-Being Research",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026091015403420500_ref31",
+   "doi": "10.1021/acs.jcim.9b01057",
+   "author": "Valsecchi",
+   "year": "2020",
+   "title": "Consensus versus individual QSARs in classification: comparison on a large-scale case study",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026091015403420500_ref32",
+   "doi": "10.1007/s40484-016-0081-2",
+   "author": "Jiao",
+   "year": "2016",
+   "title": "Performance measures in evaluating machine learning based bioinformatics predictors for classifications",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026091015403420500_ref33",
+   "doi": "",
+   "author": "Van Rijsbergen",
+   "year": "1979",
+   "title": "Information Retrieval",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026091015403420500_ref34",
+   "doi": "10.11613/bm.2012.031",
+   "author": "McHugh",
+   "year": "2012",
+   "title": "Interrater reliability: the kappa statistic",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026091015403420500_ref35",
+   "doi": "10.1016/s0031-3203(96)00142-2",
+   "author": "Bradley",
+   "year": "1997",
+   "title": "The use of the area under the ROC curve in the evaluation of machine learning algorithms",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026091015403420500_ref36",
+   "doi": "10.1038/nrg3920",
+   "author": "Libbrecht",
+   "year": "2015",
+   "title": "Machine learning applications in genetics and genomics",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2911964244",
+   "doi": "10.1023/a:1010933404324",
+   "title": "Random Forests",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leo Breiman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4239510810",
+   "doi": "10.1007/bf00994018",
+   "title": "Support-Vector Networks",
+   "year": 1995,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Corinna Cortes",
+    "Vladimir N. Vapnik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2997591727",
+   "doi": "",
+   "title": "Scikit-learn: Machine Learning in Python",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "PedregosaFabian",
+    "VaroquauxGaël",
+    "GramfortAlexandre",
+    "MichelVincent",
+    "ThirionBertrand",
+    "GriselOlivier",
+    "BlondelMathieu",
+    "PrettenhoferPeter",
+    "WeissRon",
+    "DubourgVincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130479394",
+   "doi": "10.1093/nar/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helen Miriam Berman",
+    "John Westbrook",
+    "Zukang Feng",
+    "Gary L. Gilliland",
+    "Talapady N. Bhat",
+    "H Weissig",
+    "I N Shindyalov",
+    "P E Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4294214983",
+   "doi": "10.11613/bm.2012.031",
+   "title": "Interrater reliability: the kappa statistic",
+   "year": 2012,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Marry L. McHugh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388297464",
+   "doi": "10.1093/oso/9780198538493.001.0001",
+   "title": "Neural Networks for Pattern Recognition",
+   "year": 1995,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chris Bishop"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2155653793",
+   "doi": "10.1016/s0031-3203(96)00142-2",
+   "title": "The use of the area under the ROC curve in the evaluation of machine learning algorithms",
+   "year": 1997,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew Peter Bradley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2143210482",
+   "doi": "10.1073/pnas.89.22.10915",
+   "title": "Amino acid substitution matrices from protein blocks.",
+   "year": 1992,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Steven Henikoff",
+    "Jorja G. Henikoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1505191356",
+   "doi": "10.1038/nrg3920",
+   "title": "Machine learning applications in genetics and genomics",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maxwell W. Libbrecht",
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1526255571",
+   "doi": "",
+   "title": "A model of evolutionary change in protein",
+   "year": 1978,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Margaret Oakley Dayhoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1973639800",
+   "doi": "10.1073/pnas.1409155111",
+   "title": "Diversity and clonal selection in the human T-cell repertoire",
+   "year": 2014,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Qian Qi",
+    "Yi Liu",
+    "Yong Cheng",
+    "Jacob Glanville",
+    "David W. Zhang",
+    "Ji-Yeun Lee",
+    "Richard A. Olshen",
+    "Cornelia M. Weyand",
+    "Scott Dexter Boyd",
+    "Jörg J. Goronzy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097936772",
+   "doi": "10.1371/journal.pcbi.1000173",
+   "title": "Support Vector Machines and Kernels for Computational Biology",
+   "year": 2008,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Asa Ben‐Hur",
+    "Cheng Soon Ong",
+    "Sören Sonnenburg",
+    "Bernhard Schölkopf",
+    "Gunnar Rätsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2241011319",
+   "doi": "",
+   "title": "DRAGON SOFTWARE: AN EASY APPROACH TO MOLECULAR DESCRIPTOR CALCULATIONS",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andrea Mauri",
+    "Viviana Consonni",
+    "Manuela Pavan",
+    "Roberto Todeschini",
+    "Milano Chemometrics"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281476460",
+   "doi": "10.3390/ph15050646",
+   "title": "Drug Design by Pharmacophore and Virtual Screening Approach",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Deborah Giordano",
+    "Carmen Biancaniello",
+    "Maria Antonia Argenio",
+    "Angelo M. Facchiano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076455712",
+   "doi": "10.1093/nar/gks469",
+   "title": "Seq2Logo: a method for construction and visualization of amino acid binding motifs and sequence profiles including sequence weighting, pseudo counts and two-sided representation of amino acid enrichment and depletion",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Martin Christen Frølund Thomsen",
+    "Morten Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121495423",
+   "doi": "",
+   "title": "Learning from Data",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yaser S. Abu‐Mostafa",
+    "Malik Magdon‐Ismail",
+    "Hsuan-Tien Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2559588458",
+   "doi": "10.1007/s40484-016-0081-2",
+   "title": "Performance measures in evaluating machine learning based bioinformatics predictors for classifications",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ya-Sen Jiao",
+    "Pu-Feng Du"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317532687",
+   "doi": "10.7554/elife.82813",
+   "title": "Structure-based prediction of T cell receptor:peptide-MHC interactions",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Philip H Bradley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405544132",
+   "doi": "10.1038/s41746-024-01360-w",
+   "title": "Estimation of minimal data sets sizes for machine learning predictions in digital mental health interventions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kirsten Zantvoort",
+    "Barbara Nacke",
+    "Dennis Görlich",
+    "Silvan Hornstein",
+    "Corinna Jacobi",
+    "Burkhardt Funk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2110694683",
+   "doi": "10.1093/bioinformatics/btp137",
+   "title": "The PickPocket method for predicting binding specificities for receptors based on receptor pocket similarities: application to MHC-peptide binding",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hao Zhang",
+    "Ole Søgaard Lund",
+    "Morten Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2267653167",
+   "doi": "10.4049/jimmunol.1501721",
+   "title": "The Length Distribution of Class I–Restricted T Cell Epitopes Is Determined by Both Peptide Supply and MHC Allele–Specific Binding Preference",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Thomas Trolle",
+    "Curtis P. McMurtrey",
+    "John Sidney",
+    "Wilfried Bardet",
+    "Sean Osborn",
+    "Thomas Kaever",
+    "Alessandro Sette",
+    "William H. Hildebrand",
+    "Morten Nielsen",
+    "Bjoern Peters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7137056126",
+   "doi": "10.1093/bib/bbag048",
+   "title": "Decoding TCR recognition via geometric deep learning of immunological fingerprints",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chun Shang",
+    "Chun Chan",
+    "Ruhong Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015064473",
+   "doi": "10.1371/journal.pcbi.1002412",
+   "title": "Degenerate T-cell Recognition of Peptides on MHC Molecules Creates Large Holes in the T-cell Repertoire",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jorg J. A. Calis",
+    "Rob J. de Boer",
+    "Can Keşmir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2981395002",
+   "doi": "10.3389/fimmu.2019.02501",
+   "title": "TCR Fingerprinting and Off-Target Peptide Identification",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Armen R Karapetyan",
+    "Chawaree Chaipan",
+    "Katharina Winkelbach",
+    "Sandra Wimberger",
+    "Jun Seop Jeong",
+    "Bishnu Prasad Joshi",
+    "Robert Benjamin Stein",
+    "Dennis J. Underwood",
+    "John C. Castle",
+    "Marc A. van Dijk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3006953393",
+   "doi": "10.1021/acs.jcim.9b01057",
+   "title": "Consensus versus Individual QSARs in Classification: Comparison on a Large-Scale Case Study",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Cecile Valsecchi",
+    "Francesca Grisoni",
+    "Viviana Consonni",
+    "Davide Ballabio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381252545",
+   "doi": "10.3389/fimmu.2023.1212546",
+   "title": "The good and the bad of T cell cross-reactivity: challenges and opportunities for novel therapeutics in autoimmunity and cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Cécile Gouttefangeas",
+    "Reinhild Klein",
+    "Ana Rita R. Maia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380264494",
+   "doi": "10.3389/fimmu.2023.1142573",
+   "title": "CrossDome: an interactive R package to predict cross-reactivity risk using immunopeptidomics databases",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "André Faustino Fonseca",
+    "Dinler Amaral Antunes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3018776241",
+   "doi": "10.3389/fimmu.2020.00607",
+   "title": "Preclinical Studies of the Off-Target Reactivity of AFP158-Specific TCR Engineered T Cells",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lun Cai",
+    "Leidy D. Caraballo Galva",
+    "Yibing Peng",
+    "Xiaobing Luo",
+    "Wei Zhu",
+    "Yihong Yao",
+    "Yun Ji",
+    "Yukai He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390345176",
+   "doi": "10.1093/bioinformatics/btad780",
+   "title": "MHCSeqNet2—improved peptide-class I MHC binding prediction for alleles with low data",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patiphan Wongklaew",
+    "Sira Sriswasdi",
+    "Ekapol Chuangsuwanich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4232581839",
+   "doi": "10.1007/978-94-007-0753-5_1689",
+   "title": "Logistic Regression",
+   "year": 2014,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Abhik Das"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367317971",
+   "doi": "10.3389/fimmu.2023.1108303",
+   "title": "PepSim: T-cell cross-reactivity prediction via comparison of peptide sequence and peptide-HLA structure",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sarah Hall-Swan",
+    "Jared K. Slone",
+    "Maurício Rigo",
+    "Dinler Amaral Antunes",
+    "Gregory A. Lizee",
+    "Lydia E. Kavraki"
+   ]
+  }
+ ]
+}

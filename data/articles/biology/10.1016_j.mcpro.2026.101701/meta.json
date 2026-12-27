@@ -1,0 +1,1155 @@
+{
+ "doi": "10.1016/j.mcpro.2026.101701",
+ "key": "10.1016_j.mcpro.2026.101701",
+ "field": "biology",
+ "journal": "MOLECULAR & CELLULAR PROTEOMICS",
+ "title": "Region-Resolved Multi-Layer Proteomics Reveals Proteostasis-Centered Post-Translational Remodeling During Mouse Brain Aging",
+ "publication_date": "2026-11-04",
+ "authors": [
+  "Qi Xiao",
+  "Weirong Xiang",
+  "Fei Song",
+  "Nan Wang",
+  "Wenhao Jiang",
+  "Yuqi Zhang",
+  "Xinyun Gao",
+  "Xinrui Lin",
+  "Ying Wang",
+  "Tiannan Guo"
+ ],
+ "openalex_id": "https://openalex.org/W7225200900",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13851243",
+ "words": 10848,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1. Zeng H. What is a cell type and how to define it? Cell. 2022;185:2739–2755. doi: 10.1016/j.cell.2022.06.031.",
+   "doi": ""
+  },
+  {
+   "id": "bib2",
+   "text": "2. Hou Y., Dan X., Babbar M., Wei Y., Hasselbalch S.G., Croteau D.L., et al. Ageing as a risk factor for neurodegenerative disease. Nat. Rev. Neurol. 2019;15:565–581. doi: 10.1038/s41582-019-0244-7.",
+   "doi": ""
+  },
+  {
+   "id": "bib3",
+   "text": "3. Lopez-Otin C., Blasco M.A., Partridge L., Serrano M., Kroemer G. Hallmarks of aging: an expanding universe. Cell. 2023;186:243–278. doi: 10.1016/j.cell.2022.11.001.",
+   "doi": ""
+  },
+  {
+   "id": "bib4",
+   "text": "4. Mattson M.P., Arumugam T.V. Hallmarks of brain aging: adaptive and pathological modification by Metabolic States. Cell Metab. 2018;27:1176–1199. doi: 10.1016/j.cmet.2018.05.011.",
+   "doi": ""
+  },
+  {
+   "id": "bib5",
+   "text": "5. Wyss-Coray T. Ageing, neurodegeneration and brain rejuvenation. Nature. 2016;539:180–186. doi: 10.1038/nature20411.",
+   "doi": ""
+  },
+  {
+   "id": "bib6",
+   "text": "6. Beltrao P., Bork P., Krogan N.J., van Noort V. Evolution and functional cross-talk of protein post-translational modifications. Mol. Syst. Biol. 2013;9:714. doi: 10.1002/msb.201304521.",
+   "doi": ""
+  },
+  {
+   "id": "bib7",
+   "text": "7. Kuzu O.F., Granerud L.J.T., Saatcioglu F. Navigating the landscape of protein folding and proteostasis: from molecular chaperones to therapeutic innovations. Signal. Transduct. Target. Ther. 2025;10:358. doi: 10.1038/s41392-025-02439-w.",
+   "doi": ""
+  },
+  {
+   "id": "bib8",
+   "text": "8. Brunet A. Old and new models for the study of human ageing. Nat. Rev. Mol. Cell Biol. 2020;21:491–493. doi: 10.1038/s41580-020-0266-4.",
+   "doi": ""
+  },
+  {
+   "id": "bib9",
+   "text": "9. Lu T., Xie Y., Wang Y., Lin X., Cai X., Zhang Y., et al. Protein restriction reprograms the multi-organ proteomic landscape of mouse aging. Cell. 2025;188:7309–7326.e20. doi: 10.1016/j.cell.2025.10.004.",
+   "doi": ""
+  },
+  {
+   "id": "bib10",
+   "text": "10. Cizeron M., Qiu Z., Koniaris B., Gokhale R., Komiyama N.H., Fransén E., et al. A brainwide atlas of synapses across the mouse life span. Science. 2020;369:270–275. doi: 10.1126/science.aba3163.",
+   "doi": ""
+  },
+  {
+   "id": "bib11",
+   "text": "11. Ding J., Ji J., Rabow Z., Shen T., Folz J., Brydges C.R., et al. A metabolome atlas of the aging mouse brain. Nat. Commun. 2021;12:6021. doi: 10.1038/s41467-021-26310-y.",
+   "doi": ""
+  },
+  {
+   "id": "bib12",
+   "text": "12. Hahn O., Foltz A.G., Atkins M., Kedir B., Moran-Losada P., Guldner I.H., et al. Atlas of the aging mouse brain reveals white matter as vulnerable foci. Cell. 2023;186:4117–4133.e22. doi: 10.1016/j.cell.2023.07.027.",
+   "doi": ""
+  },
+  {
+   "id": "bib13",
+   "text": "13. Jin K., Yao Z., van Velthoven C.T.J., Kaplan E.S., Glattfelder K., Barlow S.T., et al. Brain-wide cell-type-specific transcriptomic signatures of healthy ageing in mice. Nature. 2025;638:182–196. doi: 10.1038/s41586-024-08350-8.",
+   "doi": ""
+  },
+  {
+   "id": "bib14",
+   "text": "14. Liu Y., Beyer A., Aebersold R. On the dependency of cellular protein levels on mRNA abundance. Cell. 2016;165:535–550. doi: 10.1016/j.cell.2016.03.014.",
+   "doi": ""
+  },
+  {
+   "id": "bib15",
+   "text": "15. Guo T., Steen J.A., Mann M. Mass-spectrometry-based proteomics: from single cells to clinical applications. Nature. 2025;638:901–911. doi: 10.1038/s41586-025-08584-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib16",
+   "text": "16. Marino A., Di Fraia D., Panfilova D., Sahu A.K., Minetti A., Omrani O., et al. Aging and diet alter the protein ubiquitylation landscape in the mouse brain. Nat. Commun. 2025;16:5266. doi: 10.1038/s41467-025-60542-6.",
+   "doi": ""
+  },
+  {
+   "id": "bib17",
+   "text": "17. Tsumagari K., Sato Y., Aoyagi H., Okano H., Kuromitsu J. Proteomic characterization of aging-driven changes in the mouse brain by co-expression network analysis. Sci. Rep. 2023;13 doi: 10.1038/s41598-023-45570-w.",
+   "doi": ""
+  },
+  {
+   "id": "bib18",
+   "text": "18. Shen X., Wang C., Zhou X., Zhou W., Hornburg D., Wu S., et al. Nonlinear dynamics of multi-omics profiles during human aging. Nat. Aging. 2024;4:1619–1634. doi: 10.1038/s43587-024-00692-2.",
+   "doi": ""
+  },
+  {
+   "id": "bib19",
+   "text": "19. Wang Q., Ding S.L., Li Y., Royall J., Feng D., Lesnar P., et al. The Allen mouse brain common coordinate framework: a 3D reference Atlas. Cell. 2020;181:936–953.e20. doi: 10.1016/j.cell.2020.04.007.",
+   "doi": ""
+  },
+  {
+   "id": "bib20",
+   "text": "20. Zhou H., Ye M., Dong J., Han G., Jiang X., Wu R., et al. Specific phosphopeptide enrichment with immobilized titanium ion affinity chromatography adsorbent for phosphoproteome analysis. J. Proteome Res. 2008;7:3957–3967. doi: 10.1021/pr800223m.",
+   "doi": ""
+  },
+  {
+   "id": "bib21",
+   "text": "21. Yue L., Jiang W., Li S., Luo M., Fan N., Zhan X., et al. Spatial distribution of the proteome in the human body and in cancers. Nature. 2026;656:227–236. doi: 10.1038/s41586-026-10660-y.",
+   "doi": ""
+  },
+  {
+   "id": "bib22",
+   "text": "22. Skowronek P., Thielert M., Voytik E., Tanzer M.C., Hansen F.M., Willems S., et al. Rapid and In-Depth coverage of the (Phospho-)Proteome with deep libraries and optimal window design for dia-PASEF. Mol. Cell Proteomics. 2022;21 doi: 10.1016/j.mcpro.2022.100279.",
+   "doi": ""
+  },
+  {
+   "id": "bib23",
+   "text": "23. Wang S., Li W., Hu L., Cheng J., Yang H., Liu Y. NAguideR: performing and prioritizing missing value imputations for consistent bottom-up proteomic analyses. Nucleic Acids Res. 2020;48:e83. doi: 10.1093/nar/gkaa498.",
+   "doi": ""
+  },
+  {
+   "id": "bib24",
+   "text": "24. Lu T., Pan Y., Kao S.Y., Li C., Kohane I., Chan J., et al. Gene regulation and DNA damage in the ageing human brain. Nature. 2004;429:883–891. doi: 10.1038/nature02661.",
+   "doi": ""
+  },
+  {
+   "id": "bib25",
+   "text": "25. Larson K., Yan S.J., Tsurumi A., Liu J., Zhou J., Gaur K., et al. Heterochromatin formation promotes longevity and represses ribosomal RNA synthesis. PLoS Genet. 2012;8 doi: 10.1371/journal.pgen.1002473.",
+   "doi": ""
+  },
+  {
+   "id": "bib26",
+   "text": "26. Zheng Y., Huang X., Kelleher N.L. Epiproteomics: quantitative analysis of histone marks and codes by mass spectrometry. Curr. Opin. Chem. Biol. 2016;33:142–150. doi: 10.1016/j.cbpa.2016.06.007.",
+   "doi": ""
+  },
+  {
+   "id": "bib27",
+   "text": "27. Meier F., Brunner A.D., Frank M., Ha A., Bludau I., Voytik E., et al. diaPASEF: parallel accumulation-serial fragmentation combined with data-independent acquisition. Nat. Methods. 2020;17:1229–1236. doi: 10.1038/s41592-020-00998-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib28",
+   "text": "28. Demichev V., Messner C.B., Vernardis S.I., Lilley K.S., Ralser M. DIA-NN: neural networks and interference correction enable deep proteome coverage in high throughput. Nat. Methods. 2020;17:41–44. doi: 10.1038/s41592-019-0638-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib29",
+   "text": "29. Demichev V., Szyrwiel L., Yu F., Teo G.C., Rosenberger G., Niewienda A., et al. dia-PASEF data analysis using FragPipe and DIA-NN for deep proteomics of low sample amounts. Nat. Commun. 2022;13:3944. doi: 10.1038/s41467-022-31492-0.",
+   "doi": ""
+  },
+  {
+   "id": "bib30",
+   "text": "30. Gessulat S., Schmidt T., Zolg D.P., Samaras P., Schnatbaum K., Zerweck J., et al. Prosit: proteome-wide prediction of peptide tandem mass spectra by deep learning. Nat. Methods. 2019;16:509–518. doi: 10.1038/s41592-019-0426-7.",
+   "doi": ""
+  },
+  {
+   "id": "bib31",
+   "text": "31. Takasugi M., Nonaka Y., Takemura K., Yoshida Y., Stein F., Schwarz J.J., et al. An atlas of the aging mouse proteome reveals the features of age-related post-transcriptional dysregulation. Nat. Commun. 2024;15:8520. doi: 10.1038/s41467-024-52845-x.",
+   "doi": ""
+  },
+  {
+   "id": "bib32",
+   "text": "32. Ding J., Ji J., Rabow Z. A metabolome atlas of the aging mouse brain. Nat. Commun. 2021;12:6021. doi: 10.1038/s41467-021-26310-y.",
+   "doi": ""
+  },
+  {
+   "id": "bib33",
+   "text": "33. Wong M.M.K., Hoekstra S.D., Vowles J., Watson L.M., Fuller G., Nemeth A.H., et al. Neurodegeneration in SCA14 is associated with increased PKCgamma kinase activity, mislocalization and aggregation. Acta Neuropathol. Commun. 2018;6:99. doi: 10.1186/s40478-018-0600-7.",
+   "doi": ""
+  },
+  {
+   "id": "bib34",
+   "text": "34. Santos A.L., Lindner A.B. Protein posttranslational modifications: roles in aging and age-related disease. Oxid. Med. Cell Longev. 2017;2017 doi: 10.1155/2017/5716409.",
+   "doi": ""
+  },
+  {
+   "id": "bib35",
+   "text": "35. Caballero B., Bourdenx M., Luengo E., Diaz A., Sohn P.D., Chen X., et al. Acetylated tau inhibits chaperone-mediated autophagy and promotes tau pathology propagation in mice. Nat. Commun. 2021;12:2238. doi: 10.1038/s41467-021-22501-9.",
+   "doi": ""
+  },
+  {
+   "id": "bib36",
+   "text": "36. Cohen T.J., Guo J.L., Hurtado D.E., Kwong L.K., Mills I.P., Trojanowski J.Q., et al. The acetylation of tau inhibits its function and promotes pathological tau aggregation. Nat. Commun. 2011;2:252. doi: 10.1038/ncomms1255.",
+   "doi": ""
+  },
+  {
+   "id": "bib37",
+   "text": "37. Perez-Riverol Y., Bai J., Bandla C., García-Seisdedos D., Hewapathirana S., Kamatchinathan S., et al. The PRIDE database resources in 2022: a hub for mass spectrometry-based proteomics evidences. Nucleic Acids Res. 2022;50:D543–D552. doi: 10.1093/nar/gkab1038.",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.mcpro.2026.101701_bib1",
+   "doi": "10.1016/j.cell.2022.06.031",
+   "author": "Zeng",
+   "year": "2022",
+   "title": "What is a cell type and how to define it?",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.mcpro.2026.101701_bib2",
+   "doi": "10.1038/s41582-019-0244-7",
+   "author": "Hou",
+   "year": "2019",
+   "title": "Ageing as a risk factor for neurodegenerative disease",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.mcpro.2026.101701_bib3",
+   "doi": "10.1016/j.cell.2022.11.001",
+   "author": "Lopez-Otin",
+   "year": "2023",
+   "title": "Hallmarks of aging: an expanding universe",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.mcpro.2026.101701_bib4",
+   "doi": "10.1016/j.cmet.2018.05.011",
+   "author": "Mattson",
+   "year": "2018",
+   "title": "Hallmarks of brain aging: adaptive and pathological modification by Metabolic States",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.mcpro.2026.101701_bib5",
+   "doi": "10.1038/nature20411",
+   "author": "Wyss-Coray",
+   "year": "2016",
+   "title": "Ageing, neurodegeneration and brain rejuvenation",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.mcpro.2026.101701_bib6",
+   "doi": "10.1002/msb.201304521",
+   "author": "Beltrao",
+   "year": "2013",
+   "title": "Evolution and functional cross-talk of protein post-translational modifications",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.mcpro.2026.101701_bib7",
+   "doi": "10.1038/s41392-025-02439-w",
+   "author": "Kuzu",
+   "year": "2025",
+   "title": "Navigating the landscape of protein folding and proteostasis: from molecular chaperones to therapeutic innovations",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.mcpro.2026.101701_bib8",
+   "doi": "10.1038/s41580-020-0266-4",
+   "author": "Brunet",
+   "year": "2020",
+   "title": "Old and new models for the study of human ageing",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.mcpro.2026.101701_bib9",
+   "doi": "10.1016/j.cell.2025.10.004",
+   "author": "Lu",
+   "year": "2025",
+   "title": "Protein restriction reprograms the multi-organ proteomic landscape of mouse aging",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.mcpro.2026.101701_bib10",
+   "doi": "10.1126/science.aba3163",
+   "author": "Cizeron",
+   "year": "2020",
+   "title": "A brainwide atlas of synapses across the mouse life span",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.mcpro.2026.101701_bib11",
+   "doi": "10.1038/s41467-021-26310-y",
+   "author": "Ding",
+   "year": "2021",
+   "title": "A metabolome atlas of the aging mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.mcpro.2026.101701_bib12",
+   "doi": "10.1016/j.cell.2023.07.027",
+   "author": "Hahn",
+   "year": "2023",
+   "title": "Atlas of the aging mouse brain reveals white matter as vulnerable foci",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.mcpro.2026.101701_bib13",
+   "doi": "10.1038/s41586-024-08350-8",
+   "author": "Jin",
+   "year": "2025",
+   "title": "Brain-wide cell-type-specific transcriptomic signatures of healthy ageing in mice",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.mcpro.2026.101701_bib14",
+   "doi": "10.1016/j.cell.2016.03.014",
+   "author": "Liu",
+   "year": "2016",
+   "title": "On the dependency of cellular protein levels on mRNA abundance",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.mcpro.2026.101701_bib15",
+   "doi": "10.1038/s41586-025-08584-0",
+   "author": "Guo",
+   "year": "2025",
+   "title": "Mass-spectrometry-based proteomics: from single cells to clinical applications",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.mcpro.2026.101701_bib16",
+   "doi": "10.1038/s41467-025-60542-6",
+   "author": "Marino",
+   "year": "2025",
+   "title": "Aging and diet alter the protein ubiquitylation landscape in the mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.mcpro.2026.101701_bib17",
+   "doi": "10.1038/s41598-023-45570-w",
+   "author": "Tsumagari",
+   "year": "2023",
+   "title": "Proteomic characterization of aging-driven changes in the mouse brain by co-expression network analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.mcpro.2026.101701_bib18",
+   "doi": "10.1038/s43587-024-00692-2",
+   "author": "Shen",
+   "year": "2024",
+   "title": "Nonlinear dynamics of multi-omics profiles during human aging",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.mcpro.2026.101701_bib19",
+   "doi": "10.1016/j.cell.2020.04.007",
+   "author": "Wang",
+   "year": "2020",
+   "title": "The Allen mouse brain common coordinate framework: a 3D reference Atlas",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.mcpro.2026.101701_bib20",
+   "doi": "10.1021/pr800223m",
+   "author": "Zhou",
+   "year": "2008",
+   "title": "Specific phosphopeptide enrichment with immobilized titanium ion affinity chromatography adsorbent for phosphoproteome analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.mcpro.2026.101701_bib21",
+   "doi": "10.1038/s41586-026-10660-y",
+   "author": "Yue",
+   "year": "2026",
+   "title": "Spatial distribution of the proteome in the human body and in cancers",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.mcpro.2026.101701_bib22",
+   "doi": "10.1016/j.mcpro.2022.100279",
+   "author": "Skowronek",
+   "year": "2022",
+   "title": "Rapid and In-Depth coverage of the (Phospho-)Proteome with deep libraries and optimal window design for dia-PASEF",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.mcpro.2026.101701_bib23",
+   "doi": "10.1093/nar/gkaa498",
+   "author": "Wang",
+   "year": "2020",
+   "title": "NAguideR: performing and prioritizing missing value imputations for consistent bottom-up proteomic analyses",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.mcpro.2026.101701_bib24",
+   "doi": "10.1038/nature02661",
+   "author": "Lu",
+   "year": "2004",
+   "title": "Gene regulation and DNA damage in the ageing human brain",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.mcpro.2026.101701_bib25",
+   "doi": "10.1371/journal.pgen.1002473",
+   "author": "Larson",
+   "year": "2012",
+   "title": "Heterochromatin formation promotes longevity and represses ribosomal RNA synthesis",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.mcpro.2026.101701_bib26",
+   "doi": "10.1016/j.cbpa.2016.06.007",
+   "author": "Zheng",
+   "year": "2016",
+   "title": "Epiproteomics: quantitative analysis of histone marks and codes by mass spectrometry",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.mcpro.2026.101701_bib27",
+   "doi": "10.1038/s41592-020-00998-0",
+   "author": "Meier",
+   "year": "2020",
+   "title": "diaPASEF: parallel accumulation-serial fragmentation combined with data-independent acquisition",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.mcpro.2026.101701_bib28",
+   "doi": "10.1038/s41592-019-0638-x",
+   "author": "Demichev",
+   "year": "2020",
+   "title": "DIA-NN: neural networks and interference correction enable deep proteome coverage in high throughput",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.mcpro.2026.101701_bib29",
+   "doi": "10.1038/s41467-022-31492-0",
+   "author": "Demichev",
+   "year": "2022",
+   "title": "dia-PASEF data analysis using FragPipe and DIA-NN for deep proteomics of low sample amounts",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.mcpro.2026.101701_bib30",
+   "doi": "10.1038/s41592-019-0426-7",
+   "author": "Gessulat",
+   "year": "2019",
+   "title": "Prosit: proteome-wide prediction of peptide tandem mass spectra by deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.mcpro.2026.101701_bib31",
+   "doi": "10.1038/s41467-024-52845-x",
+   "author": "Takasugi",
+   "year": "2024",
+   "title": "An atlas of the aging mouse proteome reveals the features of age-related post-transcriptional dysregulation",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.mcpro.2026.101701_bib32",
+   "doi": "10.1038/s41467-021-26310-y",
+   "author": "Ding",
+   "year": "2021",
+   "title": "A metabolome atlas of the aging mouse brain.",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.mcpro.2026.101701_bib33",
+   "doi": "10.1186/s40478-018-0600-7",
+   "author": "Wong",
+   "year": "2018",
+   "title": "Neurodegeneration in SCA14 is associated with increased PKCgamma kinase activity, mislocalization and aggregation",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.mcpro.2026.101701_bib34",
+   "doi": "10.1155/2017/5716409",
+   "author": "Santos",
+   "year": "2017",
+   "title": "Protein posttranslational modifications: roles in aging and age-related disease",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.mcpro.2026.101701_bib35",
+   "doi": "10.1038/s41467-021-22501-9",
+   "author": "Caballero",
+   "year": "2021",
+   "title": "Acetylated tau inhibits chaperone-mediated autophagy and promotes tau pathology propagation in mice",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.mcpro.2026.101701_bib36",
+   "doi": "10.1038/ncomms1255",
+   "author": "Cohen",
+   "year": "2011",
+   "title": "The acetylation of tau inhibits its function and promotes pathological tau aggregation",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.mcpro.2026.101701_bib37",
+   "doi": "10.1093/nar/gkab1038",
+   "author": "Perez-Riverol",
+   "year": "2022",
+   "title": "The PRIDE database resources in 2022: a hub for mass spectrometry-based proteomics evidences",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4313531093",
+   "doi": "10.1016/j.cell.2022.11.001",
+   "title": "Hallmarks of aging: An expanding universe",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Carlos López-Otín",
+    "María A. Blasco",
+    "Linda Partridge",
+    "Manuel Serrano",
+    "Guido Kroemer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3208691473",
+   "doi": "10.1093/nar/gkab1038",
+   "title": "The PRIDE database resources in 2022: a hub for mass spectrometry-based proteomics evidences",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yasset Pérez‐Riverol",
+    "Jingwen Bai",
+    "Chakradhar Bandla",
+    "David García‐Seisdedos",
+    "Suresh Hewapathirana",
+    "Selvakumar Kamatchinathan",
+    "Deepti Jaiswal Kundu",
+    "Ananth Prakash",
+    "Anika Frericks-Zipper",
+    "Martin Eisenacher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2991106430",
+   "doi": "10.1038/s41592-019-0638-x",
+   "title": "DIA-NN: neural networks and interference correction enable deep proteome coverage in high throughput",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vadim Demichev",
+    "Christoph B. Messner",
+    "Spyros I. Vernardis",
+    "Kathryn Susan Lilley",
+    "Markus Ralser"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972368830",
+   "doi": "10.1038/s41582-019-0244-7",
+   "title": "Ageing as a risk factor for neurodegenerative disease",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yujun Hou",
+    "Xiuli Dan",
+    "Mansi Babbar",
+    "Yong Quek Wei",
+    "Steen Gregers Hasselbalch",
+    "Deborah L. Croteau",
+    "Vilhelm A. Bohr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2340761255",
+   "doi": "10.1016/j.cell.2016.03.014",
+   "title": "On the Dependency of Cellular Protein Levels on mRNA Abundance",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yansheng Liu",
+    "Andreas Beyer",
+    "Ruedi H. Aebersold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1979369962",
+   "doi": "10.1038/nature02661",
+   "title": "Gene regulation and DNA damage in the ageing human brain",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tao Lu",
+    "Ying Pan",
+    "Shyan‐Yuan Kao",
+    "Li Cheng",
+    "Isaac S. Kohane",
+    "Jennifer Ai-wen Chan",
+    "Bruce A. Yankner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3021105102",
+   "doi": "10.1016/j.cell.2020.04.007",
+   "title": "The Allen Mouse Brain Common Coordinate Framework: A 3D Reference Atlas",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Quanxin Wang",
+    "Song‐Lin Ding",
+    "Yang Li",
+    "Josh J. Royall",
+    "David H. Feng",
+    "Phil Lesnar",
+    "Nile Graddis",
+    "Maitham Naeemi",
+    "Benjamin A.C. Facer",
+    "Anh Ho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806146174",
+   "doi": "10.1016/j.cmet.2018.05.011",
+   "title": "Hallmarks of Brain Aging: Adaptive and Pathological Modification by Metabolic States",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mark P. Mattson",
+    "Thiruma Valavan Arumugam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2549552700",
+   "doi": "10.1038/nature20411",
+   "title": "Ageing, neurodegeneration and brain rejuvenation",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tony Wyss‐Coray"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3108232640",
+   "doi": "10.1038/s41592-020-00998-0",
+   "title": "diaPASEF: parallel accumulation–serial fragmentation combined with data-independent acquisition",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Florian Meier",
+    "Andreas‐David Brunner",
+    "Max Frank",
+    "Annie Ha",
+    "Isabell Bludau",
+    "Eugenia Voytik",
+    "Stephanie Kaspar‐Schoenefeld",
+    "Markus Lubeck",
+    "Oliver Raether",
+    "Nicolai Bache"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947763854",
+   "doi": "10.1038/s41592-019-0426-7",
+   "title": "Prosit: proteome-wide prediction of peptide tandem mass spectra by deep learning",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Siegfried Gessulat",
+    "Tobias Schmidt",
+    "Daniel Paul Zolg",
+    "Patroklos Samaras",
+    "Karsten Schnatbaum",
+    "Johannes Zerweck",
+    "Tobias Knaute",
+    "Julia Rechenberger",
+    "Bernard Delanghe",
+    "Andreas F. R. Hühmer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2048332130",
+   "doi": "10.1038/ncomms1255",
+   "title": "The acetylation of tau inhibits its function and promotes pathological tau aggregation",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Todd J Cohen",
+    "Jing Guo",
+    "David E. Hurtado",
+    "Linda K. Kwong",
+    "Ian P. Mills",
+    "John Q. Trojanowski",
+    "Virginia M.‐Y. Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401585036",
+   "doi": "10.1038/s43587-024-00692-2",
+   "title": "Nonlinear dynamics of multi-omics profiles during human aging",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiaotao Shen",
+    "Chuchu Wang",
+    "Xin Zhou",
+    "Wenyu Zhou",
+    "Daniel Hornburg",
+    "Si Wu",
+    "Michael P. Snyder"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4286449197",
+   "doi": "10.1016/j.cell.2022.06.031",
+   "title": "What is a cell type and how to define it?",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hongkui Zeng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4284897468",
+   "doi": "10.1038/s41467-022-31492-0",
+   "title": "dia-PASEF data analysis using FragPipe and DIA-NN for deep proteomics of low sample amounts",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vadim Demichev",
+    "Łukasz Szyrwiel",
+    "Fengchao Yu",
+    "Guo Ci Teo",
+    "George Rosenberger",
+    "Agathe Niewienda",
+    "Daniela Ludwig",
+    "Jens Decker",
+    "Stephanie Kaspar‐Schoenefeld",
+    "Kathryn Susan Lilley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2005893121",
+   "doi": "10.1002/msb.201304521",
+   "title": "Evolution and functional cross‐talk of protein post‐translational modifications",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pedro Beltrão",
+    "Peer Bork",
+    "Nevan J. Krogan",
+    "Vera van Noort"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407959379",
+   "doi": "10.1038/s41586-025-08584-0",
+   "title": "Mass-spectrometry-based proteomics: from single cells to clinical applications",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tiannan Guo",
+    "Judith A. J. Steen",
+    "Matthias Mann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105298120",
+   "doi": "10.1371/journal.pgen.1002473",
+   "title": "Heterochromatin Formation Promotes Longevity and Represses Ribosomal RNA Synthesis",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kimberly Larson",
+    "Shian‐Jang Yan",
+    "Amy Tsurumi",
+    "Jacqueline Liu",
+    "Jun Liang Zhou",
+    "Kriti Gaur",
+    "Dongdong Guo",
+    "Thomas H. Eickbush",
+    "Willis X. Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4290052552",
+   "doi": "10.1016/j.mcpro.2022.100279",
+   "title": "Rapid and In-Depth Coverage of the (Phospho-)Proteome With Deep Libraries and Optimal Window Design for dia-PASEF",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Patricia Skowronek",
+    "Marvin Thielert",
+    "Eugenia Voytik",
+    "Maria C. Tanzer",
+    "Fynn M. Hansen",
+    "Sander Willems",
+    "Özge Karayel",
+    "Andreas‐David Brunner",
+    "Florian Meier",
+    "Matthias Mann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2749039461",
+   "doi": "10.1155/2017/5716409",
+   "title": "Protein Posttranslational Modifications: Roles in Aging and Age‐Related Disease",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ana L. Santos",
+    "Ariel B. Lindner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3154991192",
+   "doi": "10.1038/s41467-021-22501-9",
+   "title": "Acetylated tau inhibits chaperone-mediated autophagy and promotes tau pathology propagation in mice",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Caballero",
+    "Mathieu Bourdenx",
+    "Enrique Luengo",
+    "Antonio Díaz",
+    "Peter Sohn",
+    "Xu Chen",
+    "Chao Wang",
+    "Yves R. Juste",
+    "Susanne Wegmann",
+    "Bindi Patel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3206687244",
+   "doi": "10.1038/s41467-021-26310-y",
+   "title": "A metabolome atlas of the aging mouse brain",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jun Ding",
+    "Jian Ji",
+    "Zachary Rabow",
+    "Tong Shen",
+    "Jacob S. Folz",
+    "Christopher R. Brydges",
+    "Sili Fan",
+    "Xinchen Lu",
+    "Sajjan Singh Mehta",
+    "Megan Reed Showalter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385880069",
+   "doi": "10.1016/j.cell.2023.07.027",
+   "title": "Atlas of the aging mouse brain reveals white matter as vulnerable foci",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Oliver Hahn",
+    "Aulden G. Foltz",
+    "Micaiah Atkins",
+    "Blen Kedir",
+    "Patricia Morán Losada",
+    "Ian H. Guldner",
+    "Christy Munson",
+    "Fabian Kern",
+    "Róbert Pálovics",
+    "Nannan Lu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405965123",
+   "doi": "10.1038/s41586-024-08350-8",
+   "title": "Brain-wide cell-type-specific transcriptomic signatures of healthy ageing in mice",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kelly Jin",
+    "Zizhen Yao",
+    "Cindy T. J. van Velthoven",
+    "Eitan S Kaplan",
+    "Katie J. Glattfelder",
+    "Samuel T. Barlow",
+    "Gabriella Boyer",
+    "Daniel Gene Carey",
+    "Tamara Casper",
+    "Anish Bhaswanth Chakka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415470235",
+   "doi": "10.1038/s41392-025-02439-w",
+   "title": "Navigating the landscape of protein folding and proteostasis: from molecular chaperones to therapeutic innovations",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Omer F. Kuzu",
+    "Lars Jørgen Tvenge Granerud",
+    "Fahri Saatcioglu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407683547",
+   "doi": "10.1038/s41586-026-10660-y",
+   "title": "Spatial distribution of the proteome in the human body and in cancers",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Liang Yue",
+    "Wenhao Jiang",
+    "Sainan Li",
+    "Meng Luo",
+    "Ning Fan",
+    "Xiaolu Zhan",
+    "Rui Sun",
+    "Honghan Cheng",
+    "Zhangzhi Xue",
+    "Tong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2014872858",
+   "doi": "10.1021/pr800223m",
+   "title": "Specific Phosphopeptide Enrichment with Immobilized Titanium Ion Affinity Chromatography Adsorbent for Phosphoproteome Analysis",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Houjiang Zhou",
+    "Mingliang Ye",
+    "Jing Dong",
+    "Guanghui Han",
+    "Xinning Jiang",
+    "Ren’an Wu",
+    "Hanfa Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035080083",
+   "doi": "10.1126/science.aba3163",
+   "title": "A brainwide atlas of synapses across the mouse life span",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mélissa Cizeron",
+    "Zhen Qiu",
+    "Babis Koniaris",
+    "Ragini Gokhale",
+    "Noboru H. Komiyama",
+    "Erik A. Fransén",
+    "Seth G. N. Grant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034554053",
+   "doi": "10.1093/nar/gkaa498",
+   "title": "NAguideR: performing and prioritizing missing value imputations for consistent bottom-up proteomic analyses",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shisheng Wang",
+    "Wenxue Li",
+    "Liqiang Hu",
+    "Jingqiu Cheng",
+    "Hao Yang",
+    "Yansheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403015565",
+   "doi": "10.1038/s41467-024-52845-x",
+   "title": "An atlas of the aging mouse proteome reveals the features of age-related post-transcriptional dysregulation",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Masaki Takasugi",
+    "Yoshiki Nonaka",
+    "Kazuaki Takemura",
+    "Yuya Yoshida",
+    "Frank Stein",
+    "Jennifer Jasmin Schwarz",
+    "Jun Adachi",
+    "Junko Satoh",
+    "Shinji Ito",
+    "Gregory Tombline"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411087290",
+   "doi": "10.1038/s41467-025-60542-6",
+   "title": "Aging and diet alter the protein ubiquitylation landscape in the mouse brain",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Antonio Marino",
+    "Domenico Di Fraia",
+    "Diana Panfilova",
+    "Amit Kumar Sahu",
+    "Alberto Minetti",
+    "Omid Omrani",
+    "Emilio Cirri",
+    "Alessandro Ori"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415521230",
+   "doi": "10.1016/j.cell.2025.10.004",
+   "title": "Protein restriction reprograms the multi-organ proteomic landscape of mouse aging",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tian Lu",
+    "Yuting Xie",
+    "Yingrui Wang",
+    "Xiling Lin",
+    "Xue Cai",
+    "Yuqi Zhang",
+    "Zongxiang Nie",
+    "Chang Su",
+    "Wanglong Gou",
+    "Hong Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2469206760",
+   "doi": "10.1016/j.cbpa.2016.06.007",
+   "title": "Epiproteomics: quantitative analysis of histone marks and codes by mass spectrometry",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yupeng Zheng",
+    "Xiaoxiao Huang",
+    "Neil L. Kelleher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890003677",
+   "doi": "10.1186/s40478-018-0600-7",
+   "title": "Neurodegeneration in SCA14 is associated with increased PKCγ kinase activity, mislocalization and aggregation",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Maggie M. K. Wong",
+    "Stephanie D. Beekhuis-Hoekstra",
+    "Jane Vowles",
+    "Lauren M. Watson",
+    "Geraint N. Fuller",
+    "Andrea Hilary Nemeth",
+    "Sally A. Cowley",
+    "Olaf Ansorge",
+    "Kevin Talbot",
+    "Esther B. E. Becker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035991087",
+   "doi": "10.1038/s41580-020-0266-4",
+   "title": "Old and new models for the study of human ageing",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anne Brunet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387909747",
+   "doi": "10.1038/s41598-023-45570-w",
+   "title": "Proteomic characterization of aging-driven changes in the mouse brain by co-expression network analysis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kazuya Tsumagari",
+    "Yoshiaki Sato",
+    "Hirofumi Aoyagi",
+    "Hideyuki Okano",
+    "Junro Kuromitsu"
+   ]
+  }
+ ]
+}

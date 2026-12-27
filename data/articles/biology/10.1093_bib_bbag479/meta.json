@@ -1,0 +1,2096 @@
+{
+ "doi": "10.1093/bib/bbag479",
+ "key": "10.1093_bib_bbag479",
+ "field": "biology",
+ "journal": "BRIEFINGS IN BIOINFORMATICS",
+ "title": "Large-scale pleiotropic analysis across cancers reveals shared genetic mechanisms and identifies novel functional genes",
+ "publication_date": "2026-09-01",
+ "authors": [
+  "Xiaohong Wu",
+  "Yuqing Yan",
+  "Wen Cao",
+  "Wu Tian",
+  "Jiaxing He",
+  "Dongyang Wang",
+  "Jing Gong",
+  "Xiaohui Niu"
+ ],
+ "openalex_id": "https://openalex.org/W7211894307",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13549434",
+ "words": 10473,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "ref1",
+   "text": "1. Bray F , Laversanne M , Sung H , et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries . CA Cancer J Clin 2024 ; 74 : 229 – 63 . 10.3322/caac.21834 . 38572751",
+   "doi": "10.3322/caac.21834"
+  },
+  {
+   "id": "ref2",
+   "text": "2. Sud A , Kinnersley B , Houlston RS . Genome-wide association studies of cancer: current insights and future perspectives . Nat Rev Cancer 2017 ; 17 : 692 – 704 . 10.1038/nrc.2017.82 . 29026206",
+   "doi": "10.1038/nrc.2017.82"
+  },
+  {
+   "id": "ref3",
+   "text": "3. Rashkin SR , Graff RE , Kachuri L , et al. Pan-cancer study detects genetic risk variants and shared genetic basis in two large cohorts . Nat Commun 2020 ; 11 : 4423 . 10.1038/s41467-020-18246-6 . 32887889 PMC7473862",
+   "doi": "10.1038/s41467-020-18246-6"
+  },
+  {
+   "id": "ref4",
+   "text": "4. Sato G , Shirai Y , Namba S , et al. Pan-cancer and cross-population genome-wide association studies dissect shared genetic backgrounds underlying carcinogenesis . Nat Commun 2023 ; 14 : 3671 . 10.1038/s41467-023-39136-7 . 37340002 PMC10282036",
+   "doi": "10.1038/s41467-023-39136-7"
+  },
+  {
+   "id": "ref5",
+   "text": "5. Sun J , Wang L , Zhou X , et al. Cross-cancer pleiotropic analysis identifies three novel genetic risk loci for colorectal cancer . Hum Mol Genet 2023 ; 32 : 2093 – 102 . 10.1093/hmg/ddad044 . 36928917 PMC10244225",
+   "doi": "10.1093/hmg/ddad044"
+  },
+  {
+   "id": "ref6",
+   "text": "6. Bailey CJ . Metformin: historical overview . Diabetologia. 2017 ; 60 : 1566 – 76 . 10.1007/s00125-017-4318-z . 28776081",
+   "doi": "10.1007/s00125-017-4318-z"
+  },
+  {
+   "id": "ref7",
+   "text": "7. Dagsuyu E , Koroglu P , Gul IB , et al. Oxidative brain and cerebellum injury in diabetes and prostate cancer model: protective effect of metformin . J Biochem Mol Toxicol 2023 ; 37 : e23440 . 10.1002/jbt.23440 . 37354076",
+   "doi": "10.1002/jbt.23440"
+  },
+  {
+   "id": "ref8",
+   "text": "8. Ruiz-Mitjana A , Vidal-Sabanes M , Navaridas R , et al. Metformin exhibits antineoplastic effects on Pten-deficient endometrial cancer by interfering with TGF-beta and p38/ERK MAPK signalling . Biomed Pharmacother 2023 ; 168 : 115817 . 10.1016/j.biopha.2023.115817 . 37925934",
+   "doi": "10.1016/j.biopha.2023.115817"
+  },
+  {
+   "id": "ref9",
+   "text": "9. Bien SA , Peters U . Moving from one to many: insights from the growing list of pleiotropic cancer risk genes . Br J Cancer 2019 ; 120 : 1087 – 9 . 10.1038/s41416-019-0475-9 . 31110328 PMC6738109",
+   "doi": "10.1038/s41416-019-0475-9"
+  },
+  {
+   "id": "ref10",
+   "text": "10. Fehringer G , Kraft P , Pharoah PD , et al. Cross-cancer genome-wide analysis of lung, ovary, breast, prostate, and colorectal cancer reveals novel pleiotropic associations . Cancer Res 2016 ; 76 : 5103 – 14 . 10.1158/0008-5472.CAN-15-2980 . 27197191 PMC5010493",
+   "doi": "10.1158/0008-5472.can-15-2980"
+  },
+  {
+   "id": "ref11",
+   "text": "11. Gharahkhani P , Fitzgerald RC , Vaughan TL , et al. Genome-wide association studies in oesophageal adenocarcinoma and Barrett's oesophagus: a large-scale meta-analysis . Lancet Oncol 2016 ; 17 : 1363 – 73 . 10.1016/s1470-2045(16)30240-6 . 27527254 PMC5052458",
+   "doi": "10.1016/s1470-2045(16)30240-6"
+  },
+  {
+   "id": "ref12",
+   "text": "12. McKay JD , Hung RJ , Han Y , et al. Large-scale association analysis identifies new lung cancer susceptibility loci and heterogeneity in genetic susceptibility across histological subtypes . Nat Genet 2017 ; 49 : 1126 – 32 . 10.1038/ng.3892 . 28604730 PMC5510465",
+   "doi": "10.1038/ng.3892"
+  },
+  {
+   "id": "ref13",
+   "text": "13. Phelan CM , Kuchenbaecker KB , Tyrer JP , et al. Identification of 12 new susceptibility loci for different histotypes of epithelial ovarian cancer . Nat Genet 2017 ; 49 : 680 – 91 . 10.1038/ng.3826 . 28346442 PMC5612337",
+   "doi": "10.1038/ng.3826"
+  },
+  {
+   "id": "ref14",
+   "text": "14. Kurki MI , Karjalainen J , Palta P , et al. FinnGen provides genetic insights from a well-phenotyped isolated population . Nature. 2023 ; 613 : 508 – 18 . 10.1038/s41586-022-05473-8 . 36653562 PMC9849126",
+   "doi": "10.1038/s41586-022-05473-8"
+  },
+  {
+   "id": "ref15",
+   "text": "15. McRae AF , Marioni RE , Shah S , et al. Identification of 55,000 replicated DNA methylation QTL . Sci Rep 2018 ; 8 : 17605 . 10.1038/s41598-018-35871-w . 30514905 PMC6279736",
+   "doi": "10.1038/s41598-018-35871-w"
+  },
+  {
+   "id": "ref16",
+   "text": "16. Vosa U , Claringbould A , Westra H-J , et al. Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression . Nat Genet 2021 ; 53 : 1300 – 10 . 10.1038/s41588-021-00913-z . 34475573 PMC8432599",
+   "doi": "10.1038/s41588-021-00913-z"
+  },
+  {
+   "id": "ref17",
+   "text": "17. Eldjarn GH , Ferkingstad E , Lund SH , et al. Large-scale plasma proteomics comparisons through genetics and disease associations . Nature. 2023 ; 622 : 348 – 58 . 10.1038/s41586-023-06563-x . 37794188 PMC10567571",
+   "doi": "10.1038/s41586-023-06563-x"
+  },
+  {
+   "id": "ref18",
+   "text": "18. Bulik-Sullivan BK , Loh PR , Finucane HK , et al. LD score regression distinguishes confounding from polygenicity in genome-wide association studies . Nat Genet 2015 ; 47 : 291 – 5 . 10.1038/ng.3211 . 25642630 PMC4495769",
+   "doi": "10.1038/ng.3211"
+  },
+  {
+   "id": "ref19",
+   "text": "19. Bulik-Sullivan B , Finucane HK , Anttila V , et al. An atlas of genetic correlations across human diseases and traits . Nat Genet 2015 ; 47 : 1236 – 41 . 10.1038/ng.3406 . 26414676 PMC4797329",
+   "doi": "10.1038/ng.3406"
+  },
+  {
+   "id": "ref20",
+   "text": "20. Pasman JA , Verweij KJH , Gerring Z , et al. Author correction: GWAS of lifetime cannabis use reveals new risk loci, genetic overlap with psychiatric traits, and a causal effect of schizophrenia liability . Nat Neurosci 2019 ; 22 : 1196 . 10.1038/s41593-019-0402-7 . 31168101",
+   "doi": "10.1038/s41593-019-0402-7"
+  },
+  {
+   "id": "ref21",
+   "text": "21. Ishigaki K , Akiyama M , Kanai M , et al. Large-scale genome-wide association study in a Japanese population identifies novel susceptibility loci across different diseases . Nat Genet 2020 ; 52 : 669 – 79 . 10.1038/s41588-020-0640-3 . 32514122 PMC7968075",
+   "doi": "10.1038/s41588-020-0640-3"
+  },
+  {
+   "id": "ref22",
+   "text": "22. Zhang Y , Lu Q , Ye Y , et al. SUPERGNOVA: local genetic correlation analysis reveals heterogeneous etiologic sharing of complex traits . Genome Biol 2021 ; 22 : 262 . 10.1186/s13059-021-02478-w . 34493297 PMC8422619",
+   "doi": "10.1186/s13059-021-02478-w"
+  },
+  {
+   "id": "ref23",
+   "text": "23. Zhang C , Zhang Y , Zhang Y , et al. Benchmarking of local genetic correlation estimation methods using summary statistics from genome-wide association studies . Brief Bioinform 2023 ; 24 : 24 . 10.1093/bib/bbad407 . PMC10654488 37974509",
+   "doi": "10.1093/bib/bbad407"
+  },
+  {
+   "id": "ref24",
+   "text": "24. Ray D , Chatterjee N . A powerful method for pleiotropic analysis under composite null hypothesis identifies novel shared loci between type 2 diabetes and prostate cancer . PLoS Genet 2020 ; 16 : e1009218 . 10.1371/journal.pgen.1009218 . 33290408 PMC7748289",
+   "doi": "10.1371/journal.pgen.1009218"
+  },
+  {
+   "id": "ref25",
+   "text": "25. LeBlanc M , Zuber V , Thompson WK , et al. A correction for sample overlap in genome-wide association studies in a polygenic pleiotropy-informed framework . BMC Genomics 2018 ; 19 : 494 . 10.1186/s12864-018-4859-7 . 29940862 PMC6019513",
+   "doi": "10.1186/s12864-018-4859-7"
+  },
+  {
+   "id": "ref26",
+   "text": "26. Lin DY , Sullivan PF . Meta-analysis of genome-wide association studies with overlapping subjects . Am J Hum Genet 2009 ; 85 : 862 – 72 . 10.1016/j.ajhg.2009.11.001 . 20004761 PMC2790578",
+   "doi": "10.1016/j.ajhg.2009.11.001"
+  },
+  {
+   "id": "ref27",
+   "text": "27. Watanabe K , Taskesen E , van Bochoven A , et al. Functional mapping and annotation of genetic associations with FUMA . Nat Commun 1826 ; 8 : 1826 . 10.1038/s41467-017-01261-5 . PMC5705698 29184056",
+   "doi": "10.1038/s41467-017-01261-5"
+  },
+  {
+   "id": "ref28",
+   "text": "28. Wang K , Li M , Hakonarson H . ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data . Nucleic Acids Res 2010 ; 38 : e164 . 10.1093/nar/gkq603 . 20601685 PMC2938201",
+   "doi": "10.1093/nar/gkq603"
+  },
+  {
+   "id": "ref29",
+   "text": "29. Kircher M , Witten DM , Jain P , et al. A general framework for estimating the relative pathogenicity of human genetic variants . Nat Genet 2014 ; 46 : 310 – 5 . 10.1038/ng.2892 . 24487276 PMC3992975",
+   "doi": "10.1038/ng.2892"
+  },
+  {
+   "id": "ref30",
+   "text": "30. Boyle AP , Hong EL , Hariharan M , et al. Annotation of functional variation in personal genomes using RegulomeDB . Genome Res 2012 ; 22 : 1790 – 7 . 10.1101/gr.137323.112 . 22955989 PMC3431494",
+   "doi": "10.1101/gr.137323.112"
+  },
+  {
+   "id": "ref31",
+   "text": "31. de Leeuw CA , Mooij JM , Heskes T , et al. MAGMA: generalized gene-set analysis of GWAS data . PLoS Comput Biol 2015 ; 11 : e1004219 . 10.1371/journal.pcbi.1004219 . 25885710 PMC4401657",
+   "doi": "10.1371/journal.pcbi.1004219"
+  },
+  {
+   "id": "ref32",
+   "text": "32. Giambartolomei C , Vukcevic D , Schadt EE , et al. Bayesian test for colocalisation between pairs of genetic association studies using summary statistics . PLoS Genet 2014 ; 10 : e1004383 . 10.1371/journal.pgen.1004383 . 24830394 PMC4022491",
+   "doi": "10.1371/journal.pgen.1004383"
+  },
+  {
+   "id": "ref33",
+   "text": "33. Yu G , Wang LG , Han Y , et al. clusterProfiler: an R package for comparing biological themes among gene clusters . OMICS. 2012 ; 16 : 284 – 7 . 10.1089/omi.2011.0118 . 22455463 PMC3339379",
+   "doi": "10.1089/omi.2011.0118"
+  },
+  {
+   "id": "ref34",
+   "text": "34. Zhu Z , Zhang F , Hu H , et al. Integration of summary data from GWAS and eQTL studies predicts complex trait gene targets . Nat Genet 2016 ; 48 : 481 – 7 . 10.1038/ng.3538 . 27019110",
+   "doi": "10.1038/ng.3538"
+  },
+  {
+   "id": "ref35",
+   "text": "35. Gong J , Wan H , Mei S , et al. Pancan-meQTL: a database to systematically evaluate the effects of genetic variants on methylation in human cancer . Nucleic Acids Res 2019 ; 47 : D1066 – 72 . 10.1093/nar/gky814 . 30203047 PMC6323988",
+   "doi": "10.1093/nar/gky814"
+  },
+  {
+   "id": "ref36",
+   "text": "36. Michailidou K , Hall P , Gonzalez-Neira A , et al. Large-scale genotyping identifies 41 new loci associated with breast cancer risk . Nat Genet 2013 ; 45 : 353 – 61 . 10.1038/ng.2563 . 23535729 PMC3771688",
+   "doi": "10.1038/ng.2563"
+  },
+  {
+   "id": "ref37",
+   "text": "37. Nam K , Kim J , Lee S . Genome-wide study on 72,298 individuals in Korean biobank data for 76 traits . Cell Genom 2022 ; 2 : 100189 . 10.1016/j.xgen.2022.100189 . 36777999 PMC9903843",
+   "doi": "10.1016/j.xgen.2022.100189"
+  },
+  {
+   "id": "ref38",
+   "text": "38. Wu Y , Zheng Z , Thibaut L , et al. Genome-wide fine-mapping improves identification of causal variants . Nat Genet 2026 ; 58 : 940 – 51 . 10.1038/s41588-026-02549-3 . 41912930 PMC13083259",
+   "doi": "10.1038/s41588-026-02549-3"
+  },
+  {
+   "id": "ref39",
+   "text": "39. Knox C , Wilson M , Klinger CM , et al. DrugBank 6.0: the DrugBank knowledgebase for 2024 . Nucleic Acids Res 2024 ; 52 : D1265 – d1275 . 10.1093/nar/gkad976 . 37953279 PMC10767804",
+   "doi": "10.1093/nar/gkad976"
+  },
+  {
+   "id": "ref40",
+   "text": "40. Kutler DI , Auerbach AD , Satagopan J , et al. High incidence of head and neck squamous cell carcinoma in patients with Fanconi anemia . Arch Otolaryngol Head Neck Surg 2003 ; 129 : 106 – 12 . 10.1001/archotol.129.1.106 . 12525204",
+   "doi": "10.1001/archotol.129.1.106"
+  },
+  {
+   "id": "ref41",
+   "text": "41. Nalepa G , Clapp DW . Fanconi anaemia and cancer: an intricate relationship . Nat Rev Cancer 2018 ; 18 : 168 – 85 . 10.1038/nrc.2017.116 . 29376519",
+   "doi": "10.1038/nrc.2017.116"
+  },
+  {
+   "id": "ref42",
+   "text": "42. Liu M , Zhang Y , Jian Y , et al. The regulations of telomerase reverse transcriptase (TERT) in cancer . Cell Death Dis 2024 ; 15 : 90 . 10.1038/s41419-024-06454-7 . 38278800 PMC10817947",
+   "doi": "10.1038/s41419-024-06454-7"
+  },
+  {
+   "id": "ref43",
+   "text": "43. Ciampa J , Yeager M , Amundadottir L , et al. Large-scale exploration of gene-gene interactions in prostate cancer using a multistage genome-wide association study . Cancer Res 2011 ; 71 : 3287 – 95 . 10.1158/0008-5472.CAN-10-2646 . 21372204 PMC3085580",
+   "doi": "10.1158/0008-5472.can-10-2646"
+  },
+  {
+   "id": "ref44",
+   "text": "44. Hayashi H , Arao T , Togashi Y , et al. The OCT4 pseudogene POU5F1B is amplified and promotes an aggressive phenotype in gastric cancer . Oncogene. 2015 ; 34 : 199 – 208 . 10.1038/onc.2013.547 . 24362523",
+   "doi": "10.1038/onc.2013.547"
+  },
+  {
+   "id": "ref45",
+   "text": "45. Pan Y , Zhan L , Chen L , et al. POU5F1B promotes hepatocellular carcinoma proliferation by activating AKT . Biomed Pharmacother 2018 ; 100 : 374 – 80 . 10.1016/j.biopha.2018.02.023 . 29454285",
+   "doi": "10.1016/j.biopha.2018.02.023"
+  },
+  {
+   "id": "ref46",
+   "text": "46. Jafri M , Wake NC , Ascher DB , et al. Germline mutations in the CDKN2B tumor suppressor gene predispose to renal cell carcinoma . Cancer Discov 2015 ; 5 : 723 – 9 . 10.1158/2159-8290.CD-14-1096 . 25873077",
+   "doi": "10.1158/2159-8290.cd-14-1096"
+  },
+  {
+   "id": "ref47",
+   "text": "47. McNeal AS , Liu K , Nakhate V , et al. CDKN2B loss promotes progression from benign melanocytic nevus to melanoma . Cancer Discov 2015 ; 5 : 1072 – 85 . 10.1158/2159-8290.CD-15-0196 . 26183406 PMC4592422",
+   "doi": "10.1158/2159-8290.cd-15-0196"
+  },
+  {
+   "id": "ref48",
+   "text": "48. Tu Q , Hao J , Zhou X , et al. CDKN2B deletion is essential for pancreatic cancer development instead of unmeaningful co-deletion due to juxtaposition to CDKN2A . Oncogene. 2018 ; 37 : 128 – 38 . 10.1038/onc.2017.316 . 28892048 PMC5759028",
+   "doi": "10.1038/onc.2017.316"
+  },
+  {
+   "id": "ref49",
+   "text": "49. Hjazi A , Ghaffar E , Asghar W , et al. CDKN2B-AS1 as a novel therapeutic target in cancer: mechanism and clinical perspective . Biochem Pharmacol 2023 ; 213 : 115627 . 10.1016/j.bcp.2023.115627 . 37257723",
+   "doi": "10.1016/j.bcp.2023.115627"
+  },
+  {
+   "id": "ref50",
+   "text": "50. Boonen R , Vreeswijk MPG , van Attikum H . CHEK2 variants: linking functional impact to cancer risk . Trends Cancer 2022 ; 8 : 759 – 70 . 10.1016/j.trecan.2022.04.009 . 35643632",
+   "doi": "10.1016/j.trecan.2022.04.009"
+  },
+  {
+   "id": "ref51",
+   "text": "51. Chen S , Chen J , Hua X , et al. The emerging role of XBP1 in cancer . Biomed Pharmacother 2020 ; 127 : 110069 . 10.1016/j.biopha.2020.110069 . 32294597",
+   "doi": "10.1016/j.biopha.2020.110069"
+  },
+  {
+   "id": "ref52",
+   "text": "52. Hanahan D , Weinberg RA . Hallmarks of cancer: the next generation . Cell. 2011 ; 144 : 646 – 74 . 10.1016/j.cell.2011.02.013 . 21376230",
+   "doi": "10.1016/j.cell.2011.02.013"
+  },
+  {
+   "id": "ref53",
+   "text": "53. Barrionuevo-Cornejo C , Duenas-Hancco D . Neoplastic hematological diseases associated with HTLV-1 infection . Semin Diagn Pathol 2020 ; 37 : 98 – 103 . 10.1053/j.semdp.2019.06.008 . 31288962",
+   "doi": "10.1053/j.semdp.2019.06.008"
+  },
+  {
+   "id": "ref54",
+   "text": "54. Rudman Y , Fleseriu M , Dery L , et al. Endogenous Cushing's syndrome and cancer risk . Eur J Endocrinol 2024 ; 191 : 223 – 31 . 10.1093/ejendo/lvae098 . 39067000",
+   "doi": "10.1093/ejendo/lvae098"
+  },
+  {
+   "id": "ref55",
+   "text": "55. Karayazi Atici O , Govindrajan N , Lopetegui-González I , et al. Prolactin: a hormone with diverse functions from mammary gland development to cancer metastasis . Semin Cell Dev Biol 2021 ; 114 : 159 – 70 . 10.1016/j.semcdb.2020.10.005 . 33109441",
+   "doi": "10.1016/j.semcdb.2020.10.005"
+  },
+  {
+   "id": "ref56",
+   "text": "56. Manickam P , Kaushik A , Karunakaran C , et al. Recent advances in cytochrome c biosensing technologies . Biosens Bioelectron 2017 ; 87 : 654 – 68 . 10.1016/j.bios.2016.09.013 . 27619529",
+   "doi": "10.1016/j.bios.2016.09.013"
+  },
+  {
+   "id": "ref57",
+   "text": "57. Alshehri B . Cytochrome c and cancer cell metabolism: a new perspective . Saudi Pharm J 2024 ; 32 : 102194 . 10.1016/j.jsps.2024.102194 . 39564377 PMC11570848",
+   "doi": "10.1016/j.jsps.2024.102194"
+  },
+  {
+   "id": "ref58",
+   "text": "58. Javid J , Mir R , Julka PK , et al. Extracellular cytochrome c as a biomarker for monitoring therapeutic efficacy and prognosis of non-small cell lung cancer patients . Tumour Biol 2015 ; 36 : 4253 – 60 . 10.1007/s13277-015-3062-6 . 25578497",
+   "doi": "10.1007/s13277-015-3062-6"
+  },
+  {
+   "id": "ref59",
+   "text": "59. Wu T , Luo Y , Zhang M , et al. Mechanisms of minor pole-mediated spindle bipolarization in human oocytes . Science. 2024 ; 385 : eado1022 . 10.1126/science.ado1022 . 39172836",
+   "doi": "10.1126/science.ado1022"
+  },
+  {
+   "id": "ref60",
+   "text": "60. Molina O , Abad MA , Solé F , et al. Aneuploidy in cancer: lessons from acute lymphoblastic leukemia . Trends Cancer 2021 ; 7 : 37 – 47 . 10.1016/j.trecan.2020.08.008 . 32952102",
+   "doi": "10.1016/j.trecan.2020.08.008"
+  },
+  {
+   "id": "ref61",
+   "text": "61. Moon EJ , Mello SS , Li CG , et al. The HIF target MAFF promotes tumor invasion and metastasis through IL11 and STAT3 signaling . Nat Commun 2021 ; 12 : 4308 . 10.1038/s41467-021-24631-6 . 34262028 PMC8280233",
+   "doi": "10.1038/s41467-021-24631-6"
+  },
+  {
+   "id": "ref62",
+   "text": "62. Liang J , Bi G , Huang Y , et al. MAFF confers vulnerability to cisplatin-based and ionizing radiation treatments by modulating ferroptosis and cell cycle progression in lung adenocarcinoma . Drug Resist Updat 2024 ; 73 : 101057 . 10.1016/j.drup.2024.101057 . 38266355",
+   "doi": "10.1016/j.drup.2024.101057"
+  },
+  {
+   "id": "ref63",
+   "text": "63. Hu S , Xie D , Zhou P , et al. LINCS gene expression signature analysis revealed bosutinib as a radiosensitizer of breast cancer cells by targeting eIF4G1 . Int J Mol Med 2021 ; 47 : 47 . 10.3892/ijmm.2021.4905 . 33693953 PMC7952247",
+   "doi": "10.3892/ijmm.2021.4905"
+  },
+  {
+   "id": "ref64",
+   "text": "64. Wyce A , Matteo JJ , Foley SW , et al. MEK inhibitors overcome resistance to BET inhibition across a number of solid and hematologic cancers . Oncogenesis. 2018 ; 7 : 35 . 10.1038/s41389-018-0043-9 . 29674704 PMC5908790",
+   "doi": "10.1038/s41389-018-0043-9"
+  },
+  {
+   "id": "ref65",
+   "text": "65. Mezzanotte-Sharpe J , Taylor BC , Gonzalez-Ericsson PI , et al. A phase Ib/II trial of atezolizumab with cobimetinib or idasanutlin in metastatic estrogen receptor positive breast cancer . NPJ Breast Cancer 2025 ; 11 : 61 . 10.1038/s41523-025-00773-4 . 40544188 PMC12182567",
+   "doi": "10.1038/s41523-025-00773-4"
+  },
+  {
+   "id": "ref66",
+   "text": "66. Guo H , Cao W , Zhu Y , et al. A genome-wide cross-cancer meta-analysis highlights the shared genetic links of five solid cancers . Front Microbiol 2023 ; 14 : 1116592 . 10.3389/fmicb.2023.1116592 . 36819030 PMC9935838",
+   "doi": "10.3389/fmicb.2023.1116592"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026090714482457300_ref1",
+   "doi": "10.3322/caac.21834",
+   "author": "Bray",
+   "year": "2024",
+   "title": "Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026090714482457300_ref2",
+   "doi": "10.1038/nrc.2017.82",
+   "author": "Sud",
+   "year": "2017",
+   "title": "Genome-wide association studies of cancer: current insights and future perspectives",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026090714482457300_ref3",
+   "doi": "10.1038/s41467-020-18246-6",
+   "author": "Rashkin",
+   "year": "2020",
+   "title": "Pan-cancer study detects genetic risk variants and shared genetic basis in two large cohorts",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026090714482457300_ref4",
+   "doi": "10.1038/s41467-023-39136-7",
+   "author": "Sato",
+   "year": "2023",
+   "title": "Pan-cancer and cross-population genome-wide association studies dissect shared genetic backgrounds underlying carcinogenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026090714482457300_ref5",
+   "doi": "10.1093/hmg/ddad044",
+   "author": "Sun",
+   "year": "2023",
+   "title": "Cross-cancer pleiotropic analysis identifies three novel genetic risk loci for colorectal cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026090714482457300_ref6",
+   "doi": "10.1007/s00125-017-4318-z",
+   "author": "Bailey",
+   "year": "2017",
+   "title": "Metformin: historical overview",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026090714482457300_ref7",
+   "doi": "10.1002/jbt.23440",
+   "author": "Dagsuyu",
+   "year": "2023",
+   "title": "Oxidative brain and cerebellum injury in diabetes and prostate cancer model: protective effect of metformin",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026090714482457300_ref8",
+   "doi": "10.1016/j.biopha.2023.115817",
+   "author": "Ruiz-Mitjana",
+   "year": "2023",
+   "title": "Metformin exhibits antineoplastic effects on Pten-deficient endometrial cancer by interfering with TGF-beta and p38/ERK MAPK signalling",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026090714482457300_ref9",
+   "doi": "10.1038/s41416-019-0475-9",
+   "author": "Bien",
+   "year": "2019",
+   "title": "Moving from one to many: insights from the growing list of pleiotropic cancer risk genes",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026090714482457300_ref10",
+   "doi": "10.1158/0008-5472.can-15-2980",
+   "author": "Fehringer",
+   "year": "2016",
+   "title": "Cross-cancer genome-wide analysis of lung, ovary, breast, prostate, and colorectal cancer reveals novel pleiotropic associations",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026090714482457300_ref11",
+   "doi": "10.1016/s1470-2045(16)30240-6",
+   "author": "Gharahkhani",
+   "year": "2016",
+   "title": "Genome-wide association studies in oesophageal adenocarcinoma and Barrett's oesophagus: a large-scale meta-analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026090714482457300_ref12",
+   "doi": "10.1038/ng.3892",
+   "author": "McKay",
+   "year": "2017",
+   "title": "Large-scale association analysis identifies new lung cancer susceptibility loci and heterogeneity in genetic susceptibility across histological subtypes",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026090714482457300_ref13",
+   "doi": "10.1038/ng.3826",
+   "author": "Phelan",
+   "year": "2017",
+   "title": "Identification of 12 new susceptibility loci for different histotypes of epithelial ovarian cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026090714482457300_ref14",
+   "doi": "10.1038/s41586-022-05473-8",
+   "author": "Kurki",
+   "year": "2023",
+   "title": "FinnGen provides genetic insights from a well-phenotyped isolated population",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026090714482457300_ref15",
+   "doi": "10.1038/s41598-018-35871-w",
+   "author": "McRae",
+   "year": "2018",
+   "title": "Identification of 55,000 replicated DNA methylation QTL",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026090714482457300_ref16",
+   "doi": "10.1038/s41588-021-00913-z",
+   "author": "Vosa",
+   "year": "2021",
+   "title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026090714482457300_ref17",
+   "doi": "10.1038/s41586-023-06563-x",
+   "author": "Eldjarn",
+   "year": "2023",
+   "title": "Large-scale plasma proteomics comparisons through genetics and disease associations",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026090714482457300_ref18",
+   "doi": "10.1038/ng.3211",
+   "author": "Bulik-Sullivan",
+   "year": "2015",
+   "title": "LD score regression distinguishes confounding from polygenicity in genome-wide association studies",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026090714482457300_ref19",
+   "doi": "10.1038/ng.3406",
+   "author": "Bulik-Sullivan",
+   "year": "2015",
+   "title": "An atlas of genetic correlations across human diseases and traits",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026090714482457300_ref20",
+   "doi": "10.1038/s41593-019-0402-7",
+   "author": "Pasman",
+   "year": "2019",
+   "title": "Author correction: GWAS of lifetime cannabis use reveals new risk loci, genetic overlap with psychiatric traits, and a causal effect of schizophrenia liability",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026090714482457300_ref21",
+   "doi": "10.1038/s41588-020-0640-3",
+   "author": "Ishigaki",
+   "year": "2020",
+   "title": "Large-scale genome-wide association study in a Japanese population identifies novel susceptibility loci across different diseases",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026090714482457300_ref22",
+   "doi": "10.1186/s13059-021-02478-w",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "SUPERGNOVA: local genetic correlation analysis reveals heterogeneous etiologic sharing of complex traits",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026090714482457300_ref23",
+   "doi": "10.1093/bib/bbad407",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "Benchmarking of local genetic correlation estimation methods using summary statistics from genome-wide association studies",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026090714482457300_ref24",
+   "doi": "10.1371/journal.pgen.1009218",
+   "author": "Ray",
+   "year": "2020",
+   "title": "A powerful method for pleiotropic analysis under composite null hypothesis identifies novel shared loci between type 2 diabetes and prostate cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026090714482457300_ref25",
+   "doi": "10.1186/s12864-018-4859-7",
+   "author": "LeBlanc",
+   "year": "2018",
+   "title": "A correction for sample overlap in genome-wide association studies in a polygenic pleiotropy-informed framework",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026090714482457300_ref26",
+   "doi": "10.1016/j.ajhg.2009.11.001",
+   "author": "Lin",
+   "year": "2009",
+   "title": "Meta-analysis of genome-wide association studies with overlapping subjects",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026090714482457300_ref27",
+   "doi": "10.1038/s41467-017-01261-5",
+   "author": "Watanabe",
+   "year": "1826",
+   "title": "Functional mapping and annotation of genetic associations with FUMA",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026090714482457300_ref28",
+   "doi": "10.1093/nar/gkq603",
+   "author": "Wang",
+   "year": "2010",
+   "title": "ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026090714482457300_ref29",
+   "doi": "10.1038/ng.2892",
+   "author": "Kircher",
+   "year": "2014",
+   "title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026090714482457300_ref30",
+   "doi": "10.1101/gr.137323.112",
+   "author": "Boyle",
+   "year": "2012",
+   "title": "Annotation of functional variation in personal genomes using RegulomeDB",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026090714482457300_ref31",
+   "doi": "10.1371/journal.pcbi.1004219",
+   "author": "Leeuw",
+   "year": "2015",
+   "title": "MAGMA: generalized gene-set analysis of GWAS data",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026090714482457300_ref32",
+   "doi": "10.1371/journal.pgen.1004383",
+   "author": "Giambartolomei",
+   "year": "2014",
+   "title": "Bayesian test for colocalisation between pairs of genetic association studies using summary statistics",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026090714482457300_ref33",
+   "doi": "10.1089/omi.2011.0118",
+   "author": "Yu",
+   "year": "2012",
+   "title": "clusterProfiler: an R package for comparing biological themes among gene clusters",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026090714482457300_ref34",
+   "doi": "10.1038/ng.3538",
+   "author": "Zhu",
+   "year": "2016",
+   "title": "Integration of summary data from GWAS and eQTL studies predicts complex trait gene targets",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026090714482457300_ref35",
+   "doi": "10.1093/nar/gky814",
+   "author": "Gong",
+   "year": "2019",
+   "title": "Pancan-meQTL: a database to systematically evaluate the effects of genetic variants on methylation in human cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026090714482457300_ref36",
+   "doi": "10.1038/ng.2563",
+   "author": "Michailidou",
+   "year": "2013",
+   "title": "Large-scale genotyping identifies 41 new loci associated with breast cancer risk",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026090714482457300_ref37",
+   "doi": "10.1016/j.xgen.2022.100189",
+   "author": "Nam",
+   "year": "2022",
+   "title": "Genome-wide study on 72,298 individuals in Korean biobank data for 76 traits",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026090714482457300_ref38",
+   "doi": "10.1038/s41588-026-02549-3",
+   "author": "Wu",
+   "year": "2026",
+   "title": "Genome-wide fine-mapping improves identification of causal variants",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026090714482457300_ref39",
+   "doi": "10.1093/nar/gkad976",
+   "author": "Knox",
+   "year": "2024",
+   "title": "DrugBank 6.0: the DrugBank knowledgebase for 2024",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026090714482457300_ref40",
+   "doi": "10.1001/archotol.129.1.106",
+   "author": "Kutler",
+   "year": "2003",
+   "title": "High incidence of head and neck squamous cell carcinoma in patients with Fanconi anemia",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026090714482457300_ref41",
+   "doi": "10.1038/nrc.2017.116",
+   "author": "Nalepa",
+   "year": "2018",
+   "title": "Fanconi anaemia and cancer: an intricate relationship",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026090714482457300_ref42",
+   "doi": "10.1038/s41419-024-06454-7",
+   "author": "Liu",
+   "year": "2024",
+   "title": "The regulations of telomerase reverse transcriptase (TERT) in cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026090714482457300_ref43",
+   "doi": "10.1158/0008-5472.can-10-2646",
+   "author": "Ciampa",
+   "year": "2011",
+   "title": "Large-scale exploration of gene-gene interactions in prostate cancer using a multistage genome-wide association study",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026090714482457300_ref44",
+   "doi": "10.1038/onc.2013.547",
+   "author": "Hayashi",
+   "year": "2015",
+   "title": "The OCT4 pseudogene POU5F1B is amplified and promotes an aggressive phenotype in gastric cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026090714482457300_ref45",
+   "doi": "10.1016/j.biopha.2018.02.023",
+   "author": "Pan",
+   "year": "2018",
+   "title": "POU5F1B promotes hepatocellular carcinoma proliferation by activating AKT",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "2026090714482457300_ref46",
+   "doi": "10.1158/2159-8290.cd-14-1096",
+   "author": "Jafri",
+   "year": "2015",
+   "title": "Germline mutations in the CDKN2B tumor suppressor gene predispose to renal cell carcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "2026090714482457300_ref47",
+   "doi": "10.1158/2159-8290.cd-15-0196",
+   "author": "McNeal",
+   "year": "2015",
+   "title": "CDKN2B loss promotes progression from benign melanocytic nevus to melanoma",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "2026090714482457300_ref48",
+   "doi": "10.1038/onc.2017.316",
+   "author": "Tu",
+   "year": "2018",
+   "title": "CDKN2B deletion is essential for pancreatic cancer development instead of unmeaningful co-deletion due to juxtaposition to CDKN2A",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "2026090714482457300_ref49",
+   "doi": "10.1016/j.bcp.2023.115627",
+   "author": "Hjazi",
+   "year": "2023",
+   "title": "CDKN2B-AS1 as a novel therapeutic target in cancer: mechanism and clinical perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "2026090714482457300_ref50",
+   "doi": "10.1016/j.trecan.2022.04.009",
+   "author": "Boonen",
+   "year": "2022",
+   "title": "CHEK2 variants: linking functional impact to cancer risk",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "2026090714482457300_ref51",
+   "doi": "10.1016/j.biopha.2020.110069",
+   "author": "Chen",
+   "year": "2020",
+   "title": "The emerging role of XBP1 in cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "2026090714482457300_ref52",
+   "doi": "10.1016/j.cell.2011.02.013",
+   "author": "Hanahan",
+   "year": "2011",
+   "title": "Hallmarks of cancer: the next generation",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "2026090714482457300_ref53",
+   "doi": "10.1053/j.semdp.2019.06.008",
+   "author": "Barrionuevo-Cornejo",
+   "year": "2020",
+   "title": "Neoplastic hematological diseases associated with HTLV-1 infection",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "2026090714482457300_ref54",
+   "doi": "10.1093/ejendo/lvae098",
+   "author": "Rudman",
+   "year": "2024",
+   "title": "Endogenous Cushing's syndrome and cancer risk",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "2026090714482457300_ref55",
+   "doi": "10.1016/j.semcdb.2020.10.005",
+   "author": "Karayazi Atici",
+   "year": "2021",
+   "title": "Prolactin: a hormone with diverse functions from mammary gland development to cancer metastasis",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "2026090714482457300_ref56",
+   "doi": "10.1016/j.bios.2016.09.013",
+   "author": "Manickam",
+   "year": "2017",
+   "title": "Recent advances in cytochrome c biosensing technologies",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "2026090714482457300_ref57",
+   "doi": "10.1016/j.jsps.2024.102194",
+   "author": "Alshehri",
+   "year": "2024",
+   "title": "Cytochrome c and cancer cell metabolism: a new perspective",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "2026090714482457300_ref58",
+   "doi": "10.1007/s13277-015-3062-6",
+   "author": "Javid",
+   "year": "2015",
+   "title": "Extracellular cytochrome c as a biomarker for monitoring therapeutic efficacy and prognosis of non-small cell lung cancer patients",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "2026090714482457300_ref59",
+   "doi": "10.1126/science.ado1022",
+   "author": "Wu",
+   "year": "2024",
+   "title": "Mechanisms of minor pole-mediated spindle bipolarization in human oocytes",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "2026090714482457300_ref60",
+   "doi": "10.1016/j.trecan.2020.08.008",
+   "author": "Molina",
+   "year": "2021",
+   "title": "Aneuploidy in cancer: lessons from acute lymphoblastic leukemia",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "2026090714482457300_ref61",
+   "doi": "10.1038/s41467-021-24631-6",
+   "author": "Moon",
+   "year": "2021",
+   "title": "The HIF target MAFF promotes tumor invasion and metastasis through IL11 and STAT3 signaling",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "2026090714482457300_ref62",
+   "doi": "10.1016/j.drup.2024.101057",
+   "author": "Liang",
+   "year": "2024",
+   "title": "MAFF confers vulnerability to cisplatin-based and ionizing radiation treatments by modulating ferroptosis and cell cycle progression in lung adenocarcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "2026090714482457300_ref63",
+   "doi": "10.3892/ijmm.2021.4905",
+   "author": "Hu",
+   "year": "2021",
+   "title": "LINCS gene expression signature analysis revealed bosutinib as a radiosensitizer of breast cancer cells by targeting eIF4G1",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "2026090714482457300_ref64",
+   "doi": "10.1038/s41389-018-0043-9",
+   "author": "Wyce",
+   "year": "2018",
+   "title": "MEK inhibitors overcome resistance to BET inhibition across a number of solid and hematologic cancers",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "2026090714482457300_ref65",
+   "doi": "10.1038/s41523-025-00773-4",
+   "author": "Mezzanotte-Sharpe",
+   "year": "2025",
+   "title": "A phase Ib/II trial of atezolizumab with cobimetinib or idasanutlin in metastatic estrogen receptor positive breast cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "2026090714482457300_ref66",
+   "doi": "10.3389/fmicb.2023.1116592",
+   "author": "Guo",
+   "year": "2023",
+   "title": "A genome-wide cross-cancer meta-analysis highlights the shared genetic links of five solid cancers",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2117692326",
+   "doi": "10.1016/j.cell.2011.02.013",
+   "title": "Hallmarks of Cancer: The Next Generation",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Douglas Hanahan",
+    "Robert A. Weinberg"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2035618305",
+   "doi": "10.1089/omi.2011.0118",
+   "title": "clusterProfiler: an R Package for Comparing Biological Themes Among Gene Clusters",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guangchuang Yu",
+    "Li-Gen Wang",
+    "Yanyan Han",
+    "Qing‐Yu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984068087",
+   "doi": "10.1093/nar/gkq603",
+   "title": "ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kai Wang",
+    "Mingyao Li",
+    "Hakon H. Hakonarson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160995259",
+   "doi": "10.1038/ng.2892",
+   "title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Kircher",
+    "Daniela M. Witten",
+    "Preti Jain",
+    "Brian J. O’Roak",
+    "Gregory M. Cooper",
+    "Jay Shendure"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2153860431",
+   "doi": "10.1038/ng.3211",
+   "title": "LD Score regression distinguishes confounding from polygenicity in genome-wide association studies",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brendan K Bulik-Sullivan",
+    "Po‐Ru Loh",
+    "Hilary K. Finucane",
+    "Stephan Ripke",
+    "Jian Yang",
+    "Nick J. Patterson",
+    "Mark J. Daly",
+    "Alkes L. Price",
+    "Benjamin M. Neale"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317390883",
+   "doi": "10.1038/s41586-022-05473-8",
+   "title": "FinnGen provides genetic insights from a well-phenotyped isolated population",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mitja Kurki",
+    "Juha M Karjalainen",
+    "Priit Palta",
+    "Timo Petteri Sipila",
+    "Kati Kristiansson",
+    "Kati M. Donner",
+    "Mary Pat Reeve",
+    "Hannele M. Laivuori",
+    "Mervi Aavikko",
+    "Mari Anneli Kaunisto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2073836327",
+   "doi": "10.1371/journal.pgen.1004383",
+   "title": "Bayesian Test for Colocalisation between Pairs of Genetic Association Studies Using Summary Statistics",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Claudia Giambartolomei",
+    "Damjan Vukcevic",
+    "Eric E. Schadt",
+    "Lude H. Franke",
+    "Aroon Dinesh Hingorani",
+    "Chris Wallace",
+    "Vincent Plagnol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2195783463",
+   "doi": "10.1038/ng.3406",
+   "title": "An atlas of genetic correlations across human diseases and traits",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brendan K Bulik-Sullivan",
+    "Hilary K. Finucane",
+    "Verneri Anttila",
+    "Alexander Gusev",
+    "Felix R. Day",
+    "Po‐Ru Loh",
+    "Laramie E. Duncan",
+    "John R. B. Perry",
+    "Nick J. Patterson",
+    "Elise B. Robinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2770092353",
+   "doi": "10.1038/s41467-017-01261-5",
+   "title": "Functional mapping and annotation of genetic associations with FUMA",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kyoko Watanabe",
+    "Erdogan Taskesen",
+    "Arjen van Bochoven",
+    "Daniëlle Posthuma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2051314902",
+   "doi": "10.1371/journal.pcbi.1004219",
+   "title": "MAGMA: Generalized Gene-Set Analysis of GWAS Data",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christiaan de Leeuw",
+    "Joris M. Mooij",
+    "Tom M. Heskes",
+    "Daniëlle Posthuma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2328393125",
+   "doi": "10.1038/ng.3538",
+   "title": "Integration of summary data from GWAS and eQTL studies predicts complex trait gene targets",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhihong Zhu",
+    "Futao Zhang",
+    "Han Hu",
+    "Andrew Bakshi",
+    "Matthew R. Robinson",
+    "Joseph E. Powell",
+    "Grant W. Montgomery",
+    "Michael Edward Goddard",
+    "Naomi R. Wray",
+    "Peter M. Visscher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141820415",
+   "doi": "10.1101/gr.137323.112",
+   "title": "Annotation of functional variation in personal genomes using RegulomeDB",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alan P. Boyle",
+    "Eurie L. Hong",
+    "Manoj Hariharan",
+    "Yong Cheng",
+    "Marc A. Schaub",
+    "Maya M. Kasowski",
+    "Konrad J. Karczewski",
+    "Julie Park",
+    "Benjamin C. Hitz",
+    "Shuai Weng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197364483",
+   "doi": "10.1038/s41588-021-00913-z",
+   "title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Urmo Võsa",
+    "Annique Claringbould",
+    "Harm-Jan Westra",
+    "Marc Jan Bonder",
+    "Patrick Deelen",
+    "Biao Zeng",
+    "Holger Kirsten",
+    "Ashis Saha",
+    "Roman Kreuzhuber",
+    "Seyhan Yazar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2742200852",
+   "doi": "10.1007/s00125-017-4318-z",
+   "title": "Metformin: historical overview",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Clifford J. Bailey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2135665336",
+   "doi": "10.1038/ng.2563",
+   "title": "Large-scale genotyping identifies 41 new loci associated with breast cancer risk",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kyriaki Michailidou",
+    "kConFab Investigators",
+    "Australian Ovarian Cancer Study Group",
+    "The GENICA (Gene Environment Interaction and Breast Cancer in Germany) Network",
+    "Per Hall",
+    "Anna González‐Neira",
+    "Maya Ghoussaini",
+    "Joe Dennis",
+    "Roger Laughlin Milne",
+    "Marjanka K. Schmidt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2612427157",
+   "doi": "10.1038/ng.3892",
+   "title": "Large-scale association analysis identifies new lung cancer susceptibility loci and heterogeneity in genetic susceptibility across histological subtypes",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "James McKay",
+    "Rayjean J. Hung",
+    "Younghun Han",
+    "Xuchen Zong",
+    "Robert Carreras‐Torres",
+    "David C. Christiani",
+    "Neil E. Caporaso",
+    "Mattias Johansson",
+    "Xiangjun Xiao",
+    "Yafang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3033304694",
+   "doi": "10.1038/s41588-020-0640-3",
+   "title": "Large-scale genome-wide association study in a Japanese population identifies novel susceptibility loci across different diseases",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kazuyoshi Ishigaki",
+    "Masato Akiyama",
+    "Masahiro Kanai",
+    "Atsushi Takahashi",
+    "Eiryo Kawakami",
+    "Hiroki Sugishita",
+    "Saori Sakaue",
+    "Nana Matoba",
+    "Siew‐Kee Low",
+    "Yukinori Okada"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2601822003",
+   "doi": "10.1038/ng.3826",
+   "title": "Identification of 12 new susceptibility loci for different histotypes of epithelial ovarian cancer",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Catherine M. Phelan",
+    "Karoline B. Kuchenbaecker",
+    "Jonathan P. Tyrer",
+    "Siddhartha P. Kar",
+    "Kate Lawrenson",
+    "Stacey J. Winham",
+    "Joe Dennis",
+    "Ailith Pirie",
+    "Marjorie J. Riggan",
+    "Ganna Chornokur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2762272043",
+   "doi": "10.1038/nrc.2017.82",
+   "title": "Genome-wide association studies of cancer: current insights and future perspectives",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Amit Sud",
+    "Ben Kinnersley",
+    "Richard S. Houlston"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2784483500",
+   "doi": "10.1038/nrc.2017.116",
+   "title": "Fanconi anaemia and cancer: an intricate relationship",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Grzegorz Nalepa",
+    "D. Wade Clapp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949437525",
+   "doi": "10.1038/s41598-018-35871-w",
+   "title": "Identification of 55,000 Replicated DNA Methylation QTL",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Allan F. McRae",
+    "Riccardo Emilio Marioni",
+    "Sonia H Shah",
+    "Jian Yang",
+    "Joseph E. Powell",
+    "Sarah E. Harris",
+    "Jude Gibson",
+    "Anjali K. Henders",
+    "Lisa M. Bowdler",
+    "Jodie N. Painter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3083488708",
+   "doi": "10.1038/s41467-020-18246-6",
+   "title": "Pan-cancer study detects genetic risk variants and shared genetic basis in two large cohorts",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sara R. Rashkin",
+    "Rebecca E. Graff",
+    "Linda Kachuri",
+    "Khanh K. Thai",
+    "Stacey E. Alexeeff",
+    "Maruta A. Blatchins",
+    "Taylor B. Cavazos",
+    "Douglas A. Corley",
+    "Nima C. Emami",
+    "Joshua D. Hoffman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3112344733",
+   "doi": "10.1371/journal.pgen.1009218",
+   "title": "A powerful method for pleiotropic analysis under composite null hypothesis identifies novel shared loci between Type 2 Diabetes and Prostate Cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Debashree Ray",
+    "Nilanjan Chatterjee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3197843875",
+   "doi": "10.1186/s13059-021-02478-w",
+   "title": "SUPERGNOVA: local genetic correlation analysis reveals heterogeneous etiologic sharing of complex traits",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yiliang Zhang",
+    "Qiongshi Lu",
+    "Yixuan Ye",
+    "Kunling Huang",
+    "Wei Liu",
+    "Yuchang Wu",
+    "Xiaoyuan Zhong",
+    "Boyang Li",
+    "Zhaolong Yu",
+    "Brittany G. Travers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2147774152",
+   "doi": "10.1001/archotol.129.1.106",
+   "title": "High Incidence of Head and Neck Squamous Cell Carcinoma in Patients With Fanconi Anemia",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Ivan Kutler",
+    "Arleen D. Auerbach",
+    "Jaya M. Satagopan",
+    "Philip F. Giampietro",
+    "Sat Dev Batish",
+    "Andrew G. Huvos",
+    "Andy Goberdhan",
+    "Jatin P. Shah",
+    "Bhuvanesh Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2413013962",
+   "doi": "10.1016/s1470-2045(16)30240-6",
+   "title": "Genome-wide association studies in oesophageal adenocarcinoma and Barrett's oesophagus: a large-scale meta-analysis",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Puya Gharahkhani",
+    "Rebecca Claire Fitzgerald",
+    "Thomas L. Vaughan",
+    "Claire Palles",
+    "Ines Gockel",
+    "Ian P.M. Tomlinson",
+    "Matthew F. Buas",
+    "Andrea May",
+    "Christian Gerges",
+    "Mario Anders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1986240403",
+   "doi": "10.1016/j.ajhg.2009.11.001",
+   "title": "Meta-Analysis of Genome-wide Association Studies with Overlapping Subjects",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Dan-Yu Lin",
+    "Patrick F. Sullivan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159085374",
+   "doi": "10.1038/onc.2013.547",
+   "title": "The OCT4 pseudogene POU5F1B is amplified and promotes an aggressive phenotype in gastric cancer",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hidetoshi Hayashi",
+    "Tokuzo Arao",
+    "Yosuke Togashi",
+    "Hiroaki Kato",
+    "Yoshihiko Fujita",
+    "Marco Antonio De Velasco",
+    "Hideharu Kimura",
+    "Kazumasa Matsumoto",
+    "Kaoru Tanaka",
+    "Isamu Okamoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015681485",
+   "doi": "10.1016/j.biopha.2020.110069",
+   "title": "The emerging role of XBP1 in cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shanshan Chen",
+    "Jing Chen",
+    "Xin Hua",
+    "Yue Sun",
+    "Rui Cui",
+    "Jun Sha",
+    "Xiaoli Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3179658109",
+   "doi": "10.1038/s41467-021-24631-6",
+   "title": "The HIF target MAFF promotes tumor invasion and metastasis through IL11 and STAT3 signaling",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eui Jung Moon",
+    "Stephano S. Mello",
+    "Caiyun Grace Li",
+    "Jen-Tsan Ashley Chi",
+    "Kaushik N. Thakkar",
+    "Jacob G. Kirkland",
+    "Edward L. LaGory",
+    "Ik Jae Lee",
+    "Anh N. Diep",
+    "Yu Rebecca Miao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2336130565",
+   "doi": "10.1158/0008-5472.can-15-2980",
+   "title": "Cross-Cancer Genome-Wide Analysis of Lung, Ovary, Breast, Prostate, and Colorectal Cancer Reveals Novel Pleiotropic Associations",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Gordon Fehringer",
+    "Peter L. Kraft",
+    "Paul D.P. Pharoah",
+    "Rosalind A. Eeles",
+    "Nilanjan Chatterjee",
+    "Fredrick R. Schumacher",
+    "Joellen M. Schildkraut",
+    "Sara Lindström",
+    "Paul J. Brennan",
+    "Heike Bickeböller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4302007524",
+   "doi": "10.1016/j.xgen.2022.100189",
+   "title": "Genome-wide study on 72,298 individuals in Korean biobank data for 76 traits",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kisung Nam",
+    "Jangho Kim",
+    "Seunggeun Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2509957041",
+   "doi": "10.1016/j.bios.2016.09.013",
+   "title": "Recent advances in cytochrome c biosensing technologies",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pandiaraj Manickam",
+    "Ajeet Kumar Kaushik",
+    "Chandran Karunakaran",
+    "Shekhar Bhansali"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142596863",
+   "doi": "10.1158/2159-8290.cd-15-0196",
+   "title": "CDKN2B Loss Promotes Progression from Benign Melanocytic Nevus to Melanoma",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew S. McNeal",
+    "Kevin Liu",
+    "Vihang Nakhate",
+    "Christopher A. Natale",
+    "Elizabeth K. Duperret",
+    "Brian C. Capell",
+    "Tzvete Dentchev",
+    "Shelley L. Berger",
+    "Meenhard Herlyn",
+    "John T. Seykora"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2109984174",
+   "doi": "10.1158/2159-8290.cd-14-1096",
+   "title": "Germline Mutations in the CDKN2B Tumor Suppressor Gene Predispose to Renal Cell Carcinoma",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Mariam Jafri",
+    "Naomi C. Wake",
+    "David Benjamin Ascher",
+    "Douglas E. V. Pires",
+    "Dean Gentle",
+    "Mark R. Morris",
+    "Eleanor Rattenberry",
+    "Michael A. Simpson",
+    "Richard C. Trembath",
+    "Astrid Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094254450",
+   "doi": "10.1016/j.semcdb.2020.10.005",
+   "title": "Prolactin: A hormone with diverse functions from mammary gland development to cancer metastasis",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ödül Karayazi Atıcı",
+    "Nayantara Govindrajan",
+    "Isbel Lopetegui-Gonzalez",
+    "Carrie Simone Shemanko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281489823",
+   "doi": "10.1016/j.trecan.2022.04.009",
+   "title": "CHEK2 variants: linking functional impact to cancer risk",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rick A.C.M. Boonen",
+    "Maaike P.G. Vreeswijk",
+    "Haico van Attikum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2755727917",
+   "doi": "10.1038/onc.2017.316",
+   "title": "CDKN2B deletion is essential for pancreatic cancer development instead of unmeaningful co-deletion due to juxtaposition to CDKN2A",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Qiu Tu",
+    "J Hao",
+    "Xin Zhou",
+    "Lanzhen Yan",
+    "Haochen Dai",
+    "Bin Sun",
+    "Dejun Yang",
+    "Sanqi An",
+    "L Lv",
+    "Baowei Jiao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890965399",
+   "doi": "10.1093/nar/gky814",
+   "title": "Pancan-meQTL: a database to systematically evaluate the effects of genetic variants on methylation in human cancer",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jing Gong",
+    "Hao Wan",
+    "Shufang Mei",
+    "Hang Ruan",
+    "Zhao Zhang",
+    "Chunjie Liu",
+    "An‐Yuan Guo",
+    "Lixia Diao",
+    "Xiaoping Miao",
+    "Leng Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2029975315",
+   "doi": "10.1007/s13277-015-3062-6",
+   "title": "Extracellular cytochrome c as a biomarker for monitoring therapeutic efficacy and prognosis of non-small cell lung cancer patients",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jamsheed Javid",
+    "Rashid Mir",
+    "P. K. Julka",
+    "Paramita Ray",
+    "Alpana Saxena"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810042136",
+   "doi": "10.1186/s12864-018-4859-7",
+   "title": "A correction for sample overlap in genome-wide association studies in a polygenic pleiotropy-informed framework",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marissa Erin Leblanc",
+    "Verena Zuber",
+    "Wesley Kurt Thompson",
+    "Ole Andreas Andreassen",
+    "Arnoldo Frigessi",
+    "Bettina Kulle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087051307",
+   "doi": "10.1016/j.trecan.2020.08.008",
+   "title": "Aneuploidy in Cancer: Lessons from Acute Lymphoblastic Leukemia",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Òscar Molina",
+    "Maria Alba Abad",
+    "Francesc Gessé Solé",
+    "Pablo R. Menéndez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2793648391",
+   "doi": "10.1016/j.biopha.2018.02.023",
+   "title": "POU5F1B promotes hepatocellular carcinoma proliferation by activating AKT",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yaozhen Pan",
+    "Lei Zhan",
+    "Ling Chen",
+    "Hong Zhang",
+    "Chengyi Sun",
+    "Chungen Xing"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2799731732",
+   "doi": "10.1038/s41389-018-0043-9",
+   "title": "MEK inhibitors overcome resistance to BET inhibition across a number of solid and hematologic cancers",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anastasia Wyce",
+    "Jeanne J. Matteo",
+    "Shawn W. Foley",
+    "Daniel J. Felitsky",
+    "Satyajit R. Rajapurkar",
+    "Xi-Ping Zhang",
+    "Melissa C. Musso",
+    "Susan Korenchuk",
+    "Natalie O. Karpinich",
+    "Kathryn Keenan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2948640002",
+   "doi": "10.1038/s41593-019-0402-7",
+   "title": "Author Correction: GWAS of lifetime cannabis use reveals new risk loci, genetic overlap with psychiatric traits, and a causal effect of schizophrenia liability",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Joëlle A. Pasman",
+    "Karin J. H. Verweij",
+    "Zachary F. Gerring",
+    "Sven Stringer",
+    "Sandra Sanchez‐Roige",
+    "Jorien L. Treur",
+    "Abdel Abdellaoui",
+    "Michel Guillaume Nivard",
+    "Bart M. L. Baselmans",
+    "Jue‐Sheng Ong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2019085904",
+   "doi": "10.1158/0008-5472.can-10-2646",
+   "title": "Large-scale Exploration of Gene–Gene Interactions in Prostate Cancer Using a Multistage Genome-wide Association Study",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Julia Ciampa",
+    "Meredith Yeager",
+    "Laufey Thora Amundadottir",
+    "Kevin B. Jacobs",
+    "Peter L. Kraft",
+    "Charles C. Chung",
+    "Sholom Wacholder",
+    "Kai Fun Yu",
+    "William Wheeler",
+    "Michael J. Thun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944925209",
+   "doi": "10.1038/s41416-019-0475-9",
+   "title": "Moving from one to many: insights from the growing list of pleiotropic cancer risk genes",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stephanie A. Bien",
+    "Ulrike Peters"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319161401",
+   "doi": "10.3389/fmicb.2023.1116592",
+   "title": "A genome-wide cross-cancer meta-analysis highlights the shared genetic links of five solid cancers",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongping Guo",
+    "Wenhao Cao",
+    "Yiran Zhu",
+    "Tong Li",
+    "Boheng Hu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135081115",
+   "doi": "10.3892/ijmm.2021.4905",
+   "title": "LINCS gene expression signature analysis revealed bosutinib as a radiosensitizer of breast cancer cells by targeting eIF4G1",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sai Hu",
+    "Dafei Xie",
+    "Ping‐Kun Zhou",
+    "Xiaodan Liu",
+    "Xiaoyao Yin",
+    "Bo Huang",
+    "Hua Guan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2955938257",
+   "doi": "10.1053/j.semdp.2019.06.008",
+   "title": "Neoplastic hematological diseases associated with HTLV-1 infection",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carlos Barrionuevo",
+    "Daniela E. Duenas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393935425",
+   "doi": "10.3322/caac.21834",
+   "title": "Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Freddie Ian Bray",
+    "Mathieu Laversanne",
+    "Hyuna Sung",
+    "Jacques Ferlay",
+    "Rebecca L. Siegel",
+    "Isabelle Soerjomataram",
+    "Ahmedin Jemal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388615774",
+   "doi": "10.1093/nar/gkad976",
+   "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Craig Knox",
+    "Mike Wilson",
+    "Christen M. Klinger",
+    "Mark Franklin",
+    "Eponine Oler",
+    "Alex Wilson",
+    "Allison Pon",
+    "Jordan Cox",
+    "Na Eun Chin",
+    "Seth Strawbridge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387344358",
+   "doi": "10.1038/s41586-023-06563-x",
+   "title": "Large-scale plasma proteomics comparisons through genetics and disease associations",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Grímur Hjörleifsson Eldjárn",
+    "Egil Ferkingstad",
+    "Sigrun Helga Lund",
+    "Hannes Helgason",
+    "Ólafur Þ. Magnússon",
+    "Kristbjörg Gunnarsdóttir",
+    "Thorunn Asta Olafsdottir",
+    "Bjarni V. Halldórsson",
+    "Pall I. Olason",
+    "Florian Zink"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391259736",
+   "doi": "10.1038/s41419-024-06454-7",
+   "title": "The regulations of telomerase reverse transcriptase (TERT) in cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mingdi Liu",
+    "Yuning Zhang",
+    "Yong‐Ping Jian",
+    "Liting Gu",
+    "Dan Zhang",
+    "Honglan Zhou",
+    "Yishu Wang",
+    "Zhi‐Xiang Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391070517",
+   "doi": "10.1016/j.drup.2024.101057",
+   "title": "MAFF confers vulnerability to cisplatin-based and ionizing radiation treatments by modulating ferroptosis and cell cycle progression in lung adenocarcinoma",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jiaqi Liang",
+    "Guoshu Bi",
+    "Yiwei Huang",
+    "Guangyin Zhao",
+    "Qihai Sui",
+    "Huan Zhang",
+    "Yunyi Bian",
+    "Jiacheng Yin",
+    "Qun Wang",
+    "Zhencong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7143397731",
+   "doi": "10.1038/s41588-026-02549-3",
+   "title": "Genome-wide fine-mapping improves identification of causal variants",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yang Wu",
+    "Zhili Zheng",
+    "Loic Thibaut",
+    "Tian Lin",
+    "Qian Feng",
+    "Hao Cheng",
+    "Loïc Yengo",
+    "Michael Edward Goddard",
+    "Naomi R. Wray",
+    "Peter M. Visscher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381430994",
+   "doi": "10.1038/s41467-023-39136-7",
+   "title": "Pan-cancer and cross-population genome-wide association studies dissect shared genetic backgrounds underlying carcinogenesis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Go R. Sato",
+    "Yuya Shirai",
+    "Shinichi Namba",
+    "Ryuya Edahiro",
+    "Kyuto Sonehara",
+    "Tsuyoshi Hata",
+    "Mamoru Uemura",
+    "The Biobank Japan Project",
+    "Yuji Yamanashi",
+    "Yoichi Furukawa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401792989",
+   "doi": "10.1126/science.ado1022",
+   "title": "Mechanisms of minor pole–mediated spindle bipolarization in human oocytes",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tianyu Wu",
+    "Yuxi Luo",
+    "Meiling Zhang",
+    "Biaobang Chen",
+    "Xingzhu Du",
+    "Hao Gu",
+    "Siyuan Xie",
+    "Zhiqi Pan",
+    "Ran Yu",
+    "Ruiqi Hai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403931010",
+   "doi": "10.1016/j.jsps.2024.102194",
+   "title": "Cytochrome c and cancer cell metabolism: A new perspective",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Bader Alshehri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378649371",
+   "doi": "10.1016/j.bcp.2023.115627",
+   "title": "CDKN2B-AS1 as a novel therapeutic target in cancer: Mechanism and clinical perspective",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ahmed M. Hjazi",
+    "Eishah Ghaffar",
+    "Waqas Asghar",
+    "Hasan Alaa Al-deen Khalaf",
+    "Muhammad Ikram Ullah",
+    "Rosario Mireya Romero‐Parra",
+    "Beneen M. Hussien",
+    "Adeeb Abdulally Abdulhussien Alazbjee",
+    "Yashwant Singh Bisht",
+    "Yasser Fakri Mustafa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388318526",
+   "doi": "10.1016/j.biopha.2023.115817",
+   "title": "Metformin exhibits antineoplastic effects on Pten-deficient endometrial cancer by interfering with TGF-β and p38/ERK MAPK signalling",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Anna Ruiz‐Mitjana",
+    "Maria Vidal‐Sabanés",
+    "Raúl Navaridas",
+    "Aida Perramon‐Güell",
+    "Andrée Yeramian",
+    "Nathan Nicholson-Sabaté",
+    "Joaquim Egea",
+    "Mario Encinas",
+    "Xavier Matías‐Guiu",
+    "Xavier Dolcet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401047573",
+   "doi": "10.1093/ejendo/lvae098",
+   "title": "Endogenous Cushing's syndrome and cancer risk",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yaron Rudman",
+    "Maria Fleseriu",
+    "Laura Dery",
+    "Hiba Masri‐Iraqi",
+    "Liat Sasson",
+    "Tzippy Shochat",
+    "Shiri Kushnir",
+    "Ilan Shimon",
+    "Amit Akirov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388776988",
+   "doi": "10.1093/bib/bbad407",
+   "title": "Benchmarking of local genetic correlation estimation methods using summary statistics from genome-wide association studies",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Chi Zhang",
+    "Yiliang Zhang",
+    "Yunxuan Zhang",
+    "Hongyu Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411504285",
+   "doi": "10.1038/s41523-025-00773-4",
+   "title": "A phase Ib/II trial of atezolizumab with cobimetinib or idasanutlin in metastatic estrogen receptor positive breast cancer",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jessica Mezzanotte-Sharpe",
+    "Brandie C. Taylor",
+    "Paula I. González Ericsson",
+    "Violeta M. Sanchez",
+    "Andres A. Ocampo",
+    "Jacey L Marshall",
+    "Julia A. Steele",
+    "Melinda E. Sanders",
+    "Ingrid A. Mayer",
+    "Justin Micah Balko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327575252",
+   "doi": "10.1093/hmg/ddad044",
+   "title": "Cross-cancer pleiotropic analysis identifies three novel genetic risk loci for colorectal cancer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jing Sun",
+    "Lijuan Wang",
+    "Xuan Zhou",
+    "Lidan Hu",
+    "Shuai Yuan",
+    "Zilong Bian",
+    "Jie Chen",
+    "Yingshuang Zhu",
+    "Susan Mary Farrington",
+    "Harry J. Campbell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4381848980",
+   "doi": "10.1002/jbt.23440",
+   "title": "Oxidative brain and cerebellum injury in diabetes and prostate cancer model: Protective effect of metformin",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Eda Dağsuyu",
+    "Pınar Köroğlu",
+    "Ilknur B. Gul",
+    "Ömür Karabulut Bulan",
+    "Refiye Yanardağ"
+   ]
+  }
+ ]
+}

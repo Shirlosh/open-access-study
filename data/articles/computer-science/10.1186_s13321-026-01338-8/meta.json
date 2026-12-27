@@ -1,0 +1,1771 @@
+{
+ "doi": "10.1186/s13321-026-01338-8",
+ "key": "10.1186_s13321-026-01338-8",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Reliable prediction of PROTAC-mediated targeted protein degradation via uncertainty quantification",
+ "publication_date": "2026-11-23",
+ "authors": [
+  "Seokhun Yeon",
+  "Hojung Nam"
+ ],
+ "openalex_id": "https://openalex.org/W7238841709",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13894634",
+ "words": 9974,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Bedard PL Hyman DM Davids MS Siu LL Small molecules, big impact: 20 years of targeted therapy in oncology Lancet 2020 395 1078 1088 10.1016/S0140-6736(20)30164-1 32222192 Bedard PL, Hyman DM, Davids MS, Siu LL (2020) Small molecules, big impact: 20 years of targeted therapy in oncology. Lancet 395:1078–1088 10.1016/S0140-6736(20)30164-1 32222192",
+   "doi": "10.1016/s0140-6736(20)30164-1"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Liu GH Chen T Zhang X Ma XL Shi HS Small molecule inhibitors targeting the cancers MedComm 2022 3 e181 10.1002/mco2.181 36254250 PMC9560750 Liu GH, Chen T, Zhang X, Ma XL, Shi HS (2022) Small molecule inhibitors targeting the cancers. MedComm 3:e181 10.1002/mco2.181 PMC9560750 36254250",
+   "doi": "10.1002/mco2.181"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Zhong L Li Y Xiong L Wang W Wu M Yuan T Yang W Tian C Miao Z Wang T Small molecules in targeted cancer therapy: advances, challenges, and future perspectives Signal Transduct Target Ther 2021 6 201 10.1038/s41392-021-00572-w 34054126 PMC8165101 Zhong L, Li Y, Xiong L, Wang W, Wu M, Yuan T, Yang W, Tian C, Miao Z, Wang T et al (2021) Small molecules in targeted cancer therapy: advances, challenges, and future perspectives. Signal Transduct Target Ther 6:201. 10.1038/s41392-021-00572-w PMC8165101 34054126",
+   "doi": "10.1038/s41392-021-00572-w"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Southey MWY Brunavs M Introduction to small molecule drug discovery and preclinical development Front Drug Discov 2023 10.3389/fddsv.2023.1314077 Southey MWY, Brunavs M (2023) Introduction to small molecule drug discovery and preclinical development. Front Drug Discov. 10.3389/fddsv.2023.1314077",
+   "doi": "10.3389/fddsv.2023.1314077"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Lu Y Yang Y Zhu G Zeng H Fan Y Guo F Xu D Wang B Chen D Ge G Emerging pharmacotherapeutic strategies to overcome undruggable proteins in cancer Int J Biol Sci 2023 19 3360 3382 10.7150/ijbs.83026 37496997 PMC10367563 Lu Y, Yang Y, Zhu G, Zeng H, Fan Y, Guo F, Xu D, Wang B, Chen D, Ge G (2023) Emerging pharmacotherapeutic strategies to overcome undruggable proteins in cancer. Int J Biol Sci 19:3360–3382. 10.7150/ijbs.83026 PMC10367563 37496997",
+   "doi": "10.7150/ijbs.83026"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Xie X Yu T Li X Zhang N Foster LJ Peng C Huang W He G Recent advances in targeting the \"undruggable\" proteins: from drug discovery to clinical trials Signal Transduct Target Ther 2023 8 335 10.1038/s41392-023-01589-z 37669923 PMC10480221 Xie X, Yu T, Li X, Zhang N, Foster LJ, Peng C, Huang W, He G (2023) Recent advances in targeting the “undruggable” proteins: from drug discovery to clinical trials. Signal Transduct Target Ther 8:335. 10.1038/s41392-023-01589-z PMC10480221 37669923",
+   "doi": "10.1038/s41392-023-01589-z"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Dang CV Reddy EP Shokat KM Soucek L Drugging the 'undruggable' cancer targets Nat Rev Cancer 2017 17 502 508 10.1038/nrc.2017.36 28643779 PMC5945194 Dang CV, Reddy EP, Shokat KM, Soucek L (2017) Drugging the “undruggable” cancer targets. Nat Rev Cancer 17:502–508. 10.1038/nrc.2017.36 PMC5945194 28643779",
+   "doi": "10.1038/nrc.2017.36"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Sakamoto KM Kim KB Kumagai A Mercurio F Crews CM Deshaies RJ Protacs: chimeric molecules that target proteins to the Skp1–Cullin–F box complex for ubiquitination and degradation Proc Natl Acad Sci U S A 2001 98 8554 8559 10.1073/pnas.141230798 11438690 PMC37474 Sakamoto KM, Kim KB, Kumagai A, Mercurio F, Crews CM, Deshaies RJ (2001) Protacs: chimeric molecules that target proteins to the Skp1–Cullin–F box complex for ubiquitination and degradation. Proc Natl Acad Sci U S A 98:8554–8559 10.1073/pnas.141230798 PMC37474 11438690",
+   "doi": "10.1073/pnas.141230798"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Schneekloth AR Pucheault M Tae HS Crews CM Targeted intracellular protein degradation induced by a small molecule: en route to chemical proteomics Bioorg Med Chem Lett 2008 18 5904 5908 10.1016/j.bmcl.2008.07.114 18752944 PMC3175619 Schneekloth AR, Pucheault M, Tae HS, Crews CM (2008) Targeted intracellular protein degradation induced by a small molecule: en route to chemical proteomics. Bioorg Med Chem Lett 18:5904–5908 10.1016/j.bmcl.2008.07.114 PMC3175619 18752944",
+   "doi": "10.1016/j.bmcl.2008.07.114"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Burslem GM Crews CM Proteolysis-targeting chimeras as therapeutics and tools for biological discovery Cell 2020 181 102 114 10.1016/j.cell.2019.11.031 31955850 PMC7319047 Burslem GM, Crews CM (2020) Proteolysis-targeting chimeras as therapeutics and tools for biological discovery. Cell 181:102–114. 10.1016/j.cell.2019.11.031 PMC7319047 31955850",
+   "doi": "10.1016/j.cell.2019.11.031"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Békés M Langley DR Crews CM PROTAC targeted protein degraders: the past is prologue Nat Rev Drug Discov 2022 21 181 200 10.1038/s41573-021-00371-6 35042991 PMC8765495 Békés M, Langley DR, Crews CM (2022) PROTAC targeted protein degraders: the past is prologue. Nat Rev Drug Discov 21:181–200 10.1038/s41573-021-00371-6 PMC8765495 35042991",
+   "doi": "10.1038/s41573-021-00371-6"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Liu Z Hu M Yang Y Du C Zhou H Liu C Chen Y Fan L Ma H Gong Y An overview of PROTACs: a promising drug discovery paradigm Mol Biomed 2022 3 46 10.1186/s43556-022-00112-0 36536188 PMC9763089 Liu Z, Hu M, Yang Y, Du C, Zhou H, Liu C, Chen Y, Fan L, Ma H, Gong Y (2022) An overview of PROTACs: a promising drug discovery paradigm. Mol Biomed 3:46 10.1186/s43556-022-00112-0 PMC9763089 36536188",
+   "doi": "10.1186/s43556-022-00112-0"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Paiva S-L Crews CM Targeted protein degradation: elements of PROTAC design Curr Opin Chem Biol 2019 50 111 119 10.1016/j.cbpa.2019.02.022 31004963 PMC6930012 Paiva S-L, Crews CM (2019) Targeted protein degradation: elements of PROTAC design. Curr Opin Chem Biol 50:111–119 10.1016/j.cbpa.2019.02.022 PMC6930012 31004963",
+   "doi": "10.1016/j.cbpa.2019.02.022"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Troup RI Fallan C Baud MG Current strategies for the design of PROTAC linkers: a critical review Explor Target Anti-Tumor Ther 2020 1 273 10.37349/etat.2020.00018 PMC9400730 36046485 Troup RI, Fallan C, Baud MG (2020) Current strategies for the design of PROTAC linkers: a critical review. Explor Target Anti-Tumor Ther 1:273 10.37349/etat.2020.00018 PMC9400730 36046485",
+   "doi": "10.37349/etat.2020.00018"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Zaidman D Prilusky J London N PRosettaC: Rosetta based modeling of PROTAC mediated ternary complexes J Chem Inf Model 2020 60 4894 4903 10.1021/acs.jcim.0c00589 32976709 PMC7592117 Zaidman D, Prilusky J, London N (2020) PRosettaC: Rosetta based modeling of PROTAC mediated ternary complexes. J Chem Inf Model 60:4894–4903. 10.1021/acs.jcim.0c00589 PMC7592117 32976709",
+   "doi": "10.1021/acs.jcim.0c00589"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Weng G Li D Kang Y Hou T Integrative modeling of PROTAC-mediated ternary complexes J Med Chem 2021 64 16271 16281 10.1021/acs.jmedchem.1c01576 34709816 Weng G, Li D, Kang Y, Hou T (2021) Integrative modeling of PROTAC-mediated ternary complexes. J Med Chem 64:16271–16281 10.1021/acs.jmedchem.1c01576 34709816",
+   "doi": "10.1021/acs.jmedchem.1c01576"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Ignatov M Jindal A Kotelnikov S Beglov D Posternak G Tang X Maisonneuve P Poda G Batey RA Sicheri F High accuracy prediction of PROTAC complex structures J Am Chem Soc 2023 145 7123 7135 10.1021/jacs.2c09387 36961978 PMC10240388 Ignatov M, Jindal A, Kotelnikov S, Beglov D, Posternak G, Tang X, Maisonneuve P, Poda G, Batey RA, Sicheri F et al (2023) High accuracy prediction of PROTAC complex structures. J Am Chem Soc 145:7123–7135. 10.1021/jacs.2c09387 PMC10240388 36961978",
+   "doi": "10.1021/jacs.2c09387"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Rao A Tunjic TM Brunsteiner M Müller M Fooladi H Gasbarri C Weber N Bayesian optimization for ternary complex prediction (BOTCP) Artif Intell Life Sci 2023 3 100072 Rao A, Tunjic TM, Brunsteiner M, Müller M, Fooladi H, Gasbarri C, Weber N (2023) Bayesian optimization for ternary complex prediction (BOTCP). Artif Intell Life Sci 3:100072",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Ugurlu SY McDonald D Enisoglu R Zhu Z He S MEGA PROTAC, MEGA DOCK-based PROTAC mediated ternary complex formation pipeline with sequential filtering and rank aggregation Sci Rep 2025 15 5545 10.1038/s41598-024-83558-2 39953061 PMC11829001 Ugurlu SY, McDonald D, Enisoglu R, Zhu Z, He S (2025) MEGA PROTAC, MEGA DOCK-based PROTAC mediated ternary complex formation pipeline with sequential filtering and rank aggregation. Sci Rep 15:5545. 10.1038/s41598-024-83558-2 PMC11829001 39953061",
+   "doi": "10.1038/s41598-024-83558-2"
+  },
+  {
+   "id": "CR20",
+   "text": "20. As BG Agrawal D Kulkarni NM Vetrivel R Gurram K PROTAC-design-evaluator (PRODE): an advanced method for in-silico PROTAC design ACS Omega 2024 9 12611 10.1021/acsomega.3c07318 PMC10955709 38524483 As BG, Agrawal D, Kulkarni NM, Vetrivel R, Gurram K (2024) PROTAC-design-evaluator (PRODE): an advanced method for in-silico PROTAC design. ACS Omega 9:12611 10.1021/acsomega.3c07318 PMC10955709 38524483",
+   "doi": "10.1021/acsomega.3c07318"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Drummond ML Henry A Li H Williams CI Improved accuracy for modeling PROTAC-mediated ternary complex formation and targeted protein degradation via new in silico methodologies J Chem Inf Model 2020 60 5234 5254 10.1021/acs.jcim.0c00897 32969649 Drummond ML, Henry A, Li H, Williams CI (2020) Improved accuracy for modeling PROTAC-mediated ternary complex formation and targeted protein degradation via new in silico methodologies. J Chem Inf Model 60:5234–5254 10.1021/acs.jcim.0c00897 32969649",
+   "doi": "10.1021/acs.jcim.0c00897"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Rossetti P Apprato G Caron G Ermondi G Rossi Sebastiano M DegraderTCM: a computationally sparing approach for predicting ternary degradation complexes ACS Med Chem Lett 2024 15 45 53 10.1021/acsmedchemlett.3c00362 38229751 PMC10788944 Rossetti P, Apprato G, Caron G, Ermondi G, Rossi Sebastiano M (2024) DegraderTCM: a computationally sparing approach for predicting ternary degradation complexes. ACS Med Chem Lett 15:45–53 10.1021/acsmedchemlett.3c00362 PMC10788944 38229751",
+   "doi": "10.1021/acsmedchemlett.3c00362"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Yang Y Yao K Repasky MP Leswing K Abel R Shoichet BK Jerome SV Efficient exploration of chemical space with docking and deep learning J Chem Theory Comput 2021 17 7106 7119 10.1021/acs.jctc.1c00810 34592101 Yang Y, Yao K, Repasky MP, Leswing K, Abel R, Shoichet BK, Jerome SV (2021) Efficient exploration of chemical space with docking and deep learning. J Chem Theory Comput 17:7106–7119 10.1021/acs.jctc.1c00810 34592101",
+   "doi": "10.1021/acs.jctc.1c00810"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Cavasotto CN Di Filippo JI The impact of supervised learning methods in ultralarge high-throughput docking J Chem Inf Model 2023 63 2267 2280 10.1021/acs.jcim.2c01471 37036491 Cavasotto CN, Di Filippo JI (2023) The impact of supervised learning methods in ultralarge high-throughput docking. J Chem Inf Model 63:2267–2280 10.1021/acs.jcim.2c01471 37036491",
+   "doi": "10.1021/acs.jcim.2c01471"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Ge J Li S Weng G Wang H Fang M Sun H Deng Y Hsieh CY Li D Hou T PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters Nucleic Acids Res 2025 53 D1510 D1515 10.1093/nar/gkae768 39225044 PMC11701630 Ge J, Li S, Weng G, Wang H, Fang M, Sun H, Deng Y, Hsieh CY, Li D, Hou T (2025) PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters. Nucleic Acids Res 53:D1510–D1515. 10.1093/nar/gkae768 PMC11701630 39225044",
+   "doi": "10.1093/nar/gkae768"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Nir London JP. PROTACpedia - Main. https://protacpedia.weizmann.ac.il/ptcb/main . Accessed 1 May 2025",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Gharbi Y Mercado R A comprehensive review of emerging approaches in machine learning for de novo PROTAC design Digit Discov 2024 10.1039/d4dd00177j Gharbi Y, Mercado R (2024) A comprehensive review of emerging approaches in machine learning for de novo PROTAC design. Digit Discov. 10.1039/d4dd00177j",
+   "doi": "10.1039/d4dd00177j"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Ge J Hsieh C-Y Fang M Sun H Hou T Development of PROTACs using computational approaches Trends Pharmacol Sci 2024 10.1016/j.tips.2024.10.006 39567313 Ge J, Hsieh C-Y, Fang M, Sun H, Hou T (2024) Development of PROTACs using computational approaches. Trends Pharmacol Sci. 10.1016/j.tips.2024.10.006 39567313",
+   "doi": "10.1016/j.tips.2024.10.006"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Kao CT Lin CT Chou CL Lin CC Fragment linker prediction using the deep encoder-decoder network for PROTACs drug design J Chem Inf Model 2023 63 2918 2927 10.1021/acs.jcim.2c01287 37150933 PMC10207268 Kao CT, Lin CT, Chou CL, Lin CC (2023) Fragment linker prediction using the deep encoder-decoder network for PROTACs drug design. J Chem Inf Model 63:2918–2927. 10.1021/acs.jcim.2c01287 PMC10207268 37150933",
+   "doi": "10.1021/acs.jcim.2c01287"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Zheng S Tan Y Wang Z Li C Zhang Z Sang X Chen H Yang Y Accelerated rational PROTAC design via deep learning and molecular simulations Nat Mach Intell 2022 4 739 748 10.1038/s42256-022-00527-y Zheng S, Tan Y, Wang Z, Li C, Zhang Z, Sang X, Chen H, Yang Y (2022) Accelerated rational PROTAC design via deep learning and molecular simulations. Nat Mach Intell 4:739–748. 10.1038/s42256-022-00527-y",
+   "doi": "10.1038/s42256-022-00527-y"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Ho J Jain A Abbeel P Denoising diffusion probabilistic models Adv Neural Inf Process Syst 2020 33 6840 6851 Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. Adv Neural Inf Process Syst 33:6840–6851",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Li F Hu Q Zhou Y Yang H Bai F DiffPROTACs is a deep learning-based generator for proteolysis targeting chimeras Brief Bioinform 2024 10.1093/bib/bbae358 39101502 PMC11299039 Li F, Hu Q, Zhou Y, Yang H, Bai F (2024) DiffPROTACs is a deep learning-based generator for proteolysis targeting chimeras. Brief Bioinform. 10.1093/bib/bbae358 PMC11299039 39101502",
+   "doi": "10.1093/bib/bbae358"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Li F Hu Q Zhang X Sun R Liu Z Wu S Tian S Ma X Dai Z Yang X DeepPROTACs is a deep learning-based targeted degradation predictor for PROTACs Nat Commun 2022 13 7133 10.1038/s41467-022-34807-3 36414666 PMC9681730 Li F, Hu Q, Zhang X, Sun R, Liu Z, Wu S, Tian S, Ma X, Dai Z, Yang X et al (2022) DeepPROTACs is a deep learning-based targeted degradation predictor for PROTACs. Nat Commun 13:7133. 10.1038/s41467-022-34807-3 PMC9681730 36414666",
+   "doi": "10.1038/s41467-022-34807-3"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Ribes S Nittinger E Tyrchan C Mercado R Modeling PROTAC degradation activity with machine learning Artif Intel Life Sci 2024 10.1016/j.ailsci.2024.100104 Ribes S, Nittinger E, Tyrchan C, Mercado R (2024) Modeling PROTAC degradation activity with machine learning. Artif Intel Life Sci. 10.1016/j.ailsci.2024.100104",
+   "doi": "10.1016/j.ailsci.2024.100104"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Cai L Yue G Chen Y Wang L Yao X Zou Q Fu X Cao D ET-PROTACs: modeling ternary complex interactions using cross-modal learning and ternary attention for accurate PROTAC-induced degradation prediction Brief Bioinform 2024 10.1093/bib/bbae654 39783892 PMC11713031 Cai L, Yue G, Chen Y, Wang L, Yao X, Zou Q, Fu X, Cao D (2024) ET-PROTACs: modeling ternary complex interactions using cross-modal learning and ternary attention for accurate PROTAC-induced degradation prediction. Brief Bioinform. 10.1093/bib/bbae654 PMC11713031 39783892",
+   "doi": "10.1093/bib/bbae654"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Chen Z Gu C Tan S Wang X Li Y He M Lu R Sun S Hsieh CY Yao X Interpretable PROTAC degradation prediction with structure-informed deep ternary attention framework Adv Sci (Weinh) 2025 12 e08138 10.1002/advs.202508138 41026144 PMC12713099 Chen Z, Gu C, Tan S, Wang X, Li Y, He M, Lu R, Sun S, Hsieh CY, Yao X et al (2025) Interpretable PROTAC degradation prediction with structure-informed deep ternary attention framework. Adv Sci (Weinh) 12:e08138. 10.1002/advs.202508138 PMC12713099 41026144",
+   "doi": "10.1002/advs.202508138"
+  },
+  {
+   "id": "CR37",
+   "text": "37. Liu J Roy MJ Isbel L Li F Accurate PROTAC-targeted degradation prediction with DegradeMaster Bioinformatics 2025 41 i342 i351 10.1093/bioinformatics/btaf191 40662822 PMC12261415 Liu J, Roy MJ, Isbel L, Li F (2025) Accurate PROTAC-targeted degradation prediction with DegradeMaster. Bioinformatics 41:i342–i351 10.1093/bioinformatics/btaf191 PMC12261415 40662822",
+   "doi": "10.1093/bioinformatics/btaf191"
+  },
+  {
+   "id": "CR38",
+   "text": "38. Zhang L, Sun R, Li X, Ren C, Long Y, Tan W, Wang X, Zou K, Yang X, Wu M (2025) Predicting PROTAC-targeted degradation and designing androgen receptor degraders with AiPROTAC. bioRxiv: 2025.2002. 2026.640266",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. UniProt C UniProt: the universal protein knowledgebase in 2023 Nucleic Acids Res 2023 51 D523 D531 10.1093/nar/gkac1052 PMC9825514 36408920 UniProt C (2023) UniProt: the universal protein knowledgebase in 2023. Nucleic Acids Res 51:D523–D531. 10.1093/nar/gkac1052 PMC9825514 36408920",
+   "doi": "10.1093/nar/gkac1052"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Lin Z Akin H Rao R Hie B Zhu Z Lu W Smetanin N Verkuil R Kabeli O Shmueli Y Evolutionary-scale prediction of atomic-level protein structure with a language model Science 2023 379 1123 1130 10.1126/science.ade2574 36927031 Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, Smetanin N, Verkuil R, Kabeli O, Shmueli Y (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379:1123–1130 10.1126/science.ade2574 36927031",
+   "doi": "10.1126/science.ade2574"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Chen X Li S Liu R Shi B Liu J Wu J Xu K Molecular graph contrastive learning with line graph Pattern Recognit 2025 10.1016/j.patcog.2025.111380 Chen X, Li S, Liu R, Shi B, Liu J, Wu J, Xu K (2025) Molecular graph contrastive learning with line graph. Pattern Recognit. 10.1016/j.patcog.2025.111380",
+   "doi": "10.1016/j.patcog.2025.111380"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Lakshminarayanan B, Pritzel A, Blundell C (2017) Simple and scalable predictive uncertainty estimation using deep ensembles. Adv Neural Inf Process Syst 30",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Kendall A, Gal Y (2017) What uncertainties do we need in bayesian deep learning for computer vision? Adv Neural Inf Process Syst 30",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Chan M Molina M Metzler C Estimating epistemic and aleatoric uncertainty with a single model Adv Neural Inf Process Syst 2024 37 109845 109870 10.52202/079017-3485 Chan M, Molina M, Metzler C (2024) Estimating epistemic and aleatoric uncertainty with a single model. Adv Neural Inf Process Syst 37:109845–109870",
+   "doi": "10.52202/079017-3485"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Egele R, Maulik R, Raghavan K, Lusch B, Guyon I, Balaprakash P (2022) Autodeuq: Automated deep ensemble with uncertainty quantification2022 26th International conference on pattern recognition (ICPR) IEEE, pp. 1908–1914.",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Akiba T, Sano S, Yanase T, Ohta T, Koyama M (2019) Optuna: A next-generation hyperparameter optimization frameworkProceedings of the 25th ACM SIGKDD international conference on knowledge discovery & data mining, pp. 2623–2631.",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Gal Y, Ghahramani Z (2016) Dropout as a bayesian approximation: Representing model uncertainty in deep learninginternational conference on machine learning PMLR, pp. 1050–1059.",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Gal Y, Hron J, Kendall A (2017) Concrete dropout. Adv Neural Inf Process Syst 30",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Sensoy M, Kaplan L, Kandemir M (2018) Evidential deep learning to quantify classification uncertainty. Adv Neural Inf Process Syst 31",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Minderer M Djolonga J Romijnders R Hubis F Zhai X Houlsby N Tran D Lucic M Revisiting the calibration of modern neural networks Adv Neural Inf Process Syst 2021 34 15682 15694 Minderer M, Djolonga J, Romijnders R, Hubis F, Zhai X, Houlsby N, Tran D, Lucic M (2021) Revisiting the calibration of modern neural networks. Adv Neural Inf Process Syst 34:15682–15694",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Wang C (2023) Calibration in deep learning: a survey of the state-of-the-art. arXiv preprint arXiv:230801222",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Niculescu-Mizil A, Caruana R (2005) Predicting good probabilities with supervised learningProceedings of the 22nd international conference on Machine learning, pp. 625–632.",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Guo C, Pleiss G, Sun Y, Weinberger KQ (2017) On calibration of modern neural networksInternational conference on machine learning PMLR, pp. 1321–1330.",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Peng S Zhang Q Tian H Zhang J Deng J Qi H Wu D Du T Zhang K Ge J Discovery and optimization of potent PROTAC degraders of phosphoinositide 3-kinase with significant in vivo anticancer efficacy J Med Chem 2025 10.1021/acs.jmedchem.5c00679 40518729 Peng S, Zhang Q, Tian H, Zhang J, Deng J, Qi H, Wu D, Du T, Zhang K, Ge J (2025) Discovery and optimization of potent PROTAC degraders of phosphoinositide 3-kinase with significant in vivo anticancer efficacy. J Med Chem. 10.1021/acs.jmedchem.5c00679 40518729",
+   "doi": "10.1021/acs.jmedchem.5c00679"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Zhong Y Kim H Qian C Xie L Chen X Xiong Y Hu J Chen M Guccione E Shen Y Discovery of a potent and selective protein arginine methyltransferase 5 (PRMT5) PROTAC degrader J Med Chem 2025 68 8543 8563 10.1021/acs.jmedchem.5c00198 40232306 PMC12080994 Zhong Y, Kim H, Qian C, Xie L, Chen X, Xiong Y, Hu J, Chen M, Guccione E, Shen Y (2025) Discovery of a potent and selective protein arginine methyltransferase 5 (PRMT5) PROTAC degrader. J Med Chem 68:8543–8563 10.1021/acs.jmedchem.5c00198 PMC12080994 40232306",
+   "doi": "10.1021/acs.jmedchem.5c00198"
+  },
+  {
+   "id": "CR56",
+   "text": "56. Fan Y Ma R Njobvu KM Wang Y Ren Y Fu R Zhang C Liu F Jiang Z Rao Y Discovery of rigid linker-based IRAK4 PROTACs with improved metabolic stability for the treatment of inflammatory diseases J Med Chem 2025 68 17874 17896 10.1021/acs.jmedchem.5c01620 40814267 Fan Y, Ma R, Njobvu KM, Wang Y, Ren Y, Fu R, Zhang C, Liu F, Jiang Z, Rao Y (2025) Discovery of rigid linker-based IRAK4 PROTACs with improved metabolic stability for the treatment of inflammatory diseases. J Med Chem 68:17874–17896 10.1021/acs.jmedchem.5c01620 40814267",
+   "doi": "10.1021/acs.jmedchem.5c01620"
+  },
+  {
+   "id": "CR57",
+   "text": "57. Berman HM Westbrook J Feng Z Gilliland G Bhat TN Weissig H Shindyalov IN Bourne PE The protein data bank Nucleic Acids Res 2000 28 235 242 10.1093/nar/28.1.235 10592235 PMC102472 Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE (2000) The protein data bank. Nucleic Acids Res 28:235–242 10.1093/nar/28.1.235 PMC102472 10592235",
+   "doi": "10.1093/nar/28.1.235"
+  },
+  {
+   "id": "CR58",
+   "text": "58. Ribes S Zhang R Cropsal T Källberg A Tyrchan C Nittinger E Mercado R PROTAC-Splitter: a machine learning framework for automated identification of PROTAC substructures: S. Ribes et al J Cheminf 2026 18 30 10.1186/s13321-025-01135-9 PMC12924545 41721433 Ribes S, Zhang R, Cropsal T, Källberg A, Tyrchan C, Nittinger E, Mercado R (2026) PROTAC-Splitter: a machine learning framework for automated identification of PROTAC substructures: S. Ribes et al. J Cheminf 18:30 10.1186/s13321-025-01135-9 PMC12924545 41721433",
+   "doi": "10.1186/s13321-025-01135-9"
+  },
+  {
+   "id": "CR59",
+   "text": "59. Apprato G Bertola M Locatelli A Caron G Mauri A Ermondi G Bellerophon: an automated tool for PROTAC decomposition ACS Med Chem Lett 2026 17 1043 10.1021/acsmedchemlett.5c00769 42157828 PMC13181455 Apprato G, Bertola M, Locatelli A, Caron G, Mauri A, Ermondi G (2026) Bellerophon: an automated tool for PROTAC decomposition. ACS Med Chem Lett 17:1043 10.1021/acsmedchemlett.5c00769 PMC13181455 42157828",
+   "doi": "10.1021/acsmedchemlett.5c00769"
+  },
+  {
+   "id": "CR60",
+   "text": "60. Li Z Chen S Jhong J-H Pang Y Huang K-Y Li S Lee T-Y UbiNet 2.0: a verified, classified, annotated and updated database of E3 ubiquitin ligase–substrate interactions Database. 2021 2021 baab010 10.1093/database/baab010 33693667 PMC7947570 Li Z, Chen S, Jhong J-H, Pang Y, Huang K-Y, Li S, Lee T-Y (2021) UbiNet 2.0: a verified, classified, annotated and updated database of E3 ubiquitin ligase–substrate interactions. Database. 2021:baab010 10.1093/database/baab010 PMC7947570 33693667",
+   "doi": "10.1093/database/baab010"
+  },
+  {
+   "id": "CR61",
+   "text": "61. Paik H Oh C Hussain S Seo S Park SW Ko TL Lee A ELiAH: the atlas of E3 ligases in human tissues for targeted protein degradation with reduced off-target effect Database 2024 2024 baae111 10.1093/database/baae111 39395186 PMC11470751 Paik H, Oh C, Hussain S, Seo S, Park SW, Ko TL, Lee A (2024) ELiAH: the atlas of E3 ligases in human tissues for targeted protein degradation with reduced off-target effect. Database 2024:baae111 10.1093/database/baae111 PMC11470751 39395186",
+   "doi": "10.1093/database/baae111"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1338_CR1",
+   "doi": "10.1016/s0140-6736(20)30164-1",
+   "author": "PL Bedard",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Bedard PL, Hyman DM, Davids MS, Siu LL (2020) Small molecules, big impact: 20 years of targeted therapy in oncology. Lancet 395:1078–1088"
+  },
+  {
+   "n": 2,
+   "key": "1338_CR2",
+   "doi": "10.1002/mco2.181",
+   "author": "GH Liu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Liu GH, Chen T, Zhang X, Ma XL, Shi HS (2022) Small molecule inhibitors targeting the cancers. MedComm 3:e181"
+  },
+  {
+   "n": 3,
+   "key": "1338_CR3",
+   "doi": "10.1038/s41392-021-00572-w",
+   "author": "L Zhong",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Zhong L, Li Y, Xiong L, Wang W, Wu M, Yuan T, Yang W, Tian C, Miao Z, Wang T et al (2021) Small molecules in targeted cancer therapy: advances, challenges, and future perspectives. Signal Transduct Target Ther 6:201. https://doi.org/10.1038/s41392-021-00572-w"
+  },
+  {
+   "n": 4,
+   "key": "1338_CR4",
+   "doi": "10.3389/fddsv.2023.1314077",
+   "author": "MWY Southey",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Southey MWY, Brunavs M (2023) Introduction to small molecule drug discovery and preclinical development. Front Drug Discov. https://doi.org/10.3389/fddsv.2023.1314077"
+  },
+  {
+   "n": 5,
+   "key": "1338_CR5",
+   "doi": "10.7150/ijbs.83026",
+   "author": "Y Lu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lu Y, Yang Y, Zhu G, Zeng H, Fan Y, Guo F, Xu D, Wang B, Chen D, Ge G (2023) Emerging pharmacotherapeutic strategies to overcome undruggable proteins in cancer. Int J Biol Sci 19:3360–3382. https://doi.org/10.7150/ijbs.83026"
+  },
+  {
+   "n": 6,
+   "key": "1338_CR6",
+   "doi": "10.1038/s41392-023-01589-z",
+   "author": "X Xie",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Xie X, Yu T, Li X, Zhang N, Foster LJ, Peng C, Huang W, He G (2023) Recent advances in targeting the “undruggable” proteins: from drug discovery to clinical trials. Signal Transduct Target Ther 8:335. https://doi.org/10.1038/s41392-023-01589-z"
+  },
+  {
+   "n": 7,
+   "key": "1338_CR7",
+   "doi": "10.1038/nrc.2017.36",
+   "author": "CV Dang",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Dang CV, Reddy EP, Shokat KM, Soucek L (2017) Drugging the “undruggable” cancer targets. Nat Rev Cancer 17:502–508. https://doi.org/10.1038/nrc.2017.36"
+  },
+  {
+   "n": 8,
+   "key": "1338_CR8",
+   "doi": "10.1073/pnas.141230798",
+   "author": "KM Sakamoto",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Sakamoto KM, Kim KB, Kumagai A, Mercurio F, Crews CM, Deshaies RJ (2001) Protacs: chimeric molecules that target proteins to the Skp1–Cullin–F box complex for ubiquitination and degradation. Proc Natl Acad Sci U S A 98:8554–8559"
+  },
+  {
+   "n": 9,
+   "key": "1338_CR9",
+   "doi": "10.1016/j.bmcl.2008.07.114",
+   "author": "AR Schneekloth",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Schneekloth AR, Pucheault M, Tae HS, Crews CM (2008) Targeted intracellular protein degradation induced by a small molecule: en route to chemical proteomics. Bioorg Med Chem Lett 18:5904–5908"
+  },
+  {
+   "n": 10,
+   "key": "1338_CR10",
+   "doi": "10.1016/j.cell.2019.11.031",
+   "author": "GM Burslem",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Burslem GM, Crews CM (2020) Proteolysis-targeting chimeras as therapeutics and tools for biological discovery. Cell 181:102–114. https://doi.org/10.1016/j.cell.2019.11.031"
+  },
+  {
+   "n": 11,
+   "key": "1338_CR11",
+   "doi": "10.1038/s41573-021-00371-6",
+   "author": "M Békés",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Békés M, Langley DR, Crews CM (2022) PROTAC targeted protein degraders: the past is prologue. Nat Rev Drug Discov 21:181–200"
+  },
+  {
+   "n": 12,
+   "key": "1338_CR12",
+   "doi": "10.1186/s43556-022-00112-0",
+   "author": "Z Liu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Liu Z, Hu M, Yang Y, Du C, Zhou H, Liu C, Chen Y, Fan L, Ma H, Gong Y (2022) An overview of PROTACs: a promising drug discovery paradigm. Mol Biomed 3:46"
+  },
+  {
+   "n": 13,
+   "key": "1338_CR13",
+   "doi": "10.1016/j.cbpa.2019.02.022",
+   "author": "S-L Paiva",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Paiva S-L, Crews CM (2019) Targeted protein degradation: elements of PROTAC design. Curr Opin Chem Biol 50:111–119"
+  },
+  {
+   "n": 14,
+   "key": "1338_CR14",
+   "doi": "10.37349/etat.2020.00018",
+   "author": "RI Troup",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Troup RI, Fallan C, Baud MG (2020) Current strategies for the design of PROTAC linkers: a critical review. Explor Target Anti-Tumor Ther 1:273"
+  },
+  {
+   "n": 15,
+   "key": "1338_CR15",
+   "doi": "10.1021/acs.jcim.0c00589",
+   "author": "D Zaidman",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Zaidman D, Prilusky J, London N (2020) PRosettaC: Rosetta based modeling of PROTAC mediated ternary complexes. J Chem Inf Model 60:4894–4903. https://doi.org/10.1021/acs.jcim.0c00589"
+  },
+  {
+   "n": 16,
+   "key": "1338_CR16",
+   "doi": "10.1021/acs.jmedchem.1c01576",
+   "author": "G Weng",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Weng G, Li D, Kang Y, Hou T (2021) Integrative modeling of PROTAC-mediated ternary complexes. J Med Chem 64:16271–16281"
+  },
+  {
+   "n": 17,
+   "key": "1338_CR17",
+   "doi": "10.1021/jacs.2c09387",
+   "author": "M Ignatov",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ignatov M, Jindal A, Kotelnikov S, Beglov D, Posternak G, Tang X, Maisonneuve P, Poda G, Batey RA, Sicheri F et al (2023) High accuracy prediction of PROTAC complex structures. J Am Chem Soc 145:7123–7135. https://doi.org/10.1021/jacs.2c09387"
+  },
+  {
+   "n": 18,
+   "key": "1338_CR18",
+   "doi": "",
+   "author": "A Rao",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Rao A, Tunjic TM, Brunsteiner M, Müller M, Fooladi H, Gasbarri C, Weber N (2023) Bayesian optimization for ternary complex prediction (BOTCP). Artif Intell Life Sci 3:100072"
+  },
+  {
+   "n": 19,
+   "key": "1338_CR19",
+   "doi": "10.1038/s41598-024-83558-2",
+   "author": "SY Ugurlu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ugurlu SY, McDonald D, Enisoglu R, Zhu Z, He S (2025) MEGA PROTAC, MEGA DOCK-based PROTAC mediated ternary complex formation pipeline with sequential filtering and rank aggregation. Sci Rep 15:5545. https://doi.org/10.1038/s41598-024-83558-2"
+  },
+  {
+   "n": 20,
+   "key": "1338_CR20",
+   "doi": "",
+   "author": "BG As",
+   "year": "2024",
+   "title": "",
+   "unstructured": "As BG, Agrawal D, Kulkarni NM, Vetrivel R, Gurram K (2024) PROTAC-design-evaluator (PRODE): an advanced method for in-silico PROTAC design. ACS Omega 9:12611"
+  },
+  {
+   "n": 21,
+   "key": "1338_CR21",
+   "doi": "10.1021/acs.jcim.0c00897",
+   "author": "ML Drummond",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Drummond ML, Henry A, Li H, Williams CI (2020) Improved accuracy for modeling PROTAC-mediated ternary complex formation and targeted protein degradation via new in silico methodologies. J Chem Inf Model 60:5234–5254"
+  },
+  {
+   "n": 22,
+   "key": "1338_CR22",
+   "doi": "10.1021/acsmedchemlett.3c00362",
+   "author": "P Rossetti",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Rossetti P, Apprato G, Caron G, Ermondi G, Rossi Sebastiano M (2024) DegraderTCM: a computationally sparing approach for predicting ternary degradation complexes. ACS Med Chem Lett 15:45–53"
+  },
+  {
+   "n": 23,
+   "key": "1338_CR23",
+   "doi": "10.1021/acs.jctc.1c00810",
+   "author": "Y Yang",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Yang Y, Yao K, Repasky MP, Leswing K, Abel R, Shoichet BK, Jerome SV (2021) Efficient exploration of chemical space with docking and deep learning. J Chem Theory Comput 17:7106–7119"
+  },
+  {
+   "n": 24,
+   "key": "1338_CR24",
+   "doi": "10.1021/acs.jcim.2c01471",
+   "author": "CN Cavasotto",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Cavasotto CN, Di Filippo JI (2023) The impact of supervised learning methods in ultralarge high-throughput docking. J Chem Inf Model 63:2267–2280"
+  },
+  {
+   "n": 25,
+   "key": "1338_CR25",
+   "doi": "10.1093/nar/gkae768",
+   "author": "J Ge",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ge J, Li S, Weng G, Wang H, Fang M, Sun H, Deng Y, Hsieh CY, Li D, Hou T (2025) PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters. Nucleic Acids Res 53:D1510–D1515. https://doi.org/10.1093/nar/gkae768"
+  },
+  {
+   "n": 26,
+   "key": "1338_CR26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nir London JP. PROTACpedia - Main. https://protacpedia.weizmann.ac.il/ptcb/main. Accessed 1 May 2025"
+  },
+  {
+   "n": 27,
+   "key": "1338_CR27",
+   "doi": "10.1039/d4dd00177j",
+   "author": "Y Gharbi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Gharbi Y, Mercado R (2024) A comprehensive review of emerging approaches in machine learning for de novo PROTAC design. Digit Discov. https://doi.org/10.1039/d4dd00177j"
+  },
+  {
+   "n": 28,
+   "key": "1338_CR28",
+   "doi": "10.1016/j.tips.2024.10.006",
+   "author": "J Ge",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ge J, Hsieh C-Y, Fang M, Sun H, Hou T (2024) Development of PROTACs using computational approaches. Trends Pharmacol Sci. https://doi.org/10.1016/j.tips.2024.10.006"
+  },
+  {
+   "n": 29,
+   "key": "1338_CR29",
+   "doi": "10.1021/acs.jcim.2c01287",
+   "author": "CT Kao",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kao CT, Lin CT, Chou CL, Lin CC (2023) Fragment linker prediction using the deep encoder-decoder network for PROTACs drug design. J Chem Inf Model 63:2918–2927. https://doi.org/10.1021/acs.jcim.2c01287"
+  },
+  {
+   "n": 30,
+   "key": "1338_CR30",
+   "doi": "10.1038/s42256-022-00527-y",
+   "author": "S Zheng",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zheng S, Tan Y, Wang Z, Li C, Zhang Z, Sang X, Chen H, Yang Y (2022) Accelerated rational PROTAC design via deep learning and molecular simulations. Nat Mach Intell 4:739–748. https://doi.org/10.1038/s42256-022-00527-y"
+  },
+  {
+   "n": 31,
+   "key": "1338_CR31",
+   "doi": "",
+   "author": "J Ho",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. Adv Neural Inf Process Syst 33:6840–6851"
+  },
+  {
+   "n": 32,
+   "key": "1338_CR32",
+   "doi": "10.1093/bib/bbae358",
+   "author": "F Li",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Li F, Hu Q, Zhou Y, Yang H, Bai F (2024) DiffPROTACs is a deep learning-based generator for proteolysis targeting chimeras. Brief Bioinform. https://doi.org/10.1093/bib/bbae358"
+  },
+  {
+   "n": 33,
+   "key": "1338_CR33",
+   "doi": "10.1038/s41467-022-34807-3",
+   "author": "F Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Li F, Hu Q, Zhang X, Sun R, Liu Z, Wu S, Tian S, Ma X, Dai Z, Yang X et al (2022) DeepPROTACs is a deep learning-based targeted degradation predictor for PROTACs. Nat Commun 13:7133. https://doi.org/10.1038/s41467-022-34807-3"
+  },
+  {
+   "n": 34,
+   "key": "1338_CR34",
+   "doi": "10.1016/j.ailsci.2024.100104",
+   "author": "S Ribes",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ribes S, Nittinger E, Tyrchan C, Mercado R (2024) Modeling PROTAC degradation activity with machine learning. Artif Intel Life Sci. https://doi.org/10.1016/j.ailsci.2024.100104"
+  },
+  {
+   "n": 35,
+   "key": "1338_CR35",
+   "doi": "10.1093/bib/bbae654",
+   "author": "L Cai",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Cai L, Yue G, Chen Y, Wang L, Yao X, Zou Q, Fu X, Cao D (2024) ET-PROTACs: modeling ternary complex interactions using cross-modal learning and ternary attention for accurate PROTAC-induced degradation prediction. Brief Bioinform. https://doi.org/10.1093/bib/bbae654"
+  },
+  {
+   "n": 36,
+   "key": "1338_CR36",
+   "doi": "10.1002/advs.202508138",
+   "author": "Z Chen",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Chen Z, Gu C, Tan S, Wang X, Li Y, He M, Lu R, Sun S, Hsieh CY, Yao X et al (2025) Interpretable PROTAC degradation prediction with structure-informed deep ternary attention framework. Adv Sci (Weinh) 12:e08138. https://doi.org/10.1002/advs.202508138"
+  },
+  {
+   "n": 37,
+   "key": "1338_CR37",
+   "doi": "10.1093/bioinformatics/btaf191",
+   "author": "J Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Liu J, Roy MJ, Isbel L, Li F (2025) Accurate PROTAC-targeted degradation prediction with DegradeMaster. Bioinformatics 41:i342–i351"
+  },
+  {
+   "n": 38,
+   "key": "1338_CR38",
+   "doi": "10.1101/2025.02.26.640266",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang L, Sun R, Li X, Ren C, Long Y, Tan W, Wang X, Zou K, Yang X, Wu M (2025) Predicting PROTAC-targeted degradation and designing androgen receptor degraders with AiPROTAC. bioRxiv: 2025.2002. 2026.640266"
+  },
+  {
+   "n": 39,
+   "key": "1338_CR39",
+   "doi": "10.1093/nar/gkac1052",
+   "author": "UniProt C",
+   "year": "2023",
+   "title": "",
+   "unstructured": "UniProt C (2023) UniProt: the universal protein knowledgebase in 2023. Nucleic Acids Res 51:D523–D531. https://doi.org/10.1093/nar/gkac1052"
+  },
+  {
+   "n": 40,
+   "key": "1338_CR40",
+   "doi": "10.1126/science.ade2574",
+   "author": "Z Lin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, Smetanin N, Verkuil R, Kabeli O, Shmueli Y (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379:1123–1130"
+  },
+  {
+   "n": 41,
+   "key": "1338_CR41",
+   "doi": "10.1016/j.patcog.2025.111380",
+   "author": "X Chen",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Chen X, Li S, Liu R, Shi B, Liu J, Wu J, Xu K (2025) Molecular graph contrastive learning with line graph. Pattern Recognit. https://doi.org/10.1016/j.patcog.2025.111380"
+  },
+  {
+   "n": 42,
+   "key": "1338_CR42",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lakshminarayanan B, Pritzel A, Blundell C (2017) Simple and scalable predictive uncertainty estimation using deep ensembles. Adv Neural Inf Process Syst 30"
+  },
+  {
+   "n": 43,
+   "key": "1338_CR43",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kendall A, Gal Y (2017) What uncertainties do we need in bayesian deep learning for computer vision? Adv Neural Inf Process Syst 30"
+  },
+  {
+   "n": 44,
+   "key": "1338_CR44",
+   "doi": "10.52202/079017-3485",
+   "author": "M Chan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chan M, Molina M, Metzler C (2024) Estimating epistemic and aleatoric uncertainty with a single model. Adv Neural Inf Process Syst 37:109845–109870"
+  },
+  {
+   "n": 45,
+   "key": "1338_CR45",
+   "doi": "10.1109/icpr56361.2022.9956231",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Egele R, Maulik R, Raghavan K, Lusch B, Guyon I, Balaprakash P (2022) Autodeuq: Automated deep ensemble with uncertainty quantification2022 26th International conference on pattern recognition (ICPR) IEEE, pp. 1908–1914."
+  },
+  {
+   "n": 46,
+   "key": "1338_CR46",
+   "doi": "10.1145/3292500.3330701",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Akiba T, Sano S, Yanase T, Ohta T, Koyama M (2019) Optuna: A next-generation hyperparameter optimization frameworkProceedings of the 25th ACM SIGKDD international conference on knowledge discovery & data mining, pp. 2623–2631."
+  },
+  {
+   "n": 47,
+   "key": "1338_CR47",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gal Y, Ghahramani Z (2016) Dropout as a bayesian approximation: Representing model uncertainty in deep learninginternational conference on machine learning PMLR, pp. 1050–1059."
+  },
+  {
+   "n": 48,
+   "key": "1338_CR48",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Gal Y, Hron J, Kendall A (2017) Concrete dropout. Adv Neural Inf Process Syst 30"
+  },
+  {
+   "n": 49,
+   "key": "1338_CR49",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sensoy M, Kaplan L, Kandemir M (2018) Evidential deep learning to quantify classification uncertainty. Adv Neural Inf Process Syst 31"
+  },
+  {
+   "n": 50,
+   "key": "1338_CR50",
+   "doi": "",
+   "author": "M Minderer",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Minderer M, Djolonga J, Romijnders R, Hubis F, Zhai X, Houlsby N, Tran D, Lucic M (2021) Revisiting the calibration of modern neural networks. Adv Neural Inf Process Syst 34:15682–15694"
+  },
+  {
+   "n": 51,
+   "key": "1338_CR51",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wang C (2023) Calibration in deep learning: a survey of the state-of-the-art. arXiv preprint arXiv:230801222"
+  },
+  {
+   "n": 52,
+   "key": "1338_CR52",
+   "doi": "10.1145/1102351.1102430",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Niculescu-Mizil A, Caruana R (2005) Predicting good probabilities with supervised learningProceedings of the 22nd international conference on Machine learning, pp. 625–632."
+  },
+  {
+   "n": 53,
+   "key": "1338_CR53",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Guo C, Pleiss G, Sun Y, Weinberger KQ (2017) On calibration of modern neural networksInternational conference on machine learning PMLR, pp. 1321–1330."
+  },
+  {
+   "n": 54,
+   "key": "1338_CR54",
+   "doi": "10.1021/acs.jmedchem.5c00679",
+   "author": "S Peng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Peng S, Zhang Q, Tian H, Zhang J, Deng J, Qi H, Wu D, Du T, Zhang K, Ge J (2025) Discovery and optimization of potent PROTAC degraders of phosphoinositide 3-kinase with significant in vivo anticancer efficacy. J Med Chem. https://doi.org/10.1021/acs.jmedchem.5c00679"
+  },
+  {
+   "n": 55,
+   "key": "1338_CR55",
+   "doi": "10.1021/acs.jmedchem.5c00198",
+   "author": "Y Zhong",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zhong Y, Kim H, Qian C, Xie L, Chen X, Xiong Y, Hu J, Chen M, Guccione E, Shen Y (2025) Discovery of a potent and selective protein arginine methyltransferase 5 (PRMT5) PROTAC degrader. J Med Chem 68:8543–8563"
+  },
+  {
+   "n": 56,
+   "key": "1338_CR56",
+   "doi": "10.1021/acs.jmedchem.5c01620",
+   "author": "Y Fan",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Fan Y, Ma R, Njobvu KM, Wang Y, Ren Y, Fu R, Zhang C, Liu F, Jiang Z, Rao Y (2025) Discovery of rigid linker-based IRAK4 PROTACs with improved metabolic stability for the treatment of inflammatory diseases. J Med Chem 68:17874–17896"
+  },
+  {
+   "n": 57,
+   "key": "1338_CR57",
+   "doi": "10.1093/nar/28.1.235",
+   "author": "HM Berman",
+   "year": "2000",
+   "title": "",
+   "unstructured": "Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE (2000) The protein data bank. Nucleic Acids Res 28:235–242"
+  },
+  {
+   "n": 58,
+   "key": "1338_CR58",
+   "doi": "10.1186/s13321-025-01135-9",
+   "author": "S Ribes",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Ribes S, Zhang R, Cropsal T, Källberg A, Tyrchan C, Nittinger E, Mercado R (2026) PROTAC-Splitter: a machine learning framework for automated identification of PROTAC substructures: S. Ribes et al. J Cheminf 18:30"
+  },
+  {
+   "n": 59,
+   "key": "1338_CR59",
+   "doi": "10.1021/acsmedchemlett.5c00769",
+   "author": "G Apprato",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Apprato G, Bertola M, Locatelli A, Caron G, Mauri A, Ermondi G (2026) Bellerophon: an automated tool for PROTAC decomposition. ACS Med Chem Lett 17:1043"
+  },
+  {
+   "n": 60,
+   "key": "1338_CR60",
+   "doi": "10.1093/database/baab010",
+   "author": "Z Li",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Li Z, Chen S, Jhong J-H, Pang Y, Huang K-Y, Li S, Lee T-Y (2021) UbiNet 2.0: a verified, classified, annotated and updated database of E3 ubiquitin ligase–substrate interactions. Database. 2021:baab010"
+  },
+  {
+   "n": 61,
+   "key": "1338_CR61",
+   "doi": "10.1093/database/baae111",
+   "author": "H Paik",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Paik H, Oh C, Hussain S, Seo S, Park SW, Ko TL, Lee A (2024) ELiAH: the atlas of E3 ligases in human tissues for targeted protein degradation with reduced off-target effect. Database 2024:baae111"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2130479394",
+   "doi": "10.1093/nar/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Helen Miriam Berman",
+    "John Westbrook",
+    "Zukang Feng",
+    "Gary L. Gilliland",
+    "Talapady N. Bhat",
+    "H Weissig",
+    "I N Shindyalov",
+    "P E Bourne"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2626967530",
+   "doi": "10.48550/arxiv.1706.04599",
+   "title": "On Calibration of Modern Neural Networks",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Chuan Guo",
+    "Geoff Pleiss",
+    "Yu Sun",
+    "Kilian Q. Weinberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2949676527",
+   "doi": "10.1145/3292500.3330701",
+   "title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Takuya Akiba",
+    "Shotaro Sano",
+    "Toshihiko Yanase",
+    "Takeru Ohta",
+    "Masanori Koyama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W582134693",
+   "doi": "10.48550/arxiv.1506.02142",
+   "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yarin Gal",
+    "Zoubin Ghahramani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309506674",
+   "doi": "10.1093/nar/gkac1052",
+   "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alex G. Bateman",
+    "Maria Jesus Martin",
+    "Sandra E. Orchard",
+    "Michele Magrane",
+    "Shadab Ahmad",
+    "Emanuele Alpi",
+    "Emily Bowler-Barnett",
+    "Ramona Britto",
+    "Hema Bye‐A‐Jee",
+    "Austra Cukura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327550249",
+   "doi": "10.1126/science.ade2574",
+   "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zeming Lin",
+    "Halil Akin",
+    "Roshan Rao",
+    "Brian L. Hie",
+    "Zhongkai Zhu",
+    "Wenting Lu",
+    "Nikita Smetanin",
+    "Robert Verkuil",
+    "Ori Kabeli",
+    "Yaniv Shmueli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205379795",
+   "doi": "10.1038/s41573-021-00371-6",
+   "title": "PROTAC targeted protein degraders: the past is prologue",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Miklós Békés",
+    "David R. Langley",
+    "Craig M. Crews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2098824882",
+   "doi": "10.1145/1102351.1102430",
+   "title": "Predicting good probabilities with supervised learning",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexandru Niculescu-Mizil",
+    "Rich Caruana"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151683271",
+   "doi": "10.1073/pnas.141230798",
+   "title": "Protacs: Chimeric molecules that target proteins to the Skp1–Cullin–F box complex for ubiquitination and degradation",
+   "year": 2001,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kathleen M. Sakamoto",
+    "Kyung Bo Kim",
+    "Akiko Kumagai",
+    "Frank Mercurio",
+    "Craig M. Crews",
+    "Raymond J. Deshaies"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806471870",
+   "doi": "10.48550/arxiv.1806.01768",
+   "title": "Evidential Deep Learning to Quantify Classification Uncertainty",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Murat Şensoy",
+    "Lance M. Kaplan",
+    "Melih Kandemir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3165143074",
+   "doi": "10.1038/s41392-021-00572-w",
+   "title": "Small molecules in targeted cancer therapy: advances, challenges, and future perspectives",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei Zhong",
+    "Yueshan Li",
+    "Liang Xiong",
+    "Wenjing Wang",
+    "Ming Wu",
+    "Ting Yuan",
+    "Wei Min Yang",
+    "Chenyu Tian",
+    "Zhuang Miao",
+    "Tianqi Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3000673710",
+   "doi": "10.1016/j.cell.2019.11.031",
+   "title": "Proteolysis-Targeting Chimeras as Therapeutics and Tools for Biological Discovery",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "George M. Burslem",
+    "Craig M. Crews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2692768525",
+   "doi": "10.1038/nrc.2017.36",
+   "title": "Drugging the 'undruggable' cancer targets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chi Van Dang",
+    "E. Premkumar Reddy",
+    "Kevan M. Shokat",
+    "Laura Soucek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3170360335",
+   "doi": "10.48550/arxiv.2106.07998",
+   "title": "Revisiting the Calibration of Modern Neural Networks",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matthias Minderer",
+    "Josip Djolonga",
+    "Rob Romijnders",
+    "Frances Ann Hubis",
+    "Xiaohua Zhai",
+    "Neil Houlsby",
+    "Dustin Tran",
+    "Mario Lučić"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2083469632",
+   "doi": "10.1016/j.bmcl.2008.07.114",
+   "title": "Targeted intracellular protein degradation induced by a small molecule: En route to chemical proteomics",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ashley R. Schneekloth",
+    "Mathieu Pucheault",
+    "Hyun Seop Tae",
+    "Craig M. Crews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013446577",
+   "doi": "10.1016/s0140-6736(20)30164-1",
+   "title": "Small molecules, big impact: 20 years of targeted therapy in oncology",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Philippe Lucien Bedard",
+    "David Michael Hyman",
+    "Matthew Steven Davids",
+    "Lillian L. Siu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2936661052",
+   "doi": "10.1016/j.cbpa.2019.02.022",
+   "title": "Targeted protein degradation: elements of PROTAC design",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stacey-Lynn Paiva",
+    "Craig M. Crews"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135642867",
+   "doi": "10.1021/acs.jctc.1c00810",
+   "title": "Efficient Exploration of Chemical Space with Docking and Deep Learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yang Ying",
+    "Kun Yao",
+    "Matthew P. Repasky",
+    "Karl Leswing",
+    "Robert Abel",
+    "Brian K. Shoichet",
+    "Steven V. Jerome"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386446579",
+   "doi": "10.1038/s41392-023-01589-z",
+   "title": "Recent advances in targeting the “undruggable” proteins: from drug discovery to clinical trials",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xin Xie",
+    "Tingting Yu",
+    "Xiang Li",
+    "Nan Zhang",
+    "Leonard J. Foster",
+    "Cheng Yun Peng",
+    "Wei Huang",
+    "Gu He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093395956",
+   "doi": "10.37349/etat.2020.00018",
+   "title": "Current strategies for the design of PROTAC linkers: a critical review",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Robert I. Troup",
+    "Charlene Fallan",
+    "Matthias G. J. Baud"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312064763",
+   "doi": "10.1186/s43556-022-00112-0",
+   "title": "An overview of PROTACs: a promising drug discovery paradigm",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liu Zi",
+    "Mingxing Hu",
+    "Yang Yu",
+    "Chenghao Du",
+    "Haoxuan Zhou",
+    "Chengyali Liu",
+    "Yuanwei Chen",
+    "Lei Fan",
+    "Hongqun Ma",
+    "Youling Gong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4305015474",
+   "doi": "10.1002/mco2.181",
+   "title": "Small molecule inhibitors targeting the cancers",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guihong Liu",
+    "Tao Chen",
+    "Xin Zhang",
+    "Xuelei Ma",
+    "Shi H"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088870471",
+   "doi": "10.1021/acs.jcim.0c00589",
+   "title": "PRosettaC: Rosetta Based Modeling of PROTAC Mediated Ternary Complexes",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Daniel Zaidman",
+    "Jaime Prilusky",
+    "Nir London"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385965153",
+   "doi": "10.48550/arxiv.2308.01222",
+   "title": "Calibration in Deep Learning: A Survey of the State-of-the-Art",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cheng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309650743",
+   "doi": "10.1038/s41467-022-34807-3",
+   "title": "DeepPROTACs is a deep learning-based targeted degradation predictor for PROTACs",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fenglei Li",
+    "Qiaoyu Hu",
+    "Xianglei Zhang",
+    "Renhong Sun",
+    "Zhuang‐Hua Liu",
+    "Sanan Wu",
+    "Siyuan Tian",
+    "Xinyue Ma",
+    "Zhizhuo Dai",
+    "Xiaobao Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296128995",
+   "doi": "10.1038/s42256-022-00527-y",
+   "title": "Accelerated rational PROTAC design via deep learning and molecular simulations",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Shuangjia Zheng",
+    "Youhai Tan",
+    "Zhenyu Wang",
+    "Chengtao Li",
+    "Zhiqing Zhang",
+    "Xu Sang",
+    "Hongming Chen",
+    "Yuedong Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402170913",
+   "doi": "10.1093/nar/gkae768",
+   "title": "PROTAC-DB 3.0: an updated database of PROTACs with extended pharmacokinetic parameters",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jingxuan Ge",
+    "Shimeng Li",
+    "Gaoqi Weng",
+    "Huating Wang",
+    "Meijing Fang",
+    "Huiyong Sun",
+    "Yafeng Deng",
+    "Chang‐Yu Hsieh",
+    "Dan Li",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389238090",
+   "doi": "10.3389/fddsv.2023.1314077",
+   "title": "Introduction to small molecule drug discovery and preclinical development",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michelle W. Y. Southey",
+    "Michael Brunavs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088011183",
+   "doi": "10.1021/acs.jcim.0c00897",
+   "title": "Improved Accuracy for Modeling PROTAC-Mediated Ternary Complex Formation and Targeted Protein Degradation via New In Silico Methodologies",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michael L. Drummond",
+    "Andrew Henry",
+    "Huifang Li",
+    "Chris Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3211270181",
+   "doi": "10.1021/acs.jmedchem.1c01576",
+   "title": "Integrative Modeling of PROTAC-Mediated Ternary Complexes",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gaoqi Weng",
+    "Dan Li",
+    "Yu Kang",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3209285784",
+   "doi": "10.1109/icpr56361.2022.9956231",
+   "title": "AutoDEUQ: Automated Deep Ensemble with Uncertainty Quantification",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Romain Égelé",
+    "Romit Maulik",
+    "Krishnan Raghavan",
+    "Bethany Lusch",
+    "Isabelle Guyon",
+    "Prasanna Balaprakash"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404527592",
+   "doi": "10.1016/j.tips.2024.10.006",
+   "title": "Development of PROTACs using computational approaches",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jingxuan Ge",
+    "Chang‐Yu Hsieh",
+    "Meijing Fang",
+    "Huiyong Sun",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401338728",
+   "doi": "10.1093/bib/bbae358",
+   "title": "DiffPROTACs is a deep learning-based generator for proteolysis targeting chimeras",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Fenglei Li",
+    "Qiaoyu Hu",
+    "Yongqi Zhou",
+    "Hao Yang",
+    "Fang Bai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133571965",
+   "doi": "10.1093/database/baab010",
+   "title": "UbiNet 2.0: a verified, classified, annotated and updated database of E3 ubiquitin ligase–substrate interactions",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhongyan Li",
+    "Siyu Chen",
+    "Jhih-Hua Jhong",
+    "Yuxuan Pang",
+    "Kai‐Yao Huang",
+    "Shangfu Li",
+    "Tzong-Yi Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360825536",
+   "doi": "10.1021/jacs.2c09387",
+   "title": "High Accuracy Prediction of PROTAC Complex Structures",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mikhail Ignatov",
+    "Akhil Jindal",
+    "Sergei Kotelnikov",
+    "Dmitri Beglov",
+    "Ganna Posternak",
+    "Xiaojing Tang",
+    "Pierre Maisonneuve",
+    "Gennady I. Poda",
+    "Robert A. Batey",
+    "Frank Sicheri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383270596",
+   "doi": "10.7150/ijbs.83026",
+   "title": "Emerging Pharmacotherapeutic Strategies to Overcome Undruggable Proteins in Cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuqing Lu",
+    "Yuewen Yang",
+    "Guanghao Zhu",
+    "Hairong Zeng",
+    "Yi‐Ming Fan",
+    "Fujia Guo",
+    "Dongshu Xu",
+    "Boya Wang",
+    "Dapeng Chen",
+    "Guang‐Bo Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4375855261",
+   "doi": "10.1021/acs.jcim.2c01287",
+   "title": "Fragment Linker Prediction Using the Deep Encoder-Decoder Network for PROTACs Drug Design",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chien‐Ting Kao",
+    "Chieh‐Te Lin",
+    "Cheng-Li Chou",
+    "Chu‐Chung Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402926321",
+   "doi": "10.1039/d4dd00177j",
+   "title": "A comprehensive review of emerging approaches in machine learning for de novo PROTAC design",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yossra Gharbi",
+    "Rocío Mercado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400616986",
+   "doi": "10.1016/j.ailsci.2024.100104",
+   "title": "Modeling PROTAC degradation activity with machine learning",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stefano Ribes",
+    "Eva Nittinger",
+    "Christian Tyrchan",
+    "Rocío Mercado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409447363",
+   "doi": "10.1021/acs.jmedchem.5c00198",
+   "title": "Discovery of a Potent and Selective Protein Arginine Methyltransferase 5 (PRMT5) PROTAC Degrader",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yue Zhong",
+    "Huensuk Kim",
+    "Chao Qian",
+    "Ling Xie",
+    "Xian Chen",
+    "Yan Xiong",
+    "Jacqueline Hu",
+    "Matthew Chen",
+    "Ernesto Guccione",
+    "Yudao Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362736917",
+   "doi": "10.1021/acs.jcim.2c01471",
+   "title": "The Impact of Supervised Learning Methods in Ultralarge High-Throughput Docking",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Claudio N. Cavasotto",
+    "Juan I. Di Filippo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392473833",
+   "doi": "10.1021/acsomega.3c07318",
+   "title": "PROTAC-Design-Evaluator (PRODE): An Advanced Method for In-Silico PROTAC Design",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ben Geoffrey A S",
+    "Deepak Agrawal",
+    "Nagaraj M. Kulkarni",
+    "Rajappan Vetrivel",
+    "Kishan Gurram"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406289617",
+   "doi": "10.1093/bib/bbae654",
+   "title": "ET-PROTACs: modeling ternary complex interactions using cross-modal learning and ternary attention for accurate PROTAC-induced degradation prediction",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lijun Cai",
+    "Guanyu Yue",
+    "Yifan Chen",
+    "Li Wang",
+    "Xiaojun Yao",
+    "Quan Zou",
+    "Xiangzheng Fu",
+    "Dongsheng Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407566530",
+   "doi": "10.1038/s41598-024-83558-2",
+   "title": "MEGA PROTAC, MEGA DOCK-based PROTAC mediated ternary complex formation pipeline with sequential filtering and rank aggregation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sadettin Y. Ugurlu",
+    "David McDonald",
+    "Ramazan Enisoglu",
+    "Zexuan Zhu",
+    "Shan He"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406818372",
+   "doi": "10.1016/j.patcog.2025.111380",
+   "title": "Molecular graph contrastive learning with line graph",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xueyuan Chen",
+    "Shangzhe Li",
+    "Ruomei Liu",
+    "Bowen Shi",
+    "Jiaheng Liu",
+    "Junran Wu",
+    "Ke Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4366401387",
+   "doi": "10.1016/j.ailsci.2023.100072",
+   "title": "Bayesian optimization for ternary complex prediction (BOTCP)",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Arjun Rao",
+    "Tin M. Tunjic",
+    "Michael Brunsteiner",
+    "Michael G. Müller",
+    "Hosein Fooladi",
+    "Chiara Gasbarri",
+    "Noah Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403348775",
+   "doi": "10.1093/database/baae111",
+   "title": "ELiAH: the atlas of E3 ligases in human tissues for targeted protein degradation with reduced off-target effect",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hyojung Paik",
+    "Chunryong Oh",
+    "Sajid Hussain",
+    "Sangjae Seo",
+    "Soon Woo Park",
+    "Tae Lyun Ko",
+    "Ari Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411326728",
+   "doi": "10.1021/acs.jmedchem.5c00679",
+   "title": "Discovery and Optimization of Potent PROTAC Degraders of Phosphoinositide 3-Kinase with Significant in Vivo Anticancer Efficacy",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shouguo Peng",
+    "Qinghua Zhang",
+    "Hua Tian",
+    "Jingbo Zhang",
+    "Jialing Deng",
+    "Haixiang Qi",
+    "Deyu Wu",
+    "Tingting Du",
+    "Kehui Zhang",
+    "Junpu Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389663655",
+   "doi": "10.1021/acsmedchemlett.3c00362",
+   "title": "DegraderTCM: A Computationally Sparing Approach for Predicting Ternary Degradation Complexes",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Paolo Rossetti",
+    "Giulia Apprato",
+    "Giulia Caron",
+    "Giuseppe Ermondi",
+    "Matteo Rossi Sebastiano"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408084908",
+   "doi": "10.1101/2025.02.26.640266",
+   "title": "Predicting PROTAC-targeted Degradation and Designing Androgen Receptor Degraders with AiPROTAC",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Li Zhang",
+    "Renhong Sun",
+    "Xia Li",
+    "Chaowei Ren",
+    "Yahui Long",
+    "Wenjuan Tan",
+    "Xiaolong Wang",
+    "Ke Zou",
+    "Xiaobao Yang",
+    "Min Wu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415795866",
+   "doi": "10.52202/079017-3485",
+   "title": "Estimating Epistemic and Aleatoric Uncertainty with a Single Model",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Matthew Chan",
+    "María J. Molina",
+    "Christopher A. Metzler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7130658430",
+   "doi": "10.1186/s13321-025-01135-9",
+   "title": "PROTAC-Splitter: a machine learning framework for automated identification of PROTAC substructures",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Stefano Ribes",
+    "R Zhang",
+    "Télio Cropsal",
+    "Anders Källberg",
+    "Christian Tyrchan",
+    "Eva Nittinger",
+    "Rocío Mercado"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412454098",
+   "doi": "10.1093/bioinformatics/btaf191",
+   "title": "Accurate PROTAC-targeted degradation prediction with DegradeMaster",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jie Liu",
+    "Michael J. Roy",
+    "Luke Isbel",
+    "Fuyi Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414655766",
+   "doi": "10.1002/advs.202508138",
+   "title": "Interpretable PROTAC Degradation Prediction With Structure‐Informed Deep Ternary Attention Framework",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhenglu Chen",
+    "Chunbin Gu",
+    "Shuoyan Tan",
+    "Xiaorui Wang",
+    "Yuquan Li",
+    "Mutian He",
+    "Ruiqiang Lu",
+    "Shijia Sun",
+    "Chang‐Yu Hsieh",
+    "Xiaojun Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7153151931",
+   "doi": "10.1021/acsmedchemlett.5c00769",
+   "title": "Bellerophon: An Automated Tool for PROTAC Decomposition",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Giulia Apprato",
+    "Matteo Bertola",
+    "Amelia LOCATELLI",
+    "Giulia Caron",
+    "Andrea Mauri",
+    "Giuseppe Ermondi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413138002",
+   "doi": "10.1021/acs.jmedchem.5c01620",
+   "title": "Discovery of Rigid Linker-Based IRAK4 PROTACs with Improved Metabolic Stability for the Treatment of Inflammatory Diseases",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yapeng Fan",
+    "Rongxiang Ma",
+    "Kabonde Makasa Njobvu",
+    "Yifan Wang",
+    "Yichang Ren",
+    "Renquan Fu",
+    "Chen‐Yu Zhang",
+    "Feifei Liu",
+    "Zhongping Jiang",
+    "Yong Rao"
+   ]
+  }
+ ]
+}

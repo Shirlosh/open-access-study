@@ -1,0 +1,830 @@
+{
+ "doi": "10.1016/j.crmeth.2026.101609",
+ "key": "10.1016_j.crmeth.2026.101609",
+ "field": "biology",
+ "journal": "Cell Reports Methods",
+ "title": "Intravital 3-photon microscopy of leukocyte dynamics in the splenic white pulp",
+ "publication_date": "2026-09-25",
+ "authors": [
+  "Dominik Schienstock",
+  "Sapna Devi",
+  "Scott N. Mueller"
+ ],
+ "openalex_id": "https://openalex.org/W7214404889",
+ "publisher": "Elsevier BV",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13721799",
+ "words": 5675,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "bib1",
+   "text": "1 Lewis S.M. Williams A. Eisenbarth S.C. Structure and function of the immune system in the spleen Sci. Immunol. 4 2019 eaau6085 10.1126/sciimmunol.aau6085 PMC6495537 30824527",
+   "doi": "10.1126/sciimmunol.aau6085"
+  },
+  {
+   "id": "bib2",
+   "text": "2 Alexandre Y.O. Mueller S.N. Splenic stromal niches in homeostasis and immunity Nat. Rev. Immunol. 23 2023 705 719 10.1038/s41577-023-00857-x 36973361",
+   "doi": "10.1038/s41577-023-00857-x"
+  },
+  {
+   "id": "bib3",
+   "text": "3 Hickman H.D. Takeda K. Skon C.N. Murray F.R. Hensley S.E. Loomis J. Barber G.N. Bennink J.R. Yewdell J.W. Direct priming of antiviral CD8+ T cells in the peripheral interfollicular region of lymph nodes Nat. Immunol. 9 2008 155 165 10.1038/ni1557 18193049",
+   "doi": "10.1038/ni1557"
+  },
+  {
+   "id": "bib4",
+   "text": "4 Hor J.L. Whitney P.G. Zaid A. Brooks A.G. Heath W.R. Mueller S.N. Spatiotemporally Distinct Interactions with Dendritic Cell Subsets Facilitates CD4+ and CD8+ T Cell Activation to Localized Viral Infection Immunity 43 2015 554 565 10.1016/j.immuni.2015.07.020 26297566",
+   "doi": "10.1016/j.immuni.2015.07.020"
+  },
+  {
+   "id": "bib5",
+   "text": "5 Sammicheli S. Kuka M. Iannacone M. Intravital Imaging of B Cell Responses in Lymph Nodes Methods Mol. Biol. 1763 2018 63 74 10.1007/978-1-4939-7762-8_7 29476489",
+   "doi": "10.1007/978-1-4939-7762-8_7"
+  },
+  {
+   "id": "bib6",
+   "text": "6 Chauveau A. Pirgova G. Cheng H.W. De Martin A. Zhou F.Y. Wideman S. Rittscher J. Ludewig B. Arnon T.I. Visualization of T Cell Migration in the Spleen Reveals a Network of Perivascular Pathways that Guide Entry into T Zones Immunity 52 2020 794 807.e7 10.1016/j.immuni.2020.03.010 PMC7237890 32298648",
+   "doi": "10.1016/j.immuni.2020.03.010"
+  },
+  {
+   "id": "bib7",
+   "text": "7 Arnon T.I. Horton R.M. Grigorova I.L. Cyster J.G. Visualization of splenic marginal zone B-cell shuttling and follicular B-cell egress Nature 493 2013 684 688 10.1038/nature11738 PMC3561487 23263181",
+   "doi": "10.1038/nature11738"
+  },
+  {
+   "id": "bib8",
+   "text": "8 Pohl L. Wittenborn T.R. Shahrokhtash A. Kastberg K.S. Fahlquist-Hagert C. Jensen L. Pedersen S.A. Demtröder J.K. Sardella D. Pulfer A. Serial intravital microscopy reveals temporal dynamics of autoreactive germinal centers in the spleen iScience 29 2026 115340 10.1016/j.isci.2026.115340 PMC13059123 41959667",
+   "doi": "10.1016/j.isci.2026.115340"
+  },
+  {
+   "id": "bib9",
+   "text": "9 Ouzounov D.G. Wang T. Wang M. Feng D.D. Horton N.G. Cruz-Hernández J.C. Cheng Y.T. Reimer J. Tolias A.S. Nishimura N. Xu C. In vivo three-photon imaging of activity of GCaMP6-labeled neurons deep in intact mouse brain Nat. Methods 14 2017 388 390 10.1038/nmeth.4183 PMC6441362 28218900",
+   "doi": "10.1038/nmeth.4183"
+  },
+  {
+   "id": "bib10",
+   "text": "10 Wang T. Wu C. Ouzounov D.G. Gu W. Xia F. Kim M. Yang X. Warden M.R. Xu C. Quantitative analysis of 1300-nm three-photon calcium imaging in the mouse brain eLife 9 2020 e53205 10.7554/eLife.53205 PMC7028383 31999253",
+   "doi": "10.7554/elife.53205"
+  },
+  {
+   "id": "bib11",
+   "text": "11 Wang T. Xu C. Three-photon neuronal imaging in deep mouse brain Optica 7 2020 947 960 10.1364/Optica.395825",
+   "doi": "10.1364/optica.395825"
+  },
+  {
+   "id": "bib12",
+   "text": "12 Choe K. Hontani Y. Wang T. Hebert E. Ouzounov D.G. Lai K. Singh A. Béguelin W. Melnick A.M. Xu C. Intravital three-photon microscopy allows visualization over the entire depth of mouse lymph nodes Nat. Immunol. 23 2022 330 340 10.1038/s41590-021-01101-1 PMC9210714 35087231",
+   "doi": "10.1038/s41590-021-01101-1"
+  },
+  {
+   "id": "bib13",
+   "text": "13 Yildirim M. Sugihara H. So P.T.C. Sur M. Functional imaging of visual cortical layers and subplate in awake mice with optimized three-photon microscopy Nat. Commun. 10 2019 177 10.1038/s41467-018-08179-6 PMC6329792 30635577",
+   "doi": "10.1038/s41467-018-08179-6"
+  },
+  {
+   "id": "bib14",
+   "text": "14 Devi S. Alexandre Y.O. Loi J.K. Gillis R. Ghazanfari N. Creed S.J. Holz L.E. Shackleford D. Mackay L.K. Heath W.R. Adrenergic regulation of the vasculature impairs leukocyte interstitial migration and suppresses immune responses Immunity 54 2021 1219 1230.e7 10.1016/j.immuni.2021.03.025 33915109",
+   "doi": "10.1016/j.immuni.2021.03.025"
+  },
+  {
+   "id": "bib15",
+   "text": "15 Stringer C. Pachitariu M. Cellpose3: one-click image restoration for improved cellular segmentation Nat. Methods 22 2025 592 599 10.1038/s41592-025-02595-5 PMC11903308 39939718",
+   "doi": "10.1038/s41592-025-02595-5"
+  },
+  {
+   "id": "bib16",
+   "text": "16 Schienstock D. Hor J.L. Devi S. Mueller S.N. Cecelia: a multifunctional image analysis toolbox for decoding spatial cellular interactions and behaviour Nat. Commun. 16 2025 1931 10.1038/s41467-025-57193-y PMC11850795 39994207",
+   "doi": "10.1038/s41467-025-57193-y"
+  },
+  {
+   "id": "bib17",
+   "text": "17 Beaulieu D.R. Davison I.G. Kılıç K. Bifano T.G. Mertz J. Simultaneous multiplane imaging with reverberation two-photon microscopy Nat. Methods 17 2020 283 286 10.1038/s41592-019-0728-9 PMC8590882 32042186",
+   "doi": "10.1038/s41592-019-0728-9"
+  },
+  {
+   "id": "bib18",
+   "text": "18 Lämmermann T. Sixt M. Mechanical modes of 'amoeboid' cell migration Curr. Opin. Cell Biol. 21 2009 636 644 10.1016/j.ceb.2009.05.003 19523798",
+   "doi": "10.1016/j.ceb.2009.05.003"
+  },
+  {
+   "id": "bib19",
+   "text": "19 Fowell D.J. Kim M. The spatio-temporal control of effector T cell migration Nat. Rev. Immunol. 21 2021 582 596 10.1038/s41577-021-00507-0 PMC9380693 33627851",
+   "doi": "10.1038/s41577-021-00507-0"
+  },
+  {
+   "id": "bib20",
+   "text": "20 Wang J. Zhao W. Bai W. Dong D. Wang H. Qi X. Thanabalasuriar A. Ye Y. Xu T.L. Li H. PIEZO1 mediates mechanical reprogramming of neutrophils for proangiogenic specialization in the lung J. Clin. Investig. 135 2025 e183796 10.1172/JCI183796 PMC12126238 40454475",
+   "doi": "10.1172/jci183796"
+  },
+  {
+   "id": "bib21",
+   "text": "21 Crainiciuc G. Palomino-Segura M. Molina-Moreno M. Sicilia J. Aragones D.G. Li J.L.Y. Madurga R. Adrover J.M. Aroca-Crevillén A. Martin-Salamanca S. Behavioural immune landscapes of inflammation Nature 601 2022 415 421 10.1038/s41586-021-04263-y PMC10022527 34987220",
+   "doi": "10.1038/s41586-021-04263-y"
+  },
+  {
+   "id": "bib22",
+   "text": "22 Bajénoff M. Glaichenhaus N. Germain R.N. Fibroblastic reticular cells guide T lymphocyte entry into and migration within the splenic T cell zone J. Immunol. 181 2008 3947 3954 10.4049/jimmunol.181.6.3947 PMC2596721 18768849",
+   "doi": "10.4049/jimmunol.181.6.3947"
+  },
+  {
+   "id": "bib23",
+   "text": "23 Yamazaki C. Sugiyama M. Ohta T. Hemmi H. Hamada E. Sasaki I. Fukuda Y. Yano T. Nobuoka M. Hirashima T. Critical roles of a dendritic cell subset expressing a chemokine receptor, XCR1 J. Immunol. 190 2013 6071 6082 10.4049/jimmunol.1202798 23670193",
+   "doi": "10.4049/jimmunol.1202798"
+  },
+  {
+   "id": "bib24",
+   "text": "24 Ulicna K. Vallardi G. Charras G. Lowe A.R. Automated deep lineage tree analysis using a Bayesian single cell tracking approach Front. Comput. Sci. 3 2021 734559 10.1101/2020.09.10.276980",
+   "doi": "10.1101/2020.09.10.276980"
+  },
+  {
+   "id": "bib25",
+   "text": "25 Nunez-Iglesias J. Blanch A.J. Looker O. Dixon M.W. Tilley L. A new Python library to analyse skeleton images confirms malaria parasite remodelling of the red blood cell membrane skeleton PeerJ 6 2018 e4312 10.7717/peerj.4312 PMC5816961 29472997",
+   "doi": "10.7717/peerj.4312"
+  },
+  {
+   "id": "bib26",
+   "text": "26 Li P. Zhang Z. Tong Y. Foda B.M. Day B. ILEE: Algorithms and toolbox for unguided and accurate quantitative analysis of cytoskeletal images J. Cell Biol. 222 2023 e202203024 10.1083/jcb.202203024 PMC9768434 36534166",
+   "doi": "10.1083/jcb.202203024"
+  },
+  {
+   "id": "bib27",
+   "text": "27 Pachitariu M. Stringer C. Cellpose 2.0: how to train your own model Nat. Methods 19 2022 1634 1641 10.1038/s41592-022-01663-4 PMC9718665 36344832",
+   "doi": "10.1038/s41592-022-01663-4"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.crmeth.2026.101609_bib1",
+   "doi": "10.1126/sciimmunol.aau6085",
+   "author": "Lewis",
+   "year": "2019",
+   "title": "Structure and function of the immune system in the spleen",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.crmeth.2026.101609_bib2",
+   "doi": "10.1038/s41577-023-00857-x",
+   "author": "Alexandre",
+   "year": "2023",
+   "title": "Splenic stromal niches in homeostasis and immunity",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.crmeth.2026.101609_bib3",
+   "doi": "10.1038/ni1557",
+   "author": "Hickman",
+   "year": "2008",
+   "title": "Direct priming of antiviral CD8+ T cells in the peripheral interfollicular region of lymph nodes",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.crmeth.2026.101609_bib4",
+   "doi": "10.1016/j.immuni.2015.07.020",
+   "author": "Hor",
+   "year": "2015",
+   "title": "Spatiotemporally Distinct Interactions with Dendritic Cell Subsets Facilitates CD4+ and CD8+ T Cell Activation to Localized Viral Infection",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.crmeth.2026.101609_bib5",
+   "doi": "10.1007/978-1-4939-7762-8_7",
+   "author": "Sammicheli",
+   "year": "2018",
+   "title": "Intravital Imaging of B Cell Responses in Lymph Nodes",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.crmeth.2026.101609_bib6",
+   "doi": "10.1016/j.immuni.2020.03.010",
+   "author": "Chauveau",
+   "year": "2020",
+   "title": "Visualization of T Cell Migration in the Spleen Reveals a Network of Perivascular Pathways that Guide Entry into T Zones",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.crmeth.2026.101609_bib7",
+   "doi": "10.1038/nature11738",
+   "author": "Arnon",
+   "year": "2013",
+   "title": "Visualization of splenic marginal zone B-cell shuttling and follicular B-cell egress",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.crmeth.2026.101609_bib8",
+   "doi": "10.1016/j.isci.2026.115340",
+   "author": "Pohl",
+   "year": "2026",
+   "title": "Serial intravital microscopy reveals temporal dynamics of autoreactive germinal centers in the spleen",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.crmeth.2026.101609_bib9",
+   "doi": "10.1038/nmeth.4183",
+   "author": "Ouzounov",
+   "year": "2017",
+   "title": "In vivo three-photon imaging of activity of GCaMP6-labeled neurons deep in intact mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.crmeth.2026.101609_bib10",
+   "doi": "",
+   "author": "Wang",
+   "year": "2020",
+   "title": "Quantitative analysis of 1300-nm three-photon calcium imaging in the mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.crmeth.2026.101609_bib11",
+   "doi": "10.1364/optica.395825",
+   "author": "Wang",
+   "year": "2020",
+   "title": "Three-photon neuronal imaging in deep mouse brain",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.crmeth.2026.101609_bib12",
+   "doi": "10.1038/s41590-021-01101-1",
+   "author": "Choe",
+   "year": "2022",
+   "title": "Intravital three-photon microscopy allows visualization over the entire depth of mouse lymph nodes",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.crmeth.2026.101609_bib13",
+   "doi": "10.1038/s41467-018-08179-6",
+   "author": "Yildirim",
+   "year": "2019",
+   "title": "Functional imaging of visual cortical layers and subplate in awake mice with optimized three-photon microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.crmeth.2026.101609_bib14",
+   "doi": "10.1016/j.immuni.2021.03.025",
+   "author": "Devi",
+   "year": "2021",
+   "title": "Adrenergic regulation of the vasculature impairs leukocyte interstitial migration and suppresses immune responses",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.crmeth.2026.101609_bib15",
+   "doi": "10.1038/s41592-025-02595-5",
+   "author": "Stringer",
+   "year": "2025",
+   "title": "Cellpose3: one-click image restoration for improved cellular segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.crmeth.2026.101609_bib16",
+   "doi": "10.1038/s41467-025-57193-y",
+   "author": "Schienstock",
+   "year": "2025",
+   "title": "Cecelia: a multifunctional image analysis toolbox for decoding spatial cellular interactions and behaviour",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.crmeth.2026.101609_bib17",
+   "doi": "10.1038/s41592-019-0728-9",
+   "author": "Beaulieu",
+   "year": "2020",
+   "title": "Simultaneous multiplane imaging with reverberation two-photon microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.crmeth.2026.101609_bib18",
+   "doi": "10.1016/j.ceb.2009.05.003",
+   "author": "Lämmermann",
+   "year": "2009",
+   "title": "Mechanical modes of 'amoeboid' cell migration",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.crmeth.2026.101609_bib19",
+   "doi": "10.1038/s41577-021-00507-0",
+   "author": "Fowell",
+   "year": "2021",
+   "title": "The spatio-temporal control of effector T cell migration",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.crmeth.2026.101609_bib20",
+   "doi": "10.1172/jci183796",
+   "author": "Wang",
+   "year": "2025",
+   "title": "PIEZO1 mediates mechanical reprogramming of neutrophils for proangiogenic specialization in the lung",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.crmeth.2026.101609_bib21",
+   "doi": "10.1038/s41586-021-04263-y",
+   "author": "Crainiciuc",
+   "year": "2022",
+   "title": "Behavioural immune landscapes of inflammation",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.crmeth.2026.101609_bib22",
+   "doi": "10.4049/jimmunol.181.6.3947",
+   "author": "Bajénoff",
+   "year": "2008",
+   "title": "Fibroblastic reticular cells guide T lymphocyte entry into and migration within the splenic T cell zone",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.crmeth.2026.101609_bib23",
+   "doi": "10.4049/jimmunol.1202798",
+   "author": "Yamazaki",
+   "year": "2013",
+   "title": "Critical roles of a dendritic cell subset expressing a chemokine receptor, XCR1",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.crmeth.2026.101609_bib24",
+   "doi": "10.3389/fcomp.2021.734559",
+   "author": "Ulicna",
+   "year": "2021",
+   "title": "Automated deep lineage tree analysis using a Bayesian single cell tracking approach",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.crmeth.2026.101609_bib25",
+   "doi": "10.7717/peerj.4312",
+   "author": "Nunez-Iglesias",
+   "year": "2018",
+   "title": "A new Python library to analyse skeleton images confirms malaria parasite remodelling of the red blood cell membrane skeleton",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.crmeth.2026.101609_bib26",
+   "doi": "10.1083/jcb.202203024",
+   "author": "Li",
+   "year": "2023",
+   "title": "ILEE: Algorithms and toolbox for unguided and accurate quantitative analysis of cytoskeletal images",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.crmeth.2026.101609_bib27",
+   "doi": "10.1038/s41592-022-01663-4",
+   "author": "Pachitariu",
+   "year": "2022",
+   "title": "Cellpose 2.0: how to train your own model",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4308361273",
+   "doi": "10.1038/s41592-022-01663-4",
+   "title": "Cellpose 2.0: how to train your own model",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Marius Pachitariu",
+    "Carsen A. Stringer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2918621261",
+   "doi": "10.1126/sciimmunol.aau6085",
+   "title": "Structure and function of the immune system in the spleen",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Steven M. Lewis",
+    "Adam Williams",
+    "Stephanie C. Eisenbarth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1989571703",
+   "doi": "10.1016/j.ceb.2009.05.003",
+   "title": "Mechanical modes of ‘amoeboid’ cell migration",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tim Lämmermann",
+    "Michael Sixt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407415768",
+   "doi": "10.1038/s41592-025-02595-5",
+   "title": "Cellpose3: one-click image restoration for improved cellular segmentation",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Carsen A. Stringer",
+    "Marius Pachitariu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2589689453",
+   "doi": "10.1038/nmeth.4183",
+   "title": "In vivo three-photon imaging of activity of GCaMP6-labeled neurons deep in intact mouse brain",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dimitre G. Ouzounov",
+    "Tianyu Wang",
+    "Mengran Wang",
+    "Danielle D. Feng",
+    "Nicholas G. Horton",
+    "Jean C. Cruz Hernández",
+    "Yu‐Ting Cheng",
+    "Jacob Reimer",
+    "Andreas Savas Tolias",
+    "Nozomi Nishimura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1962442499",
+   "doi": "10.1016/j.immuni.2015.07.020",
+   "title": "Spatiotemporally Distinct Interactions with Dendritic Cell Subsets Facilitates CD4+ and CD8+ T Cell Activation to Localized Viral Infection",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Jyh Liang Hor",
+    "Paul G. Whitney",
+    "Ali Zaid",
+    "Andrëw G. Brööks",
+    "William R. Heath",
+    "Scott N. Mueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2101827867",
+   "doi": "10.1038/nature11738",
+   "title": "Visualization of splenic marginal zone B-cell shuttling and follicular B-cell egress",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Tal I. Arnon",
+    "Robert M. Horton",
+    "Irina Grigorova",
+    "Jason G. Cyster"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360999182",
+   "doi": "10.1038/s41577-023-00857-x",
+   "title": "Splenic stromal niches in homeostasis and immunity",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yannick O. Alexandre",
+    "Scott N. Mueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068111695",
+   "doi": "10.1038/ni1557",
+   "title": "Direct priming of antiviral CD8+ T cells in the peripheral interfollicular region of lymph nodes",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Heather D. Hickman",
+    "Kazuyo Takeda",
+    "Cara Skon-Hegg",
+    "Faith R Murray",
+    "Scott E. Hensley",
+    "Joshua S. Loomis",
+    "Glen N. Barber",
+    "Jack R. Bennink",
+    "Jonathan Wilson Yewdell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1896786295",
+   "doi": "10.4049/jimmunol.181.6.3947",
+   "title": "Fibroblastic Reticular Cells Guide T Lymphocyte Entry into and Migration within the Splenic T Cell Zone",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marc Bajénoff",
+    "Nicolas Glaichenhaus",
+    "Ronald N. Germain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3041600666",
+   "doi": "10.1364/optica.395825",
+   "title": "Three-photon neuronal imaging in deep mouse brain",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianyu Wang",
+    "Chris Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2164462649",
+   "doi": "10.4049/jimmunol.1202798",
+   "title": "Critical Roles of a Dendritic Cell Subset Expressing a Chemokine Receptor, XCR1",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chihiro Yamazaki",
+    "Masanaka Sugiyama",
+    "Tomokazu Ohta",
+    "Hiroaki Hemmi",
+    "Eri Hamada",
+    "Izumi Sasaki",
+    "Yuri Fukuda",
+    "Takahiro Yano",
+    "Mikako Nobuoka",
+    "Takeshi Hirashima"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2910162789",
+   "doi": "10.1038/s41467-018-08179-6",
+   "title": "Functional imaging of visual cortical layers and subplate in awake mice with optimized three-photon microscopy",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Murat Yıldırım",
+    "弘記 杉原",
+    "Peter T. C. So",
+    "Mriganka Sur"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3129998112",
+   "doi": "10.1038/s41577-021-00507-0",
+   "title": "The spatio-temporal control of effector T cell migration",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Deborah J. Fowell",
+    "Minsoo Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3157024497",
+   "doi": "10.1016/j.immuni.2021.03.025",
+   "title": "Adrenergic regulation of the vasculature impairs leukocyte interstitial migration and suppresses immune responses",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Sapna Devi",
+    "Yannick O. Alexandre",
+    "Joon Keit Loi",
+    "Ryan D. Gillis",
+    "Nazanin Ghazanfari",
+    "Sarah J. Creed",
+    "Lauren E. Holz",
+    "David M. Shackleford",
+    "Laura K. Mackay",
+    "William R. Heath"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3003688083",
+   "doi": "10.7554/elife.53205",
+   "title": "Quantitative analysis of 1300-nm three-photon calcium imaging in the mouse brain",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tianyu Wang",
+    "Chunyan Wu",
+    "Dimitre G. Ouzounov",
+    "Wenchao Gu",
+    "Fei Xia",
+    "Minsu Kim",
+    "Xusan Yang",
+    "Melissa R. Warden",
+    "Chris Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3207267806",
+   "doi": "10.3389/fcomp.2021.734559",
+   "title": "Automated Deep Lineage Tree Analysis Using a Bayesian Single Cell Tracking Approach",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kristina Ulicna",
+    "Giulia Vallardi",
+    "Guillaume T. Charras",
+    "Alan R. Lowe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2783924081",
+   "doi": "10.7717/peerj.4312",
+   "title": "A new Python library to analyse skeleton images confirms malaria parasite remodelling of the red blood cell membrane skeleton",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Juan Nunez-Iglesias",
+    "Adam J. Blanch",
+    "Oliver Looker",
+    "Matthew W. A. Dixon",
+    "Leann M. Tilley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4205280085",
+   "doi": "10.1038/s41586-021-04263-y",
+   "title": "Behavioural immune landscapes of inflammation",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Georgiana Crainiciuc",
+    "Miguel Palomino‐Segura",
+    "Miguel Molina-Moreno",
+    "Jon Sicilia",
+    "David G. Aragonés",
+    "Jackson Liang Yao Li",
+    "Rodrigo Madurga",
+    "José M. Adrover",
+    "Alejandra Aroca-Crevillén",
+    "Sandra Martín-Salamanca"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3004935538",
+   "doi": "10.1038/s41592-019-0728-9",
+   "title": "Simultaneous multiplane imaging with reverberation two-photon microscopy",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Devin R. Beaulieu",
+    "Ian G. Davison",
+    "Kıvılcım Kılıç",
+    "Thomas G. Bifano",
+    "Jerome C. Mertz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4210491269",
+   "doi": "10.1038/s41590-021-01101-1",
+   "title": "Intravital three-photon microscopy allows visualization over the entire depth of mouse lymph nodes",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kibaek Choe",
+    "Yusaku Hontani",
+    "Tianyu Wang",
+    "Eric Hebert",
+    "Dimitre G. Ouzounov",
+    "Kristine Lai",
+    "Ankur K. Singh",
+    "Wendy Béguelin",
+    "Ari M. Melnick",
+    "Chris Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410930202",
+   "doi": "10.1172/jci183796",
+   "title": "PIEZO1 mediates mechanical reprogramming of neutrophils for proangiogenic specialization in the lung",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jin Wang",
+    "Wenying Zhao",
+    "Wenjuan Bai",
+    "Dong Dong",
+    "Hui Wang",
+    "Xin Qi",
+    "Ajitha Thanabalasuriar",
+    "Youqiong Ye",
+    "Tian-le Xu",
+    "Hecheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7135035888",
+   "doi": "10.1016/j.isci.2026.115340",
+   "title": "Serial intravital microscopy reveals temporal dynamics of autoreactive germinal centers in the spleen",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Layla Pohl",
+    "Thomas Rea Wittenborn",
+    "Ali Shahrokhtash",
+    "Kristian Savstrup Kastberg",
+    "Cecilia Hagert",
+    "Lisbeth Lund Jensen",
+    "Sofie Andkær Pedersen",
+    "Julia Karen Demtröder",
+    "Donato Sardella",
+    "Alain Pulfer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013408868",
+   "doi": "10.1016/j.immuni.2020.03.010",
+   "title": "Visualization of T Cell Migration in the Spleen Reveals a Network of Perivascular Pathways that Guide Entry into T Zones",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anne Chauveau",
+    "Gabriela Pirgova",
+    "Hung‐Wei Cheng",
+    "Angelina De Martin",
+    "Felix Zhou",
+    "Sarah K. Wideman",
+    "Jens Rittscher",
+    "Burkhard Ludewig",
+    "Tal I. Arnon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407900763",
+   "doi": "10.1038/s41467-025-57193-y",
+   "title": "Cecelia: a multifunctional image analysis toolbox for decoding spatial cellular interactions and behaviour",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dominik Schienstock",
+    "Jyh Liang Hor",
+    "Sapna Devi",
+    "Scott N. Mueller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312113076",
+   "doi": "10.1083/jcb.202203024",
+   "title": "ILEE: Algorithms and toolbox for unguided and accurate quantitative analysis of cytoskeletal images",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pai Li",
+    "Ze Zhang",
+    "Yiying Tong",
+    "Bardees M. Foda",
+    "Brad Allen Day"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2790843038",
+   "doi": "10.1007/978-1-4939-7762-8_7",
+   "title": "Intravital Imaging of B Cell Responses in Lymph Nodes",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Stefano Sammicheli",
+    "Mirela Kuka",
+    "Matteo Iannacone"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1064 @@
+{
+ "doi": "10.1186/s43556-026-00538-w",
+ "key": "10.1186_s43556-026-00538-w",
+ "field": "biology",
+ "journal": "Molecular Biomedicine",
+ "title": "Generalizable cancer detection from ultra-low-pass WGS via deep contextual modeling of cfDNA sequences",
+ "publication_date": "2026-08-12",
+ "authors": [
+  "Yang Xu",
+  "Song Wang",
+  "Guofeng Sun",
+  "Yi Shen",
+  "Shuang Chang",
+  "Peng He",
+  "Shuyu Wu",
+  "Shanshan Yang",
+  "MAO Yuan",
+  "Zheng Wang",
+  "Jiaqi Liu",
+  "Tao Wang",
+  "Bingzhong Zhang",
+  "Kuirong Jiang",
+  "Jierong Chen",
+  "Hairong Huang",
+  "Junjie Peng",
+  "Xiaomeng Xia",
+  "Yumei Wu",
+  "Ming Wang",
+  "Shun Xu",
+  "Ji Tao",
+  "Li Chong",
+  "Junfei Zhu",
+  "Daxin Huang",
+  "Yuan Jiang",
+  "Yongquan Wang",
+  "Hua Bao",
+  "Xue Wu",
+  "Yang Shao"
+ ],
+ "openalex_id": "https://openalex.org/W7202249488",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13469060",
+ "words": 7762,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Wan JCM Massie C Garcia-Corbacho J Mouliere F Brenton JD Caldas C Liquid biopsies come of age: towards implementation of circulating tumour DNA Nat Rev Cancer 2017 17 4 223 238 10.1038/nrc.2017.7 28233803 Wan JCM, Massie C, Garcia-Corbacho J, Mouliere F, Brenton JD, Caldas C, et al. Liquid biopsies come of age: towards implementation of circulating tumour DNA. Nat Rev Cancer. 2017;17(4):223–38. 10.1038/nrc.2017.7. 28233803 10.1038/nrc.2017.7",
+   "doi": "10.1038/nrc.2017.7"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Cescon DW Bratman SV Chan SM Siu LL Circulating tumor DNA and liquid biopsy in oncology Nat Cancer 2020 1 3 276 290 10.1038/s43018-020-0043-5 35122035 Cescon DW, Bratman SV, Chan SM, Siu LL. Circulating tumor DNA and liquid biopsy in oncology. Nat Cancer. 2020;1(3):276–90. 10.1038/s43018-020-0043-5. 35122035 10.1038/s43018-020-0043-5",
+   "doi": "10.1038/s43018-020-0043-5"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Lo YMD, Han DSC, Jiang P, Chiu RWK. Epigenetics, fragmentomics, and topology of cell-free DNA in liquid biopsies. Science. 2021;372(6538). 10.1126/science.aaw3616. 10.1126/science.aaw3616 33833097",
+   "doi": "10.1126/science.aaw3616"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Mouliere F, Chandrananda D, Piskorz AM, Moore EK, Morris J, Ahlborn LB, et al. Enhanced detection of circulating tumor DNA by fragment size analysis. Sci Transl Med. 2018;10(466). 10.1126/scitranslmed.aat4921. 10.1126/scitranslmed.aat4921 PMC6483061 30404863",
+   "doi": "10.1126/scitranslmed.aat4921"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Cristiano S Leal A Phallen J Fiksel J Adleff V Bruhm DC Genome-wide cell-free DNA fragmentation in patients with cancer Nature 2019 570 7761 385 389 10.1038/s41586-019-1272-6 31142840 PMC6774252 Cristiano S, Leal A, Phallen J, Fiksel J, Adleff V, Bruhm DC, et al. Genome-wide cell-free DNA fragmentation in patients with cancer. Nature. 2019;570(7761):385–9. 10.1038/s41586-019-1272-6. 31142840 10.1038/s41586-019-1272-6 PMC6774252",
+   "doi": "10.1038/s41586-019-1272-6"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Zviran A Schulman RC Shah M Hill STK Deochand S Khamnei CC Genome-wide cell-free DNA mutational integration enables ultra-sensitive cancer monitoring Nat Med 2020 26 7 1114 1124 10.1038/s41591-020-0915-3 32483360 PMC8108131 Zviran A, Schulman RC, Shah M, Hill STK, Deochand S, Khamnei CC, et al. Genome-wide cell-free DNA mutational integration enables ultra-sensitive cancer monitoring. Nat Med. 2020;26(7):1114–24. 10.1038/s41591-020-0915-3. 32483360 10.1038/s41591-020-0915-3 PMC8108131",
+   "doi": "10.1038/s41591-020-0915-3"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Ji Y Zhou Z Liu H Davuluri RV DNABERT: pre-trained bidirectional encoder representations from transformers model for DNA-language in genome Bioinformatics 2021 37 15 2112 2120 10.1093/bioinformatics/btab083 33538820 PMC11025658 Ji Y, Zhou Z, Liu H, Davuluri RV. DNABERT: pre-trained bidirectional encoder representations from transformers model for DNA-language in genome. Bioinformatics. 2021;37(15):2112–20. 10.1093/bioinformatics/btab083. 33538820 10.1093/bioinformatics/btab083 PMC11025658",
+   "doi": "10.1093/bioinformatics/btab083"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez A, et al. Attention is all you need. 2023. arXiv: 1706.03762. Available at: https://arxiv.org/abs/1706.03762 .",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Zhou Z, Ji Y, Li W, Dutta P, Davuluri R, Liu H. DNABERT-2: efficient foundation model and benchmark for multi-species genome. 2024. arXiv:2306.15006. Available at: https://arxiv.org/abs/2306.15006 .",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Avsec Z Agarwal V Visentin D Ledsam JR Grabska-Barwinska A Taylor KR Effective gene expression prediction from sequence by integrating long-range interactions Nat Methods 2021 18 10 1196 1203 10.1038/s41592-021-01252-x 34608324 PMC8490152 Avsec Z, Agarwal V, Visentin D, Ledsam JR, Grabska-Barwinska A, Taylor KR, et al. Effective gene expression prediction from sequence by integrating long-range interactions. Nat Methods. 2021;18(10):1196–203. 10.1038/s41592-021-01252-x. 34608324 10.1038/s41592-021-01252-x PMC8490152",
+   "doi": "10.1038/s41592-021-01252-x"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Nguyen E, Poli M, Faizi M, Thomas A, Birch-Sykes C, Wornow M, et al. HyenaDNA: long-range genomic sequence modeling at single nucleotide resolution. 2023. arXiv:2306.15794v2. Available at: https://pubmed.ncbi.nlm.nih.gov/37426456/ .",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Mak SST Gopalakrishnan S Caroe C Geng C Liu S Sinding MS Comparative performance of the BGISEQ-500 vs Illumina HiSeq2500 sequencing platforms for palaeogenomic sequencing Gigascience 2017 6 8 1 13 10.1093/gigascience/gix049 28854615 PMC5570000 Mak SST, Gopalakrishnan S, Caroe C, Geng C, Liu S, Sinding MS, et al. Comparative performance of the BGISEQ-500 vs Illumina HiSeq2500 sequencing platforms for palaeogenomic sequencing. Gigascience. 2017;6(8):1–13. 10.1093/gigascience/gix049. 28854615 10.1093/gigascience/gix049 PMC5570000",
+   "doi": "10.1093/gigascience/gix049"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Sirugo G Williams SM Tishkoff SA The missing diversity in human genetic studies Cell 2019 177 1 26 31 10.1016/j.cell.2019.02.048 30901543 PMC7380073 Sirugo G, Williams SM, Tishkoff SA. The missing diversity in human genetic studies. Cell. 2019;177(1):26–31. 10.1016/j.cell.2019.02.048. 30901543 10.1016/j.cell.2019.02.048 PMC7380073",
+   "doi": "10.1016/j.cell.2019.02.048"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Whalen S Schreiber J Noble WS Pollard KS Navigating the pitfalls of applying machine learning in genomics Nat Rev Genet 2022 23 3 169 181 10.1038/s41576-021-00434-9 34837041 Whalen S, Schreiber J, Noble WS, Pollard KS. Navigating the pitfalls of applying machine learning in genomics. Nat Rev Genet. 2022;23(3):169–81. 10.1038/s41576-021-00434-9. 34837041 10.1038/s41576-021-00434-9",
+   "doi": "10.1038/s41576-021-00434-9"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Adalsteinsson VA Ha G Freeman SS Choudhury AD Stover DG Parsons HA Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors Nat Commun 2017 8 1 1324 10.1038/s41467-017-00965-y 29109393 PMC5673918 Adalsteinsson VA, Ha G, Freeman SS, Choudhury AD, Stover DG, Parsons HA, et al. Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. Nat Commun. 2017;8(1):1324. 10.1038/s41467-017-00965-y. 29109393 10.1038/s41467-017-00965-y PMC5673918",
+   "doi": "10.1038/s41467-017-00965-y"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Cohen JD Li L Wang Y Thoburn C Afsari B Danilova L Detection and localization of surgically resectable cancers with a multi-analyte blood test Science 2018 359 6378 926 930 10.1126/science.aar3247 29348365 PMC6080308 Cohen JD, Li L, Wang Y, Thoburn C, Afsari B, Danilova L, et al. Detection and localization of surgically resectable cancers with a multi-analyte blood test. Science. 2018;359(6378):926–30. 10.1126/science.aar3247. 29348365 10.1126/science.aar3247 PMC6080308",
+   "doi": "10.1126/science.aar3247"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Klein EA Richards D Cohn A Tummala M Lapham R Cosgrove D Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set Ann Oncol 2021 32 9 1167 1177 10.1016/j.annonc.2021.05.806 34176681 Klein EA, Richards D, Cohn A, Tummala M, Lapham R, Cosgrove D, et al. Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set. Ann Oncol. 2021;32(9):1167–77. 10.1016/j.annonc.2021.05.806. 34176681 10.1016/j.annonc.2021.05.806",
+   "doi": "10.1016/j.annonc.2021.05.806"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Liu MC Oxnard GR Klein EA Swanton C Seiden MV Consortium C Sensitive and specific multi-cancer detection and localization using methylation signatures in cell-free DNA Ann Oncol 2020 31 6 745 759 10.1016/j.annonc.2020.02.011 33506766 PMC8274402 Liu MC, Oxnard GR, Klein EA, Swanton C, Seiden MV, Consortium C. Sensitive and specific multi-cancer detection and localization using methylation signatures in cell-free DNA. Ann Oncol. 2020;31(6):745–59. 10.1016/j.annonc.2020.02.011. 33506766 10.1016/j.annonc.2020.02.011 PMC8274402",
+   "doi": "10.1016/j.annonc.2020.02.011"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Bettegowda C Sausen M Leary RJ Kinde I Wang Y Agrawal N Detection of circulating tumor DNA in early- and late-stage human malignancies Sci Transl Med 2014 6 224 224ra24 10.1126/scitranslmed.3007094 24553385 PMC4017867 Bettegowda C, Sausen M, Leary RJ, Kinde I, Wang Y, Agrawal N, et al. Detection of circulating tumor DNA in early- and late-stage human malignancies. Sci Transl Med. 2014;6(224):224ra24. 10.1126/scitranslmed.3007094. 24553385 10.1126/scitranslmed.3007094 PMC4017867",
+   "doi": "10.1126/scitranslmed.3007094"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Razavi P Li BT Brown DN Jung B Hubbell E Shen R High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants Nat Med 2019 25 12 1928 1937 10.1038/s41591-019-0652-7 31768066 PMC7061455 Razavi P, Li BT, Brown DN, Jung B, Hubbell E, Shen R, et al. High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants. Nat Med. 2019;25(12):1928–37. 10.1038/s41591-019-0652-7. 31768066 10.1038/s41591-019-0652-7 PMC7061455",
+   "doi": "10.1038/s41591-019-0652-7"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Keller L Belloum Y Wikman H Pantel K Clinical relevance of blood-based ctDNA analysis: mutation detection and beyond Br J Cancer 2021 124 2 345 358 10.1038/s41416-020-01047-5 32968207 PMC7852556 Keller L, Belloum Y, Wikman H, Pantel K. Clinical relevance of blood-based ctDNA analysis: mutation detection and beyond. Br J Cancer. 2021;124(2):345–58. 10.1038/s41416-020-01047-5. 32968207 10.1038/s41416-020-01047-5 PMC7852556",
+   "doi": "10.1038/s41416-020-01047-5"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Tsui DWY Cheng ML Shady M Yang JL Stephens D Won H Tumor fraction-guided cell-free DNA profiling in metastatic solid tumor patients Genome Med 2021 13 1 96 10.1186/s13073-021-00898-8 34059130 PMC8165771 Tsui DWY, Cheng ML, Shady M, Yang JL, Stephens D, Won H, et al. Tumor fraction-guided cell-free DNA profiling in metastatic solid tumor patients. Genome Med. 2021;13(1):96. 10.1186/s13073-021-00898-8. 34059130 10.1186/s13073-021-00898-8 PMC8165771",
+   "doi": "10.1186/s13073-021-00898-8"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Budhraja KK McDonald BR Stephens MD Contente-Cuomo T Markus H Farooq M Genome-wide analysis of aberrant position and sequence of plasma DNA fragment ends in patients with cancer Sci Transl Med 2023 15 678 eabm6863 10.1126/scitranslmed.abm6863 36630480 PMC10080578 Budhraja KK, McDonald BR, Stephens MD, Contente-Cuomo T, Markus H, Farooq M, et al. Genome-wide analysis of aberrant position and sequence of plasma DNA fragment ends in patients with cancer. Sci Transl Med. 2023;15(678):eabm6863. 10.1126/scitranslmed.abm6863. 36630480 10.1126/scitranslmed.abm6863 PMC10080578",
+   "doi": "10.1126/scitranslmed.abm6863"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Jiang P Chan CW Chan KC Cheng SH Wong J Wong VW Lengthening and shortening of plasma DNA in hepatocellular carcinoma patients Proc Natl Acad Sci U S A 2015 112 11 E1317 E1325 10.1073/pnas.1500076112 25646427 PMC4372002 Jiang P, Chan CW, Chan KC, Cheng SH, Wong J, Wong VW, et al. Lengthening and shortening of plasma DNA in hepatocellular carcinoma patients. Proc Natl Acad Sci U S A. 2015;112(11):E1317–25. 10.1073/pnas.1500076112. 25646427 10.1073/pnas.1500076112 PMC4372002",
+   "doi": "10.1073/pnas.1500076112"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Snyder MW Kircher M Hill AJ Daza RM Shendure J Cell-free DNA comprises an in vivo nucleosome footprint that informs its tissues-of-origin Cell 2016 164 1-2 57 68 10.1016/j.cell.2015.11.050 26771485 PMC4715266 Snyder MW, Kircher M, Hill AJ, Daza RM, Shendure J. Cell-free DNA comprises an in vivo nucleosome footprint that informs its tissues-of-origin. Cell. 2016;164(1–2):57–68. 10.1016/j.cell.2015.11.050. 26771485 10.1016/j.cell.2015.11.050 PMC4715266",
+   "doi": "10.1016/j.cell.2015.11.050"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Park JH, Oh Y, Chung LIY, Duan R, Djunadi TA, Yoon SM et al. Systematic review and meta-analysis of accuracy of tumor origin detection in blood cell-free DNA (cfDNA)-based multi-cancer early detection (MCED) assays in the general population. J Clin Oncol. 2023;41(16_suppl):e15053-e. 10.1200/JCO.2023.41.16_suppl.e15053.",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Nguyen TH Doan NNT Tran TH Huynh LAK Doan PL Nguyen THH Tissue of origin detection for cancer tumor using low-depth cfDNA samples through combination of tumor-specific methylation atlas and genome-wide methylation density in graph convolutional neural networks J Transl Med 2024 22 1 618 10.1186/s12967-024-05416-z 38961476 PMC11223394 Nguyen TH, Doan NNT, Tran TH, Huynh LAK, Doan PL, Nguyen THH, et al. Tissue of origin detection for cancer tumor using low-depth cfDNA samples through combination of tumor-specific methylation atlas and genome-wide methylation density in graph convolutional neural networks. J Transl Med. 2024;22(1):618. 10.1186/s12967-024-05416-z. 38961476 10.1186/s12967-024-05416-z PMC11223394",
+   "doi": "10.1186/s12967-024-05416-z"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Guo W Chen X Liu R Liang N Ma Q Bao H Sensitive detection of stage I lung adenocarcinoma using plasma cell-free DNA breakpoint motif profiling EBioMedicine 2022 81 104131 10.1016/j.ebiom.2022.104131 35780566 PMC9251329 Guo W, Chen X, Liu R, Liang N, Ma Q, Bao H, et al. Sensitive detection of stage I lung adenocarcinoma using plasma cell-free DNA breakpoint motif profiling. EBioMedicine. 2022;81:104131. 10.1016/j.ebiom.2022.104131. 35780566 10.1016/j.ebiom.2022.104131 PMC9251329",
+   "doi": "10.1016/j.ebiom.2022.104131"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Qin X Bai Y Zhou S Shi H Liu X Wang S Early diagnosis of brain metastases using cerebrospinal fluid cell-free DNA-based breakpoint motif and mutational features in lung cancer Clin Transl Med 2023 13 3 e1221 10.1002/ctm2.1221 36929639 PMC10019768 Qin X, Bai Y, Zhou S, Shi H, Liu X, Wang S, et al. Early diagnosis of brain metastases using cerebrospinal fluid cell-free DNA-based breakpoint motif and mutational features in lung cancer. Clin Transl Med. 2023;13(3):e1221. 10.1002/ctm2.1221. 36929639 10.1002/ctm2.1221 PMC10019768",
+   "doi": "10.1002/ctm2.1221"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Ilse M, Tomczak J, Welling M. Attention-based deep multiple instance learning. Proceedings of the 35th International Conference on Machine Learning. 2018. Available at: https://proceedings.mlr.press/v80/ilse18a.html .",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Sennrich R, Haddow B, Birch A. Neural machine translation of rare words with subword units. 2016:1715–25. 10.18653/v1/P16-1162.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Hu E, Shen Y, Wallis P, Allen-Zhu Z, Li Y, Wang S, et al. LoRA: low-rank adaptation of large language models. 2021. arXiv: 2106.09685. Available at: https://arxiv.org/abs/2106.09685 .",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "538_CR1",
+   "doi": "10.1038/nrc.2017.7",
+   "author": "JCM Wan",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Wan JCM, Massie C, Garcia-Corbacho J, Mouliere F, Brenton JD, Caldas C, et al. Liquid biopsies come of age: towards implementation of circulating tumour DNA. Nat Rev Cancer. 2017;17(4):223–38. https://doi.org/10.1038/nrc.2017.7."
+  },
+  {
+   "n": 2,
+   "key": "538_CR2",
+   "doi": "10.1038/s43018-020-0043-5",
+   "author": "DW Cescon",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Cescon DW, Bratman SV, Chan SM, Siu LL. Circulating tumor DNA and liquid biopsy in oncology. Nat Cancer. 2020;1(3):276–90. https://doi.org/10.1038/s43018-020-0043-5."
+  },
+  {
+   "n": 3,
+   "key": "538_CR3",
+   "doi": "10.1126/science.aaw3616",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lo YMD, Han DSC, Jiang P, Chiu RWK. Epigenetics, fragmentomics, and topology of cell-free DNA in liquid biopsies. Science. 2021;372(6538). https://doi.org/10.1126/science.aaw3616."
+  },
+  {
+   "n": 4,
+   "key": "538_CR4",
+   "doi": "10.1126/scitranslmed.aat4921",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Mouliere F, Chandrananda D, Piskorz AM, Moore EK, Morris J, Ahlborn LB, et al. Enhanced detection of circulating tumor DNA by fragment size analysis. Sci Transl Med. 2018;10(466). https://doi.org/10.1126/scitranslmed.aat4921."
+  },
+  {
+   "n": 5,
+   "key": "538_CR5",
+   "doi": "10.1038/s41586-019-1272-6",
+   "author": "S Cristiano",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Cristiano S, Leal A, Phallen J, Fiksel J, Adleff V, Bruhm DC, et al. Genome-wide cell-free DNA fragmentation in patients with cancer. Nature. 2019;570(7761):385–9. https://doi.org/10.1038/s41586-019-1272-6."
+  },
+  {
+   "n": 6,
+   "key": "538_CR6",
+   "doi": "10.1038/s41591-020-0915-3",
+   "author": "A Zviran",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Zviran A, Schulman RC, Shah M, Hill STK, Deochand S, Khamnei CC, et al. Genome-wide cell-free DNA mutational integration enables ultra-sensitive cancer monitoring. Nat Med. 2020;26(7):1114–24. https://doi.org/10.1038/s41591-020-0915-3."
+  },
+  {
+   "n": 7,
+   "key": "538_CR7",
+   "doi": "10.1093/bioinformatics/btab083",
+   "author": "Y Ji",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Ji Y, Zhou Z, Liu H, Davuluri RV. DNABERT: pre-trained bidirectional encoder representations from transformers model for DNA-language in genome. Bioinformatics. 2021;37(15):2112–20. https://doi.org/10.1093/bioinformatics/btab083."
+  },
+  {
+   "n": 8,
+   "key": "538_CR8",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez A, et al. Attention is all you need. 2023. arXiv: 1706.03762. Available at: https://arxiv.org/abs/1706.03762."
+  },
+  {
+   "n": 9,
+   "key": "538_CR9",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhou Z, Ji Y, Li W, Dutta P, Davuluri R, Liu H. DNABERT-2: efficient foundation model and benchmark for multi-species genome. 2024. arXiv:2306.15006. Available at: https://arxiv.org/abs/2306.15006."
+  },
+  {
+   "n": 10,
+   "key": "538_CR10",
+   "doi": "10.1038/s41592-021-01252-x",
+   "author": "Z Avsec",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Avsec Z, Agarwal V, Visentin D, Ledsam JR, Grabska-Barwinska A, Taylor KR, et al. Effective gene expression prediction from sequence by integrating long-range interactions. Nat Methods. 2021;18(10):1196–203. https://doi.org/10.1038/s41592-021-01252-x."
+  },
+  {
+   "n": 11,
+   "key": "538_CR11",
+   "doi": "10.52202/075280-1872",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Nguyen E, Poli M, Faizi M, Thomas A, Birch-Sykes C, Wornow M, et al. HyenaDNA: long-range genomic sequence modeling at single nucleotide resolution. 2023. arXiv:2306.15794v2. Available at: https://pubmed.ncbi.nlm.nih.gov/37426456/."
+  },
+  {
+   "n": 12,
+   "key": "538_CR12",
+   "doi": "10.1093/gigascience/gix049",
+   "author": "SST Mak",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Mak SST, Gopalakrishnan S, Caroe C, Geng C, Liu S, Sinding MS, et al. Comparative performance of the BGISEQ-500 vs Illumina HiSeq2500 sequencing platforms for palaeogenomic sequencing. Gigascience. 2017;6(8):1–13. https://doi.org/10.1093/gigascience/gix049."
+  },
+  {
+   "n": 13,
+   "key": "538_CR13",
+   "doi": "10.1016/j.cell.2019.02.048",
+   "author": "G Sirugo",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Sirugo G, Williams SM, Tishkoff SA. The missing diversity in human genetic studies. Cell. 2019;177(1):26–31. https://doi.org/10.1016/j.cell.2019.02.048."
+  },
+  {
+   "n": 14,
+   "key": "538_CR14",
+   "doi": "10.1038/s41576-021-00434-9",
+   "author": "S Whalen",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Whalen S, Schreiber J, Noble WS, Pollard KS. Navigating the pitfalls of applying machine learning in genomics. Nat Rev Genet. 2022;23(3):169–81. https://doi.org/10.1038/s41576-021-00434-9."
+  },
+  {
+   "n": 15,
+   "key": "538_CR15",
+   "doi": "10.1038/s41467-017-00965-y",
+   "author": "VA Adalsteinsson",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Adalsteinsson VA, Ha G, Freeman SS, Choudhury AD, Stover DG, Parsons HA, et al. Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. Nat Commun. 2017;8(1):1324. https://doi.org/10.1038/s41467-017-00965-y."
+  },
+  {
+   "n": 16,
+   "key": "538_CR16",
+   "doi": "10.1126/science.aar3247",
+   "author": "JD Cohen",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Cohen JD, Li L, Wang Y, Thoburn C, Afsari B, Danilova L, et al. Detection and localization of surgically resectable cancers with a multi-analyte blood test. Science. 2018;359(6378):926–30. https://doi.org/10.1126/science.aar3247."
+  },
+  {
+   "n": 17,
+   "key": "538_CR17",
+   "doi": "10.1016/j.annonc.2021.05.806",
+   "author": "EA Klein",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Klein EA, Richards D, Cohn A, Tummala M, Lapham R, Cosgrove D, et al. Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set. Ann Oncol. 2021;32(9):1167–77. https://doi.org/10.1016/j.annonc.2021.05.806."
+  },
+  {
+   "n": 18,
+   "key": "538_CR18",
+   "doi": "10.1016/j.annonc.2020.02.011",
+   "author": "MC Liu",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Liu MC, Oxnard GR, Klein EA, Swanton C, Seiden MV, Consortium C. Sensitive and specific multi-cancer detection and localization using methylation signatures in cell-free DNA. Ann Oncol. 2020;31(6):745–59. https://doi.org/10.1016/j.annonc.2020.02.011."
+  },
+  {
+   "n": 19,
+   "key": "538_CR19",
+   "doi": "10.1126/scitranslmed.3007094",
+   "author": "C Bettegowda",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Bettegowda C, Sausen M, Leary RJ, Kinde I, Wang Y, Agrawal N, et al. Detection of circulating tumor DNA in early- and late-stage human malignancies. Sci Transl Med. 2014;6(224):224ra24. https://doi.org/10.1126/scitranslmed.3007094."
+  },
+  {
+   "n": 20,
+   "key": "538_CR20",
+   "doi": "10.1038/s41591-019-0652-7",
+   "author": "P Razavi",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Razavi P, Li BT, Brown DN, Jung B, Hubbell E, Shen R, et al. High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants. Nat Med. 2019;25(12):1928–37. https://doi.org/10.1038/s41591-019-0652-7."
+  },
+  {
+   "n": 21,
+   "key": "538_CR21",
+   "doi": "10.1038/s41416-020-01047-5",
+   "author": "L Keller",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Keller L, Belloum Y, Wikman H, Pantel K. Clinical relevance of blood-based ctDNA analysis: mutation detection and beyond. Br J Cancer. 2021;124(2):345–58. https://doi.org/10.1038/s41416-020-01047-5."
+  },
+  {
+   "n": 22,
+   "key": "538_CR22",
+   "doi": "10.1186/s13073-021-00898-8",
+   "author": "DWY Tsui",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Tsui DWY, Cheng ML, Shady M, Yang JL, Stephens D, Won H, et al. Tumor fraction-guided cell-free DNA profiling in metastatic solid tumor patients. Genome Med. 2021;13(1):96. https://doi.org/10.1186/s13073-021-00898-8."
+  },
+  {
+   "n": 23,
+   "key": "538_CR23",
+   "doi": "10.1126/scitranslmed.abm6863",
+   "author": "KK Budhraja",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Budhraja KK, McDonald BR, Stephens MD, Contente-Cuomo T, Markus H, Farooq M, et al. Genome-wide analysis of aberrant position and sequence of plasma DNA fragment ends in patients with cancer. Sci Transl Med. 2023;15(678):eabm6863. https://doi.org/10.1126/scitranslmed.abm6863."
+  },
+  {
+   "n": 24,
+   "key": "538_CR24",
+   "doi": "10.1073/pnas.1500076112",
+   "author": "P Jiang",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Jiang P, Chan CW, Chan KC, Cheng SH, Wong J, Wong VW, et al. Lengthening and shortening of plasma DNA in hepatocellular carcinoma patients. Proc Natl Acad Sci U S A. 2015;112(11):E1317–25. https://doi.org/10.1073/pnas.1500076112."
+  },
+  {
+   "n": 25,
+   "key": "538_CR25",
+   "doi": "10.1016/j.cell.2015.11.050",
+   "author": "MW Snyder",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Snyder MW, Kircher M, Hill AJ, Daza RM, Shendure J. Cell-free DNA comprises an in vivo nucleosome footprint that informs its tissues-of-origin. Cell. 2016;164(1–2):57–68. https://doi.org/10.1016/j.cell.2015.11.050."
+  },
+  {
+   "n": 26,
+   "key": "538_CR26",
+   "doi": "10.1200/jco.2023.41.16_suppl.e15053",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Park JH, Oh Y, Chung LIY, Duan R, Djunadi TA, Yoon SM et al. Systematic review and meta-analysis of accuracy of tumor origin detection in blood cell-free DNA (cfDNA)-based multi-cancer early detection (MCED) assays in the general population. J Clin Oncol. 2023;41(16_suppl):e15053-e. https://doi.org/10.1200/JCO.2023.41.16_suppl.e15053."
+  },
+  {
+   "n": 27,
+   "key": "538_CR27",
+   "doi": "10.1186/s12967-024-05416-z",
+   "author": "TH Nguyen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Nguyen TH, Doan NNT, Tran TH, Huynh LAK, Doan PL, Nguyen THH, et al. Tissue of origin detection for cancer tumor using low-depth cfDNA samples through combination of tumor-specific methylation atlas and genome-wide methylation density in graph convolutional neural networks. J Transl Med. 2024;22(1):618. https://doi.org/10.1186/s12967-024-05416-z."
+  },
+  {
+   "n": 28,
+   "key": "538_CR28",
+   "doi": "10.1016/j.ebiom.2022.104131",
+   "author": "W Guo",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Guo W, Chen X, Liu R, Liang N, Ma Q, Bao H, et al. Sensitive detection of stage I lung adenocarcinoma using plasma cell-free DNA breakpoint motif profiling. EBioMedicine. 2022;81:104131. https://doi.org/10.1016/j.ebiom.2022.104131."
+  },
+  {
+   "n": 29,
+   "key": "538_CR29",
+   "doi": "10.1002/ctm2.1221",
+   "author": "X Qin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Qin X, Bai Y, Zhou S, Shi H, Liu X, Wang S, et al. Early diagnosis of brain metastases using cerebrospinal fluid cell-free DNA-based breakpoint motif and mutational features in lung cancer. Clin Transl Med. 2023;13(3):e1221. https://doi.org/10.1002/ctm2.1221."
+  },
+  {
+   "n": 30,
+   "key": "538_CR30",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Ilse M, Tomczak J, Welling M. Attention-based deep multiple instance learning. Proceedings of the 35th International Conference on Machine Learning. 2018. Available at: https://proceedings.mlr.press/v80/ilse18a.html."
+  },
+  {
+   "n": 31,
+   "key": "538_CR31",
+   "doi": "10.18653/v1/p16-1162",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sennrich R, Haddow B, Birch A. Neural machine translation of rare words with subword units. 2016:1715–25. https://doi.org/10.18653/v1/P16-1162."
+  },
+  {
+   "n": 32,
+   "key": "538_CR32",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Hu E, Shen Y, Wallis P, Allen-Zhu Z, Li Y, Wang S, et al. LoRA: low-rank adaptation of large language models. 2021. arXiv: 2106.09685. Available at: https://arxiv.org/abs/2106.09685."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "Niki Jitendra Parmar",
+    "Jakob Uszkoreit",
+    "Llion Jones",
+    "Aidan N. Gomez",
+    "Łukasz Kaiser",
+    "Illia Polosukhin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168867926",
+   "doi": "10.48550/arxiv.2106.09685",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "J. Edward Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Wang, Lu",
+    "Weizhu Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rico Sennrich",
+    "Barry Haddow",
+    "Alexandra Birch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2171237493",
+   "doi": "10.1126/scitranslmed.3007094",
+   "title": "Detection of Circulating Tumor DNA in Early- and Late-Stage Human Malignancies",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Chetan Bettegowda",
+    "Mark Sausen",
+    "Rebecca J. Leary",
+    "Isaac Kinde",
+    "Yuxuan Wang",
+    "Nishant Agrawal",
+    "Bjarne R. Bartlett",
+    "Hao Wang",
+    "Brandon S. Luber",
+    "Rhoda M. Alani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2590954301",
+   "doi": "10.1038/nrc.2017.7",
+   "title": "Liquid biopsies come of age: towards implementation of circulating tumour DNA",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jonathan C. M. Wan",
+    "Charles E. Massie",
+    "Javier García-Corbacho",
+    "Florent C. Mouliere",
+    "James D. Brenton",
+    "Carlos Caldas",
+    "Simon Pacey",
+    "Richard D. Baird",
+    "Nitzan Rosenfeld"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2783674487",
+   "doi": "10.1126/science.aar3247",
+   "title": "Detection and localization of surgically resectable cancers with a multi-analyte blood test",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua David Cohen",
+    "Lu Li",
+    "Yuxuan Wang",
+    "Christopher J. Thoburn",
+    "Bahman Afsari",
+    "Ludmila V. Danilova",
+    "Christopher Douville",
+    "Ammar Asrar Javed",
+    "Fay Wong",
+    "Austin K. Mattox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203588026",
+   "doi": "10.1038/s41592-021-01252-x",
+   "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Žiga Avsec",
+    "Vikram Agarwal",
+    "Daniel Visentin",
+    "Joseph R. Ledsam",
+    "Agnieszka Grabska‐Barwińska",
+    "Kyle R. Taylor",
+    "Yannis M. Assael",
+    "John Jumper",
+    "Pushmeet Kohli",
+    "David R. Kelley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3127238141",
+   "doi": "10.1093/bioinformatics/btab083",
+   "title": "DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yanrong Ji",
+    "Zhihan Zhou",
+    "Han Liu",
+    "Ramana V. Davuluri"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2239118478",
+   "doi": "10.1016/j.cell.2015.11.050",
+   "title": "Cell-free DNA Comprises an In Vivo Nucleosome Footprint that Informs Its Tissues-Of-Origin",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Matthew W. Snyder",
+    "Martin Kircher",
+    "Andrew J. Hill",
+    "Riza M. Daza",
+    "Jay Shendure"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947989913",
+   "doi": "10.1038/s41586-019-1272-6",
+   "title": "Genome-wide cell-free DNA fragmentation in patients with cancer",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stephen Cristiano",
+    "Alessandro Igor Cavalcanti Leal",
+    "Jillian A. Phallen",
+    "Jacob Fiksel",
+    "Vilmos Adleff",
+    "Daniel C. Bruhm",
+    "Sarah Østrup Jensen",
+    "Jamie E. Medina",
+    "Carolyn Hruban",
+    "James Robert White"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2922534626",
+   "doi": "10.1016/j.cell.2019.02.048",
+   "title": "The Missing Diversity in Human Genetic Studies",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Giorgio Sirugo",
+    "Scott M. Williams",
+    "Sarah A. Tishkoff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3013924915",
+   "doi": "10.1016/j.annonc.2020.02.011",
+   "title": "Sensitive and specific multi-cancer detection and localization using methylation signatures in cell-free DNA",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "MC Liu",
+    "Geoffrey R. Oxnard",
+    "Eric A. Klein",
+    "Charles Swanton",
+    "Michael V. Seiden",
+    "MC Liu",
+    "Geoffrey R. Oxnard",
+    "Eric A. Klein",
+    "David A. B. Smith",
+    "Donald Richards"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3174187171",
+   "doi": "10.1016/j.annonc.2021.05.806",
+   "title": "Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Eric A. Klein",
+    "Donald Richards",
+    "Allen Lee Cohn",
+    "Meghna Tummala",
+    "Rosanna L. Lapham",
+    "D. Cosgrove",
+    "Gina G. Chung",
+    "Jessica Clement",
+    "Jingjing Gao",
+    "Nathan M. Hunkapiller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2900295924",
+   "doi": "10.1126/scitranslmed.aat4921",
+   "title": "Enhanced detection of circulating tumor DNA by fragment size analysis",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Florent C. Mouliere",
+    "Dineika Chandrananda",
+    "Anna Piskorz",
+    "Elizabeth K. Moore",
+    "James Anthony Morris",
+    "Lise Barlebo Ahlborn",
+    "Richard James Mair",
+    "Teodora Goranova",
+    "Francesco Marass",
+    "Katrin Heider"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2765435739",
+   "doi": "10.1038/s41467-017-00965-y",
+   "title": "Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Viktor A. Adalsteinsson",
+    "Gavin Ha",
+    "Samuel S. Freeman",
+    "Atish Dipankar Choudhury",
+    "Daniel G. Stover",
+    "Heather Anne Parsons",
+    "Gregory Gydush",
+    "Sarah C. Reed",
+    "Denisse Rotem",
+    "Justin Rhoades"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2990870977",
+   "doi": "10.1038/s41591-019-0652-7",
+   "title": "High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Pedram Razavi",
+    "Bob T. Li",
+    "David N. Brown",
+    "Byoungsok Jung",
+    "Earl A. Hubbell",
+    "Ronglai Shen",
+    "Wassim M. Abida",
+    "Krishna Juluru",
+    "Ino de Bruijn",
+    "Chenlu Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133235585",
+   "doi": "10.52202/075280-1872",
+   "title": "HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Eric Nguyen",
+    "Michael Poli",
+    "Marjan Faizi",
+    "Armin W. Thomas",
+    "Michael Wornow",
+    "C. J. Birch-sykes",
+    "Stefano Massaroli",
+    "Aman Patel",
+    "Clayton M. Rabideau",
+    "Yoshua Bengio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2079345276",
+   "doi": "10.1073/pnas.1500076112",
+   "title": "Lengthening and shortening of plasma DNA in hepatocellular carcinoma patients",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Peiyong Jiang",
+    "Carol W. M. Chan",
+    "K.C. Allen Chan",
+    "Suk Hang Cheng",
+    "John Wong",
+    "Vincent Wai‐Sun Wong",
+    "Grace Lai‐Hung Wong",
+    "Stephen Lam Chan",
+    "Tony S.K. Mok",
+    "Henry Lik‐Yuen Chan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382490702",
+   "doi": "10.48550/arxiv.2306.15006",
+   "title": "DNABERT-2: Efficient Foundation Model and Benchmark For Multi-Species Genome",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Zhihan Zhou",
+    "Yanrong Ji",
+    "Weijian Li",
+    "Pratik Dutta",
+    "Ramana V. Davuluri",
+    "Han Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3141884635",
+   "doi": "10.1126/science.aaw3616",
+   "title": "Epigenetics, fragmentomics, and topology of cell-free DNA in liquid biopsies",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuk Ming Dennis Lo",
+    "Diana Siao Cheng Han",
+    "Peiyong Jiang",
+    "Rossa W. K. Chiu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012544261",
+   "doi": "10.1038/s43018-020-0043-5",
+   "title": "Circulating tumor DNA and liquid biopsy in oncology",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David W. Cescon",
+    "Scott Victor Bratman",
+    "Steven M. Chan",
+    "Lillian L. Siu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3088621202",
+   "doi": "10.1038/s41416-020-01047-5",
+   "title": "Clinical relevance of blood-based ctDNA analysis: mutation detection and beyond",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Laura Keller",
+    "Yassine Belloum",
+    "Harriet Wikman",
+    "Klaus Pantel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3028644610",
+   "doi": "10.1038/s41591-020-0915-3",
+   "title": "Genome-wide cell-free DNA mutational integration enables ultra-sensitive cancer monitoring",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Asaf Zviran",
+    "Rafael C. Schulman",
+    "Minita J. Shah",
+    "Steven T. Hill",
+    "Sunil D. Deochand",
+    "Cole C. Khamnei",
+    "Dillon Maloney",
+    "Kristofer Patel",
+    "Will Liao",
+    "Adam J. Widman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3217314753",
+   "doi": "10.1038/s41576-021-00434-9",
+   "title": "Navigating the pitfalls of applying machine learning in genomics",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sean Whalen",
+    "Jacob Matthew Schreiber",
+    "William Stafford Noble",
+    "Katherine S. Pollard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2636150609",
+   "doi": "10.1093/gigascience/gix049",
+   "title": "Comparative performance of the BGISEQ-500 vs Illumina HiSeq2500 sequencing platforms for palaeogenomic sequencing",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sarah S. T. Mak",
+    "Shyam Gopalakrishnan",
+    "Christian Carøe",
+    "Chunyu Geng",
+    "Shanlin Liu",
+    "Mikkel‐Holger S. Sinding",
+    "Lukas F. K. Kuderna",
+    "Wenwei Zhang",
+    "Shujin Fu",
+    "Filipe Garrett Vieira"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4315631791",
+   "doi": "10.1126/scitranslmed.abm6863",
+   "title": "Genome-wide analysis of aberrant position and sequence of plasma DNA fragment ends in patients with cancer",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Karan Kumar Budhraja",
+    "Bradon R. McDonald",
+    "Michelle D. Stephens",
+    "Tania Contente‐Cuomo",
+    "Havell Markus",
+    "Maria Farooq",
+    "Patricia Filippsen Favaro",
+    "Sydney C Connor",
+    "Sara Ann Byron",
+    "Jan B. Egan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283716771",
+   "doi": "10.1016/j.ebiom.2022.104131",
+   "title": "Sensitive detection of stage I lung adenocarcinoma using plasma cell-free DNA breakpoint motif profiling",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Guo",
+    "Xin Chen",
+    "Rui Liu",
+    "Naixin Liang",
+    "Qianli Ma",
+    "Hua Bao",
+    "Xiuxiu Xu",
+    "Xue Wu",
+    "S Samuel Yang",
+    "Yang Washington Shao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164452044",
+   "doi": "10.1186/s13073-021-00898-8",
+   "title": "Tumor fraction-guided cell-free DNA profiling in metastatic solid tumor patients",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dana W.Y. Tsui",
+    "Michael L. Cheng",
+    "Maha Shady",
+    "Julie L. Yang",
+    "Dennis P. Stephens",
+    "Helen H. Won",
+    "Preethi Srinivasan",
+    "Kety H. Huberman",
+    "Fanli Meng",
+    "Xiaohong Jing"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400289532",
+   "doi": "10.1186/s12967-024-05416-z",
+   "title": "Tissue of origin detection for cancer tumor using low-depth cfDNA samples through combination of tumor-specific methylation atlas and genome-wide methylation density in graph convolutional neural networks",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Trong Hieu Nguyen",
+    "Nhu Nhat Tan Doan",
+    "Trung Hieu Tran",
+    "Le Anh Khoa Huynh",
+    "Phuoc-Loc Doan",
+    "Thị Huệ Hạnh Nguyễn",
+    "Van Thien Chi Nguyen",
+    "Giang Thi Huong Nguyen",
+    "Hoai-Nghia Nguyen",
+    "Hoa Giang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327567348",
+   "doi": "10.1002/ctm2.1221",
+   "title": "Early diagnosis of brain metastases using cerebrospinal fluid cell‐free DNA‐based breakpoint motif and mutational features in lung cancer",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xueting Qin",
+    "Yujun Bai",
+    "Shizhen Zhou",
+    "Hongjin Shi",
+    "Xiaoli Liu",
+    "Song Wang",
+    "Xiaoying Wu",
+    "Jiaohui Pang",
+    "Xi Song",
+    "Xiaojun Fan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379282199",
+   "doi": "10.1200/jco.2023.41.16_suppl.e15053",
+   "title": "Systematic review and meta-analysis of accuracy of tumor origin detection in blood cell-free DNA (cfDNA)-based multi-cancer early detection (MCED) assays in the general population.",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Joo Hee Park",
+    "Youjin Oh",
+    "Liam Il‐Young Chung",
+    "Richard Duan",
+    "Trie Arni Djunadi",
+    "Sung Mi Yoon",
+    "Zunairah Shah",
+    "Chan Mi Jung",
+    "Ilene Hong",
+    "Leeseul Kim"
+   ]
+  }
+ ]
+}

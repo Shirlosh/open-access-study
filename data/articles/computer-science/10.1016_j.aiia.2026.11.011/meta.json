@@ -1,0 +1,1036 @@
+{
+ "doi": "10.1016/j.aiia.2026.11.011",
+ "key": "10.1016_j.aiia.2026.11.011",
+ "field": "computer-science",
+ "journal": "Artificial Intelligence in Agriculture",
+ "title": "EDNet-SAT: Emergence dynamics-driven high-throughput phenotyping and explainable deep learning for seedling-stage saline-alkali tolerance screening in cotton",
+ "publication_date": "2026-12-01",
+ "authors": [
+  "Jiajie Yang",
+  "Bowei Xu",
+  "Jun Zhao",
+  "Rumeng Zhao",
+  "Jinlong Lin",
+  "Xiaojuan Li",
+  "Fuguang Li",
+  "Hong Jiang",
+  "Liqiang Fan",
+  "Zuoren Yang"
+ ],
+ "openalex_id": "https://openalex.org/W7242020206",
+ "publisher": "Elsevier BV",
+ "fulltext": "missing",
+ "fulltext_source": "",
+ "note": "No route worked (see fulltext_tried). Add the publisher's key to .env, or save the PDF here as source.pdf, and run again.",
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: OpenAlex has no cached PDF",
+  "Elsevier API: Elsevier API HTTP 403 (key not accepted)",
+  "Crossref TDM links: Elsevier links need the API key (see elsevier route)",
+  "OpenAlex OA PDF: no OA PDF link",
+  "Crossref PDF link (CC OA): no other PDF link in Crossref",
+  "article web page: no full text (blocked or abstract only)"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.aiia.2026.11.011_bb0005",
+   "doi": "10.1016/j.compag.2025.110052",
+   "author": "Akdoğan",
+   "year": "2025",
+   "title": "PP-YOLO: deep learning based detection model to detect apple and cherry trees in orchard based on histogram and wavelet preprocessing techniques",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.aiia.2026.11.011_bb0010",
+   "doi": "10.3390/plants12213699",
+   "author": "Beegum",
+   "year": "2023",
+   "title": "Examining the corn seedling emergence-temperature relationship for recent hybrids: insights from experimental studies",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.aiia.2026.11.011_bb0015",
+   "doi": "10.1016/j.isprsjprs.2020.11.007",
+   "author": "Chamorro Martinez",
+   "year": "2021",
+   "title": "Fully convolutional recurrent networks for multidate crop recognition from multitemporal image sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.aiia.2026.11.011_bb0020",
+   "doi": "10.1111/nph.16736",
+   "author": "Colmer",
+   "year": "2020",
+   "title": "Methods SeedGerm: a cost-effective phenotyping platform for automated seed imaging and machine-learning based phenotypic analysis of crop seed germination",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.aiia.2026.11.011_bb0025",
+   "doi": "10.1016/j.molp.2023.01.010",
+   "author": "Cui",
+   "year": "2023",
+   "title": "Ca2+-dependent TaCCD1 cooperates with TaSAUR215 to enhance plasma membrane H+-ATPase activity and alkali stress tolerance by inhibiting PP2C-mediated dephosphorylation of TaHA2 in wheat",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.aiia.2026.11.011_bb0030",
+   "doi": "10.1038/s42003-025-07890-7",
+   "author": "DeBruin",
+   "year": "2025",
+   "title": "Breaking the field phenotyping bottleneck in maize with autonomous robots",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.aiia.2026.11.011_bb0035",
+   "doi": "10.1016/j.plaphe.2025.100026",
+   "author": "Fan",
+   "year": "2025",
+   "title": "Combining UAV multisensor field phenotyping and genome-wide association studies to reveal the genetic basis of plant height in cotton (Gossypium hirsutum)",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.aiia.2026.11.011_bb0045",
+   "doi": "10.1016/j.indcrop.2025.121346",
+   "author": "Feng",
+   "year": "2025",
+   "title": "Mechanisms of plant extracts in alleviating drought and saline-alkali stress in plants",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.aiia.2026.11.011_bb0040",
+   "doi": "10.3390/rs15102680",
+   "author": "Feng",
+   "year": "2023",
+   "title": "Cotton seedling detection and counting based on UAV multispectral images and deep learning methods",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.aiia.2026.11.011_bb0050",
+   "doi": "10.1016/s0378-4290(00)00088-5",
+   "author": "Forcella",
+   "year": "2000",
+   "title": "Modeling seedling emergence",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.aiia.2026.11.011_bb0055",
+   "doi": "10.1016/j.rse.2023.113860",
+   "author": "Graf",
+   "year": "2023",
+   "title": "Insights from field phenotyping improve satellite remote sensing based in-season estimation of winter wheat growth and phenology",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.aiia.2026.11.011_bb0060",
+   "doi": "10.1016/j.tplants.2022.12.010",
+   "author": "Hu",
+   "year": "2023",
+   "title": "Opportunity and challenges of phenotyping plant salt tolerance",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.aiia.2026.11.011_bb0065",
+   "doi": "10.1126/sciadv.adw7279",
+   "author": "Jiang",
+   "year": "2025",
+   "title": "A machine-learning-powered spectral-dominant multimodal soft wearable system for long-term and early-stage diagnosis of plant stresses",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.aiia.2026.11.011_bb0070",
+   "doi": "",
+   "author": "Jiang",
+   "year": "2026",
+   "title": "YOLO-light-pruned: a lightweight model for monitoring maize seedling count and leaf age using near-ground and UAV RGB images",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.aiia.2026.11.011_bb0075",
+   "doi": "10.1007/s10462-024-11079-5",
+   "author": "Jin",
+   "year": "2025",
+   "title": "Application of deep learning for high-throughput phenotyping of seed: a review",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.aiia.2026.11.011_bb0080",
+   "doi": "",
+   "author": "Juwono",
+   "year": "2023",
+   "title": "Machine learning for weed-plant discrimination in agriculture 5.0: an in-depth review",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.aiia.2026.11.011_bb0085",
+   "doi": "10.1371/journal.pone.0293671",
+   "author": "Lamichhane",
+   "year": "2023",
+   "title": "Seedling emergence and biomass production of soybean cultivars under wheat-soybean relay cropping",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.aiia.2026.11.011_bb0090",
+   "doi": "10.1016/j.compag.2024.109746",
+   "author": "Lapajne",
+   "year": "2025",
+   "title": "Field-scale UAV-based multispectral Phenomics: leveraging machine learning, explainable AI, and hybrid feature engineering for enhancements in potato phenotyping",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.aiia.2026.11.011_bb0100",
+   "doi": "10.1016/j.compag.2024.108752",
+   "author": "Li",
+   "year": "2024",
+   "title": "Cotton-YOLO: improved YOLOV7 for rapid detection of foreign fibers in seed cotton",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.aiia.2026.11.011_bb0105",
+   "doi": "",
+   "author": "Li",
+   "year": "2024",
+   "title": "Improving the accuracy of cotton seedling emergence rate estimation by fusing UAV-based multispectral vegetation indices",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.aiia.2026.11.011_bb0095",
+   "doi": "10.1093/plphys/kiac125",
+   "author": "Li",
+   "year": "2022",
+   "title": "SALT AND ABA RESPONSE ERF1 improves seed germination and salt tolerance by repressing ABA signaling in Rice",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.aiia.2026.11.011_bb0110",
+   "doi": "10.1016/j.indcrop.2025.122568",
+   "author": "Liang",
+   "year": "2026",
+   "title": "Potassium-solubilizing Rhizobacteria enhance K+/Na+ homeostasis and antioxidant defenses in cotton seedlings under salinity",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.aiia.2026.11.011_bb0190",
+   "doi": "10.3389/fpls.2022.907937",
+   "author": "Maryum",
+   "year": "2022",
+   "title": "An overview of salinity stress, mechanism of salinity tolerance and strategies for its management in Cotton",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.aiia.2026.11.011_bb0115",
+   "doi": "10.3389/frai.2023.1203546",
+   "author": "Mostafa",
+   "year": "2023",
+   "title": "Explainable deep learning in plant phenotyping",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.aiia.2026.11.011_bb0120",
+   "doi": "10.1146/annurev-arplant-070523-042828",
+   "author": "Murphy",
+   "year": "2024",
+   "title": "Deep learning in image-based plant phenotyping",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.aiia.2026.11.011_bb0125",
+   "doi": "10.1111/j.1744-7909.2007.00607.x",
+   "author": "Peng",
+   "year": "2008",
+   "title": "Eco-physiological characteristics of alfalfa seedlings in response to various mixed salt-alkaline stresses",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.aiia.2026.11.011_bb0130",
+   "doi": "10.1007/s12600-023-01056-z",
+   "author": "Righini",
+   "year": "2023",
+   "title": "New insight on tomato seed priming with Anabaena minutissima Phycobiliproteins in relation to Rhizoctonia solani root rot resistance and seedling growth promotion",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.aiia.2026.11.011_bb0135",
+   "doi": "10.1038/s41598-025-25806-7",
+   "author": "Sedghi",
+   "year": "2025",
+   "title": "An integrated assessment of seed germination performance using classical and complementary metrics under abiotic stress",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.aiia.2026.11.011_bb0140",
+   "doi": "10.1016/j.plaphe.2025.100014",
+   "author": "Su",
+   "year": "2025",
+   "title": "Design and implementation of a high-throughput field phenotyping robot for acquiring multisensor data in wheat",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.aiia.2026.11.011_bb0145",
+   "doi": "",
+   "author": "Tang",
+   "year": "2025",
+   "title": "Using UAV-based multispectral images and CGS-YOLO algorithm to distinguish maize seeding from weed",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.aiia.2026.11.011_bb0150",
+   "doi": "10.34133/plantphenomics.0278",
+   "author": "Volpato",
+   "year": "2024",
+   "title": "Drone-based digital phenotyping to evaluating relative maturity, stand count, and plant height in dry beans (Phaseolus vulgaris L.)",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.aiia.2026.11.011_bb0165",
+   "doi": "10.1093/bib/bbaf191",
+   "author": "Wang",
+   "year": "2025",
+   "title": "WheatGP, a genomic prediction method based on CNN and LSTM",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.aiia.2026.11.011_bb0160",
+   "doi": "10.1016/j.xplc.2024.101223",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Cropformer: an interpretable deep learning framework for crop genomic prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.aiia.2026.11.011_bb0155",
+   "doi": "10.1016/j.scitotenv.2024.171407",
+   "author": "Wang",
+   "year": "2024",
+   "title": "Alleviation of cotton growth suppression caused by salinity through biochar is strongly linked to the microbial metabolic potential in saline-alkali soil",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.aiia.2026.11.011_bb0170",
+   "doi": "",
+   "author": "Wu",
+   "year": "2025",
+   "title": "UAV-based LiDAR and multispectral sensors fusion for cotton yield estimation: plant height and leaf chlorophyll content as a bridge linking remote sensing data to yield",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.aiia.2026.11.011_bb0175",
+   "doi": "10.1016/j.plaphe.2025.100109",
+   "author": "Xu",
+   "year": "2025",
+   "title": "Establishment of a high-throughput field defoliation data survey strategy combined with genome-wide association studies to reveal the genetic basis of defoliation in cotton",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.aiia.2026.11.011_bb0180",
+   "doi": "10.1016/j.compag.2025.110791",
+   "author": "Xu",
+   "year": "2025",
+   "title": "Screening Verticillium wilt-resistant germplasm by monitoring the time-series chlorophyll content of cotton canopies via a UAV-based high-throughput platform",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.aiia.2026.11.011_bb0185",
+   "doi": "10.1111/tpj.16272",
+   "author": "Ye",
+   "year": "2023",
+   "title": "UAV-based time-series phenotyping reveals the genetic basis of plant height in upland cotton",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.aiia.2026.11.011_bb0195",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "Evaluation of saline water irrigation on cotton growth and yield using the AquaCrop crop simulation model",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2095137775",
+   "doi": "10.1016/s0378-4290(00)00088-5",
+   "title": "Modeling seedling emergence",
+   "year": 2000,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Frank Forcella",
+    "Roberto Luis Benech-Arnold",
+    "Rudolfo Sanchez",
+    "Claudio M. Ghersa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392843680",
+   "doi": "10.1146/annurev-arplant-070523-042828",
+   "title": "Deep Learning in Image-Based Plant Phenotyping",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Katherine M. Murphy",
+    "Ella Ludwig",
+    "Jorge Gutierrez",
+    "Malia A. Gehan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4302304783",
+   "doi": "10.3389/fpls.2022.907937",
+   "title": "An overview of salinity stress, mechanism of salinity tolerance and strategies for its management in cotton",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zahra Maryum",
+    "Tahira Luqman",
+    "Sahar Nadeem",
+    "Sana Muhy Ud Din Khan",
+    "Baohua Wang",
+    "Allah Ditta",
+    "Muhammad Kashif Riaz Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221137172",
+   "doi": "10.1093/plphys/kiac125",
+   "title": "SALT AND ABA RESPONSE ERF1 improves seed germination and salt tolerance by repressing ABA signaling in rice",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yuxiang Li",
+    "Jiahao Zhou",
+    "Zhe Li",
+    "Jinzhu Qiao",
+    "Ruidang Quan",
+    "Juan Wang",
+    "Rongfeng Huang",
+    "Hua Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386861120",
+   "doi": "10.3389/frai.2023.1203546",
+   "title": "Explainable deep learning in plant phenotyping",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sakib Mostafa",
+    "Debajyoti Mondal",
+    "Karim Panjvani",
+    "Leon V. Kochian",
+    "Ian Stavness"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405438908",
+   "doi": "10.1016/j.xplc.2024.101223",
+   "title": "Cropformer: An interpretable deep learning framework for crop genomic prediction",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hao Wang",
+    "Shen Yan",
+    "Wenxi Wang",
+    "Yongming Chen",
+    "Jingpeng Hong",
+    "Qiang He",
+    "Xianmin Diao",
+    "Yunan Lin",
+    "Yanqing Chen",
+    "Yongsheng Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406081072",
+   "doi": "10.1007/s10462-024-11079-5",
+   "title": "Application of deep learning for high-throughput phenotyping of seed: a review",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Chen Jin",
+    "Lei Zhou",
+    "Yuanyuan Pu",
+    "Chu Zhang",
+    "Hengnian Qi",
+    "Yiying Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407281990",
+   "doi": "10.1016/j.compag.2025.110052",
+   "title": "PP-YOLO: Deep learning based detection model to detect apple and cherry trees in orchard based on Histogram and Wavelet preprocessing techniques",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cemalettin Akdoğan",
+    "Tolga Özer",
+    "Yüksel Oğuz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411763978",
+   "doi": "10.1126/sciadv.adw7279",
+   "title": "A machine-learning–powered spectral-dominant multimodal soft wearable system for long-term and early-stage diagnosis of plant stresses",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qin Jiang",
+    "Xin Dong Zhao",
+    "Tiyong Zhao",
+    "Wenlong Li",
+    "Jie Ye",
+    "Xingxing Dong",
+    "Xinyi Wang",
+    "Qingyu Liu",
+    "Han Ding",
+    "Zhibiao Ye"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408712458",
+   "doi": "10.1038/s42003-025-07890-7",
+   "title": "Breaking the field phenotyping bottleneck in maize with autonomous robots",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jason L. DeBruin",
+    "Thomas Aref",
+    "Sara B. Tirado",
+    "Rebecca Hensley",
+    "Haley Underwood",
+    "Michael McGuire",
+    "Chinmay P. Soman",
+    "Grace Nystrom",
+    "Emma Parkinson",
+    "Catherine Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3034231071",
+   "doi": "10.1111/nph.16736",
+   "title": "SeedGerm: a cost‐effective phenotyping platform for automated seed imaging and machine‐learning based phenotypic analysis of crop seed germination",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Joshua Colmer",
+    "Carmel M. O’Neill",
+    "Rachel Wells",
+    "Aaron Bostrom",
+    "Daniel Reynolds",
+    "Danny Websdale",
+    "Gagan Shiralagi",
+    "Wei Lu",
+    "Qiaojun Lou",
+    "Thomas Le Cornu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110829070",
+   "doi": "10.1016/j.isprsjprs.2020.11.007",
+   "title": "Fully convolutional recurrent networks for multidate crop recognition from multitemporal image sequences",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jorge Andres Chamorro Martinez",
+    "Laura Elena Cué La Rosa",
+    "Raul Queiroz Feitosa",
+    "Ieda Del’Arco Sanches",
+    "Patrick Nigri Happ"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313825820",
+   "doi": "10.1016/j.tplants.2022.12.010",
+   "title": "Opportunity and challenges of phenotyping plant salt tolerance",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuncai Hu",
+    "Urs Schmidhalter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392130037",
+   "doi": "10.1016/j.compag.2024.108752",
+   "title": "Cotton-YOLO: Improved YOLOV7 for rapid detection of foreign fibers in seed cotton",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Qingxu Li",
+    "Wenjing Ma",
+    "Hao Li",
+    "Xuedong Zhang",
+    "Ruoyu Zhang",
+    "Wanhuai Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407625958",
+   "doi": "10.1016/j.aiia.2025.02.007",
+   "title": "Using UAV-based multispectral images and CGS-YOLO algorithm to distinguish maize seeding from weed",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Boyi Tang",
+    "Jingping Zhou",
+    "Chunjiang Zhao",
+    "Yuchun Pan",
+    "Yao Lu",
+    "Chang Liu",
+    "Kai Ma",
+    "Xuguang Sun",
+    "Ruifang Zhang",
+    "Xiaohe Gu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410020989",
+   "doi": "10.1016/j.indcrop.2025.121110",
+   "title": "UAV-based LiDAR and multispectral sensors fusion for cotton yield estimation: Plant height and leaf chlorophyll content as a bridge linking remote sensing data to yield",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bin Wu",
+    "Liqiang Fan",
+    "Bowei Xu",
+    "Jiajie Yang",
+    "Rumeng Zhao",
+    "Qiong Wang",
+    "Xiantao Ai",
+    "Huixin Zhao",
+    "Zuoren Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416667338",
+   "doi": "10.1038/s41598-025-25806-7",
+   "title": "An integrated assessment of seed germination performance using classical and complementary metrics under abiotic stress",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Sedghi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409827030",
+   "doi": "10.1093/bib/bbaf191",
+   "title": "WheatGP, a genomic prediction method based on CNN and LSTM",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chunying Wang",
+    "Di Zhang",
+    "Yuexin Ma",
+    "Yonghao Zhao",
+    "Ping Liu",
+    "Xiang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411298401",
+   "doi": "10.1016/j.indcrop.2025.121346",
+   "title": "Mechanisms of plant extracts in alleviating drought and saline-alkali stress in plants",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Di Feng",
+    "Wenjing Zhang",
+    "Chunlian Zheng",
+    "Guangmu Tang",
+    "Yilinuer Adili",
+    "Chunhui Ge",
+    "Wanli Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414805018",
+   "doi": "10.1016/j.aiia.2025.10.002",
+   "title": "YOLO-light-pruned: A lightweight model for monitoring maize seedling count and leaf age using near-ground and UAV RGB images",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tiantian Jiang",
+    "Liang Li",
+    "Zhen Zhang",
+    "Xun Yu",
+    "Yanqin Zhu",
+    "Liming Li",
+    "Ya-Dong Liu",
+    "Yali Bai",
+    "Ziqian Tang",
+    "Shuaibing Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408649227",
+   "doi": "10.1016/j.plaphe.2025.100014",
+   "title": "Design and implementation of a high-throughput field phenotyping robot for acquiring multisensor data in wheat",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miao Su",
+    "Dong Zhou",
+    "Yaze Yun",
+    "Bing Ding",
+    "Peng Xia",
+    "Xia Yao",
+    "Jun Ni",
+    "Yan Peng Zhu",
+    "Weixing Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7118920851",
+   "doi": "10.1016/j.indcrop.2025.122568",
+   "title": "Potassium-solubilizing rhizobacteria enhance K⁺/Na⁺ homeostasis and antioxidant defenses in cotton seedlings under salinity",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongbang Liang",
+    "Yue Zhao",
+    "Feihu Yin",
+    "Jinzhu Zhang",
+    "Jihong Zhang",
+    "Tao Zhao",
+    "Na Zhao",
+    "Zhenhua Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2141674333",
+   "doi": "10.1111/j.1744-7909.2007.00607.x",
+   "title": "Eco‐physiological Characteristics of Alfalfa Seedlings in Response to Various Mixed Salt‐alkaline Stresses",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yong‐Lin Peng",
+    "Zhan‐Wu Gao",
+    "Ying Zhi Gao",
+    "Guofang Liu",
+    "Lianxi Sheng",
+    "Deli Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4317568606",
+   "doi": "10.1016/j.molp.2023.01.010",
+   "title": "Ca2+-dependent TaCCD1 cooperates with TaSAUR215 to enhance plasma membrane H+-ATPase activity and alkali stress tolerance by inhibiting PP2C-mediated dephosphorylation of TaHA2 in wheat",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Minghan Cui",
+    "Yanping Li",
+    "Jianhang Li",
+    "Fengxiang Yin",
+    "Xiangyu Chen",
+    "Lumin Qin",
+    "Wei Lin",
+    "Guangmin Xia",
+    "Shuwei Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387763069",
+   "doi": "10.1016/j.rse.2023.113860",
+   "title": "Insights from field phenotyping improve satellite remote sensing based in-season estimation of winter wheat growth and phenology",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lukas Valentin Graf",
+    "Quirina Noëmi Merz",
+    "Achim Walter",
+    "Helge Aasen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392354596",
+   "doi": "10.1016/j.scitotenv.2024.171407",
+   "title": "Alleviation of cotton growth suppression caused by salinity through biochar is strongly linked to the microbial metabolic potential in saline-alkali soil",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Xiangling Wang",
+    "Muhammad Riaz",
+    "Xiaoyang Xia",
+    "Saba Babar",
+    "Zeinab El‐Desouki",
+    "Yuxuan Li",
+    "Jiyuan Wang",
+    "Cuncang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4375866136",
+   "doi": "10.1111/tpj.16272",
+   "title": "UAV ‐based time‐series phenotyping reveals the genetic basis of plant height in upland cotton",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yulu Ye",
+    "Peilin Wang",
+    "Man Zhang",
+    "Mubashir Abbas",
+    "Jiaxin Zhang",
+    "Chengzhen Liang",
+    "Yuan Wang",
+    "Yunxiao Wei",
+    "Zhigang Meng",
+    "Rui Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404567405",
+   "doi": "10.34133/plantphenomics.0278",
+   "title": "Drone-Based Digital Phenotyping to Evaluating Relative Maturity, Stand Count, and Plant Height in Dry Beans (Phaseolus vulgaris L.)",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Leonardo Volpato",
+    "Evan M. Wright",
+    "Francisco E. Gomez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405142557",
+   "doi": "10.1016/j.compag.2024.109746",
+   "title": "Field-scale UAV-based multispectral phenomics: Leveraging machine learning, explainable AI, and hybrid feature engineering for enhancements in potato phenotyping",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Janez Lapajne",
+    "Andrej Vončina",
+    "Ana Vojnović",
+    "Daša Donša",
+    "Peter Dolničar",
+    "Uroš Žibrat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393231260",
+   "doi": "10.3389/fpls.2024.1333089",
+   "title": "Improving the accuracy of cotton seedling emergence rate estimation by fusing UAV-based multispectral vegetation indices",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tiansheng Li",
+    "Haijiang Wang",
+    "Jing Cui",
+    "Weiju Wang",
+    "Wenruiyu Li",
+    "Menghao Jiang",
+    "Xiaoyan Shi",
+    "Jianghui Song",
+    "Jingang Wang",
+    "Xin Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408211630",
+   "doi": "10.1016/j.plaphe.2025.100026",
+   "title": "Combining UAV multisensor field phenotyping and genome-wide association studies to reveal the genetic basis of plant height in cotton (Gossypium hirsutum)",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Liqiang Fan",
+    "Jiajie Yang",
+    "Xuwen Wang",
+    "Zhao Liu",
+    "Bo-Wei Xu",
+    "Li Liu",
+    "Chenxu Gao",
+    "Xiantao Ai",
+    "Fuguang Li",
+    "Lei Gao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377293746",
+   "doi": "10.3390/rs15102680",
+   "title": "Cotton Seedling Detection and Counting Based on UAV Multispectral Images and Deep Learning Methods",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingxiang Feng",
+    "Wei Chen",
+    "Yiru Ma",
+    "Ze Zhang",
+    "Pan Gao",
+    "Xin Lv"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412622065",
+   "doi": "10.1016/j.compag.2025.110791",
+   "title": "Screening Verticillium wilt-resistant germplasm by monitoring the time-series chlorophyll content of cotton canopies via a UAV-based high-throughput platform",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bowei Xu",
+    "Jiajie Yang",
+    "Deyong Chen",
+    "Xuwen Wang",
+    "Xiantao Ai",
+    "Le Liu",
+    "Rumeng Zhao",
+    "Jieyin Chen",
+    "Xiaomei Ma",
+    "Fuguang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3216745635",
+   "doi": "10.1016/j.agwat.2021.107355",
+   "title": "Evaluation of saline water irrigation on cotton growth and yield using the AquaCrop crop simulation model",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Junpeng Zhang",
+    "Kejiang Li",
+    "Yang Gao",
+    "Di Feng",
+    "Chunlian Zheng",
+    "Caiyun Cao",
+    "Jingsheng Sun",
+    "Hongkai Dang",
+    "Abdoul Kader Mounkaila Hamani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414282181",
+   "doi": "10.1016/j.plaphe.2025.100109",
+   "title": "Establishment of a high-throughput field defoliation data survey strategy combined with genome-wide association studies to reveal the genetic basis of defoliation in cotton",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bowei Xu",
+    "Le Liu",
+    "Rumeng Zhao",
+    "Jiajie Yang",
+    "Bin Wu",
+    "Lili Lü",
+    "Xiantao Ai",
+    "Jingshan Tian",
+    "Fuguang Li",
+    "Kai Zheng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387976262",
+   "doi": "10.3390/plants12213699",
+   "title": "Examining the Corn Seedling Emergence–Temperature Relationship for Recent Hybrids: Insights from Experimental Studies",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sahila Beegum",
+    "Charles Hunt Walne",
+    "Krishna N. Reddy",
+    "Vangimalla R. Reddy",
+    "Kambham Raja Reddy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388125861",
+   "doi": "10.1371/journal.pone.0293671",
+   "title": "Seedling emergence and biomass production of soybean cultivars under wheat-soybean relay cropping",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jay Ram Lamichhane",
+    "Carla Varaillas",
+    "Philippe Debaeke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323929143",
+   "doi": "10.1007/s12600-023-01056-z",
+   "title": "New insight on tomato seed priming with Anabaena minutissima phycobiliproteins in relation to Rhizoctonia solani root rot resistance and seedling growth promotion",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hillary Righini",
+    "Ornella Francioso",
+    "Antera Martel Quintana",
+    "Juan Luis Gómez‐Pinchetti",
+    "Veronica Zuffi",
+    "Eleonora Cappelletti",
+    "Roberta Roberti"
+   ]
+  }
+ ]
+}

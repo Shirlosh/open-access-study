@@ -27,7 +27,7 @@ Script: `toolkit/skills/collect-articles/scripts/collect_articles.py` (Python wi
    - ranks them by citations, newer first on ties;
    - goes down the list and checks each one until 10 pass:
      - earliest date = earliest of OpenAlex publication date and Crossref DOI-registered / online date (print or issue dates only if those are missing, because they can be a whole-year volume date); an OpenAlex date of YYYY-01-01 means "year only" and is ignored; must be on or after the cutoff;
-     - no preprint before the cutoff (arXiv date read from the arXiv ID; other preprint servers listed);
+     - no earlier version before the cutoff: every other copy OpenAlex lists and every preprint the publisher linked in Crossref is dated (arXiv, bioRxiv, medRxiv, PsyArXiv, SSRN, ChemRxiv, Research Square, HAL, Zenodo, OSF, ...), and Crossref is searched for a preprint with the same title and an author in common. Data, code and study registrations do not count. A copy whose date cannot be found also drops the article ("date unknown");
      - OpenAlex did not have a record before the cutoff (a sign of an earlier version, such as a working paper);
      - a real journal article: Crossref type `journal-article`; if not in Crossref, the DOI must not be a DataCite (repository) DOI; language is English.
 
@@ -35,4 +35,12 @@ Script: `toolkit/skills/collect-articles/scripts/collect_articles.py` (Python wi
    - `<field>.xlsx`: every article checked, with `chosen` yes/no and `reason`, dates, OA status and link, citations, references count, preprints, topic, abstract;
    - `report.md`: per journal, how many OA articles since the cutoff, how many dropped, how many chosen. Journals with fewer than 10 are marked.
 
-5. **Tell the user** the counts per journal, the journals with fewer than 10, and the common reasons for dropping. Point out anything odd (for example a journal with 0 articles, or all articles marked gold in a journal known to be hybrid: check with `group_by=open_access.oa_status` in OpenAlex).
+5. **After pick-distinct-articles, check the titles of the selection** (costs $0.001 of OpenAlex budget per article, never twice for the same one):
+   ```
+   python toolkit/skills/collect-articles/scripts/collect_articles.py data/journals/filtered-excel data/articles/candidates --check-titles data/articles/selected/selected.xlsx
+   ```
+   If it drops any, run pick-distinct-articles with `--keep` and this check again, until it drops none.
+
+6. **To check an existing list again** without collecting anew: `--recheck` (slow, about 90 minutes for all journals, free). It drops what fails and gives the place to the journal's next most cited article. `--recheck --unsure` repeats only the journals with a failed check or an unknown date.
+
+7. **Tell the user the counts per journal, the journals with fewer than 10, and the common reasons for dropping. Point out anything odd (for example a journal with 0 articles, or all articles marked gold in a journal known to be hybrid: check with `group_by=open_access.oa_status` in OpenAlex).

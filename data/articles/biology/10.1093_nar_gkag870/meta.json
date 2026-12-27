@@ -1,0 +1,1324 @@
+{
+ "doi": "10.1093/nar/gkag870",
+ "key": "10.1093_nar_gkag870",
+ "field": "biology",
+ "journal": "NUCLEIC ACIDS RESEARCH",
+ "title": "ProRB: a structure-free unified framework for joint prediction and design of protein–RNA interactions",
+ "publication_date": "2026-09-07",
+ "authors": [
+  "Yiming Xue",
+  "Xiaojian Liu",
+  "Weimin Zhu",
+  "Shengfan Wang",
+  "Hong‐Bin Shen",
+  "Xiaoyong Pan"
+ ],
+ "openalex_id": "https://openalex.org/W7211913330",
+ "publisher": "Oxford University Press (OUP)",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13548063",
+ "words": 12131,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "B1",
+   "text": "1. Gebauer F, Schwarzl T, Valcárcel J et al. RNA-binding proteins in human genetic disease. Nat Rev Genet. 2021;22:185–98. 10.1038/s41576-020-00302-y",
+   "doi": ""
+  },
+  {
+   "id": "B2",
+   "text": "2. Corley M, Burns MC, Yeo GW. How RNA-binding proteins interact with RNA: molecules and mechanisms. Mol Cell. 2020;78:9–29. 10.1016/j.molcel.2020.03.011",
+   "doi": ""
+  },
+  {
+   "id": "B3",
+   "text": "3. Kastritis PL, Bonvin AMJJ. On the binding affinity of macromolecular interactions: daring to ask why proteins interact. J R Soc Interface. 2013;10:20120835. 10.1098/rsif.2012.0835",
+   "doi": ""
+  },
+  {
+   "id": "B4",
+   "text": "4. Lukong KE, Chang K, Khandjian EW et al. RNA-binding proteins in human genetic disease. Trends Genet. 2008;24:416–25. 10.1016/j.tig.2008.05.004",
+   "doi": ""
+  },
+  {
+   "id": "B5",
+   "text": "5. Han R, Liu X, Pan T et al. CoPRA: bridging cross-domain pretrained sequence models with complex structures for protein–RNA binding affinity prediction. In: Proceedings of the AAAI Conference on Artificial Intelligence, 39, Washington, DC, USA: AAAI Press, 2025, 246–54.",
+   "doi": ""
+  },
+  {
+   "id": "B6",
+   "text": "6. Pandey U, Behara SM, Sharma S et al. DeePNAP: a deep learning method to predict protein–nucleic acid binding affinity from their sequences. J Chem Inf Model. 2024;64:1806–15. 10.1021/acs.jcim.3c01151",
+   "doi": ""
+  },
+  {
+   "id": "B7",
+   "text": "7. Aletayeb P, Biswas AD, Rocca S et al. PANTHER score: protein-affinity for nucleic target-binding, hybridization, and energy regression. RNA. 2026;32:131–49. 10.1261/rna.080646.125",
+   "doi": ""
+  },
+  {
+   "id": "B8",
+   "text": "8. Ridha F, Harini K, Shanmugam NRS et al. Computational design of protein complexes: influence of binding affinity. Chem Commun. 2026;62:752–62. 10.1039/D5CC04821D",
+   "doi": ""
+  },
+  {
+   "id": "B9",
+   "text": "9. Gromiha MM, Harini K. Protein–nucleic acid complexes: docking and binding affinity. Curr Opin Struct Biol. 2025;90:102955. 10.1016/j.sbi.2024.102955",
+   "doi": ""
+  },
+  {
+   "id": "B10",
+   "text": "10. Xia Y, Xia C-Q, Pan X et al. GraphBind: protein structural context embedded rules learned by hierarchical graph neural networks for recognizing nucleic-acid-binding residues. Nucleic Acids Res. 2021;49:e51–. 10.1093/nar/gkab044",
+   "doi": ""
+  },
+  {
+   "id": "B11",
+   "text": "11. Tubiana J, Schneidman-Duhovny D, Wolfson HJ. ScanNet: an interpretable geometric deep learning model for structure-based protein binding site prediction. Nat Methods. 2022;19:730–9. 10.1038/s41592-022-01490-7",
+   "doi": ""
+  },
+  {
+   "id": "B12",
+   "text": "12. Sun L, Xu K, Huang W et al. Predicting dynamic cellular protein–RNA interactions by deep learning using in vivo RNA structures. Cell Res. 2021;31:495–516. 10.1038/s41422-021-00476-y",
+   "doi": ""
+  },
+  {
+   "id": "B13",
+   "text": "13. Shen X, Hou Y, Wang X et al. A deep learning model for characterizing protein–RNA interactions from sequences at single-base resolution. Patterns. 2025;6:101150. 10.1016/j.patter.2024.101150",
+   "doi": ""
+  },
+  {
+   "id": "B14",
+   "text": "14. Zhao Y, Oono K, Takizawa H et al. GenerRNA: a generative pre-trained language model for de novo RNA design. PLoS One. 2024;19:e0310814. 10.1371/journal.pone.0310814",
+   "doi": ""
+  },
+  {
+   "id": "B15",
+   "text": "15. Ozden F, Barazandeh S, Akboga D et al. RNAGEN: a generative adversarial network-based model to generate synthetic RNA sequences to target proteins. ChemBioChem. 2026; 27:e202500445.",
+   "doi": ""
+  },
+  {
+   "id": "B16",
+   "text": "16. Shukueian Tabrizi S, Barazandeh S, Hashemi Aghdam H et al. RNAtranslator: modeling protein-conditional RNA design as sequence-to-sequence natural language translation. PLoS Comput Biol. 2025;21:e1013541. 10.1371/journal.pcbi.1013541",
+   "doi": ""
+  },
+  {
+   "id": "B17",
+   "text": "17. Huang T, Song Z, Ying R et al. Protein–nucleic acid complex modeling with frame averaging transformer. Adv Neural Inf Proces Syst. 2024; 37:127154–80.",
+   "doi": ""
+  },
+  {
+   "id": "B18",
+   "text": "18. Dethoff EA, Chugh J, Mustoe AM et al. Functional complexity and regulation through RNA dynamics. Nature. 2012;482:322–30. 10.1038/nature10885",
+   "doi": ""
+  },
+  {
+   "id": "B19",
+   "text": "19. Harini K, Sekijima M, Gromiha MM. PRA-Pred: structure-based prediction of protein–RNA binding affinity. Int J Biol Macromol. 2024;259:129490. 10.1016/j.ijbiomac.2024.129490",
+   "doi": ""
+  },
+  {
+   "id": "B20",
+   "text": "20. Hong X, Tong X, Xie J et al. An updated dataset and a structure-based prediction model for protein– rna binding affinity. Proteins. 2023;91:1245–53. 10.1002/prot.26503",
+   "doi": ""
+  },
+  {
+   "id": "B21",
+   "text": "21. Deng L, Yang W, Liu H. PredPRBA: prediction of protein–RNA binding affinity using gradient boosted regression trees. Front Genet. 2019;10:637. 10.3389/fgene.2019.00637",
+   "doi": ""
+  },
+  {
+   "id": "B22",
+   "text": "22. Chen SF, Steele RJ, Hocky GM et al. Large-scale multi-omic biosequence transformers for modeling protein–nucleic acid interactions. PLoS One. 2026;21:e0341501. 10.1371/journal.pone.0341501",
+   "doi": ""
+  },
+  {
+   "id": "B23",
+   "text": "23. Ray D, Ha KCH, Nie K et al. RNAcompete methodology and application to determine sequence preferences of unconventional RNA-binding proteins. Methods. 2017;118-119:3–15. 10.1016/j.ymeth.2016.12.003",
+   "doi": ""
+  },
+  {
+   "id": "B24",
+   "text": "24. Abramson J, Adler J, Dunger J et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature. 2024;630:493–500. 10.1038/s41586-024-07487-w",
+   "doi": ""
+  },
+  {
+   "id": "B25",
+   "text": "25. Wohlwend J, Corso G, Passaro S et al. Boltz-1 democratizing biomolecular interaction modeling. bioRxiv, 10.1101/2024.11.19.624167, 20 November 2024, preprint: not peer reviewed.",
+   "doi": ""
+  },
+  {
+   "id": "B26",
+   "text": "26. He Y, Fang P, Shan Y et al. Generalized biological foundation model with unified nucleic acid and protein language. Nat Mach Intell. 2025;7:942–53. 10.1038/s42256-025-01044-4",
+   "doi": ""
+  },
+  {
+   "id": "B27",
+   "text": "27. Zhao H, Yang Y, Zhou Y. Highly accurate and high-resolution function prediction of RNA binding proteins by fold recognition and binding affinity prediction. RNA Biology. 2011;8:988–96. 10.4161/rna.8.6.17813",
+   "doi": ""
+  },
+  {
+   "id": "B28",
+   "text": "28. Zhang C, Zhang X, Freddolino L et al. BioLiP2: an updated structure database for biologically relevant ligand–protein interactions. Nucleic Acids Res. 2024;52:D404–12. 10.1093/nar/gkad630",
+   "doi": ""
+  },
+  {
+   "id": "B29",
+   "text": "29. Wang R, Fang X, Lu Y et al. The PDBbind database: methodologies and updates. J Med Chem. 2005;48:4111–9. 10.1021/jm048957q",
+   "doi": ""
+  },
+  {
+   "id": "B30",
+   "text": "30. Harini K, Srivastava A, Kulandaisamy A et al. ProNAB: database for binding affinities of protein–nucleic acid complexes and their mutants. Nucleic Acids Res. 2022;50:D1528–34. 10.1093/nar/gkab848",
+   "doi": ""
+  },
+  {
+   "id": "B31",
+   "text": "31. Fu L, Niu B, Zhu Z et al. CD-HIT: accelerated for clustering the next-generation sequencing data. Bioinformatics. 2012;28:3150–2. 10.1093/bioinformatics/bts565",
+   "doi": ""
+  },
+  {
+   "id": "B32",
+   "text": "32. Van Kempen M, Kim SS, Tumescheit C et al. Fast and accurate protein structure search with Foldseek. Nat Biotechnol. 2024;42:243–6.",
+   "doi": ""
+  },
+  {
+   "id": "B33",
+   "text": "33. Wei H, Wang W, Peng Z et al. Q-BioLiP: a comprehensive resource for quaternary structure-based protein–ligand interactions. Genomics Proteomics Bioinformatics. 2024;22:qzae001. 10.1093/gpbjnl/qzae001",
+   "doi": ""
+  },
+  {
+   "id": "B34",
+   "text": "34. Lorenz R, Bernhart SH, Höner Zu Siederdissen C et al. ViennaRNA Package 2.0. Algorithms Mol Biol. 2011;6:26. 10.1186/1748-7188-6-26",
+   "doi": ""
+  },
+  {
+   "id": "B35",
+   "text": "35. Xu S, Feng Q, Qiao L et al. Benchmarking all-atom biomolecular structure prediction with FoldBench. Nat Commun. 2025;17:442. 10.1038/s41467-025-67127-3",
+   "doi": ""
+  },
+  {
+   "id": "B36",
+   "text": "36. Hayes T, Rao R, Akin H et al. Simulating 500 million years of evolution with a language model. Science. 2025;387:850–8. 10.1126/science.ads0018",
+   "doi": ""
+  },
+  {
+   "id": "B37",
+   "text": "37. Chen J, Hu Z, Sun S et al. Interpretable RNA foundation model from unannotated data for highly accurate RNA structure and function predictions. bioRxiv, 10.1101/2022.08.06, 07 August 2022, preprint: not peer reviewed.",
+   "doi": ""
+  },
+  {
+   "id": "B38",
+   "text": "38. Grant CE, Bailey TL, Noble WS. FIMO: scanning for occurrences of a given motif. Bioinformatics. 2011;27:1017–8. 10.1093/bioinformatics/btr064",
+   "doi": ""
+  },
+  {
+   "id": "B39",
+   "text": "39. Sasse A, Ray D, Laverty KU et al. A resource of RNA-binding protein motifs across eukaryotes reveals evolutionary dynamics and gene-regulatory function. Nat Biotechnol. 2026;44:1226–36. 10.1038/s41587-025-02733-6",
+   "doi": ""
+  },
+  {
+   "id": "B40",
+   "text": "40. Giudice G, Sánchez-Cabo F, Torroja C et al. ATtRACT—a database of RNA-binding proteins and associated motifs. Database. 2016;2016:baw035. 10.1093/database/baw035",
+   "doi": ""
+  },
+  {
+   "id": "B41",
+   "text": "41. Lin C, Miles WO. Beyond CLIP: advances and opportunities to measure RBP–RNA and RNA–RNA interactions. Nucleic Acids Res. 2019;47:5490–501. 10.1093/nar/gkz295",
+   "doi": ""
+  },
+  {
+   "id": "B42",
+   "text": "42. Li X, Kazan H, Lipshitz HD et al. Finding the target sites of rna -binding proteins. Wiley Interdiscip Rev RNA. 2014;5:111–30. 10.1002/wrna.1201",
+   "doi": ""
+  },
+  {
+   "id": "B43",
+   "text": "43. Noé G, De Gaudenzi JG, Frasch AC. Functionally related transcripts have common RNA motifs for specific RNA-binding proteins in trypanosomes. BMC Mol Biol. 2008;9:107.",
+   "doi": ""
+  },
+  {
+   "id": "B44",
+   "text": "44. Sasse A, Laverty KU, Hughes TR et al. Motif models for RNA-binding proteins. Curr Opin Struct Biol. 2018;53:115–23. 10.1016/j.sbi.2018.08.001",
+   "doi": ""
+  },
+  {
+   "id": "B45",
+   "text": "45. Liu Y, Sun S, Bredy T et al. MotifMap-RNA: a genome-wide map of RBP binding sites. Bioinformatics. 2017;33:2029–31. 10.1093/bioinformatics/btx087",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "2026090705570906300_B1",
+   "doi": "10.1038/s41576-020-00302-y",
+   "author": "Gebauer",
+   "year": "2021",
+   "title": "RNA-binding proteins in human genetic disease",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "2026090705570906300_B2",
+   "doi": "10.1016/j.molcel.2020.03.011",
+   "author": "Corley",
+   "year": "2020",
+   "title": "How RNA-binding proteins interact with RNA: molecules and mechanisms",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "2026090705570906300_B3",
+   "doi": "10.1098/rsif.2012.0835",
+   "author": "Kastritis",
+   "year": "2013",
+   "title": "On the binding affinity of macromolecular interactions: daring to ask why proteins interact",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "2026090705570906300_B4",
+   "doi": "10.1016/j.tig.2008.05.004",
+   "author": "Lukong",
+   "year": "2008",
+   "title": "RNA-binding proteins in human genetic disease",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "2026090705570906300_B5",
+   "doi": "",
+   "author": "Han",
+   "year": "2025",
+   "title": "CoPRA: bridging cross-domain pretrained sequence models with complex structures for protein–RNA binding affinity prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "2026090705570906300_B6",
+   "doi": "10.1021/acs.jcim.3c01151",
+   "author": "Pandey",
+   "year": "2024",
+   "title": "DeePNAP: a deep learning method to predict protein–nucleic acid binding affinity from their sequences",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "2026090705570906300_B7",
+   "doi": "10.1261/rna.080646.125",
+   "author": "Aletayeb",
+   "year": "2026",
+   "title": "PANTHER score: protein-affinity for nucleic target-binding, hybridization, and energy regression",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "2026090705570906300_B8",
+   "doi": "10.1039/d5cc04821d",
+   "author": "Ridha",
+   "year": "2026",
+   "title": "Computational design of protein complexes: influence of binding affinity",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "2026090705570906300_B9",
+   "doi": "10.1016/j.sbi.2024.102955",
+   "author": "Gromiha",
+   "year": "2025",
+   "title": "Protein–nucleic acid complexes: docking and binding affinity",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "2026090705570906300_B10",
+   "doi": "10.1093/nar/gkab044",
+   "author": "Xia",
+   "year": "2021",
+   "title": "GraphBind: protein structural context embedded rules learned by hierarchical graph neural networks for recognizing nucleic-acid-binding residues",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "2026090705570906300_B11",
+   "doi": "10.1038/s41592-022-01490-7",
+   "author": "Tubiana",
+   "year": "2022",
+   "title": "ScanNet: an interpretable geometric deep learning model for structure-based protein binding site prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "2026090705570906300_B12",
+   "doi": "10.1038/s41422-021-00476-y",
+   "author": "Sun",
+   "year": "2021",
+   "title": "Predicting dynamic cellular protein–RNA interactions by deep learning using in vivo RNA structures",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "2026090705570906300_B13",
+   "doi": "10.1016/j.patter.2024.101150",
+   "author": "Shen",
+   "year": "2025",
+   "title": "A deep learning model for characterizing protein–RNA interactions from sequences at single-base resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "2026090705570906300_B14",
+   "doi": "10.1371/journal.pone.0310814",
+   "author": "Zhao",
+   "year": "2024",
+   "title": "GenerRNA: a generative pre-trained language model for de novo RNA design",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "2026090705570906300_B15",
+   "doi": "10.1002/cbic.202500445",
+   "author": "Ozden",
+   "year": "2026",
+   "title": "RNAGEN: a generative adversarial network-based model to generate synthetic RNA sequences to target proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "2026090705570906300_B16",
+   "doi": "10.1371/journal.pcbi.1013541",
+   "author": "Shukueian Tabrizi",
+   "year": "2025",
+   "title": "RNAtranslator: modeling protein-conditional RNA design as sequence-to-sequence natural language translation",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "2026090705570906300_B17",
+   "doi": "10.52202/079017-4038",
+   "author": "Huang",
+   "year": "2024",
+   "title": "Protein–nucleic acid complex modeling with frame averaging transformer",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "2026090705570906300_B18",
+   "doi": "10.1038/nature10885",
+   "author": "Dethoff",
+   "year": "2012",
+   "title": "Functional complexity and regulation through RNA dynamics",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "2026090705570906300_B19",
+   "doi": "10.1016/j.ijbiomac.2024.129490",
+   "author": "Harini",
+   "year": "2024",
+   "title": "PRA-Pred: structure-based prediction of protein–RNA binding affinity",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "2026090705570906300_B20",
+   "doi": "10.1002/prot.26503",
+   "author": "Hong",
+   "year": "2023",
+   "title": "An updated dataset and a structure-based prediction model for protein– rna binding affinity",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "2026090705570906300_B21",
+   "doi": "10.3389/fgene.2019.00637",
+   "author": "Deng",
+   "year": "2019",
+   "title": "PredPRBA: prediction of protein–RNA binding affinity using gradient boosted regression trees",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "2026090705570906300_B22",
+   "doi": "10.1371/journal.pone.0341501",
+   "author": "Chen",
+   "year": "2026",
+   "title": "Large-scale multi-omic biosequence transformers for modeling protein–nucleic acid interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "2026090705570906300_B23",
+   "doi": "10.1016/j.ymeth.2016.12.003",
+   "author": "Ray",
+   "year": "2017",
+   "title": "RNAcompete methodology and application to determine sequence preferences of unconventional RNA-binding proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "2026090705570906300_B24",
+   "doi": "10.1038/s41586-024-07487-w",
+   "author": "Abramson",
+   "year": "2024",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "2026090705570906300_B25",
+   "doi": "10.1101/2024.11.19.624167",
+   "author": "Wohlwend",
+   "year": "",
+   "title": "Boltz-1 democratizing biomolecular interaction modeling",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "2026090705570906300_B26",
+   "doi": "10.1038/s42256-025-01044-4",
+   "author": "He",
+   "year": "2025",
+   "title": "Generalized biological foundation model with unified nucleic acid and protein language",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "2026090705570906300_B27",
+   "doi": "10.4161/rna.8.6.17813",
+   "author": "Zhao",
+   "year": "2011",
+   "title": "Highly accurate and high-resolution function prediction of RNA binding proteins by fold recognition and binding affinity prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "2026090705570906300_B28",
+   "doi": "10.1093/nar/gkad630",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "BioLiP2: an updated structure database for biologically relevant ligand–protein interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "2026090705570906300_B29",
+   "doi": "10.1021/jm048957q",
+   "author": "Wang",
+   "year": "2005",
+   "title": "The PDBbind database: methodologies and updates",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "2026090705570906300_B30",
+   "doi": "10.1093/nar/gkab848",
+   "author": "Harini",
+   "year": "2022",
+   "title": "ProNAB: database for binding affinities of protein–nucleic acid complexes and their mutants",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "2026090705570906300_B31",
+   "doi": "10.1093/bioinformatics/bts565",
+   "author": "Fu",
+   "year": "2012",
+   "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "2026090705570906300_B32",
+   "doi": "10.1038/s41587-023-01773-0",
+   "author": "Van Kempen",
+   "year": "2024",
+   "title": "Fast and accurate protein structure search with Foldseek",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "2026090705570906300_B33",
+   "doi": "10.1093/gpbjnl/qzae001",
+   "author": "Wei",
+   "year": "2024",
+   "title": "Q-BioLiP: a comprehensive resource for quaternary structure-based protein–ligand interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "2026090705570906300_B34",
+   "doi": "10.1186/1748-7188-6-26",
+   "author": "Lorenz",
+   "year": "2011",
+   "title": "ViennaRNA Package 2.0",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "2026090705570906300_B35",
+   "doi": "10.1038/s41467-025-67127-3",
+   "author": "Xu",
+   "year": "2025",
+   "title": "Benchmarking all-atom biomolecular structure prediction with FoldBench",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "2026090705570906300_B36",
+   "doi": "10.1126/science.ads0018",
+   "author": "Hayes",
+   "year": "2025",
+   "title": "Simulating 500 million years of evolution with a language model",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "2026090705570906300_B37",
+   "doi": "10.1101/2022.08.06",
+   "author": "Chen",
+   "year": "",
+   "title": "Interpretable RNA foundation model from unannotated data for highly accurate RNA structure and function predictions",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "2026090705570906300_B38",
+   "doi": "10.1093/bioinformatics/btr064",
+   "author": "Grant",
+   "year": "2011",
+   "title": "FIMO: scanning for occurrences of a given motif",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "2026090705570906300_B39",
+   "doi": "10.1038/s41587-025-02733-6",
+   "author": "Sasse",
+   "year": "2026",
+   "title": "A resource of RNA-binding protein motifs across eukaryotes reveals evolutionary dynamics and gene-regulatory function",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "2026090705570906300_B40",
+   "doi": "10.1093/database/baw035",
+   "author": "Giudice",
+   "year": "2016",
+   "title": "ATtRACT—a database of RNA-binding proteins and associated motifs",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "2026090705570906300_B41",
+   "doi": "10.1093/nar/gkz295",
+   "author": "Lin",
+   "year": "2019",
+   "title": "Beyond CLIP: advances and opportunities to measure RBP–RNA and RNA–RNA interactions",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "2026090705570906300_B42",
+   "doi": "10.1002/wrna.1201",
+   "author": "Li",
+   "year": "2014",
+   "title": "Finding the target sites of rna -binding proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "2026090705570906300_B43",
+   "doi": "10.1186/1471-2199-9-107",
+   "author": "Noé",
+   "year": "2008",
+   "title": "Functionally related transcripts have common RNA motifs for specific RNA-binding proteins in trypanosomes",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "2026090705570906300_B44",
+   "doi": "10.1016/j.sbi.2018.08.001",
+   "author": "Sasse",
+   "year": "2018",
+   "title": "Motif models for RNA-binding proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "2026090705570906300_B45",
+   "doi": "10.1093/bioinformatics/btx087",
+   "author": "Liu",
+   "year": "2017",
+   "title": "MotifMap-RNA: a genome-wide map of RBP binding sites",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W4396721167",
+   "doi": "10.1038/s41586-024-07487-w",
+   "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Josh Abramson",
+    "Jonas Adler",
+    "Jack Dunger",
+    "Richard Evans",
+    "Tim Green",
+    "Alexander Pritzel",
+    "Olaf Ronneberger",
+    "Lindsay Willmore",
+    "Andrew J. Ballard",
+    "Joshua Bambrick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170747616",
+   "doi": "10.1093/bioinformatics/bts565",
+   "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "LiMin Fu",
+    "Beifang Niu",
+    "Zhengwei Zhu",
+    "Sitao Wu",
+    "Weizhong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2086561953",
+   "doi": "10.1186/1748-7188-6-26",
+   "title": "ViennaRNA Package 2.0",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ronny Lorenz",
+    "Stephan H. Bernhart",
+    "Christian Höner zu Siederdissen",
+    "Hakim Tafer",
+    "Christoph Flamm",
+    "Peter Florian Stadler",
+    "Ivo L. Hofacker"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2140952049",
+   "doi": "10.1093/bioinformatics/btr064",
+   "title": "FIMO: scanning for occurrences of a given motif",
+   "year": 2011,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Charles E. Grant",
+    "Timothy L. Bailey",
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4375858802",
+   "doi": "10.1038/s41587-023-01773-0",
+   "title": "Fast and accurate protein structure search with Foldseek",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Michel van Kempen",
+    "Stephanie S. Kim",
+    "Charlotte Tumescheit",
+    "Milot Mirdita",
+    "Jeong-Jae Lee",
+    "Cameron L. M. Gilchrist",
+    "Johannes Söding",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406440058",
+   "doi": "10.1126/science.ads0018",
+   "title": "Simulating 500 million years of evolution with a language model",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas Hayes",
+    "Roshan Rao",
+    "Halil Akin",
+    "Nicholas James Sofroniew",
+    "Deniz Oktay",
+    "Zeming Lin",
+    "Robert Verkuil",
+    "Vincent Q. Tran",
+    "Jonathan Deaton",
+    "Marius Wiggert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1993046136",
+   "doi": "10.1021/jm048957q",
+   "title": "The PDBbind Database: Methodologies and Updates",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Renxiao Wang",
+    "Xueliang Fang",
+    "Yipin Lu",
+    "Chao‐Yie Yang",
+    "Shaomeng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3014677172",
+   "doi": "10.1016/j.molcel.2020.03.011",
+   "title": "How RNA-Binding Proteins Interact with RNA: Molecules and Mechanisms",
+   "year": 2020,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Meredith Corley",
+    "Margaret C. Burns",
+    "Gene Wei-Ming Yeo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404565424",
+   "doi": "10.1038/s41592-026-03389-z",
+   "title": "Boltz-1: democratizing biomolecular interaction modeling",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jeremy Wohlwend",
+    "Gabriele Corso",
+    "Saro Passaro",
+    "Noah Getz",
+    "Mateo Reveiz",
+    "Menghua Wu",
+    "Ken Leidal",
+    "Wojtek Swiderski",
+    "Liam Atkinson",
+    "Tally Portnoi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3106930452",
+   "doi": "10.1038/s41576-020-00302-y",
+   "title": "RNA-binding proteins in human genetic disease",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fátima Gebauer",
+    "Thomas Schwarzl",
+    "Juan Valcárcel",
+    "Matthias W. Hentze"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076563297",
+   "doi": "10.1016/j.tig.2008.05.004",
+   "title": "RNA-binding proteins in human genetic disease",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kiven Erique Lukong",
+    "Kai-wei Chang",
+    "Édouard W. Khandjian",
+    "Stéphane Richard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2099861795",
+   "doi": "10.1098/rsif.2012.0835",
+   "title": "On the binding affinity of macromolecular interactions: daring to ask why proteins interact",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Panagiotis L. Kastritis",
+    "Alexandre M. J. J. Bonvin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2030394302",
+   "doi": "10.1038/nature10885",
+   "title": "Functional complexity and regulation through RNA dynamics",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth A. Dethoff",
+    "Jeetender Chugh",
+    "Anthony M. Mustoe",
+    "Hashim M. Al‐Hashimi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229031603",
+   "doi": "10.1038/s41592-022-01490-7",
+   "title": "ScanNet: an interpretable geometric deep learning model for structure-based protein binding site prediction",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jérôme Tubiana",
+    "Dina Schneidman‐Duhovny",
+    "Haim J. Wolfson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2331530999",
+   "doi": "10.1093/database/baw035",
+   "title": "ATtRACT—a database of RNA-binding proteins and associated motifs",
+   "year": 2016,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Girolamo Giudice",
+    "Fátima Sánchez‐Cabo",
+    "Carlos Torroja",
+    "Enrique Lara‐Pezzi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385407166",
+   "doi": "10.1093/nar/gkad630",
+   "title": "BioLiP2: an updated structure database for biologically relevant ligand–protein interactions",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chengxin Zhang",
+    "Xi Zhang",
+    "Lydia Freddolino",
+    "Yang Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3126876258",
+   "doi": "10.1093/nar/gkab044",
+   "title": "GraphBind: protein structural context embedded rules learned by hierarchical graph neural networks for recognizing nucleic-acid-binding residues",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ying Xia",
+    "Chunqiu Xia",
+    "Xiaoyong Pan",
+    "Hong‐Bin Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416985807",
+   "doi": "10.1038/s41467-025-67127-3",
+   "title": "Benchmarking all-atom biomolecular structure prediction with FoldBench",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sheng Yong Xu",
+    "Qiantai Feng",
+    "Lifeng Qiao",
+    "Hao Wu",
+    "Tao Shen",
+    "Yu Cheng",
+    "Shuangjia Zheng",
+    "Siqi Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411428681",
+   "doi": "10.1038/s42256-025-01044-4",
+   "title": "Generalized biological foundation model with unified nucleic acid and protein language",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yong He",
+    "Pan Fang",
+    "Yongtao Shan",
+    "Yuanfei Pan",
+    "Yanhong Wei",
+    "Yichang Chen",
+    "Yihao Chen",
+    "Yi Liu",
+    "Zhenyu Zeng",
+    "Zhan Mei Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384008448",
+   "doi": "10.1002/cbic.202500445",
+   "title": "RNAGEN: A Generative Adversarial Network‐Based Model to Generate Synthetic RNA Sequences to Target Proteins",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Furkan Özden",
+    "Sina Barazandeh",
+    "Doğuş Akboğa",
+    "Sobhan Shokoueian Tabrizi",
+    "Urartu Özgür Şafak Şeker",
+    "A. Ercüment Çiçek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3130271948",
+   "doi": "10.1038/s41422-021-00476-y",
+   "title": "Predicting dynamic cellular protein–RNA interactions by deep learning using in vivo RNA structures",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Lei Sun",
+    "Kui Xu",
+    "Wenze Huang",
+    "Yucheng T. Yang",
+    "Pan Li",
+    "Lei Tang",
+    "Tuanlin Xiong",
+    "Qiangfeng Cliff Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403023684",
+   "doi": "10.1371/journal.pone.0310814",
+   "title": "GenerRNA: A generative pre-trained language model for de novo RNA design",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yichong Zhao",
+    "Kenta Oono",
+    "Hiroki Takizawa",
+    "Masaaki Kotera"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390578919",
+   "doi": "10.1093/gpbjnl/qzae001",
+   "title": "Q-BioLiP: A Comprehensive Resource for Quaternary Structure-based Protein–ligand Interactions",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hong Wei",
+    "Wenkai Wang",
+    "Zhenling Peng",
+    "Jianyi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412707885",
+   "doi": "10.1038/s41587-025-02733-6",
+   "title": "A resource of RNA-binding protein motifs across eukaryotes reveals evolutionary dynamics and gene-regulatory function",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Alexander Sasse",
+    "Debashish Ray",
+    "Kaitlin U. Laverty",
+    "Cyrus L. Tam",
+    "Mihai Albu",
+    "Hong Zheng",
+    "Yevgen Levdansky",
+    "Olga Lyudovyk",
+    "Taykhoom Dalal",
+    "Kate Nie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1929414144",
+   "doi": "10.1002/wrna.1201",
+   "title": "Finding the target sites of RNA ‐binding proteins",
+   "year": 2013,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Xiao Li",
+    "Hilal Kazan",
+    "Howard D. Lipshitz",
+    "Quaid Morris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3204054344",
+   "doi": "10.1093/nar/gkab848",
+   "title": "ProNAB: database for binding affinities of protein–nucleic acid complexes and their mutants",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kannan Harini",
+    "Ambuj Srivastava",
+    "Arulsamy Kulandaisamy",
+    "M. Michael Gromiha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409346604",
+   "doi": "10.1609/aaai.v39i1.32001",
+   "title": "CoPRA: Bridging Cross-domain Pretrained Sequence Models with Complex Structures for Protein-RNA Binding Affinity Prediction",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rong Han",
+    "Xiaohong Liu",
+    "Tong Pan",
+    "Jing Xu",
+    "Xiaoyu Wang",
+    "Wuyang Lan",
+    "Zhenyu Li",
+    "Zixuan Wang",
+    "Jiangning Song",
+    "Guangyu Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406270657",
+   "doi": "10.1016/j.patter.2024.101150",
+   "title": "A deep learning model for characterizing protein-RNA interactions from sequences at single-base resolution",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xilin Shen",
+    "Yayan Hou",
+    "Xueer Wang",
+    "Chunyong Zhang",
+    "Jilei Liu",
+    "Hongru Shen",
+    "Wei Wang",
+    "Yichen Yang",
+    "Yang Meng",
+    "Yang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416535416",
+   "doi": "10.1039/d5cc04821d",
+   "title": "Computational design of protein complexes: influence of binding affinity",
+   "year": 2026,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fathima Ridha",
+    "Kannan Harini",
+    "N. R. Siva Shanmugam",
+    "Rahul Nikam",
+    "M. Michael Gromiha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2560785030",
+   "doi": "10.1016/j.ymeth.2016.12.003",
+   "title": "RNAcompete methodology and application to determine sequence preferences of unconventional RNA-binding proteins",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Debashish Ray",
+    "Kevin C.H. Ha",
+    "Kate Nie",
+    "Hong Zheng",
+    "Timothy R. Hughes",
+    "Quaid Morris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2943884917",
+   "doi": "10.1093/nar/gkz295",
+   "title": "Beyond CLIP: advances and opportunities to measure RBP–RNA and RNA–RNA interactions",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenyu Lin",
+    "Wayne O. Miles"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390843529",
+   "doi": "10.1016/j.ijbiomac.2024.129490",
+   "title": "PRA-Pred: Structure-based prediction of protein-RNA binding affinity",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Kannan Harini",
+    "Masakazu Sekijima",
+    "M. Michael Gromiha"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414798660",
+   "doi": "10.1371/journal.pcbi.1013541",
+   "title": "RNAtranslator: Modeling protein-conditional RNA design as sequence-to-sequence natural language translation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sobhan Shukueian Tabrizi",
+    "Sina Barazandeh",
+    "Helyasadat Hashemi Aghdam",
+    "A. Ercüment Çiçek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950473530",
+   "doi": "10.3389/fgene.2019.00637",
+   "title": "PredPRBA: Prediction of Protein-RNA Binding Affinity Using Gradient Boosted Regression Trees",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lei Deng",
+    "Wenyi Yang",
+    "Hui Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404884561",
+   "doi": "10.1016/j.sbi.2024.102955",
+   "title": "Protein-nucleic acid complexes: Docking and binding affinity",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "M. Michael Gromiha",
+    "Kannan Harini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392622756",
+   "doi": "10.1021/acs.jcim.3c01151",
+   "title": "DeePNAP: A Deep Learning Method to Predict Protein–Nucleic Acid Binding Affinity from Their Sequences",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Uddeshya Pandey",
+    "Sasi M. Behara",
+    "Siddhant Sharma",
+    "Rachit S. Patil",
+    "Souparnika Nambiar",
+    "Debasish Koner",
+    "Hussain Bhukya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000036186",
+   "doi": "10.4161/rna.8.6.17813",
+   "title": "Highly accurate and high-resolution function prediction of RNA binding proteins by fold recognition and binding affinity prediction",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Huiying Zhao",
+    "Yuedong Yang",
+    "Yaoqi Zhou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2027023374",
+   "doi": "10.1186/1471-2199-9-107",
+   "title": "Functionally related transcripts have common RNA motifs for specific RNA-binding proteins in trypanosomes",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Griselda Noé",
+    "Javier G. De Gaudenzi",
+    "Alberto C.C. Frasch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367051473",
+   "doi": "10.1002/prot.26503",
+   "title": "An updated dataset and a structure‐based prediction model for protein– RNA binding affinity",
+   "year": 2023,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xu Hong",
+    "Xiaoxue Tong",
+    "Juan Xie",
+    "Pinyu Liu",
+    "Xudong Liu",
+    "Qi Song",
+    "Sen Liu",
+    "Shiyong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415795254",
+   "doi": "10.52202/079017-4038",
+   "title": "Protein-Nucleic Acid Complex Modeling with Frame Averaging Transformer",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Tinglin Huang",
+    "Zhenqiao Song",
+    "Rex Ying",
+    "Wengong Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2340806531",
+   "doi": "10.1016/j.sbi.2018.08.001",
+   "title": "Motif models for RNA-binding proteins",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Alexander Sasse",
+    "Kaitlin U. Laverty",
+    "Timothy R. Hughes",
+    "Quaid Morris"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416969349",
+   "doi": "10.1261/rna.080646.125",
+   "title": "PANTHER Score: Protein-Affinity for Nucleic Target-binding, Hybridization, and Energy Regression",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Parisa Aletayeb",
+    "Akash Deep Biswas",
+    "Stefano Rocca",
+    "Carmine Talarico",
+    "Giulio Vistoli",
+    "Alessandro Pedretti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2594622866",
+   "doi": "10.1093/bioinformatics/btx087",
+   "title": "MotifMap-RNA: a genome-wide map of RBP binding sites",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yu Liu",
+    "Sha Sun",
+    "Timothy William Bredy",
+    "Marcelo A. Wood",
+    "Robert C. Spitale",
+    "Pierre Baldi"
+   ]
+  }
+ ]
+}

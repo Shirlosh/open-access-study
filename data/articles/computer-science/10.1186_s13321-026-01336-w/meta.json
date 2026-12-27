@@ -1,0 +1,1532 @@
+{
+ "doi": "10.1186/s13321-026-01336-w",
+ "key": "10.1186_s13321-026-01336-w",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Quantifying multi-objective optimization in generative chemistry for molecule design",
+ "publication_date": "2026-11-23",
+ "authors": [
+  "Paula Torren-Peraire",
+  "Nadine Schneider",
+  "Raquel Rodríguez-Pérez",
+  "Robin A. Fairhurst",
+  "Jessica Lanini"
+ ],
+ "openalex_id": "https://openalex.org/W7204775202",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13825504",
+ "words": 7185,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Ivanenkov Y et al (2023) The hitchhiker’s guide to deep learning driven generative chemistry. ACS Med Chem Lett 14(7):901–915. 10.1021/acsmedchemlett.3c00041",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Anstine DM, Isayev O (2023) Generative models as an emerging paradigm in the chemical sciences. J Am Chem Soc 145(16):8736–8750. 10.1021/jacs.2c13467",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Catacutan DB, Alexander J, Arnold A, Stokes JM (2024) Machine learning in preclinical drug discovery. Nat Chem Biol 20(8):960–973. 10.1038/s41589-024-01679-1",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Du Y et al (2024) Machine learning-aided generative molecular design. Nat Mach Intell 6(6):589–604. 10.1038/s42256-024-00843-5",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Perron Q et al (2022) Deep generative models for ligand‐based de novo design applied to multi‐parametric optimization. J Comput Chem 43(10):692–703. 10.1002/jcc.26826",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Ivanenkov YA et al (2023) Chemistry42: an AI-driven platform for molecular design and optimization. J Chem Inf Model 63(3):695–701. 10.1021/acs.jcim.2c01191",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. Kingma DP, Welling M (2014) Auto-encoding variational bayes. In: International conference on learning representations",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Mitchell M (1996) An introduction to genetic algorithms. The MIT Press",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Lipman Y, Chen RT, Ben-Hamu H, Nickel M, Le M. Flow Matching for Generative Modeling. In: 11th International conference on learning representations. ICLR 2023. https://arxiv.org/pdf/2210.02747",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. Adv Neural Inf Process Syst 33:6840–6851",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Winter R, Montanari F, Noé F, Clevert D-A (2019) Learning continuous and data-driven molecular descriptors by translating equivalent chemical representations. Chem Sci 10(6):1692–1701. 10.1039/C8SC04175J",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Ochiai T et al (2023) Variational autoencoder-based chemical latent space for large molecular structures with 3D complexity. Commun Chem 6(1):249. 10.1038/s42004-023-01054-6",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Jin W, Barzilay R, Jaakkola T (2018) Junction tree variational autoencoder for molecular graph generation. In: 35th International conference on machine learning. http://proceedings.mlr.press/v80/jin18a",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Gómez-Bombarelli R et al (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4(2):268–276. 10.1021/acscentsci.7b00572",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Müller AT, Atz K, Reutlinger M, Zorn N (2024) Combining graph attention and recurrent neural networks in a variational autoencoder for molecular representation learning and drug design. In: ICML'24 Workshop ML for life and material science: from theory to industry applications",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Maziarz K et al (2022) Learning to extend molecular scaffolds with structural motifs. In: International conference on learning representations. https://openreview.net/forum?id=ZTsoE8G3GG",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Jensen JH (2019) A graph-based genetic algorithm and generative model/Monte Carlo tree search for the exploration of chemical space. Chem Sci 10(12):3567–3572. 10.1039/C8SC05372C",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Lee S et al (2025) GenMol: a drug discovery generalist with discrete diffusion. In: Forty-second international conference on machine learning. https://arxiv.org/pdf/2501.06158v1",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Cretu M et al (2025) SynFlowNet: design of diverse and novel molecules with synthesis constraints. In: 13th International conference on learning representations, ICLR. pp 87172–87197. http://arxiv.org/abs/2405.01155",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Eijkelboom F, Bartosh G, Naesseth CA, Welling M, van de Meent JW (2024) Variational flow matching for graph generation. Adv Neural Inf Proc Syst 37:11735–11764",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Rácz A et al (2025) The changing landscape of medicinal chemistry optimization. Nat Rev Drug Discov 24(11):870–887. 10.1038/s41573-025-01225-1",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Kombo DC, LaMarche MJ (2025) The logic of chemical optimization. J Med Chem 68(11):11572–11585. 10.1021/acs.jmedchem.5c00445",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Torren-Peraire P, Schneider N, Rodríguez-Pérez R, Fairhurst RA, Lanini J (2026) Multi-objective optimization in the context of generative chemistry. Nat Commun 17(1):9405. 10.1038/s41467-026-77324-3",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Landolfi L, Catalanotti B, Janet JP (2025) Finding balance: multi-objective optimization in molecular generative modeling. ChemRxiv. 10.26434/chemrxiv-2025-1h1qd",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Yong A, Tripp A, Hosseini-Gerami L, Paige B (2025) A study of EHVI vs fixed scalarization for molecule design. arXiv preprint. 10.48550/arXiv.2507.13704",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Loeffler HH et al (2024) Reinvent 4: modern AI–driven generative molecule design. J Cheminform 16(1):20. 10.1186/s13321-024-00812-5",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Leuschner L, Palomino-Hernandez O (2025) The impact of reward scalarization and weight scheduling on optimization dynamics in multi-objective molecular design. J Cheminform. 10.26434/chemrxiv-2025-pmnmb",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Liu X, Ye K, van Vlijmen HWT, Emmerich MTM, IJzermanvan AP, van Westen GJP (2021) DrugEx v2: de novo design of drug molecules by pareto-based multi-objective reinforcement learning in polypharmacology. J. Cheminform. 13(1):85. 10.1186/s13321-021-00561-9",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Liu X, Ye K, van Vlijmen HWT, IJzerman AP, van Westen GJP (2023) DrugEx v3: scaffold-constrained drug design with graph transformer-based reinforcement learning. J Cheminform 15(1):24. 10.1186/s13321-023-00694-z",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Muthyala MR, Sorourifar F, Tan T, Peng Y, Paulson JA (2026) Generative multiobjective Bayesian optimization with scalable batch evaluations for sample-efficient de novo molecular design. Ind Eng Chem Res 65(1):628–642. 10.1021/acs.iecr.5c03166",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Fromer JC, Graff DE, Coley CW (2024) Pareto optimization to accelerate multi-objective virtual screening. Digit Discov 3(3):467–481. 10.1039/D3DD00227F",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Zdrazil B et al (2023) The ChEMBL database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. Nucleic Acids Res 52(D1):D1180–D1192. 10.1093/NAR/GKAD1004",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Tosstorff A et al (2022) A high quality, industrial data set for binding affinity prediction: performance comparison in different early drug discovery scenarios. J Comput Aided Mol Des 36(10):753–765. 10.1007/s10822-022-00478-x",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Bailey M et al (2024) Deep batch active learning for drug discovery. Elife. 10.7554/eLife.89679.2",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Kruger F, Fechner N, Stiefl N (2020) Automated identification of chemical series: classifying like a medicinal chemist. J Chem Inf Model 60(6):2888–2902. 10.1021/acs.jcim.0c00204",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Fialková V et al (2022) LibINVENT: reaction-based generative scaffold decoration for in silico library design. J Chem Inf Model 62(9):2046–2063. 10.1021/acs.jcim.1c00469",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Bickerton GR, Paolini GV, Besnard J, Muresan S, Hopkins AL (2012) Quantifying the chemical beauty of drugs. Nat Chem 4(2):90–98. 10.1038/nchem.1243",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Ertl P, Schuffenhauer A (2009) Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions. J Cheminform 1(1):8. 10.1186/1758-2946-1-8",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. RDKit: Open-source cheminformatics. https://www.rdkit.org .",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Kim S et al (2021) PubChem in 2021: new data content and improved web interfaces. Nucleic Acids Res 49(D1):D1388–D1395. 10.1093/nar/gkaa971",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754. 10.1021/ci100050t",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Lanini J et al (2023) PREFER: a new predictive modeling framework for molecular discovery. J Chem Inf Model 63(15):4497–4504. 10.1021/acs.jcim.3c00523",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Wang N-N et al (2016) ADME properties evaluation in drug discovery: prediction of Caco-2 cell permeability using a combination of NSGA-II and boosting. J Chem Inf Model 56(4):763–773. 10.1021/acs.jcim.5b00642",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Bowman VJ (1976) On the relationship of the Tchebycheff norm and the efficient frontier of multiple-criteria objectives. Springer, Berlin, pp 76–86. 10.1007/978-3-642-87563-2_5",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Steuer RE, Choo E-U (1983) An interactive weighted Tchebycheff procedure for multiple objective programming. Math Program 26(3):326–344. 10.1007/BF02591870",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Lamont G, Veldhuizen DV (1999) Multiobjective evolutionary algorithms: classifications, analyses, and new innovations",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Schuffenhauer A et al (2020) Evolution of Novartis’ small molecule screening deck design. J Med Chem 63(23):14425–14447. 10.1021/acs.jmedchem.0c01332",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Friedman M (1937) The use of ranks to avoid the assumption of normality implicit in the analysis of variance. J Am Stat Assoc 32(200):675. 10.2307/2279372",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Holm S (1979) A simple sequentially rejective multiple test procedure. Scand J Stat 6:65–70",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Wilcoxon F (1945) Individual comparisons by ranking methods. Biometrics Bull 1(6):80. 10.2307/3001968",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Luukkonen S, van den Maagdenberg HW, Emmerich MTM, van Westen GJP (2023) Artificial intelligence in multi-objective drug design. Curr Opin Struct Biol 79:102537. 10.1016/j.sbi.2023.102537",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Özçelik R, Grisoni F (2025) How evaluation choices distort the outcome of generative drug discovery. J Cheminform 17(1):169. 10.1186/s13321-025-01108-y",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1336_CR1",
+   "doi": "10.1021/acsmedchemlett.3c00041",
+   "author": "Y Ivanenkov",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ivanenkov Y et al (2023) The hitchhiker’s guide to deep learning driven generative chemistry. ACS Med Chem Lett 14(7):901–915. https://doi.org/10.1021/acsmedchemlett.3c00041"
+  },
+  {
+   "n": 2,
+   "key": "1336_CR2",
+   "doi": "10.1021/jacs.2c13467",
+   "author": "DM Anstine",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Anstine DM, Isayev O (2023) Generative models as an emerging paradigm in the chemical sciences. J Am Chem Soc 145(16):8736–8750. https://doi.org/10.1021/jacs.2c13467"
+  },
+  {
+   "n": 3,
+   "key": "1336_CR3",
+   "doi": "10.1038/s41589-024-01679-1",
+   "author": "DB Catacutan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Catacutan DB, Alexander J, Arnold A, Stokes JM (2024) Machine learning in preclinical drug discovery. Nat Chem Biol 20(8):960–973. https://doi.org/10.1038/s41589-024-01679-1"
+  },
+  {
+   "n": 4,
+   "key": "1336_CR4",
+   "doi": "10.1038/s42256-024-00843-5",
+   "author": "Y Du",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Du Y et al (2024) Machine learning-aided generative molecular design. Nat Mach Intell 6(6):589–604. https://doi.org/10.1038/s42256-024-00843-5"
+  },
+  {
+   "n": 5,
+   "key": "1336_CR5",
+   "doi": "10.1002/jcc.26826",
+   "author": "Q Perron",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Perron Q et al (2022) Deep generative models for ligand‐based de novo design applied to multi‐parametric optimization. J Comput Chem 43(10):692–703. https://doi.org/10.1002/jcc.26826"
+  },
+  {
+   "n": 6,
+   "key": "1336_CR6",
+   "doi": "10.1021/acs.jcim.2c01191",
+   "author": "YA Ivanenkov",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ivanenkov YA et al (2023) Chemistry42: an AI-driven platform for molecular design and optimization. J Chem Inf Model 63(3):695–701. https://doi.org/10.1021/acs.jcim.2c01191"
+  },
+  {
+   "n": 7,
+   "key": "1336_CR7",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kingma DP, Welling M (2014) Auto-encoding variational bayes. In: International conference on learning representations"
+  },
+  {
+   "n": 8,
+   "key": "1336_CR8",
+   "doi": "10.7551/mitpress/3927.001.0001",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Mitchell M (1996) An introduction to genetic algorithms. The MIT Press"
+  },
+  {
+   "n": 9,
+   "key": "1336_CR9",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lipman Y, Chen RT, Ben-Hamu H, Nickel M, Le M. Flow Matching for Generative Modeling. In: 11th International conference on learning representations. ICLR 2023. https://arxiv.org/pdf/2210.02747"
+  },
+  {
+   "n": 10,
+   "key": "1336_CR10",
+   "doi": "",
+   "author": "J Ho",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Ho J, Jain A, Abbeel P (2020) Denoising diffusion probabilistic models. Adv Neural Inf Process Syst 33:6840–6851"
+  },
+  {
+   "n": 11,
+   "key": "1336_CR11",
+   "doi": "10.1039/c8sc04175j",
+   "author": "R Winter",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Winter R, Montanari F, Noé F, Clevert D-A (2019) Learning continuous and data-driven molecular descriptors by translating equivalent chemical representations. Chem Sci 10(6):1692–1701. https://doi.org/10.1039/C8SC04175J"
+  },
+  {
+   "n": 12,
+   "key": "1336_CR12",
+   "doi": "10.1038/s42004-023-01054-6",
+   "author": "T Ochiai",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Ochiai T et al (2023) Variational autoencoder-based chemical latent space for large molecular structures with 3D complexity. Commun Chem 6(1):249. https://doi.org/10.1038/s42004-023-01054-6"
+  },
+  {
+   "n": 13,
+   "key": "1336_CR13",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jin W, Barzilay R, Jaakkola T (2018) Junction tree variational autoencoder for molecular graph generation. In: 35th International conference on machine learning. http://proceedings.mlr.press/v80/jin18a"
+  },
+  {
+   "n": 14,
+   "key": "1336_CR14",
+   "doi": "10.1021/acscentsci.7b00572",
+   "author": "R Gómez-Bombarelli",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Gómez-Bombarelli R et al (2018) Automatic chemical design using a data-driven continuous representation of molecules. ACS Cent Sci 4(2):268–276. https://doi.org/10.1021/acscentsci.7b00572"
+  },
+  {
+   "n": 15,
+   "key": "1336_CR15",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Müller AT, Atz K, Reutlinger M, Zorn N (2024) Combining graph attention and recurrent neural networks in a variational autoencoder for molecular representation learning and drug design. In: ICML'24 Workshop ML for life and material science: from theory to industry applications"
+  },
+  {
+   "n": 16,
+   "key": "1336_CR16",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Maziarz K et al (2022) Learning to extend molecular scaffolds with structural motifs. In: International conference on learning representations. https://openreview.net/forum?id=ZTsoE8G3GG"
+  },
+  {
+   "n": 17,
+   "key": "1336_CR17",
+   "doi": "10.1039/c8sc05372c",
+   "author": "JH Jensen",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Jensen JH (2019) A graph-based genetic algorithm and generative model/Monte Carlo tree search for the exploration of chemical space. Chem Sci 10(12):3567–3572. https://doi.org/10.1039/C8SC05372C"
+  },
+  {
+   "n": 18,
+   "key": "1336_CR18",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lee S et al (2025) GenMol: a drug discovery generalist with discrete diffusion. In: Forty-second international conference on machine learning. https://arxiv.org/pdf/2501.06158v1"
+  },
+  {
+   "n": 19,
+   "key": "1336_CR19",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Cretu M et al (2025) SynFlowNet: design of diverse and novel molecules with synthesis constraints. In: 13th International conference on learning representations, ICLR. pp 87172–87197. http://arxiv.org/abs/2405.01155"
+  },
+  {
+   "n": 20,
+   "key": "1336_CR20",
+   "doi": "10.52202/079017-0374",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Eijkelboom F, Bartosh G, Naesseth CA, Welling M, van de Meent JW (2024) Variational flow matching for graph generation. Adv Neural Inf Proc Syst 37:11735–11764"
+  },
+  {
+   "n": 21,
+   "key": "1336_CR21",
+   "doi": "10.1038/s41573-025-01225-1",
+   "author": "A Rácz",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Rácz A et al (2025) The changing landscape of medicinal chemistry optimization. Nat Rev Drug Discov 24(11):870–887. https://doi.org/10.1038/s41573-025-01225-1"
+  },
+  {
+   "n": 22,
+   "key": "1336_CR22",
+   "doi": "10.1021/acs.jmedchem.5c00445",
+   "author": "DC Kombo",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Kombo DC, LaMarche MJ (2025) The logic of chemical optimization. J Med Chem 68(11):11572–11585. https://doi.org/10.1021/acs.jmedchem.5c00445"
+  },
+  {
+   "n": 23,
+   "key": "1336_CR23",
+   "doi": "10.1038/s41467-026-77324-3",
+   "author": "P Torren-Peraire",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Torren-Peraire P, Schneider N, Rodríguez-Pérez R, Fairhurst RA, Lanini J (2026) Multi-objective optimization in the context of generative chemistry. Nat Commun 17(1):9405. https://doi.org/10.1038/s41467-026-77324-3"
+  },
+  {
+   "n": 24,
+   "key": "1336_CR24",
+   "doi": "10.26434/chemrxiv-2025-1h1qd",
+   "author": "L Landolfi",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Landolfi L, Catalanotti B, Janet JP (2025) Finding balance: multi-objective optimization in molecular generative modeling. ChemRxiv. https://doi.org/10.26434/chemrxiv-2025-1h1qd"
+  },
+  {
+   "n": 25,
+   "key": "1336_CR25",
+   "doi": "10.48550/arxiv.2507.13704",
+   "author": "A Yong",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Yong A, Tripp A, Hosseini-Gerami L, Paige B (2025) A study of EHVI vs fixed scalarization for molecule design. arXiv preprint. https://doi.org/10.48550/arXiv.2507.13704"
+  },
+  {
+   "n": 26,
+   "key": "1336_CR26",
+   "doi": "10.1186/s13321-024-00812-5",
+   "author": "HH Loeffler",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Loeffler HH et al (2024) Reinvent 4: modern AI–driven generative molecule design. J Cheminform 16(1):20. https://doi.org/10.1186/s13321-024-00812-5"
+  },
+  {
+   "n": 27,
+   "key": "1336_CR27",
+   "doi": "10.26434/chemrxiv-2025-pmnmb",
+   "author": "L Leuschner",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Leuschner L, Palomino-Hernandez O (2025) The impact of reward scalarization and weight scheduling on optimization dynamics in multi-objective molecular design. J Cheminform. https://doi.org/10.26434/chemrxiv-2025-pmnmb"
+  },
+  {
+   "n": 28,
+   "key": "1336_CR28",
+   "doi": "10.1186/s13321-021-00561-9",
+   "author": "X Liu",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Liu X, Ye K, van Vlijmen HWT, Emmerich MTM, IJzermanvan AP, van Westen GJP (2021) DrugEx v2: de novo design of drug molecules by pareto-based multi-objective reinforcement learning in polypharmacology. J. Cheminform. 13(1):85. https://doi.org/10.1186/s13321-021-00561-9"
+  },
+  {
+   "n": 29,
+   "key": "1336_CR29",
+   "doi": "10.1186/s13321-023-00694-z",
+   "author": "X Liu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Liu X, Ye K, van Vlijmen HWT, IJzerman AP, van Westen GJP (2023) DrugEx v3: scaffold-constrained drug design with graph transformer-based reinforcement learning. J Cheminform 15(1):24. https://doi.org/10.1186/s13321-023-00694-z"
+  },
+  {
+   "n": 30,
+   "key": "1336_CR30",
+   "doi": "10.1021/acs.iecr.5c03166",
+   "author": "MR Muthyala",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Muthyala MR, Sorourifar F, Tan T, Peng Y, Paulson JA (2026) Generative multiobjective Bayesian optimization with scalable batch evaluations for sample-efficient de novo molecular design. Ind Eng Chem Res 65(1):628–642. https://doi.org/10.1021/acs.iecr.5c03166"
+  },
+  {
+   "n": 31,
+   "key": "1336_CR31",
+   "doi": "10.1039/d3dd00227f",
+   "author": "JC Fromer",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Fromer JC, Graff DE, Coley CW (2024) Pareto optimization to accelerate multi-objective virtual screening. Digit Discov 3(3):467–481. https://doi.org/10.1039/D3DD00227F"
+  },
+  {
+   "n": 32,
+   "key": "1336_CR32",
+   "doi": "10.1093/nar/gkad1004",
+   "author": "B Zdrazil",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Zdrazil B et al (2023) The ChEMBL database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. Nucleic Acids Res 52(D1):D1180–D1192. https://doi.org/10.1093/NAR/GKAD1004"
+  },
+  {
+   "n": 33,
+   "key": "1336_CR33",
+   "doi": "10.1007/s10822-022-00478-x",
+   "author": "A Tosstorff",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Tosstorff A et al (2022) A high quality, industrial data set for binding affinity prediction: performance comparison in different early drug discovery scenarios. J Comput Aided Mol Des 36(10):753–765. https://doi.org/10.1007/s10822-022-00478-x"
+  },
+  {
+   "n": 34,
+   "key": "1336_CR34",
+   "doi": "10.7554/elife.89679.2",
+   "author": "M Bailey",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Bailey M et al (2024) Deep batch active learning for drug discovery. Elife. https://doi.org/10.7554/eLife.89679.2"
+  },
+  {
+   "n": 35,
+   "key": "1336_CR35",
+   "doi": "10.1021/acs.jcim.0c00204",
+   "author": "F Kruger",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Kruger F, Fechner N, Stiefl N (2020) Automated identification of chemical series: classifying like a medicinal chemist. J Chem Inf Model 60(6):2888–2902. https://doi.org/10.1021/acs.jcim.0c00204"
+  },
+  {
+   "n": 36,
+   "key": "1336_CR36",
+   "doi": "10.1021/acs.jcim.1c00469",
+   "author": "V Fialková",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Fialková V et al (2022) LibINVENT: reaction-based generative scaffold decoration for in silico library design. J Chem Inf Model 62(9):2046–2063. https://doi.org/10.1021/acs.jcim.1c00469"
+  },
+  {
+   "n": 37,
+   "key": "1336_CR37",
+   "doi": "10.1038/nchem.1243",
+   "author": "GR Bickerton",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Bickerton GR, Paolini GV, Besnard J, Muresan S, Hopkins AL (2012) Quantifying the chemical beauty of drugs. Nat Chem 4(2):90–98. https://doi.org/10.1038/nchem.1243"
+  },
+  {
+   "n": 38,
+   "key": "1336_CR38",
+   "doi": "10.1186/1758-2946-1-8",
+   "author": "P Ertl",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Ertl P, Schuffenhauer A (2009) Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions. J Cheminform 1(1):8. https://doi.org/10.1186/1758-2946-1-8"
+  },
+  {
+   "n": 39,
+   "key": "1336_CR39",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "RDKit: Open-source cheminformatics. https://www.rdkit.org."
+  },
+  {
+   "n": 40,
+   "key": "1336_CR40",
+   "doi": "10.1093/nar/gkaa971",
+   "author": "S Kim",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kim S et al (2021) PubChem in 2021: new data content and improved web interfaces. Nucleic Acids Res 49(D1):D1388–D1395. https://doi.org/10.1093/nar/gkaa971"
+  },
+  {
+   "n": 41,
+   "key": "1336_CR41",
+   "doi": "10.1021/ci100050t",
+   "author": "D Rogers",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754. https://doi.org/10.1021/ci100050t"
+  },
+  {
+   "n": 42,
+   "key": "1336_CR42",
+   "doi": "10.1021/acs.jcim.3c00523",
+   "author": "J Lanini",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lanini J et al (2023) PREFER: a new predictive modeling framework for molecular discovery. J Chem Inf Model 63(15):4497–4504. https://doi.org/10.1021/acs.jcim.3c00523"
+  },
+  {
+   "n": 43,
+   "key": "1336_CR43",
+   "doi": "10.1021/acs.jcim.5b00642",
+   "author": "N-N Wang",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Wang N-N et al (2016) ADME properties evaluation in drug discovery: prediction of Caco-2 cell permeability using a combination of NSGA-II and boosting. J Chem Inf Model 56(4):763–773. https://doi.org/10.1021/acs.jcim.5b00642"
+  },
+  {
+   "n": 44,
+   "key": "1336_CR44",
+   "doi": "10.1007/978-3-642-87563-2_5",
+   "author": "VJ Bowman",
+   "year": "1976",
+   "title": "On the relationship of the Tchebycheff norm and the efficient frontier of multiple-criteria objectives",
+   "unstructured": "Bowman VJ (1976) On the relationship of the Tchebycheff norm and the efficient frontier of multiple-criteria objectives. Springer, Berlin, pp 76–86. https://doi.org/10.1007/978-3-642-87563-2_5"
+  },
+  {
+   "n": 45,
+   "key": "1336_CR45",
+   "doi": "10.1007/bf02591870",
+   "author": "RE Steuer",
+   "year": "1983",
+   "title": "",
+   "unstructured": "Steuer RE, Choo E-U (1983) An interactive weighted Tchebycheff procedure for multiple objective programming. Math Program 26(3):326–344. https://doi.org/10.1007/BF02591870"
+  },
+  {
+   "n": 46,
+   "key": "1336_CR46",
+   "doi": "10.1145/298151.298382",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lamont G, Veldhuizen DV (1999) Multiobjective evolutionary algorithms: classifications, analyses, and new innovations"
+  },
+  {
+   "n": 47,
+   "key": "1336_CR47",
+   "doi": "10.1021/acs.jmedchem.0c01332",
+   "author": "A Schuffenhauer",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Schuffenhauer A et al (2020) Evolution of Novartis’ small molecule screening deck design. J Med Chem 63(23):14425–14447. https://doi.org/10.1021/acs.jmedchem.0c01332"
+  },
+  {
+   "n": 48,
+   "key": "1336_CR48",
+   "doi": "10.2307/2279372",
+   "author": "M Friedman",
+   "year": "1937",
+   "title": "",
+   "unstructured": "Friedman M (1937) The use of ranks to avoid the assumption of normality implicit in the analysis of variance. J Am Stat Assoc 32(200):675. https://doi.org/10.2307/2279372"
+  },
+  {
+   "n": 49,
+   "key": "1336_CR49",
+   "doi": "",
+   "author": "S Holm",
+   "year": "1979",
+   "title": "",
+   "unstructured": "Holm S (1979) A simple sequentially rejective multiple test procedure. Scand J Stat 6:65–70"
+  },
+  {
+   "n": 50,
+   "key": "1336_CR50",
+   "doi": "10.2307/3001968",
+   "author": "F Wilcoxon",
+   "year": "1945",
+   "title": "",
+   "unstructured": "Wilcoxon F (1945) Individual comparisons by ranking methods. Biometrics Bull 1(6):80. https://doi.org/10.2307/3001968"
+  },
+  {
+   "n": 51,
+   "key": "1336_CR51",
+   "doi": "10.1016/j.sbi.2023.102537",
+   "author": "S Luukkonen",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Luukkonen S, van den Maagdenberg HW, Emmerich MTM, van Westen GJP (2023) Artificial intelligence in multi-objective drug design. Curr Opin Struct Biol 79:102537. https://doi.org/10.1016/j.sbi.2023.102537"
+  },
+  {
+   "n": 52,
+   "key": "1336_CR52",
+   "doi": "10.1186/s13321-025-01108-y",
+   "author": "R Özçelik",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Özçelik R, Grisoni F (2025) How evaluation choices distort the outcome of generative drug discovery. J Cheminform 17(1):169. https://doi.org/10.1186/s13321-025-01108-y"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2121044470",
+   "doi": "",
+   "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+   "year": 1979,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sture Holm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4252684946",
+   "doi": "10.2307/3001968",
+   "title": "Individual Comparisons by Ranking Methods",
+   "year": 1945,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Frank Wilcoxon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097571405",
+   "doi": "10.7551/mitpress/3927.001.0001",
+   "title": "An Introduction to Genetic Algorithms",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Melanie Mitchell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4303647933",
+   "doi": "10.48550/arxiv.2210.02747",
+   "title": "Flow Matching for Generative Modeling",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yaron Lipman",
+    "Ricky T. Q. Chen",
+    "Heli Ben-Hamu",
+    "Maximilian Nickel",
+    "Matthew Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988037271",
+   "doi": "10.1021/ci100050t",
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David O. Williams Rogers",
+    "Mathew Hahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4241727697",
+   "doi": "10.1080/01621459.1937.10503522",
+   "title": "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance",
+   "year": 1937,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Milton Friedman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2529996553",
+   "doi": "10.1021/acscentsci.7b00572",
+   "title": "Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Rafael Gómez‐Bombarelli",
+    "Jennifer N. Wei",
+    "David K. Duvenaud",
+    "José Miguel Hernández-Lobato",
+    "Benjamín Sánchez-Lengeling",
+    "Dennis Sheberla",
+    "Jorge Aguilera‐Iparraguirre",
+    "Timothy D. Hirzel",
+    "Ryan Prescott Adams",
+    "Alán Aspuru‐Guzik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097145107",
+   "doi": "10.1093/nar/gkaa971",
+   "title": "PubChem in 2021: new data content and improved web interfaces",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sunghwan Kim",
+    "Jie Chen",
+    "Tiejun Cheng",
+    "Asta Gindulytė",
+    "Jia He",
+    "Siqian He",
+    "Qingliang Li",
+    "Benjamin A. Shoemaker",
+    "Paul A Thiessen",
+    "Bo Yu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2034549041",
+   "doi": "10.1038/nchem.1243",
+   "title": "Quantifying the chemical beauty of drugs",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "G. Richard Bickerton",
+    "Gaia Valeria Paolini",
+    "Jérémy Besnard",
+    "Sorel Mureşan",
+    "Andrew L. Hopkins"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2160592148",
+   "doi": "10.1186/1758-2946-1-8",
+   "title": "Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peter Ertl",
+    "Ansgar Schuffenhauer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388455891",
+   "doi": "10.1093/nar/gkad1004",
+   "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Barbara Zdrazil",
+    "Eloy Félix",
+    "Fiona M. I. Hunter",
+    "Emma Jayne Manners",
+    "James A. Blackshaw",
+    "Sybilla Corbett",
+    "Marleen De Veij",
+    "Harris Ioannidis",
+    "David Méndez",
+    "Juan Felipe Mosquera Morales"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2786722833",
+   "doi": "10.48550/arxiv.1802.04364",
+   "title": "Junction Tree Variational Autoencoder for Molecular Graph Generation",
+   "year": 2018,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wengong Jin",
+    "Regina Barzilay",
+    "Tommi S. Jaakkola"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2061475578",
+   "doi": "10.1007/bf02591870",
+   "title": "An interactive weighted Tchebycheff procedure for multiple objective programming",
+   "year": 1983,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ralph E. Steuer",
+    "Eng Ung Choo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392015344",
+   "doi": "10.1186/s13321-024-00812-5",
+   "title": "Reinvent 4: Modern AI–driven generative molecule design",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hannes H. Loeffler",
+    "Jiazhen He",
+    "Alessandro Tibo",
+    "Jon Paul Janet",
+    "Alexey Voronov",
+    "Lewis Mervin",
+    "Ola Engkvist"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2914542247",
+   "doi": "10.1039/c8sc05372c",
+   "title": "A graph-based genetic algorithm and generative model/Monte Carlo tree search for the exploration of chemical space",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jan Halborg Jensen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2901476322",
+   "doi": "10.1039/c8sc04175j",
+   "title": "Learning continuous and data-driven molecular descriptors by translating equivalent chemical representations",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Robin Winter",
+    "Floriane Montanari",
+    "Frank Noé",
+    "Djork-Arné Clevert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043947065",
+   "doi": "10.1145/298151.298382",
+   "title": "Multiobjective evolutionary algorithm test suites",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David A. Van Veldhuizen",
+    "Gary B. Lamont"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4365442601",
+   "doi": "10.1021/jacs.2c13467",
+   "title": "Generative Models as an Emerging Paradigm in the Chemical Sciences",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Dylan M. Anstine",
+    "Olexandr Isayev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097850690",
+   "doi": "10.1007/978-3-642-87563-2_5",
+   "title": "On the Relationship of the Tchebycheff Norm and the Efficient Frontier of Multiple-Criteria Objectives",
+   "year": 1976,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "V. Joseph Bowman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399781535",
+   "doi": "10.1038/s42256-024-00843-5",
+   "title": "Machine learning-aided generative molecular design",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Yuanqi Du",
+    "Arian Rokkum Jamasb",
+    "Jeff Guo",
+    "Tianfan Fu",
+    "Charles Harris",
+    "Yingheng Wang",
+    "Chenru Duan",
+    "Píetro Lió",
+    "Philippe Schwaller",
+    "Tom L. Blundell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2305293558",
+   "doi": "10.1021/acs.jcim.5b00642",
+   "title": "ADME Properties Evaluation in Drug Discovery: Prediction of Caco-2 Cell Permeability Using a Combination of NSGA-II and Boosting",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ningning Wang",
+    "Jie Nan Dong",
+    "Yin-Hua Deng",
+    "Min-Feng Zhu",
+    "Ming Wen",
+    "Zhi‐Jiang Yao",
+    "Aiping Lü",
+    "Jianbing Wang",
+    "Dongsheng Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4318912574",
+   "doi": "10.1021/acs.jcim.2c01191",
+   "title": "Chemistry42: An AI-Driven Platform for Molecular Design and Optimization",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yan A. Ivanenkov",
+    "Daniil A. Polykovskiy",
+    "Dmitry S. Bezrukov",
+    "Bogdan A. Zagribelnyy",
+    "Vladimir A. Aladinskiy",
+    "Petrina R. N. Kamya",
+    "Alex Aliper",
+    "Feng Ren",
+    "Alex A. Zhavoronkov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400831251",
+   "doi": "10.1038/s41589-024-01679-1",
+   "title": "Machine learning in preclinical drug discovery",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Denise B. Catacutan",
+    "Jeremie Alexander",
+    "Autumn Arnold",
+    "Jonathan M. Stokes"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414127859",
+   "doi": "10.1021/acs.jcim.5c01609",
+   "title": "Practically Significant Method Comparison Protocols for Machine Learning in Small Molecule Drug Discovery",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jeremy R. Ash",
+    "Cas Wognum",
+    "Raquel Rodríguez-Pérez",
+    "Matteo Aldeghi",
+    "Alan C. Cheng",
+    "Djork-Arné Clevert",
+    "Ola Engkvist",
+    "Cheng Fang",
+    "Daniel J. Price",
+    "Jacqueline M. Hughes‐Oliver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415798844",
+   "doi": "10.52202/079017-0374",
+   "title": "Variational Flow Matching for Graph Generation",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Floor Eijkelboom",
+    "Grigory Bartosh",
+    "Christian Andersson Naesseth",
+    "Max Welling",
+    "Jan-Willem van de Meent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388730075",
+   "doi": "10.1038/s42004-023-01054-6",
+   "title": "Variational autoencoder-based chemical latent space for large molecular structures with 3D complexity",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Toshiki Ochiai",
+    "Tensei Inukai",
+    "Manato Akiyama",
+    "Kairi Furui",
+    "Masahito Ohue",
+    "Nobuaki Matsumori",
+    "Shinsuke Inuki",
+    "Motonari Uesugi",
+    "Toshiaki Sunazuka",
+    "Kazuya Kikuchi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4319869596",
+   "doi": "10.1016/j.sbi.2023.102537",
+   "title": "Artificial intelligence in multi-objective drug design",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Sohvi Luukkonen",
+    "Helle W. van den Maagdenberg",
+    "Michael T. M. Emmerich",
+    "Gerard J. P. van Westen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406319145",
+   "doi": "10.48550/arxiv.2501.06158",
+   "title": "GenMol: A Drug Discovery Generalist with Discrete Diffusion",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Seul Lee",
+    "Karsten Kreis",
+    "Srimukh Prasad Veccham",
+    "Meng Liu",
+    "Danny Reidenbach",
+    "Yuxing Peng",
+    "Saee Gopal Paliwal",
+    "Weili Nie",
+    "Arash Vahdat"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396641782",
+   "doi": "10.48550/arxiv.2405.01155",
+   "title": "SynFlowNet: Design of Diverse and Novel Molecules with Synthesis Constraints",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Miruna T. Cretu",
+    "Charles Harris",
+    "Ilia Igashov",
+    "Arne Schneuing",
+    "Marwin H. S. Segler",
+    "Bruno E. Correia",
+    "Roy, Julien",
+    "Bengio, Emmanuel",
+    "Píetro Lió"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412093893",
+   "doi": "10.1038/s41573-025-01225-1",
+   "title": "The changing landscape of medicinal chemistry optimization",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anita Rácz",
+    "Levente M. Mihalovits",
+    "Maximilian Beckers",
+    "Nikolas Fechner",
+    "Nikolaus Stiefl",
+    "Finton Sirockin",
+    "William McCoull",
+    "Emma Evertsson",
+    "Malin Lemurell",
+    "Gergely M. Makara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1607104331",
+   "doi": "",
+   "title": "Multiobjective evolutionary algorithms: classifications, analyses, and new innovations",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gary B. Lamont",
+    "David A. Van Veldhuizen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3158535672",
+   "doi": "10.1186/s13321-021-00561-9",
+   "title": "DrugEx v2: de novo design of drug molecules by Pareto-based multi-objective reinforcement learning in polypharmacology",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuhan Liu",
+    "Kai Ye",
+    "Herman van Vlijmen",
+    "Michael T. M. Emmerich",
+    "Adriaan P. IJzerman",
+    "Gerard J. P. van Westen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3133498786",
+   "doi": "10.48550/arxiv.2103.03864",
+   "title": "Learning to Extend Molecular Scaffolds with Structural Motifs",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Krzysztof Maziarz",
+    "Henry Jackson-Flux",
+    "Pashmina Cameron",
+    "Finton Sirockin",
+    "Nadine Schneider",
+    "Nikolaus Stiefl",
+    "Marwin H. S. Segler",
+    "Marc Brockschmidt"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198869316",
+   "doi": "10.1021/acs.jcim.1c00469",
+   "title": "LibINVENT: Reaction-based Generative Scaffold Decoration for in Silico Library Design",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Vendy Fialková",
+    "Jiaxi Zhao",
+    "Kostas Papadopoulos",
+    "Ola Engkvist",
+    "Esben Jannik Bjerrum",
+    "Thierry Kogej",
+    "Atanas Patronov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321377212",
+   "doi": "10.1186/s13321-023-00694-z",
+   "title": "DrugEx v3: scaffold-constrained drug design with graph transformer-based reinforcement learning",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xuhan Liu",
+    "Kai Ye",
+    "Herman van Vlijmen",
+    "Adriaan P. IJzerman",
+    "Gerard J. P. van Westen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214567217",
+   "doi": "10.1002/jcc.26826",
+   "title": "Deep generative models for ligand‐based de novo design applied to multi‐parametric optimization",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Quentin Perron",
+    "Olivier Mirguet",
+    "Hamza Tajmouati",
+    "Adam Skiredj",
+    "Anne Rojas",
+    "Arnaud Gohier",
+    "Pierre Ducrot",
+    "Marie‐Pierre Bourguignon",
+    "Patricia Sansilvestri",
+    "Nicolas Do Huu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390886467",
+   "doi": "10.1039/d3dd00227f",
+   "title": "Pareto optimization to accelerate multi-objective virtual screening",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jenna C. Fromer",
+    "David Graff",
+    "Connor W. Coley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416204720",
+   "doi": "10.1186/s13321-025-01108-y",
+   "title": "How evaluation choices distort the outcome of generative drug discovery",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rıza Özçelik",
+    "Francesca Grisoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4411976077",
+   "doi": "10.1021/acs.jcim.6c00421",
+   "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Laura Landolfi",
+    "Bruno Catalanotti",
+    "Jon Paul Janet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7205014743",
+   "doi": "10.1038/s41467-026-77324-3",
+   "title": "Multi-objective optimization in the context of generative chemistry",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Paula Torren-Peraire",
+    "Nadine Schneider",
+    "Raquel Rodríguez-Pérez",
+    "Robin A. Fairhurst",
+    "Jessica Lanini"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097605476",
+   "doi": "10.1021/acs.jmedchem.0c01332",
+   "title": "Evolution of Novartis’ Small Molecule Screening Deck Design",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ansgar Schuffenhauer",
+    "Nadine Schneider",
+    "Samuel Hintermann",
+    "Douglas S. Auld",
+    "Jutta Blank",
+    "Simona Cotesta",
+    "Caroline Engeloch",
+    "Nikolas Fechner",
+    "Christoph Gaul",
+    "Jérôme Giovannoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382813033",
+   "doi": "10.1021/acsmedchemlett.3c00041",
+   "title": "The Hitchhiker’s Guide to Deep Learning Driven Generative Chemistry",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yan A. Ivanenkov",
+    "Bogdan A. Zagribelnyy",
+    "А. В. Малышев",
+    "Sergei A. Evteev",
+    "Victor A. Terentiev",
+    "Petrina R. N. Kamya",
+    "Dmitry S. Bezrukov",
+    "Alexander M. Aliper",
+    "Feng Ren",
+    "Alex A. Zhavoronkov"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7116784356",
+   "doi": "10.1186/s13321-026-01273-8",
+   "title": "The impact of reward scalarization and weight scheduling on optimization dynamics in multi-objective molecular design",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lucas Leuschner",
+    "Oscar Palomino‐Hernández"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410743433",
+   "doi": "10.1021/acs.jmedchem.5c00445",
+   "title": "The Logic of Chemical Optimization",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David C. Kombo",
+    "Matthew J. LaMarche"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4297200146",
+   "doi": "10.1007/s10822-022-00478-x",
+   "title": "A high quality, industrial data set for binding affinity prediction: performance comparison in different early drug discovery scenarios",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Andreas Tosstorff",
+    "Markus Georg Rudolph",
+    "Jason C. Cole",
+    "Michael Reutlinger",
+    "Christian Krämer",
+    "Hervé Schaffhauser",
+    "Agnès Nilly",
+    "Alexander Flohr",
+    "Bernd Kuhn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391034692",
+   "doi": "10.7554/elife.89679.2",
+   "title": "Deep Batch Active Learning for Drug Discovery",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Michael Bailey",
+    "Saeed Moayedpour",
+    "Ruijiang Li",
+    "Alejandro Corrochano-Navarro",
+    "Alexander Kötter",
+    "Lorenzo Kogler-Anele",
+    "Saleh Riahi",
+    "Christoph Grebner",
+    "Gerhard Heßler",
+    "Hans Matter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417539518",
+   "doi": "10.1021/acs.iecr.5c03166",
+   "title": "Generative Multiobjective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficient De Novo Molecular Design",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Madhav Reddy Muthyala",
+    "Farshud Sorourifar",
+    "Tianhong Tan",
+    "You Peng",
+    "Joel A. Paulson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385210687",
+   "doi": "10.1021/acs.jcim.3c00523",
+   "title": "PREFER: A New Predictive Modeling Framework for Molecular Discovery",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jessica Lanini",
+    "Gianluca Santarossa",
+    "Finton Sirockin",
+    "Richard A. Lewis",
+    "Nikolas Fechner",
+    "Hubert Misztela",
+    "Sarah Lewis",
+    "Krzysztof Maziarz",
+    "Megan J. Stanley",
+    "Marwin H. S. Segler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023313568",
+   "doi": "10.1021/acs.jcim.0c00204",
+   "title": "Automated Identification of Chemical Series: Classifying like a Medicinal Chemist",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Franziska Kruger",
+    "Nikolas Fechner",
+    "Nikolaus Stiefl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416280635",
+   "doi": "10.48550/arxiv.2507.13704",
+   "title": "A study of EHVI vs fixed scalarization for molecule design",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Anabel Yong",
+    "Austin Tripp",
+    "Layla Hosseini-Gerami",
+    "Brooks Paige"
+   ]
+  }
+ ]
+}

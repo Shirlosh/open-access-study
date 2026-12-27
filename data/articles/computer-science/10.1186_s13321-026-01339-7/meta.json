@@ -1,0 +1,2302 @@
+{
+ "doi": "10.1186/s13321-026-01339-7",
+ "key": "10.1186_s13321-026-01339-7",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Activity-specific benchmarking of antimicrobial peptide predictors: when classification performance and virtual screening utility diverge",
+ "publication_date": "2026-11-23",
+ "authors": [
+  "Fausto Cabezas-Mera",
+  "Ana Moya-Beltrán",
+  "Yovani Marrero‐Ponce",
+  "Eduardo Tejera"
+ ],
+ "openalex_id": "https://openalex.org/W7238861281",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13811159",
+ "words": 8805,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Torres MDT Sothiselvam S Lu TK de la Fuente-Nunez C Peptide design principles for antimicrobial applications J Mol Biol 2019 431 18 3547 3567 10.1016/j.jmb.2018.12.015 30611750 Torres MDT, Sothiselvam S, Lu TK, de la Fuente-Nunez C (2019) Peptide design principles for antimicrobial applications. J Mol Biol 431(18):3547–3567. 10.1016/j.jmb.2018.12.015 30611750",
+   "doi": "10.1016/j.jmb.2018.12.015"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Hancock REW Sahl H-G Antimicrobial and host-defense peptides as new anti-infective therapeutic strategies Nat Biotechnol 2006 24 12 1551 1557 10.1038/nbt1267 17160061 Hancock REW, Sahl H-G (2006) Antimicrobial and host-defense peptides as new anti-infective therapeutic strategies. Nat Biotechnol 24(12):1551–1557. 10.1038/nbt1267 17160061",
+   "doi": "10.1038/nbt1267"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Naghavi M Global burden of bacterial antimicrobial resistance 1990–2021: a systematic analysis with forecasts to 2050 Lancet 1990 404 10459 1199 1226 10.1016/S0140-6736(24)01867-1 PMC11718157 39299261 Naghavi M et al (1990) Global burden of bacterial antimicrobial resistance 1990–2021: a systematic analysis with forecasts to 2050. Lancet 404(10459):1199–1226. 10.1016/S0140-6736(24)01867-1 PMC11718157 39299261",
+   "doi": "10.1016/s0140-6736(24)01867-1"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Magana M The value of antimicrobial peptides in the age of resistance Lancet Infect Dis 2020 20 9 e216 e230 10.1016/S1473-3099(20)30327-3 32653070 Magana M et al (2020) The value of antimicrobial peptides in the age of resistance. Lancet Infect Dis 20(9):e216–e230. 10.1016/S1473-3099(20)30327-3 32653070",
+   "doi": "10.1016/s1473-3099(20)30327-3"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Vincenzi M Mercurio FA Leone M Virtual screening of peptide libraries: the search for peptide-based therapeutics using computational tools Int J Mol Sci 2024 25 3 1798 10.3390/ijms25031798 38339078 PMC10855943 Vincenzi M, Mercurio FA, Leone M (2024) Virtual screening of peptide libraries: the search for peptide-based therapeutics using computational tools. Int J Mol Sci 25(3):1798. 10.3390/ijms25031798 PMC10855943 38339078",
+   "doi": "10.3390/ijms25031798"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Santos-Júnior CD Discovery of antimicrobial peptides in the global microbiome with machine learning Cell 2024 187 14 3761 3778.e16 10.1016/j.cell.2024.05.013 38843834 PMC11666328 Santos-Júnior CD et al (2024) Discovery of antimicrobial peptides in the global microbiome with machine learning. Cell 187(14):3761-3778.e16. 10.1016/j.cell.2024.05.013 PMC11666328 38843834",
+   "doi": "10.1016/j.cell.2024.05.013"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Brizuela CA Liu G Stokes JM de la Fuente-Nunez C AI methods for antimicrobial peptides: progress and challenges Microb Biotechnol 2025 18 1 e70072 10.1111/1751-7915.70072 39754551 PMC11702388 Brizuela CA, Liu G, Stokes JM, de la Fuente-Nunez C (2025) AI methods for antimicrobial peptides: progress and challenges. Microb Biotechnol 18(1):e70072. 10.1111/1751-7915.70072 PMC11702388 39754551",
+   "doi": "10.1111/1751-7915.70072"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Sidorczuk K Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data Brief Bioinform 2022 23 5 bbac343 10.1093/bib/bbac343 35988923 PMC9487607 Sidorczuk K et al (2022) Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data. Brief Bioinform 23(5):bbac343. 10.1093/bib/bbac343 PMC9487607 35988923",
+   "doi": "10.1093/bib/bbac343"
+  },
+  {
+   "id": "CR9",
+   "text": "9. García-Jacas CR Pinacho-Castellanos SA García-González LA Brizuela CA Do deep learning models make a difference in the identification of antimicrobial peptides? Brief Bioinform 2022 23 3 bbac094 10.1093/bib/bbac094 35380616 García-Jacas CR, Pinacho-Castellanos SA, García-González LA, Brizuela CA (2022) Do deep learning models make a difference in the identification of antimicrobial peptides? Brief Bioinform 23(3):bbac094. 10.1093/bib/bbac094 35380616",
+   "doi": "10.1093/bib/bbac094"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Gabere MN Noble WS Empirical comparison of web-based antimicrobial peptide prediction tools Bioinformatics 2017 33 13 1921 1929 10.1093/bioinformatics/btx081 28203715 PMC5860510 Gabere MN, Noble WS (2017) Empirical comparison of web-based antimicrobial peptide prediction tools. Bioinformatics 33(13):1921–1929. 10.1093/bioinformatics/btx081 PMC5860510 28203715",
+   "doi": "10.1093/bioinformatics/btx081"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Pirtskhalava M DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource for development of new therapeutics Nucleic Acids Res 2021 49 D1 D288 D297 10.1093/nar/gkaa991 33151284 PMC7778994 Pirtskhalava M et al (2021) DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource for development of new therapeutics. Nucleic Acids Res 49(D1):D288–D297. 10.1093/nar/gkaa991 PMC7778994 33151284",
+   "doi": "10.1093/nar/gkaa991"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Wang G Li X Wang Z APD3: the antimicrobial peptide database as a tool for research and education Nucleic Acids Res 2016 44 D1 D1087 D1093 10.1093/nar/gkv1278 26602694 PMC4702905 Wang G, Li X, Wang Z (2016) APD3: the antimicrobial peptide database as a tool for research and education. Nucleic Acids Res 44(D1):D1087–D1093. 10.1093/nar/gkv1278 PMC4702905 26602694",
+   "doi": "10.1093/nar/gkv1278"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Torrent M Andreu D Nogués VM Boix E Connecting peptide physicochemical and antimicrobial properties by a rational prediction model PLoS ONE 2011 6 2 e16968 10.1371/journal.pone.0016968 21347392 PMC3036733 Torrent M, Andreu D, Nogués VM, Boix E (2011) Connecting peptide physicochemical and antimicrobial properties by a rational prediction model. PLoS ONE 6(2):e16968. 10.1371/journal.pone.0016968 PMC3036733 21347392",
+   "doi": "10.1371/journal.pone.0016968"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Fjell CD Hiss JA Hancock REW Schneider G Designing antimicrobial peptides: form follows function Nat Rev Drug Discov 2011 11 1 37 51 10.1038/nrd3591 22173434 Fjell CD, Hiss JA, Hancock REW, Schneider G (2011) Designing antimicrobial peptides: form follows function. Nat Rev Drug Discov 11(1):37–51. 10.1038/nrd3591 22173434",
+   "doi": "10.1038/nrd3591"
+  },
+  {
+   "id": "CR15",
+   "text": "15. de Llano García D Innovative alignment-based method for antiviral peptide prediction Antibiotics (Basel) 2024 13 8 768 10.3390/antibiotics13080768 39200068 PMC11350826 de Llano García D et al (2024) Innovative alignment-based method for antiviral peptide prediction. Antibiotics (Basel) 13(8):768. 10.3390/antibiotics13080768 PMC11350826 39200068",
+   "doi": "10.3390/antibiotics13080768"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Truchon J-F Bayly CI Evaluating virtual screening methods: good and bad metrics for the 'early recognition' problem J Chem Inf Model 2007 47 2 488 508 10.1021/ci600426e 17288412 Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods: good and bad metrics for the “early recognition” problem. J Chem Inf Model 47(2):488–508. 10.1021/ci600426e 17288412",
+   "doi": "10.1021/ci600426e"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Zhao W Hevener KE White SW Lee RE Boyett JM A statistical framework to evaluate virtual screening BMC Bioinformatics 2009 10 1 225 10.1186/1471-2105-10-225 19619306 PMC2722655 Zhao W, Hevener KE, White SW, Lee RE, Boyett JM (2009) A statistical framework to evaluate virtual screening. BMC Bioinformatics 10(1):225. 10.1186/1471-2105-10-225 PMC2722655 19619306",
+   "doi": "10.1186/1471-2105-10-225"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Wan F Wong F Collins JJ de la Fuente-Nunez C Machine learning for antimicrobial peptide identification and design Nat Rev Bioeng 2024 2 5 392 407 10.1038/s44222-024-00152-x 39850516 PMC11756916 Wan F, Wong F, Collins JJ, de la Fuente-Nunez C (2024) Machine learning for antimicrobial peptide identification and design. Nat Rev Bioeng 2(5):392–407. 10.1038/s44222-024-00152-x PMC11756916 39850516",
+   "doi": "10.1038/s44222-024-00152-x"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Wang B Explainable deep learning and virtual evolution identifies antimicrobial peptides with activity against multidrug-resistant human pathogens Nat Microbiol 2025 10 2 332 347 10.1038/s41564-024-01907-3 39825096 Wang B et al (2025) Explainable deep learning and virtual evolution identifies antimicrobial peptides with activity against multidrug-resistant human pathogens. Nat Microbiol 10(2):332–347. 10.1038/s41564-024-01907-3 39825096",
+   "doi": "10.1038/s41564-024-01907-3"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Nicholls A What do we know and when do we know it? J Comput Aided Mol Des 2008 22 3–4 239 255 10.1007/s10822-008-9170-2 18253702 PMC2270923 Nicholls A (2008) What do we know and when do we know it? J Comput Aided Mol Des 22(3–4):239–255. 10.1007/s10822-008-9170-2 PMC2270923 18253702",
+   "doi": "10.1007/s10822-008-9170-2"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Aguilera-Mendoza L Marrero-Ponce Y Beltran JA Tellez Ibarra R Guillen-Ramirez HA Brizuela CA Graph-based data integration from bioactive peptide databases of pharmaceutical interest: toward an organized collection enabling visual network analysis Bioinformatics 2019 35 22 4739 4747 10.1093/bioinformatics/btz260 30994884 Aguilera-Mendoza L, Marrero-Ponce Y, Beltran JA, Tellez Ibarra R, Guillen-Ramirez HA, Brizuela CA (2019) Graph-based data integration from bioactive peptide databases of pharmaceutical interest: toward an organized collection enabling visual network analysis. Bioinformatics 35(22):4739–4747. 10.1093/bioinformatics/btz260 30994884",
+   "doi": "10.1093/bioinformatics/btz260"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Ramazi S Mohammadi N Allahverdi A Khalili E Abdolmaleki P A review on antimicrobial peptides databases and the computational tools Database (Oxford) 2022 2022 baac011 10.1093/database/baac011 35305010 PMC9216472 Ramazi S, Mohammadi N, Allahverdi A, Khalili E, Abdolmaleki P (2022) A review on antimicrobial peptides databases and the computational tools. Database (Oxford) 2022:baac011. 10.1093/database/baac011 PMC9216472 35305010",
+   "doi": "10.1093/database/baac011"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Botelho Sampaio de Oliveira K Lopes Leite M Albuquerque Cunha V Brito da Cunha N Franco OL Challenges and advances in antimicrobial peptide development Drug Discov Today 2023 28 8 103629 10.1016/j.drudis.2023.103629 37230283 Botelho Sampaio de Oliveira K, Lopes Leite M, Albuquerque Cunha V, Brito da Cunha N, Franco OL (2023) Challenges and advances in antimicrobial peptide development. Drug Discov Today 28(8):103629. 10.1016/j.drudis.2023.103629 37230283",
+   "doi": "10.1016/j.drudis.2023.103629"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Zhang W Xia E Dai R Tang W Bin Y Xia J PredAPP: predicting anti-parasitic peptides with undersampling and ensemble approaches Interdiscip Sci Comput Life Sci 2022 14 1 258 268 10.1007/s12539-021-00484-x 34608613 Zhang W, Xia E, Dai R, Tang W, Bin Y, Xia J (2022) PredAPP: predicting anti-parasitic peptides with undersampling and ensemble approaches. Interdiscip Sci Comput Life Sci 14(1):258–268. 10.1007/s12539-021-00484-x 34608613",
+   "doi": "10.1007/s12539-021-00484-x"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Xu J iAMPCN: a deep-learning approach for identifying antimicrobial peptides and their functional activities Brief Bioinform 2023 24 4 bbad240 10.1093/bib/bbad240 37369638 PMC10359087 Xu J et al (2023) iAMPCN: a deep-learning approach for identifying antimicrobial peptides and their functional activities. Brief Bioinform 24(4):bbad240. 10.1093/bib/bbad240 PMC10359087 37369638",
+   "doi": "10.1093/bib/bbad240"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Pinacho-Castellanos SA García-Jacas CR Gilson MK Brizuela CA Alignment-free antimicrobial peptide predictors: improving performance by a thorough analysis of the largest available data set J Chem Inf Model 2021 61 6 3141 3157 10.1021/acs.jcim.1c00251 34081438 Pinacho-Castellanos SA, García-Jacas CR, Gilson MK, Brizuela CA (2021) Alignment-free antimicrobial peptide predictors: improving performance by a thorough analysis of the largest available data set. J Chem Inf Model 61(6):3141–3157. 10.1021/acs.jcim.1c00251 34081438",
+   "doi": "10.1021/acs.jcim.1c00251"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Lin Z Evolutionary-scale prediction of atomic-level protein structure with a language model Science 2023 379 6637 1123 1130 10.1126/science.ade2574 36927031 Lin Z et al (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379(6637):1123–1130. 10.1126/science.ade2574 36927031",
+   "doi": "10.1126/science.ade2574"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Ofer D Brandes N Linial M The language of proteins: NLP, machine learning & protein sequences Comput Struct Biotechnol J 2021 19 1750 1758 10.1016/j.csbj.2021.03.022 33897979 PMC8050421 Ofer D, Brandes N, Linial M (2021) The language of proteins: NLP, machine learning & protein sequences. Comput Struct Biotechnol J 19:1750–1758. 10.1016/j.csbj.2021.03.022 PMC8050421 33897979",
+   "doi": "10.1016/j.csbj.2021.03.022"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Rajput D Wang W-J Chen C-C Evaluation of a decided sample size in machine learning applications BMC Bioinformatics 2023 24 1 48 10.1186/s12859-023-05156-9 36788550 PMC9926644 Rajput D, Wang W-J, Chen C-C (2023) Evaluation of a decided sample size in machine learning applications. BMC Bioinformatics 24(1):48. 10.1186/s12859-023-05156-9 PMC9926644 36788550",
+   "doi": "10.1186/s12859-023-05156-9"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Hanczar B Hua J Sima C Weinstein J Bittner M Dougherty ER Small-sample precision of ROC-related estimates Bioinformatics 2010 26 6 822 830 10.1093/bioinformatics/btq037 20130029 Hanczar B, Hua J, Sima C, Weinstein J, Bittner M, Dougherty ER (2010) Small-sample precision of ROC-related estimates. Bioinformatics 26(6):822–830. 10.1093/bioinformatics/btq037 20130029",
+   "doi": "10.1093/bioinformatics/btq037"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Chowdhury AS Reehl SM Kehn-Hall K Bishop B Webb-Robertson B-JM Better understanding and prediction of antiviral peptides through primary and secondary structure feature importance Sci Rep 2020 10 1 19260 10.1038/s41598-020-76161-8 33159146 PMC7648056 Chowdhury AS, Reehl SM, Kehn-Hall K, Bishop B, Webb-Robertson B-JM (2020) Better understanding and prediction of antiviral peptides through primary and secondary structure feature importance. Sci Rep 10(1):19260. 10.1038/s41598-020-76161-8 PMC7648056 33159146",
+   "doi": "10.1038/s41598-020-76161-8"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Coelho LP Santos-Júnior CD de la Fuente-Nunez C Challenges in computational discovery of bioactive peptides in 'omics data Proteomics 2024 24 12–13 2300105 10.1002/pmic.202300105 PMC11537280 38458994 Coelho LP, Santos-Júnior CD, de la Fuente-Nunez C (2024) Challenges in computational discovery of bioactive peptides in ’omics data. Proteomics 24(12–13):2300105. 10.1002/pmic.202300105 PMC11537280 38458994",
+   "doi": "10.1002/pmic.202300105"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Wei Z AVPpred-BWR: antiviral peptides prediction via biological words representation Bioinformatics 2025 41 4 btaf126 10.1093/bioinformatics/btaf126 40152250 PMC11968319 Wei Z et al (2025) AVPpred-BWR: antiviral peptides prediction via biological words representation. Bioinformatics 41(4):btaf126. 10.1093/bioinformatics/btaf126 PMC11968319 40152250",
+   "doi": "10.1093/bioinformatics/btaf126"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Cordoves-Delgado G García-Jacas CR Marrero-Ponce Y Aguila SA Lizama-Uc G Leveraging different distance functions to predict antiviral peptides with geometric deep learning from ESMFold-predicted tertiary structures Antibiotics (Basel) 2026 15 1 39 10.3390/antibiotics15010039 41594075 PMC12837384 Cordoves-Delgado G, García-Jacas CR, Marrero-Ponce Y, Aguila SA, Lizama-Uc G (2026) Leveraging different distance functions to predict antiviral peptides with geometric deep learning from ESMFold-predicted tertiary structures. Antibiotics (Basel) 15(1):39. 10.3390/antibiotics15010039 PMC12837384 41594075",
+   "doi": "10.3390/antibiotics15010039"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Guan J A two-stage computational framework for identifying antiviral peptides and their functional types based on contrastive learning and multi-feature fusion strategy Brief Bioinform 2024 25 3 bbae208 10.1093/bib/bbae208 38706321 PMC11070730 Guan J et al (2024) A two-stage computational framework for identifying antiviral peptides and their functional types based on contrastive learning and multi-feature fusion strategy. Brief Bioinform 25(3):bbae208. 10.1093/bib/bbae208 PMC11070730 38706321",
+   "doi": "10.1093/bib/bbae208"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Lim JY Yeong KY Nature-derived peptides as promising antiparasitic agents against neglected tropical diseases Int J Pept Res Ther 2024 30 5 49 10.1007/s10989-024-10626-6 Lim JY, Yeong KY (2024) Nature-derived peptides as promising antiparasitic agents against neglected tropical diseases. Int J Pept Res Ther 30(5):49. 10.1007/s10989-024-10626-6",
+   "doi": "10.1007/s10989-024-10626-6"
+  },
+  {
+   "id": "CR37",
+   "text": "37. Bergstra J Bengio Y Random search for hyper-parameter optimization J Mach Learn Res 2012 13 281 305 Bergstra J, Bengio Y (2012) Random search for hyper-parameter optimization. J Mach Learn Res 13:281–305",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Kanwal S Arif R Ahmed S Kabir M A novel stacking-based predictor for accurate prediction of antimicrobial peptides J Biomol Struct Dyn 2025 43 12 6202 6213 10.1080/07391102.2024.2329298 38500243 Kanwal S, Arif R, Ahmed S, Kabir M (2025) A novel stacking-based predictor for accurate prediction of antimicrobial peptides. J Biomol Struct Dyn 43(12):6202–6213. 10.1080/07391102.2024.2329298 38500243",
+   "doi": "10.1080/07391102.2024.2329298"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Wang S-C E-CLEAP: an ensemble learning model for efficient and accurate identification of antimicrobial peptides PLoS ONE 2024 19 5 e0300125 10.1371/journal.pone.0300125 38722967 PMC11081394 Wang S-C (2024) E-CLEAP: an ensemble learning model for efficient and accurate identification of antimicrobial peptides. PLoS ONE 19(5):e0300125. 10.1371/journal.pone.0300125 PMC11081394 38722967",
+   "doi": "10.1371/journal.pone.0300125"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Zhong G Liu H Deng L Ensemble machine learning and predicted properties promote antimicrobial peptide identification Interdiscip Sci Comput Life Sci 2024 16 4 951 965 10.1007/s12539-024-00640-z 38972032 Zhong G, Liu H, Deng L (2024) Ensemble machine learning and predicted properties promote antimicrobial peptide identification. Interdiscip Sci Comput Life Sci 16(4):951–965. 10.1007/s12539-024-00640-z 38972032",
+   "doi": "10.1007/s12539-024-00640-z"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Lv H Yan K Guo Y Zou Q Hesham AE-L Liu B AMPpred-EL: an effective antimicrobial peptide prediction model based on ensemble learning Comput Biol Med 2022 146 105577 10.1016/j.compbiomed.2022.105577 35576825 Lv H, Yan K, Guo Y, Zou Q, Hesham AE-L, Liu B (2022) AMPpred-EL: an effective antimicrobial peptide prediction model based on ensemble learning. Comput Biol Med 146:105577. 10.1016/j.compbiomed.2022.105577 35576825",
+   "doi": "10.1016/j.compbiomed.2022.105577"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Zhang M Zhou J Wang X Wang X Ge F DeepBP: ensemble deep learning strategy for bioactive peptide prediction BMC Bioinformatics 2024 25 1 352 10.1186/s12859-024-05974-5 39528950 PMC11556071 Zhang M, Zhou J, Wang X, Wang X, Ge F (2024) DeepBP: ensemble deep learning strategy for bioactive peptide prediction. BMC Bioinformatics 25(1):352. 10.1186/s12859-024-05974-5 PMC11556071 39528950",
+   "doi": "10.1186/s12859-024-05974-5"
+  },
+  {
+   "id": "CR43",
+   "text": "43. Khan AA Chaudhari O Chandra R A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation Expert Syst Appl 2024 244 122778 10.1016/j.eswa.2023.122778 Khan AA, Chaudhari O, Chandra R (2024) A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation. Expert Syst Appl 244:122778. 10.1016/j.eswa.2023.122778",
+   "doi": "10.1016/j.eswa.2023.122778"
+  },
+  {
+   "id": "CR44",
+   "text": "44. Branco P Torgo L Ribeiro RP A survey of predictive modeling on imbalanced domains ACM Comput Surv 2016 49 2 31:1 31:50 10.1145/2907070 Branco P, Torgo L, Ribeiro RP (2016) A survey of predictive modeling on imbalanced domains. ACM Comput Surv 49(2):31:1-31:50. 10.1145/2907070",
+   "doi": "10.1145/2907070"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Periwal N Antiprotozoal peptide prediction using machine learning with effective feature selection techniques Heliyon 2024 10 16 e36163 10.1016/j.heliyon.2024.e36163 39247292 PMC11380031 Periwal N et al (2024) Antiprotozoal peptide prediction using machine learning with effective feature selection techniques. Heliyon 10(16):e36163. 10.1016/j.heliyon.2024.e36163 PMC11380031 39247292",
+   "doi": "10.1016/j.heliyon.2024.e36163"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Jiang M i2APP: a two-step machine learning framework for antiparasitic peptides identification Front Genet 2022 13 884589 10.3389/fgene.2022.884589 35571057 PMC9091563 Jiang M et al (2022) i2APP: a two-step machine learning framework for antiparasitic peptides identification. Front Genet 13:884589. 10.3389/fgene.2022.884589 PMC9091563 35571057",
+   "doi": "10.3389/fgene.2022.884589"
+  },
+  {
+   "id": "CR47",
+   "text": "47. Elnaggar A ProtTrans: toward understanding the language of life through self-supervised learning IEEE Trans Pattern Anal Mach Intell 2022 44 10 7112 7127 10.1109/TPAMI.2021.3095381 34232869 Elnaggar A et al (2022) ProtTrans: toward understanding the language of life through self-supervised learning. IEEE Trans Pattern Anal Mach Intell 44(10):7112–7127. 10.1109/TPAMI.2021.3095381 34232869",
+   "doi": "10.1109/tpami.2021.3095381"
+  },
+  {
+   "id": "CR48",
+   "text": "48. Cleves AE Jain AN Effects of inductive bias on computational evaluations of ligand-based modeling and on drug discovery J Comput Aided Mol Des 2008 22 3–4 147 159 10.1007/s10822-007-9150-y 18074107 Cleves AE, Jain AN (2008) Effects of inductive bias on computational evaluations of ligand-based modeling and on drug discovery. J Comput Aided Mol Des 22(3–4):147–159. 10.1007/s10822-007-9150-y 18074107",
+   "doi": "10.1007/s10822-007-9150-y"
+  },
+  {
+   "id": "CR49",
+   "text": "49. Chicco D Jurman G The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation BMC Genomics 2020 21 1 6 10.1186/s12864-019-6413-7 31898477 PMC6941312 Chicco D, Jurman G (2020) The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation. BMC Genomics 21(1):6. 10.1186/s12864-019-6413-7 PMC6941312 31898477",
+   "doi": "10.1186/s12864-019-6413-7"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Chicco D Jurman G The Matthews correlation coefficient (MCC) should replace the ROC AUC as the standard metric for assessing binary classification BioData Min 2023 16 4 10.1186/s13040-023-00322-4 36800973 PMC9938573 Chicco D, Jurman G (2023) The Matthews correlation coefficient (MCC) should replace the ROC AUC as the standard metric for assessing binary classification. BioData Min 16:4. 10.1186/s13040-023-00322-4 PMC9938573 36800973",
+   "doi": "10.1186/s13040-023-00322-4"
+  },
+  {
+   "id": "CR51",
+   "text": "51. Wolpert DH Macready WG No free lunch theorems for optimization IEEE Trans Evol Comput 1997 1 1 67 82 10.1109/4235.585893 Wolpert DH, Macready WG (1997) No free lunch theorems for optimization. IEEE Trans Evol Comput 1(1):67–82. 10.1109/4235.585893",
+   "doi": "10.1109/4235.585893"
+  },
+  {
+   "id": "CR52",
+   "text": "52. Wolpert DH The lack of a priori distinctions between learning algorithms Neural Comput 1996 8 7 1341 1390 10.1162/neco.1996.8.7.1341 Wolpert DH (1996) The lack of a priori distinctions between learning algorithms. Neural Comput 8(7):1341–1390. 10.1162/neco.1996.8.7.1341",
+   "doi": "10.1162/neco.1996.8.7.1341"
+  },
+  {
+   "id": "CR53",
+   "text": "53. Fernández-Delgado M Cernadas E Barro S Amorim D Do we need hundreds of classifiers to solve real world classification problems? J Mach Learn Res 2014 15 90 3133 3181 Fernández-Delgado M, Cernadas E, Barro S, Amorim D (2014) Do we need hundreds of classifiers to solve real world classification problems? J Mach Learn Res 15(90):3133–3181",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Szymczak P Szczurek E Artificial intelligence-driven antimicrobial peptide discovery Curr Opin Struct Biol 2023 83 102733 10.1016/j.sbi.2023.102733 37992451 Szymczak P, Szczurek E (2023) Artificial intelligence-driven antimicrobial peptide discovery. Curr Opin Struct Biol 83:102733. 10.1016/j.sbi.2023.102733 37992451",
+   "doi": "10.1016/j.sbi.2023.102733"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Aguilar-Ruiz JS Michalak M Classification performance assessment for imbalanced multiclass data Sci Rep 2024 14 1 10759 10.1038/s41598-024-61365-z 38730045 PMC11087593 Aguilar-Ruiz JS, Michalak M (2024) Classification performance assessment for imbalanced multiclass data. Sci Rep 14(1):10759. 10.1038/s41598-024-61365-z PMC11087593 38730045",
+   "doi": "10.1038/s41598-024-61365-z"
+  },
+  {
+   "id": "CR56",
+   "text": "56. Fernández-Díaz R Cossio-Pérez R Agoni C Lam HT Lopez V Shields DC AutopeptideML: a study on how to build more trustworthy peptide bioactivity predictors Bioinformatics 2024 40 9 btae555 10.1093/bioinformatics/btae555 39292535 PMC11438549 Fernández-Díaz R, Cossio-Pérez R, Agoni C, Lam HT, Lopez V, Shields DC (2024) AutopeptideML: a study on how to build more trustworthy peptide bioactivity predictors. Bioinformatics 40(9):btae555. 10.1093/bioinformatics/btae555 PMC11438549 39292535",
+   "doi": "10.1093/bioinformatics/btae555"
+  },
+  {
+   "id": "CR57",
+   "text": "57. Saleem N Kumar N El-Omar E Willcox M Jiang X-T Harnessing machine learning approaches for the identification, characterization, and optimization of novel antimicrobial peptides Antibiotics 2025 14 12 1263 10.3390/antibiotics14121263 41463765 PMC12730010 Saleem N, Kumar N, El-Omar E, Willcox M, Jiang X-T (2025) Harnessing machine learning approaches for the identification, characterization, and optimization of novel antimicrobial peptides. Antibiotics 14(12):1263. 10.3390/antibiotics14121263 PMC12730010 41463765",
+   "doi": "10.3390/antibiotics14121263"
+  },
+  {
+   "id": "CR58",
+   "text": "58. Ebrahimikondori H Structure-aware deep learning model for peptide toxicity prediction Protein Sci 2024 33 7 e5076 10.1002/pro.5076 39196703 PMC11193153 Ebrahimikondori H et al (2024) Structure-aware deep learning model for peptide toxicity prediction. Protein Sci 33(7):e5076. 10.1002/pro.5076 PMC11193153 39196703",
+   "doi": "10.1002/pro.5076"
+  },
+  {
+   "id": "CR59",
+   "text": "59. Wang Y Li M Huang F Qiu M Zhang W Controllable generation of pathogen-specific antimicrobial peptides through knowledge-aware prompt diffusion model Adv Sci 2025 12 41 e07457 10.1002/advs.202507457 PMC12591163 40953451 Wang Y, Li M, Huang F, Qiu M, Zhang W (2025) Controllable generation of pathogen-specific antimicrobial peptides through knowledge-aware prompt diffusion model. Adv Sci 12(41):e07457. 10.1002/advs.202507457 PMC12591163 40953451",
+   "doi": "10.1002/advs.202507457"
+  },
+  {
+   "id": "CR60",
+   "text": "60. Wang Y Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides Sci Adv 2025 11 6 eadp7171 10.1126/sciadv.adp7171 39908380 PMC11797553 Wang Y et al (2025) Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides. Sci Adv 11(6):eadp7171. 10.1126/sciadv.adp7171 PMC11797553 39908380",
+   "doi": "10.1126/sciadv.adp7171"
+  },
+  {
+   "id": "CR61",
+   "text": "61. Aguilera-Mendoza L StarPep toolbox: an open-source software to assist chemical space analysis of bioactive peptides and their functions using complex networks Bioinformatics 2023 39 8 btad506 10.1093/bioinformatics/btad506 37603724 PMC10469104 Aguilera-Mendoza L et al (2023) StarPep toolbox: an open-source software to assist chemical space analysis of bioactive peptides and their functions using complex networks. Bioinformatics 39(8):btad506. 10.1093/bioinformatics/btad506 PMC10469104 37603724",
+   "doi": "10.1093/bioinformatics/btad506"
+  },
+  {
+   "id": "CR62",
+   "text": "62. “Antimicrobial peptide generation—a hugging face space by oucgc1996”. https://huggingface.co/spaces/oucgc1996/Antimicrobial-peptide-generation . Accessed 11 Feb 2026.",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Li C AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens BMC Genomics 2022 23 1 77 10.1186/s12864-022-08310-4 35078402 PMC8788131 Li C et al (2022) AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens. BMC Genomics 23(1):77. 10.1186/s12864-022-08310-4 PMC8788131 35078402",
+   "doi": "10.1186/s12864-022-08310-4"
+  },
+  {
+   "id": "CR64",
+   "text": "64. S. Palframam, PianoPalf/antimicrobial-neural-network. Jupyter Notebook. 2023. https://github.com/PianoPalf/antimicrobial-neural-network . Accessed 11 Feb 2026.",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Fingerhut LCHW Miller DJ Strugnell JM Daly NL Cooke IR Ampir: an R package for fast genome-wide prediction of antimicrobial peptides Bioinformatics 2021 36 21 5262 5263 10.1093/bioinformatics/btaa653 32683445 Fingerhut LCHW, Miller DJ, Strugnell JM, Daly NL, Cooke IR (2021) Ampir: an R package for fast genome-wide prediction of antimicrobial peptides. Bioinformatics 36(21):5262–5263. 10.1093/bioinformatics/btaa653 32683445",
+   "doi": "10.1093/bioinformatics/btaa653"
+  },
+  {
+   "id": "CR66",
+   "text": "66. Santos-Júnior CD Pan S Zhao X-M Coelho LP Macrel: antimicrobial peptide screening in genomes and metagenomes PeerJ 2020 8 e10555 10.7717/peerj.10555 33384902 PMC7751412 Santos-Júnior CD, Pan S, Zhao X-M, Coelho LP (2020) Macrel: antimicrobial peptide screening in genomes and metagenomes. PeerJ 8:e10555. 10.7717/peerj.10555 PMC7751412 33384902",
+   "doi": "10.7717/peerj.10555"
+  },
+  {
+   "id": "CR67",
+   "text": "67. Müller AT Gabernet G Hiss JA Schneider G ModlAMP: python for antimicrobial peptides Bioinformatics 2017 33 17 2753 2755 10.1093/bioinformatics/btx285 28472272 Müller AT, Gabernet G, Hiss JA, Schneider G (2017) ModlAMP: python for antimicrobial peptides. Bioinformatics 33(17):2753–2755. 10.1093/bioinformatics/btx285 28472272",
+   "doi": "10.1093/bioinformatics/btx285"
+  },
+  {
+   "id": "CR68",
+   "text": "68. Lawrence TJ amPEPpy 1.0: a portable and accurate antimicrobial peptide prediction tool Bioinformatics 2021 37 14 2058 2060 10.1093/bioinformatics/btaa917 33135060 Lawrence TJ et al (2021) amPEPpy 1.0: a portable and accurate antimicrobial peptide prediction tool. Bioinformatics 37(14):2058–2060. 10.1093/bioinformatics/btaa917 33135060",
+   "doi": "10.1093/bioinformatics/btaa917"
+  },
+  {
+   "id": "CR69",
+   "text": "69. Efron B Bootstrap methods: another look at the jackknife Ann Stat 1979 7 1 1 26 10.1214/aos/1176344552 Efron B (1979) Bootstrap methods: another look at the jackknife. Ann Stat 7(1):1–26. 10.1214/aos/1176344552",
+   "doi": "10.1214/aos/1176344552"
+  },
+  {
+   "id": "CR70",
+   "text": "70. Demšar J Statistical comparisons of classifiers over multiple data sets J Mach Learn Res 2006 7 1 1 30 Demšar J (2006) Statistical comparisons of classifiers over multiple data sets. J Mach Learn Res 7(1):1–30",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Cliff N Dominance statistics: ordinal analyses to answer ordinal questions Psychol Bull 1993 114 3 494 509 10.1037/0033-2909.114.3.494 Cliff N (1993) Dominance statistics: ordinal analyses to answer ordinal questions. Psychol Bull 114(3):494–509. 10.1037/0033-2909.114.3.494",
+   "doi": "10.1037/0033-2909.114.3.494"
+  },
+  {
+   "id": "CR72",
+   "text": "72. Piepho H-P An algorithm for a letter-based representation of all-pairwise comparisons J Comput Graph Stat 2004 13 2 456 466 10.1198/1061860043515 Piepho H-P (2004) An algorithm for a letter-based representation of all-pairwise comparisons. J Comput Graph Stat 13(2):456–466. 10.1198/1061860043515",
+   "doi": "10.1198/1061860043515"
+  },
+  {
+   "id": "CR73",
+   "text": "73. Virtanen P SciPy 1.0: fundamental algorithms for scientific computing in Python Nat Methods 2020 17 3 261 272 10.1038/s41592-019-0686-2 32015543 PMC7056644 Virtanen P et al (2020) SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods 17(3):261–272. 10.1038/s41592-019-0686-2 PMC7056644 32015543",
+   "doi": "10.1038/s41592-019-0686-2"
+  },
+  {
+   "id": "CR74",
+   "text": "74. S. Seabold and J. Perktold. \"Statsmodels: econometric and statistical modeling with python\". In Proc. 9th Python in Science Conf (SciPy 2010). 2010. 10.25080/Majora-92bf1922-011 .",
+   "doi": "10.25080/majora-92bf1922-011"
+  },
+  {
+   "id": "CR75",
+   "text": "75. Terpilowski MA Scikit-posthocs: pairwise multiple comparison tests in Python J Open Source Softw 2019 4 36 1169 10.21105/joss.01169 Terpilowski MA (2019) Scikit-posthocs: pairwise multiple comparison tests in Python. J Open Source Softw 4(36):1169. 10.21105/joss.01169",
+   "doi": "10.21105/joss.01169"
+  },
+  {
+   "id": "CR76",
+   "text": "76. An X Xu S A selective evolutionary heterogeneous ensemble algorithm for classifying imbalanced data Electron Res Arch 2023 31 5 2733 2757 10.3934/era.2023138 An X, Xu S (2023) A selective evolutionary heterogeneous ensemble algorithm for classifying imbalanced data. Electron Res Arch 31(5):2733–2757. 10.3934/era.2023138",
+   "doi": "10.3934/era.2023138"
+  },
+  {
+   "id": "CR77",
+   "text": "77. Réau M Langenfeld F Zagury J-F Lagarde N Montes M Decoys selection in benchmarking datasets: overview and perspectives Front Pharmacol 2018 9 11 10.3389/fphar.2018.00011 29416509 PMC5787549 Réau M, Langenfeld F, Zagury J-F, Lagarde N, Montes M (2018) Decoys selection in benchmarking datasets: overview and perspectives. Front Pharmacol 9:11. 10.3389/fphar.2018.00011 PMC5787549 29416509",
+   "doi": "10.3389/fphar.2018.00011"
+  },
+  {
+   "id": "CR78",
+   "text": "78. Fu L Niu B Zhu Z Wu S Li W CD-HIT: accelerated for clustering the next-generation sequencing data Bioinformatics 2012 28 23 3150 3152 10.1093/bioinformatics/bts565 23060610 PMC3516142 Fu L, Niu B, Zhu Z, Wu S, Li W (2012) CD-HIT: accelerated for clustering the next-generation sequencing data. Bioinformatics 28(23):3150–3152. 10.1093/bioinformatics/bts565 PMC3516142 23060610",
+   "doi": "10.1093/bioinformatics/bts565"
+  },
+  {
+   "id": "CR79",
+   "text": "79. Steinegger M Söding J MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets Nat Biotechnol 2017 35 11 1026 1028 10.1038/nbt.3988 29035372 Steinegger M, Söding J (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol 35(11):1026–1028. 10.1038/nbt.3988 29035372",
+   "doi": "10.1038/nbt.3988"
+  },
+  {
+   "id": "CR80",
+   "text": "80. Ernst MD Permutation methods: a basis for exact inference Stat Sci 2004 19 4 676 685 10.1214/088342304000000396 Ernst MD (2004) Permutation methods: a basis for exact inference. Stat Sci 19(4):676–685. 10.1214/088342304000000396",
+   "doi": "10.1214/088342304000000396"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1339_CR1",
+   "doi": "10.1016/j.jmb.2018.12.015",
+   "author": "MDT Torres",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Torres MDT, Sothiselvam S, Lu TK, de la Fuente-Nunez C (2019) Peptide design principles for antimicrobial applications. J Mol Biol 431(18):3547–3567. https://doi.org/10.1016/j.jmb.2018.12.015"
+  },
+  {
+   "n": 2,
+   "key": "1339_CR2",
+   "doi": "10.1038/nbt1267",
+   "author": "REW Hancock",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Hancock REW, Sahl H-G (2006) Antimicrobial and host-defense peptides as new anti-infective therapeutic strategies. Nat Biotechnol 24(12):1551–1557. https://doi.org/10.1038/nbt1267"
+  },
+  {
+   "n": 3,
+   "key": "1339_CR3",
+   "doi": "10.1016/s0140-6736(24)01867-1",
+   "author": "M Naghavi",
+   "year": "1990",
+   "title": "",
+   "unstructured": "Naghavi M et al (1990) Global burden of bacterial antimicrobial resistance 1990–2021: a systematic analysis with forecasts to 2050. Lancet 404(10459):1199–1226. https://doi.org/10.1016/S0140-6736(24)01867-1"
+  },
+  {
+   "n": 4,
+   "key": "1339_CR4",
+   "doi": "10.1016/s1473-3099(20)30327-3",
+   "author": "M Magana",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Magana M et al (2020) The value of antimicrobial peptides in the age of resistance. Lancet Infect Dis 20(9):e216–e230. https://doi.org/10.1016/S1473-3099(20)30327-3"
+  },
+  {
+   "n": 5,
+   "key": "1339_CR5",
+   "doi": "10.3390/ijms25031798",
+   "author": "M Vincenzi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Vincenzi M, Mercurio FA, Leone M (2024) Virtual screening of peptide libraries: the search for peptide-based therapeutics using computational tools. Int J Mol Sci 25(3):1798. https://doi.org/10.3390/ijms25031798"
+  },
+  {
+   "n": 6,
+   "key": "1339_CR6",
+   "doi": "10.1016/j.cell.2024.05.013",
+   "author": "CD Santos-Júnior",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Santos-Júnior CD et al (2024) Discovery of antimicrobial peptides in the global microbiome with machine learning. Cell 187(14):3761-3778.e16. https://doi.org/10.1016/j.cell.2024.05.013"
+  },
+  {
+   "n": 7,
+   "key": "1339_CR7",
+   "doi": "10.1111/1751-7915.70072",
+   "author": "CA Brizuela",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Brizuela CA, Liu G, Stokes JM, de la Fuente-Nunez C (2025) AI methods for antimicrobial peptides: progress and challenges. Microb Biotechnol 18(1):e70072. https://doi.org/10.1111/1751-7915.70072"
+  },
+  {
+   "n": 8,
+   "key": "1339_CR8",
+   "doi": "10.1093/bib/bbac343",
+   "author": "K Sidorczuk",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Sidorczuk K et al (2022) Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data. Brief Bioinform 23(5):bbac343. https://doi.org/10.1093/bib/bbac343"
+  },
+  {
+   "n": 9,
+   "key": "1339_CR9",
+   "doi": "10.1093/bib/bbac094",
+   "author": "CR García-Jacas",
+   "year": "2022",
+   "title": "",
+   "unstructured": "García-Jacas CR, Pinacho-Castellanos SA, García-González LA, Brizuela CA (2022) Do deep learning models make a difference in the identification of antimicrobial peptides? Brief Bioinform 23(3):bbac094. https://doi.org/10.1093/bib/bbac094"
+  },
+  {
+   "n": 10,
+   "key": "1339_CR10",
+   "doi": "10.1093/bioinformatics/btx081",
+   "author": "MN Gabere",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Gabere MN, Noble WS (2017) Empirical comparison of web-based antimicrobial peptide prediction tools. Bioinformatics 33(13):1921–1929. https://doi.org/10.1093/bioinformatics/btx081"
+  },
+  {
+   "n": 11,
+   "key": "1339_CR11",
+   "doi": "10.1093/nar/gkaa991",
+   "author": "M Pirtskhalava",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Pirtskhalava M et al (2021) DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource for development of new therapeutics. Nucleic Acids Res 49(D1):D288–D297. https://doi.org/10.1093/nar/gkaa991"
+  },
+  {
+   "n": 12,
+   "key": "1339_CR12",
+   "doi": "10.1093/nar/gkv1278",
+   "author": "G Wang",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Wang G, Li X, Wang Z (2016) APD3: the antimicrobial peptide database as a tool for research and education. Nucleic Acids Res 44(D1):D1087–D1093. https://doi.org/10.1093/nar/gkv1278"
+  },
+  {
+   "n": 13,
+   "key": "1339_CR13",
+   "doi": "10.1371/journal.pone.0016968",
+   "author": "M Torrent",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Torrent M, Andreu D, Nogués VM, Boix E (2011) Connecting peptide physicochemical and antimicrobial properties by a rational prediction model. PLoS ONE 6(2):e16968. https://doi.org/10.1371/journal.pone.0016968"
+  },
+  {
+   "n": 14,
+   "key": "1339_CR14",
+   "doi": "10.1038/nrd3591",
+   "author": "CD Fjell",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Fjell CD, Hiss JA, Hancock REW, Schneider G (2011) Designing antimicrobial peptides: form follows function. Nat Rev Drug Discov 11(1):37–51. https://doi.org/10.1038/nrd3591"
+  },
+  {
+   "n": 15,
+   "key": "1339_CR15",
+   "doi": "10.3390/antibiotics13080768",
+   "author": "D de Llano García",
+   "year": "2024",
+   "title": "",
+   "unstructured": "de Llano García D et al (2024) Innovative alignment-based method for antiviral peptide prediction. Antibiotics (Basel) 13(8):768. https://doi.org/10.3390/antibiotics13080768"
+  },
+  {
+   "n": 16,
+   "key": "1339_CR16",
+   "doi": "10.1021/ci600426e",
+   "author": "J-F Truchon",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Truchon J-F, Bayly CI (2007) Evaluating virtual screening methods: good and bad metrics for the “early recognition” problem. J Chem Inf Model 47(2):488–508. https://doi.org/10.1021/ci600426e"
+  },
+  {
+   "n": 17,
+   "key": "1339_CR17",
+   "doi": "10.1186/1471-2105-10-225",
+   "author": "W Zhao",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Zhao W, Hevener KE, White SW, Lee RE, Boyett JM (2009) A statistical framework to evaluate virtual screening. BMC Bioinformatics 10(1):225. https://doi.org/10.1186/1471-2105-10-225"
+  },
+  {
+   "n": 18,
+   "key": "1339_CR18",
+   "doi": "10.1038/s44222-024-00152-x",
+   "author": "F Wan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wan F, Wong F, Collins JJ, de la Fuente-Nunez C (2024) Machine learning for antimicrobial peptide identification and design. Nat Rev Bioeng 2(5):392–407. https://doi.org/10.1038/s44222-024-00152-x"
+  },
+  {
+   "n": 19,
+   "key": "1339_CR19",
+   "doi": "10.1038/s41564-024-01907-3",
+   "author": "B Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang B et al (2025) Explainable deep learning and virtual evolution identifies antimicrobial peptides with activity against multidrug-resistant human pathogens. Nat Microbiol 10(2):332–347. https://doi.org/10.1038/s41564-024-01907-3"
+  },
+  {
+   "n": 20,
+   "key": "1339_CR20",
+   "doi": "10.1007/s10822-008-9170-2",
+   "author": "A Nicholls",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Nicholls A (2008) What do we know and when do we know it? J Comput Aided Mol Des 22(3–4):239–255. https://doi.org/10.1007/s10822-008-9170-2"
+  },
+  {
+   "n": 21,
+   "key": "1339_CR21",
+   "doi": "10.1093/bioinformatics/btz260",
+   "author": "L Aguilera-Mendoza",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Aguilera-Mendoza L, Marrero-Ponce Y, Beltran JA, Tellez Ibarra R, Guillen-Ramirez HA, Brizuela CA (2019) Graph-based data integration from bioactive peptide databases of pharmaceutical interest: toward an organized collection enabling visual network analysis. Bioinformatics 35(22):4739–4747. https://doi.org/10.1093/bioinformatics/btz260"
+  },
+  {
+   "n": 22,
+   "key": "1339_CR22",
+   "doi": "10.1093/database/baac011",
+   "author": "S Ramazi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Ramazi S, Mohammadi N, Allahverdi A, Khalili E, Abdolmaleki P (2022) A review on antimicrobial peptides databases and the computational tools. Database (Oxford) 2022:baac011. https://doi.org/10.1093/database/baac011"
+  },
+  {
+   "n": 23,
+   "key": "1339_CR23",
+   "doi": "10.1016/j.drudis.2023.103629",
+   "author": "K Botelho Sampaio de Oliveira",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Botelho Sampaio de Oliveira K, Lopes Leite M, Albuquerque Cunha V, Brito da Cunha N, Franco OL (2023) Challenges and advances in antimicrobial peptide development. Drug Discov Today 28(8):103629. https://doi.org/10.1016/j.drudis.2023.103629"
+  },
+  {
+   "n": 24,
+   "key": "1339_CR24",
+   "doi": "10.1007/s12539-021-00484-x",
+   "author": "W Zhang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zhang W, Xia E, Dai R, Tang W, Bin Y, Xia J (2022) PredAPP: predicting anti-parasitic peptides with undersampling and ensemble approaches. Interdiscip Sci Comput Life Sci 14(1):258–268. https://doi.org/10.1007/s12539-021-00484-x"
+  },
+  {
+   "n": 25,
+   "key": "1339_CR25",
+   "doi": "10.1093/bib/bbad240",
+   "author": "J Xu",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Xu J et al (2023) iAMPCN: a deep-learning approach for identifying antimicrobial peptides and their functional activities. Brief Bioinform 24(4):bbad240. https://doi.org/10.1093/bib/bbad240"
+  },
+  {
+   "n": 26,
+   "key": "1339_CR26",
+   "doi": "10.1021/acs.jcim.1c00251",
+   "author": "SA Pinacho-Castellanos",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Pinacho-Castellanos SA, García-Jacas CR, Gilson MK, Brizuela CA (2021) Alignment-free antimicrobial peptide predictors: improving performance by a thorough analysis of the largest available data set. J Chem Inf Model 61(6):3141–3157. https://doi.org/10.1021/acs.jcim.1c00251"
+  },
+  {
+   "n": 27,
+   "key": "1339_CR27",
+   "doi": "10.1126/science.ade2574",
+   "author": "Z Lin",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Lin Z et al (2023) Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379(6637):1123–1130. https://doi.org/10.1126/science.ade2574"
+  },
+  {
+   "n": 28,
+   "key": "1339_CR28",
+   "doi": "10.1016/j.csbj.2021.03.022",
+   "author": "D Ofer",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Ofer D, Brandes N, Linial M (2021) The language of proteins: NLP, machine learning & protein sequences. Comput Struct Biotechnol J 19:1750–1758. https://doi.org/10.1016/j.csbj.2021.03.022"
+  },
+  {
+   "n": 29,
+   "key": "1339_CR29",
+   "doi": "10.1186/s12859-023-05156-9",
+   "author": "D Rajput",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Rajput D, Wang W-J, Chen C-C (2023) Evaluation of a decided sample size in machine learning applications. BMC Bioinformatics 24(1):48. https://doi.org/10.1186/s12859-023-05156-9"
+  },
+  {
+   "n": 30,
+   "key": "1339_CR30",
+   "doi": "10.1093/bioinformatics/btq037",
+   "author": "B Hanczar",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Hanczar B, Hua J, Sima C, Weinstein J, Bittner M, Dougherty ER (2010) Small-sample precision of ROC-related estimates. Bioinformatics 26(6):822–830. https://doi.org/10.1093/bioinformatics/btq037"
+  },
+  {
+   "n": 31,
+   "key": "1339_CR31",
+   "doi": "10.1038/s41598-020-76161-8",
+   "author": "AS Chowdhury",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Chowdhury AS, Reehl SM, Kehn-Hall K, Bishop B, Webb-Robertson B-JM (2020) Better understanding and prediction of antiviral peptides through primary and secondary structure feature importance. Sci Rep 10(1):19260. https://doi.org/10.1038/s41598-020-76161-8"
+  },
+  {
+   "n": 32,
+   "key": "1339_CR32",
+   "doi": "10.1002/pmic.202300105",
+   "author": "LP Coelho",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Coelho LP, Santos-Júnior CD, de la Fuente-Nunez C (2024) Challenges in computational discovery of bioactive peptides in ’omics data. Proteomics 24(12–13):2300105. https://doi.org/10.1002/pmic.202300105"
+  },
+  {
+   "n": 33,
+   "key": "1339_CR33",
+   "doi": "10.1093/bioinformatics/btaf126",
+   "author": "Z Wei",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wei Z et al (2025) AVPpred-BWR: antiviral peptides prediction via biological words representation. Bioinformatics 41(4):btaf126. https://doi.org/10.1093/bioinformatics/btaf126"
+  },
+  {
+   "n": 34,
+   "key": "1339_CR34",
+   "doi": "10.3390/antibiotics15010039",
+   "author": "G Cordoves-Delgado",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Cordoves-Delgado G, García-Jacas CR, Marrero-Ponce Y, Aguila SA, Lizama-Uc G (2026) Leveraging different distance functions to predict antiviral peptides with geometric deep learning from ESMFold-predicted tertiary structures. Antibiotics (Basel) 15(1):39. https://doi.org/10.3390/antibiotics15010039"
+  },
+  {
+   "n": 35,
+   "key": "1339_CR35",
+   "doi": "10.1093/bib/bbae208",
+   "author": "J Guan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Guan J et al (2024) A two-stage computational framework for identifying antiviral peptides and their functional types based on contrastive learning and multi-feature fusion strategy. Brief Bioinform 25(3):bbae208. https://doi.org/10.1093/bib/bbae208"
+  },
+  {
+   "n": 36,
+   "key": "1339_CR36",
+   "doi": "10.1007/s10989-024-10626-6",
+   "author": "JY Lim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Lim JY, Yeong KY (2024) Nature-derived peptides as promising antiparasitic agents against neglected tropical diseases. Int J Pept Res Ther 30(5):49. https://doi.org/10.1007/s10989-024-10626-6"
+  },
+  {
+   "n": 37,
+   "key": "1339_CR37",
+   "doi": "",
+   "author": "J Bergstra",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Bergstra J, Bengio Y (2012) Random search for hyper-parameter optimization. J Mach Learn Res 13:281–305"
+  },
+  {
+   "n": 38,
+   "key": "1339_CR38",
+   "doi": "10.1080/07391102.2024.2329298",
+   "author": "S Kanwal",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Kanwal S, Arif R, Ahmed S, Kabir M (2025) A novel stacking-based predictor for accurate prediction of antimicrobial peptides. J Biomol Struct Dyn 43(12):6202–6213. https://doi.org/10.1080/07391102.2024.2329298"
+  },
+  {
+   "n": 39,
+   "key": "1339_CR39",
+   "doi": "10.1371/journal.pone.0300125",
+   "author": "S-C Wang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Wang S-C (2024) E-CLEAP: an ensemble learning model for efficient and accurate identification of antimicrobial peptides. PLoS ONE 19(5):e0300125. https://doi.org/10.1371/journal.pone.0300125"
+  },
+  {
+   "n": 40,
+   "key": "1339_CR40",
+   "doi": "10.1007/s12539-024-00640-z",
+   "author": "G Zhong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhong G, Liu H, Deng L (2024) Ensemble machine learning and predicted properties promote antimicrobial peptide identification. Interdiscip Sci Comput Life Sci 16(4):951–965. https://doi.org/10.1007/s12539-024-00640-z"
+  },
+  {
+   "n": 41,
+   "key": "1339_CR41",
+   "doi": "10.1016/j.compbiomed.2022.105577",
+   "author": "H Lv",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Lv H, Yan K, Guo Y, Zou Q, Hesham AE-L, Liu B (2022) AMPpred-EL: an effective antimicrobial peptide prediction model based on ensemble learning. Comput Biol Med 146:105577. https://doi.org/10.1016/j.compbiomed.2022.105577"
+  },
+  {
+   "n": 42,
+   "key": "1339_CR42",
+   "doi": "10.1186/s12859-024-05974-5",
+   "author": "M Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhang M, Zhou J, Wang X, Wang X, Ge F (2024) DeepBP: ensemble deep learning strategy for bioactive peptide prediction. BMC Bioinformatics 25(1):352. https://doi.org/10.1186/s12859-024-05974-5"
+  },
+  {
+   "n": 43,
+   "key": "1339_CR43",
+   "doi": "10.1016/j.eswa.2023.122778",
+   "author": "AA Khan",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Khan AA, Chaudhari O, Chandra R (2024) A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation. Expert Syst Appl 244:122778. https://doi.org/10.1016/j.eswa.2023.122778"
+  },
+  {
+   "n": 44,
+   "key": "1339_CR44",
+   "doi": "10.1145/2907070",
+   "author": "P Branco",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Branco P, Torgo L, Ribeiro RP (2016) A survey of predictive modeling on imbalanced domains. ACM Comput Surv 49(2):31:1-31:50. https://doi.org/10.1145/2907070"
+  },
+  {
+   "n": 45,
+   "key": "1339_CR45",
+   "doi": "10.1016/j.heliyon.2024.e36163",
+   "author": "N Periwal",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Periwal N et al (2024) Antiprotozoal peptide prediction using machine learning with effective feature selection techniques. Heliyon 10(16):e36163. https://doi.org/10.1016/j.heliyon.2024.e36163"
+  },
+  {
+   "n": 46,
+   "key": "1339_CR46",
+   "doi": "10.3389/fgene.2022.884589",
+   "author": "M Jiang",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Jiang M et al (2022) i2APP: a two-step machine learning framework for antiparasitic peptides identification. Front Genet 13:884589. https://doi.org/10.3389/fgene.2022.884589"
+  },
+  {
+   "n": 47,
+   "key": "1339_CR47",
+   "doi": "10.1109/tpami.2021.3095381",
+   "author": "A Elnaggar",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Elnaggar A et al (2022) ProtTrans: toward understanding the language of life through self-supervised learning. IEEE Trans Pattern Anal Mach Intell 44(10):7112–7127. https://doi.org/10.1109/TPAMI.2021.3095381"
+  },
+  {
+   "n": 48,
+   "key": "1339_CR48",
+   "doi": "10.1007/s10822-007-9150-y",
+   "author": "AE Cleves",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Cleves AE, Jain AN (2008) Effects of inductive bias on computational evaluations of ligand-based modeling and on drug discovery. J Comput Aided Mol Des 22(3–4):147–159. https://doi.org/10.1007/s10822-007-9150-y"
+  },
+  {
+   "n": 49,
+   "key": "1339_CR49",
+   "doi": "10.1186/s12864-019-6413-7",
+   "author": "D Chicco",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Chicco D, Jurman G (2020) The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation. BMC Genomics 21(1):6. https://doi.org/10.1186/s12864-019-6413-7"
+  },
+  {
+   "n": 50,
+   "key": "1339_CR50",
+   "doi": "10.1186/s13040-023-00322-4",
+   "author": "D Chicco",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Chicco D, Jurman G (2023) The Matthews correlation coefficient (MCC) should replace the ROC AUC as the standard metric for assessing binary classification. BioData Min 16:4. https://doi.org/10.1186/s13040-023-00322-4"
+  },
+  {
+   "n": 51,
+   "key": "1339_CR51",
+   "doi": "10.1109/4235.585893",
+   "author": "DH Wolpert",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Wolpert DH, Macready WG (1997) No free lunch theorems for optimization. IEEE Trans Evol Comput 1(1):67–82. https://doi.org/10.1109/4235.585893"
+  },
+  {
+   "n": 52,
+   "key": "1339_CR52",
+   "doi": "10.1162/neco.1996.8.7.1341",
+   "author": "DH Wolpert",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Wolpert DH (1996) The lack of a priori distinctions between learning algorithms. Neural Comput 8(7):1341–1390. https://doi.org/10.1162/neco.1996.8.7.1341"
+  },
+  {
+   "n": 53,
+   "key": "1339_CR53",
+   "doi": "",
+   "author": "M Fernández-Delgado",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Fernández-Delgado M, Cernadas E, Barro S, Amorim D (2014) Do we need hundreds of classifiers to solve real world classification problems? J Mach Learn Res 15(90):3133–3181"
+  },
+  {
+   "n": 54,
+   "key": "1339_CR54",
+   "doi": "10.1016/j.sbi.2023.102733",
+   "author": "P Szymczak",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Szymczak P, Szczurek E (2023) Artificial intelligence-driven antimicrobial peptide discovery. Curr Opin Struct Biol 83:102733. https://doi.org/10.1016/j.sbi.2023.102733"
+  },
+  {
+   "n": 55,
+   "key": "1339_CR55",
+   "doi": "10.1038/s41598-024-61365-z",
+   "author": "JS Aguilar-Ruiz",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Aguilar-Ruiz JS, Michalak M (2024) Classification performance assessment for imbalanced multiclass data. Sci Rep 14(1):10759. https://doi.org/10.1038/s41598-024-61365-z"
+  },
+  {
+   "n": 56,
+   "key": "1339_CR56",
+   "doi": "10.1093/bioinformatics/btae555",
+   "author": "R Fernández-Díaz",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Fernández-Díaz R, Cossio-Pérez R, Agoni C, Lam HT, Lopez V, Shields DC (2024) AutopeptideML: a study on how to build more trustworthy peptide bioactivity predictors. Bioinformatics 40(9):btae555. https://doi.org/10.1093/bioinformatics/btae555"
+  },
+  {
+   "n": 57,
+   "key": "1339_CR57",
+   "doi": "10.3390/antibiotics14121263",
+   "author": "N Saleem",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Saleem N, Kumar N, El-Omar E, Willcox M, Jiang X-T (2025) Harnessing machine learning approaches for the identification, characterization, and optimization of novel antimicrobial peptides. Antibiotics 14(12):1263. https://doi.org/10.3390/antibiotics14121263"
+  },
+  {
+   "n": 58,
+   "key": "1339_CR58",
+   "doi": "10.1002/pro.5076",
+   "author": "H Ebrahimikondori",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Ebrahimikondori H et al (2024) Structure-aware deep learning model for peptide toxicity prediction. Protein Sci 33(7):e5076. https://doi.org/10.1002/pro.5076"
+  },
+  {
+   "n": 59,
+   "key": "1339_CR59",
+   "doi": "10.1002/advs.202507457",
+   "author": "Y Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang Y, Li M, Huang F, Qiu M, Zhang W (2025) Controllable generation of pathogen-specific antimicrobial peptides through knowledge-aware prompt diffusion model. Adv Sci 12(41):e07457. https://doi.org/10.1002/advs.202507457"
+  },
+  {
+   "n": 60,
+   "key": "1339_CR60",
+   "doi": "10.1126/sciadv.adp7171",
+   "author": "Y Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang Y et al (2025) Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides. Sci Adv 11(6):eadp7171. https://doi.org/10.1126/sciadv.adp7171"
+  },
+  {
+   "n": 61,
+   "key": "1339_CR61",
+   "doi": "10.1093/bioinformatics/btad506",
+   "author": "L Aguilera-Mendoza",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Aguilera-Mendoza L et al (2023) StarPep toolbox: an open-source software to assist chemical space analysis of bioactive peptides and their functions using complex networks. Bioinformatics 39(8):btad506. https://doi.org/10.1093/bioinformatics/btad506"
+  },
+  {
+   "n": 62,
+   "key": "1339_CR62",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "“Antimicrobial peptide generation—a hugging face space by oucgc1996”. https://huggingface.co/spaces/oucgc1996/Antimicrobial-peptide-generation. Accessed 11 Feb 2026."
+  },
+  {
+   "n": 63,
+   "key": "1339_CR63",
+   "doi": "10.1186/s12864-022-08310-4",
+   "author": "C Li",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Li C et al (2022) AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens. BMC Genomics 23(1):77. https://doi.org/10.1186/s12864-022-08310-4"
+  },
+  {
+   "n": 64,
+   "key": "1339_CR64",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Palframam, PianoPalf/antimicrobial-neural-network. Jupyter Notebook. 2023. https://github.com/PianoPalf/antimicrobial-neural-network. Accessed 11 Feb 2026."
+  },
+  {
+   "n": 65,
+   "key": "1339_CR65",
+   "doi": "10.1093/bioinformatics/btaa653",
+   "author": "LCHW Fingerhut",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Fingerhut LCHW, Miller DJ, Strugnell JM, Daly NL, Cooke IR (2021) Ampir: an R package for fast genome-wide prediction of antimicrobial peptides. Bioinformatics 36(21):5262–5263. https://doi.org/10.1093/bioinformatics/btaa653"
+  },
+  {
+   "n": 66,
+   "key": "1339_CR66",
+   "doi": "10.7717/peerj.10555",
+   "author": "CD Santos-Júnior",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Santos-Júnior CD, Pan S, Zhao X-M, Coelho LP (2020) Macrel: antimicrobial peptide screening in genomes and metagenomes. PeerJ 8:e10555. https://doi.org/10.7717/peerj.10555"
+  },
+  {
+   "n": 67,
+   "key": "1339_CR67",
+   "doi": "10.1093/bioinformatics/btx285",
+   "author": "AT Müller",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Müller AT, Gabernet G, Hiss JA, Schneider G (2017) ModlAMP: python for antimicrobial peptides. Bioinformatics 33(17):2753–2755. https://doi.org/10.1093/bioinformatics/btx285"
+  },
+  {
+   "n": 68,
+   "key": "1339_CR68",
+   "doi": "10.1093/bioinformatics/btaa917",
+   "author": "TJ Lawrence",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Lawrence TJ et al (2021) amPEPpy 1.0: a portable and accurate antimicrobial peptide prediction tool. Bioinformatics 37(14):2058–2060. https://doi.org/10.1093/bioinformatics/btaa917"
+  },
+  {
+   "n": 69,
+   "key": "1339_CR69",
+   "doi": "10.1214/aos/1176344552",
+   "author": "B Efron",
+   "year": "1979",
+   "title": "",
+   "unstructured": "Efron B (1979) Bootstrap methods: another look at the jackknife. Ann Stat 7(1):1–26. https://doi.org/10.1214/aos/1176344552"
+  },
+  {
+   "n": 70,
+   "key": "1339_CR70",
+   "doi": "",
+   "author": "J Demšar",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Demšar J (2006) Statistical comparisons of classifiers over multiple data sets. J Mach Learn Res 7(1):1–30"
+  },
+  {
+   "n": 71,
+   "key": "1339_CR71",
+   "doi": "10.1037/0033-2909.114.3.494",
+   "author": "N Cliff",
+   "year": "1993",
+   "title": "",
+   "unstructured": "Cliff N (1993) Dominance statistics: ordinal analyses to answer ordinal questions. Psychol Bull 114(3):494–509. https://doi.org/10.1037/0033-2909.114.3.494"
+  },
+  {
+   "n": 72,
+   "key": "1339_CR72",
+   "doi": "10.1198/1061860043515",
+   "author": "H-P Piepho",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Piepho H-P (2004) An algorithm for a letter-based representation of all-pairwise comparisons. J Comput Graph Stat 13(2):456–466. https://doi.org/10.1198/1061860043515"
+  },
+  {
+   "n": 73,
+   "key": "1339_CR73",
+   "doi": "10.1038/s41592-019-0686-2",
+   "author": "P Virtanen",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Virtanen P et al (2020) SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods 17(3):261–272. https://doi.org/10.1038/s41592-019-0686-2"
+  },
+  {
+   "n": 74,
+   "key": "1339_CR74",
+   "doi": "10.25080/majora-92bf1922-011",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "S. Seabold and J. Perktold. \"Statsmodels: econometric and statistical modeling with python\". In Proc. 9th Python in Science Conf (SciPy 2010). 2010. https://doi.org/10.25080/Majora-92bf1922-011."
+  },
+  {
+   "n": 75,
+   "key": "1339_CR75",
+   "doi": "10.21105/joss.01169",
+   "author": "MA Terpilowski",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Terpilowski MA (2019) Scikit-posthocs: pairwise multiple comparison tests in Python. J Open Source Softw 4(36):1169. https://doi.org/10.21105/joss.01169"
+  },
+  {
+   "n": 76,
+   "key": "1339_CR76",
+   "doi": "10.3934/era.2023138",
+   "author": "X An",
+   "year": "2023",
+   "title": "",
+   "unstructured": "An X, Xu S (2023) A selective evolutionary heterogeneous ensemble algorithm for classifying imbalanced data. Electron Res Arch 31(5):2733–2757. https://doi.org/10.3934/era.2023138"
+  },
+  {
+   "n": 77,
+   "key": "1339_CR77",
+   "doi": "10.3389/fphar.2018.00011",
+   "author": "M Réau",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Réau M, Langenfeld F, Zagury J-F, Lagarde N, Montes M (2018) Decoys selection in benchmarking datasets: overview and perspectives. Front Pharmacol 9:11. https://doi.org/10.3389/fphar.2018.00011"
+  },
+  {
+   "n": 78,
+   "key": "1339_CR78",
+   "doi": "10.1093/bioinformatics/bts565",
+   "author": "L Fu",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Fu L, Niu B, Zhu Z, Wu S, Li W (2012) CD-HIT: accelerated for clustering the next-generation sequencing data. Bioinformatics 28(23):3150–3152. https://doi.org/10.1093/bioinformatics/bts565"
+  },
+  {
+   "n": 79,
+   "key": "1339_CR79",
+   "doi": "10.1038/nbt.3988",
+   "author": "M Steinegger",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Steinegger M, Söding J (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol 35(11):1026–1028. https://doi.org/10.1038/nbt.3988"
+  },
+  {
+   "n": 80,
+   "key": "1339_CR80",
+   "doi": "10.1214/088342304000000396",
+   "author": "MD Ernst",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Ernst MD (2004) Permutation methods: a basis for exact inference. Stat Sci 19(4):676–685. https://doi.org/10.1214/088342304000000396"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3003257820",
+   "doi": "10.1038/s41592-019-0686-2",
+   "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Pauli Virtanen",
+    "Ralf Gommers",
+    "Travis E. Oliphant",
+    "Matt Haberland",
+    "Tyler J. Reddy",
+    "David Cournapeau",
+    "Evgeni Burovski",
+    "Pearu Peterson",
+    "Warren Weckesser",
+    "Jonathan D. Bright"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117897510",
+   "doi": "10.1214/aos/1176344552",
+   "title": "Bootstrap Methods: Another Look at the Jackknife",
+   "year": 1979,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bradley Efron"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1565746575",
+   "doi": "",
+   "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+   "year": 2006,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Janez Demšar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151554678",
+   "doi": "10.1109/4235.585893",
+   "title": "No free lunch theorems for optimization",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David H. Wolpert",
+    "William G. Macready"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2170747616",
+   "doi": "10.1093/bioinformatics/bts565",
+   "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+   "year": 2012,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "LiMin Fu",
+    "Beifang Niu",
+    "Zhengwei Zhu",
+    "Sitao Wu",
+    "Weizhong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998993395",
+   "doi": "",
+   "title": "Random search for hyper-parameter optimization",
+   "year": 2012,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "BergstraJames",
+    "BengioYoshua"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2181523240",
+   "doi": "10.25080/majora-92bf1922-011",
+   "title": "Statsmodels: Econometric and Statistical Modeling with Python",
+   "year": 2010,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Skipper Seabold",
+    "Josef Perktold"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2999309192",
+   "doi": "10.1186/s12864-019-6413-7",
+   "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Chicco",
+    "Giuseppe Jurman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327550249",
+   "doi": "10.1126/science.ade2574",
+   "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Zeming Lin",
+    "Halil Akin",
+    "Roshan Rao",
+    "Brian L. Hie",
+    "Zhongkai Zhu",
+    "Wenting Lu",
+    "Nikita Smetanin",
+    "Robert Verkuil",
+    "Ori Kabeli",
+    "Yaniv Shmueli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2950954328",
+   "doi": "10.1038/nbt.3988",
+   "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Martin Steinegger",
+    "Johannes Söding"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1997152791",
+   "doi": "10.1038/nbt1267",
+   "title": "Antimicrobial and host-defense peptides as new anti-infective therapeutic strategies",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert E. W. Hancock",
+    "Hans‐Georg Sahl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2998768810",
+   "doi": "",
+   "title": "Do we need hundreds of classifiers to solve real world classification problems",
+   "year": 2014,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Manuel Fernández-Delgado",
+    "Eva Cernadas",
+    "Senén Barro",
+    "AmorimDinani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3177500196",
+   "doi": "10.1109/tpami.2021.3095381",
+   "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ahmed Elnaggar",
+    "Michael Heinzinger",
+    "Christian Dallago",
+    "Ghalia Rehawi",
+    "Yu Wang",
+    "Llion Jones",
+    "Tom Gibbs",
+    "Tamas Feher",
+    "Christoph M. Angerer",
+    "Martin Steinegger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2175270296",
+   "doi": "10.1093/nar/gkv1278",
+   "title": "APD3: the antimicrobial peptide database as a tool for research and education",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guangshun Wang",
+    "Xia Li",
+    "Zhe Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1978813754",
+   "doi": "10.1037/0033-2909.114.3.494",
+   "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+   "year": 1993,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Norman Cliff"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097099115",
+   "doi": "10.1038/nrd3591",
+   "title": "Designing antimicrobial peptides: form follows function",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher D. Fjell",
+    "Jan A. Hiss",
+    "Robert E. W. Hancock",
+    "Gisbert Schneider"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2100483895",
+   "doi": "10.1162/neco.1996.8.7.1341",
+   "title": "The Lack of A Priori Distinctions Between Learning Algorithms",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David H. Wolpert"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2490420619",
+   "doi": "10.1145/2907070",
+   "title": "A Survey of Predictive Modeling on Imbalanced Domains",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paula Branco",
+    "Luís Torgo",
+    "Rita P. Ribeiro"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3040996852",
+   "doi": "10.1016/s1473-3099(20)30327-3",
+   "title": "The value of antimicrobial peptides in the age of resistance",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Maria Magana",
+    "Pushpanathan Muthuirulan",
+    "Ana L. Santos",
+    "Leon G. Leanse",
+    "Michael Fernández",
+    "Anastasios Ioannidis",
+    "Marc A. Giulianotti",
+    "Yiorgos Apidianakis",
+    "Steven B. Bradfute",
+    "Andrew L. Ferguson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042110087",
+   "doi": "10.1021/ci600426e",
+   "title": "Evaluating Virtual Screening Methods: Good and Bad Metrics for the “Early Recognition” Problem",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jean‐François Truchon",
+    "Christopher I. Bayly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026593185",
+   "doi": "10.1214/088342304000000396",
+   "title": "Permutation Methods: A Basis for Exact Inference",
+   "year": 2004,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Michael D. Ernst"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321214126",
+   "doi": "10.1186/s13040-023-00322-4",
+   "title": "The Matthews correlation coefficient (MCC) should replace the ROC AUC as the standard metric for assessing binary classification",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Davide Chicco",
+    "Giuseppe Jurman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3097405028",
+   "doi": "10.1093/nar/gkaa991",
+   "title": "DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource for development of new therapeutics",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Malak Pirtskhalava",
+    "Anthony A Amstrong",
+    "Maia Grigolava",
+    "Mindia Chubinidze",
+    "Evgenia Alimbarashvili",
+    "Boris Vishnepolsky",
+    "Andrei E. Gabrielian",
+    "Alex Rosenthal",
+    "Darrell E. Hurt",
+    "Michael Tartakovsky"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2038636594",
+   "doi": "10.1198/1061860043515",
+   "title": "An Algorithm for a Letter-Based Representation of All-Pairwise Comparisons",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hans‐Peter Piepho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4320725980",
+   "doi": "10.1186/s12859-023-05156-9",
+   "title": "Evaluation of a decided sample size in machine learning applications",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniyal Rajput",
+    "Wei-Jen Wang",
+    "Chun‐Chuan Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2906960763",
+   "doi": "10.1016/j.jmb.2018.12.015",
+   "title": "Peptide Design Principles for Antimicrobial Applications",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Marcelo D. T. Torres",
+    "Shanmugapriya Sothiselvam",
+    "Timothy K. Lu",
+    "César de la Fuente‐Núñez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2937450972",
+   "doi": "10.21105/joss.01169",
+   "title": "scikit-posthocs: Pairwise multiple comparison tests in Python",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Maxim A. Terpilowski"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3144701084",
+   "doi": "10.1016/j.csbj.2021.03.022",
+   "title": "The language of proteins: NLP, machine learning & protein sequences",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dan Ofer",
+    "Nadav Brandes",
+    "Michal Linial"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2122814955",
+   "doi": "10.1093/bioinformatics/btq037",
+   "title": "Small-sample precision of ROC-related estimates",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Blaise Hanczar",
+    "Jianping Hua",
+    "Chao Sima",
+    "John N. Weinstein",
+    "Michael L. Bittner",
+    "Edward R. Dougherty"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226148785",
+   "doi": "10.1186/s12864-022-08310-4",
+   "title": "AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chenkai Li",
+    "Darcy Sutherland",
+    "S. Austin Hammond",
+    "Chen Xi Yang",
+    "Figali Taho",
+    "Lauren C. Bergman",
+    "Simon Houston",
+    "René L. Warren",
+    "Titus Wong",
+    "Linda M. N. Hoang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4214618924",
+   "doi": "10.1093/database/baac011",
+   "title": "A review on antimicrobial peptides databases and the computational tools",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shahin Ramazi",
+    "Neda Mohammadi",
+    "Abdollah Allahverdi",
+    "Elham Khalili",
+    "Parviz Abdolmaleki"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1964557084",
+   "doi": "10.1371/journal.pone.0016968",
+   "title": "Connecting Peptide Physicochemical and Antimicrobial Properties by a Rational Prediction Model",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marc Torrent",
+    "David Andreu",
+    "Maria Victòria Nogués",
+    "Ester Boix"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2611281850",
+   "doi": "10.1093/bioinformatics/btx285",
+   "title": "modlAMP: Python for antimicrobial peptides",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alex T. Müller",
+    "Gisela Gabernet",
+    "Jan A. Hiss",
+    "Gisbert Schneider"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2015907087",
+   "doi": "10.1007/s10822-008-9170-2",
+   "title": "What do we know and when do we know it?",
+   "year": 2008,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anthony O. Nicholls"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3117992890",
+   "doi": "10.7717/peerj.10555",
+   "title": "Macrel: antimicrobial peptide screening in genomes and metagenomes",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Célio Dias Santos Júnior",
+    "Shaojun Pan",
+    "Xing‐Ming Zhao",
+    "Luis Pedro Coelho"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292678539",
+   "doi": "10.1093/bib/bbac343",
+   "title": "Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Katarzyna Sidorczuk",
+    "Przemysław Gagat",
+    "Filip Pietluch",
+    "Jakub Kała",
+    "Dominik Rafacz",
+    "Laura Bąkała",
+    "Jadwiga Słowik",
+    "Rafał Kolenda",
+    "Stefan Rödiger",
+    "Legana C H W Fingerhut"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3094708881",
+   "doi": "10.1093/bioinformatics/btaa917",
+   "title": "amPEPpy 1.0: a portable and accurate antimicrobial peptide prediction tool",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Travis J. Lawrence",
+    "Dana L. Carper",
+    "Margaret K. Spangler",
+    "Alyssa A. Carrell",
+    "Tomás A. Rush",
+    "Stephen J. Minter",
+    "David J. Weston",
+    "Jessy Labbé"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2588463038",
+   "doi": "10.1093/bioinformatics/btx081",
+   "title": "Empirical comparison of web-based antimicrobial peptide prediction tools",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Musa Nur Gabere",
+    "William Stafford Noble"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2793989982",
+   "doi": "10.3389/fphar.2018.00011",
+   "title": "Decoys Selection in Benchmarking Datasets: Overview and Perspectives",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Manon F. Réau",
+    "Florent Langenfeld",
+    "Jean‐François Zagury",
+    "Nathalie Lagarde",
+    "Matthieu Montès"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2071658986",
+   "doi": "10.1186/1471-2105-10-225",
+   "title": "A statistical framework to evaluate virtual screening",
+   "year": 2009,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Zhao",
+    "Kirk E. Hevener",
+    "Stephen W. White",
+    "Richard E Lee",
+    "James M. Boyett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3095560944",
+   "doi": "10.1038/s41598-020-76161-8",
+   "title": "Better understanding and prediction of antiviral peptides through primary and secondary structure feature importance",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Abu Sayed Chowdhury",
+    "Sarah M. Akers",
+    "Kylene Kehn‐Hall",
+    "Barney Bishop",
+    "Bobbie‐Jo Webb‐Robertson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3043115370",
+   "doi": "10.1093/bioinformatics/btaa653",
+   "title": "ampir: an R package for fast genome-wide prediction of antimicrobial peptides",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Legana C H W Fingerhut",
+    "David John Miller",
+    "Jan M. Strugnell",
+    "Norelle L. Daly",
+    "Ira Cooke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3164698295",
+   "doi": "10.1021/acs.jcim.1c00251",
+   "title": "Alignment-Free Antimicrobial Peptide Predictors: Improving Performance by a Thorough Analysis of the Largest Available Data Set",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sergio A. Pinacho-Castellanos",
+    "César R. García‐Jacas",
+    "Michael K. Gilson",
+    "Carlos A. Brizuela"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2937346329",
+   "doi": "10.1093/bioinformatics/btz260",
+   "title": "Graph-based data integration from bioactive peptide databases of pharmaceutical interest: toward an organized collection enabling visual network analysis",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Longendri Aguilera‐Mendoza",
+    "Yovani Marrero‐Ponce",
+    "Jesus Armando Beltran",
+    "Roberto Tellez Ibarra",
+    "Hugo Guillen-Ramirez",
+    "Carlos A. Brizuela"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4225373802",
+   "doi": "10.1016/j.compbiomed.2022.105577",
+   "title": "AMPpred-EL: An effective antimicrobial peptide prediction model based on ensemble learning",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hongwu Lv",
+    "Ke Yan",
+    "Yichen Guo",
+    "Quan Zou",
+    "Abd El‐Latif Hesham",
+    "Bin Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213430678",
+   "doi": "10.1093/bib/bbac094",
+   "title": "Do deep learning models make a difference in the identification of antimicrobial peptides?",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "César R. García‐Jacas",
+    "Sergio A. Pinacho-Castellanos",
+    "Luis A. García‐González",
+    "Carlos A. Brizuela"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2034553680",
+   "doi": "10.1007/s10822-007-9150-y",
+   "title": "Effects of inductive bias on computational evaluations of ligand-based modeling and on drug discovery",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ann E. Cleves",
+    "Ajay N. Jain"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3203053846",
+   "doi": "10.1007/s12539-021-00484-x",
+   "title": "PredAPP: Predicting Anti-Parasitic Peptides with Undersampling and Ensemble Approaches",
+   "year": 2021,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Wei Zhang",
+    "Enhua Xia",
+    "Ruyu Dai",
+    "Wending Tang",
+    "Yannan Bin",
+    "Junfeng Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4324123121",
+   "doi": "10.3934/era.2023138",
+   "title": "A selective evolutionary heterogeneous ensemble algorithm for classifying imbalanced data",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaomeng An",
+    "Sen Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4224937232",
+   "doi": "10.3389/fgene.2022.884589",
+   "title": "i2APP: A Two-Step Machine Learning Framework For Antiparasitic Peptides Identification",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Minchao Jiang",
+    "Renfeng Zhang",
+    "Yixiao Xia",
+    "Gangyong Jia",
+    "Yuyu Yin",
+    "Pu Wang",
+    "Jian Wu",
+    "Ruiquan Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402557213",
+   "doi": "10.1016/s0140-6736(24)01867-1",
+   "title": "Global burden of bacterial antimicrobial resistance 1990–2021: a systematic analysis with forecasts to 2050",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Mohsen Naghavi",
+    "Stein Emil Vollset",
+    "Kevin Shunji Ikuta",
+    "Lucien R Swetschinski",
+    "Authia P Gray",
+    "Eve E Wool",
+    "Gisela Robles Aguilar",
+    "Tomislav Meštrović",
+    "Georgia Smith",
+    "Chieh Han"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389513437",
+   "doi": "10.1016/j.eswa.2023.122778",
+   "title": "A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Azal Ahmad Khan",
+    "Omkar Chaudhari",
+    "Rohitash Chandra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399367032",
+   "doi": "10.1016/j.cell.2024.05.013",
+   "title": "Discovery of antimicrobial peptides in the global microbiome with machine learning",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Célio Dias Santos Júnior",
+    "Marcelo D. T. Torres",
+    "Yiqian Duan",
+    "Álvaro Rodríguez del Río",
+    "Thomas Sebastian Benedikt Schmidt",
+    "Hui Chong",
+    "Anthony Fullam",
+    "Michael Kuhn",
+    "Chengkai Zhu",
+    "Amy Houseman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392162030",
+   "doi": "10.1038/s44222-024-00152-x",
+   "title": "Machine learning for antimicrobial peptide identification and design",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Fang Wan",
+    "Felix J. Wong",
+    "James J. Collins",
+    "César de la Fuente‐Núñez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4382198814",
+   "doi": "10.1093/bib/bbad240",
+   "title": "iAMPCN: a deep-learning approach for identifying antimicrobial peptides and their functional activities",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jing Xu",
+    "Fuyi Li",
+    "Chen Li",
+    "Xudong Guo",
+    "Cornelia B. Landersdorfer",
+    "Hsin‐Hui Shen",
+    "Anton Yariv Peleg",
+    "Jian Li",
+    "Seiya Imoto",
+    "Jianhua Yao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407160027",
+   "doi": "10.1126/sciadv.adp7171",
+   "title": "Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yeji Wang",
+    "Minghui Song",
+    "Fujing Liu",
+    "Zhen Chang Liang",
+    "Rui Hong",
+    "Yuemei Dong",
+    "Huaizu Luan",
+    "Xiaojie Fu",
+    "Wenchang Yuan",
+    "Wenjie Fang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4388885402",
+   "doi": "10.1016/j.sbi.2023.102733",
+   "title": "Artificial intelligence-driven antimicrobial peptide discovery",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Paulina Szymczak",
+    "Ewa Szczurek"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406536366",
+   "doi": "10.1038/s41564-024-01907-3",
+   "title": "Explainable deep learning and virtual evolution identifies antimicrobial peptides with activity against multidrug-resistant human pathogens",
+   "year": 2025,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Beilun Wang",
+    "Peijun Lin",
+    "Yuwei Zhong",
+    "Xiao Tan",
+    "Yangyang Shen",
+    "Yi Huang",
+    "Kai Jin",
+    "Yan Zhang",
+    "Ying Zhan",
+    "Dian Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406066491",
+   "doi": "10.1111/1751-7915.70072",
+   "title": "AI Methods for Antimicrobial Peptides: Progress and Challenges",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Carlos A. Brizuela",
+    "Gary Liu",
+    "Jonathan M. Stokes",
+    "César de la Fuente‐Núñez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396795984",
+   "doi": "10.1038/s41598-024-61365-z",
+   "title": "Classification performance assessment for imbalanced multiclass data",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jesús S. Aguilar–Ruiz",
+    "Marcin Michalak"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4377695333",
+   "doi": "10.1016/j.drudis.2023.103629",
+   "title": "Challenges and advances in antimicrobial peptide development",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kamila Botelho Sampaio de Oliveira",
+    "Michel Lopes Leite",
+    "Victor Albuquerque Cunha",
+    "Nicolau Brito da Cunha",
+    "Octávio Luiz Franco"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391430717",
+   "doi": "10.3390/ijms25031798",
+   "title": "Virtual Screening of Peptide Libraries: The Search for Peptide-Based Therapeutics Using Computational Tools",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Marian Vincenzi",
+    "Flavia Anna Mercurio",
+    "Marilisa Leone"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402585620",
+   "doi": "10.1093/bioinformatics/btae555",
+   "title": "AutoPeptideML: a study on how to build more trustworthy peptide bioactivity predictors",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Raúl Fernández-Díaz",
+    "Rodrigo Cossio-Pérez",
+    "Clement Agoni",
+    "Hoang Thanh Lam",
+    "Vanessa López",
+    "Denis C. Shields"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399917261",
+   "doi": "10.1002/pro.5076",
+   "title": "Structure‐aware deep learning model for peptide toxicity prediction",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hossein Ebrahimikondori",
+    "Darcy Sutherland",
+    "Anat Yanai",
+    "Amelia Richter",
+    "Ali Salehi",
+    "Chenkai Li",
+    "Lauren Coombe",
+    "Monica Kotkoff",
+    "René L. Warren",
+    "İnanç Birol"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417316577",
+   "doi": "10.3390/antibiotics14121263",
+   "title": "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Naveed Saleem",
+    "Naresh Kumar",
+    "Emad M. El-Omar",
+    "Mark D. P. Willcox",
+    "Xiaotao Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396663720",
+   "doi": "10.1093/bib/bbae208",
+   "title": "A two-stage computational framework for identifying antiviral peptides and their functional types based on contrastive learning and multi-feature fusion strategy",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jiahui Guan",
+    "Lantian Yao",
+    "Peilin Xie",
+    "Chia‐Ru Chung",
+    "Yixian Huang",
+    "Ying‐Chih Chiang",
+    "Tzong-Yi Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404228904",
+   "doi": "10.1186/s12859-024-05974-5",
+   "title": "DeepBP: Ensemble deep learning strategy for bioactive peptide prediction",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ming Zhang",
+    "Jianren Zhou",
+    "Xiaohua Wang",
+    "Xun Wang",
+    "Fang Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414193814",
+   "doi": "10.1002/advs.202507457",
+   "title": "Controllable Generation of Pathogen‐Specific Antimicrobial Peptides Through Knowledge‐Aware Prompt Diffusion Model",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yongkang Wang",
+    "Menglu Li",
+    "Feng Huang",
+    "Minyao Qiu",
+    "Wen Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7117976060",
+   "doi": "10.3390/antibiotics15010039",
+   "title": "Leveraging Different Distance Functions to Predict Antiviral Peptides with Geometric Deep Learning from ESMFold-Predicted Tertiary Structures",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Greneter Cordoves‐Delgado",
+    "César R. García‐Jacas",
+    "Yovani Marrero‐Ponce",
+    "Sergio A. Águila",
+    "Gabriel Lizama Uc"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392630694",
+   "doi": "10.1002/pmic.202300105",
+   "title": "Challenges in computational discovery of bioactive peptides in ’omics data",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Luis Pedro Coelho",
+    "Célio Dias Santos Júnior",
+    "César de la Fuente‐Núñez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401525591",
+   "doi": "10.1016/j.heliyon.2024.e36163",
+   "title": "Antiprotozoal peptide prediction using machine learning with effective feature selection techniques",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Neha Periwal",
+    "Pooja Arora",
+    "Ananya Thakur",
+    "Lakshay Agrawal",
+    "Yash Goyal",
+    "Anand Singh Rathore",
+    "Harsimrat Singh Anand",
+    "Baljeet Kaur",
+    "Vikas Sood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386022032",
+   "doi": "10.1093/bioinformatics/btad506",
+   "title": "StarPep Toolbox: an open-source software to assist chemical space analysis of bioactive peptides and their functions using complex networks",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Longendri Aguilera‐Mendoza",
+    "Sebastián Ayala‐Ruano",
+    "Félix Martínez-Rios",
+    "Edgar Chávez",
+    "César R. García‐Jacas",
+    "Carlos A. Brizuela",
+    "Yovani Marrero‐Ponce"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408956585",
+   "doi": "10.1093/bioinformatics/btaf126",
+   "title": "AVPpred-BWR: antiviral peptides prediction via biological words representation",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhuoyu Wei",
+    "Yongqi Shen",
+    "Xiang Tang",
+    "Jian Wen",
+    "Youyi Song",
+    "Mingqiang Wei",
+    "Jing Cheng",
+    "Xiaolei Zhu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400396940",
+   "doi": "10.1007/s12539-024-00640-z",
+   "title": "Ensemble Machine Learning and Predicted Properties Promote Antimicrobial Peptide Identification",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guolun Zhong",
+    "Hui Liu",
+    "Lei Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396779836",
+   "doi": "10.1371/journal.pone.0300125",
+   "title": "E-CLEAP: An ensemble learning model for efficient and accurate identification of antimicrobial peptides",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Si-Cheng Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392966685",
+   "doi": "10.1080/07391102.2024.2329298",
+   "title": "A novel stacking-based predictor for accurate prediction of antimicrobial peptides",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sameera Kanwal",
+    "Roha Arif",
+    "Saeed Ahmad",
+    "Muhammad Kabir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400841945",
+   "doi": "10.1007/s10989-024-10626-6",
+   "title": "Nature-derived Peptides as Promising Antiparasitic Agents against Neglected Tropical Diseases",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jia Yee Lim",
+    "Keng Yoon Yeong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401582935",
+   "doi": "10.3390/antibiotics13080768",
+   "title": "Innovative Alignment-Based Method for Antiviral Peptide Prediction",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniela de Llano García",
+    "Yovani Marrero‐Ponce",
+    "Guillermín Agüero-Chapin",
+    "Francesc J. Ferri",
+    "Agostinho Antunes",
+    "Félix Martínez-Rios",
+    "Hortensia Rodríguez"
+   ]
+  }
+ ]
+}

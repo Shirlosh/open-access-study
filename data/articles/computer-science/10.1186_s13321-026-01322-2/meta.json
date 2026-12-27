@@ -1,0 +1,1528 @@
+{
+ "doi": "10.1186/s13321-026-01322-2",
+ "key": "10.1186_s13321-026-01322-2",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "Representing chemical and enzymatic reactions in fingerprint space for applicability filtering and classification",
+ "publication_date": "2026-11-06",
+ "authors": [
+  "Philippe Meyer",
+  "Thomas Duigou",
+  "Guillaume Gricourt",
+  "Jean‐Loup Faulon"
+ ],
+ "openalex_id": "https://openalex.org/W7172313936",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13894820",
+ "words": 10275,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Ullmann JR An algorithm for subgraph isomorphism J ACM 1976 23 1 31 42 10.1145/321921.321925 Ullmann JR (1976) An algorithm for subgraph isomorphism. J ACM 23(1):31–42. 10.1145/321921.321925",
+   "doi": "10.1145/321921.321925"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Goldreich O P, NP, and NP-completeness: the basics of computational complexity 2010 UK Cambridge University Press 10.1017/CBO9780511761355 Goldreich O (2010) P, NP, and NP-completeness: the basics of computational complexity. Cambridge University Press, UK",
+   "doi": "10.1017/cbo9780511761355"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Rogers D Hahn M Extended-connectivity fingerprints J Chem Inf Model 2010 50 5 742 754 10.1021/ci100050t 20426451 Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754. 10.1021/ci100050t 20426451",
+   "doi": "10.1021/ci100050t"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Willett P Barnard JM Downs GM Chemical similarity searching J Chem Inf Comput Sci 1998 38 6 983 996 10.1021/ci9800211 Willett P, Barnard JM, Downs GM (1998) Chemical similarity searching. J Chem Inf Comput Sci 38(6):983–996. 10.1021/ci9800211",
+   "doi": "10.1021/ci9800211"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Bajusz D Rácz A Héberger K Why is tanimoto index an appropriate choice for fingerprint-based similarity calculations? J Cheminform 2015 7 1 20 10.1186/s13321-015-0069-3 26052348 PMC4456712 Bajusz D, Rácz A, Héberger K (2015) Why is tanimoto index an appropriate choice for fingerprint-based similarity calculations? J Cheminform 7(1):20. 10.1186/s13321-015-0069-3 PMC4456712 26052348",
+   "doi": "10.1186/s13321-015-0069-3"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Wu Z Ramsundar B Feinberg EN Gomes J Geniesse C Pappu AS MoleculeNet: a benchmark for molecular machine learning Chem Sci 2018 9 2 513 530 10.1039/c7sc02664a 29629118 PMC5868307 Wu Z, Ramsundar B, Feinberg EN, Gomes J, Geniesse C, Pappu AS et al (2018) MoleculeNet: a benchmark for molecular machine learning. Chem Sci 9(2):513–530. 10.1039/c7sc02664a PMC5868307 29629118",
+   "doi": "10.1039/c7sc02664a"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Yang K Swanson K Jin W Coley C Eiden P Gao H Analyzing learned molecular representations for property prediction J Chem Inf Model 2019 59 8 3370 3388 10.1021/acs.jcim.9b00237 31361484 PMC6727618 Yang K, Swanson K, Jin W, Coley C, Eiden P, Gao H et al (2019) Analyzing learned molecular representations for property prediction. J Chem Inf Model 59(8):3370–3388. 10.1021/acs.jcim.9b00237 PMC6727618 31361484",
+   "doi": "10.1021/acs.jcim.9b00237"
+  },
+  {
+   "id": "CR8",
+   "text": "8. David L Thakkar A Mercado R Engkvist O Molecular representations in AI-driven drug discovery: a review and practical guide J Cheminform 2020 12 1 56 10.1186/s13321-020-00460-5 33431035 PMC7495975 David L, Thakkar A, Mercado R, Engkvist O (2020) Molecular representations in AI-driven drug discovery: a review and practical guide. J Cheminform 12(1):56. 10.1186/s13321-020-00460-5 PMC7495975 33431035",
+   "doi": "10.1186/s13321-020-00460-5"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Meyer P Duigou T Gricourt G Faulon JL Reverse engineering molecules from fingerprints through deterministic enumeration and generative models J Cheminform 2025 17 1 157 10.1186/s13321-025-01074-5 41094607 PMC12522240 Meyer P, Duigou T, Gricourt G, Faulon JL (2025) Reverse engineering molecules from fingerprints through deterministic enumeration and generative models. J Cheminform 17(1):157. 10.1186/s13321-025-01074-5 PMC12522240 41094607",
+   "doi": "10.1186/s13321-025-01074-5"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Sheridan RP Hunt P Culberson JC Molecular transformations as a way of finding and exploiting consistent local QSAR J Chem Inf Model 2006 46 1 180 192 10.1021/ci0503208 16426054 Sheridan RP, Hunt P, Culberson JC (2006) Molecular transformations as a way of finding and exploiting consistent local QSAR. J Chem Inf Model 46(1):180–192. 10.1021/ci0503208 16426054",
+   "doi": "10.1021/ci0503208"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Ridder L Wagener M SyGMa: combining expert knowledge and empirical scoring in the prediction of metabolites ChemMedChem 2008 3 5 821 832 10.1002/cmdc.200700312 18311745 Ridder L, Wagener M (2008) SyGMa: combining expert knowledge and empirical scoring in the prediction of metabolites. ChemMedChem 3(5):821–832. 10.1002/cmdc.200700312 18311745",
+   "doi": "10.1002/cmdc.200700312"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Hu QN Zhu H Li X Zhang M Deng Z Yang X Assignment of EC numbers to enzymatic reactions with reaction difference fingerprints PLoS ONE 2012 7 12 1 6 10.1371/journal.pone.0052901 PMC3532301 23285222 Hu QN, Zhu H, Li X, Zhang M, Deng Z, Yang X et al (2012) Assignment of EC numbers to enzymatic reactions with reaction difference fingerprints. PLoS ONE 7(12):1–6. 10.1371/journal.pone.0052901 PMC3532301 23285222",
+   "doi": "10.1371/journal.pone.0052901"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Schneider N Lowe DM Sayle RA Landrum GA Development of a novel fingerprint for chemical reactions and its application to large-scale reaction classification and similarity J Chem Inf Model 2015 55 1 39 53 10.1021/ci5006614 25541888 Schneider N, Lowe DM, Sayle RA, Landrum GA (2015) Development of a novel fingerprint for chemical reactions and its application to large-scale reaction classification and similarity. J Chem Inf Model 55(1):39–53. 10.1021/ci5006614 25541888",
+   "doi": "10.1021/ci5006614"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Wang X Hsieh CY Yin X Wang J Li Y Deng Y Generic interpretable reaction condition predictions with open reaction condition datasets and unsupervised learning of reaction center Research 2023 6 0231 10.34133/research.0231 37849643 PMC10578430 Wang X, Hsieh CY, Yin X, Wang J, Li Y, Deng Y et al (2023) Generic interpretable reaction condition predictions with open reaction condition datasets and unsupervised learning of reaction center. Research 6:0231. 10.34133/research.0231 PMC10578430 37849643",
+   "doi": "10.34133/research.0231"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Kroll A Rousset Y Hu XP Liebrand NA Lercher MJ Turnover number predictions for kinetically uncharacterized enzymes using machine and deep learning Nat Commun 2023 14 1 4139 10.1038/s41467-023-39840-4 37438349 PMC10338564 Kroll A, Rousset Y, Hu XP, Liebrand NA, Lercher MJ (2023) Turnover number predictions for kinetically uncharacterized enzymes using machine and deep learning. Nat Commun 14(1):4139. 10.1038/s41467-023-39840-4 PMC10338564 37438349",
+   "doi": "10.1038/s41467-023-39840-4"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Probst D Schwaller P Reymond JL Reaction classification and yield prediction using the differential reaction fingerprint DRFP Dig Discov 2022 1 2 91 97 10.1039/d1dd00006c PMC8996827 35515081 Probst D, Schwaller P, Reymond JL (2022) Reaction classification and yield prediction using the differential reaction fingerprint DRFP. Dig Discov 1(2):91–97. 10.1039/d1dd00006c PMC8996827 35515081",
+   "doi": "10.1039/d1dd00006c"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Zeng Z Guo J Jin J Luo X CLAIRE: a contrastive learning-based predictor for EC number of chemical reactions J Cheminform 2025 17 1 2 10.1186/s13321-024-00944-8 39773344 PMC11707929 Zeng Z, Guo J, Jin J, Luo X (2025) CLAIRE: a contrastive learning-based predictor for EC number of chemical reactions. J Cheminform 17(1):2. 10.1186/s13321-024-00944-8 PMC11707929 39773344",
+   "doi": "10.1186/s13321-024-00944-8"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Schwaller P Probst D Vaucher AC Nair VH Kreutter D Laino T Mapping the space of chemical reactions using attention-based neural networks Nat Mach Intell 2021 3 2 144 152 10.1038/s42256-020-00284-w Schwaller P, Probst D, Vaucher AC, Nair VH, Kreutter D, Laino T et al (2021) Mapping the space of chemical reactions using attention-based neural networks. Nat Mach Intell 3(2):144–152. 10.1038/s42256-020-00284-w",
+   "doi": "10.1038/s42256-020-00284-w"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Rocks JW Truong DP Rappoport D Maddrell-Mander S Martin-Alarcon DA Lee TM Dual-encoder contrastive learning accelerates enzyme discovery Proc Natl Acad Sci 2026 123 12 e2520070123 10.1073/pnas.2520070123 41843673 PMC13012038 Rocks JW, Truong DP, Rappoport D, Maddrell-Mander S, Martin-Alarcon DA, Lee TM et al (2026) Dual-encoder contrastive learning accelerates enzyme discovery. Proc Natl Acad Sci 123(12):e2520070123. 10.1073/pnas.2520070123 PMC13012038 41843673",
+   "doi": "10.1073/pnas.2520070123"
+  },
+  {
+   "id": "CR20",
+   "text": "20. McDonald AG Tipton KF Enzyme nomenclature and classification: the state of the art FEBS J 2023 290 9 2214 2231 10.1111/febs.16274 34773359 McDonald AG, Tipton KF (2023) Enzyme nomenclature and classification: the state of the art. FEBS J 290(9):2214–2231. 10.1111/febs.16274 34773359",
+   "doi": "10.1111/febs.16274"
+  },
+  {
+   "id": "CR21",
+   "text": "21. Patel H Bodkin MJ Chen B Gillet VJ Knowledge-based approach to de novo design using reaction vectors J Chem Inf Model 2009 49 5 1163 1184 10.1021/ci800413m 19382767 Patel H, Bodkin MJ, Chen B, Gillet VJ (2009) Knowledge-based approach to de novo design using reaction vectors. J Chem Inf Model 49(5):1163–1184. 10.1021/ci800413m 19382767",
+   "doi": "10.1021/ci800413m"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Jiang Y Yu Y Kong M Mei Y Yuan L Huang Z Artificial intelligence for retrosynthesis prediction Engineering 2023 25 32 50 10.1016/j.eng.2022.04.021 Jiang Y, Yu Y, Kong M, Mei Y, Yuan L, Huang Z et al (2023) Artificial intelligence for retrosynthesis prediction. Engineering 25:32–50. 10.1016/j.eng.2022.04.021",
+   "doi": "10.1016/j.eng.2022.04.021"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Gricourt G Meyer P Duigou T Faulon JL Artificial intelligence methods and models for retro-biosynthesis: a scoping review ACS Synth Biol 2024 13 8 2276 2294 10.1021/acssynbio.4c00091 39047143 PMC11334239 Gricourt G, Meyer P, Duigou T, Faulon JL (2024) Artificial intelligence methods and models for retro-biosynthesis: a scoping review. ACS Synth Biol 13(8):2276–2294. 10.1021/acssynbio.4c00091 PMC11334239 39047143",
+   "doi": "10.1021/acssynbio.4c00091"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Cho JS Kim GB Eun H Moon CW Lee SY Designing microbial cell factories for the production of chemicals JACS Au 2022 2 8 1781 1799 10.1021/jacsau.2c00344 36032533 PMC9400054 Cho JS, Kim GB, Eun H, Moon CW, Lee SY (2022) Designing microbial cell factories for the production of chemicals. JACS Au 2(8):1781–1799. 10.1021/jacsau.2c00344 PMC9400054 36032533",
+   "doi": "10.1021/jacsau.2c00344"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Upadhyay V Boorla VS Maranas CD Rank-ordering of known enzymes as starting points for re-engineering novel substrate activity using a convolutional neural network Metab Eng 2023 78 171 182 10.1016/j.ymben.2023.06.001 37301359 Upadhyay V, Boorla VS, Maranas CD (2023) Rank-ordering of known enzymes as starting points for re-engineering novel substrate activity using a convolutional neural network. Metab Eng 78:171–182. 10.1016/j.ymben.2023.06.001 37301359",
+   "doi": "10.1016/j.ymben.2023.06.001"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Gao J Ellis LBM Wackett LP The university of minnesota pathway prediction system: multi-level prediction and visualization Nucleic Acids Res 2011 39 suppl-2 W406 W411 10.1093/nar/gkr200 21486753 PMC3125723 Gao J, Ellis LBM, Wackett LP (2011) The university of minnesota pathway prediction system: multi-level prediction and visualization. Nucleic Acids Res 39(suppl-2):W406–W411. 10.1093/nar/gkr200 PMC3125723 21486753",
+   "doi": "10.1093/nar/gkr200"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Djoumbou-Feunang Y Fiamoncini J Gil-de-la Fuente A Greiner R Manach C Wishart DS BioTransformer: a comprehensive computational tool for small molecule metabolism prediction and metabolite identification J Cheminform 2019 11 1 2 10.1186/s13321-018-0324-5 30612223 PMC6689873 Djoumbou-Feunang Y, Fiamoncini J, Gil-de-la Fuente A, Greiner R, Manach C, Wishart DS (2019) BioTransformer: a comprehensive computational tool for small molecule metabolism prediction and metabolite identification. J Cheminform 11(1):2. 10.1186/s13321-018-0324-5 PMC6689873 30612223",
+   "doi": "10.1186/s13321-018-0324-5"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Duigou T Meyer P Faulon JL RetroRules 2026: an expanded database combining biochemical and organic reaction templates for pathway discovery Nucleic Acids Res 2026 54 D1 D1799 D1806 10.1093/nar/gkaf1261 41359138 PMC12807659 Duigou T, Meyer P, Faulon JL (2026) RetroRules 2026: an expanded database combining biochemical and organic reaction templates for pathway discovery. Nucleic Acids Res 54(D1):D1799–D1806. 10.1093/nar/gkaf1261 PMC12807659 41359138",
+   "doi": "10.1093/nar/gkaf1261"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Wicker J Lorsbach T Gütlein M Schmid E Latino D Kramer S enviPath - the environmental contaminant biotransformation pathway resource Nucleic Acids Res 2016 44 D1 D502 D508 10.1093/nar/gkv1229 26582924 PMC4702869 Wicker J, Lorsbach T, Gütlein M, Schmid E, Latino D, Kramer S et al (2016) enviPath - the environmental contaminant biotransformation pathway resource. Nucleic Acids Res 44(D1):D502–D508. 10.1093/nar/gkv1229 PMC4702869 26582924",
+   "doi": "10.1093/nar/gkv1229"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Segler MHS Waller MP Neural-symbolic machine learning for retrosynthesis and reaction prediction Chem Eur J 2017 23 25 5966 5971 10.1002/chem.201605499 28134452 Segler MHS, Waller MP (2017) Neural-symbolic machine learning for retrosynthesis and reaction prediction. Chem Eur J 23(25):5966–5971. 10.1002/chem.201605499 28134452",
+   "doi": "10.1002/chem.201605499"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Lowe DM (2012) Extraction of chemical structures and reactions from the literature [PhD thesis]. University of Cambridge, UK.",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Schneider N Stiefl N Landrum GA What’s what: the (Nearly) definitive guide to reaction role assignment J Chem Inf Model 2016 56 12 2336 2346 10.1021/acs.jcim.6b00564 28024398 Schneider N, Stiefl N, Landrum GA (2016) What’s what: the (Nearly) definitive guide to reaction role assignment. J Chem Inf Model 56(12):2336–2346. 10.1021/acs.jcim.6b00564 28024398",
+   "doi": "10.1021/acs.jcim.6b00564"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Moretti S Martin O Tran T V D Bridge A Morgat A Pagni M MetaNetX/MNXref - reconciliation of metabolites and biochemical reactions to bring together genome-scale metabolic networks Nucleic Acids Res 2016 44 D1 D523 D526 10.1093/nar/gkv1117 26527720 PMC4702813 Moretti S, Martin O, Van Du TT, Bridge A, Morgat A, Pagni M (2016) MetaNetX/MNXref - reconciliation of metabolites and biochemical reactions to bring together genome-scale metabolic networks. Nucleic Acids Res 44(D1):D523–D526. 10.1093/nar/gkv1117 PMC4702813 26527720",
+   "doi": "10.1093/nar/gkv1117"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Moretti S Niknejad A Pagni M Mehl F MetaNetX: a bridge between metabolic resources for enhanced curation and multi-omics data harmonization Nucleic Acids Res 2026 54 D1 D617 D622 10.1093/nar/gkaf1286 41296556 PMC12807685 Moretti S, Niknejad A, Pagni M, Mehl F (2026) MetaNetX: a bridge between metabolic resources for enhanced curation and multi-omics data harmonization. Nucleic Acids Res 54(D1):D617–D622. 10.1093/nar/gkaf1286 PMC12807685 41296556",
+   "doi": "10.1093/nar/gkaf1286"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Simmons H An introduction to category theory 2011 UK Cambridge University Press 10.1017/CBO9780511863226 Simmons H (2011) An introduction to category theory. Cambridge University Press, UK",
+   "doi": "10.1017/cbo9780511863226"
+  },
+  {
+   "id": "CR36",
+   "text": "36. van der Maaten L Hinton G Visualizing data using t-SNE J Mach Learn Res 2008 9 86 2579 2605 van der Maaten L, Hinton G (2008) Visualizing data using t-SNE. J Mach Learn Res 9(86):2579–2605",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Andronov M Fedorov MV Sosnin S Exploring chemical reaction space with reaction difference fingerprints and parametric t-SNE ACS Omega 2021 6 45 30743 30751 10.1021/acsomega.1c04778 34805702 PMC8600617 Andronov M, Fedorov MV, Sosnin S (2021) Exploring chemical reaction space with reaction difference fingerprints and parametric t?SNE. ACS Omega 6(45):30743–30751. 10.1021/acsomega.1c04778 PMC8600617 34805702",
+   "doi": "10.1021/acsomega.1c04778"
+  },
+  {
+   "id": "CR38",
+   "text": "38. Cox DR The regression analysis of binary sequences J Roy Stat Soc: Ser B (Methodol) 1958 20 2 215 242 10.1111/j.2517-6161.1958.tb00292.x Cox DR (1958) The regression analysis of binary sequences. J Roy Stat Soc: Ser B (Methodol) 20(2):215–242",
+   "doi": "10.1111/j.2517-6161.1958.tb00292.x"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Breiman L Random forests Mach Learn 2001 45 1 5 32 10.1023/A:1010933404324 Breiman L (2001) Random forests. Mach Learn 45(1):5–32. 10.1023/A:1010933404324",
+   "doi": "10.1023/a:1010933404324"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Friedman JH Greedy function approximation: a gradient boosting machine Ann Stat 2001 29 5 1189 1232 10.1214/aos/1013203451 Friedman JH (2001) Greedy function approximation: a gradient boosting machine. Ann Stat 29(5):1189–1232. 10.1214/aos/1013203451",
+   "doi": "10.1214/aos/1013203451"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Rumelhart DE Hinton GE Williams RJ Learning representations by back-propagating errors Nature 1986 323 6088 533 536 10.1038/323533a0 Rumelhart DE, Hinton GE, Williams RJ (1986) Learning representations by back-propagating errors. Nature 323(6088):533–536. 10.1038/323533a0",
+   "doi": "10.1038/323533a0"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Geurts P Ernst D Wehenkel L Extremely randomized trees Mach Learn 2006 63 1 3 42 10.1007/s10994-006-6226-1 Geurts P, Ernst D, Wehenkel L (2006) Extremely randomized trees. Mach Learn 63(1):3–42. 10.1007/s10994-006-6226-1",
+   "doi": "10.1007/s10994-006-6226-1"
+  },
+  {
+   "id": "CR43",
+   "text": "43. Xu K, Hu W, Leskovec J, Jegelka S (2019) How Powerful are Graph Neural Networks? In: International Conference on Learning Representations. https://openreview.net/forum?id=ryGs6iA5Km",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Liu X, Zhang L, Sun J, Yang Y, Yang H (2023) D2Match: leveraging deep learning and degeneracy for subgraph matching. In: Proceedings of the 40th international conference on machine learning. ICML’23. JMLR.org",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Singh R Barsainyan AA Irfan R Amorin CJ He S Davis T ChemBERTa-3: an open source training framework for chemical foundation models Dig Discov 2026 5 2 662 685 10.1039/d5dd00348b Singh R, Barsainyan AA, Irfan R, Amorin CJ, He S, Davis T et al (2026) ChemBERTa-3: an open source training framework for chemical foundation models. Dig Discov 5(2):662–685. 10.1039/d5dd00348b",
+   "doi": "10.1039/d5dd00348b"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Zhou G, Gao Z, Ding Q, Zheng H, Xu H, Wei Z, et al (2023) Uni-Mol: a universal 3D molecular representation learning framework. In: The eleventh international conference on learning representations. https://openreview.net/forum?id=6K2RM6wVqKu",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Praski M, Adamczyk J, Czech W (2026) Benchmarking pretrained molecular embedding models for molecular representation learning. arXiv:2508.06199 [cs.LG]",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Anderson B, Hy TS, Kondor R (2019) Cormorant: covariant molecular neural networks. In Proceedings of the 33rd international conference on neural information processing systems. Curran Associates Inc, Red Hook, NY, USA",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Satorras VG, Hoogeboom E, Welling M (2021) E (n) equivariant graph neural networks. In: International conference on machine learning. PMLR. pp 9323–9332",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Fujita S Description of organic reactions based on imaginary transition structures. 1. introduction of new concepts J Chem Inf Comput Sci 1986 26 4 205 212 10.1021/ci00052a009 Fujita S (1986) Description of organic reactions based on imaginary transition structures. 1. introduction of new concepts. J Chem Inf Comput Sci 26(4):205–212. 10.1021/ci00052a009",
+   "doi": "10.1021/ci00052a009"
+  },
+  {
+   "id": "CR51",
+   "text": "51. Morgan HL The generation of a unique machine description for chemical structures-a technique developed at chemical abstracts service J Chem Doc 1965 5 2 107 113 10.1021/c160017a018 Morgan HL (1965) The generation of a unique machine description for chemical structures-a technique developed at chemical abstracts service. J Chem Doc 5(2):107–113. 10.1021/c160017a018",
+   "doi": "10.1021/c160017a018"
+  },
+  {
+   "id": "CR52",
+   "text": "52. Weininger D SMILES, a chemical language and information system. 1. introduction to methodology and encoding rules J Chem Inf Comput Sci 1988 28 1 31 36 10.1021/ci00057a005 Weininger D (1988) SMILES, a chemical language and information system. 1. introduction to methodology and encoding rules. J Chem Inf Comput Sci 28(1):31–36. 10.1021/ci00057a005",
+   "doi": "10.1021/ci00057a005"
+  },
+  {
+   "id": "CR53",
+   "text": "53. Landrum G Rdkit documentation Release 2013 1 1–79 4 Landrum G et al (2013) Rdkit documentation. Release 1(1–79):4",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Schwaller P Hoover B Reymond JL Strobelt H Laino T Extraction of organic chemistry grammar from unsupervised learning of chemical reactions Sci Adv 2021 7 15 eabe4166 10.1126/sciadv.abe4166 33827815 PMC8026122 Schwaller P, Hoover B, Reymond JL, Strobelt H, Laino T (2021) Extraction of organic chemistry grammar from unsupervised learning of chemical reactions. Sci Adv 7(15):eabe4166. 10.1126/sciadv.abe4166 PMC8026122 33827815",
+   "doi": "10.1126/sciadv.abe4166"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Grandjean Y, Raffaud S, Westerlund AM, Schwaller P, Genheden S, Reymond JL (2026) RXNMapperv2: updated validation and evaluation on expanded chemical space. ChemRxiv (0626), 2026. 10.26434/chemrxiv.15005247/v1 PMC13678721 42899099",
+   "doi": "10.26434/chemrxiv.15005247/v1"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1322_CR1",
+   "doi": "10.1145/321921.321925",
+   "author": "JR Ullmann",
+   "year": "1976",
+   "title": "",
+   "unstructured": "Ullmann JR (1976) An algorithm for subgraph isomorphism. J ACM 23(1):31–42. https://doi.org/10.1145/321921.321925"
+  },
+  {
+   "n": 2,
+   "key": "1322_CR2",
+   "doi": "10.1017/cbo9780511761355",
+   "author": "O Goldreich",
+   "year": "2010",
+   "title": "P, NP, and NP-completeness: the basics of computational complexity",
+   "unstructured": "Goldreich O (2010) P, NP, and NP-completeness: the basics of computational complexity. Cambridge University Press, UK"
+  },
+  {
+   "n": 3,
+   "key": "1322_CR3",
+   "doi": "10.1021/ci100050t",
+   "author": "D Rogers",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754. https://doi.org/10.1021/ci100050t"
+  },
+  {
+   "n": 4,
+   "key": "1322_CR4",
+   "doi": "10.1021/ci9800211",
+   "author": "P Willett",
+   "year": "1998",
+   "title": "",
+   "unstructured": "Willett P, Barnard JM, Downs GM (1998) Chemical similarity searching. J Chem Inf Comput Sci 38(6):983–996. https://doi.org/10.1021/ci9800211"
+  },
+  {
+   "n": 5,
+   "key": "1322_CR5",
+   "doi": "10.1186/s13321-015-0069-3",
+   "author": "D Bajusz",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Bajusz D, Rácz A, Héberger K (2015) Why is tanimoto index an appropriate choice for fingerprint-based similarity calculations? J Cheminform 7(1):20. https://doi.org/10.1186/s13321-015-0069-3"
+  },
+  {
+   "n": 6,
+   "key": "1322_CR6",
+   "doi": "10.1039/c7sc02664a",
+   "author": "Z Wu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Wu Z, Ramsundar B, Feinberg EN, Gomes J, Geniesse C, Pappu AS et al (2018) MoleculeNet: a benchmark for molecular machine learning. Chem Sci 9(2):513–530. https://doi.org/10.1039/c7sc02664a"
+  },
+  {
+   "n": 7,
+   "key": "1322_CR7",
+   "doi": "10.1021/acs.jcim.9b00237",
+   "author": "K Yang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Yang K, Swanson K, Jin W, Coley C, Eiden P, Gao H et al (2019) Analyzing learned molecular representations for property prediction. J Chem Inf Model 59(8):3370–3388. https://doi.org/10.1021/acs.jcim.9b00237"
+  },
+  {
+   "n": 8,
+   "key": "1322_CR8",
+   "doi": "10.1186/s13321-020-00460-5",
+   "author": "L David",
+   "year": "2020",
+   "title": "",
+   "unstructured": "David L, Thakkar A, Mercado R, Engkvist O (2020) Molecular representations in AI-driven drug discovery: a review and practical guide. J Cheminform 12(1):56. https://doi.org/10.1186/s13321-020-00460-5"
+  },
+  {
+   "n": 9,
+   "key": "1322_CR9",
+   "doi": "10.1186/s13321-025-01074-5",
+   "author": "P Meyer",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Meyer P, Duigou T, Gricourt G, Faulon JL (2025) Reverse engineering molecules from fingerprints through deterministic enumeration and generative models. J Cheminform 17(1):157. https://doi.org/10.1186/s13321-025-01074-5"
+  },
+  {
+   "n": 10,
+   "key": "1322_CR10",
+   "doi": "10.1021/ci0503208",
+   "author": "RP Sheridan",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Sheridan RP, Hunt P, Culberson JC (2006) Molecular transformations as a way of finding and exploiting consistent local QSAR. J Chem Inf Model 46(1):180–192. https://doi.org/10.1021/ci0503208"
+  },
+  {
+   "n": 11,
+   "key": "1322_CR11",
+   "doi": "10.1002/cmdc.200700312",
+   "author": "L Ridder",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Ridder L, Wagener M (2008) SyGMa: combining expert knowledge and empirical scoring in the prediction of metabolites. ChemMedChem 3(5):821–832. https://doi.org/10.1002/cmdc.200700312"
+  },
+  {
+   "n": 12,
+   "key": "1322_CR12",
+   "doi": "10.1371/journal.pone.0052901",
+   "author": "QN Hu",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Hu QN, Zhu H, Li X, Zhang M, Deng Z, Yang X et al (2012) Assignment of EC numbers to enzymatic reactions with reaction difference fingerprints. PLoS ONE 7(12):1–6. https://doi.org/10.1371/journal.pone.0052901"
+  },
+  {
+   "n": 13,
+   "key": "1322_CR13",
+   "doi": "10.1021/ci5006614",
+   "author": "N Schneider",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Schneider N, Lowe DM, Sayle RA, Landrum GA (2015) Development of a novel fingerprint for chemical reactions and its application to large-scale reaction classification and similarity. J Chem Inf Model 55(1):39–53. https://doi.org/10.1021/ci5006614"
+  },
+  {
+   "n": 14,
+   "key": "1322_CR14",
+   "doi": "10.34133/research.0231",
+   "author": "X Wang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Wang X, Hsieh CY, Yin X, Wang J, Li Y, Deng Y et al (2023) Generic interpretable reaction condition predictions with open reaction condition datasets and unsupervised learning of reaction center. Research 6:0231. https://doi.org/10.34133/research.0231"
+  },
+  {
+   "n": 15,
+   "key": "1322_CR15",
+   "doi": "10.1038/s41467-023-39840-4",
+   "author": "A Kroll",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Kroll A, Rousset Y, Hu XP, Liebrand NA, Lercher MJ (2023) Turnover number predictions for kinetically uncharacterized enzymes using machine and deep learning. Nat Commun 14(1):4139. https://doi.org/10.1038/s41467-023-39840-4"
+  },
+  {
+   "n": 16,
+   "key": "1322_CR16",
+   "doi": "10.1039/d1dd00006c",
+   "author": "D Probst",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Probst D, Schwaller P, Reymond JL (2022) Reaction classification and yield prediction using the differential reaction fingerprint DRFP. Dig Discov 1(2):91–97. https://doi.org/10.1039/d1dd00006c"
+  },
+  {
+   "n": 17,
+   "key": "1322_CR17",
+   "doi": "10.1186/s13321-024-00944-8",
+   "author": "Z Zeng",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Zeng Z, Guo J, Jin J, Luo X (2025) CLAIRE: a contrastive learning-based predictor for EC number of chemical reactions. J Cheminform 17(1):2. https://doi.org/10.1186/s13321-024-00944-8"
+  },
+  {
+   "n": 18,
+   "key": "1322_CR18",
+   "doi": "10.1038/s42256-020-00284-w",
+   "author": "P Schwaller",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Schwaller P, Probst D, Vaucher AC, Nair VH, Kreutter D, Laino T et al (2021) Mapping the space of chemical reactions using attention-based neural networks. Nat Mach Intell 3(2):144–152. https://doi.org/10.1038/s42256-020-00284-w"
+  },
+  {
+   "n": 19,
+   "key": "1322_CR19",
+   "doi": "10.1073/pnas.2520070123",
+   "author": "JW Rocks",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Rocks JW, Truong DP, Rappoport D, Maddrell-Mander S, Martin-Alarcon DA, Lee TM et al (2026) Dual-encoder contrastive learning accelerates enzyme discovery. Proc Natl Acad Sci 123(12):e2520070123. https://doi.org/10.1073/pnas.2520070123"
+  },
+  {
+   "n": 20,
+   "key": "1322_CR20",
+   "doi": "10.1111/febs.16274",
+   "author": "AG McDonald",
+   "year": "2023",
+   "title": "",
+   "unstructured": "McDonald AG, Tipton KF (2023) Enzyme nomenclature and classification: the state of the art. FEBS J 290(9):2214–2231. https://doi.org/10.1111/febs.16274"
+  },
+  {
+   "n": 21,
+   "key": "1322_CR21",
+   "doi": "10.1021/ci800413m",
+   "author": "H Patel",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Patel H, Bodkin MJ, Chen B, Gillet VJ (2009) Knowledge-based approach to de novo design using reaction vectors. J Chem Inf Model 49(5):1163–1184. https://doi.org/10.1021/ci800413m"
+  },
+  {
+   "n": 22,
+   "key": "1322_CR22",
+   "doi": "10.1016/j.eng.2022.04.021",
+   "author": "Y Jiang",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Jiang Y, Yu Y, Kong M, Mei Y, Yuan L, Huang Z et al (2023) Artificial intelligence for retrosynthesis prediction. Engineering 25:32–50. https://doi.org/10.1016/j.eng.2022.04.021"
+  },
+  {
+   "n": 23,
+   "key": "1322_CR23",
+   "doi": "10.1021/acssynbio.4c00091",
+   "author": "G Gricourt",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Gricourt G, Meyer P, Duigou T, Faulon JL (2024) Artificial intelligence methods and models for retro-biosynthesis: a scoping review. ACS Synth Biol 13(8):2276–2294. https://doi.org/10.1021/acssynbio.4c00091"
+  },
+  {
+   "n": 24,
+   "key": "1322_CR24",
+   "doi": "10.1021/jacsau.2c00344",
+   "author": "JS Cho",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Cho JS, Kim GB, Eun H, Moon CW, Lee SY (2022) Designing microbial cell factories for the production of chemicals. JACS Au 2(8):1781–1799. https://doi.org/10.1021/jacsau.2c00344"
+  },
+  {
+   "n": 25,
+   "key": "1322_CR25",
+   "doi": "10.1016/j.ymben.2023.06.001",
+   "author": "V Upadhyay",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Upadhyay V, Boorla VS, Maranas CD (2023) Rank-ordering of known enzymes as starting points for re-engineering novel substrate activity using a convolutional neural network. Metab Eng 78:171–182. https://doi.org/10.1016/j.ymben.2023.06.001"
+  },
+  {
+   "n": 26,
+   "key": "1322_CR26",
+   "doi": "10.1093/nar/gkr200",
+   "author": "J Gao",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Gao J, Ellis LBM, Wackett LP (2011) The university of minnesota pathway prediction system: multi-level prediction and visualization. Nucleic Acids Res 39(suppl-2):W406–W411. https://doi.org/10.1093/nar/gkr200"
+  },
+  {
+   "n": 27,
+   "key": "1322_CR27",
+   "doi": "10.1186/s13321-018-0324-5",
+   "author": "Y Djoumbou-Feunang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Djoumbou-Feunang Y, Fiamoncini J, Gil-de-la Fuente A, Greiner R, Manach C, Wishart DS (2019) BioTransformer: a comprehensive computational tool for small molecule metabolism prediction and metabolite identification. J Cheminform 11(1):2. https://doi.org/10.1186/s13321-018-0324-5"
+  },
+  {
+   "n": 28,
+   "key": "1322_CR28",
+   "doi": "10.1093/nar/gkaf1261",
+   "author": "T Duigou",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Duigou T, Meyer P, Faulon JL (2026) RetroRules 2026: an expanded database combining biochemical and organic reaction templates for pathway discovery. Nucleic Acids Res 54(D1):D1799–D1806. https://doi.org/10.1093/nar/gkaf1261"
+  },
+  {
+   "n": 29,
+   "key": "1322_CR29",
+   "doi": "10.1093/nar/gkv1229",
+   "author": "J Wicker",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Wicker J, Lorsbach T, Gütlein M, Schmid E, Latino D, Kramer S et al (2016) enviPath - the environmental contaminant biotransformation pathway resource. Nucleic Acids Res 44(D1):D502–D508. https://doi.org/10.1093/nar/gkv1229"
+  },
+  {
+   "n": 30,
+   "key": "1322_CR30",
+   "doi": "10.1002/chem.201605499",
+   "author": "MHS Segler",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Segler MHS, Waller MP (2017) Neural-symbolic machine learning for retrosynthesis and reaction prediction. Chem Eur J 23(25):5966–5971. https://doi.org/10.1002/chem.201605499"
+  },
+  {
+   "n": 31,
+   "key": "1322_CR31",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lowe DM (2012) Extraction of chemical structures and reactions from the literature [PhD thesis]. University of Cambridge, UK."
+  },
+  {
+   "n": 32,
+   "key": "1322_CR32",
+   "doi": "10.1021/acs.jcim.6b00564",
+   "author": "N Schneider",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Schneider N, Stiefl N, Landrum GA (2016) What’s what: the (Nearly) definitive guide to reaction role assignment. J Chem Inf Model 56(12):2336–2346. https://doi.org/10.1021/acs.jcim.6b00564"
+  },
+  {
+   "n": 33,
+   "key": "1322_CR33",
+   "doi": "10.1093/nar/gkv1117",
+   "author": "S Moretti",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Moretti S, Martin O, Van Du TT, Bridge A, Morgat A, Pagni M (2016) MetaNetX/MNXref - reconciliation of metabolites and biochemical reactions to bring together genome-scale metabolic networks. Nucleic Acids Res 44(D1):D523–D526. https://doi.org/10.1093/nar/gkv1117"
+  },
+  {
+   "n": 34,
+   "key": "1322_CR34",
+   "doi": "10.1093/nar/gkaf1286",
+   "author": "S Moretti",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Moretti S, Niknejad A, Pagni M, Mehl F (2026) MetaNetX: a bridge between metabolic resources for enhanced curation and multi-omics data harmonization. Nucleic Acids Res 54(D1):D617–D622. https://doi.org/10.1093/nar/gkaf1286"
+  },
+  {
+   "n": 35,
+   "key": "1322_CR35",
+   "doi": "10.1017/cbo9780511863226",
+   "author": "H Simmons",
+   "year": "2011",
+   "title": "An introduction to category theory",
+   "unstructured": "Simmons H (2011) An introduction to category theory. Cambridge University Press, UK"
+  },
+  {
+   "n": 36,
+   "key": "1322_CR36",
+   "doi": "",
+   "author": "L van der Maaten",
+   "year": "2008",
+   "title": "",
+   "unstructured": "van der Maaten L, Hinton G (2008) Visualizing data using t-SNE. J Mach Learn Res 9(86):2579–2605"
+  },
+  {
+   "n": 37,
+   "key": "1322_CR37",
+   "doi": "10.1021/acsomega.1c04778",
+   "author": "M Andronov",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Andronov M, Fedorov MV, Sosnin S (2021) Exploring chemical reaction space with reaction difference fingerprints and parametric t?SNE. ACS Omega 6(45):30743–30751. https://doi.org/10.1021/acsomega.1c04778"
+  },
+  {
+   "n": 38,
+   "key": "1322_CR38",
+   "doi": "10.1111/j.2517-6161.1958.tb00292.x",
+   "author": "DR Cox",
+   "year": "1958",
+   "title": "",
+   "unstructured": "Cox DR (1958) The regression analysis of binary sequences. J Roy Stat Soc: Ser B (Methodol) 20(2):215–242"
+  },
+  {
+   "n": 39,
+   "key": "1322_CR39",
+   "doi": "10.1023/a:1010933404324",
+   "author": "L Breiman",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Breiman L (2001) Random forests. Mach Learn 45(1):5–32. https://doi.org/10.1023/A:1010933404324"
+  },
+  {
+   "n": 40,
+   "key": "1322_CR40",
+   "doi": "10.1214/aos/1013203451",
+   "author": "JH Friedman",
+   "year": "2001",
+   "title": "",
+   "unstructured": "Friedman JH (2001) Greedy function approximation: a gradient boosting machine. Ann Stat 29(5):1189–1232. https://doi.org/10.1214/aos/1013203451"
+  },
+  {
+   "n": 41,
+   "key": "1322_CR41",
+   "doi": "10.1038/323533a0",
+   "author": "DE Rumelhart",
+   "year": "1986",
+   "title": "",
+   "unstructured": "Rumelhart DE, Hinton GE, Williams RJ (1986) Learning representations by back-propagating errors. Nature 323(6088):533–536. https://doi.org/10.1038/323533a0"
+  },
+  {
+   "n": 42,
+   "key": "1322_CR42",
+   "doi": "10.1007/s10994-006-6226-1",
+   "author": "P Geurts",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Geurts P, Ernst D, Wehenkel L (2006) Extremely randomized trees. Mach Learn 63(1):3–42. https://doi.org/10.1007/s10994-006-6226-1"
+  },
+  {
+   "n": 43,
+   "key": "1322_CR43",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Xu K, Hu W, Leskovec J, Jegelka S (2019) How Powerful are Graph Neural Networks? In: International Conference on Learning Representations. https://openreview.net/forum?id=ryGs6iA5Km"
+  },
+  {
+   "n": 44,
+   "key": "1322_CR44",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Liu X, Zhang L, Sun J, Yang Y, Yang H (2023) D2Match: leveraging deep learning and degeneracy for subgraph matching. In: Proceedings of the 40th international conference on machine learning. ICML’23. JMLR.org"
+  },
+  {
+   "n": 45,
+   "key": "1322_CR45",
+   "doi": "10.1039/d5dd00348b",
+   "author": "R Singh",
+   "year": "2026",
+   "title": "",
+   "unstructured": "Singh R, Barsainyan AA, Irfan R, Amorin CJ, He S, Davis T et al (2026) ChemBERTa-3: an open source training framework for chemical foundation models. Dig Discov 5(2):662–685. https://doi.org/10.1039/d5dd00348b"
+  },
+  {
+   "n": 46,
+   "key": "1322_CR46",
+   "doi": "10.26434/chemrxiv-2022-jjm0j-v4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhou G, Gao Z, Ding Q, Zheng H, Xu H, Wei Z, et al (2023) Uni-Mol: a universal 3D molecular representation learning framework. In: The eleventh international conference on learning representations. https://openreview.net/forum?id=6K2RM6wVqKu"
+  },
+  {
+   "n": 47,
+   "key": "1322_CR47",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Praski M, Adamczyk J, Czech W (2026) Benchmarking pretrained molecular embedding models for molecular representation learning. arXiv:2508.06199 [cs.LG]"
+  },
+  {
+   "n": 48,
+   "key": "1322_CR48",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Anderson B, Hy TS, Kondor R (2019) Cormorant: covariant molecular neural networks. In Proceedings of the 33rd international conference on neural information processing systems. Curran Associates Inc, Red Hook, NY, USA"
+  },
+  {
+   "n": 49,
+   "key": "1322_CR49",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Satorras VG, Hoogeboom E, Welling M (2021) E (n) equivariant graph neural networks. In: International conference on machine learning. PMLR. pp 9323–9332"
+  },
+  {
+   "n": 50,
+   "key": "1322_CR50",
+   "doi": "10.1021/ci00052a009",
+   "author": "S Fujita",
+   "year": "1986",
+   "title": "",
+   "unstructured": "Fujita S (1986) Description of organic reactions based on imaginary transition structures. 1. introduction of new concepts. J Chem Inf Comput Sci 26(4):205–212. https://doi.org/10.1021/ci00052a009"
+  },
+  {
+   "n": 51,
+   "key": "1322_CR51",
+   "doi": "10.1021/c160017a018",
+   "author": "HL Morgan",
+   "year": "1965",
+   "title": "",
+   "unstructured": "Morgan HL (1965) The generation of a unique machine description for chemical structures-a technique developed at chemical abstracts service. J Chem Doc 5(2):107–113. https://doi.org/10.1021/c160017a018"
+  },
+  {
+   "n": 52,
+   "key": "1322_CR52",
+   "doi": "10.1021/ci00057a005",
+   "author": "D Weininger",
+   "year": "1988",
+   "title": "",
+   "unstructured": "Weininger D (1988) SMILES, a chemical language and information system. 1. introduction to methodology and encoding rules. J Chem Inf Comput Sci 28(1):31–36. https://doi.org/10.1021/ci00057a005"
+  },
+  {
+   "n": 53,
+   "key": "1322_CR53",
+   "doi": "",
+   "author": "G Landrum",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Landrum G et al (2013) Rdkit documentation. Release 1(1–79):4"
+  },
+  {
+   "n": 54,
+   "key": "1322_CR54",
+   "doi": "10.1126/sciadv.abe4166",
+   "author": "P Schwaller",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Schwaller P, Hoover B, Reymond JL, Strobelt H, Laino T (2021) Extraction of organic chemistry grammar from unsupervised learning of chemical reactions. Sci Adv 7(15):eabe4166. https://doi.org/10.1126/sciadv.abe4166"
+  },
+  {
+   "n": 55,
+   "key": "1322_CR55",
+   "doi": "10.26434/chemrxiv.15005247/v1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Grandjean Y, Raffaud S, Westerlund AM, Schwaller P, Genheden S, Reymond JL (2026) RXNMapperv2: updated validation and evaluation on expanded chemical space. ChemRxiv (0626), 2026. https://doi.org/10.26434/chemrxiv.15005247/v1"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2911964244",
+   "doi": "10.1023/a:1010933404324",
+   "title": "Random Forests",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Leo Breiman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2187089797",
+   "doi": "",
+   "title": "Visualizing Data using t-SNE",
+   "year": 2008,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Laurens J. P. van der Maaten",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1498436455",
+   "doi": "10.1038/323533a0",
+   "title": "Learning representations by back-propagating errors",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David E. Rumelhart",
+    "Geoffrey E. Hinton",
+    "Ronald J. Williams"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1678356000",
+   "doi": "10.1214/aos/1013203451",
+   "title": "Greedy function approximation: A gradient boosting machine.",
+   "year": 2001,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jerome H. Friedman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2056132907",
+   "doi": "10.1007/s10994-006-6226-1",
+   "title": "Extremely randomized trees",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Pierre Geurts",
+    "Damien Ernst",
+    "Louis A. Wehenkel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975147762",
+   "doi": "10.1021/ci00057a005",
+   "title": "SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Weininger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988037271",
+   "doi": "10.1021/ci100050t",
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David O. Williams Rogers",
+    "Mathew Hahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2594183968",
+   "doi": "10.1039/c7sc02664a",
+   "title": "MoleculeNet: a benchmark for molecular machine learning",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhenqin Wu",
+    "Bharath Ramsundar",
+    "Evan N. Feinberg",
+    "Joseph Gomes",
+    "Caleb Geniesse",
+    "Aneesh S. Pappu",
+    "Karl Leswing",
+    "Vijay S. Pande"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2903950532",
+   "doi": "10.1111/j.2517-6161.1958.tb00292.x",
+   "title": "The Regression Analysis of Binary Sequences",
+   "year": 1958,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Roxbee Cox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2966357564",
+   "doi": "10.1021/acs.jcim.9b00237",
+   "title": "Analyzing Learned Molecular Representations for Property Prediction",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kevin Yang",
+    "Kyle Swanson",
+    "Wengong Jin",
+    "Connor W. Coley",
+    "Philipp Eiden",
+    "Hua Gao",
+    "Angel Guzmán-Pérez",
+    "Timothy Hopper",
+    "Brian P. Kelley",
+    "Miriam Mathea"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2126359798",
+   "doi": "10.1145/321921.321925",
+   "title": "An Algorithm for Subgraph Isomorphism",
+   "year": 1976,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Julian R. Ullmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044834685",
+   "doi": "10.1021/c160017a018",
+   "title": "The Generation of a Unique Machine Description for Chemical Structures-A Technique Developed at Chemical Abstracts Service.",
+   "year": 1965,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "H. L. Morgan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151697120",
+   "doi": "10.1186/s13321-015-0069-3",
+   "title": "Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations?",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dávid Bajusz",
+    "Anita Rácz",
+    "Károly Héberger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2096729078",
+   "doi": "10.1021/ci9800211",
+   "title": "Chemical Similarity Searching",
+   "year": 1998,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Peter Willett",
+    "John M. Barnard",
+    "Geoff M. Downs"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131204112",
+   "doi": "10.48550/arxiv.2102.09844",
+   "title": "E(n) Equivariant Graph Neural Networks",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Víctor García Satorras",
+    "Emiel Hoogeboom",
+    "Max Welling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323304388",
+   "doi": "10.26434/chemrxiv-2022-jjm0j-v4",
+   "title": "Uni-Mol: A Universal 3D Molecular Representation Learning Framework",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Gengmo Zhou",
+    "Zhifeng Gao",
+    "Qiankun Ding",
+    "Hang Zheng",
+    "Hongteng Xu",
+    "Zhewei Wei",
+    "Linfeng Zhang",
+    "Guolin Ke"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3087318293",
+   "doi": "10.1186/s13321-020-00460-5",
+   "title": "Molecular representations in AI-driven drug discovery: a review and practical guide",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Laurianne David",
+    "Amol Thakkar",
+    "Rocío Mercado",
+    "Ola Engkvist"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2580919858",
+   "doi": "10.1002/chem.201605499",
+   "title": "Neural‐Symbolic Machine Learning for Retrosynthesis and Reaction Prediction",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Marwin H. S. Segler",
+    "Mark P. Waller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2907470641",
+   "doi": "10.1186/s13321-018-0324-5",
+   "title": "BioTransformer: a comprehensive computational tool for small molecule metabolism prediction and metabolite identification",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yannick Djoumbou-Feunang",
+    "Jarlei Fiamoncini",
+    "Alberto Gil-de-la-Fuente",
+    "Russell Greiner",
+    "Claudine Manach",
+    "David Scott Wishart"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970663744",
+   "doi": "10.48550/arxiv.1906.04015",
+   "title": "Cormorant: Covariant Molecular Neural Networks",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Brandon M. Anderson",
+    "Truong Son Hy",
+    "Risi Kondor"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3123901912",
+   "doi": "10.1038/s42256-020-00284-w",
+   "title": "Mapping the space of chemical reactions using attention-based neural networks",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Philippe Schwaller",
+    "Daniel Probst",
+    "Alain Claude Vaucher",
+    "Vishnu H Nair",
+    "David Kreutter",
+    "Teodoro Laino",
+    "Jean‐Louis Reymond"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W29374554",
+   "doi": "10.17863/cam.16293",
+   "title": "Extraction of chemical structures and reactions from the literature",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daniel M. Lowe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3146384714",
+   "doi": "10.1126/sciadv.abe4166",
+   "title": "Extraction of organic chemistry grammar from unsupervised learning of chemical reactions",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Philippe Schwaller",
+    "Benjamin Hoover",
+    "Jean‐Louis Reymond",
+    "Hendrik Strobelt",
+    "Teodoro Laino"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2551217916",
+   "doi": "10.1021/acs.jcim.6b00564",
+   "title": "What’s What: The (Nearly) Definitive Guide to Reaction Role Assignment",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nadine Schneider",
+    "Nikolaus Stiefl",
+    "Gregory A. Landrum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4289783337",
+   "doi": "10.1021/jacsau.2c00344",
+   "title": "Designing Microbial Cell Factories for the Production of Chemicals",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jae Sung Cho",
+    "Gi Bae Kim",
+    "Hyunmin Eun",
+    "Cheon Woo Moon",
+    "Sang Yup Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3212063608",
+   "doi": "10.1111/febs.16274",
+   "title": "Enzyme nomenclature and classification: the state of the art",
+   "year": 2022,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Andrew G. McDonald",
+    "Keith Francis Tipton"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060586571",
+   "doi": "10.1021/ci5006614",
+   "title": "Development of a Novel Fingerprint for Chemical Reactions and Its Application to Large-Scale Reaction Classification and Similarity",
+   "year": 2015,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Nadine Schneider",
+    "Daniel M. Lowe",
+    "Roger A. Sayle",
+    "Gregory A. Landrum"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4226145240",
+   "doi": "10.1039/d1dd00006c",
+   "title": "Reaction classification and yield prediction using the differential reaction fingerprint DRFP",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel Probst",
+    "Philippe Schwaller",
+    "Jean‐Louis Reymond"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4384023735",
+   "doi": "10.1038/s41467-023-39840-4",
+   "title": "Turnover number predictions for kinetically uncharacterized enzymes using machine and deep learning",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alexander Kroll",
+    "Yvan Rousset",
+    "Xiao-Pan Hu",
+    "Nina A. Liebrand",
+    "Martin J. Lercher"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2174759676",
+   "doi": "10.1093/nar/gkv1229",
+   "title": "enviPath – The environmental contaminant biotransformation pathway resource",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jörg Simon Wicker",
+    "Tim Lorsbach",
+    "Martin Gütlein",
+    "Emanuel Schmid",
+    "Diogo A. R. S. Latino",
+    "Stefan Krämer",
+    "Kathrin Fenner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4251610435",
+   "doi": "10.1017/cbo9780511761355",
+   "title": "P, NP, and NP-Completeness: The Basics of Computational Complexity",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oded Goldreich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1952732684",
+   "doi": "10.1093/nar/gkv1117",
+   "title": "MetaNetX/MNXref – reconciliation of metabolites and biochemical reactions to bring together genome-scale metabolic networks",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sébastien Moretti",
+    "Olivier J. F. Martin",
+    "Van Du T. Tran",
+    "Alan James Bridge",
+    "Anne Morgat",
+    "Marco Pagni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008420299",
+   "doi": "10.1002/cmdc.200700312",
+   "title": "SyGMa: Combining Expert Knowledge and Empirical Scoring in the Prediction of Metabolites",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lars Ridder",
+    "Markus Wagener"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4292805535",
+   "doi": "10.1016/j.eng.2022.04.021",
+   "title": "Artificial Intelligence for Retrosynthesis Prediction",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yinjie Jiang",
+    "Yemin Yu",
+    "Ming Chai Kong",
+    "Yu Mei",
+    "Luotian Yuan",
+    "Zhengxing Huang",
+    "Kun Kuang",
+    "Zhihua Wang",
+    "Huaxiu Yao",
+    "James Y. Zou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400943748",
+   "doi": "10.1021/acssynbio.4c00091",
+   "title": "Artificial Intelligence Methods and Models for Retro-Biosynthesis: A Scoping Review",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Guillaume Gricourt",
+    "Philippe Meyer",
+    "Thomas Duigou",
+    "Jean‐Loup Faulon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416704627",
+   "doi": "10.1093/nar/gkaf1286",
+   "title": "MetaNetX: a bridge between metabolic resources for enhanced curation and multi-omics data harmonization",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sébastien Moretti",
+    "Anne Niknejad",
+    "Marco Pagni",
+    "Florence Mehl"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W617994898",
+   "doi": "10.1017/cbo9780511863226",
+   "title": "An Introduction to Category Theory",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Harold Simmons"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2033788780",
+   "doi": "10.1021/ci00052a009",
+   "title": "Description of organic reactions based on imaginary transition structures. 1. Introduction of new concepts",
+   "year": 1986,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shinsaku Fujita"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2128338897",
+   "doi": "10.1093/nar/gkr200",
+   "title": "The University of Minnesota Pathway Prediction System: multi-level prediction and visualization",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junfeng Gao",
+    "Lynda B.M. Ellis",
+    "Lawrence P. Wackett"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386399680",
+   "doi": "10.34133/research.0231",
+   "title": "Generic Interpretable Reaction Condition Predictions with Open Reaction Condition Datasets and Unsupervised Learning of Reaction Center",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaorui Wang",
+    "Chang‐Yu Hsieh",
+    "Xiaodan Yin",
+    "Jike Wang",
+    "Yuquan Li",
+    "Yafeng Deng",
+    "Dejun Jiang",
+    "Zhenxing Wu",
+    "Hongyan Du",
+    "Hongming Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406120415",
+   "doi": "10.1186/s13321-024-00944-8",
+   "title": "CLAIRE: a contrastive learning-based predictor for EC number of chemical reactions",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zishuo Zeng",
+    "Jin Guo",
+    "Jiao Jin",
+    "Xiaozhou Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1999241626",
+   "doi": "10.1021/ci800413m",
+   "title": "Knowledge-Based Approach to de Novo Design Using Reaction Vectors",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hina Patel",
+    "Michael J. Bodkin",
+    "Beining Chen",
+    "Valerie J. Gillet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2116342920",
+   "doi": "10.1021/ci0503208",
+   "title": "Molecular Transformations as a Way of Finding and Exploiting Consistent Local QSAR",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Robert P. Sheridan",
+    "Peter A. Hunt",
+    "J. Chris Culberson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3131285796",
+   "doi": "10.1021/acsomega.1c04778",
+   "title": "Exploring Chemical Reaction Space with Reaction Difference Fingerprints and Parametric t-SNE",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mikhail G. Andronov",
+    "Maxim V. Fedorov",
+    "Sergey Sosnin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4379929331",
+   "doi": "10.1016/j.ymben.2023.06.001",
+   "title": "Rank-ordering of known enzymes as starting points for re-engineering novel substrate activity using a convolutional neural network",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Vikas Upadhyay",
+    "Veda Sheersh Boorla",
+    "Costas D. Maranas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415209502",
+   "doi": "10.1186/s13321-025-01074-5",
+   "title": "Reverse engineering molecules from fingerprints through deterministic enumeration and generative models",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Philippe Meyer",
+    "Thomas Duigou",
+    "Guillaume Gricourt",
+    "Jean‐Loup Faulon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2070484508",
+   "doi": "10.1371/journal.pone.0052901",
+   "title": "Assignment of EC Numbers to Enzymatic Reactions with Reaction Difference Fingerprints",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qian-Nan Hu",
+    "Hui Juan Zhu",
+    "Xiaobing Li",
+    "Manman Zhang",
+    "Zhe Deng",
+    "Xiaoyan Yang",
+    "Zixin Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417153140",
+   "doi": "10.1093/nar/gkaf1261",
+   "title": "RetroRules 2026: an expanded database combining biochemical and organic reaction templates for pathway discovery",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Thomas Duigou",
+    "Philippe Meyer",
+    "Jean‐Loup Faulon"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4380551467",
+   "doi": "10.48550/arxiv.2306.06380",
+   "title": "D2Match: Leveraging Deep Learning and Degeneracy for Subgraph Matching",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Xuanzhou Liu",
+    "Lin Zhang",
+    "Jiaqi Sun",
+    "Yujiu Yang",
+    "Haiqin Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7125271461",
+   "doi": "10.1039/d5dd00348b",
+   "title": "ChemBERTa-3: an open source training framework for chemical foundation models",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Riya Singh",
+    "Aryan Amit Barsainyan",
+    "Rida Irfan",
+    "Connor Joseph Amorin",
+    "Stewart He",
+    "Tony Davis",
+    "Arun Thiagarajan",
+    "Shiva Sankaran",
+    "Seyone Chithrananda",
+    "Walid Ahmad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7137985633",
+   "doi": "10.1073/pnas.2520070123",
+   "title": "Dual-encoder contrastive learning accelerates enzyme discovery",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jason W. Rocks",
+    "Dat P. Truong",
+    "Dmitrij Rappoport",
+    "Samuel Maddrell-Mander",
+    "Daniel A. Martin-Alarcon",
+    "Toni M. Lee",
+    "Steve Crossan",
+    "Joshua E. Goldford"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7166149258",
+   "doi": "10.1039/d6dd00425c",
+   "title": "RXNMapper-v2: updated validation and evaluation on expanded chemical space",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yves Grandjean",
+    "Sacha Raffaud",
+    "Annie M. Westerlund",
+    "Philippe Schwaller",
+    "Samuel Genheden",
+    "Jean‐Louis Reymond"
+   ]
+  }
+ ]
+}

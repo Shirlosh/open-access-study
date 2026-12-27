@@ -1,0 +1,1931 @@
+{
+ "doi": "10.1186/s43556-026-00530-4",
+ "key": "10.1186_s43556-026-00530-4",
+ "field": "biology",
+ "journal": "Molecular Biomedicine",
+ "title": "A dual role for miR-210-3p in hypoxia-driven signaling and mitotic regulation in cancer",
+ "publication_date": "2026-08-10",
+ "authors": [
+  "Jaime San‐Juan‐Guardado",
+  "María Turienzo-Durán",
+  "Álvaro Suárez‐Priede",
+  "Nerea Gomez-Suarez",
+  "Candelaria Aguilar-García",
+  "Tamara Cubiella",
+  "María‐Dolores Chiara"
+ ],
+ "openalex_id": "https://openalex.org/W7202028255",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13454091",
+ "words": 9884,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Schito L Semenza GL Hypoxia-inducible factors: master regulators of cancer progression Trends Cancer 2016 2 12 758 770 10.1016/j.trecan.2016.10.016 28741521 Schito L, Semenza GL. Hypoxia-inducible factors: master regulators of cancer progression. Trends Cancer. 2016;2(12):758–70. 10.1016/j.trecan.2016.10.016. 28741521 10.1016/j.trecan.2016.10.016",
+   "doi": "10.1016/j.trecan.2016.10.016"
+  },
+  {
+   "id": "CR2",
+   "text": "2. Semenza GL Oxygen sensing, hypoxia-inducible factors, and disease pathophysiology Annu Rev Pathol 2014 9 14 47 71 10.1146/annurev-pathol-012513-104720 23937437 Semenza GL. Oxygen sensing, hypoxia-inducible factors, and disease pathophysiology. Annu Rev Pathol. 2014;9(14):47–71. 10.1146/annurev-pathol-012513-104720. 23937437 10.1146/annurev-pathol-012513-104720",
+   "doi": "10.1146/annurev-pathol-012513-104720"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Chen W Hill H Christie A Kim MS Holloman E Pavia-Jimenez A Targeting renal cell carcinoma with a HIF-2 antagonist Nature 2016 539 7627 112 117 10.1038/nature19796 27595394 PMC5340502 Chen W, Hill H, Christie A, Kim MS, Holloman E, Pavia-Jimenez A, et al. Targeting renal cell carcinoma with a HIF-2 antagonist. Nature. 2016;539(7627):112–7. 10.1038/nature19796. 27595394 10.1038/nature19796 PMC5340502",
+   "doi": "10.1038/nature19796"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Raval RR Lau KW Tran MGB Sowter HM Mandriota SJ Li J-L Contrasting properties of hypoxia-inducible factor 1 (HIF-1) and HIF-2 in von Hippel-Lindau-associated renal cell carcinoma Mol Cell Biol 2005 25 13 5675 5686 10.1128/MCB.25.13.5675-5686.2005 15964822 PMC1157001 Raval RR, Lau KW, Tran MGB, Sowter HM, Mandriota SJ, Li J-L, et al. Contrasting properties of hypoxia-inducible factor 1 (HIF-1) and HIF-2 in von Hippel-Lindau-associated renal cell carcinoma. Mol Cell Biol. 2005;25(13):5675–86. 10.1128/MCB.25.13.5675-5686.2005. 15964822 10.1128/MCB.25.13.5675-5686.2005 PMC1157001",
+   "doi": "10.1128/mcb.25.13.5675-5686.2005"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Pollard PJ El-Bahrawy M Poulsom R Elia G Killick P Kelly G Expression of HIF-1alpha, HIF-2alpha (EPAS1), and their target genes in paraganglioma and pheochromocytoma with VHL and SDH mutations J Clin Endocrinol Metab 2006 91 11 4593 4598 10.1210/jc.2006-0920 16954163 Pollard PJ, El-Bahrawy M, Poulsom R, Elia G, Killick P, Kelly G, et al. Expression of HIF-1alpha, HIF-2alpha (EPAS1), and their target genes in paraganglioma and pheochromocytoma with VHL and SDH mutations. J Clin Endocrinol Metab. 2006;91(11):4593–8. 10.1210/jc.2006-0920. 16954163 10.1210/jc.2006-0920",
+   "doi": "10.1210/jc.2006-0920"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Jimenez C Andreassen M Durand A Moog S Hendifar A Welin S Belzutifan for advanced pheochromocytoma or paraganglioma N Engl J Med 2025 393 20 2012 2022 10.1056/NEJMoa2504964 41124218 Jimenez C, Andreassen M, Durand A, Moog S, Hendifar A, Welin S, et al. Belzutifan for advanced pheochromocytoma or paraganglioma. N Engl J Med. 2025;393(20):2012–22. 10.1056/NEJMoa2504964. 41124218 10.1056/NEJMoa2504964",
+   "doi": "10.1056/nejmoa2504964"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Celada L Cubiella T San-Juan-Guardado J San José Martínez A Valdés N Jiménez-Fonseca P Differential HIF2α protein expression in human carotid body and adrenal medulla under physiologic and tumorigenic conditions Cancers (Basel) 2022 14 12 2986 10.3390/cancers14122986 35740651 PMC9221385 Celada L, Cubiella T, San-Juan-Guardado J, San José Martínez A, Valdés N, Jiménez-Fonseca P, et al. Differential HIF2α protein expression in human carotid body and adrenal medulla under physiologic and tumorigenic conditions. Cancers (Basel). 2022;14(12):2986. 10.3390/cancers14122986. 35740651 10.3390/cancers14122986 PMC9221385",
+   "doi": "10.3390/cancers14122986"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Chan SY Loscalzo J MicroRNA-210: a unique and pleiotropic hypoxamir Cell Cycle 2010 9 6 1072 1083 10.4161/cc.9.6.11006 20237418 PMC2912143 Chan SY, Loscalzo J. MicroRNA-210: a unique and pleiotropic hypoxamir. Cell Cycle. 2010;9(6):1072–83. 10.4161/cc.9.6.11006. 20237418 10.4161/cc.9.6.11006 PMC2912143",
+   "doi": "10.4161/cc.9.6.11006"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Zaccagnini G Greco S Voellenkle C Gaetano C Martelli F MiR-210 hypoxamiR in angiogenesis and diabetes Antioxid Redox Signal 2022 36 10-12 685 706 10.1089/ars.2021.0200 34521246 Zaccagnini G, Greco S, Voellenkle C, Gaetano C, Martelli F. MiR-210 hypoxamiR in angiogenesis and diabetes. Antioxid Redox Signal. 2022;36(10–12):685–706. 10.1089/ars.2021.0200. 34521246 10.1089/ars.2021.0200",
+   "doi": "10.1089/ars.2021.0200"
+  },
+  {
+   "id": "CR10",
+   "text": "10. Chen Z Li Y Zhang H Huang P Luthra R Hypoxia-regulated microRNA-210 modulates mitochondrial function and decreases ISCU and COX10 expression Oncogene 2010 29 30 4362 4368 10.1038/onc.2010.193 20498629 Chen Z, Li Y, Zhang H, Huang P, Luthra R. Hypoxia-regulated microRNA-210 modulates mitochondrial function and decreases ISCU and COX10 expression. Oncogene. 2010;29(30):4362–8. 10.1038/onc.2010.193. 20498629 10.1038/onc.2010.193",
+   "doi": "10.1038/onc.2010.193"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Sáenz-de-Santa-María I Bernardo-Castiñeira C Secades P Bernaldo-de-Quirós S Rodrigo JP Astudillo A Clinically relevant HIF-1α-dependent metabolic reprogramming in oropharyngeal squamous cell carcinomas includes coordinated activation of CAIX and the miR-210/ISCU signaling axis, but not MCT1 and MCT4 upregulation Oncotarget 2017 8 8 13730 13746 10.18632/oncotarget.14629 28099149 PMC5355133 Sáenz-de-Santa-María I, Bernardo-Castiñeira C, Secades P, Bernaldo-de-Quirós S, Rodrigo JP, Astudillo A, et al. Clinically relevant HIF-1α-dependent metabolic reprogramming in oropharyngeal squamous cell carcinomas includes coordinated activation of CAIX and the miR-210/ISCU signaling axis, but not MCT1 and MCT4 upregulation. Oncotarget. 2017;8(8):13730–46. 10.18632/oncotarget.14629. 28099149 10.18632/oncotarget.14629 PMC5355133",
+   "doi": "10.18632/oncotarget.14629"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Favaro E Ramachandran A McCormick R Gee H Blancher C Crosby M MicroRNA-210 regulates mitochondrial free radical response to hypoxia and krebs cycle in cancer cells by targeting iron sulfur cluster protein ISCU PLoS ONE 2010 5 4 e10345 10.1371/journal.pone.0010345 20436681 PMC2859946 Favaro E, Ramachandran A, McCormick R, Gee H, Blancher C, Crosby M, et al. MicroRNA-210 regulates mitochondrial free radical response to hypoxia and krebs cycle in cancer cells by targeting iron sulfur cluster protein ISCU. PLoS ONE. 2010;5(4):e10345. 10.1371/journal.pone.0010345. 20436681 10.1371/journal.pone.0010345 PMC2859946",
+   "doi": "10.1371/journal.pone.0010345"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Crosby ME Kulshreshtha R Ivan M Glazer PM MicroRNA regulation of DNA repair gene expression in hypoxic stress Cancer Res 2009 69 3 1221 1229 10.1158/0008-5472.CAN-08-2516 19141645 PMC2997438 Crosby ME, Kulshreshtha R, Ivan M, Glazer PM. MicroRNA regulation of DNA repair gene expression in hypoxic stress. Cancer Res. 2009;69(3):1221–9. 10.1158/0008-5472.CAN-08-2516. 19141645 10.1158/0008-5472.CAN-08-2516 PMC2997438",
+   "doi": "10.1158/0008-5472.can-08-2516"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Liu F Lou Y-L Wu J Ruan Q-F Xie A Guo F Upregulation of microRNA-210 regulates renal angiogenesis mediated by activation of VEGF signaling pathway under ischemia/perfusion injury in vivo and in vitro Kidney Blood Press Res 2012 35 3 182 191 10.1159/000331054 22123256 Liu F, Lou Y-L, Wu J, Ruan Q-F, Xie A, Guo F, et al. Upregulation of microRNA-210 regulates renal angiogenesis mediated by activation of VEGF signaling pathway under ischemia/perfusion injury in vivo and in vitro. Kidney Blood Press Res. 2012;35(3):182–91. 10.1159/000331054. 22123256 10.1159/000331054",
+   "doi": "10.1159/000331054"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Wu G Ding X Quan G Xiong J Li Q Li Z Hypoxia-Induced miR-210 Promotes Endothelial Cell Permeability and Angiogenesis via Exosomes in Pancreatic Ductal Adenocarcinoma Biochem Res Int 2022 2022 7752277 10.1155/2022/7752277 36466111 PMC9718630 Wu G, Ding X, Quan G, Xiong J, Li Q, Li Z, et al. Hypoxia-Induced miR-210 Promotes Endothelial Cell Permeability and Angiogenesis via Exosomes in Pancreatic Ductal Adenocarcinoma. Biochem Res Int. 2022;2022:7752277. 10.1155/2022/7752277. 36466111 10.1155/2022/7752277 PMC9718630",
+   "doi": "10.1155/2022/7752277"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Suwei D Zhen L Zhimin L Mei L Jianping K Zhuohui P Hypoxia Modulates Melanoma Cells Proliferation and Apoptosis via miRNA-210/ISCU/ROS Signaling Bull Exp Biol Med 2022 173 5 645 650 10.1007/s10517-022-05605-0 36210420 Suwei D, Zhen L, Zhimin L, Mei L, Jianping K, Zhuohui P, et al. Hypoxia Modulates Melanoma Cells Proliferation and Apoptosis via miRNA-210/ISCU/ROS Signaling. Bull Exp Biol Med. 2022;173(5):645–50. 10.1007/s10517-022-05605-0. 36210420 10.1007/s10517-022-05605-0",
+   "doi": "10.1007/s10517-022-05605-0"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Chen Q Zhang H Zhang J Shen L Yang J Wang Y miR-210-3p Promotes Lung Cancer Development and Progression by Modulating USF1 and PCGF3 Onco Targets Ther 2021 14 3687 3700 10.2147/OTT.S288788 34140779 PMC8203303 Chen Q, Zhang H, Zhang J, Shen L, Yang J, Wang Y, et al. miR-210-3p Promotes Lung Cancer Development and Progression by Modulating USF1 and PCGF3. Onco Targets Ther. 2021;14:3687–700. 10.2147/OTT.S288788. 34140779 10.2147/OTT.S288788 PMC8203303",
+   "doi": "10.2147/ott.s288788"
+  },
+  {
+   "id": "CR18",
+   "text": "18. Xie S Liu G Huang J Hu H-B Jiang W MiR-210 promotes lung adenocarcinoma proliferation, migration, and invasion by targeting lysyl oxidase-like 4 J Cell Physiol 2019 234 8 14050 14057 10.1002/jcp.28093 30633357 PMC13483014 Xie S, Liu G, Huang J, Hu H-B, Jiang W. MiR-210 promotes lung adenocarcinoma proliferation, migration, and invasion by targeting lysyl oxidase-like 4. J Cell Physiol. 2019;234(8):14050–7. 10.1002/jcp.28093. 30633357 10.1002/jcp.28093 PMC13483014",
+   "doi": "10.1002/jcp.28093"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Tang T, Yang Z, Zhu Q, Wu Y, Sun K, Alahdal M, et al. Up-regulation of miR-210 induced by a hypoxic microenvironment promotes breast cancer stem cells metastasis, proliferation, and self-renewal by targeting E-cadherin. FASEB J. 2018;fj201801013R. 10.1096/fj.201801013R. 10.1096/fj.201801013R 30188754",
+   "doi": "10.1096/fj.201801013r"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Wang P Yan Q Liao B Zhao L Xiong S Wang J The HIF1α/HIF2α-miR210-3p network regulates glioblastoma cell proliferation, dedifferentiation and chemoresistance through EGF under hypoxic conditions Cell Death Dis 2020 11 11 992 10.1038/s41419-020-03150-0 33208727 PMC7674439 Wang P, Yan Q, Liao B, Zhao L, Xiong S, Wang J, et al. The HIF1α/HIF2α-miR210-3p network regulates glioblastoma cell proliferation, dedifferentiation and chemoresistance through EGF under hypoxic conditions. Cell Death Dis. 2020;11(11):992. 10.1038/s41419-020-03150-0. 33208727 10.1038/s41419-020-03150-0 PMC7674439",
+   "doi": "10.1038/s41419-020-03150-0"
+  },
+  {
+   "id": "CR21",
+   "text": "21. He H Liu J Li W Yao X Ren Q Shen B MiR-210-3p Inhibits Proliferation and Migration of C6 Cells by Targeting Iscu Neurochem Res 2020 45 8 1813 1824 10.1007/s11064-020-03043-w 32388695 He H, Liu J, Li W, Yao X, Ren Q, Shen B, et al. MiR-210-3p Inhibits Proliferation and Migration of C6 Cells by Targeting Iscu. Neurochem Res. 2020;45(8):1813–24. 10.1007/s11064-020-03043-w. 32388695 10.1007/s11064-020-03043-w",
+   "doi": "10.1007/s11064-020-03043-w"
+  },
+  {
+   "id": "CR22",
+   "text": "22. Yang X Shi L Yi C Yang Y Chang L Song D MiR-210-3p inhibits the tumor growth and metastasis of bladder cancer via targeting fibroblast growth factor receptor-like 1 Am J Cancer Res 2017 7 8 1738 1753 10.3390/cimb47040286 28861329 PMC5574945 Yang X, Shi L, Yi C, Yang Y, Chang L, Song D. MiR-210-3p inhibits the tumor growth and metastasis of bladder cancer via targeting fibroblast growth factor receptor-like 1. Am J Cancer Res. 2017;7(8):1738–53. 10.3390/cimb47040286. 28861329 PMC5574945",
+   "doi": "10.3390/cimb47040286"
+  },
+  {
+   "id": "CR23",
+   "text": "23. Tan W Lim S-G Tan TMC Up-regulation of microRNA-210 inhibits proliferation of hepatocellular carcinoma cells by targeting YES1 World J Gastroenterol 2015 21 46 13030 13041 10.3748/wjg.v21.i46.13030 26676187 PMC4674721 Tan W, Lim S-G, Tan TMC. Up-regulation of microRNA-210 inhibits proliferation of hepatocellular carcinoma cells by targeting YES1. World J Gastroenterol. 2015;21(46):13030–41. 10.3748/wjg.v21.i46.13030. 26676187 10.3748/wjg.v21.i46.13030 PMC4674721",
+   "doi": "10.3748/wjg.v21.i46.13030"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Kiga K Mimuro H Suzuki M Shinozaki-Ushiku A Kobayashi T Sanada T Epigenetic silencing of miR-210 increases the proliferation of gastric epithelium during chronic Helicobacter pylori infection Nat Commun 2014 5 4497 10.1038/ncomms5497 25187177 PMC4279363 Kiga K, Mimuro H, Suzuki M, Shinozaki-Ushiku A, Kobayashi T, Sanada T, et al. Epigenetic silencing of miR-210 increases the proliferation of gastric epithelium during chronic Helicobacter pylori infection. Nat Commun. 2014;5:4497. 10.1038/ncomms5497. 25187177 10.1038/ncomms5497 PMC4279363",
+   "doi": "10.1038/ncomms5497"
+  },
+  {
+   "id": "CR25",
+   "text": "25. Qin Q Furong W Baosheng L Multiple functions of hypoxia-regulated miR-210 in cancer J Exp Clin Cancer Res 2014 33 1 50 10.1186/1756-9966-33-50 24909053 PMC4060094 Qin Q, Furong W, Baosheng L. Multiple functions of hypoxia-regulated miR-210 in cancer. J Exp Clin Cancer Res. 2014;33(1):50. 10.1186/1756-9966-33-50. 24909053 10.1186/1756-9966-33-50 PMC4060094",
+   "doi": "10.1186/1756-9966-33-50"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Khalilian S Bijanvand A Abedinlou H Ghafouri-Fard S A review on the role of miR-210 in human disorders Pathol Res Pract 2023 241 154244 10.1016/j.prp.2022.154244 36446306 Khalilian S, Bijanvand A, Abedinlou H, Ghafouri-Fard S. A review on the role of miR-210 in human disorders. Pathol Res Pract. 2023;241:154244. 10.1016/j.prp.2022.154244. 36446306 10.1016/j.prp.2022.154244",
+   "doi": "10.1016/j.prp.2022.154244"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Yi J Li B Yin X Liu L Song C Zhao Y CircMYBL2 facilitates hepatocellular carcinoma progression by regulating E2F1 expression Oncol Res 2024 32 6 1129 1139 10.32604/or.2024.047524 38827325 PMC11136682 Yi J, Li B, Yin X, Liu L, Song C, Zhao Y, et al. CircMYBL2 facilitates hepatocellular carcinoma progression by regulating E2F1 expression. Oncol Res. 2024;32(6):1129–39. 10.32604/or.2024.047524. 38827325 10.32604/or.2024.047524 PMC11136682",
+   "doi": "10.32604/or.2024.047524"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Li X Han M Zhang L Xie X Li C Zhang H Gymconopin C exhibits anti-non-small cell lung cancer effect by regulating miR-6777-5p/ADRB2 pathway to promote mitophagy J Adv Res 2025 S2090–1232 25 01014 1018 10.1016/j.jare.2025.12.023 PMC13539247 41423048 Li X, Han M, Zhang L, Xie X, Li C, Zhang H, et al. Gymconopin C exhibits anti-non-small cell lung cancer effect by regulating miR-6777-5p/ADRB2 pathway to promote mitophagy. J Adv Res. 2025;S2090–1232(25):01014–8. 10.1016/j.jare.2025.12.023. 10.1016/j.jare.2025.12.023 PMC13539247 41423048",
+   "doi": "10.1016/j.jare.2025.12.023"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Du Y Wei N Ma R Jiang S Song D A miR-210-3p regulon that controls the Warburg effect by modulating HIF-1α and p53 activity in triple-negative breast cancer Cell Death Dis 2020 11 9 731 10.1038/s41419-020-02952-6 32908121 PMC7481213 Du Y, Wei N, Ma R, Jiang S, Song D. A miR-210-3p regulon that controls the Warburg effect by modulating HIF-1α and p53 activity in triple-negative breast cancer. Cell Death Dis. 2020;11(9):731. 10.1038/s41419-020-02952-6. 32908121 10.1038/s41419-020-02952-6 PMC7481213",
+   "doi": "10.1038/s41419-020-02952-6"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Foekens JA Sieuwerts AM Smid M Look MP de Weerd V Boersma AWM Four miRNAs associated with aggressiveness of lymph node-negative, estrogen receptor-positive human breast cancer Proc Natl Acad Sci U S A 2008 105 35 13021 13026 10.1073/pnas.0803304105 18755890 PMC2529088 Foekens JA, Sieuwerts AM, Smid M, Look MP, de Weerd V, Boersma AWM, et al. Four miRNAs associated with aggressiveness of lymph node-negative, estrogen receptor-positive human breast cancer. Proc Natl Acad Sci U S A. 2008;105(35):13021–6. 10.1073/pnas.0803304105. 18755890 10.1073/pnas.0803304105 PMC2529088",
+   "doi": "10.1073/pnas.0803304105"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Shi W Tang Y Lu J Zhuang Y Wang J MIR210HG promotes breast cancer progression by IGF2BP1 mediated m6A modification Cell Biosci 2022 12 1 38 10.1186/s13578-022-00772-z 35346372 PMC8962467 Shi W, Tang Y, Lu J, Zhuang Y, Wang J. MIR210HG promotes breast cancer progression by IGF2BP1 mediated m6A modification. Cell Biosci. 2022;12(1):38. 10.1186/s13578-022-00772-z. 35346372 10.1186/s13578-022-00772-z PMC8962467",
+   "doi": "10.1186/s13578-022-00772-z"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Giannakakis A Sandaltzopoulos R Greshock J Liang S Huang J Hasegawa K MiR-210 links hypoxia with cell cycle regulation and is deleted in human epithelial ovarian cancer Cancer Biol Ther 2008 7 2 255 264 10.4161/cbt.7.2.5297 18059191 PMC3233968 Giannakakis A, Sandaltzopoulos R, Greshock J, Liang S, Huang J, Hasegawa K, et al. MiR-210 links hypoxia with cell cycle regulation and is deleted in human epithelial ovarian cancer. Cancer Biol Ther. 2008;7(2):255–64. 10.4161/cbt.7.2.5297. 18059191 10.4161/cbt.7.2.5297 PMC3233968",
+   "doi": "10.4161/cbt.7.2.5297"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Nakada C Tsukamoto Y Matsuura K Nguyen TL Hijiya N Uchida T Overexpression of miR-210, a downstream target of HIF1α, causes centrosome amplification in renal carcinoma cells J Pathol 2011 224 2 280 288 10.1002/path.2860 21465485 Nakada C, Tsukamoto Y, Matsuura K, Nguyen TL, Hijiya N, Uchida T, et al. Overexpression of miR-210, a downstream target of HIF1α, causes centrosome amplification in renal carcinoma cells. J Pathol. 2011;224(2):280–8. 10.1002/path.2860. 21465485 10.1002/path.2860",
+   "doi": "10.1002/path.2860"
+  },
+  {
+   "id": "CR34",
+   "text": "34. He J Wu J Xu N Xie W Li M Li J MiR-210 disturbs mitotic progression through regulating a group of mitosis-related genes Nucleic Acids Res 2013 41 1 498 508 10.1093/nar/gks995 23125370 PMC3592439 He J, Wu J, Xu N, Xie W, Li M, Li J, et al. MiR-210 disturbs mitotic progression through regulating a group of mitosis-related genes. Nucleic Acids Res. 2013;41(1):498–508. 10.1093/nar/gks995. 23125370 10.1093/nar/gks995 PMC3592439",
+   "doi": "10.1093/nar/gks995"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Bavelloni A, Ramazzotti G, Poli A, Piazzi M, Focaccia E, Blalock W, et al. MiRNA-210: A Current Overview. Anticancer Res. 2017;37(12):6511–21. 10.21873/anticanres.12107. 10.21873/anticanres.12107 29187425",
+   "doi": "10.21873/anticanres.12107"
+  },
+  {
+   "id": "CR36",
+   "text": "36. Bratslavsky G Sudarshan S Neckers L Linehan WM Pseudohypoxic pathways in renal cell carcinoma Clin Cancer Res 2007 13 16 4667 4671 10.1158/1078-0432.CCR-06-2510 17699843 Bratslavsky G, Sudarshan S, Neckers L, Linehan WM. Pseudohypoxic pathways in renal cell carcinoma. Clin Cancer Res. 2007;13(16):4667–71. 10.1158/1078-0432.CCR-06-2510. 17699843 10.1158/1078-0432.CCR-06-2510",
+   "doi": "10.1158/1078-0432.ccr-06-2510"
+  },
+  {
+   "id": "CR37",
+   "text": "37. Favier J Gimenez-Roqueplo A-P Pheochromocytomas: the (pseudo)-hypoxia hypothesis Best Pract Res Clin Endocrinol Metab 2010 24 6 957 968 10.1016/j.beem.2010.10.004 21115164 Favier J, Gimenez-Roqueplo A-P. Pheochromocytomas: the (pseudo)-hypoxia hypothesis. Best Pract Res Clin Endocrinol Metab. 2010;24(6):957–68. 10.1016/j.beem.2010.10.004. 21115164 10.1016/j.beem.2010.10.004",
+   "doi": "10.1016/j.beem.2010.10.004"
+  },
+  {
+   "id": "CR38",
+   "text": "38. Chan SY Zhang Y-Y Hemann C Mahoney CE Zweier JL Loscalzo J MicroRNA-210 controls mitochondrial metabolism during hypoxia by repressing the iron-sulfur cluster assembly proteins ISCU1/2 Cell Metab 2009 10 4 273 284 10.1016/j.cmet.2009.08.015 19808020 PMC2759401 Chan SY, Zhang Y-Y, Hemann C, Mahoney CE, Zweier JL, Loscalzo J. MicroRNA-210 controls mitochondrial metabolism during hypoxia by repressing the iron-sulfur cluster assembly proteins ISCU1/2. Cell Metab. 2009;10(4):273–84. 10.1016/j.cmet.2009.08.015. 19808020 10.1016/j.cmet.2009.08.015 PMC2759401",
+   "doi": "10.1016/j.cmet.2009.08.015"
+  },
+  {
+   "id": "CR39",
+   "text": "39. Lombardi O Li R Halim S Choudhry H Ratcliffe PJ Mole DR Pan-cancer analysis of tissue and single-cell HIF-pathway activation using a conserved gene signature Cell Rep 2022 41 7 111652 10.1016/j.celrep.2022.111652 36384128 PMC9869179 Lombardi O, Li R, Halim S, Choudhry H, Ratcliffe PJ, Mole DR. Pan-cancer analysis of tissue and single-cell HIF-pathway activation using a conserved gene signature. Cell Rep. 2022;41(7):111652. 10.1016/j.celrep.2022.111652. 36384128 10.1016/j.celrep.2022.111652 PMC9869179",
+   "doi": "10.1016/j.celrep.2022.111652"
+  },
+  {
+   "id": "CR40",
+   "text": "40. Thiru P Kern DM McKinley KL Monda JK Rago F Su K-C Kinetochore genes are coordinately up-regulated in human tumors as part of a FoxM1-related cell division program Mol Biol Cell 2014 25 13 1983 1994 10.1091/mbc.E14-03-0837 24829384 PMC4072572 Thiru P, Kern DM, McKinley KL, Monda JK, Rago F, Su K-C, et al. Kinetochore genes are coordinately up-regulated in human tumors as part of a FoxM1-related cell division program. Mol Biol Cell. 2014;25(13):1983–94. 10.1091/mbc.E14-03-0837. 24829384 10.1091/mbc.E14-03-0837 PMC4072572",
+   "doi": "10.1091/mbc.e14-03-0837"
+  },
+  {
+   "id": "CR41",
+   "text": "41. Shan L Zhao M Lu Y Ning H Yang S Song Y CENPE promotes lung adenocarcinoma proliferation and is directly regulated by FOXM1 Int J Oncol 2019 55 1 257 266 10.3892/ijo.2019.4805 31115500 Shan L, Zhao M, Lu Y, Ning H, Yang S, Song Y, et al. CENPE promotes lung adenocarcinoma proliferation and is directly regulated by FOXM1. Int J Oncol. 2019;55(1):257–66. 10.3892/ijo.2019.4805. 31115500 10.3892/ijo.2019.4805",
+   "doi": "10.3892/ijo.2019.4805"
+  },
+  {
+   "id": "CR42",
+   "text": "42. Wan X Yeung C Kim SY Dolan JG Ngo VN Burkett S Identification of FoxM1/Bub1b signaling pathway as a required component for growth and survival of rhabdomyosarcoma Cancer Res 2012 72 22 5889 5899 10.1158/0008-5472.CAN-12-1991 23002205 PMC3500453 Wan X, Yeung C, Kim SY, Dolan JG, Ngo VN, Burkett S, et al. Identification of FoxM1/Bub1b signaling pathway as a required component for growth and survival of rhabdomyosarcoma. Cancer Res. 2012;72(22):5889–99. 10.1158/0008-5472.CAN-12-1991. 23002205 10.1158/0008-5472.CAN-12-1991 PMC3500453",
+   "doi": "10.1158/0008-5472.can-12-1991"
+  },
+  {
+   "id": "CR43",
+   "text": "43. McAinsh AD Kops GJPL Principles and dynamics of spindle assembly checkpoint signalling Nat Rev Mol Cell Biol 2023 24 8 543 559 10.1038/s41580-023-00593-z 36964313 McAinsh AD, Kops GJPL. Principles and dynamics of spindle assembly checkpoint signalling. Nat Rev Mol Cell Biol. 2023;24(8):543–59. 10.1038/s41580-023-00593-z. 36964313 10.1038/s41580-023-00593-z",
+   "doi": "10.1038/s41580-023-00593-z"
+  },
+  {
+   "id": "CR44",
+   "text": "44. Craske B Welburn JPI Leaving no-one behind: how CENP-E facilitates chromosome alignment Essays Biochem 2020 64 2 313 324 10.1042/EBC20190073 32347304 PMC7475649 Craske B, Welburn JPI. Leaving no-one behind: how CENP-E facilitates chromosome alignment. Essays Biochem. 2020;64(2):313–24. 10.1042/EBC20190073. 32347304 10.1042/EBC20190073 PMC7475649",
+   "doi": "10.1042/ebc20190073"
+  },
+  {
+   "id": "CR45",
+   "text": "45. Tian F Tang P Sun Z Zhang R Zhu D He J miR-210 in Exosomes Derived from Macrophages under High Glucose Promotes Mouse Diabetic Obesity Pathogenesis by Suppressing NDUFA4 Expression J Diabetes Res 2020 2020 6894684 10.1155/2020/6894684 32258168 PMC7106924 Tian F, Tang P, Sun Z, Zhang R, Zhu D, He J, et al. miR-210 in Exosomes Derived from Macrophages under High Glucose Promotes Mouse Diabetic Obesity Pathogenesis by Suppressing NDUFA4 Expression. J Diabetes Res. 2020;2020:6894684. 10.1155/2020/6894684. 32258168 10.1155/2020/6894684 PMC7106924",
+   "doi": "10.1155/2020/6894684"
+  },
+  {
+   "id": "CR46",
+   "text": "46. Aggarwal RK Luchtel RA Machha V Tischer A Zou Y Pradhan K Functional succinate dehydrogenase deficiency is a common adverse feature of clear cell renal cancer Proc Natl Acad Sci U S A 2021 118 39 e2106947118 10.1073/pnas.2106947118 34551979 PMC8488664 Aggarwal RK, Luchtel RA, Machha V, Tischer A, Zou Y, Pradhan K, et al. Functional succinate dehydrogenase deficiency is a common adverse feature of clear cell renal cancer. Proc Natl Acad Sci U S A. 2021;118(39):e2106947118. 10.1073/pnas.2106947118. 34551979 10.1073/pnas.2106947118 PMC8488664",
+   "doi": "10.1073/pnas.2106947118"
+  },
+  {
+   "id": "CR47",
+   "text": "47. Pranzini E Leo A Rapizzi E Ramazzotti M Magherini F Giovannelli L miR-210-3p mediates metabolic adaptation and sustains DNA damage repair of resistant colon cancer cells to treatment with 5-fluorouracil Mol Carcinog 2019 58 12 2181 2192 10.1002/mc.23107 31468617 Pranzini E, Leo A, Rapizzi E, Ramazzotti M, Magherini F, Giovannelli L, et al. miR-210-3p mediates metabolic adaptation and sustains DNA damage repair of resistant colon cancer cells to treatment with 5-fluorouracil. Mol Carcinog. 2019;58(12):2181–92. 10.1002/mc.23107. 31468617 10.1002/mc.23107",
+   "doi": "10.1002/mc.23107"
+  },
+  {
+   "id": "CR48",
+   "text": "48. van Gelderen TA Ribas L MiR-210 promotes immune- and suppresses oocyte meiosis-related genes in the zebrafish ovarian cells Genomics 2024 116 2 110820 10.1016/j.ygeno.2024.110820 38437972 van Gelderen TA, Ribas L. MiR-210 promotes immune- and suppresses oocyte meiosis-related genes in the zebrafish ovarian cells. Genomics. 2024;116(2):110820. 10.1016/j.ygeno.2024.110820. 38437972 10.1016/j.ygeno.2024.110820",
+   "doi": "10.1016/j.ygeno.2024.110820"
+  },
+  {
+   "id": "CR49",
+   "text": "49. Ying Q Liang L Guo W Zha R Tian Q Huang S Hypoxia-inducible microRNA-210 augments the metastatic potential of tumor cells by targeting vacuole membrane protein 1 in hepatocellular carcinoma Hepatology 2011 54 6 2064 2075 10.1002/hep.24614 22144109 Ying Q, Liang L, Guo W, Zha R, Tian Q, Huang S, et al. Hypoxia-inducible microRNA-210 augments the metastatic potential of tumor cells by targeting vacuole membrane protein 1 in hepatocellular carcinoma. Hepatology. 2011;54(6):2064–75. 10.1002/hep.24614. 22144109 10.1002/hep.24614",
+   "doi": "10.1002/hep.24614"
+  },
+  {
+   "id": "CR50",
+   "text": "50. Cui H Grosso S Schelter F Mari B Krüger A On the pro-metastatic stress response to cancer therapies: evidence for a positive co-operation between TIMP-1, HIF-1α, and miR-210 Front Pharmacol 2012 3 134 10.3389/fphar.2012.00134 22807917 PMC3395024 Cui H, Grosso S, Schelter F, Mari B, Krüger A. On the pro-metastatic stress response to cancer therapies: evidence for a positive co-operation between TIMP-1, HIF-1α, and miR-210. Front Pharmacol. 2012;3:134. 10.3389/fphar.2012.00134. 22807917 10.3389/fphar.2012.00134 PMC3395024",
+   "doi": "10.3389/fphar.2012.00134"
+  },
+  {
+   "id": "CR51",
+   "text": "51. Ren D Yang Q Dai Y Guo W Du H Song L Oncogenic miR-210-3p promotes prostate cancer cell EMT and bone metastasis via NF-κB signaling pathway Mol Cancer 2017 16 1 117 10.1186/s12943-017-0688-6 28693582 PMC5504657 Ren D, Yang Q, Dai Y, Guo W, Du H, Song L, et al. Oncogenic miR-210-3p promotes prostate cancer cell EMT and bone metastasis via NF-κB signaling pathway. Mol Cancer. 2017;16(1):117. 10.1186/s12943-017-0688-6. 28693582 10.1186/s12943-017-0688-6 PMC5504657",
+   "doi": "10.1186/s12943-017-0688-6"
+  },
+  {
+   "id": "CR52",
+   "text": "52. Rida P Baker S Saidykhan A Bown I Jinna N FOXM1 Transcriptionally Co-Upregulates Centrosome Amplification and Clustering Genes and Is a Biomarker for Poor Prognosis in Androgen Receptor-Low Triple-Negative Breast Cancer Cancers (Basel) 2024 16 18 3191 10.3390/cancers16183191 39335162 PMC11429756 Rida P, Baker S, Saidykhan A, Bown I, Jinna N. FOXM1 Transcriptionally Co-Upregulates Centrosome Amplification and Clustering Genes and Is a Biomarker for Poor Prognosis in Androgen Receptor-Low Triple-Negative Breast Cancer. Cancers (Basel). 2024;16(18):3191. 10.3390/cancers16183191. 39335162 10.3390/cancers16183191 PMC11429756",
+   "doi": "10.3390/cancers16183191"
+  },
+  {
+   "id": "CR53",
+   "text": "53. Kelly TJ Souza AL Clish CB Puigserver P A hypoxia-induced positive feedback loop promotes hypoxia-inducible factor 1alpha stability through miR-210 suppression of glycerol-3-phosphate dehydrogenase 1-like Mol Cell Biol 2011 31 13 2696 2706 10.1128/MCB.01242-10 21555452 PMC3133367 Kelly TJ, Souza AL, Clish CB, Puigserver P. A hypoxia-induced positive feedback loop promotes hypoxia-inducible factor 1alpha stability through miR-210 suppression of glycerol-3-phosphate dehydrogenase 1-like. Mol Cell Biol. 2011;31(13):2696–706. 10.1128/MCB.01242-10. 21555452 10.1128/MCB.01242-10 PMC3133367",
+   "doi": "10.1128/mcb.01242-10"
+  },
+  {
+   "id": "CR54",
+   "text": "54. Merlo A de Quiros SB Secades P Zambrano I Balbín M Astudillo A Identification of a Signaling Axis HIF-1α/MicroRNA-210/ISCU Independent of SDH Mutation That Defines a Subgroup of Head and Neck Paragangliomas J Clin Endocrinol Metab 2012 97 11 E2194 E2200 10.1210/jc.2012-2410 22977270 Merlo A, de Quiros SB, Secades P, Zambrano I, Balbín M, Astudillo A, et al. Identification of a Signaling Axis HIF-1α/MicroRNA-210/ISCU Independent of SDH Mutation That Defines a Subgroup of Head and Neck Paragangliomas. J Clin Endocrinol Metab. 2012;97(11):E2194–200. 10.1210/jc.2012-2410. 22977270 10.1210/jc.2012-2410",
+   "doi": "10.1210/jc.2012-2410"
+  },
+  {
+   "id": "CR55",
+   "text": "55. Walters AD Bommakanti A Cohen-Fix O Shaping the nucleus: factors and forces J Cell Biochem 2012 113 9 2813 2821 10.1002/jcb.24178 22566057 PMC3471212 Walters AD, Bommakanti A, Cohen-Fix O. Shaping the nucleus: factors and forces. J Cell Biochem. 2012;113(9):2813–21. 10.1002/jcb.24178. 22566057 10.1002/jcb.24178 PMC3471212",
+   "doi": "10.1002/jcb.24178"
+  },
+  {
+   "id": "CR56",
+   "text": "56. Lu Y Li Y Wang Z Xie S Wang Q Lei X Downregulation of RGMA by HIF-1A/miR-210-3p axis promotes cell proliferation in oral squamous cell carcinoma Biomed Pharmacother 2019 112 108608 10.1016/j.biopha.2019.108608 30798120 Lu Y, Li Y, Wang Z, Xie S, Wang Q, Lei X, et al. Downregulation of RGMA by HIF-1A/miR-210-3p axis promotes cell proliferation in oral squamous cell carcinoma. Biomed Pharmacother. 2019;112:108608. 10.1016/j.biopha.2019.108608. 30798120 10.1016/j.biopha.2019.108608",
+   "doi": "10.1016/j.biopha.2019.108608"
+  },
+  {
+   "id": "CR57",
+   "text": "57. Lai N-S Dong Q-S Ding H Miao Z-L Lin Y-C MicroRNA-210 overexpression predicts poorer prognosis in glioma patients J Clin Neurosci 2014 21 5 755 760 10.1016/j.jocn.2013.06.024 24382515 Lai N-S, Dong Q-S, Ding H, Miao Z-L, Lin Y-C. MicroRNA-210 overexpression predicts poorer prognosis in glioma patients. J Clin Neurosci. 2014;21(5):755–60. 10.1016/j.jocn.2013.06.024. 24382515 10.1016/j.jocn.2013.06.024",
+   "doi": "10.1016/j.jocn.2013.06.024"
+  },
+  {
+   "id": "CR58",
+   "text": "58. Xie X Wu W Liang L Han S Chen T Pan S Prognostic role of microRNA-210 in various carcinomas: a meta-analysis Int J Clin Exp Med 2015 8 9 15283 15289 26629015 PMC4658904 Xie X, Wu W, Liang L, Han S, Chen T, Pan S, et al. Prognostic role of microRNA-210 in various carcinomas: a meta-analysis. Int J Clin Exp Med. 2015;8(9):15283–9. 26629015 PMC4658904",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Bartha Á Győrffy B TNMplot.com: a web tool for the comparison of gene expression in normal, tumor and metastatic tissues Int J Mol Sci 2021 22 5 2622 10.3390/ijms22052622 33807717 PMC7961455 Bartha Á, Győrffy B. TNMplot.com: a web tool for the comparison of gene expression in normal, tumor and metastatic tissues. Int J Mol Sci. 2021;22(5):2622. 10.3390/ijms22052622. 33807717 10.3390/ijms22052622 PMC7961455",
+   "doi": "10.3390/ijms22052622"
+  },
+  {
+   "id": "CR60",
+   "text": "60. Posta M Győrffy B Pathway-level mutational signatures predict breast cancer outcomes and reveal therapeutic targets Br J Pharmacol 2025 182 23 5734 5747 10.1111/bph.70215 41057034 Posta M, Győrffy B. Pathway-level mutational signatures predict breast cancer outcomes and reveal therapeutic targets. Br J Pharmacol. 2025;182(23):5734–47. 10.1111/bph.70215. 41057034 10.1111/bph.70215",
+   "doi": "10.1111/bph.70215"
+  },
+  {
+   "id": "CR61",
+   "text": "61. Curtis C Shah SP Chin S-F Turashvili G Rueda OM Dunning MJ The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups Nature 2012 486 7403 346 352 10.1038/nature10983 22522925 PMC3440846 Curtis C, Shah SP, Chin S-F, Turashvili G, Rueda OM, Dunning MJ, et al. The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups. Nature. 2012;486(7403):346–52. 10.1038/nature10983. 22522925 10.1038/nature10983 PMC3440846",
+   "doi": "10.1038/nature10983"
+  },
+  {
+   "id": "CR62",
+   "text": "62. Győrffy B Survival analysis across the entire transcriptome identifies biomarkers with the highest prognostic power in breast cancer Comput Struct Biotechnol J 2021 19 4101 4109 10.1016/j.csbj.2021.07.014 34527184 PMC8339292 Győrffy B. Survival analysis across the entire transcriptome identifies biomarkers with the highest prognostic power in breast cancer. Comput Struct Biotechnol J. 2021;19:4101–9. 10.1016/j.csbj.2021.07.014. 34527184 10.1016/j.csbj.2021.07.014 PMC8339292",
+   "doi": "10.1016/j.csbj.2021.07.014"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "530_CR1",
+   "doi": "10.1016/j.trecan.2016.10.016",
+   "author": "L Schito",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Schito L, Semenza GL. Hypoxia-inducible factors: master regulators of cancer progression. Trends Cancer. 2016;2(12):758–70. https://doi.org/10.1016/j.trecan.2016.10.016."
+  },
+  {
+   "n": 2,
+   "key": "530_CR2",
+   "doi": "10.1146/annurev-pathol-012513-104720",
+   "author": "GL Semenza",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Semenza GL. Oxygen sensing, hypoxia-inducible factors, and disease pathophysiology. Annu Rev Pathol. 2014;9(14):47–71. https://doi.org/10.1146/annurev-pathol-012513-104720."
+  },
+  {
+   "n": 3,
+   "key": "530_CR3",
+   "doi": "10.1038/nature19796",
+   "author": "W Chen",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Chen W, Hill H, Christie A, Kim MS, Holloman E, Pavia-Jimenez A, et al. Targeting renal cell carcinoma with a HIF-2 antagonist. Nature. 2016;539(7627):112–7. https://doi.org/10.1038/nature19796."
+  },
+  {
+   "n": 4,
+   "key": "530_CR4",
+   "doi": "10.1128/mcb.25.13.5675-5686.2005",
+   "author": "RR Raval",
+   "year": "2005",
+   "title": "",
+   "unstructured": "Raval RR, Lau KW, Tran MGB, Sowter HM, Mandriota SJ, Li J-L, et al. Contrasting properties of hypoxia-inducible factor 1 (HIF-1) and HIF-2 in von Hippel-Lindau-associated renal cell carcinoma. Mol Cell Biol. 2005;25(13):5675–86. https://doi.org/10.1128/MCB.25.13.5675-5686.2005."
+  },
+  {
+   "n": 5,
+   "key": "530_CR5",
+   "doi": "10.1210/jc.2006-0920",
+   "author": "PJ Pollard",
+   "year": "2006",
+   "title": "",
+   "unstructured": "Pollard PJ, El-Bahrawy M, Poulsom R, Elia G, Killick P, Kelly G, et al. Expression of HIF-1alpha, HIF-2alpha (EPAS1), and their target genes in paraganglioma and pheochromocytoma with VHL and SDH mutations. J Clin Endocrinol Metab. 2006;91(11):4593–8. https://doi.org/10.1210/jc.2006-0920."
+  },
+  {
+   "n": 6,
+   "key": "530_CR6",
+   "doi": "10.1056/nejmoa2504964",
+   "author": "C Jimenez",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Jimenez C, Andreassen M, Durand A, Moog S, Hendifar A, Welin S, et al. Belzutifan for advanced pheochromocytoma or paraganglioma. N Engl J Med. 2025;393(20):2012–22. https://doi.org/10.1056/NEJMoa2504964."
+  },
+  {
+   "n": 7,
+   "key": "530_CR7",
+   "doi": "10.3390/cancers14122986",
+   "author": "L Celada",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Celada L, Cubiella T, San-Juan-Guardado J, San José Martínez A, Valdés N, Jiménez-Fonseca P, et al. Differential HIF2α protein expression in human carotid body and adrenal medulla under physiologic and tumorigenic conditions. Cancers (Basel). 2022;14(12):2986. https://doi.org/10.3390/cancers14122986."
+  },
+  {
+   "n": 8,
+   "key": "530_CR8",
+   "doi": "10.4161/cc.9.6.11006",
+   "author": "SY Chan",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Chan SY, Loscalzo J. MicroRNA-210: a unique and pleiotropic hypoxamir. Cell Cycle. 2010;9(6):1072–83. https://doi.org/10.4161/cc.9.6.11006."
+  },
+  {
+   "n": 9,
+   "key": "530_CR9",
+   "doi": "10.1089/ars.2021.0200",
+   "author": "G Zaccagnini",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Zaccagnini G, Greco S, Voellenkle C, Gaetano C, Martelli F. MiR-210 hypoxamiR in angiogenesis and diabetes. Antioxid Redox Signal. 2022;36(10–12):685–706. https://doi.org/10.1089/ars.2021.0200."
+  },
+  {
+   "n": 10,
+   "key": "530_CR10",
+   "doi": "10.1038/onc.2010.193",
+   "author": "Z Chen",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Chen Z, Li Y, Zhang H, Huang P, Luthra R. Hypoxia-regulated microRNA-210 modulates mitochondrial function and decreases ISCU and COX10 expression. Oncogene. 2010;29(30):4362–8. https://doi.org/10.1038/onc.2010.193."
+  },
+  {
+   "n": 11,
+   "key": "530_CR11",
+   "doi": "10.18632/oncotarget.14629",
+   "author": "I Sáenz-de-Santa-María",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Sáenz-de-Santa-María I, Bernardo-Castiñeira C, Secades P, Bernaldo-de-Quirós S, Rodrigo JP, Astudillo A, et al. Clinically relevant HIF-1α-dependent metabolic reprogramming in oropharyngeal squamous cell carcinomas includes coordinated activation of CAIX and the miR-210/ISCU signaling axis, but not MCT1 and MCT4 upregulation. Oncotarget. 2017;8(8):13730–46. https://doi.org/10.18632/oncotarget.14629."
+  },
+  {
+   "n": 12,
+   "key": "530_CR12",
+   "doi": "10.1371/journal.pone.0010345",
+   "author": "E Favaro",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Favaro E, Ramachandran A, McCormick R, Gee H, Blancher C, Crosby M, et al. MicroRNA-210 regulates mitochondrial free radical response to hypoxia and krebs cycle in cancer cells by targeting iron sulfur cluster protein ISCU. PLoS ONE. 2010;5(4):e10345. https://doi.org/10.1371/journal.pone.0010345."
+  },
+  {
+   "n": 13,
+   "key": "530_CR13",
+   "doi": "10.1158/0008-5472.can-08-2516",
+   "author": "ME Crosby",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Crosby ME, Kulshreshtha R, Ivan M, Glazer PM. MicroRNA regulation of DNA repair gene expression in hypoxic stress. Cancer Res. 2009;69(3):1221–9. https://doi.org/10.1158/0008-5472.CAN-08-2516."
+  },
+  {
+   "n": 14,
+   "key": "530_CR14",
+   "doi": "10.1159/000331054",
+   "author": "F Liu",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Liu F, Lou Y-L, Wu J, Ruan Q-F, Xie A, Guo F, et al. Upregulation of microRNA-210 regulates renal angiogenesis mediated by activation of VEGF signaling pathway under ischemia/perfusion injury in vivo and in vitro. Kidney Blood Press Res. 2012;35(3):182–91. https://doi.org/10.1159/000331054."
+  },
+  {
+   "n": 15,
+   "key": "530_CR15",
+   "doi": "10.1155/2022/7752277",
+   "author": "G Wu",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Wu G, Ding X, Quan G, Xiong J, Li Q, Li Z, et al. Hypoxia-Induced miR-210 Promotes Endothelial Cell Permeability and Angiogenesis via Exosomes in Pancreatic Ductal Adenocarcinoma. Biochem Res Int. 2022;2022:7752277. https://doi.org/10.1155/2022/7752277."
+  },
+  {
+   "n": 16,
+   "key": "530_CR16",
+   "doi": "10.1007/s10517-022-05605-0",
+   "author": "D Suwei",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Suwei D, Zhen L, Zhimin L, Mei L, Jianping K, Zhuohui P, et al. Hypoxia Modulates Melanoma Cells Proliferation and Apoptosis via miRNA-210/ISCU/ROS Signaling. Bull Exp Biol Med. 2022;173(5):645–50. https://doi.org/10.1007/s10517-022-05605-0."
+  },
+  {
+   "n": 17,
+   "key": "530_CR17",
+   "doi": "10.2147/ott.s288788",
+   "author": "Q Chen",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Chen Q, Zhang H, Zhang J, Shen L, Yang J, Wang Y, et al. miR-210-3p Promotes Lung Cancer Development and Progression by Modulating USF1 and PCGF3. Onco Targets Ther. 2021;14:3687–700. https://doi.org/10.2147/OTT.S288788."
+  },
+  {
+   "n": 18,
+   "key": "530_CR18",
+   "doi": "10.1002/jcp.28093",
+   "author": "S Xie",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Xie S, Liu G, Huang J, Hu H-B, Jiang W. MiR-210 promotes lung adenocarcinoma proliferation, migration, and invasion by targeting lysyl oxidase-like 4. J Cell Physiol. 2019;234(8):14050–7. https://doi.org/10.1002/jcp.28093."
+  },
+  {
+   "n": 19,
+   "key": "530_CR19",
+   "doi": "10.1096/fj.201801013r",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Tang T, Yang Z, Zhu Q, Wu Y, Sun K, Alahdal M, et al. Up-regulation of miR-210 induced by a hypoxic microenvironment promotes breast cancer stem cells metastasis, proliferation, and self-renewal by targeting E-cadherin. FASEB J. 2018;fj201801013R. https://doi.org/10.1096/fj.201801013R."
+  },
+  {
+   "n": 20,
+   "key": "530_CR20",
+   "doi": "10.1038/s41419-020-03150-0",
+   "author": "P Wang",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Wang P, Yan Q, Liao B, Zhao L, Xiong S, Wang J, et al. The HIF1α/HIF2α-miR210-3p network regulates glioblastoma cell proliferation, dedifferentiation and chemoresistance through EGF under hypoxic conditions. Cell Death Dis. 2020;11(11):992. https://doi.org/10.1038/s41419-020-03150-0."
+  },
+  {
+   "n": 21,
+   "key": "530_CR21",
+   "doi": "10.1007/s11064-020-03043-w",
+   "author": "H He",
+   "year": "2020",
+   "title": "",
+   "unstructured": "He H, Liu J, Li W, Yao X, Ren Q, Shen B, et al. MiR-210-3p Inhibits Proliferation and Migration of C6 Cells by Targeting Iscu. Neurochem Res. 2020;45(8):1813–24. https://doi.org/10.1007/s11064-020-03043-w."
+  },
+  {
+   "n": 22,
+   "key": "530_CR22",
+   "doi": "10.3390/cimb47040286",
+   "author": "X Yang",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Yang X, Shi L, Yi C, Yang Y, Chang L, Song D. MiR-210-3p inhibits the tumor growth and metastasis of bladder cancer via targeting fibroblast growth factor receptor-like 1. Am J Cancer Res. 2017;7(8):1738–53. https://doi.org/10.3390/cimb47040286."
+  },
+  {
+   "n": 23,
+   "key": "530_CR23",
+   "doi": "10.3748/wjg.v21.i46.13030",
+   "author": "W Tan",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Tan W, Lim S-G, Tan TMC. Up-regulation of microRNA-210 inhibits proliferation of hepatocellular carcinoma cells by targeting YES1. World J Gastroenterol. 2015;21(46):13030–41. https://doi.org/10.3748/wjg.v21.i46.13030."
+  },
+  {
+   "n": 24,
+   "key": "530_CR24",
+   "doi": "10.1038/ncomms5497",
+   "author": "K Kiga",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Kiga K, Mimuro H, Suzuki M, Shinozaki-Ushiku A, Kobayashi T, Sanada T, et al. Epigenetic silencing of miR-210 increases the proliferation of gastric epithelium during chronic Helicobacter pylori infection. Nat Commun. 2014;5:4497. https://doi.org/10.1038/ncomms5497."
+  },
+  {
+   "n": 25,
+   "key": "530_CR25",
+   "doi": "10.1186/1756-9966-33-50",
+   "author": "Q Qin",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Qin Q, Furong W, Baosheng L. Multiple functions of hypoxia-regulated miR-210 in cancer. J Exp Clin Cancer Res. 2014;33(1):50. https://doi.org/10.1186/1756-9966-33-50."
+  },
+  {
+   "n": 26,
+   "key": "530_CR26",
+   "doi": "10.1016/j.prp.2022.154244",
+   "author": "S Khalilian",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Khalilian S, Bijanvand A, Abedinlou H, Ghafouri-Fard S. A review on the role of miR-210 in human disorders. Pathol Res Pract. 2023;241:154244. https://doi.org/10.1016/j.prp.2022.154244."
+  },
+  {
+   "n": 27,
+   "key": "530_CR27",
+   "doi": "10.32604/or.2024.047524",
+   "author": "J Yi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Yi J, Li B, Yin X, Liu L, Song C, Zhao Y, et al. CircMYBL2 facilitates hepatocellular carcinoma progression by regulating E2F1 expression. Oncol Res. 2024;32(6):1129–39. https://doi.org/10.32604/or.2024.047524."
+  },
+  {
+   "n": 28,
+   "key": "530_CR28",
+   "doi": "10.1016/j.jare.2025.12.023",
+   "author": "X Li",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Li X, Han M, Zhang L, Xie X, Li C, Zhang H, et al. Gymconopin C exhibits anti-non-small cell lung cancer effect by regulating miR-6777-5p/ADRB2 pathway to promote mitophagy. J Adv Res. 2025;S2090–1232(25):01014–8. https://doi.org/10.1016/j.jare.2025.12.023."
+  },
+  {
+   "n": 29,
+   "key": "530_CR29",
+   "doi": "10.1038/s41419-020-02952-6",
+   "author": "Y Du",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Du Y, Wei N, Ma R, Jiang S, Song D. A miR-210-3p regulon that controls the Warburg effect by modulating HIF-1α and p53 activity in triple-negative breast cancer. Cell Death Dis. 2020;11(9):731. https://doi.org/10.1038/s41419-020-02952-6."
+  },
+  {
+   "n": 30,
+   "key": "530_CR30",
+   "doi": "10.1073/pnas.0803304105",
+   "author": "JA Foekens",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Foekens JA, Sieuwerts AM, Smid M, Look MP, de Weerd V, Boersma AWM, et al. Four miRNAs associated with aggressiveness of lymph node-negative, estrogen receptor-positive human breast cancer. Proc Natl Acad Sci U S A. 2008;105(35):13021–6. https://doi.org/10.1073/pnas.0803304105."
+  },
+  {
+   "n": 31,
+   "key": "530_CR31",
+   "doi": "10.1186/s13578-022-00772-z",
+   "author": "W Shi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Shi W, Tang Y, Lu J, Zhuang Y, Wang J. MIR210HG promotes breast cancer progression by IGF2BP1 mediated m6A modification. Cell Biosci. 2022;12(1):38. https://doi.org/10.1186/s13578-022-00772-z."
+  },
+  {
+   "n": 32,
+   "key": "530_CR32",
+   "doi": "10.4161/cbt.7.2.5297",
+   "author": "A Giannakakis",
+   "year": "2008",
+   "title": "",
+   "unstructured": "Giannakakis A, Sandaltzopoulos R, Greshock J, Liang S, Huang J, Hasegawa K, et al. MiR-210 links hypoxia with cell cycle regulation and is deleted in human epithelial ovarian cancer. Cancer Biol Ther. 2008;7(2):255–64. https://doi.org/10.4161/cbt.7.2.5297."
+  },
+  {
+   "n": 33,
+   "key": "530_CR33",
+   "doi": "10.1002/path.2860",
+   "author": "C Nakada",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Nakada C, Tsukamoto Y, Matsuura K, Nguyen TL, Hijiya N, Uchida T, et al. Overexpression of miR-210, a downstream target of HIF1α, causes centrosome amplification in renal carcinoma cells. J Pathol. 2011;224(2):280–8. https://doi.org/10.1002/path.2860."
+  },
+  {
+   "n": 34,
+   "key": "530_CR34",
+   "doi": "10.1093/nar/gks995",
+   "author": "J He",
+   "year": "2013",
+   "title": "",
+   "unstructured": "He J, Wu J, Xu N, Xie W, Li M, Li J, et al. MiR-210 disturbs mitotic progression through regulating a group of mitosis-related genes. Nucleic Acids Res. 2013;41(1):498–508. https://doi.org/10.1093/nar/gks995."
+  },
+  {
+   "n": 35,
+   "key": "530_CR35",
+   "doi": "10.21873/anticanres.12107",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Bavelloni A, Ramazzotti G, Poli A, Piazzi M, Focaccia E, Blalock W, et al. MiRNA-210: A Current Overview. Anticancer Res. 2017;37(12):6511–21. https://doi.org/10.21873/anticanres.12107."
+  },
+  {
+   "n": 36,
+   "key": "530_CR36",
+   "doi": "10.1158/1078-0432.ccr-06-2510",
+   "author": "G Bratslavsky",
+   "year": "2007",
+   "title": "",
+   "unstructured": "Bratslavsky G, Sudarshan S, Neckers L, Linehan WM. Pseudohypoxic pathways in renal cell carcinoma. Clin Cancer Res. 2007;13(16):4667–71. https://doi.org/10.1158/1078-0432.CCR-06-2510."
+  },
+  {
+   "n": 37,
+   "key": "530_CR37",
+   "doi": "10.1016/j.beem.2010.10.004",
+   "author": "J Favier",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Favier J, Gimenez-Roqueplo A-P. Pheochromocytomas: the (pseudo)-hypoxia hypothesis. Best Pract Res Clin Endocrinol Metab. 2010;24(6):957–68. https://doi.org/10.1016/j.beem.2010.10.004."
+  },
+  {
+   "n": 38,
+   "key": "530_CR38",
+   "doi": "10.1016/j.cmet.2009.08.015",
+   "author": "SY Chan",
+   "year": "2009",
+   "title": "",
+   "unstructured": "Chan SY, Zhang Y-Y, Hemann C, Mahoney CE, Zweier JL, Loscalzo J. MicroRNA-210 controls mitochondrial metabolism during hypoxia by repressing the iron-sulfur cluster assembly proteins ISCU1/2. Cell Metab. 2009;10(4):273–84. https://doi.org/10.1016/j.cmet.2009.08.015."
+  },
+  {
+   "n": 39,
+   "key": "530_CR39",
+   "doi": "10.1016/j.celrep.2022.111652",
+   "author": "O Lombardi",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Lombardi O, Li R, Halim S, Choudhry H, Ratcliffe PJ, Mole DR. Pan-cancer analysis of tissue and single-cell HIF-pathway activation using a conserved gene signature. Cell Rep. 2022;41(7):111652. https://doi.org/10.1016/j.celrep.2022.111652."
+  },
+  {
+   "n": 40,
+   "key": "530_CR40",
+   "doi": "10.1091/mbc.e14-03-0837",
+   "author": "P Thiru",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Thiru P, Kern DM, McKinley KL, Monda JK, Rago F, Su K-C, et al. Kinetochore genes are coordinately up-regulated in human tumors as part of a FoxM1-related cell division program. Mol Biol Cell. 2014;25(13):1983–94. https://doi.org/10.1091/mbc.E14-03-0837."
+  },
+  {
+   "n": 41,
+   "key": "530_CR41",
+   "doi": "10.3892/ijo.2019.4805",
+   "author": "L Shan",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Shan L, Zhao M, Lu Y, Ning H, Yang S, Song Y, et al. CENPE promotes lung adenocarcinoma proliferation and is directly regulated by FOXM1. Int J Oncol. 2019;55(1):257–66. https://doi.org/10.3892/ijo.2019.4805."
+  },
+  {
+   "n": 42,
+   "key": "530_CR42",
+   "doi": "10.1158/0008-5472.can-12-1991",
+   "author": "X Wan",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Wan X, Yeung C, Kim SY, Dolan JG, Ngo VN, Burkett S, et al. Identification of FoxM1/Bub1b signaling pathway as a required component for growth and survival of rhabdomyosarcoma. Cancer Res. 2012;72(22):5889–99. https://doi.org/10.1158/0008-5472.CAN-12-1991."
+  },
+  {
+   "n": 43,
+   "key": "530_CR43",
+   "doi": "10.1038/s41580-023-00593-z",
+   "author": "AD McAinsh",
+   "year": "2023",
+   "title": "",
+   "unstructured": "McAinsh AD, Kops GJPL. Principles and dynamics of spindle assembly checkpoint signalling. Nat Rev Mol Cell Biol. 2023;24(8):543–59. https://doi.org/10.1038/s41580-023-00593-z."
+  },
+  {
+   "n": 44,
+   "key": "530_CR44",
+   "doi": "10.1042/ebc20190073",
+   "author": "B Craske",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Craske B, Welburn JPI. Leaving no-one behind: how CENP-E facilitates chromosome alignment. Essays Biochem. 2020;64(2):313–24. https://doi.org/10.1042/EBC20190073."
+  },
+  {
+   "n": 45,
+   "key": "530_CR45",
+   "doi": "10.1155/2020/6894684",
+   "author": "F Tian",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Tian F, Tang P, Sun Z, Zhang R, Zhu D, He J, et al. miR-210 in Exosomes Derived from Macrophages under High Glucose Promotes Mouse Diabetic Obesity Pathogenesis by Suppressing NDUFA4 Expression. J Diabetes Res. 2020;2020:6894684. https://doi.org/10.1155/2020/6894684."
+  },
+  {
+   "n": 46,
+   "key": "530_CR46",
+   "doi": "10.1073/pnas.2106947118",
+   "author": "RK Aggarwal",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Aggarwal RK, Luchtel RA, Machha V, Tischer A, Zou Y, Pradhan K, et al. Functional succinate dehydrogenase deficiency is a common adverse feature of clear cell renal cancer. Proc Natl Acad Sci U S A. 2021;118(39):e2106947118. https://doi.org/10.1073/pnas.2106947118."
+  },
+  {
+   "n": 47,
+   "key": "530_CR47",
+   "doi": "10.1002/mc.23107",
+   "author": "E Pranzini",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Pranzini E, Leo A, Rapizzi E, Ramazzotti M, Magherini F, Giovannelli L, et al. miR-210-3p mediates metabolic adaptation and sustains DNA damage repair of resistant colon cancer cells to treatment with 5-fluorouracil. Mol Carcinog. 2019;58(12):2181–92. https://doi.org/10.1002/mc.23107."
+  },
+  {
+   "n": 48,
+   "key": "530_CR48",
+   "doi": "10.1016/j.ygeno.2024.110820",
+   "author": "TA van Gelderen",
+   "year": "2024",
+   "title": "",
+   "unstructured": "van Gelderen TA, Ribas L. MiR-210 promotes immune- and suppresses oocyte meiosis-related genes in the zebrafish ovarian cells. Genomics. 2024;116(2):110820. https://doi.org/10.1016/j.ygeno.2024.110820."
+  },
+  {
+   "n": 49,
+   "key": "530_CR49",
+   "doi": "10.1002/hep.24614",
+   "author": "Q Ying",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Ying Q, Liang L, Guo W, Zha R, Tian Q, Huang S, et al. Hypoxia-inducible microRNA-210 augments the metastatic potential of tumor cells by targeting vacuole membrane protein 1 in hepatocellular carcinoma. Hepatology. 2011;54(6):2064–75. https://doi.org/10.1002/hep.24614."
+  },
+  {
+   "n": 50,
+   "key": "530_CR50",
+   "doi": "10.3389/fphar.2012.00134",
+   "author": "H Cui",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Cui H, Grosso S, Schelter F, Mari B, Krüger A. On the pro-metastatic stress response to cancer therapies: evidence for a positive co-operation between TIMP-1, HIF-1α, and miR-210. Front Pharmacol. 2012;3:134. https://doi.org/10.3389/fphar.2012.00134."
+  },
+  {
+   "n": 51,
+   "key": "530_CR51",
+   "doi": "10.1186/s12943-017-0688-6",
+   "author": "D Ren",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Ren D, Yang Q, Dai Y, Guo W, Du H, Song L, et al. Oncogenic miR-210-3p promotes prostate cancer cell EMT and bone metastasis via NF-κB signaling pathway. Mol Cancer. 2017;16(1):117. https://doi.org/10.1186/s12943-017-0688-6."
+  },
+  {
+   "n": 52,
+   "key": "530_CR52",
+   "doi": "10.3390/cancers16183191",
+   "author": "P Rida",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Rida P, Baker S, Saidykhan A, Bown I, Jinna N. FOXM1 Transcriptionally Co-Upregulates Centrosome Amplification and Clustering Genes and Is a Biomarker for Poor Prognosis in Androgen Receptor-Low Triple-Negative Breast Cancer. Cancers (Basel). 2024;16(18):3191. https://doi.org/10.3390/cancers16183191."
+  },
+  {
+   "n": 53,
+   "key": "530_CR53",
+   "doi": "10.1128/mcb.01242-10",
+   "author": "TJ Kelly",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Kelly TJ, Souza AL, Clish CB, Puigserver P. A hypoxia-induced positive feedback loop promotes hypoxia-inducible factor 1alpha stability through miR-210 suppression of glycerol-3-phosphate dehydrogenase 1-like. Mol Cell Biol. 2011;31(13):2696–706. https://doi.org/10.1128/MCB.01242-10."
+  },
+  {
+   "n": 54,
+   "key": "530_CR54",
+   "doi": "10.1210/jc.2012-2410",
+   "author": "A Merlo",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Merlo A, de Quiros SB, Secades P, Zambrano I, Balbín M, Astudillo A, et al. Identification of a Signaling Axis HIF-1α/MicroRNA-210/ISCU Independent of SDH Mutation That Defines a Subgroup of Head and Neck Paragangliomas. J Clin Endocrinol Metab. 2012;97(11):E2194–200. https://doi.org/10.1210/jc.2012-2410."
+  },
+  {
+   "n": 55,
+   "key": "530_CR55",
+   "doi": "10.1002/jcb.24178",
+   "author": "AD Walters",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Walters AD, Bommakanti A, Cohen-Fix O. Shaping the nucleus: factors and forces. J Cell Biochem. 2012;113(9):2813–21. https://doi.org/10.1002/jcb.24178."
+  },
+  {
+   "n": 56,
+   "key": "530_CR56",
+   "doi": "10.1016/j.biopha.2019.108608",
+   "author": "Y Lu",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Lu Y, Li Y, Wang Z, Xie S, Wang Q, Lei X, et al. Downregulation of RGMA by HIF-1A/miR-210-3p axis promotes cell proliferation in oral squamous cell carcinoma. Biomed Pharmacother. 2019;112:108608. https://doi.org/10.1016/j.biopha.2019.108608."
+  },
+  {
+   "n": 57,
+   "key": "530_CR57",
+   "doi": "10.1016/j.jocn.2013.06.024",
+   "author": "N-S Lai",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Lai N-S, Dong Q-S, Ding H, Miao Z-L, Lin Y-C. MicroRNA-210 overexpression predicts poorer prognosis in glioma patients. J Clin Neurosci. 2014;21(5):755–60. https://doi.org/10.1016/j.jocn.2013.06.024."
+  },
+  {
+   "n": 58,
+   "key": "530_CR58",
+   "doi": "",
+   "author": "X Xie",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Xie X, Wu W, Liang L, Han S, Chen T, Pan S, et al. Prognostic role of microRNA-210 in various carcinomas: a meta-analysis. Int J Clin Exp Med. 2015;8(9):15283–9."
+  },
+  {
+   "n": 59,
+   "key": "530_CR59",
+   "doi": "10.3390/ijms22052622",
+   "author": "Á Bartha",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Bartha Á, Győrffy B. TNMplot.com: a web tool for the comparison of gene expression in normal, tumor and metastatic tissues. Int J Mol Sci. 2021;22(5):2622. https://doi.org/10.3390/ijms22052622."
+  },
+  {
+   "n": 60,
+   "key": "530_CR60",
+   "doi": "10.1111/bph.70215",
+   "author": "M Posta",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Posta M, Győrffy B. Pathway-level mutational signatures predict breast cancer outcomes and reveal therapeutic targets. Br J Pharmacol. 2025;182(23):5734–47. https://doi.org/10.1111/bph.70215."
+  },
+  {
+   "n": 61,
+   "key": "530_CR61",
+   "doi": "10.1038/nature10983",
+   "author": "C Curtis",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Curtis C, Shah SP, Chin S-F, Turashvili G, Rueda OM, Dunning MJ, et al. The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups. Nature. 2012;486(7403):346–52. https://doi.org/10.1038/nature10983."
+  },
+  {
+   "n": 62,
+   "key": "530_CR62",
+   "doi": "10.1016/j.csbj.2021.07.014",
+   "author": "B Győrffy",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Győrffy B. Survival analysis across the entire transcriptome identifies biomarkers with the highest prognostic power in breast cancer. Comput Struct Biotechnol J. 2021;19:4101–9. https://doi.org/10.1016/j.csbj.2021.07.014."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2005895632",
+   "doi": "10.1038/nature10983",
+   "title": "The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "METABRIC Group",
+    "Christina N. Curtis",
+    "Sohrab P. Shah",
+    "Suet‐Feung Chin",
+    "Gulisa Turashvili",
+    "Oscar M. Rueda",
+    "Mark Dunning",
+    "Doug Speed",
+    "Andy G. Lynch",
+    "Shamith Samarajiwa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185354749",
+   "doi": "10.1016/j.csbj.2021.07.014",
+   "title": "Survival analysis across the entire transcriptome identifies biomarkers with the highest prognostic power in breast cancer",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Balázs Győrffy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2137465719",
+   "doi": "10.1146/annurev-pathol-012513-104720",
+   "title": "Oxygen Sensing, Hypoxia-Inducible Factors, and Disease Pathophysiology",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gregg L. Semenza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1990607537",
+   "doi": "10.1128/mcb.25.13.5675-5686.2005",
+   "title": "Contrasting Properties of Hypoxia-Inducible Factor 1 (HIF-1) and HIF-2 in von Hippel-Lindau-Associated Renal Cell Carcinoma",
+   "year": 2005,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Raju R. Raval",
+    "Kah Weng Lau",
+    "Maxine G B Tran",
+    "Heidi Sowter",
+    "Stefano J. Mandriota",
+    "Ji‐Liang Li",
+    "Christopher William Pugh",
+    "Patrick Henry Maxwell",
+    "Adrian Llewellyn Harris",
+    "Peter John Ratcliffe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3135882325",
+   "doi": "10.3390/ijms22052622",
+   "title": "TNMplot.com: A Web Tool for the Comparison of Gene Expression in Normal, Tumor and Metastatic Tissues",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Áron Bartha",
+    "Balázs Győrffy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2552872119",
+   "doi": "10.1016/j.trecan.2016.10.016",
+   "title": "Hypoxia-Inducible Factors: Master Regulators of Cancer Progression",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Luana Schito",
+    "Gregg L. Semenza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2513249090",
+   "doi": "10.1038/nature19796",
+   "title": "Targeting renal cell carcinoma with a HIF-2 antagonist",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Wenfang Chen",
+    "Haley Hill",
+    "Alana L. Christie",
+    "Min Soo Kim",
+    "Eboni Holloman",
+    "Andrea Pavía-Jiménez",
+    "Farrah Homayoun",
+    "Yuanqing Ma",
+    "Nirav Bipin Patel",
+    "Paul C. Yell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2087408461",
+   "doi": "10.1016/j.cmet.2009.08.015",
+   "title": "MicroRNA-210 Controls Mitochondrial Metabolism during Hypoxia by Repressing the Iron-Sulfur Cluster Assembly Proteins ISCU1/2",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Stephen Y. Chan",
+    "Yingyi Zhang",
+    "Craig F. Hemann",
+    "Christopher E. Mahoney",
+    "Jay Louis Zweier",
+    "Joseph Loscalzo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2108949570",
+   "doi": "10.1158/0008-5472.can-08-2516",
+   "title": "MicroRNA Regulation of DNA Repair Gene Expression in Hypoxic Stress",
+   "year": 2009,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Meredith E. Crosby",
+    "Ritu Kulshreshtha",
+    "Mircea Ivan",
+    "Peter M. Glazer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2010693203",
+   "doi": "10.1038/onc.2010.193",
+   "title": "Hypoxia-regulated microRNA-210 modulates mitochondrial function and decreases ISCU and COX10 expression",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhongjian Chen",
+    "Y Li",
+    "H. Zhang",
+    "Ping Huang",
+    "Rajyalakshmi Luthra"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2149992636",
+   "doi": "10.1073/pnas.0803304105",
+   "title": "Four miRNAs associated with aggressiveness of lymph node-negative, estrogen receptor-positive human breast cancer",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John A. Foekens",
+    "Anieta M. Sieuwerts",
+    "Marcel Smid",
+    "Maxime P. Look",
+    "Vanja de Weerd",
+    "Antonius W.M. Boersma",
+    "Jan G.M. Klijn",
+    "Erik A.C. Wiemer",
+    "John W.M. Martens"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977381537",
+   "doi": "10.4161/cc.9.6.11006",
+   "title": "MicroRNA-210: A unique and pleiotropic hypoxamir",
+   "year": 2010,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Stephen Y. Chan",
+    "Joseph Loscalzo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2041748697",
+   "doi": "10.4161/cbt.7.2.5297",
+   "title": "miR-210 links hypoxia with cell cycle regulation and is deleted in human epithelial ovarian cancer",
+   "year": 2008,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Antonis Giannakakis",
+    "Raphael Sandaltzopoulos",
+    "Joel D. Greshock",
+    "Shun Liang",
+    "Jia Huang",
+    "Kosei Hasegawa",
+    "Chunsheng Li",
+    "Ann O’Brien-Jenkins",
+    "Dionyssios Katsaros",
+    "Barbara L. Weber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2044291869",
+   "doi": "10.1371/journal.pone.0010345",
+   "title": "MicroRNA-210 Regulates Mitochondrial Free Radical Response to Hypoxia and Krebs Cycle in Cancer Cells by Targeting Iron Sulfur Cluster Protein ISCU",
+   "year": 2010,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Elena Favaro",
+    "Anassuya Ramachandran",
+    "Robert McCormick",
+    "Harriet E. Gee",
+    "Christine Blancher",
+    "Meredith E. Crosby",
+    "Cecilia M. Devlin",
+    "Christopher Blick",
+    "Francesca Meteora Buffa",
+    "Jiliang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2803249542",
+   "doi": "10.21873/anticanres.12107",
+   "title": "MiRNA-210: A Current Overview",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Alberto Bavelloni",
+    "Giulia Ramazzotti",
+    "Alessandro Poli",
+    "Manuela Piazzi",
+    "Enrico Focaccia",
+    "William L. Blalock",
+    "Irene Faenza"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2731346561",
+   "doi": "10.1186/s12943-017-0688-6",
+   "title": "Oncogenic miR-210-3p promotes prostate cancer cell EMT and bone metastasis via NF-κB signaling pathway",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dong Ren",
+    "Qing Yang",
+    "Yuhu Dai",
+    "Wei Guo",
+    "Hong Du",
+    "Libing Song",
+    "Xinsheng Peng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2121826039",
+   "doi": "10.1128/mcb.01242-10",
+   "title": "A Hypoxia-Induced Positive Feedback Loop Promotes Hypoxia-Inducible Factor 1α Stability through miR-210 Suppression of Glycerol-3-Phosphate Dehydrogenase 1-Like",
+   "year": 2011,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Timothy J. Kelly",
+    "Amanda L. Souza",
+    "Clary B. Clish",
+    "Pere Puigserver"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1984596305",
+   "doi": "10.1002/hep.24614",
+   "title": "Hypoxia-inducible MicroRNA-210 augments the metastatic potential of tumor cells by targeting vacuole membrane protein 1 in hepatocellular carcinoma",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ying Qiao",
+    "Linhui Liang",
+    "Weijie Guo",
+    "Ruopeng Zha",
+    "Qi Tian",
+    "Shenglin Huang",
+    "Jian Yao",
+    "Jie Ding",
+    "Meiyan Bao",
+    "Chao Ge"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2111927665",
+   "doi": "10.1186/1756-9966-33-50",
+   "title": "Multiple functions of hypoxia-regulated miR-210 in cancer",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qin Qin",
+    "Wei Furong",
+    "Baosheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2068200721",
+   "doi": "10.1038/ncomms5497",
+   "title": "Epigenetic silencing of miR-210 increases the proliferation of gastric epithelium during chronic Helicobacter pylori infection",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kotaro Kiga",
+    "Hitomi Mimuro",
+    "Masato Suzuki",
+    "Aya Shinozaki‐Ushiku",
+    "Taira Kobayashi",
+    "Takahito Sanada",
+    "Minsoo Kim",
+    "Michinaga Ogawa",
+    "Yuka W. Iwasaki",
+    "Hiroyuki Kayo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3084126185",
+   "doi": "10.1038/s41419-020-02952-6",
+   "title": "A miR-210-3p regulon that controls the Warburg effect by modulating HIF-1α and p53 activity in triple-negative breast cancer",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ye Du",
+    "Na Wei",
+    "Ruolin Ma",
+    "Shu‐Heng Jiang",
+    "Dong Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2151365359",
+   "doi": "10.1210/jc.2006-0920",
+   "title": "Expression of HIF-1α, HIF-2α (EPAS1), and Their Target Genes in Paraganglioma and Pheochromocytoma with VHL and SDH Mutations",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Patrick J. Pollard",
+    "Mona A El-Bahrawy",
+    "Richard Poulsom",
+    "George Elia",
+    "Pip Killick",
+    "Gavin P. Kelly",
+    "Toby Hunt",
+    "Rosemary E. Jeffery",
+    "Pooja Seedhar",
+    "Julian Barwell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1996390519",
+   "doi": "10.1159/000331054",
+   "title": "Upregulation of MicroRNA-210 Regulates Renal Angiogenesis Mediated by Activation of VEGF Signaling Pathway under Ischemia/Perfusion Injury in vivo and in vitro",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Fen Liu",
+    "Yuanlei Lou",
+    "Jue Wu",
+    "Qiongfang Ruan",
+    "An Xie",
+    "Fei Guo",
+    "Cui Su-ping",
+    "Zhi-Feng Deng",
+    "Yang Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2058480413",
+   "doi": "10.1016/j.beem.2010.10.004",
+   "title": "Pheochromocytomas: The (pseudo)-hypoxia hypothesis",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Judith Favier",
+    "Anne‐Paule Gimenez‐Roqueplo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2036073175",
+   "doi": "10.1002/path.2860",
+   "title": "Overexpression of miR‐210, a downstream target of HIF1α, causes centrosome amplification in renal carcinoma cells",
+   "year": 2011,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Chisato Nakada",
+    "Yoshiyuki Tsukamoto",
+    "Keiko Matsuura",
+    "Tung Lam Nguyen",
+    "Naoki Hijiya",
+    "Tomohisa Uchida",
+    "Fuminori Sato",
+    "Hiromitsu Mimata",
+    "M Seto",
+    "Masatsugu Moriyama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2890210379",
+   "doi": "10.1096/fj.201801013r",
+   "title": "Up‐regulation of miR‐210 induced by a hypoxic microenvironment promotes breast cancer stem cell metastasis, proliferation, and self‐renewal by targeting E‐cadherin",
+   "year": 2018,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tingting Tang",
+    "Zhaocong Yang",
+    "Qinhua Zhu",
+    "You Wu",
+    "Kun Sun",
+    "Murad Alahdal",
+    "Yanfeng Zhang",
+    "Yun Xing",
+    "Yumeng Shen",
+    "Tiansong Xia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3200953562",
+   "doi": "10.1073/pnas.2106947118",
+   "title": "Functional succinate dehydrogenase deficiency is a common adverse feature of clear cell renal cancer",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ritesh Kumar Aggarwal",
+    "Rebecca A. Luchtel",
+    "Venkata R. Machha",
+    "Alexander Tischer",
+    "Yiyu Zou",
+    "Kith Pradhan",
+    "Nadia Ashai",
+    "Nandini Ramachandra",
+    "Joseph M. Albanese",
+    "Jung‐In Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012079695",
+   "doi": "10.1155/2020/6894684",
+   "title": "miR-210 in Exosomes Derived from Macrophages under High Glucose Promotes Mouse Diabetic Obesity Pathogenesis by Suppressing NDUFA4 Expression",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Feng Tian",
+    "Ping Tang",
+    "Zhilian Sun",
+    "Ruifen Zhang",
+    "Danhua Zhu",
+    "Junying He",
+    "Jixing Liao",
+    "Qinghua Wan",
+    "Jie Shen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2144101264",
+   "doi": "10.1158/1078-0432.ccr-06-2510",
+   "title": "Pseudohypoxic Pathways in Renal Cell Carcinoma",
+   "year": 2007,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Gennady Bratslavsky",
+    "Sunil Sudarshan",
+    "Len Neckers",
+    "William Marston Linehan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2095029801",
+   "doi": "10.1002/jcb.24178",
+   "title": "Shaping the nucleus: Factors and forces",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Alison D. Walters",
+    "Ananth S. Bommakanti",
+    "Orna Cohen‐Fix"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2945043506",
+   "doi": "10.3892/ijo.2019.4805",
+   "title": "CENPE promotes lung adenocarcinoma proliferation and is directly regulated by FOXM1",
+   "year": 2019,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Lina Shan",
+    "Minjie Zhao",
+    "Ya Lu",
+    "Hongjuan Ning",
+    "Chaoho Ouyang",
+    "Yonggui Song",
+    "Wenshu Chai",
+    "Xianbao Shi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3019558381",
+   "doi": "10.1042/ebc20190073",
+   "title": "Leaving no-one behind: how CENP-E facilitates chromosome alignment",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Craske",
+    "Julie P. I. Welburn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4221008701",
+   "doi": "10.1186/s13578-022-00772-z",
+   "title": "MIR210HG promotes breast cancer progression by IGF2BP1 mediated m6A modification",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenjing Shi",
+    "Yongzhe Tang",
+    "Jing Lu",
+    "Yihui Zhuang",
+    "Jie Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4229005417",
+   "doi": "10.1089/ars.2021.0200",
+   "title": "miR-210 hypoxamiR in Angiogenesis and Diabetes",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Germana Zaccagnini",
+    "Simona Greco",
+    "Christine Voellenkle",
+    "Carlo Gaetano",
+    "Fabio Martelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2092939426",
+   "doi": "10.1093/nar/gks995",
+   "title": "MiR-210 disturbs mitotic progression through regulating a group of mitosis-related genes",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jie He",
+    "Jiangbin Wu",
+    "Naihan Xu",
+    "Weidong Xie",
+    "Mengnan Li",
+    "Jianna Li",
+    "Yu‐Yang Jiang",
+    "Burton B. Yang",
+    "Yaou Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2114738455",
+   "doi": "10.1091/mbc.e14-03-0837",
+   "title": "Kinetochore genes are coordinately up-regulated in human tumors as part of a FoxM1-related cell division program",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Prathapan Thiru",
+    "David M. Kern",
+    "Kara L. McKinley",
+    "Julie K. Monda",
+    "Florencia Rago",
+    "Kuan-Chung Su",
+    "Tonia K. Tsinman",
+    "Defne Yarar",
+    "George W. Bell",
+    "Iain M. Cheeseman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3100457467",
+   "doi": "10.1038/s41419-020-03150-0",
+   "title": "The HIF1α/HIF2α-miR210-3p network regulates glioblastoma cell proliferation, dedifferentiation and chemoresistance through EGF under hypoxic conditions",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Pan Wang",
+    "Qian Yan",
+    "Bin Liao",
+    "Lu Zhao",
+    "Shuanglong Xiong",
+    "Junwei Wang",
+    "Dewei Zou",
+    "Jinyu Pan",
+    "Liangqi Wu",
+    "Yangmin Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2002435345",
+   "doi": "10.1158/0008-5472.can-12-1991",
+   "title": "Identification of FoxM1/Bub1b Signaling Pathway as a Required Component for Growth and Survival of Rhabdomyosarcoma",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xiaolin Wan",
+    "Choh L. Yeung",
+    "Su Young Kim",
+    "J. Gregory Dolan",
+    "Vu N. Ngo",
+    "Sandra Sczerba Burkett",
+    "Javed Iqbal Khan",
+    "Louis M. Staudt",
+    "Lee J. Helman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2097785842",
+   "doi": "10.1210/jc.2012-2410",
+   "title": "Identification of a Signaling Axis HIF-1α/MicroRNA-210/ISCU Independent of SDH Mutation That Defines a Subgroup of Head and Neck Paragangliomas",
+   "year": 2012,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Anna Merlo",
+    "Sandra Bernaldo de Quirós Fernández",
+    "Pablo Secades",
+    "Iriana Zambrano",
+    "Milagros Balbín",
+    "Aurora Astudillo",
+    "Bartolomé Scola",
+    "Miguel Arístegui",
+    "Carlos M. Suarez",
+    "María‐Dolores Chiara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2917933754",
+   "doi": "10.1016/j.biopha.2019.108608",
+   "title": "Downregulation of RGMA by HIF-1A/miR-210-3p axis promotes cell proliferation in oral squamous cell carcinoma",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yingjuan June Lu",
+    "Yingru Li",
+    "Zhangsong Wang",
+    "Shule Xie",
+    "Qing Wang",
+    "Xinyuan Lei",
+    "Yi Ruan",
+    "Jinsong Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2063730216",
+   "doi": "10.1016/j.jocn.2013.06.024",
+   "title": "MicroRNA-210 overexpression predicts poorer prognosis in glioma patients",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Niansheng Lai",
+    "Qingsheng Dong",
+    "Hao Ding",
+    "Zengli Miao",
+    "Yuchang Lin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3170948575",
+   "doi": "10.2147/ott.s288788",
+   "title": "miR-210-3p Promotes Lung Cancer Development and Progression by Modulating USF1 and PCGF3",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qian Chen",
+    "Hongyu Zhang",
+    "Jianyin Zhang",
+    "Le Shen",
+    "Jing Yang",
+    "Yan Wang",
+    "JinXiu Ma",
+    "Bing Zhuan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2093909182",
+   "doi": "10.3389/fphar.2012.00134",
+   "title": "On the Pro-Metastatic Stress Response to Cancer Therapies: Evidence for a Positive Co-Operation between TIMP-1, HIF-1α, and miR-210",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Haissi Cui",
+    "Sébastien Grosso",
+    "Florian Schelter",
+    "Bernard P. Mari",
+    "Achim Krüger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911054316",
+   "doi": "10.1002/jcp.28093",
+   "title": "miR‐210 promotes lung adenocarcinoma proliferation, migration, and invasion by targeting lysyl oxidase‐like 4",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Songping Xie",
+    "Gaoli Liu",
+    "Jie Huang",
+    "Haibo Hu",
+    "Wanli Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2577553064",
+   "doi": "10.18632/oncotarget.14629",
+   "title": "Clinically relevant HIF-1α-dependent metabolic reprogramming in oropharyngeal squamous cell carcinomas includes coordinated activation of CAIX and the miR-210/ISCU signaling axis, but not MCT1 and MCT4 upregulation",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Inés Sáenz‐de‐Santa‐María",
+    "Cristóbal Bernardo‐Castiñeira",
+    "Pablo Secades",
+    "Sandra Bernaldo de Quirós Fernández",
+    "Juan Pablo Rodrigo",
+    "Aurora Astudillo",
+    "María‐Dolores Chiara"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2401860366",
+   "doi": "10.3748/wjg.v21.i46.13030",
+   "title": "Up-regulation of microRNA-210 inhibits proliferation of hepatocellular carcinoma cells by targeting YES1",
+   "year": 2015,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Weiqi Tan",
+    "Seng Gee Lim",
+    "Theresa May Chin Tan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4283018632",
+   "doi": "10.3390/cancers14122986",
+   "title": "Differential HIF2α Protein Expression in Human Carotid Body and Adrenal Medulla under Physiologic and Tumorigenic Conditions",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lucía Celada",
+    "Tamara Cubiella",
+    "Jaime San‐Juan‐Guardado",
+    "Andrés San José Martínez",
+    "Nuria Valdés",
+    "Paula Jiménez‐Fonseca",
+    "Ignacio Díaz",
+    "José M. Enguita",
+    "Aurora Astudillo",
+    "Enol Álvarez-González"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2971163727",
+   "doi": "10.1002/mc.23107",
+   "title": "miR‐210‐3p mediates metabolic adaptation and sustains DNA damage repair of resistant colon cancer cells to treatment with 5‐fluorouracil",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Erica Pranzini",
+    "Angela Leo",
+    "Elena Rapizzi",
+    "Matteo Ramazzotti",
+    "Francesca Magherini",
+    "Lisa Giovannelli",
+    "Anna Caselli",
+    "Paolo Cirri",
+    "Maria Letizia Taddei",
+    "Paolo De Paoli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2189342472",
+   "doi": "",
+   "title": "Prognostic role of microRNA-210 in various carcinomas: a meta-analysis.",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Xue‐Jiao Xie",
+    "Wenhong Wu",
+    "Ludong Liang",
+    "Shuai Han",
+    "Ting Chen",
+    "Shang-Ling Pan",
+    "Meijuan Xue",
+    "Shikang Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3023889570",
+   "doi": "10.1007/s11064-020-03043-w",
+   "title": "MiR-210-3p Inhibits Proliferation and Migration of C6 Cells by Targeting Iscu",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hui He",
+    "Juan Liu",
+    "Wen Li",
+    "Xiang Yao",
+    "Qiqi Ren",
+    "Beilei Shen",
+    "Cheng Xue",
+    "Linqing Zou",
+    "Heyan Zhao",
+    "Jianbing Qin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4360826156",
+   "doi": "10.1038/s41580-023-00593-z",
+   "title": "Principles and dynamics of spindle assembly checkpoint signalling",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew D. McAinsh",
+    "Geert J.P.L. Kops"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414920130",
+   "doi": "10.1111/bph.70215",
+   "title": "Pathway‐level mutational signatures predict breast cancer outcomes and reveal therapeutic targets",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Máté Posta",
+    "Balázs Győrffy"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4415323484",
+   "doi": "10.1056/nejmoa2504964",
+   "title": "Belzutifan for Advanced Pheochromocytoma or Paraganglioma",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Camilo Jiménez",
+    "Mikkel Andreassen",
+    "Alice Durand",
+    "Sophie Moog",
+    "Andrew Hendifar",
+    "Staffan Welin",
+    "Francesca Spada",
+    "Rohini Sharma",
+    "Edward M. Wolin",
+    "Joseph D. Ruether"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391176496",
+   "doi": "10.32604/or.2024.047524",
+   "title": "CircMYBL2 facilitates hepatocellular carcinoma progression by regulating E2F1 expression",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jun‐Zhe Yi",
+    "Binbin Li",
+    "Xiaomin Yin",
+    "Lingrui Liu",
+    "Cailu Song",
+    "YING ZHAO",
+    "Manbo Cai",
+    "Hailin Tang",
+    "Dong Chen",
+    "Ning Lyu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4309107095",
+   "doi": "10.1016/j.celrep.2022.111652",
+   "title": "Pan-cancer analysis of tissue and single-cell HIF-pathway activation using a conserved gene signature",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Olivia Lombardi",
+    "Ran Li",
+    "Silvia Halim",
+    "Hani Choudhry",
+    "Peter John Ratcliffe",
+    "David Robert Mole"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310013503",
+   "doi": "10.1016/j.prp.2022.154244",
+   "title": "A review on the role of miR-210 in human disorders",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Sheyda Khalilian",
+    "Atefeh Bijanvand",
+    "Hamid Abedinlou",
+    "Soudeh Ghafouri‐Fard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409526547",
+   "doi": "10.3390/cimb47040286",
+   "title": "FGFRL1: Structure, Molecular Function, and Involvement in Human Disease",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lina Guan",
+    "Li Feng",
+    "Chaoli Wang",
+    "Yong-En Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417516028",
+   "doi": "10.1016/j.jare.2025.12.023",
+   "title": "Gymconopin C exhibits anti-non-small cell lung cancer effect by regulating miR-6777-5p/ADRB2 pathway to promote mitophagy",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xue Li",
+    "Mingyu Han",
+    "Limei Zhang",
+    "Xiaofang Xie",
+    "Chenying Li",
+    "Heng Zhang",
+    "Junsha An",
+    "Jianning Yang",
+    "Shuang Pu",
+    "Yue Duan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4310047294",
+   "doi": "10.1155/2022/7752277",
+   "title": "Hypoxia-Induced miR-210 Promotes Endothelial Cell Permeability and Angiogenesis via Exosomes in Pancreatic Ductal Adenocarcinoma",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Guo Wu",
+    "Xiaojie Ding",
+    "Gang Quan",
+    "Jianwei Xiong",
+    "Qiang Li",
+    "Zhonghu Li",
+    "Yaqin Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4402598301",
+   "doi": "10.3390/cancers16183191",
+   "title": "FOXM1 Transcriptionally Co-Upregulates Centrosome Amplification and Clustering Genes and Is a Biomarker for Poor Prognosis in Androgen Receptor-Low Triple-Negative Breast Cancer",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Padmashree C.G. Rida",
+    "Sophia Baker",
+    "Adam Saidykhan",
+    "Isabelle Bown",
+    "Nikita Jinna"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392716215",
+   "doi": "10.1016/j.ygeno.2024.110820",
+   "title": "miR-210 promotes immune- and suppresses oocyte meiosis-related genes in the zebrafish ovarian cells",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Tosca A. van Gelderen",
+    "Laia Ribas"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4303982799",
+   "doi": "10.1007/s10517-022-05605-0",
+   "title": "Hypoxia Modulates Melanoma Cells Proliferation and Apoptosis via miRNA-210/ISCU/ROS Signaling",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "D. Suwei",
+    "L. Zhen",
+    "L. Zhimin",
+    "L. Mei",
+    "K. Jianping",
+    "Zhuohui Peng",
+    "X. Yanbin",
+    "Meida Xiang"
+   ]
+  }
+ ]
+}

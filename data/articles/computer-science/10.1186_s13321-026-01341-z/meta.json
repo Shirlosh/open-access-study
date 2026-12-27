@@ -1,0 +1,2082 @@
+{
+ "doi": "10.1186/s13321-026-01341-z",
+ "key": "10.1186_s13321-026-01341-z",
+ "field": "computer-science",
+ "journal": "Journal of Cheminformatics",
+ "title": "ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models",
+ "publication_date": "2026-11-27",
+ "authors": [
+  "Taeung Song",
+  "Jeong Tae Lee",
+  "Jonghwan Choi"
+ ],
+ "openalex_id": "https://openalex.org/W7240259992",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13816001",
+ "words": 11762,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Mak K-K, Wong Y-H, Pichika MR (2024) Artificial intelligence in drug discovery and development. In: Drug discovery and evaluation: safety and pharmacokinetic assays, pp 1461–1498",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. Wang D, Jin J, Shi G, Bao J, Wang Z, Li S, Pan P, Li D, Kang Y, Hou T (2025) Admet evaluation in drug discovery: 21. Application and industrial validation of machine learning algorithms for CACO-2 permeability prediction. J Cheminform 17(1):1–14",
+   "doi": ""
+  },
+  {
+   "id": "CR3",
+   "text": "3. Capecchi A, Probst D, Reymond J-L (2020) One molecular fingerprint to rule them all: drugs, biomolecules, and the metabolome. J Cheminform 12(1):43",
+   "doi": ""
+  },
+  {
+   "id": "CR4",
+   "text": "4. Weininger D (1988) Smiles, a chemical language and information system. 1. Introduction to methodology and encoding rules. J Chem Inf Comput Sci 28(1):31–36",
+   "doi": ""
+  },
+  {
+   "id": "CR5",
+   "text": "5. Krenn M, Ai Q, Barthel S, Carson N, Frei A, Frey NC, Friederich P, Gaudin T, Gayle AA, Jablonka KM (2022) Selfies and the future of molecular string representations. Patterns (Amst) 3(10):1",
+   "doi": ""
+  },
+  {
+   "id": "CR6",
+   "text": "6. Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754",
+   "doi": ""
+  },
+  {
+   "id": "CR7",
+   "text": "7. James C, Weininger D, Delany J (1995) Daylight theory manual. Daylight Chemical Information Systems Inc., Irvine",
+   "doi": ""
+  },
+  {
+   "id": "CR8",
+   "text": "8. Zhou H, Skolnick J (2024) Utility of the Morgan fingerprint in structure-based virtual ligand screening. J Phys Chem B 128(22):5363–5370",
+   "doi": ""
+  },
+  {
+   "id": "CR9",
+   "text": "9. Fuadah YN, Pramudito MA, Firdaus L, Vanheusden FJ, Lim KM (2024) QSAR classification modeling using machine learning with a consensus-based approach for multivariate chemical hazard end points. ACS Omega 9(51):50796–50808",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. Xu Z, Wang S, Zhu F, Huang J (2017) Seq2seq fingerprint: an unsupervised deep molecular embedding for drug discovery. In: Proceedings of the 8th ACM international conference on bioinformatics, computational biology, and health informatics, pp 285–294",
+   "doi": ""
+  },
+  {
+   "id": "CR11",
+   "text": "11. Zhang X, Wang S, Zhu F, Xu Z, Wang Y, Huang J (2018) Seq3seq fingerprint: towards end-to-end semi-supervised deep drug discovery. In: Proceedings of the 2018 ACM international conference on bioinformatics, computational biology, and health informatics, pp 404–413",
+   "doi": ""
+  },
+  {
+   "id": "CR12",
+   "text": "12. Kim S, Tariq S, Heo S, Yoo C (2024) Interpretable attention-based multi-encoder transformer based QSPR model for assessing toxicity and environmental impact of chemicals. Chemosphere 350:141086",
+   "doi": ""
+  },
+  {
+   "id": "CR13",
+   "text": "13. Luong K-D, Singh A (2024) Application of transformers in cheminformatics. J Chem Inf Model 64(11):4392–4409",
+   "doi": ""
+  },
+  {
+   "id": "CR14",
+   "text": "14. Chaves JMZ, Wang E, Tu T, Vaishnav ED, Lee B, Mahdavi SS, Semturs C, Fleet D, Natarajan V, Azizi S (2024) Tx-llm: a large language model for therapeutics. Preprint arXiv:2406.06316",
+   "doi": ""
+  },
+  {
+   "id": "CR15",
+   "text": "15. Chakraborty C, Bhattacharya M, Pal S, Chatterjee S, Das A, Lee S-S (2025) AI-enabled language models (LMS) to large language models (LLMS) and multimodal large language models (MLLMS) in drug discovery and development. J Adv Res 2025:1",
+   "doi": ""
+  },
+  {
+   "id": "CR16",
+   "text": "16. Sadeghi S, Bui A, Forooghi A, Lu J, Ngom A (2024) Can large language models understand molecules? BMC Bioinformatics 25(1):225",
+   "doi": ""
+  },
+  {
+   "id": "CR17",
+   "text": "17. Wei J, Bosma M, Zhao VY, Guu K, Yu AW, Lester B, Du N, Dai AM, Le QV (2021) Finetuned language models are zero-shot learners. Preprint arXiv:2109.01652",
+   "doi": ""
+  },
+  {
+   "id": "CR18",
+   "text": "18. Myint K-Z, Wang L, Tong Q, Xie X-Q (2012) Molecular fingerprint-based artificial neural networks QSAR for ligand biological activity predictions. Mol Pharm 9(10):2912–2923",
+   "doi": ""
+  },
+  {
+   "id": "CR19",
+   "text": "19. Srisongkram T, Khamtang P, Weerapreeyakul N (2023) Prediction of KRASG12C inhibitors using conjoint fingerprint and machine learning-based QSAR models. J Mol Graph Model 122:108466",
+   "doi": ""
+  },
+  {
+   "id": "CR20",
+   "text": "20. Orosz Á, Héberger K, Rácz A (2022) Comparison of descriptor-and fingerprint sets in machine learning models for ADME-Tox targets. Front Chem 10:852893",
+   "doi": ""
+  },
+  {
+   "id": "CR21",
+   "text": "21. Kearnes S, McCloskey K, Berndl M, Pande V, Riley P (2016) Molecular graph convolutions: moving beyond fingerprints. J Comput Aided Mol Des 30:595–608",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Venkatraman V, Gaiser J, Demekas D, Roy A, Xiong R, Wheeler TJ (2024) Do molecular fingerprints identify diverse active drugs in large-scale virtual screening?(no). Pharmaceuticals 17(8):992",
+   "doi": ""
+  },
+  {
+   "id": "CR23",
+   "text": "23. Mswahili ME, Jeong Y-S (2024) Transformer-based models for chemical smiles representation: a comprehensive literature review. Heliyon 10:1",
+   "doi": ""
+  },
+  {
+   "id": "CR24",
+   "text": "24. Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser Ł, Polosukhin I (2017) Attention is all you need. Adv Neural Inform Process Syst 30:1",
+   "doi": ""
+  },
+  {
+   "id": "CR25",
+   "text": "25. Kim H, Lee J, Ahn S, Lee JR (2021) A merged molecular representation learning for molecular properties prediction with a web-based service. Sci Rep 11(1):11028",
+   "doi": ""
+  },
+  {
+   "id": "CR26",
+   "text": "26. Landrum G (2013) Rdkit documentation. Release 1(1–79):4",
+   "doi": ""
+  },
+  {
+   "id": "CR27",
+   "text": "27. Moriwaki H, Tian Y-S, Kawashita N, Takagi T (2018) Mordred: a molecular descriptor calculator. J Cheminform 10(1):4",
+   "doi": ""
+  },
+  {
+   "id": "CR28",
+   "text": "28. Brown T, Mann B, Ryder N, Subbiah M, Kaplan JD, Dhariwal P, Neelakantan A, Shyam P, Sastry G, Askell A (2020) Language models are few-shot learners. Adv Neural Inf Process Syst 33:1877–1901",
+   "doi": ""
+  },
+  {
+   "id": "CR29",
+   "text": "29. Jacobs R, Polak MP, Schultz LE, Mahdavi H, Honavar V, Morgan D (2024) Regression with large language models for materials and molecular property prediction. Preprint arXiv:2409.06080",
+   "doi": ""
+  },
+  {
+   "id": "CR30",
+   "text": "30. Lin X, Liu Q, Xiang H, Zeng D, Zeng X (2025) Enhancing chemical reaction and retrosynthesis prediction with large language model and dual-task learning. Preprint arXiv:2505.02639",
+   "doi": ""
+  },
+  {
+   "id": "CR31",
+   "text": "31. Ishida S, Sato T, Honma T, Terayama K (2025) Large language models open new way of AI-assisted molecule design for chemists. J Cheminform 17(1):36",
+   "doi": ""
+  },
+  {
+   "id": "CR32",
+   "text": "32. Vangala SR, Krishnan SR, Bung N, Nandagopal D, Ramasamy G, Kumar S, Sankaran S, Srinivasan R, Roy A (2024) Suitability of large language models for extraction of high-quality chemical reaction dataset from patent literature. J Cheminform 16(1):131",
+   "doi": ""
+  },
+  {
+   "id": "CR33",
+   "text": "33. Bran M, Cox A, Schilter S, Baldassari O, White C, Schwaller ADP (2024) Augmenting large language models with chemistry tools. Nat Mach Intel 6(5):525–535",
+   "doi": ""
+  },
+  {
+   "id": "CR34",
+   "text": "34. Zhao Z, Ma D, Chen L, Sun L, Li Z, Xia Y, Chen B, Xu H, Zhu Z, Zhu S, et al (2024) CHEMDFM: a large language foundation model for chemistry. Preprint arXiv:2401.14818",
+   "doi": ""
+  },
+  {
+   "id": "CR35",
+   "text": "35. Zhang D, Liu W, Tan Q, Chen J, Yan H, Yan Y, Li J, Huang W, Yue X, Ouyang W, Zhou D, Zhang S, Su M, Zhong HS, Li Y (2024) ChemLLM: a chemical large language model. Preprint arXiv:2402.06852",
+   "doi": ""
+  },
+  {
+   "id": "CR36",
+   "text": "36. Jiang D, Liu Y, Liu S, Zhao J, Zhang H, Gao Z, Zhang X, Li J, Xiong H (2023) From clip to DINO: visual encoders shout in multi-modal large language models. Preprint arXiv:2310.08825",
+   "doi": ""
+  },
+  {
+   "id": "CR37",
+   "text": "37. Grattafiori A, Dubey A, Jauhri A, Pandey A, Kadian A, Al-Dahle A, Letman A, Mathur A, Schelten A, Vaughan A (2024) The llama 3 herd of models. Preprint arXiv:2407.21783",
+   "doi": ""
+  },
+  {
+   "id": "CR38",
+   "text": "38. Zhang W, Wang Q, Kong X, Xiong J, Ni S, Cao D, Niu B, Chen M, Li Y, Zhang R (2024) Fine-tuning large language models for chemical text mining. Chem Sci 15(27):10600–10611",
+   "doi": ""
+  },
+  {
+   "id": "CR39",
+   "text": "39. Chithrananda S, Grand G, Ramsundar B (2020) Chemberta: large-scale self-supervised pretraining for molecular property prediction. Preprint arXiv:2010.09885",
+   "doi": ""
+  },
+  {
+   "id": "CR40",
+   "text": "40. Ross J, Belgodere B, Chenthamarakshan V, Padhi I, Mroueh Y, Das P (2022) Large-scale chemical language representations capture molecular structure and properties. Nat Mach Intel 4(12):1256–1264",
+   "doi": ""
+  },
+  {
+   "id": "CR41",
+   "text": "41. Sahoo P, Singh AK, Saha S, Jain V, Mondal S, Chadha A (2024) A systematic survey of prompt engineering in large language models: techniques and applications. Preprint arXiv:2402.07927",
+   "doi": ""
+  },
+  {
+   "id": "CR42",
+   "text": "42. Jablonka KM, Schwaller P, Ortega-Guerrero A, Smit B (2024) Leveraging large language models for predictive chemistry. Nat Mach Intell 6(2):161–169",
+   "doi": ""
+  },
+  {
+   "id": "CR43",
+   "text": "43. Liu H, Yin H, Luo Z, Wang X (2025) Integrating chemistry knowledge in large language models via prompt engineering. Synth Syst Biotechnol 10(1):23–38",
+   "doi": ""
+  },
+  {
+   "id": "CR44",
+   "text": "44. Agarwal S, Ahmad L, Ai J, Altman S, Applebaum A, Arbus E, Arora RK, Bai Y, Baker B, Bao H et al (2025) gpt-oss-120b & gpt-oss-20b model card. Preprint arXiv:2508.10925",
+   "doi": ""
+  },
+  {
+   "id": "CR45",
+   "text": "45. Hadi MU, Qureshi R, Shah A, Irfan M, Zafar A, Shaikh MB, Akhtar N, Wu J, Mirjalili S (2023) Large language models: a comprehensive survey of its applications, challenges, limitations, and future prospects. Authorea Preprints 1(3):1–26",
+   "doi": ""
+  },
+  {
+   "id": "CR46",
+   "text": "46. Mobley DL, Guthrie JP (2014) FREESOLV: a database of experimental and calculated hydration free energies, with input files. J Comput Aided Mol Des 28:711–720",
+   "doi": ""
+  },
+  {
+   "id": "CR47",
+   "text": "47. Delaney JS (2004) ESOL: estimating aqueous solubility directly from molecular structure. J Chem Inf Comput Sci 44(3):1000–1005",
+   "doi": ""
+  },
+  {
+   "id": "CR48",
+   "text": "48. Wu Z, Ramsundar B, Feinberg EN, Gomes J, Geniesse C, Pappu AS, Leswing K, Pande V (2018) Moleculenet: a benchmark for molecular machine learning. Chem Sci 9(2):513–530",
+   "doi": ""
+  },
+  {
+   "id": "CR49",
+   "text": "49. Huang K, Fu T, Gao W, Zhao Y, Roohani Y, Leskovec J, Coley CW, Xiao C, Sun J, Zitnik M (2021) Therapeutics data commons: Machine learning datasets and tasks for drug discovery and development. Preprint arXiv:2102.09548",
+   "doi": ""
+  },
+  {
+   "id": "CR50",
+   "text": "50. Ramsundar B, Eastman P, Walters P, Pande V (2019) Deep learning for the life sciences: applying deep learning to genomics, microscopy, drug discovery, and more. O’Reilly Media, Sebastopol, CA",
+   "doi": ""
+  },
+  {
+   "id": "CR51",
+   "text": "51. Abdin M, Aneja J, Behl H, Bubeck S, Eldan R, Gunasekar S, Harrison M, Hewett RJ, Javaheripi M, Kauffmann P (2024) Phi-4 technical report. Preprint arXiv:2412.08905",
+   "doi": ""
+  },
+  {
+   "id": "CR52",
+   "text": "52. Team G, Kamath A, Ferret J, Pathak S, Vieillard N, Merhej R, Perrin S, Matejovicova T, Ramé A, Rivière M (2025) Gemma 3 technical report. Preprint arXiv:2503.19786",
+   "doi": ""
+  },
+  {
+   "id": "CR53",
+   "text": "53. Yang A, Yang B, Zhang B, Hui B, Zheng B, Yu B, Li C, Liu D, Huang F, Wei H et al (2024) Qwen2. 5 technical report. Preprint arXiv:2412.15115",
+   "doi": ""
+  },
+  {
+   "id": "CR54",
+   "text": "54. Team GV, Karlinsky L, Arbelle A, Daniels A, Nassar A, Alfassi A, Wu B, Schwartz E, Joshi D, Kondic J (2025) Granite vision: a lightweight, open-source multimodal model for enterprise intelligence. Preprint arXiv:2502.09927",
+   "doi": ""
+  },
+  {
+   "id": "CR55",
+   "text": "55. Dubey A, Jauhri A, Pandey A, Kadian A, Al-Dahle A, Letman A, Mathur A, Schelten A, Yang A, Fan A (2024) The llama 3 herd of models. Preprint arXiv:2407.21783",
+   "doi": ""
+  },
+  {
+   "id": "CR56",
+   "text": "56. Dang J, Singh S, D’souza D, Ahmadian A, Salamanca A, Smith M, Peppin A, Hong S, Govindassamy M, Zhao T (2024) AYA expanse: combining research breakthroughs for a new multilingual frontier. Preprint arXiv:2412.04261",
+   "doi": ""
+  },
+  {
+   "id": "CR57",
+   "text": "57. Research L, Bae K, Choi E, Choi K, Choi SJ, Choi Y, Hong S, Hwang J, Jeon H, Jeon K, et al (2025) Exaone deep: reasoning enhanced language models. Preprint arXiv:2503.12524",
+   "doi": ""
+  },
+  {
+   "id": "CR58",
+   "text": "58. Guha E, Marten R, Keh S, Raoof N, Smyrnis G, Bansal H, Nezhurina M, Mercat J, Vu T, Sprague Z (2025) Openthoughts: data recipes for reasoning models. Preprint arXiv:2506.04178",
+   "doi": ""
+  },
+  {
+   "id": "CR59",
+   "text": "59. Almazrouei E, Alobeidli H, Alshamsi A, Cappelli A, Cojocaru R, Debbah M, Goffinet É, Hesslow, D., Launay, J., Malartic, Q., et al (2023) The falcon series of open language models. Preprint arXiv:2311.16867",
+   "doi": ""
+  },
+  {
+   "id": "CR60",
+   "text": "60. Jiang F (2024) Identifying and mitigating vulnerabilities in LLM-integrated applications. Master’s thesis. University of Washington",
+   "doi": ""
+  },
+  {
+   "id": "CR61",
+   "text": "61. Wang G, Cheng S, Zhan X, Li, X, Song S, Liu Y (2023) Openchat: advancing open-source language models with mixed-quality data. Preprint arXiv:2309.11235",
+   "doi": ""
+  },
+  {
+   "id": "CR62",
+   "text": "62. Wolf T, Debut L, Sanh V, Chaumond J, Delangue C, Moi A, Cistac P, Rault T, Louf R, Funtowicz M (2019) Huggingface’s transformers: state-of-the-art natural language processing. Preprint arXiv:1910.03771",
+   "doi": ""
+  },
+  {
+   "id": "CR63",
+   "text": "63. Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, Killeen T, Lin Z, Gimelshein N, Antiga L (2019) Pytorch: an imperative style, high-performance deep learning library. Adv Neural Inf Process Syst 32:1",
+   "doi": ""
+  },
+  {
+   "id": "CR64",
+   "text": "64. Fabian P (2011) Scikit-learn: machine learning in python. J Mach Learn Res 12:2825",
+   "doi": ""
+  },
+  {
+   "id": "CR65",
+   "text": "65. Bemis GW, Murcko MA (1996) The properties of known drugs 1 Molecular frameworks. J Med Chem 39(15):2887–2893",
+   "doi": ""
+  },
+  {
+   "id": "CR66",
+   "text": "66. Jow H, Sprung J, Ritchie L, Rollstin J, Chanin D (1990) Melcor accident consequence code system (MACCS). Technical report. Nuclear Regulatory Commission, Washington, DC (USA). Div. of Systems..",
+   "doi": ""
+  },
+  {
+   "id": "CR67",
+   "text": "67. Carhart RE, Smith DH, Venkataraghavan R (1985) Atom pairs as molecular features in structure–activity studies: definition and applications. J Chem Inf Comput Sci 25(2):64–73",
+   "doi": ""
+  },
+  {
+   "id": "CR68",
+   "text": "68. Nilakantan R, Bauman N, Dixon JS, Venkataraghavan R (1987) Topological torsion: a new molecular descriptor for SAR applications. Comparison with other descriptors. J Chem Inf Comput Sci 27(2):82–85",
+   "doi": ""
+  },
+  {
+   "id": "CR69",
+   "text": "69. Yang K, Swanson K, Jin W, Coley C, Eiden P, Gao H, Guzman-Perez A, Hopper T, Kelley B, Mathea M (2019) Analyzing learned molecular representations for property prediction. J Chem Inf Model 59(8):3370",
+   "doi": ""
+  },
+  {
+   "id": "CR70",
+   "text": "70. Xiong Z, Wang D, Liu X, Zhong F, Wan X, Li X, Li Z, Luo X, Chen K, Jiang H (2020) Pushing the boundaries of molecular representation for drug discovery with the graph attention mechanism. J Med Chem 63(16):8749–8760",
+   "doi": ""
+  },
+  {
+   "id": "CR71",
+   "text": "71. Lipinski CA, Lombardo F, Dominy BW, Feeney PJ (1997) Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. Adv Drug Deliv Rev 23(1–3):3–25",
+   "doi": ""
+  },
+  {
+   "id": "CR72",
+   "text": "72. Veber DF, Johnson SR, Cheng H-Y, Smith BR, Ward KW, Kopple KD (2002) Molecular properties that influence the oral bioavailability of drug candidates. J Med Chem 45(12):2615–2623",
+   "doi": ""
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "1341_CR1",
+   "doi": "10.1007/978-3-031-35529-5_92",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Mak K-K, Wong Y-H, Pichika MR (2024) Artificial intelligence in drug discovery and development. In: Drug discovery and evaluation: safety and pharmacokinetic assays, pp 1461–1498"
+  },
+  {
+   "n": 2,
+   "key": "1341_CR2",
+   "doi": "10.1186/s13321-025-00947-z",
+   "author": "D Wang",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Wang D, Jin J, Shi G, Bao J, Wang Z, Li S, Pan P, Li D, Kang Y, Hou T (2025) Admet evaluation in drug discovery: 21. Application and industrial validation of machine learning algorithms for CACO-2 permeability prediction. J Cheminform 17(1):1–14"
+  },
+  {
+   "n": 3,
+   "key": "1341_CR3",
+   "doi": "10.1186/s13321-020-00445-4",
+   "author": "A Capecchi",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Capecchi A, Probst D, Reymond J-L (2020) One molecular fingerprint to rule them all: drugs, biomolecules, and the metabolome. J Cheminform 12(1):43"
+  },
+  {
+   "n": 4,
+   "key": "1341_CR4",
+   "doi": "10.1021/ci00057a005",
+   "author": "D Weininger",
+   "year": "1988",
+   "title": "",
+   "unstructured": "Weininger D (1988) Smiles, a chemical language and information system. 1. Introduction to methodology and encoding rules. J Chem Inf Comput Sci 28(1):31–36"
+  },
+  {
+   "n": 5,
+   "key": "1341_CR5",
+   "doi": "",
+   "author": "M Krenn",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Krenn M, Ai Q, Barthel S, Carson N, Frei A, Frey NC, Friederich P, Gaudin T, Gayle AA, Jablonka KM (2022) Selfies and the future of molecular string representations. Patterns (Amst) 3(10):1"
+  },
+  {
+   "n": 6,
+   "key": "1341_CR6",
+   "doi": "10.1021/ci100050t",
+   "author": "D Rogers",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Rogers D, Hahn M (2010) Extended-connectivity fingerprints. J Chem Inf Model 50(5):742–754"
+  },
+  {
+   "n": 7,
+   "key": "1341_CR7",
+   "doi": "",
+   "author": "C James",
+   "year": "1995",
+   "title": "Daylight theory manual",
+   "unstructured": "James C, Weininger D, Delany J (1995) Daylight theory manual. Daylight Chemical Information Systems Inc., Irvine"
+  },
+  {
+   "n": 8,
+   "key": "1341_CR8",
+   "doi": "10.1021/acs.jpcb.4c01875",
+   "author": "H Zhou",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhou H, Skolnick J (2024) Utility of the Morgan fingerprint in structure-based virtual ligand screening. J Phys Chem B 128(22):5363–5370"
+  },
+  {
+   "n": 9,
+   "key": "1341_CR9",
+   "doi": "10.1021/acsomega.4c09356",
+   "author": "YN Fuadah",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Fuadah YN, Pramudito MA, Firdaus L, Vanheusden FJ, Lim KM (2024) QSAR classification modeling using machine learning with a consensus-based approach for multivariate chemical hazard end points. ACS Omega 9(51):50796–50808"
+  },
+  {
+   "n": 10,
+   "key": "1341_CR10",
+   "doi": "10.1145/3107411.3107424",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Xu Z, Wang S, Zhu F, Huang J (2017) Seq2seq fingerprint: an unsupervised deep molecular embedding for drug discovery. In: Proceedings of the 8th ACM international conference on bioinformatics, computational biology, and health informatics, pp 285–294"
+  },
+  {
+   "n": 11,
+   "key": "1341_CR11",
+   "doi": "10.1145/3233547.3233548",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang X, Wang S, Zhu F, Xu Z, Wang Y, Huang J (2018) Seq3seq fingerprint: towards end-to-end semi-supervised deep drug discovery. In: Proceedings of the 2018 ACM international conference on bioinformatics, computational biology, and health informatics, pp 404–413"
+  },
+  {
+   "n": 12,
+   "key": "1341_CR12",
+   "doi": "10.1016/j.chemosphere.2023.141086",
+   "author": "S Kim",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Kim S, Tariq S, Heo S, Yoo C (2024) Interpretable attention-based multi-encoder transformer based QSPR model for assessing toxicity and environmental impact of chemicals. Chemosphere 350:141086"
+  },
+  {
+   "n": 13,
+   "key": "1341_CR13",
+   "doi": "10.1021/acs.jcim.3c02070",
+   "author": "K-D Luong",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Luong K-D, Singh A (2024) Application of transformers in cheminformatics. J Chem Inf Model 64(11):4392–4409"
+  },
+  {
+   "n": 14,
+   "key": "1341_CR14",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chaves JMZ, Wang E, Tu T, Vaishnav ED, Lee B, Mahdavi SS, Semturs C, Fleet D, Natarajan V, Azizi S (2024) Tx-llm: a large language model for therapeutics. Preprint arXiv:2406.06316"
+  },
+  {
+   "n": 15,
+   "key": "1341_CR15",
+   "doi": "",
+   "author": "C Chakraborty",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Chakraborty C, Bhattacharya M, Pal S, Chatterjee S, Das A, Lee S-S (2025) AI-enabled language models (LMS) to large language models (LLMS) and multimodal large language models (MLLMS) in drug discovery and development. J Adv Res 2025:1"
+  },
+  {
+   "n": 16,
+   "key": "1341_CR16",
+   "doi": "10.1186/s12859-024-05847-x",
+   "author": "S Sadeghi",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Sadeghi S, Bui A, Forooghi A, Lu J, Ngom A (2024) Can large language models understand molecules? BMC Bioinformatics 25(1):225"
+  },
+  {
+   "n": 17,
+   "key": "1341_CR17",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wei J, Bosma M, Zhao VY, Guu K, Yu AW, Lester B, Du N, Dai AM, Le QV (2021) Finetuned language models are zero-shot learners. Preprint arXiv:2109.01652"
+  },
+  {
+   "n": 18,
+   "key": "1341_CR18",
+   "doi": "10.1021/mp300237z",
+   "author": "K-Z Myint",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Myint K-Z, Wang L, Tong Q, Xie X-Q (2012) Molecular fingerprint-based artificial neural networks QSAR for ligand biological activity predictions. Mol Pharm 9(10):2912–2923"
+  },
+  {
+   "n": 19,
+   "key": "1341_CR19",
+   "doi": "10.1016/j.jmgm.2023.108466",
+   "author": "T Srisongkram",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Srisongkram T, Khamtang P, Weerapreeyakul N (2023) Prediction of KRASG12C inhibitors using conjoint fingerprint and machine learning-based QSAR models. J Mol Graph Model 122:108466"
+  },
+  {
+   "n": 20,
+   "key": "1341_CR20",
+   "doi": "10.3389/fchem.2022.852893",
+   "author": "Á Orosz",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Orosz Á, Héberger K, Rácz A (2022) Comparison of descriptor-and fingerprint sets in machine learning models for ADME-Tox targets. Front Chem 10:852893"
+  },
+  {
+   "n": 21,
+   "key": "1341_CR21",
+   "doi": "10.1007/s10822-016-9938-8",
+   "author": "S Kearnes",
+   "year": "2016",
+   "title": "",
+   "unstructured": "Kearnes S, McCloskey K, Berndl M, Pande V, Riley P (2016) Molecular graph convolutions: moving beyond fingerprints. J Comput Aided Mol Des 30:595–608"
+  },
+  {
+   "n": 22,
+   "key": "1341_CR22",
+   "doi": "10.3390/ph17080992",
+   "author": "V Venkatraman",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Venkatraman V, Gaiser J, Demekas D, Roy A, Xiong R, Wheeler TJ (2024) Do molecular fingerprints identify diverse active drugs in large-scale virtual screening?(no). Pharmaceuticals 17(8):992"
+  },
+  {
+   "n": 23,
+   "key": "1341_CR23",
+   "doi": "10.1016/j.heliyon.2024.e39038",
+   "author": "ME Mswahili",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Mswahili ME, Jeong Y-S (2024) Transformer-based models for chemical smiles representation: a comprehensive literature review. Heliyon 10:1"
+  },
+  {
+   "n": 24,
+   "key": "1341_CR24",
+   "doi": "",
+   "author": "A Vaswani",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser Ł, Polosukhin I (2017) Attention is all you need. Adv Neural Inform Process Syst 30:1"
+  },
+  {
+   "n": 25,
+   "key": "1341_CR25",
+   "doi": "10.1038/s41598-021-90259-7",
+   "author": "H Kim",
+   "year": "2021",
+   "title": "",
+   "unstructured": "Kim H, Lee J, Ahn S, Lee JR (2021) A merged molecular representation learning for molecular properties prediction with a web-based service. Sci Rep 11(1):11028"
+  },
+  {
+   "n": 26,
+   "key": "1341_CR26",
+   "doi": "",
+   "author": "G Landrum",
+   "year": "2013",
+   "title": "",
+   "unstructured": "Landrum G (2013) Rdkit documentation. Release 1(1–79):4"
+  },
+  {
+   "n": 27,
+   "key": "1341_CR27",
+   "doi": "10.1186/s13321-018-0258-y",
+   "author": "H Moriwaki",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Moriwaki H, Tian Y-S, Kawashita N, Takagi T (2018) Mordred: a molecular descriptor calculator. J Cheminform 10(1):4"
+  },
+  {
+   "n": 28,
+   "key": "1341_CR28",
+   "doi": "",
+   "author": "T Brown",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Brown T, Mann B, Ryder N, Subbiah M, Kaplan JD, Dhariwal P, Neelakantan A, Shyam P, Sastry G, Askell A (2020) Language models are few-shot learners. Adv Neural Inf Process Syst 33:1877–1901"
+  },
+  {
+   "n": 29,
+   "key": "1341_CR29",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jacobs R, Polak MP, Schultz LE, Mahdavi H, Honavar V, Morgan D (2024) Regression with large language models for materials and molecular property prediction. Preprint arXiv:2409.06080"
+  },
+  {
+   "n": 30,
+   "key": "1341_CR30",
+   "doi": "10.24963/ijcai.2025/840",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lin X, Liu Q, Xiang H, Zeng D, Zeng X (2025) Enhancing chemical reaction and retrosynthesis prediction with large language model and dual-task learning. Preprint arXiv:2505.02639"
+  },
+  {
+   "n": 31,
+   "key": "1341_CR31",
+   "doi": "10.1186/s13321-025-00984-8",
+   "author": "S Ishida",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Ishida S, Sato T, Honma T, Terayama K (2025) Large language models open new way of AI-assisted molecule design for chemists. J Cheminform 17(1):36"
+  },
+  {
+   "n": 32,
+   "key": "1341_CR32",
+   "doi": "10.1186/s13321-024-00928-8",
+   "author": "SR Vangala",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Vangala SR, Krishnan SR, Bung N, Nandagopal D, Ramasamy G, Kumar S, Sankaran S, Srinivasan R, Roy A (2024) Suitability of large language models for extraction of high-quality chemical reaction dataset from patent literature. J Cheminform 16(1):131"
+  },
+  {
+   "n": 33,
+   "key": "1341_CR33",
+   "doi": "10.1038/s42256-024-00832-8",
+   "author": "M Bran",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Bran M, Cox A, Schilter S, Baldassari O, White C, Schwaller ADP (2024) Augmenting large language models with chemistry tools. Nat Mach Intel 6(5):525–535"
+  },
+  {
+   "n": 34,
+   "key": "1341_CR34",
+   "doi": "10.1016/j.xcrp.2025.102523",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhao Z, Ma D, Chen L, Sun L, Li Z, Xia Y, Chen B, Xu H, Zhu Z, Zhu S, et al (2024) CHEMDFM: a large language foundation model for chemistry. Preprint arXiv:2401.14818"
+  },
+  {
+   "n": 35,
+   "key": "1341_CR35",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang D, Liu W, Tan Q, Chen J, Yan H, Yan Y, Li J, Huang W, Yue X, Ouyang W, Zhou D, Zhang S, Su M, Zhong HS, Li Y (2024) ChemLLM: a chemical large language model. Preprint arXiv:2402.06852"
+  },
+  {
+   "n": 36,
+   "key": "1341_CR36",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jiang D, Liu Y, Liu S, Zhao J, Zhang H, Gao Z, Zhang X, Li J, Xiong H (2023) From clip to DINO: visual encoders shout in multi-modal large language models. Preprint arXiv:2310.08825"
+  },
+  {
+   "n": 37,
+   "key": "1341_CR37",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Grattafiori A, Dubey A, Jauhri A, Pandey A, Kadian A, Al-Dahle A, Letman A, Mathur A, Schelten A, Vaughan A (2024) The llama 3 herd of models. Preprint arXiv:2407.21783"
+  },
+  {
+   "n": 38,
+   "key": "1341_CR38",
+   "doi": "10.1039/d4sc00924j",
+   "author": "W Zhang",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Zhang W, Wang Q, Kong X, Xiong J, Ni S, Cao D, Niu B, Chen M, Li Y, Zhang R (2024) Fine-tuning large language models for chemical text mining. Chem Sci 15(27):10600–10611"
+  },
+  {
+   "n": 39,
+   "key": "1341_CR39",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chithrananda S, Grand G, Ramsundar B (2020) Chemberta: large-scale self-supervised pretraining for molecular property prediction. Preprint arXiv:2010.09885"
+  },
+  {
+   "n": 40,
+   "key": "1341_CR40",
+   "doi": "10.1038/s42256-022-00580-7",
+   "author": "J Ross",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Ross J, Belgodere B, Chenthamarakshan V, Padhi I, Mroueh Y, Das P (2022) Large-scale chemical language representations capture molecular structure and properties. Nat Mach Intel 4(12):1256–1264"
+  },
+  {
+   "n": 41,
+   "key": "1341_CR41",
+   "doi": "10.1007/979-8-8688-0569-1_4",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Sahoo P, Singh AK, Saha S, Jain V, Mondal S, Chadha A (2024) A systematic survey of prompt engineering in large language models: techniques and applications. Preprint arXiv:2402.07927"
+  },
+  {
+   "n": 42,
+   "key": "1341_CR42",
+   "doi": "10.1038/s42256-023-00788-1",
+   "author": "KM Jablonka",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Jablonka KM, Schwaller P, Ortega-Guerrero A, Smit B (2024) Leveraging large language models for predictive chemistry. Nat Mach Intell 6(2):161–169"
+  },
+  {
+   "n": 43,
+   "key": "1341_CR43",
+   "doi": "10.1016/j.synbio.2024.07.004",
+   "author": "H Liu",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Liu H, Yin H, Luo Z, Wang X (2025) Integrating chemistry knowledge in large language models via prompt engineering. Synth Syst Biotechnol 10(1):23–38"
+  },
+  {
+   "n": 44,
+   "key": "1341_CR44",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Agarwal S, Ahmad L, Ai J, Altman S, Applebaum A, Arbus E, Arora RK, Bai Y, Baker B, Bao H et al (2025) gpt-oss-120b & gpt-oss-20b model card. Preprint arXiv:2508.10925"
+  },
+  {
+   "n": 45,
+   "key": "1341_CR45",
+   "doi": "",
+   "author": "MU Hadi",
+   "year": "2023",
+   "title": "",
+   "unstructured": "Hadi MU, Qureshi R, Shah A, Irfan M, Zafar A, Shaikh MB, Akhtar N, Wu J, Mirjalili S (2023) Large language models: a comprehensive survey of its applications, challenges, limitations, and future prospects. Authorea Preprints 1(3):1–26"
+  },
+  {
+   "n": 46,
+   "key": "1341_CR46",
+   "doi": "10.1007/s10822-014-9747-x",
+   "author": "DL Mobley",
+   "year": "2014",
+   "title": "",
+   "unstructured": "Mobley DL, Guthrie JP (2014) FREESOLV: a database of experimental and calculated hydration free energies, with input files. J Comput Aided Mol Des 28:711–720"
+  },
+  {
+   "n": 47,
+   "key": "1341_CR47",
+   "doi": "10.1021/ci034243x",
+   "author": "JS Delaney",
+   "year": "2004",
+   "title": "",
+   "unstructured": "Delaney JS (2004) ESOL: estimating aqueous solubility directly from molecular structure. J Chem Inf Comput Sci 44(3):1000–1005"
+  },
+  {
+   "n": 48,
+   "key": "1341_CR48",
+   "doi": "10.1039/c7sc02664a",
+   "author": "Z Wu",
+   "year": "2018",
+   "title": "",
+   "unstructured": "Wu Z, Ramsundar B, Feinberg EN, Gomes J, Geniesse C, Pappu AS, Leswing K, Pande V (2018) Moleculenet: a benchmark for molecular machine learning. Chem Sci 9(2):513–530"
+  },
+  {
+   "n": 49,
+   "key": "1341_CR49",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Huang K, Fu T, Gao W, Zhao Y, Roohani Y, Leskovec J, Coley CW, Xiao C, Sun J, Zitnik M (2021) Therapeutics data commons: Machine learning datasets and tasks for drug discovery and development. Preprint arXiv:2102.09548"
+  },
+  {
+   "n": 50,
+   "key": "1341_CR50",
+   "doi": "",
+   "author": "B Ramsundar",
+   "year": "2019",
+   "title": "Deep learning for the life sciences: applying deep learning to genomics, microscopy, drug discovery, and more",
+   "unstructured": "Ramsundar B, Eastman P, Walters P, Pande V (2019) Deep learning for the life sciences: applying deep learning to genomics, microscopy, drug discovery, and more. O’Reilly Media, Sebastopol, CA"
+  },
+  {
+   "n": 51,
+   "key": "1341_CR51",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Abdin M, Aneja J, Behl H, Bubeck S, Eldan R, Gunasekar S, Harrison M, Hewett RJ, Javaheripi M, Kauffmann P (2024) Phi-4 technical report. Preprint arXiv:2412.08905"
+  },
+  {
+   "n": 52,
+   "key": "1341_CR52",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Team G, Kamath A, Ferret J, Pathak S, Vieillard N, Merhej R, Perrin S, Matejovicova T, Ramé A, Rivière M (2025) Gemma 3 technical report. Preprint arXiv:2503.19786"
+  },
+  {
+   "n": 53,
+   "key": "1341_CR53",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Yang A, Yang B, Zhang B, Hui B, Zheng B, Yu B, Li C, Liu D, Huang F, Wei H et al (2024) Qwen2. 5 technical report. Preprint arXiv:2412.15115"
+  },
+  {
+   "n": 54,
+   "key": "1341_CR54",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Team GV, Karlinsky L, Arbelle A, Daniels A, Nassar A, Alfassi A, Wu B, Schwartz E, Joshi D, Kondic J (2025) Granite vision: a lightweight, open-source multimodal model for enterprise intelligence. Preprint arXiv:2502.09927"
+  },
+  {
+   "n": 55,
+   "key": "1341_CR55",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Dubey A, Jauhri A, Pandey A, Kadian A, Al-Dahle A, Letman A, Mathur A, Schelten A, Yang A, Fan A (2024) The llama 3 herd of models. Preprint arXiv:2407.21783"
+  },
+  {
+   "n": 56,
+   "key": "1341_CR56",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Dang J, Singh S, D’souza D, Ahmadian A, Salamanca A, Smith M, Peppin A, Hong S, Govindassamy M, Zhao T (2024) AYA expanse: combining research breakthroughs for a new multilingual frontier. Preprint arXiv:2412.04261"
+  },
+  {
+   "n": 57,
+   "key": "1341_CR57",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Research L, Bae K, Choi E, Choi K, Choi SJ, Choi Y, Hong S, Hwang J, Jeon H, Jeon K, et al (2025) Exaone deep: reasoning enhanced language models. Preprint arXiv:2503.12524"
+  },
+  {
+   "n": 58,
+   "key": "1341_CR58",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Guha E, Marten R, Keh S, Raoof N, Smyrnis G, Bansal H, Nezhurina M, Mercat J, Vu T, Sprague Z (2025) Openthoughts: data recipes for reasoning models. Preprint arXiv:2506.04178"
+  },
+  {
+   "n": 59,
+   "key": "1341_CR59",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Almazrouei E, Alobeidli H, Alshamsi A, Cappelli A, Cojocaru R, Debbah M, Goffinet É, Hesslow, D., Launay, J., Malartic, Q., et al (2023) The falcon series of open language models. Preprint arXiv:2311.16867"
+  },
+  {
+   "n": 60,
+   "key": "1341_CR60",
+   "doi": "10.1145/3634737.3659433",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jiang F (2024) Identifying and mitigating vulnerabilities in LLM-integrated applications. Master’s thesis. University of Washington"
+  },
+  {
+   "n": 61,
+   "key": "1341_CR61",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wang G, Cheng S, Zhan X, Li, X, Song S, Liu Y (2023) Openchat: advancing open-source language models with mixed-quality data. Preprint arXiv:2309.11235"
+  },
+  {
+   "n": 62,
+   "key": "1341_CR62",
+   "doi": "10.18653/v1/2020.emnlp-demos.6",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Wolf T, Debut L, Sanh V, Chaumond J, Delangue C, Moi A, Cistac P, Rault T, Louf R, Funtowicz M (2019) Huggingface’s transformers: state-of-the-art natural language processing. Preprint arXiv:1910.03771"
+  },
+  {
+   "n": 63,
+   "key": "1341_CR63",
+   "doi": "",
+   "author": "A Paszke",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, Killeen T, Lin Z, Gimelshein N, Antiga L (2019) Pytorch: an imperative style, high-performance deep learning library. Adv Neural Inf Process Syst 32:1"
+  },
+  {
+   "n": 64,
+   "key": "1341_CR64",
+   "doi": "",
+   "author": "P Fabian",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Fabian P (2011) Scikit-learn: machine learning in python. J Mach Learn Res 12:2825"
+  },
+  {
+   "n": 65,
+   "key": "1341_CR65",
+   "doi": "10.1021/jm9602928",
+   "author": "GW Bemis",
+   "year": "1996",
+   "title": "",
+   "unstructured": "Bemis GW, Murcko MA (1996) The properties of known drugs 1 Molecular frameworks. J Med Chem 39(15):2887–2893"
+  },
+  {
+   "n": 66,
+   "key": "1341_CR66",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Jow H, Sprung J, Ritchie L, Rollstin J, Chanin D (1990) Melcor accident consequence code system (MACCS). Technical report. Nuclear Regulatory Commission, Washington, DC (USA). Div. of Systems.."
+  },
+  {
+   "n": 67,
+   "key": "1341_CR67",
+   "doi": "10.1021/ci00046a002",
+   "author": "RE Carhart",
+   "year": "1985",
+   "title": "",
+   "unstructured": "Carhart RE, Smith DH, Venkataraghavan R (1985) Atom pairs as molecular features in structure–activity studies: definition and applications. J Chem Inf Comput Sci 25(2):64–73"
+  },
+  {
+   "n": 68,
+   "key": "1341_CR68",
+   "doi": "10.1021/ci00054a008",
+   "author": "R Nilakantan",
+   "year": "1987",
+   "title": "",
+   "unstructured": "Nilakantan R, Bauman N, Dixon JS, Venkataraghavan R (1987) Topological torsion: a new molecular descriptor for SAR applications. Comparison with other descriptors. J Chem Inf Comput Sci 27(2):82–85"
+  },
+  {
+   "n": 69,
+   "key": "1341_CR69",
+   "doi": "10.1021/acs.jcim.9b00237",
+   "author": "K Yang",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Yang K, Swanson K, Jin W, Coley C, Eiden P, Gao H, Guzman-Perez A, Hopper T, Kelley B, Mathea M (2019) Analyzing learned molecular representations for property prediction. J Chem Inf Model 59(8):3370"
+  },
+  {
+   "n": 70,
+   "key": "1341_CR70",
+   "doi": "10.1021/acs.jmedchem.9b00959",
+   "author": "Z Xiong",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Xiong Z, Wang D, Liu X, Zhong F, Wan X, Li X, Li Z, Luo X, Chen K, Jiang H (2020) Pushing the boundaries of molecular representation for drug discovery with the graph attention mechanism. J Med Chem 63(16):8749–8760"
+  },
+  {
+   "n": 71,
+   "key": "1341_CR71",
+   "doi": "10.1016/s0169-409x(96)00423-1",
+   "author": "CA Lipinski",
+   "year": "1997",
+   "title": "",
+   "unstructured": "Lipinski CA, Lombardo F, Dominy BW, Feeney PJ (1997) Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. Adv Drug Deliv Rev 23(1–3):3–25"
+  },
+  {
+   "n": 72,
+   "key": "1341_CR72",
+   "doi": "10.1021/jm020017n",
+   "author": "DF Veber",
+   "year": "2002",
+   "title": "",
+   "unstructured": "Veber DF, Johnson SR, Cheng H-Y, Smith BR, Ward KW, Kopple KD (2002) Molecular properties that influence the oral bioavailability of drug candidates. J Med Chem 45(12):2615–2623"
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2997591727",
+   "doi": "",
+   "title": "Scikit-learn: Machine Learning in Python",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "PedregosaFabian",
+    "VaroquauxGaël",
+    "GramfortAlexandre",
+    "MichelVincent",
+    "ThirionBertrand",
+    "GriselOlivier",
+    "BlondelMathieu",
+    "PrettenhoferPeter",
+    "WeissRon",
+    "DubourgVincent"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970971581",
+   "doi": "10.48550/arxiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Adam Paszke",
+    "Sam Gross",
+    "Francisco Massa",
+    "Adam K. Lerer",
+    "James Bradbury",
+    "Gregory Chanan",
+    "Trevor Killeen",
+    "Zeming Lin",
+    "Natalia E. Gimelshein",
+    "Luca Antiga"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030163527",
+   "doi": "10.48550/arxiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Brown, Tom B.",
+    "Benjamin Mann",
+    "Nick Ryder",
+    "Melanie Subbiah",
+    "Jared Kaplan",
+    "Prafulla Dhariwal",
+    "Arvind Neelakantan",
+    "Pranav Shyam",
+    "Girish Sastry",
+    "Amanda Askell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401306886",
+   "doi": "10.48550/arxiv.2407.21783",
+   "title": "The Llama 3 Herd of Models",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Aaron Grattafiori",
+    "Abhimanyu Dubey",
+    "Abhinav Jauhri",
+    "Abhinav Pandey",
+    "Abhishek Kadian",
+    "Ahmad Al-Dahle",
+    "Aiesha Letman",
+    "Akhil Mathur",
+    "Alan Schelten",
+    "Alexander Vaughan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2979826702",
+   "doi": "10.18653/v1/2020.emnlp-demos.6",
+   "title": "Transformers: State-of-the-Art Natural Language Processing",
+   "year": 2020,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Thomas Wolf",
+    "Lysandre Debut",
+    "Victor Sanh",
+    "Julien Chaumond",
+    "Clément Delangue",
+    "Anthony Moi",
+    "Pierric Cistac",
+    "Tim Rault",
+    "Rémi Louf",
+    "Morgan Funtowicz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4248107770",
+   "doi": "10.1016/s0169-409x(96)00423-1",
+   "title": "Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings",
+   "year": 1997,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Christopher A. Lipinski",
+    "Franco Lombardo",
+    "Beryl W. Dominy",
+    "Paul J. Feeney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2105649494",
+   "doi": "10.1021/jm020017n",
+   "title": "Molecular Properties That Influence the Oral Bioavailability of Drug Candidates",
+   "year": 2002,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Daniel F. Veber",
+    "Stephen R. Johnson",
+    "Hung‐Yuan Cheng",
+    "Brian R. Smith",
+    "Keith W. Ward",
+    "Kenneth D. Kopple"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1975147762",
+   "doi": "10.1021/ci00057a005",
+   "title": "SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules",
+   "year": 1988,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David Weininger"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1988037271",
+   "doi": "10.1021/ci100050t",
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David O. Williams Rogers",
+    "Mathew Hahn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2980282514",
+   "doi": "10.48550/arxiv.1910.03771",
+   "title": "HuggingFace's Transformers: State-of-the-art Natural Language Processing",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Thomas Wolf",
+    "Lysandre Debut",
+    "Victor Sanh",
+    "Julien Chaumond",
+    "Clément Delangue",
+    "Anthony Moi",
+    "Pierric Cistac",
+    "Tim Rault",
+    "Rémi Louf",
+    "Morgan Funtowicz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3198002980",
+   "doi": "10.48550/arxiv.2109.01652",
+   "title": "Finetuned Language Models Are Zero-Shot Learners",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Jason W. Wei",
+    "Maarten Bosma",
+    "Vincent Zhao",
+    "Kelvin Guu",
+    "Adams Wei Yu",
+    "Lester, Brian",
+    "Nan Du",
+    "Andrew M. Dai",
+    "Quoc Viet Le"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2594183968",
+   "doi": "10.1039/c7sc02664a",
+   "title": "MoleculeNet: a benchmark for molecular machine learning",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zhenqin Wu",
+    "Bharath Ramsundar",
+    "Evan N. Feinberg",
+    "Joseph Gomes",
+    "Caleb Geniesse",
+    "Aneesh S. Pappu",
+    "Karl Leswing",
+    "Vijay S. Pande"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2060531713",
+   "doi": "10.1021/jm9602928",
+   "title": "The Properties of Known Drugs. 1. Molecular Frameworks",
+   "year": 1996,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Guy W. Bemis",
+    "Mark A. Murcko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2966357564",
+   "doi": "10.1021/acs.jcim.9b00237",
+   "title": "Analyzing Learned Molecular Representations for Property Prediction",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kevin Yang",
+    "Kyle Swanson",
+    "Wengong Jin",
+    "Connor W. Coley",
+    "Philipp Eiden",
+    "Hua Gao",
+    "Angel Guzmán-Pérez",
+    "Timothy Hopper",
+    "Brian P. Kelley",
+    "Miriam Mathea"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4396723768",
+   "doi": "10.1038/s42256-024-00832-8",
+   "title": "Augmenting large language models with chemistry tools",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Andres M Bran",
+    "Sam Cox",
+    "Oliver Tobias Schilter",
+    "Carlo Baldassari",
+    "Andrew D. White",
+    "Philippe Schwaller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2290847742",
+   "doi": "10.1007/s10822-016-9938-8",
+   "title": "Molecular graph convolutions: moving beyond fingerprints",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Steven M. Kearnes",
+    "Kevin McCloskey",
+    "Marc Berndl",
+    "Vijay S. Pande",
+    "Patrick Riley"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2791355014",
+   "doi": "10.1186/s13321-018-0258-y",
+   "title": "Mordred: a molecular descriptor calculator",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hirotomo Moriwaki",
+    "Yu‐Shi Tian",
+    "Norihito Kawashita",
+    "Tatsuya Takagi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3093934881",
+   "doi": "10.48550/arxiv.2010.09885",
+   "title": "ChemBERTa: Large-Scale Self-Supervised Pretraining for Molecular Property Prediction",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Seyone Chithrananda",
+    "Gabriel Grand",
+    "Bharath Ramsundar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2076498053",
+   "doi": "10.1021/ci034243x",
+   "title": "ESOL: Estimating Aqueous Solubility Directly from Molecular Structure",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John S. Delaney"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389157038",
+   "doi": "10.48550/arxiv.2311.16867",
+   "title": "The Falcon Series of Open Language Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ebtesam Almazrouei",
+    "Hamza Alobeidli",
+    "Abdulaziz Alshamsi",
+    "Alessandro Cappelli",
+    "Ruxandra Cojocaru",
+    "Merouane Abdelkader Debbah",
+    "Étienne Goffinet",
+    "Daniel Hesslow",
+    "Julien Launay",
+    "Quentin Malartic"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2968734407",
+   "doi": "10.1021/acs.jmedchem.9b00959",
+   "title": "Pushing the Boundaries of Molecular Representation for Drug Discovery with the Graph Attention Mechanism",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhaoping Xiong",
+    "Dingyan Wang",
+    "Xiaohong Liu",
+    "Feisheng Zhong",
+    "Xiaozhe Wan",
+    "Xutong Li",
+    "Zhaojun Steven Li",
+    "Xiaomin Luo",
+    "Kaixian Chen",
+    "Hualiang Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4383737134",
+   "doi": "10.36227/techrxiv.23589741.v8",
+   "title": "A Survey on Large Language Models: Applications, Challenges, Limitations, and Practical Usage",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Usman Hadi",
+    "Qasem Al-Tashi",
+    "Rizwan Qureshi",
+    "Abbas Shah",
+    "Amgad Muneer",
+    "Muhammad Irfan",
+    "Anas Zafar",
+    "Muhammad Bilal Shaikh",
+    "Naveed Akhtar",
+    "Syed Zohaib Hassan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2021748110",
+   "doi": "10.1021/ci00046a002",
+   "title": "Atom pairs as molecular features in structure-activity studies: definition and applications",
+   "year": 1985,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Raymond E. Carhart",
+    "Dennis Howard. Smith",
+    "Rengachari Venkataraghavan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313485929",
+   "doi": "10.1038/s42256-022-00580-7",
+   "title": "Large-scale chemical language representations capture molecular structure and properties",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jerret Ross",
+    "Brian M. Belgodere",
+    "Vijil Chenthamarakshan",
+    "Inkit Padhi",
+    "Youssef Mroueh",
+    "Payel Das"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3181995918",
+   "doi": "10.48550/arxiv.2102.09548",
+   "title": "Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kexin Huang",
+    "Tianfan Fu",
+    "Wenhao Gao",
+    "Yue Zhao",
+    "Yusuf H Roohani",
+    "Jure Leskovec",
+    "Connor W. Coley",
+    "Cao Xiao",
+    "Jimeng Sun",
+    "Marinka Žitnik"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391561379",
+   "doi": "10.1038/s42256-023-00788-1",
+   "title": "Leveraging large language models for predictive chemistry",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kevin Maik Jablonka",
+    "Philippe Schwaller",
+    "Andres Ortega‐Guerrero",
+    "Berend Smit"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2008505552",
+   "doi": "10.1007/s10822-014-9747-x",
+   "title": "FreeSolv: a database of experimental and calculated hydration free energies, with input files",
+   "year": 2014,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "David L. Mobley",
+    "J. Peter Guthrie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3035302862",
+   "doi": "10.1186/s13321-020-00445-4",
+   "title": "One molecular fingerprint to rule them all: drugs, biomolecules, and the metabolome",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Alice Capecchi",
+    "Daniel Probst",
+    "Jean‐Louis Reymond"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2016979469",
+   "doi": "10.1021/ci00054a008",
+   "title": "Topological torsion: a new molecular descriptor for SAR applications. Comparison with other descriptors",
+   "year": 1987,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Ramaswamy Nilakantan",
+    "Norman Bauman",
+    "J. Scott Dixon",
+    "Rengachari Venkataraghavan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4306179830",
+   "doi": "10.1016/j.patter.2022.100588",
+   "title": "SELFIES and the future of molecular string representations",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Mario Krenn",
+    "Qianxiang Ai",
+    "Senja D. Barthel",
+    "Nessa Carson",
+    "Angelo Frei",
+    "Nathan C. Frey",
+    "Pascal Friederich",
+    "Théophile Gaudin",
+    "Alberto Alexander Gayle",
+    "Kevin Maik Jablonka"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391800539",
+   "doi": "10.48550/arxiv.2402.06852",
+   "title": "ChemLLM: A Chemical Large Language Model",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Di Zhang",
+    "Wei Liu",
+    "Qian Tan",
+    "Jingdan Chen",
+    "Hang Yan",
+    "Yu-Liang Yan",
+    "Jiatong Li",
+    "Weiran Huang",
+    "Xiangyu Yue",
+    "Wanli Ouyang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387687151",
+   "doi": "10.48550/arxiv.2310.08825",
+   "title": "From CLIP to DINO: Visual Encoders Shout in Multi-modal Large Language Models",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Dongsheng Jiang",
+    "Yuchen Liu",
+    "Songlin Liu",
+    "Jin'e Zhao",
+    "Hao Zhang",
+    "Zhen Gao",
+    "Xiaopeng Zhang",
+    "Jin Li",
+    "Hongkai Xiong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399442007",
+   "doi": "10.1039/d4sc00924j",
+   "title": "Fine-tuning large language models for chemical text mining",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wei Zhang",
+    "Qinggong Wang",
+    "Xiangtai Kong",
+    "Jiacheng Xiong",
+    "Shengkun Ni",
+    "Duanhua Cao",
+    "Buying Niu",
+    "Mingan Chen",
+    "Yameng Li",
+    "Runze Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403256806",
+   "doi": "10.1016/j.heliyon.2024.e39038",
+   "title": "Transformer-based models for chemical SMILES representation: A comprehensive literature review",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Medard Edmund Mswahili",
+    "Young-Seob Jeong"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399165032",
+   "doi": "10.1021/acs.jcim.3c02070",
+   "title": "Application of Transformers in Cheminformatics",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Kha-Dinh Luong",
+    "Ambuj K. Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400046055",
+   "doi": "10.1186/s12859-024-05847-x",
+   "title": "Can large language models understand molecules?",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shaghayegh Sadeghi",
+    "Alan Bui",
+    "Ali Forooghi",
+    "Jianguo Lu",
+    "Alioune Ngom"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400942383",
+   "doi": "10.1016/j.synbio.2024.07.004",
+   "title": "Integrating chemistry knowledge in large language models via prompt engineering",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hongxuan Liu",
+    "Haoyu Yin",
+    "Zhiyao Luo",
+    "Xiaonan Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2749279690",
+   "doi": "10.1145/3107411.3107424",
+   "title": "Seq2seq Fingerprint: An Unsupervised Deep Molecular Embedding for Drug Discovery",
+   "year": 2017,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zheng Xu",
+    "Sheng Wang",
+    "Feiyun Zhu",
+    "Junzhou Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2081709350",
+   "doi": "10.1021/mp300237z",
+   "title": "Molecular Fingerprint-Based Artificial Neural Networks QSAR for Ligand Biological Activity Predictions",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kyaw-Zeyar Myint",
+    "Lirong Wang",
+    "Qin Tong",
+    "Xiang‐Qun Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4281658582",
+   "doi": "10.3389/fchem.2022.852893",
+   "title": "Comparison of Descriptor- and Fingerprint Sets in Machine Learning Models for ADME-Tox Targets",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Álmos Orosz",
+    "Károly Héberger",
+    "Anita Rácz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398781103",
+   "doi": "10.1021/acs.jpcb.4c01875",
+   "title": "Utility of the Morgan Fingerprint in Structure-Based Virtual Ligand Screening",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hongyi Zhou",
+    "Jeffrey Skolnick"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4386917649",
+   "doi": "10.36227/techrxiv.23589741.v3",
+   "title": "Large Language Models: A Comprehensive Survey of its Applications, Challenges, Limitations, and Future Prospects",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Usman Hadi",
+    "Qasem Al-Tashi",
+    "Rizwan Qureshi",
+    "Abbas Shah",
+    "Amgad Muneer",
+    "Muhammad Irfan",
+    "Anas Zafar",
+    "Muhammad Bilal Shaikh",
+    "Naveed Akhtar",
+    "Syed Zohaib Hassan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399554295",
+   "doi": "10.48550/arxiv.2406.06316",
+   "title": "Tx-LLM: A Large Language Model for Therapeutics",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Juan Manuel Zambrano Chaves",
+    "Eric Wang",
+    "Tao Tu",
+    "Eeshit Dhaval Vaishnav",
+    "Byron Lee",
+    "S. Sara Mahdavi",
+    "Christopher Semturs",
+    "David J. Fleet",
+    "Vivek Natarajan",
+    "Shekoofeh Azizi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3165630607",
+   "doi": "10.1038/s41598-021-90259-7",
+   "title": "A merged molecular representation learning for molecular properties prediction with a web-based service",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hyunseob Kim",
+    "Jeongcheol Lee",
+    "Sunil Ahn",
+    "Jongsuk Ruth Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403592913",
+   "doi": "10.48550/arxiv.2409.06080",
+   "title": "Regression with Large Language Models for Materials and Molecular Property Prediction",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ryan Jacobs",
+    "Maciej P. Polak",
+    "Lane E. Schultz",
+    "Hamed Mahdavi",
+    "Vasant G. Honavar",
+    "Dane D. Morgan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400121375",
+   "doi": "10.1145/3634737.3659433",
+   "title": "POSTER: Identifying and Mitigating Vulnerabilities in LLM-Integrated Applications",
+   "year": 2024,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Fengqing Jiang",
+    "Zhangchen Xu",
+    "Luyao Niu",
+    "Boxin Wang",
+    "Jinyuan Jia",
+    "Bo Li",
+    "Radha Poovendran"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2888164077",
+   "doi": "10.1145/3233547.3233548",
+   "title": "Seq3seq Fingerprint: Towards End-to-end Semi-supervised Deep Drug Discovery",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xiaoyu Zhang",
+    "Sheng Wang",
+    "Feiyun Zhu",
+    "Zheng Xu",
+    "Yuhong Wang",
+    "Junzhou Huang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362705156",
+   "doi": "10.1016/j.jmgm.2023.108466",
+   "title": "Prediction of KRASG12C inhibitors using conjoint fingerprint and machine learning-based QSAR models",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tarapong Srisongkram",
+    "Patcharapa Khamtang",
+    "Natthida Weerapreeyakul"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401014884",
+   "doi": "10.3390/ph17080992",
+   "title": "Do Molecular Fingerprints Identify Diverse Active Drugs in Large-Scale Virtual Screening? (No)",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Vishwesh Venkatraman",
+    "Jeremiah Gaiser",
+    "Daphne Demekas",
+    "Amitava Roy",
+    "Rui Xiong",
+    "Travis J. Wheeler"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390452935",
+   "doi": "10.1016/j.chemosphere.2023.141086",
+   "title": "Interpretable attention-based multi-encoder transformer based QSPR model for assessing toxicity and environmental impact of chemicals",
+   "year": 2023,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "SangYoun Kim",
+    "Shahzeb Tariq",
+    "SungKu Heo",
+    "ChangKyoo Yoo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405655184",
+   "doi": "10.48550/arxiv.2412.15115",
+   "title": "Qwen2.5 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qwen",
+    ":",
+    "Yang An",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "B. Zheng",
+    "Bowen Yu",
+    "Chengyuan Li",
+    "Dayiheng Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405354744",
+   "doi": "10.48550/arxiv.2412.08905",
+   "title": "Phi-4 Technical Report",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marah Abdin",
+    "Jyoti Aneja",
+    "Harkirat Singh Behl",
+    "Sébastien Bubeck",
+    "Ronen Eldan",
+    "Suriya Gunasekar",
+    "Michael Harrison",
+    "Hewett, Russell J.",
+    "Mojan Javaheripi",
+    "Piero Kauffmann"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4416131312",
+   "doi": "10.48550/arxiv.2506.04178",
+   "title": "OpenThoughts: Data Recipes for Reasoning Models",
+   "year": 2026,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Etash Guha",
+    "Ryan Marten",
+    "Sedrick Scott Keh",
+    "Negin Raoof",
+    "Georgios Smyrnis",
+    "Hritik Bansal",
+    "Marianna Nezhurina",
+    "Jean Mercat",
+    "Vu, Trung",
+    "Zayne Sprague"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W6941323178",
+   "doi": "10.13140/rg.2.2.32119.80804",
+   "title": "OpenChat: Advancing Open-source Language Models with Mixed-Quality Data",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Wang, Guan",
+    "Sijie Cheng",
+    "Xianyuan Zhan",
+    "Xiangang Li",
+    "Sen Song",
+    "Liu, Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405095511",
+   "doi": "10.48550/arxiv.2412.04261",
+   "title": "Aya Expanse: Combining Research Breakthroughs for a New Multilingual Frontier",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "John Dang",
+    "Shivalika Singh",
+    "Daniel D’souza",
+    "Arash Ahmadian",
+    "Alejandro R. Salamanca",
+    "Madeline Smith",
+    "Aidan Peppin",
+    "Sungjin Hong",
+    "Manoj Govindassamy",
+    "Terrence Zhao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403605221",
+   "doi": "10.1007/978-3-031-35529-5_92",
+   "title": "Artificial Intelligence in Drug Discovery and Development",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kit‐Kay Mak",
+    "Yi-Hang Wong",
+    "Mallikarjuna Rao Pichika"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409485028",
+   "doi": "10.1016/j.xcrp.2025.102523",
+   "title": "Developing ChemDFM as a large language foundation model for chemistry",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Zihan Zhao",
+    "Da Ma",
+    "Lu Chen",
+    "Liangtai Sun",
+    "Zihao Li",
+    "Yi Xia",
+    "Bo Chen",
+    "Hongshen Xu",
+    "Zichen Zhu",
+    "Zhu Su"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404840084",
+   "doi": "10.1007/979-8-8688-0569-1_4",
+   "title": "Magic of Prompt Engineering",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bhawna Singh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407632432",
+   "doi": "10.48550/arxiv.2502.09927",
+   "title": "Granite Vision: a lightweight, open-source multimodal model for enterprise Intelligence",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Granite Vision Team",
+    "Leonid Karlinsky",
+    "Assaf Arbelle",
+    "Abraham Daniels",
+    "Ahmed Samy Nassar",
+    "Amit Alfassy",
+    "Bo Wu",
+    "Eli Schwartz",
+    "Dhiraj Joshi",
+    "Jovana Kondic"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406268804",
+   "doi": "10.1186/s13321-025-00947-z",
+   "title": "ADMET evaluation in drug discovery: 21. Application and industrial validation of machine learning algorithms for Caco-2 permeability prediction",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dong Wang",
+    "Jieyu Jin",
+    "Guqin Shi",
+    "Jingxiao Bao",
+    "Zheng Wang",
+    "Shimeng Li",
+    "Peichen Pan",
+    "Dan Li",
+    "Yu Kang",
+    "Tingjun Hou"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408777723",
+   "doi": "10.1186/s13321-025-00984-8",
+   "title": "Large language models open new way of AI-assisted molecule design for chemists",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Shoichi Ishida",
+    "Tomohiro Sato",
+    "Teruki Honma",
+    "Kei Terayama"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4414359667",
+   "doi": "10.24963/ijcai.2025/840",
+   "title": "Enhancing Chemical Reaction and Retrosynthesis Prediction with Large Language Model and Dual-task Learning",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Xuan Lin",
+    "Qingrui Liu",
+    "Hongxin Xiang",
+    "Daojian Zeng",
+    "Xiangxiang Zeng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405333811",
+   "doi": "10.1021/acsomega.4c09356",
+   "title": "QSAR Classification Modeling Using Machine Learning with a Consensus-Based Approach for Multivariate Chemical Hazard End Points",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yunendah Nur Fuadah",
+    "Muhammad Adnan Pramudito",
+    "Lulu Firdaus",
+    "Frederique Jos Vanheusden",
+    "Ki Moo Lim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404719819",
+   "doi": "10.1186/s13321-024-00928-8",
+   "title": "Suitability of large language models for extraction of high-quality chemical reaction dataset from patent literature",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Sarveswara Rao Vangala",
+    "Sowmya Ramaswamy Krishnan",
+    "Navneet Bung",
+    "Dhandapani Nandagopal",
+    "Gomathi Ramasamy",
+    "Satyam Kumar",
+    "Sridharan Sankaran",
+    "Rajgopal Srinivasan",
+    "Arijit Roy"
+   ]
+  }
+ ]
+}

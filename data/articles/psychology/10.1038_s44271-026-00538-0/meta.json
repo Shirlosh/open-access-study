@@ -1,0 +1,985 @@
+{
+ "doi": "10.1038/s44271-026-00538-0",
+ "key": "10.1038_s44271-026-00538-0",
+ "field": "psychology",
+ "journal": "Communications Psychology",
+ "title": "SPREAD, a framework and open-source R toolbox to quantify behavioural contagion",
+ "publication_date": "2026-10-08",
+ "authors": [
+  "Jana Straßheim",
+  "Christophe A. H. Bousquet",
+  "Johanna Köchling",
+  "Britta Renner",
+  "Harald Thomas Schupp"
+ ],
+ "openalex_id": "https://openalex.org/W7220957563",
+ "publisher": "Springer Science and Business Media LLC",
+ "fulltext": "xml",
+ "fulltext_source": "Europe PMC PMC13650113",
+ "words": 8032,
+ "fulltext_tried": [
+  "Europe PMC: ok"
+ ],
+ "references_jats": [
+  {
+   "id": "CR1",
+   "text": "1. Lewin, K. Behavior and development as a function of the total situation. in Manual of child psychology (ed. Carmichael, L.) 791–844 (John Wiley & Sons, Inc., 1946).",
+   "doi": ""
+  },
+  {
+   "id": "CR2",
+   "text": "2. McDougall PL When behaviors are contagious and mimicry matters: a 5-step framework for predicting the spontaneous transmission of automatic behavior Comp. cognition Behav. Rev. 2025 20 97 125 10.3819/CCBR.2025.200001 McDougall, P. L. When behaviors are contagious and mimicry matters: a 5-step framework for predicting the spontaneous transmission of automatic behavior. Comp. cognition Behav. Rev. 20 , 97–125 (2025).",
+   "doi": "10.3819/ccbr.2025.200001"
+  },
+  {
+   "id": "CR3",
+   "text": "3. Parkinson B Intragroup emotion convergence: beyond contagion and social appraisal Personal. Soc. Psychol. Rev. 2020 24 121 140 10.1177/1088868319882596 31642389 Parkinson, B. Intragroup emotion convergence: beyond contagion and social appraisal. Personal. Soc. Psychol. Rev. 24 , 121–140 (2020). 10.1177/1088868319882596 31642389",
+   "doi": "10.1177/1088868319882596"
+  },
+  {
+   "id": "CR4",
+   "text": "4. Norscia I Is it a match? Yawn contagion and smile mimicry in toddlers Hum. Nat. 2025 36 70 97 10.1007/s12110-025-09488-8 40080328 PMC12058824 Norscia, I. et al. Is it a match? Yawn contagion and smile mimicry in toddlers. Hum. Nat. 36 , 70–97 (2025). 10.1007/s12110-025-09488-8 PMC12058824 40080328",
+   "doi": "10.1007/s12110-025-09488-8"
+  },
+  {
+   "id": "CR5",
+   "text": "5. Provine RR Contagious laughter: laughter is a sufficient stimulus for laughs and smiles Bull. psychonomic Soc. 1992 30 1 4 10.3758/BF03330380 Provine, R. R. Contagious laughter: laughter is a sufficient stimulus for laughs and smiles. Bull. psychonomic Soc. 30 , 1–4 (1992).",
+   "doi": "10.3758/bf03330380"
+  },
+  {
+   "id": "CR6",
+   "text": "6. Bell BM Sensing eating mimicry among family members Transl. Behav. Med. 2019 9 422 430 10.1093/tbm/ibz051 31094447 Bell, B. M. et al. Sensing eating mimicry among family members. Transl. Behav. Med. 9 , 422–430 (2019). 10.1093/tbm/ibz051 31094447",
+   "doi": "10.1093/tbm/ibz051"
+  },
+  {
+   "id": "CR7",
+   "text": "7. Gligorić K Food choice mimicry on a large university campus PNAS nexus 2024 3 pgae517 10.1093/pnasnexus/pgae517 39677365 PMC11645252 Gligorić, K. et al. Food choice mimicry on a large university campus. PNAS nexus 3 , pgae517 (2024). 10.1093/pnasnexus/pgae517 PMC11645252 39677365",
+   "doi": "10.1093/pnasnexus/pgae517"
+  },
+  {
+   "id": "CR8",
+   "text": "8. Chartrand TL Bargh JA The chameleon effect: the perception–behavior link and social interaction J. Personal. Soc. Psychol. 1999 76 893 910 10.1037/0022-3514.76.6.893 10402679 Chartrand, T. L. & Bargh, J. A. The chameleon effect: the perception–behavior link and social interaction. J. Personal. Soc. Psychol. 76 , 893–910 (1999). 10.1037//0022-3514.76.6.893 10402679",
+   "doi": "10.1037/0022-3514.76.6.893"
+  },
+  {
+   "id": "CR9",
+   "text": "9. Chetouani, M., Delaherche, É., Dumas, G. & Cohen, D. Interpersonal synchrony: from social perception to social interaction. in Social signal processing (eds Burgoon, J. K., Magnetat-Thalmann, N., Pantic, M. & Vinciarelli, A.) 202–212 (Cambridge University Press, Cambridge, UK, 2017).",
+   "doi": ""
+  },
+  {
+   "id": "CR10",
+   "text": "10. daSilva EB Wood A How and why people synchronize: an integrated perspective Pers. Soc. Psychol. Rev. 2025 29 159 187 10.1177/10888683241252036 38770754 daSilva, E. B. & Wood, A. How and why people synchronize: an integrated perspective. Pers. Soc. Psychol. Rev. 29 , 159–187 (2025). 10.1177/10888683241252036 38770754",
+   "doi": "10.1177/10888683241252036"
+  },
+  {
+   "id": "CR11",
+   "text": "11. Redcay E Schilbach L Using second-person neuroscience to elucidate the mechanisms of social interaction Nat. Rev. Neurosci. 2019 20 495 505 10.1038/s41583-019-0179-4 31138910 PMC6997943 Redcay, E. & Schilbach, L. Using second-person neuroscience to elucidate the mechanisms of social interaction. Nat. Rev. Neurosci. 20 , 495–505 (2019). 10.1038/s41583-019-0179-4 PMC6997943 31138910",
+   "doi": "10.1038/s41583-019-0179-4"
+  },
+  {
+   "id": "CR12",
+   "text": "12. Schilbach L Redcay E Synchrony across brains Annu. Rev. Psychol. 2025 76 883 911 10.1146/annurev-psych-080123-101149 39441884 PMC12668431 Schilbach, L. & Redcay, E. Synchrony across brains. Annu. Rev. Psychol. 76 , 883–911 (2025). 10.1146/annurev-psych-080123-101149 PMC12668431 39441884",
+   "doi": "10.1146/annurev-psych-080123-101149"
+  },
+  {
+   "id": "CR13",
+   "text": "13. Campbell MW Cox CR Observational data reveal evidence and parameters of contagious yawning in the behavioral repertoire of captive-reared chimpanzees ( Pan troglodytes ) Sci. Rep. 2019 9 13271 10.1038/s41598-019-49698-6 31519942 PMC6744492 Campbell, M. W. & Cox, C. R. Observational data reveal evidence and parameters of contagious yawning in the behavioral repertoire of captive-reared chimpanzees ( Pan troglodytes ). Sci. Rep. 9 , 13271 (2019). 10.1038/s41598-019-49698-6 PMC6744492 31519942",
+   "doi": "10.1038/s41598-019-49698-6"
+  },
+  {
+   "id": "CR14",
+   "text": "14. Kapitány R Nielsen M Are yawns really contagious? A critique and quantification of yawn contagion Adapt. Hum. Behav. Physiol. 2017 3 134 155 10.1007/s40750-017-0059-y Kapitány, R. & Nielsen, M. Are yawns really contagious? A critique and quantification of yawn contagion. Adapt. Hum. Behav. Physiol. 3 , 134–155 (2017).",
+   "doi": "10.1007/s40750-017-0059-y"
+  },
+  {
+   "id": "CR15",
+   "text": "15. Hermans RC Mimicry of food intake: the dynamic interplay between eating companions PLoS one 2012 7 e31027 10.1371/journal.pone.0031027 22312438 PMC3270030 Hermans, R. C. et al. Mimicry of food intake: the dynamic interplay between eating companions. PLoS one 7 , e31027 (2012). 10.1371/journal.pone.0031027 PMC3270030 22312438",
+   "doi": "10.1371/journal.pone.0031027"
+  },
+  {
+   "id": "CR16",
+   "text": "16. Sharps M Examining evidence for behavioural mimicry of parental eating by adolescent females. An observational study Appetite 2015 89 56 61 10.1016/j.appet.2015.01.015 25624021 Sharps, M. et al. Examining evidence for behavioural mimicry of parental eating by adolescent females. An observational study. Appetite 89 , 56–61 (2015). 10.1016/j.appet.2015.01.015 25624021",
+   "doi": "10.1016/j.appet.2015.01.015"
+  },
+  {
+   "id": "CR17",
+   "text": "17. Onishi E Brooks J Inoue S Yamamoto S Socially contagious urination in chimpanzees Curr. Biol. 2025 35 R58 R59 10.1016/j.cub.2024.11.052 39837269 Onishi, E., Brooks, J., Inoue, S. & Yamamoto, S. Socially contagious urination in chimpanzees. Curr. Biol. 35 , R58–R59 (2025). 10.1016/j.cub.2024.11.052 39837269",
+   "doi": "10.1016/j.cub.2024.11.052"
+  },
+  {
+   "id": "CR18",
+   "text": "18. De Weck M Perriard B Annoni J-M Britz J Hearing someone laugh and seeing someone yawn: modality-specific contagion of laughter and yawning in the absence of others Front. Psychol. 2022 13 780665 10.3389/fpsyg.2022.780665 35250722 PMC8891493 De Weck, M., Perriard, B., Annoni, J.-M. & Britz, J. Hearing someone laugh and seeing someone yawn: modality-specific contagion of laughter and yawning in the absence of others. Front. Psychol. 13 , 780665 (2022). 10.3389/fpsyg.2022.780665 PMC8891493 35250722",
+   "doi": "10.3389/fpsyg.2022.780665"
+  },
+  {
+   "id": "CR19",
+   "text": "19. Moreland RL Are dyads really groups? Small group Res. 2010 41 251 267 10.1177/1046496409358618 Moreland, R. L. Are dyads really groups? Small group Res. 41 , 251–267 (2010).",
+   "doi": "10.1177/1046496409358618"
+  },
+  {
+   "id": "CR20",
+   "text": "20. Norscia I Palagi E Yawn contagion and empathy in Homo sapiens PLoS one 2011 6 e28472 10.1371/journal.pone.0028472 22163307 PMC3233580 Norscia, I. & Palagi, E. Yawn contagion and empathy in Homo sapiens . PLoS one 6 , e28472 (2011). 10.1371/journal.pone.0028472 PMC3233580 22163307",
+   "doi": "10.1371/journal.pone.0028472"
+  },
+  {
+   "id": "CR21",
+   "text": "21. R Core Team. R: a language and environment for statistical computing. R Foundation for Statistical Computing (2025).",
+   "doi": ""
+  },
+  {
+   "id": "CR22",
+   "text": "22. Halvorson MA McCabe CJ Kim DS Cao X King KM Making sense of some odd ratios: a tutorial and improvements to present practices in reporting and visualizing quantities of interest for binary and count outcome models Psychol. Addictive Behav. 2022 36 284 295 10.1037/adb0000669 PMC8553813 33914563 Halvorson, M. A., McCabe, C. J., Kim, D. S., Cao, X. & King, K. M. Making sense of some odd ratios: a tutorial and improvements to present practices in reporting and visualizing quantities of interest for binary and count outcome models. Psychol. Addictive Behav. 36 , 284–295 (2022). 10.1037/adb0000669 PMC8553813 33914563",
+   "doi": "10.1037/adb0000669"
+  },
+  {
+   "id": "CR23",
+   "text": "23. García-Pérez MA Use and misuse of corrections for multiple testing Methods Psychol. 2023 8 100120 10.1016/j.metip.2023.100120 García-Pérez, M. A. Use and misuse of corrections for multiple testing. Methods Psychol. 8 , 100120 (2023).",
+   "doi": "10.1016/j.metip.2023.100120"
+  },
+  {
+   "id": "CR24",
+   "text": "24. Phipson B Smyth GK Permutation p-values should never be zero: calculating exact p-values when permutations are randomly drawn Stat. Appl. Genet. Mol. Biol. 2010 9 39 10.2202/1544-6115.1585 21044043 Phipson, B. & Smyth, G. K. Permutation p-values should never be zero: calculating exact p-values when permutations are randomly drawn. Stat. Appl. Genet. Mol. Biol. 9 , 39 (2010). 10.2202/1544-6115.1585 21044043",
+   "doi": "10.2202/1544-6115.1585"
+  },
+  {
+   "id": "CR25",
+   "text": "25. DiCiccio TJ Efron B Bootstrap confidence intervals Stat. Sci. 1996 11 189 228 10.1214/ss/1032280214 DiCiccio, T. J. & Efron, B. Bootstrap confidence intervals. Stat. Sci. 11 , 189–228 (1996).",
+   "doi": "10.1214/ss/1032280214"
+  },
+  {
+   "id": "CR26",
+   "text": "26. Straßheim, J. et al. Food as an Icebreaker: The Impact of Social Eating on Freezing Body movements in Natural Conversations. Preprint at 10.31219/osf.io/tvzcp_v1 (2025).",
+   "doi": "10.31219/osf.io/tvzcp_v1"
+  },
+  {
+   "id": "CR27",
+   "text": "27. Valente D First evidence of contagious yawning in a wild lemur Behav. Ecol. Sociobiol. 2022 77 11 10.1007/s00265-022-03284-5 Valente, D. et al. First evidence of contagious yawning in a wild lemur. Behav. Ecol. Sociobiol. 77 , 11 (2022).",
+   "doi": "10.1007/s00265-022-03284-5"
+  },
+  {
+   "id": "CR28",
+   "text": "28. Gallup AC Visual attention and the acquisition of information in human crowds PNAS 2012 109 7245 7250 10.1073/pnas.1116141109 22529369 PMC3358867 Gallup, A. C. et al. Visual attention and the acquisition of information in human crowds. PNAS 109 , 7245–7250 (2012). 10.1073/pnas.1116141109 PMC3358867 22529369",
+   "doi": "10.1073/pnas.1116141109"
+  },
+  {
+   "id": "CR29",
+   "text": "29. Chiba-Okabe H Plotkin JB Social learning with complex contagion Proc. Natl. Acad. Sci. 2024 121 e2414291121 10.1073/pnas.2414291121 39602255 PMC11626147 Chiba-Okabe, H. & Plotkin, J. B. Social learning with complex contagion. Proc. Natl. Acad. Sci. 121 , e2414291121 (2024). 10.1073/pnas.2414291121 PMC11626147 39602255",
+   "doi": "10.1073/pnas.2414291121"
+  },
+  {
+   "id": "CR30",
+   "text": "30. Meisner OC Diverse and flexible strategies enable successful cooperation in marmoset dyads Curr. Biol. 2025 35 4509 4521.e5 10.1016/j.cub.2025.08.005 40882630 PMC12404675 Meisner, O. C. et al. Diverse and flexible strategies enable successful cooperation in marmoset dyads. Curr. Biol. 35 , 4509–4521.e5 (2025). 10.1016/j.cub.2025.08.005 PMC12404675 40882630",
+   "doi": "10.1016/j.cub.2025.08.005"
+  },
+  {
+   "id": "CR31",
+   "text": "31. Woolley K Fishbach A A recipe for friendship: similar food consumption promotes trust and cooperation J. Consum. Psychol. 2017 27 1 10 10.1016/j.jcps.2016.06.003 Woolley, K. & Fishbach, A. A recipe for friendship: similar food consumption promotes trust and cooperation. J. Consum. Psychol. 27 , 1–10 (2017).",
+   "doi": "10.1016/j.jcps.2016.06.003"
+  },
+  {
+   "id": "CR32",
+   "text": "32. Woolley K Fishbach A Shared plates, shared minds: consuming from a shared plate promotes cooperation Psychol. Sci. 2019 30 541 552 10.1177/0956797619830633 30830834 Woolley, K. & Fishbach, A. Shared plates, shared minds: consuming from a shared plate promotes cooperation. Psychol. Sci. 30 , 541–552 (2019). 10.1177/0956797619830633 30830834",
+   "doi": "10.1177/0956797619830633"
+  },
+  {
+   "id": "CR33",
+   "text": "33. Putra, P. et al. Smile synchrony predicts the quality of children’s peer interactions. Preprint at 10.31234/osf.io/zcpsu_v1 (2026).",
+   "doi": "10.31234/osf.io/zcpsu_v1"
+  },
+  {
+   "id": "CR34",
+   "text": "34. Rossetto F Cardoso GC Laiolo P Eavesdropping and contagious alarming in bird communities Learn Behav. 2025 53 321 334 10.3758/s13420-025-00678-z 40457154 PMC12615574 Rossetto, F., Cardoso, G. C. & Laiolo, P. Eavesdropping and contagious alarming in bird communities. Learn Behav. 53 , 321–334 (2025). 10.3758/s13420-025-00678-z PMC12615574 40457154",
+   "doi": "10.3758/s13420-025-00678-z"
+  },
+  {
+   "id": "CR35",
+   "text": "35. Straßheim, J., Bousquet, C. A. H., Köchling, J., Renner, B. & Schupp, H. T. SPREAD - Open-source Toolbox for Quantifying Behavioural Contagion Dynamics. 10.48606/bnhwqgyuzsqayz1c (2026). PMC13650113 42850275",
+   "doi": "10.48606/bnhwqgyuzsqayz1c"
+  }
+ ],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "538_CR1",
+   "doi": "10.1037/10756-016",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Lewin, K. Behavior and development as a function of the total situation. in Manual of child psychology (ed. Carmichael, L.) 791–844 (John Wiley & Sons, Inc., 1946)."
+  },
+  {
+   "n": 2,
+   "key": "538_CR2",
+   "doi": "10.3819/ccbr.2025.200001",
+   "author": "PL McDougall",
+   "year": "2025",
+   "title": "",
+   "unstructured": "McDougall, P. L. When behaviors are contagious and mimicry matters: a 5-step framework for predicting the spontaneous transmission of automatic behavior. Comp. cognition Behav. Rev. 20, 97–125 (2025)."
+  },
+  {
+   "n": 3,
+   "key": "538_CR3",
+   "doi": "10.1177/1088868319882596",
+   "author": "B Parkinson",
+   "year": "2020",
+   "title": "",
+   "unstructured": "Parkinson, B. Intragroup emotion convergence: beyond contagion and social appraisal. Personal. Soc. Psychol. Rev. 24, 121–140 (2020)."
+  },
+  {
+   "n": 4,
+   "key": "538_CR4",
+   "doi": "10.1007/s12110-025-09488-8",
+   "author": "I Norscia",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Norscia, I. et al. Is it a match? Yawn contagion and smile mimicry in toddlers. Hum. Nat. 36, 70–97 (2025)."
+  },
+  {
+   "n": 5,
+   "key": "538_CR5",
+   "doi": "10.3758/bf03330380",
+   "author": "RR Provine",
+   "year": "1992",
+   "title": "",
+   "unstructured": "Provine, R. R. Contagious laughter: laughter is a sufficient stimulus for laughs and smiles. Bull. psychonomic Soc. 30, 1–4 (1992)."
+  },
+  {
+   "n": 6,
+   "key": "538_CR6",
+   "doi": "10.1093/tbm/ibz051",
+   "author": "BM Bell",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Bell, B. M. et al. Sensing eating mimicry among family members. Transl. Behav. Med. 9, 422–430 (2019)."
+  },
+  {
+   "n": 7,
+   "key": "538_CR7",
+   "doi": "10.1093/pnasnexus/pgae517",
+   "author": "K Gligorić",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Gligorić, K. et al. Food choice mimicry on a large university campus. PNAS nexus 3, pgae517 (2024)."
+  },
+  {
+   "n": 8,
+   "key": "538_CR8",
+   "doi": "10.1037/0022-3514.76.6.893",
+   "author": "TL Chartrand",
+   "year": "1999",
+   "title": "",
+   "unstructured": "Chartrand, T. L. & Bargh, J. A. The chameleon effect: the perception–behavior link and social interaction. J. Personal. Soc. Psychol. 76, 893–910 (1999)."
+  },
+  {
+   "n": 9,
+   "key": "538_CR9",
+   "doi": "10.1017/9781316676202.015",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Chetouani, M., Delaherche, É., Dumas, G. & Cohen, D. Interpersonal synchrony: from social perception to social interaction. in Social signal processing (eds Burgoon, J. K., Magnetat-Thalmann, N., Pantic, M. & Vinciarelli, A.) 202–212 (Cambridge University Press, Cambridge, UK, 2017)."
+  },
+  {
+   "n": 10,
+   "key": "538_CR10",
+   "doi": "10.1177/10888683241252036",
+   "author": "EB daSilva",
+   "year": "2025",
+   "title": "",
+   "unstructured": "daSilva, E. B. & Wood, A. How and why people synchronize: an integrated perspective. Pers. Soc. Psychol. Rev. 29, 159–187 (2025)."
+  },
+  {
+   "n": 11,
+   "key": "538_CR11",
+   "doi": "10.1038/s41583-019-0179-4",
+   "author": "E Redcay",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Redcay, E. & Schilbach, L. Using second-person neuroscience to elucidate the mechanisms of social interaction. Nat. Rev. Neurosci. 20, 495–505 (2019)."
+  },
+  {
+   "n": 12,
+   "key": "538_CR12",
+   "doi": "10.1146/annurev-psych-080123-101149",
+   "author": "L Schilbach",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Schilbach, L. & Redcay, E. Synchrony across brains. Annu. Rev. Psychol. 76, 883–911 (2025)."
+  },
+  {
+   "n": 13,
+   "key": "538_CR13",
+   "doi": "10.1038/s41598-019-49698-6",
+   "author": "MW Campbell",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Campbell, M. W. & Cox, C. R. Observational data reveal evidence and parameters of contagious yawning in the behavioral repertoire of captive-reared chimpanzees (Pan troglodytes). Sci. Rep. 9, 13271 (2019)."
+  },
+  {
+   "n": 14,
+   "key": "538_CR14",
+   "doi": "10.1007/s40750-017-0059-y",
+   "author": "R Kapitány",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Kapitány, R. & Nielsen, M. Are yawns really contagious? A critique and quantification of yawn contagion. Adapt. Hum. Behav. Physiol. 3, 134–155 (2017)."
+  },
+  {
+   "n": 15,
+   "key": "538_CR15",
+   "doi": "10.1371/journal.pone.0031027",
+   "author": "RC Hermans",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Hermans, R. C. et al. Mimicry of food intake: the dynamic interplay between eating companions. PLoS one 7, e31027 (2012)."
+  },
+  {
+   "n": 16,
+   "key": "538_CR16",
+   "doi": "10.1016/j.appet.2015.01.015",
+   "author": "M Sharps",
+   "year": "2015",
+   "title": "",
+   "unstructured": "Sharps, M. et al. Examining evidence for behavioural mimicry of parental eating by adolescent females. An observational study. Appetite 89, 56–61 (2015)."
+  },
+  {
+   "n": 17,
+   "key": "538_CR17",
+   "doi": "10.1016/j.cub.2024.11.052",
+   "author": "E Onishi",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Onishi, E., Brooks, J., Inoue, S. & Yamamoto, S. Socially contagious urination in chimpanzees. Curr. Biol. 35, R58–R59 (2025)."
+  },
+  {
+   "n": 18,
+   "key": "538_CR18",
+   "doi": "10.3389/fpsyg.2022.780665",
+   "author": "M De Weck",
+   "year": "2022",
+   "title": "",
+   "unstructured": "De Weck, M., Perriard, B., Annoni, J.-M. & Britz, J. Hearing someone laugh and seeing someone yawn: modality-specific contagion of laughter and yawning in the absence of others. Front. Psychol. 13, 780665 (2022)."
+  },
+  {
+   "n": 19,
+   "key": "538_CR19",
+   "doi": "10.1177/1046496409358618",
+   "author": "RL Moreland",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Moreland, R. L. Are dyads really groups? Small group Res. 41, 251–267 (2010)."
+  },
+  {
+   "n": 20,
+   "key": "538_CR20",
+   "doi": "10.1371/journal.pone.0028472",
+   "author": "I Norscia",
+   "year": "2011",
+   "title": "",
+   "unstructured": "Norscia, I. & Palagi, E. Yawn contagion and empathy in Homo sapiens. PLoS one 6, e28472 (2011)."
+  },
+  {
+   "n": 21,
+   "key": "538_CR21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "R Core Team. R: a language and environment for statistical computing. R Foundation for Statistical Computing (2025)."
+  },
+  {
+   "n": 22,
+   "key": "538_CR22",
+   "doi": "10.1037/adb0000669",
+   "author": "MA Halvorson",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Halvorson, M. A., McCabe, C. J., Kim, D. S., Cao, X. & King, K. M. Making sense of some odd ratios: a tutorial and improvements to present practices in reporting and visualizing quantities of interest for binary and count outcome models. Psychol. Addictive Behav. 36, 284–295 (2022)."
+  },
+  {
+   "n": 23,
+   "key": "538_CR23",
+   "doi": "10.1016/j.metip.2023.100120",
+   "author": "MA García-Pérez",
+   "year": "2023",
+   "title": "",
+   "unstructured": "García-Pérez, M. A. Use and misuse of corrections for multiple testing. Methods Psychol. 8, 100120 (2023)."
+  },
+  {
+   "n": 24,
+   "key": "538_CR24",
+   "doi": "10.2202/1544-6115.1585",
+   "author": "B Phipson",
+   "year": "2010",
+   "title": "",
+   "unstructured": "Phipson, B. & Smyth, G. K. Permutation p-values should never be zero: calculating exact p-values when permutations are randomly drawn. Stat. Appl. Genet. Mol. Biol. 9, 39 (2010)."
+  },
+  {
+   "n": 25,
+   "key": "538_CR25",
+   "doi": "10.1214/ss/1032280214",
+   "author": "TJ DiCiccio",
+   "year": "1996",
+   "title": "",
+   "unstructured": "DiCiccio, T. J. & Efron, B. Bootstrap confidence intervals. Stat. Sci. 11, 189–228 (1996)."
+  },
+  {
+   "n": 26,
+   "key": "538_CR26",
+   "doi": "10.31219/osf.io/tvzcp_v1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Straßheim, J. et al. Food as an Icebreaker: The Impact of Social Eating on Freezing Body movements in Natural Conversations. Preprint at https://doi.org/10.31219/osf.io/tvzcp_v1 (2025)."
+  },
+  {
+   "n": 27,
+   "key": "538_CR27",
+   "doi": "10.1007/s00265-022-03284-5",
+   "author": "D Valente",
+   "year": "2022",
+   "title": "",
+   "unstructured": "Valente, D. et al. First evidence of contagious yawning in a wild lemur. Behav. Ecol. Sociobiol. 77, 11 (2022)."
+  },
+  {
+   "n": 28,
+   "key": "538_CR28",
+   "doi": "10.1073/pnas.1116141109",
+   "author": "AC Gallup",
+   "year": "2012",
+   "title": "",
+   "unstructured": "Gallup, A. C. et al. Visual attention and the acquisition of information in human crowds. PNAS 109, 7245–7250 (2012)."
+  },
+  {
+   "n": 29,
+   "key": "538_CR29",
+   "doi": "10.1073/pnas.2414291121",
+   "author": "H Chiba-Okabe",
+   "year": "2024",
+   "title": "",
+   "unstructured": "Chiba-Okabe, H. & Plotkin, J. B. Social learning with complex contagion. Proc. Natl. Acad. Sci. 121, e2414291121 (2024)."
+  },
+  {
+   "n": 30,
+   "key": "538_CR30",
+   "doi": "10.1016/j.cub.2025.08.005",
+   "author": "OC Meisner",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Meisner, O. C. et al. Diverse and flexible strategies enable successful cooperation in marmoset dyads. Curr. Biol. 35, 4509–4521.e5 (2025)."
+  },
+  {
+   "n": 31,
+   "key": "538_CR31",
+   "doi": "10.1016/j.jcps.2016.06.003",
+   "author": "K Woolley",
+   "year": "2017",
+   "title": "",
+   "unstructured": "Woolley, K. & Fishbach, A. A recipe for friendship: similar food consumption promotes trust and cooperation. J. Consum. Psychol. 27, 1–10 (2017)."
+  },
+  {
+   "n": 32,
+   "key": "538_CR32",
+   "doi": "10.1177/0956797619830633",
+   "author": "K Woolley",
+   "year": "2019",
+   "title": "",
+   "unstructured": "Woolley, K. & Fishbach, A. Shared plates, shared minds: consuming from a shared plate promotes cooperation. Psychol. Sci. 30, 541–552 (2019)."
+  },
+  {
+   "n": 33,
+   "key": "538_CR33",
+   "doi": "10.31234/osf.io/zcpsu_v1",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Putra, P. et al. Smile synchrony predicts the quality of children’s peer interactions. Preprint at https://doi.org/10.31234/osf.io/zcpsu_v1 (2026)."
+  },
+  {
+   "n": 34,
+   "key": "538_CR34",
+   "doi": "10.3758/s13420-025-00678-z",
+   "author": "F Rossetto",
+   "year": "2025",
+   "title": "",
+   "unstructured": "Rossetto, F., Cardoso, G. C. & Laiolo, P. Eavesdropping and contagious alarming in bird communities. Learn Behav. 53, 321–334 (2025)."
+  },
+  {
+   "n": 35,
+   "key": "538_CR35",
+   "doi": "10.48606/bnhwqgyuzsqayz1c",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Straßheim, J., Bousquet, C. A. H., Köchling, J., Renner, B. & Schupp, H. T. SPREAD - Open-source Toolbox for Quantifying Behavioural Contagion Dynamics. https://doi.org/10.48606/bnhwqgyuzsqayz1c (2026)."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2098676269",
+   "doi": "10.1037/0022-3514.76.6.893",
+   "title": "The chameleon effect: The perception–behavior link and social interaction.",
+   "year": 1999,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Tanya L. Chartrand",
+    "John A. Bargh"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1507985183",
+   "doi": "10.1214/ss/1032280214",
+   "title": "Bootstrap confidence intervals",
+   "year": 1996,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Thomas J. DiCiccio",
+    "Bradley Efron"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2013223495",
+   "doi": "10.2202/1544-6115.1585",
+   "title": "Permutation P-values Should Never Be Zero: Calculating Exact P-values When Permutations Are Randomly Drawn",
+   "year": 2010,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Belinda Phipson",
+    "Gordon K. Smyth"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2947717764",
+   "doi": "10.1038/s41583-019-0179-4",
+   "title": "Using second-person neuroscience to elucidate the mechanisms of social interaction",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth Redcay",
+    "Leonhard Schilbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4327923045",
+   "doi": "10.1016/j.metip.2023.100120",
+   "title": "Use and misuse of corrections for multiple testing",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Miguel Ángel García-Pérez"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403678592",
+   "doi": "10.1146/annurev-psych-080123-101149",
+   "title": "Synchrony Across Brains",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Leonhard Schilbach",
+    "Elizabeth Redcay"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4398170565",
+   "doi": "10.1177/10888683241252036",
+   "title": "How and Why People Synchronize: An Integrated Perspective",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Elizabeth B. daSilva",
+    "Adrienne Wood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2505855976",
+   "doi": "10.1037/10756-016",
+   "title": "Behavior and development as a function of the total situation.",
+   "year": 2005,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kurt Lewin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2042530206",
+   "doi": "10.3758/bf03330380",
+   "title": "Contagious laughter: Laughter is a sufficient stimulus for laughs and smiles",
+   "year": 1992,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Robert R. Provine"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2132563130",
+   "doi": "10.1177/1046496409358618",
+   "title": "Are Dyads Really Groups?",
+   "year": 2010,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Richard L. Moreland"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2112179704",
+   "doi": "10.1073/pnas.1116141109",
+   "title": "Visual attention and the acquisition of information in human crowds",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Andrew C. Gallup",
+    "Joseph J. Hale",
+    "David J. T. Sumpter",
+    "Simon Garnier",
+    "Alex Kacelnik",
+    "John Richard Krebs",
+    "Iain D. Couzin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2001582354",
+   "doi": "10.1371/journal.pone.0028472",
+   "title": "Yawn Contagion and Empathy in Homo sapiens",
+   "year": 2011,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ivan Norscia",
+    "Elisabetta Palagi"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2466119174",
+   "doi": "10.1016/j.jcps.2016.06.003",
+   "title": "A recipe for friendship: Similar food consumption promotes trust and cooperation",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kaitlin Woolley",
+    "Ayelet Fishbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2981673751",
+   "doi": "10.1177/1088868319882596",
+   "title": "Intragroup Emotion Convergence: Beyond Contagion and Social Appraisal",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Brian Parkinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2127936692",
+   "doi": "10.1371/journal.pone.0031027",
+   "title": "Mimicry of Food Intake: The Dynamic Interplay between Eating Companions",
+   "year": 2012,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Roel C.J. Hermans",
+    "Anna Lichtwarck‐Aschoff",
+    "Kirsten E. Bevelander",
+    "C. Peter Herman",
+    "Junilla K. Larsen",
+    "Rutger C. M. E. Engels"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4413789123",
+   "doi": "10.1016/j.cub.2025.08.005",
+   "title": "Diverse and Flexible Strategies Enable Successful Cooperation in Marmoset Dyads",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Olivia C. Meisner",
+    "Weikang Shi",
+    "Amrita R. Nair",
+    "Gargi Nandy",
+    "Monika P. Jadi",
+    "Anirvan S. Nandy",
+    "Steve W. C. Chang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2904298094",
+   "doi": "10.1177/0956797619830633",
+   "title": "Shared Plates, Shared Minds: Consuming From a Shared Plate Promotes Cooperation",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaitlin Woolley",
+    "Ayelet Fishbach"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3157903541",
+   "doi": "10.1037/adb0000669",
+   "title": "Making sense of some odd ratios: A tutorial and improvements to present practices in reporting and visualizing quantities of interest for binary and count outcome models.",
+   "year": 2022,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Max Andrew Halvorson",
+    "Connor J. McCabe",
+    "Dale S. Kim",
+    "Xiaolin Cao",
+    "Kevin Michael King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7129266306",
+   "doi": "10.1038/s44271-026-00557-x",
+   "title": "Smile synchrony as a marker of children’s group interaction quality",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Prasetia Utama Putra",
+    "Bernadette Denk",
+    "Stephanie Farah",
+    "Fumihiro Kano",
+    "Jens C. Pruessner",
+    "Jeanine Grütter"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404442857",
+   "doi": "10.1093/pnasnexus/pgae517",
+   "title": "Food choice mimicry on a large university campus",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Kristina Gligorić",
+    "Arnaud Chioléro",
+    "Emre Kıcıman",
+    "Ryen W. White",
+    "Eric J. Horvitz",
+    "Robert West"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2972677134",
+   "doi": "10.1038/s41598-019-49698-6",
+   "title": "Observational data reveal evidence and parameters of contagious yawning in the behavioral repertoire of captive-reared chimpanzees (Pan troglodytes)",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthew Campbell",
+    "Cathleen R. Cox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404754572",
+   "doi": "10.1073/pnas.2414291121",
+   "title": "Social learning with complex contagion",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hiroaki Chiba-Okabe",
+    "Joshua B. Plotkin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408416368",
+   "doi": "10.1007/s12110-025-09488-8",
+   "title": "Is it a Match? Yawn Contagion and Smile Mimicry in Toddlers",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Ivan Norscia",
+    "Marta Caselli",
+    "Chiara Scianna",
+    "Sara Morone",
+    "Martina Brescini",
+    "Giada Cordoni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7203947268",
+   "doi": "10.48606/bnhwqgyuzsqayz1c",
+   "title": "SPREAD - Open-source Toolbox for Quantifying Behavioural Contagion Dynamics",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jana Straßheim",
+    "Christophe A. H. Bousquet",
+    "Johanna Köchling",
+    "Britta Renner",
+    "Harald Thomas Schupp"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2000281575",
+   "doi": "10.1016/j.appet.2015.01.015",
+   "title": "Examining evidence for behavioural mimicry of parental eating by adolescent females. An observational study",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Maxine A Sharps",
+    "Suzanne Higgs",
+    "Jacqueline M. Blissett",
+    "Arie Nouwen",
+    "Magdalena Chechlacz",
+    "Harriet A. Allen",
+    "Eric Robinson"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2588932778",
+   "doi": "10.1007/s40750-017-0059-y",
+   "title": "Are Yawns really Contagious? A Critique and Quantification of Yawn Contagion",
+   "year": 2017,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Rohan Kapitány",
+    "Mark Nielsen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410951348",
+   "doi": "10.3758/s13420-025-00678-z",
+   "title": "Eavesdropping and contagious alarming in bird communities",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Federica Rossetto",
+    "Gonçalo C. Cardoso",
+    "Paola Laiolo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4312213396",
+   "doi": "10.1007/s00265-022-03284-5",
+   "title": "First evidence of contagious yawning in a wild lemur",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Daria Valente",
+    "Valeria Torti",
+    "Chiara De Gregorio",
+    "Marco Gamba",
+    "Filippo Carugati",
+    "Longondraza Miaretsoa",
+    "Francesca Pavoni",
+    "Teresa Raimondi",
+    "Jonah Ratsimbazafy",
+    "Cristina Giacoma"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406617137",
+   "doi": "10.1016/j.cub.2024.11.052",
+   "title": "Socially contagious urination in chimpanzees",
+   "year": 2025,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Ena Onishi",
+    "James Brooks",
+    "Sota Inoue",
+    "Shinya Yamamoto"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2734376044",
+   "doi": "10.1017/9781316676202.015",
+   "title": "Interpersonal Synchrony: From Social Perception to Social Interaction",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohamed Chétouani",
+    "Emilie Delaherche",
+    "Guillaume Dumas",
+    "David Cohen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4213387684",
+   "doi": "10.3389/fpsyg.2022.780665",
+   "title": "Hearing Someone Laugh and Seeing Someone Yawn: Modality-Specific Contagion of Laughter and Yawning in the Absence of Others",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Micaela De Weck",
+    "Benoît Perriard",
+    "Jean‐Marie Annoni",
+    "Juliane Britz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404566133",
+   "doi": "10.3819/ccbr.2025.200001",
+   "title": "When Behaviors Are Contagious and Mimicry Matters: A 5-Step Framework for Predicting the Spontaneous Transmission of Automatic Behavior",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Petra L. McDougall"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4406983680",
+   "doi": "10.31219/osf.io/tvzcp_v1",
+   "title": "Food as an Icebreaker: The Impact of Social Eating on Freezing Body Movements in Natural Conversations",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jana Straßheim",
+    "Christophe A. H. Bousquet",
+    "Johanna Köchling",
+    "Martin C. Wikelski",
+    "Harald Thomas Schupp",
+    "Britta Renner"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2944985829",
+   "doi": "10.1093/tbm/ibz051",
+   "title": "Sensing eating mimicry among family members",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Brooke Marie Bell",
+    "Donna Spruijt‐Metz",
+    "George G. Vega Yon",
+    "Abu Sayeed Mondol",
+    "Ridwan Alam",
+    "Meiyi Ma",
+    "Ifat Afrin Emi",
+    "John C. Lach",
+    "John A. Stankovic",
+    "Kayla de la Haye"
+   ]
+  }
+ ]
+}

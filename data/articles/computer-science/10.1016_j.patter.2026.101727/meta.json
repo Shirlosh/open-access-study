@@ -1,0 +1,1351 @@
+{
+ "doi": "10.1016/j.patter.2026.101727",
+ "key": "10.1016_j.patter.2026.101727",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "Gaussian-aligned generative modeling enables prognostic detection of low-incidence events in clinical data",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Jie Zhang",
+  "Julaiti Tumalisi",
+  "Sei Suguro",
+  "Takuya Kudo",
+  "Jiemin Pan"
+ ],
+ "openalex_id": "https://openalex.org/W7238798433",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7238798433.pdf",
+ "words": 10433,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101727_bib1",
+   "doi": "10.1136/bmj.b375",
+   "author": "Moons",
+   "year": "2009",
+   "title": "Prognosis and prognostic research: what, why, and how?",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101727_bib2",
+   "doi": "",
+   "author": "Damen",
+   "year": "2016",
+   "title": "Prediction models for cardiovascular disease risk in the general population: systematic review",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101727_bib3",
+   "doi": "10.1109/tkde.2008.239",
+   "author": "He",
+   "year": "2009",
+   "title": "Learning from imbalanced data",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101727_bib4",
+   "doi": "10.1186/s40537-019-0192-5",
+   "author": "Johnson",
+   "year": "2019",
+   "title": "Survey on deep learning with class imbalance",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101727_bib5",
+   "doi": "10.1038/s41591-024-03123-2",
+   "author": "Gregg",
+   "year": "2024",
+   "title": "The burden of diabetes-associated multiple long-term conditions on years of life spent and lost",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101727_bib6",
+   "doi": "10.1056/nejmoa1608664",
+   "author": "Rawshani",
+   "year": "2017",
+   "title": "Mortality and cardiovascular disease in type 1 and type 2 diabetes",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101727_bib7",
+   "doi": "10.1016/s2213-8587(14)70219-0",
+   "author": "Shah",
+   "year": "2015",
+   "title": "Type 2 diabetes and incidence of cardiovascular diseases: a cohort study in 1· 9 million people",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101727_bib8",
+   "doi": "10.1056/nejmoa0707943",
+   "author": "Metzger",
+   "year": "2008",
+   "title": "Hyperglycemia and adverse pregnancy outcomes",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101727_bib9",
+   "doi": "10.1038/s41572-019-0098-8",
+   "author": "McIntyre",
+   "year": "2019",
+   "title": "Gestational diabetes mellitus",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101727_bib10",
+   "doi": "",
+   "author": "Riley",
+   "year": "2020",
+   "title": "Calculating the sample size required for developing a clinical prediction model",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101727_bib11",
+   "doi": "10.1613/jair.953",
+   "author": "Chawla",
+   "year": "2002",
+   "title": "SMOTE: synthetic minority over-sampling technique",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101727_bib12",
+   "doi": "",
+   "author": "He",
+   "year": "2008",
+   "title": "ADASYN: Adaptive synthetic sampling approach for imbalanced learning",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101727_bib13",
+   "doi": "10.1016/j.ins.2019.07.070",
+   "author": "Elreedy",
+   "year": "2019",
+   "title": "A comprehensive analysis of synthetic minority oversampling technique (SMOTE) for handling class imbalance",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101727_bib14",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Kingma, D.P., and Welling, M. (2014). Auto-encoding Variational Bayes. International Conference on Learning Representations (ICLR)."
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101727_bib15",
+   "doi": "",
+   "author": "Goodfellow",
+   "year": "2014",
+   "title": "Generative adversarial nets",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101727_bib16",
+   "doi": "10.1038/s44222-024-00245-7",
+   "author": "van Breugel",
+   "year": "2024",
+   "title": "Synthetic data in biomedicine via generative artificial intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101727_bib17",
+   "doi": "",
+   "author": "Xu",
+   "year": "2019",
+   "title": "Modeling tabular data using conditional GAN",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101727_bib18",
+   "doi": "",
+   "author": "Ho",
+   "year": "2020",
+   "title": "Denoising diffusion probabilistic models",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101727_bib19",
+   "doi": "",
+   "author": "Kotelnikov",
+   "year": "2023",
+   "title": "TabDDPM: Modelling tabular data with diffusion models",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101727_bib20",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, H., Zhang, J., Srinivasan, B., Shen, Z., Qin, X., Faloutsos, C., Rangwala, H., and Karypis, G. (2024). Mixed-type Tabular Data Synthesis with Score-Based Diffusion in Latent Space. The Twelfth International Conference on Learning Representations (ICLR)."
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101727_bib21",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Song, Y., Sohl-Dickstein, J., Kingma, D.P., Kumar, A., Ermon, S., and Poole, B. (2021). Score-based Generative Modeling through Stochastic Differential Equations. International Conference on Learning Representations (ICLR)."
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101727_bib22",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Pandey, K., Rissanen, S., Heurtel-Depeiges, D., Mahoney, M.W., Tirinzoni, A., Mandt, S., and Vahdat, A. (2025). Heavy-tailed Diffusion Models. The Thirteenth International Conference on Learning Representations (ICLR)."
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101727_bib23",
+   "doi": "10.1056/nejm200504143521525",
+   "author": "Woloshin",
+   "year": "2005",
+   "title": "Distribution of C-reactive protein values in the United States",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101727_bib24",
+   "doi": "10.1093/ije/dys203",
+   "author": "Zhao",
+   "year": "2014",
+   "title": "Cohort profile: the China Health and Retirement Longitudinal Study (CHARLS)",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101727_bib25",
+   "doi": "",
+   "author": "Zipf",
+   "year": "2013",
+   "title": "National health and nutrition examination survey: Plan and operations, 1999-2010",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101727_bib26",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Carlini, N., Hayes, J., Nasr, M., Jagielski, M., Sehwag, V., Tramer, F., Balle, B., Ippolito, D., and Wallace, E. (2023). Extracting Training Data from Diffusion Models. 32nd USENIX Security Symposium (USENIX Security 23) pp. 5253–5270."
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101727_bib27",
+   "doi": "10.1109/sp46214.2022.9833649",
+   "author": "Carlini",
+   "year": "2022",
+   "title": "Membership inference attacks from first principles",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101727_bib28",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "U.S. Congress (1996). Health Insurance Portability and Accountability Act of 1996. Public Law 104–191, 110 Stat. 1936. URL: https://www.govinfo.gov/app/details/PLAW-104publ191."
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101727_bib29",
+   "doi": "",
+   "author": "",
+   "year": "2016",
+   "title": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation)",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101727_bib30",
+   "doi": "10.1371/journal.pone.0118432",
+   "author": "Saito",
+   "year": "2015",
+   "title": "The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101727_bib31",
+   "doi": "10.1097/ede.0b013e3181c30fb2",
+   "author": "Steyerberg",
+   "year": "2010",
+   "title": "Assessing the performance of prediction models: a framework for traditional and novel measures",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101727_bib32",
+   "doi": "",
+   "author": "Van Calster",
+   "year": "2025",
+   "title": "Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101727_bib33",
+   "doi": "10.1145/1143844.1143874",
+   "author": "Davis",
+   "year": "2006",
+   "title": "The relationship between precision-recall and ROC curves",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101727_bib34",
+   "doi": "10.1186/1471-2105-14-106",
+   "author": "Blagus",
+   "year": "2013",
+   "title": "SMOTE for high-dimensional class-imbalanced data",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101727_bib35",
+   "doi": "",
+   "author": "Arnett",
+   "year": "2019",
+   "title": "2019 ACC/AHA guideline on the primary prevention of cardiovascular disease: A report of the American College of Cardiology/American Heart Association task force on clinical practice guidelines",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101727_bib36",
+   "doi": "10.1093/eurheartj/ehab309",
+   "author": "",
+   "year": "2021",
+   "title": "Score2 risk prediction algorithms: new models to estimate 10-year risk of cardiovascular disease in europe",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101727_bib37",
+   "doi": "10.1186/s12978-022-01496-6",
+   "author": "Wu",
+   "year": "2022",
+   "title": "Serum urea acid and urea nitrogen levels are risk factors for maternal and fetal outcomes of pregnancy: a retrospective cohort study",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101727_bib38",
+   "doi": "10.1097/aog.0000000000003891",
+   "author": "",
+   "year": "2020",
+   "title": "Gestational hypertension and preeclampsia: ACOG practice bulletin, number 222",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.patter.2026.101727_bib39",
+   "doi": "",
+   "author": "Cui",
+   "year": "2024",
+   "title": "Synthesizing multimodal electronic health records via predictive diffusion models",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.patter.2026.101727_bib40",
+   "doi": "10.52202/075280-1418",
+   "author": "Yang",
+   "year": "2023",
+   "title": "Directional diffusion models for graph representation learning",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.patter.2026.101727_bib41",
+   "doi": "10.1186/s12916-019-1426-2",
+   "author": "Kelly",
+   "year": "2019",
+   "title": "Key challenges for delivering clinical impact with artificial intelligence",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.patter.2026.101727_bib42",
+   "doi": "",
+   "author": "Yang",
+   "year": "2024",
+   "title": "Tabular data synthesis with differential privacy: A survey",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.patter.2026.101727_bib43",
+   "doi": "10.1007/11787006_1",
+   "author": "Dwork",
+   "year": "2006",
+   "title": "Differential privacy",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.patter.2026.101727_bib44",
+   "doi": "10.1038/s41746-020-00323-1",
+   "author": "Rieke",
+   "year": "2020",
+   "title": "The future of digital health with federated learning",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.patter.2026.101727_bib45",
+   "doi": "",
+   "author": "Ashcroft",
+   "year": "2008",
+   "title": "The declaration of Helsinki",
+   "unstructured": ""
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.patter.2026.101727_bib46",
+   "doi": "10.1007/s00125-006-0503-1",
+   "author": "Jia",
+   "year": "2007",
+   "title": "Epidemiological characteristics of diabetes mellitus and impaired glucose regulation in a Chinese adult population: the Shanghai Diabetes Studies, a cross-sectional 3-year follow-up study in Shanghai urban communities",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.patter.2026.101727_bib47",
+   "doi": "10.1161/01.str.19.5.547",
+   "author": "Foulkes",
+   "year": "1988",
+   "title": "The Stroke Data Bank: design, methods, and baseline characteristics",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.patter.2026.101727_bib48",
+   "doi": "10.1161/01.cir.90.1.583",
+   "author": "Tunstall-Pedoe",
+   "year": "1994",
+   "title": "Myocardial infarction and coronary deaths in the World Health Organization MONICA Project: Registration procedures, event rates, and case-fatality rates in 38 populations from 21 countries in four continents",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.patter.2026.101727_bib49",
+   "doi": "10.18637/jss.v045.i03",
+   "author": "Buuren",
+   "year": "2011",
+   "title": "mice: Multivariate imputation by chained equations in R",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.patter.2026.101727_bib50",
+   "doi": "10.1111/j.2517-6161.1964.tb00553.x",
+   "author": "Box",
+   "year": "1964",
+   "title": "An analysis of transformations",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.patter.2026.101727_bib51",
+   "doi": "",
+   "author": "Nichol",
+   "year": "2021",
+   "title": "Improved denoising diffusion probabilistic models",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.patter.2026.101727_bib52",
+   "doi": "",
+   "author": "Lemaître",
+   "year": "2017",
+   "title": "Imbalanced-learn: A Python toolbox to tackle the curse of imbalanced datasets in machine learning",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.patter.2026.101727_bib53",
+   "doi": "10.1109/dsaa.2016.49",
+   "author": "Patki",
+   "year": "2016",
+   "title": "The synthetic data vault",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.patter.2026.101727_bib54",
+   "doi": "",
+   "author": "Esteban",
+   "year": "2017",
+   "title": "Real-valued (medical) time series generation with recurrent conditional GANs",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.patter.2026.101727_bib55",
+   "doi": "",
+   "author": "Efron",
+   "year": "1994",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.patter.2026.101727_bib56",
+   "doi": "10.1109/jbhi.2020.2980262",
+   "author": "Yoon",
+   "year": "2020",
+   "title": "Anonymization through data synthesis using generative adversarial networks (ADS-GAN)",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.patter.2026.101727_bib57",
+   "doi": "10.2196/23139",
+   "author": "El Emam",
+   "year": "2020",
+   "title": "Evaluating identity disclosure risk in fully synthetic health data: model development and validation",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.patter.2026.101727_bib58",
+   "doi": "",
+   "author": "Hilprecht",
+   "year": "2019",
+   "title": "Monte Carlo and reconstruction membership inference attacks against generative models",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.patter.2026.101727_bib59",
+   "doi": "",
+   "author": "Lundberg",
+   "year": "2017",
+   "title": "A unified approach to interpreting model predictions",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.patter.2026.101727_bib60",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, J., Tumalisi, J., Suguro, S., Kudo, T., and Pan, J. (2026). GaussDiff: Synthetic datasets. Zenodo. https://doi.org/10.5281/zenodo.23461699."
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.patter.2026.101727_bib61",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Zhang, J., Tumalisi, J., Suguro, S., Kudo, T., and Pan, J. (2026). GaussDiff: Gaussian-aligned generative modeling for low-incidence clinical event prediction. Zenodo. https://doi.org/10.5281/zenodo.23450502."
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2618851150",
+   "doi": "10.48550/arxiv.1705.07874",
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "year": 2017,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Scott M. Lundberg",
+    "Su‐In Lee"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2148143831",
+   "doi": "10.1613/jair.953",
+   "title": "SMOTE: Synthetic Minority Over-sampling Technique",
+   "year": 2002,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Nitesh V. Chawla",
+    "Kevin W. Bowyer",
+    "Lawrence O'Higgins Hall",
+    "W. Philip Kegelmeyer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1995945562",
+   "doi": "10.1201/9780429246593",
+   "title": "An Introduction to the Bootstrap",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Bradley Efron",
+    "Robert John Tibshirani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3036167779",
+   "doi": "10.48550/arxiv.2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jonathan Ho",
+    "Ajay Jain",
+    "Pieter Abbeel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2115098571",
+   "doi": "10.18637/jss.v045.i03",
+   "title": "mice: Multivariate Imputation by Chained Equations inR",
+   "year": 2011,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Stef van Buuren",
+    "Catharina G. M. Groothuis‐Oudshoorn"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W129305155",
+   "doi": "10.1111/j.2517-6161.1964.tb00553.x",
+   "title": "An Analysis of Transformations",
+   "year": 1964,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George E. P. Box",
+    "David Roxbee Cox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2118978333",
+   "doi": "10.1109/tkde.2008.239",
+   "title": "Learning from Imbalanced Data",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haibo He",
+    "Edwardo A. Garcia"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1976526581",
+   "doi": "10.1145/1143844.1143874",
+   "title": "The relationship between Precision-Recall and ROC curves",
+   "year": 2006,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jesse J. Davis",
+    "Mark H. Goadrich"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1966716734",
+   "doi": "10.1371/journal.pone.0118432",
+   "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+   "year": 2015,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Takaya Saito",
+    "Marc Rehmsmeier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2911978475",
+   "doi": "10.1007/11787006_1",
+   "title": "Differential Privacy",
+   "year": 2006,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Cynthia Dwork"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2104933073",
+   "doi": "10.1109/ijcnn.2008.4633969",
+   "title": "ADASYN: Adaptive synthetic sampling approach for imbalanced learning",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Haibo He",
+    "Yang Bai",
+    "Edwardo A. Garcia",
+    "Shutao Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3121345697",
+   "doi": "",
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Yang Sup Song",
+    "Jascha Sohl‐Dickstein",
+    "Diederik P. Kingma",
+    "Abhishek Kumar",
+    "Stefano Ermon",
+    "Ben Poole"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2119910794",
+   "doi": "10.1097/ede.0b013e3181c30fb2",
+   "title": "Assessing the Performance of Prediction Models: A Framework for Traditional and Novel Measures",
+   "year": 2009,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ewout Willem Steyerberg",
+    "Andrew Julian Vickers",
+    "Nancy R. Cook",
+    "Thomas Alexander Gerds",
+    "Mithat Gönen",
+    "Nancy A. Obuchowski",
+    "Michael J. Pencina",
+    "Michael W. Kattan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1592674309",
+   "doi": "10.1056/nejmoa0707943",
+   "title": "Hyperglycemia and Adverse Pregnancy Outcomes",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "The HAPO Study Cooperative Research Group"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3122887982",
+   "doi": "10.48550/arxiv.2102.09672",
+   "title": "Improved Denoising Diffusion Probabilistic Models",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alex Nichol",
+    "Prafulla Dhariwal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2128573775",
+   "doi": "10.1093/ije/dys203",
+   "title": "Cohort Profile: The China Health and Retirement Longitudinal Study (CHARLS)",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yaohui Zhao",
+    "Yisong Hu",
+    "James Patrick Smith",
+    "John A Strauss",
+    "Gonghuan Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012501605",
+   "doi": "10.1038/s41746-020-00323-1",
+   "title": "The future of digital health with federated learning",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Nicola Rieke",
+    "Jonny Hancox",
+    "Wenqi Li",
+    "Fausto Milletarì",
+    "Holger R. Roth",
+    "Shadi Albarqouni",
+    "Spyridon Bakas",
+    "Mathieu N. Galtier",
+    "Bennett A. Landman",
+    "Klaus Maier-Hein"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2982580298",
+   "doi": "10.1186/s12916-019-1426-2",
+   "title": "Key challenges for delivering clinical impact with artificial intelligence",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Christopher J. Kelly",
+    "Alan Karthikesalingam",
+    "Mustafa Suleyman",
+    "Greg S. Corrado",
+    "Dominic King"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012413426",
+   "doi": "10.1136/bmj.m441",
+   "title": "Calculating the sample size required for developing a clinical prediction model",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Richard D Riley",
+    "Joie Ensor",
+    "Kym I E Snell",
+    "Frank E. Harrell",
+    "Glen Philip Martin",
+    "Johannes B. Reitsma",
+    "Karel G.M. Moons",
+    "Gary S. Collins",
+    "Maarten van Smeden"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4211032164",
+   "doi": "10.1097/aog.0000000000003891",
+   "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": []
+  },
+  {
+   "openalex_id": "https://openalex.org/W2936503027",
+   "doi": "10.1186/s40537-019-0192-5",
+   "title": "Survey on deep learning with class imbalance",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Justin M. Johnson",
+    "Taghi M. Khoshgoftaar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2954395498",
+   "doi": "10.48550/arxiv.1907.00503",
+   "title": "Modeling Tabular data using Conditional GAN",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Lei Xu",
+    "Maria Skoularidou",
+    "Alfredo Cuesta‐Infante",
+    "Kalyan K. Veeramachaneni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3166015112",
+   "doi": "10.1093/eurheartj/ehab309",
+   "title": "SCORE2 risk prediction algorithms: new models to estimate 10-year risk of cardiovascular disease in Europe",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Steven H J Hageman",
+    "Lisa A M Pennells",
+    "Francisco Ojeda",
+    "Stephen K. Kaptoge",
+    "Kari Kuulasmaa",
+    "Tamar I. de Vries",
+    "Zhe Xu",
+    "Frank Kee",
+    "Ryan Chung",
+    "Angela Wood"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2031498851",
+   "doi": "10.1161/01.cir.90.1.583",
+   "title": "Myocardial infarction and coronary deaths in the World Health Organization MONICA Project. Registration procedures, event rates, and case-fatality rates in 38 populations from 21 countries in four continents.",
+   "year": 1994,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Hugh Tunstall‐Pedoe",
+    "Kari Kuulasmaa",
+    "Philippe Amouyel",
+    "Dominique Arveiler",
+    "Anna-Maija Rajakangas",
+    "Andrzej Pająk"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2961520387",
+   "doi": "10.1038/s41572-019-0098-8",
+   "title": "Gestational diabetes mellitus",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "David H. McIntyre",
+    "Patrick M. Catalano",
+    "Cuilin Zhang",
+    "Gernot Desoyé",
+    "Elisabeth Reinhardt Mathiesen",
+    "Peter Damm"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4288057780",
+   "doi": "10.1109/sp46214.2022.9833649",
+   "title": "Membership Inference Attacks From First Principles",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Nicholas Carlini",
+    "Steve A. Chien",
+    "Milad Nasr",
+    "Shuang Song",
+    "Andreas F. Terzis",
+    "Florian Tramèr"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2469110126",
+   "doi": "",
+   "title": "National health and nutrition examination survey: plan and operations, 1999-2010.",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "George Zipf",
+    "Michele M. Chiappa",
+    "Kathryn S Porter",
+    "Yechiam Ostchega",
+    "Brenda G. Lewis",
+    "Jennifer Dostal"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2622068151",
+   "doi": "10.48550/arxiv.1706.02633",
+   "title": "Real-valued (Medical) Time Series Generation with Recurrent Conditional GANs",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Cristóbal Esteban",
+    "Stephanie L. Hyland",
+    "Gunnar Rätsch"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1994224528",
+   "doi": "10.1136/bmj.b375",
+   "title": "Prognosis and prognostic research: what, why, and how?",
+   "year": 2009,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Karel G.M. Moons",
+    "Patrick J Royston",
+    "Yvonne Vergouwe",
+    "Diederick E. Grobbee",
+    "Douglas G. Altman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1991181258",
+   "doi": "10.1186/1471-2105-14-106",
+   "title": "SMOTE for high-dimensional class-imbalanced data",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Rok Blagus",
+    "Lara Lusa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2606281213",
+   "doi": "10.1056/nejmoa1608664",
+   "title": "Mortality and Cardiovascular Disease in Type 1 and Type 2 Diabetes",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aidin Rawshani",
+    "Araz Rawshani",
+    "Stefan Franzén",
+    "Björn Eliasson",
+    "Ann‐Marie Svensson",
+    "Mervete Miftaraj",
+    "Darren K. McGuire",
+    "Naveed A. Sattar",
+    "Annika Rosengren",
+    "Soffia Guðbjörnsdóttir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2150561315",
+   "doi": "10.1016/s2213-8587(14)70219-0",
+   "title": "Type 2 diabetes and incidence of cardiovascular diseases: a cohort study in 1·9 million people",
+   "year": 2014,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anoop D Shah",
+    "Claudia Langenberg",
+    "Eleni Rapsomaniki",
+    "Spiros C. Denaxas",
+    "Mar Pujades‐Rodríguez",
+    "Chris P Gale",
+    "John Eric Deanfield",
+    "Liam L Smeeth",
+    "Adam Timmis",
+    "Harry Hemingway"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2565167788",
+   "doi": "10.1109/dsaa.2016.49",
+   "title": "The Synthetic Data Vault",
+   "year": 2016,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Neha Patki",
+    "Roy Wedge",
+    "Kalyan K. Veeramachaneni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2399385044",
+   "doi": "10.1136/bmj.i2416",
+   "title": "Prediction models for cardiovascular disease risk in the general population: systematic review",
+   "year": 2016,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Johanna AAG Damen",
+    "Lotty Hooft",
+    "Ewoud Schuit",
+    "Thomas P. A. Debray",
+    "Gary S. Collins",
+    "Ioanna Tzoulaki",
+    "Camille M. Lassale",
+    "George C.M. Siontis",
+    "Virginia Chiocchia",
+    "Corran Roberts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2026573219",
+   "doi": "10.1161/01.str.19.5.547",
+   "title": "The Stroke Data Bank: design, methods, and baseline characteristics.",
+   "year": 1988,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Mary A. Foulkes",
+    "Philip A. Wolf",
+    "T R Price",
+    "J.P. Mohr",
+    "Daniel B. Hier"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2963613787",
+   "doi": "10.1016/j.ins.2019.07.070",
+   "title": "A Comprehensive Analysis of Synthetic Minority Oversampling Technique (SMOTE) for handling class imbalance",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Dina Elreedy",
+    "Amir F. Atiya"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4300980427",
+   "doi": "10.48550/arxiv.2209.15421",
+   "title": "TabDDPM: Modelling Tabular Data with Diffusion Models",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Akim Kotelnikov",
+    "Dmitry Baranchuk",
+    "Ivan Rubachev",
+    "Artem Babenko"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3012140936",
+   "doi": "10.1109/jbhi.2020.2980262",
+   "title": "Anonymization Through Data Synthesis Using Generative Adversarial Networks (ADS-GAN)",
+   "year": 2020,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinsung Yoon",
+    "Lydia N. Drumright",
+    "Mihaela van der Schaar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4417296978",
+   "doi": "10.1016/j.landig.2025.100916",
+   "title": "Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Ben VAN CALSTER",
+    "Gary S. Collins",
+    "Andrew Julian Vickers",
+    "Laure Wynants",
+    "Kathleen F. Kerr",
+    "Lasai Barreñada",
+    "Gael P. Varoquaux",
+    "Karandeep Singh",
+    "Karel G.M. Moons",
+    "Tina Hernandez‐Boussard"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965527189",
+   "doi": "10.2478/popets-2019-0067",
+   "title": "Monte Carlo and Reconstruction Membership Inference Attacks against Generative Models",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Benjamin Hilprecht",
+    "Martin Härterich",
+    "Daniel Bernau"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401222958",
+   "doi": "10.1038/s41591-024-03123-2",
+   "title": "The burden of diabetes-associated multiple long-term conditions on years of life spent and lost",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Edward W. Gregg",
+    "Adrian C. Pratt",
+    "Alex Owens",
+    "Emma Barron",
+    "Rupert Dunbar-Rees",
+    "Eirion T. Slade",
+    "Nasrin Hafezparast",
+    "Chirag Bakhai",
+    "Paul Chappell",
+    "Victoria R. Cornelius"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387723908",
+   "doi": "10.48550/arxiv.2310.09656",
+   "title": "Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent Space",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Hengrui Zhang",
+    "Jiani Zhang",
+    "Balasubramaniam Srinivasan",
+    "Zhengyuan Shen",
+    "Xiao Qin",
+    "Christos Faloutsos",
+    "Huzefa Rangwala",
+    "George Karypis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403204293",
+   "doi": "10.1038/s44222-024-00245-7",
+   "title": "Synthetic data in biomedicine via generative artificial intelligence",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Boris van Breugel",
+    "Tennison Liu",
+    "Dino Oglić",
+    "Mihaela van der Schaar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404336892",
+   "doi": "10.48550/arxiv.2410.14171",
+   "title": "Heavy-Tailed Diffusion Models",
+   "year": 2025,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Kushagra Pandey",
+    "Jaideep Pathak",
+    "Xu, Yilun",
+    "Stephan Mandt",
+    "Michael S. Pritchard",
+    "Arash Vahdat",
+    "Morteza Mardani"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2316821288",
+   "doi": "10.1056/nejm200504143521525",
+   "title": "Distribution of C-Reactive Protein Values in the United States",
+   "year": 2005,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Steven Woloshin",
+    "Lisa M. Schwartz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3091951858",
+   "doi": "10.2196/23139",
+   "title": "Evaluating Identity Disclosure Risk in Fully Synthetic Health Data: Model Development and Validation",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Khaled El Emam",
+    "Lucy Mosquera",
+    "Jason Bass"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2002900423",
+   "doi": "10.1007/s00125-006-0503-1",
+   "title": "Epidemiological characteristics of diabetes mellitus and impaired glucose regulation in a Chinese adult population: the Shanghai Diabetes Studies, a cross-sectional 3-year follow-up study in Shanghai urban communities",
+   "year": 2006,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Weiping Jia",
+    "Can Pang",
+    "Lei Chen",
+    "Yuqian Bao",
+    "Junxi Lu",
+    "Huijuan Lu",
+    "Junling Tang",
+    "Youhe Wu",
+    "Y. H. Zuo",
+    "Shan Jiang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4404354520",
+   "doi": "10.48550/arxiv.2411.03351",
+   "title": "Tabular Data Synthesis with Differential Privacy: A Survey",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mengmeng Yang",
+    "Chi‐Hung Chi",
+    "Kwok-Yan Lam",
+    "Jie Feng",
+    "Taolin Guo",
+    "Wei Ni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4296033898",
+   "doi": "10.1186/s12978-022-01496-6",
+   "title": "Serum urea acid and urea nitrogen levels are risk factors for maternal and fetal outcomes of pregnancy: a retrospective cohort study",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Lanlan Wu",
+    "Yao Liu",
+    "Zengyou Liu",
+    "Hengying Chen",
+    "Siwen Shen",
+    "Yuanhuan Wei",
+    "Ruifang Sun",
+    "Guifang Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133210531",
+   "doi": "10.52202/075280-1418",
+   "title": "Directional diffusion models for graph representation learning",
+   "year": 2023,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Run Yang",
+    "Yuling Yang",
+    "Fan Zhou",
+    "Qiang Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7222888374",
+   "doi": "10.5281/zenodo.23450501",
+   "title": "GaussDiff: Gaussian-aligned generative modeling for low-incidence clinical event prediction",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jie Zhang",
+    "Julaiti Tumalisi",
+    "Sei Suguro",
+    "Takuya Kudo",
+    "Jiemin Pan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7222928136",
+   "doi": "10.5281/zenodo.23461698",
+   "title": "GaussDiff: Synthetic datasets",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jie Zhang",
+    "Julaiti Tumalisi",
+    "Sei Suguro",
+    "Takuya Kudo",
+    "Jiemin Pan"
+   ]
+  }
+ ]
+}

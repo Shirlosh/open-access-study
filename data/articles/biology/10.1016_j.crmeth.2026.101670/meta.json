@@ -1,0 +1,1042 @@
+{
+ "doi": "10.1016/j.crmeth.2026.101670",
+ "key": "10.1016_j.crmeth.2026.101670",
+ "field": "biology",
+ "journal": "Cell Reports Methods",
+ "title": "Meta-finetuning foundation models for generalizable biological image segmentation in ultra-low-data regimes",
+ "publication_date": "2026-11-17",
+ "authors": [
+  "Li Zhang",
+  "Youwei Liang",
+  "Phuc Nguyen",
+  "Fanny Chapelin",
+  "Nan Hao",
+  "Pengtao Xie"
+ ],
+ "openalex_id": "https://openalex.org/W7235299126",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7235299126.pdf",
+ "words": 14152,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.crmeth.2026.101670_bib1",
+   "doi": "10.1038/s41586-021-03977-3",
+   "author": "Heinrich",
+   "year": "2021",
+   "title": "Whole-cell organelle segmentation in volume electron microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.crmeth.2026.101670_bib2",
+   "doi": "10.1038/s41587-021-01094-0",
+   "author": "Greenwald",
+   "year": "2022",
+   "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.crmeth.2026.101670_bib3",
+   "doi": "10.1038/s41592-024-02580-4",
+   "author": "Archit",
+   "year": "2025",
+   "title": "Segment anything for microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.crmeth.2026.101670_bib4",
+   "doi": "10.1038/s41592-024-02376-6",
+   "author": "Tashev",
+   "year": "2024",
+   "title": "Prodol: a general method to determine the degree of labeling for staining optimization and molecular counting",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.crmeth.2026.101670_bib5",
+   "doi": "10.1038/s41588-024-01664-3",
+   "author": "Singhal",
+   "year": "2024",
+   "title": "Banksy unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.crmeth.2026.101670_bib6",
+   "doi": "10.1038/s41592-025-02685-4",
+   "author": "Ong",
+   "year": "2025",
+   "title": "Digitalized organoids: integrated pipeline for high-speed 3d analysis of organoid structures using multilevel segmentation and cellular topology",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.crmeth.2026.101670_bib7",
+   "doi": "",
+   "author": "Ronneberger",
+   "year": "2015",
+   "title": "U-net: Convolutional networks for biomedical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.crmeth.2026.101670_bib8",
+   "doi": "10.1109/tpami.2017.2699184",
+   "author": "Chen",
+   "year": "2018",
+   "title": "Deeplab: Semantic image segmentation with deep convolutional nets, atrous convolution, and fully connected crfs",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.crmeth.2026.101670_bib9",
+   "doi": "",
+   "author": "Cao",
+   "year": "2022",
+   "title": "Swin-unet: Unet-like pure transformer for medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.crmeth.2026.101670_bib10",
+   "doi": "10.1038/nature06917",
+   "author": "Weissleder",
+   "year": "2008",
+   "title": "Imaging in the era of molecular oncology",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.crmeth.2026.101670_bib11",
+   "doi": "10.1038/s41592-019-0612-7",
+   "author": "Caicedo",
+   "year": "2019",
+   "title": "Nucleus segmentation across imaging experiments: the 2018 data science bowl",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.crmeth.2026.101670_bib12",
+   "doi": "10.1038/s41592-021-01249-6",
+   "author": "Edlund",
+   "year": "2021",
+   "title": "Livecell—a large-scale dataset for label-free live cell segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.crmeth.2026.101670_bib13",
+   "doi": "",
+   "author": "Brown",
+   "year": "2020",
+   "title": "Language models are few-shot learners",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.crmeth.2026.101670_bib14",
+   "doi": "",
+   "author": "Bommasani",
+   "year": "2021",
+   "title": "On the opportunities and risks of foundation models",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.crmeth.2026.101670_bib15",
+   "doi": "",
+   "author": "Radford",
+   "year": "2021",
+   "title": "Learning transferable visual models from natural language supervision",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.crmeth.2026.101670_bib16",
+   "doi": "",
+   "author": "Khattak",
+   "year": "2023",
+   "title": "Self-regulating prompts: Foundational model adaptation without forgetting",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.crmeth.2026.101670_bib17",
+   "doi": "10.1038/s41591-024-03359-y",
+   "author": "Wang",
+   "year": "2025",
+   "title": "Self-improving generative foundation model for synthetic medical image generation and clinical applications",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.crmeth.2026.101670_bib18",
+   "doi": "10.1109/tpami.2021.3079209",
+   "author": "Hospedales",
+   "year": "2021",
+   "title": "Meta-learning in neural networks: A survey",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.crmeth.2026.101670_bib19",
+   "doi": "10.1038/s41586-023-06668-3",
+   "author": "Lake",
+   "year": "2023",
+   "title": "Human-like systematic generalization through a meta-learning neural network",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.crmeth.2026.101670_bib20",
+   "doi": "",
+   "author": "Kim",
+   "year": "2023",
+   "title": "A substrate-less nanomesh receptor with meta-learning for rapid hand task recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.crmeth.2026.101670_bib21",
+   "doi": "",
+   "author": "Kirillov",
+   "year": "2023",
+   "title": "Segment anything",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.crmeth.2026.101670_bib22",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "Blo-sam: Bi-level optimization based finetuning of the segment anything model for overfitting-preventing semantic segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.crmeth.2026.101670_bib23",
+   "doi": "",
+   "author": "Pachitariu",
+   "year": "2025",
+   "title": "Cellpose-sam: superhuman generalization for cellular segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.crmeth.2026.101670_bib24",
+   "doi": "",
+   "author": "Hu",
+   "year": "2022",
+   "title": "Lora: Low-rank adaptation of large language models",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.crmeth.2026.101670_bib25",
+   "doi": "10.1016/j.media.2025.103547",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Medical sam adapter: Adapting segment anything model for medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.crmeth.2026.101670_bib26",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2023",
+   "title": "Customized segment anything model for medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.crmeth.2026.101670_bib27",
+   "doi": "",
+   "author": "Min",
+   "year": "2021",
+   "title": "Hypercorrelation squeeze for few-shot segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.crmeth.2026.101670_bib28",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "Personalize segment anything model with one shot",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.crmeth.2026.101670_bib29",
+   "doi": "",
+   "author": "Liu",
+   "year": "2024",
+   "title": "Matcher: Segment anything with one shot using all-purpose feature matching",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.crmeth.2026.101670_bib30",
+   "doi": "",
+   "author": "Liu",
+   "year": "2019",
+   "title": "Darts: Differentiable architecture search",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.crmeth.2026.101670_bib31",
+   "doi": "10.1038/s41592-020-01018-x",
+   "author": "Stringer",
+   "year": "2021",
+   "title": "Cellpose: a generalist algorithm for cellular segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.crmeth.2026.101670_bib32",
+   "doi": "",
+   "author": "Schmidt",
+   "year": "2018",
+   "title": "Cell detection with star-convex polygons",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.crmeth.2026.101670_bib33",
+   "doi": "",
+   "author": "Depto",
+   "year": "2023",
+   "title": "Blood cell segmentation dataset",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.crmeth.2026.101670_bib34",
+   "doi": "10.1038/s41592-024-02233-6",
+   "author": "Ma",
+   "year": "2024",
+   "title": "The multimodality cell segmentation challenge: toward universal solutions",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.crmeth.2026.101670_bib35",
+   "doi": "10.1016/j.cmpb.2024.108215",
+   "author": "Raufeisen",
+   "year": "2024",
+   "title": "Cyto r-cnn and cytonuke dataset: Towards reliable whole-cell segmentation in bright-field histological images",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.crmeth.2026.101670_bib36",
+   "doi": "10.1038/s41597-024-03005-9",
+   "author": "Clissa",
+   "year": "2024",
+   "title": "Fluorescent neuronal cells v2: multi-task, multi-format annotations for deep learning in microscopy",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.crmeth.2026.101670_bib37",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Howard, A., Chow, A., CorporateResearchSartorius, Ca, M., Culliton, P., and Jackson, T. (2021). Sartorius - cell instance segmentation. https://kaggle.com/competitions/sartorius-cell-instance-segmentation. Kaggle"
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.crmeth.2026.101670_bib38",
+   "doi": "10.1158/1078-0432.ccr-07-1497",
+   "author": "Patel",
+   "year": "2008",
+   "title": "Proteomic analysis of laser-captured paraffin-embedded tissues: a molecular portrait of head and neck cancer progression",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.crmeth.2026.101670_bib39",
+   "doi": "10.1038/s41598-017-17204-5",
+   "author": "Bankhead",
+   "year": "2017",
+   "title": "Qupath: Open source software for digital pathology image analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.crmeth.2026.101670_bib40",
+   "doi": "",
+   "author": "Chen",
+   "year": "2017",
+   "title": "Rethinking atrous convolution for semantic image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.crmeth.2026.101670_bib41",
+   "doi": "10.1016/j.media.2025.103547",
+   "author": "Wu",
+   "year": "2025",
+   "title": "Medical sam adapter: Adapting segment anything model for medical image segmentation",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.crmeth.2026.101670_bib42",
+   "doi": "",
+   "author": "Houlsby",
+   "year": "2019",
+   "title": "Parameter-efficient transfer learning for nlp",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.crmeth.2026.101670_bib43",
+   "doi": "",
+   "author": "Loshchilov",
+   "year": "2019",
+   "title": "Decoupled weight decay regularization",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W3135367836",
+   "doi": "10.48550/arxiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Alec Radford",
+    "Jong Wook Kim",
+    "Chris Hallacy",
+    "Ramesh, Aditya",
+    "Gabriel Goh",
+    "Sandhini Agarwal",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Pamela Mishkin",
+    "Jack Clark"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3030163527",
+   "doi": "10.48550/arxiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Brown, Tom B.",
+    "Benjamin Mann",
+    "Nick Ryder",
+    "Melanie Subbiah",
+    "Jared Kaplan",
+    "Prafulla Dhariwal",
+    "Arvind Neelakantan",
+    "Pranav Shyam",
+    "Girish Sastry",
+    "Amanda Askell"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3168867926",
+   "doi": "10.48550/arxiv.2106.09685",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "J. Edward Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Wang, Lu",
+    "Weizhu Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2412782625",
+   "doi": "10.1109/tpami.2017.2699184",
+   "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liang-Chieh Chen",
+    "George Papandreou",
+    "Iasonas Kokkinos",
+    "Kevin P. Murphy",
+    "Alan Yuille"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952232639",
+   "doi": "10.48550/arxiv.1505.04597",
+   "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Olaf Ronneberger",
+    "Philipp Fischer",
+    "Thomas Brox"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195577433",
+   "doi": "10.48550/arxiv.2108.07258",
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rishi Bommasani",
+    "Drew A. Hudson",
+    "Ehsan Adeli",
+    "Russ Biagio Altman",
+    "Simran Arora",
+    "Sydney von Arx",
+    "Michael S. Bernstein",
+    "Jeannette Bohg",
+    "Antoine Bosselut",
+    "Emma Brunskill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2630837129",
+   "doi": "10.48550/arxiv.1706.05587",
+   "title": "Rethinking Atrous Convolution for Semantic Image Segmentation",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Liang-Chieh Chen",
+    "George Papandreou",
+    "Florian Schroff",
+    "Hartwig Adam"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952481429",
+   "doi": "10.1038/s41598-017-17204-5",
+   "title": "QuPath: Open source software for digital pathology image analysis",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Peter Bankhead",
+    "Maurice Bernard Loughrey",
+    "José Antonio Díez Fernández",
+    "Yvonne Dombrowski",
+    "Darragh G. McArt",
+    "Philip D. Dunne",
+    "Stephen McQuaid",
+    "Ronan T. Gray",
+    "Liam Murray",
+    "Helen G. Coleman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2913946806",
+   "doi": "10.48550/arxiv.1902.00751",
+   "title": "Parameter-Efficient Transfer Learning for NLP",
+   "year": 2019,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Neil Houlsby",
+    "Andrei Giurgiu",
+    "Stanisław Jastrzȩbski",
+    "Bruna Morrone",
+    "Quentin de Laroussilhe",
+    "Andréa Gesmundo",
+    "Mona Attariyan",
+    "Sylvain Gelly"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4321232185",
+   "doi": "10.1007/978-3-031-25066-8_9",
+   "title": "Swin-Unet: Unet-Like Pure Transformer for Medical Image Segmentation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hu Cao",
+    "Yueyue Wang",
+    "Joy Chen",
+    "Dongsheng Jiang",
+    "Xiaopeng Zhang",
+    "Qi Chuan Tian",
+    "Manning Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2810075754",
+   "doi": "10.48550/arxiv.1806.09055",
+   "title": "DARTS: Differentiable Architecture Search",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Hanxiao Liu",
+    "Karen Simonyan",
+    "Yiming Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3111521801",
+   "doi": "10.1038/s41592-020-01018-x",
+   "title": "Cellpose: a generalist algorithm for cellular segmentation",
+   "year": 2020,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Carsen A. Stringer",
+    "Tim Wang",
+    "Michalis Michaelos",
+    "Marius Pachitariu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3015606043",
+   "doi": "10.1109/tpami.2021.3079209",
+   "title": "Meta-Learning in Neural Networks: A Survey",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Timothy M. Hospedales",
+    "Antreas Antoniou",
+    "Paul Micaelli",
+    "Amos J. Storkey"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2806530968",
+   "doi": "10.1007/978-3-030-00934-2_30",
+   "title": "Cell Detection with Star-Convex Polygons",
+   "year": 2018,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Uwe Schmidt",
+    "Martin G. Weigert",
+    "Coleman Broaddus",
+    "Eugene W. Myers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1977871291",
+   "doi": "10.1038/nature06917",
+   "title": "Imaging in the era of molecular oncology",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Ralph Weissleder",
+    "Mikaël J. Pittet"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4408634392",
+   "doi": "10.1016/j.media.2025.103547",
+   "title": "Medical SAM adapter: Adapting segment anything model for medical image segmentation",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Junde Wu",
+    "Ziyue Wang",
+    "Mingxuan Hong",
+    "Wei Ji",
+    "Huazhu Fu",
+    "Yanwu Xu",
+    "Min Xu",
+    "Yueming Jin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3214596602",
+   "doi": "10.1038/s41587-021-01094-0",
+   "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Noah F. Greenwald",
+    "Geneva Miller",
+    "Erick Moen",
+    "Alex Kong",
+    "Adam Kagel",
+    "Thomas Dougherty",
+    "Christine Camacho Fullaway",
+    "Brianna J. McIntosh",
+    "Ke Xuan Leow",
+    "Morgan Sarah Schwartz"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2980998394",
+   "doi": "10.1038/s41592-019-0612-7",
+   "title": "Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl",
+   "year": 2019,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Juan Carlos Caicedo",
+    "Allen Goodman",
+    "Kyle W. Karhohs",
+    "Beth A. Cimini",
+    "Jeanelle Ackerman",
+    "Marzieh Haghighi",
+    "Cher-Keng Heng",
+    "Tim Becker",
+    "Minh Doan",
+    "Claire McQuin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409988818",
+   "doi": "10.1101/2025.04.28.651001",
+   "title": "Cellpose-SAM: superhuman generalization for cellular segmentation",
+   "year": 2025,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Marius Pachitariu",
+    "Michael Rariden",
+    "Carsen A. Stringer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4367365477",
+   "doi": "10.48550/arxiv.2304.13785",
+   "title": "Customized Segment Anything Model for Medical Image Segmentation",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaidong Zhang",
+    "Dong Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4390872773",
+   "doi": "10.1109/iccv51070.2023.01394",
+   "title": "Self-regulating Prompts: Foundational Model Adaptation without Forgetting",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Muhammad Uzair Khattak",
+    "Syed Talal Wasim",
+    "Muzammal Naseer",
+    "Salman A. Khan",
+    "Ming–Hsuan Yang",
+    "Fahad Shahbaz Khan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4407415703",
+   "doi": "10.1038/s41592-024-02580-4",
+   "title": "Segment Anything for Microscopy",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Anwai Archit",
+    "Luca Freckmann",
+    "Sushmita Nair",
+    "Nabeel Khalid",
+    "Paul Hilt",
+    "Vikas Rajashekar",
+    "Marei Freitag",
+    "Carolin Teuber",
+    "Melanie Spitzner",
+    "Constanza Tapia Contreras"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4372283850",
+   "doi": "10.48550/arxiv.2305.03048",
+   "title": "Personalize Segment Anything Model with One Shot",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Renrui Zhang",
+    "Zhengkai Jiang",
+    "Guo, Ziyu",
+    "Shilin Yan",
+    "Junting Pan",
+    "Ma, Xianzheng",
+    "Hao Dong",
+    "Peng Gao",
+    "Hongsheng Li"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387949708",
+   "doi": "10.1038/s41586-023-06668-3",
+   "title": "Human-like systematic generalization through a meta-learning neural network",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Brenden M. Lake",
+    "Marco Baroni"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3196890347",
+   "doi": "10.1038/s41592-021-01249-6",
+   "title": "LIVECell—A large-scale dataset for label-free live cell segmentation",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Christoffer Edlund",
+    "Timothy R. Jackson",
+    "Nabeel Khalid",
+    "Nicola Bevan",
+    "Timothy J. Dale",
+    "Andreas R. Dengel",
+    "Sheraz Ahmed",
+    "Johan Trygg",
+    "Rickard Sjögren"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392198237",
+   "doi": "10.1038/s41588-024-01664-3",
+   "title": "BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Vipul Singhal",
+    "Nigel Chou",
+    "Joseph Jing Xian Lee",
+    "Yifei Yue",
+    "Jinyue Liu",
+    "Wan Kee Chock",
+    "Li Lin",
+    "Yun‐Ching Chang",
+    "Erica Mei Ling Teo",
+    "Jonathan Aow"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3201820946",
+   "doi": "10.1038/s41586-021-03977-3",
+   "title": "Whole-cell organelle segmentation in volume electron microscopy",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Larissa Heinrich",
+    "Davis V. Bennett",
+    "David G. Ackerman",
+    "Grace Park",
+    "John A. Bogovic",
+    "Nils Eckstein",
+    "Alyson Petruncio",
+    "Jody Clements",
+    "Song Pang",
+    "C. Shan Xu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4313418830",
+   "doi": "10.1038/s41928-022-00888-7",
+   "title": "A substrate-less nanomesh receptor with meta-learning for rapid hand task recognition",
+   "year": 2022,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Kyun Kyu Kim",
+    "Min Gyu Kim",
+    "Kyung Rok Pyun",
+    "Jin Kim",
+    "JinKi Min",
+    "Seunghun Koh",
+    "Samuel E. Root",
+    "Jaewon Kim",
+    "Bao‐Nguyen T. Nguyen",
+    "Yuya Nishio"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4405268957",
+   "doi": "10.1038/s41591-024-03359-y",
+   "title": "Self-improving generative foundation model for synthetic medical image generation and clinical applications",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Jinzhuo Wang",
+    "Kai Wang",
+    "Yunfang Yu",
+    "Yuxing Lu",
+    "Wenchao Xiao",
+    "Zhuo Sun",
+    "Fei Liu",
+    "Zixing Zou",
+    "Yuanxu Gao",
+    "Lei Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393200219",
+   "doi": "10.1038/s41592-024-02233-6",
+   "title": "The multimodality cell segmentation challenge: toward universal solutions",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Jun Ma",
+    "Ronald Xie",
+    "Shamini Ayyadhury",
+    "Cheng Ge",
+    "Anubha Gupta",
+    "Ritu Gupta",
+    "Song Gu",
+    "Yao Zhang",
+    "Gihun Lee",
+    "Joonkee Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410375704",
+   "doi": "10.1038/s41592-025-02685-4",
+   "title": "Digitalized organoids: integrated pipeline for high-speed 3D analysis of organoid structures using multilevel segmentation and cellular topology",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Hui Ting Ong",
+    "Esra Karatas",
+    "Titouan Poquillon",
+    "Gianluca Grenci",
+    "Alessandro Furlan",
+    "Florian Dilasser",
+    "Saburnisha Binte Mohamad Raffi",
+    "Damien Blanc",
+    "Elise Drimaracci",
+    "Dimitri Mikec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2028062404",
+   "doi": "10.1158/1078-0432.ccr-07-1497",
+   "title": "Proteomic Analysis of Laser-Captured Paraffin-Embedded Tissues: A Molecular Portrait of Head and Neck Cancer Progression",
+   "year": 2008,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Vyomesh Patel",
+    "Brian L. Hood",
+    "Alfredo Molinolo",
+    "Norman H. Lee",
+    "Thomas P. Conrads",
+    "John C. Braisted",
+    "David B. Krizman",
+    "Timothy Daniel Veenstra",
+    "Jorge Silvio Gutkind"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391376199",
+   "doi": "10.1016/j.cmpb.2024.108215",
+   "title": "Cyto R-CNN and CytoNuke Dataset: Towards reliable whole-cell segmentation in bright-field histological images",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Johannes Raufeisen",
+    "Kunpeng Xie",
+    "Fabian Hörst",
+    "Till A. Braunschweig",
+    "Jianning Li",
+    "Jens Kleesiek",
+    "Rainer Röhrig",
+    "Jan Egger",
+    "Bastian Leibe",
+    "Frank Hölzle"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392222407",
+   "doi": "10.48550/arxiv.2402.16338",
+   "title": "BLO-SAM: Bi-level Optimization Based Overfitting-Preventing Finetuning of SAM",
+   "year": 2024,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Li Zhang",
+    "Youwei Liang",
+    "Zhang, Ruiyi",
+    "Amirhosein Javadi",
+    "Pengtao Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4401428462",
+   "doi": "10.1038/s41592-024-02376-6",
+   "title": "ProDOL: a general method to determine the degree of labeling for staining optimization and molecular counting",
+   "year": 2024,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Stanimir Asenov Tashev",
+    "Jonas Euchner",
+    "Klaus Yserentant",
+    "Siegfried Hänselmann",
+    "Felix Hild",
+    "Wioleta Chmielewicz",
+    "Johan Hummert",
+    "Florian Schwörer",
+    "Nikolaos Tsopoulidis",
+    "Stefan Germer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391722180",
+   "doi": "10.1038/s41597-024-03005-9",
+   "title": "Fluorescent Neuronal Cells v2: multi-task, multi-format annotations for deep learning in microscopy",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Luca Clissa",
+    "Antonio Macaluso",
+    "Roberto Morelli",
+    "Alessandra Occhinegro",
+    "Emiliana Piscitiello",
+    "Ludovico Taddei",
+    "Marco Luppi",
+    "Roberto Amici",
+    "Matteo Cerri",
+    "Timna Hitrec"
+   ]
+  }
+ ]
+}

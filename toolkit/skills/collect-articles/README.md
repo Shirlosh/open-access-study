@@ -8,7 +8,7 @@ Builds the list of candidate articles for each journal: open-access research art
 |---|---|
 | First published on or after **1 August 2026** | The latest training cutoff of the tested models is June 2026; one extra month as a margin (see `docs/model-cutoffs.md`). |
 | **Earliest** date counts (OpenAlex publication date or Crossref DOI-registered / online date) | An article is "out" from the first day anyone could see it. Print and issue dates are used only when nothing else exists, because some journals put every article of the year under one January volume date. OpenAlex dates of YYYY-01-01 mean "year only" and are ignored. |
-| **No earlier version before the cutoff** (arXiv or other preprint, or an older OpenAlex record such as a working paper) | A model may have learned the preprint. |
+| **No earlier version before the cutoff** (preprint on any server, working paper, conference version, or an older OpenAlex record) | A model may have learned the preprint. |
 | **Research articles only** (no reviews, editorials, corrections) | We need a literature review plus original work. |
 | **Open access**, checked per article | Hybrid journals are fine if the article itself is OA. |
 | English | Questions and tools are in English. |
@@ -54,6 +54,27 @@ Results: `data/articles/candidates/` (one Excel file per field, plus `report.md`
 - Citations of the chosen: median 1, maximum 16, and 400 have 0. At this age "most popular" barely separates articles.
 - Fixed after the question pilot (4 Dec): 2 Zenodo records filed under Oeconomia Copernicana (one was a business plan) are now dropped as DataCite repository records; economics 75 -> 73.
 - Fixed during the run: some journals (e.g. Journal of Function Spaces) are dated only by year in OpenAlex and by volume (January) in Crossref, so their new articles were first missed. The date rule above handles this.
+
+## Second check (27 Dec 2026): earlier versions that were missed
+
+A selected mathematics article turned out to be on arXiv since 2022. The first run could date only arXiv copies: preprints on bioRxiv, PsyArXiv, SSRN and others were listed without a date and let through, and some preprints were not in the OpenAlex record at all. The check now dates every copy, uses the preprint links in Crossref, and searches by title and author (rules in `SKILL.md`).
+
+All 922 candidates were checked again with `--recheck`, then the titles of the selection with `--check-titles`:
+
+| Field | Candidates before | Candidates now | Selected articles dropped |
+|---|---|---|---|
+| Biology | 276 | 274 | 47 |
+| Computer science | 102 | 99 | 20 |
+| Economics | 73 | 73 | 3 |
+| Education | 164 | 164 | 4 |
+| Mathematics | 110 | 107 | 5 |
+| Physics | 108 | 103 | 14 |
+| Psychology | 89 | 87 | 16 |
+| **Total** | 922 | **907** | **109 of 662** |
+
+- A dropped article's place went to the next most cited article of the same journal, from the list of 3 Dec 2026.
+- The dropped articles and the reason for each: `data/articles/selected/earlier-versions.csv`.
+- **Limit:** a preprint under a clearly different title that nobody linked to the article can still be missed.
 
 ## Files
 

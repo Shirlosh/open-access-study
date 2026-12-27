@@ -1,0 +1,1793 @@
+{
+ "doi": "10.1016/j.patter.2026.101726",
+ "key": "10.1016_j.patter.2026.101726",
+ "field": "computer-science",
+ "journal": "Patterns",
+ "title": "CellPert: Graph-based variational learning with biological priors for cross-dataset perturbation prediction",
+ "publication_date": "2026-11-01",
+ "authors": [
+  "Qing Wang",
+  "Sen Guo",
+  "Jialu Liang",
+  "Weizhou Zhang",
+  "Jie Xu",
+  "Qianqian Song"
+ ],
+ "openalex_id": "https://openalex.org/W7235185172",
+ "publisher": "Elsevier BV",
+ "fulltext": "pdf",
+ "fulltext_source": "OpenAlex content W7235185172.pdf",
+ "words": 12508,
+ "fulltext_tried": [
+  "Europe PMC: no PMC copy",
+  "OpenAlex content: ok"
+ ],
+ "references_jats": [],
+ "references_crossref": [
+  {
+   "n": 1,
+   "key": "10.1016/j.patter.2026.101726_bib1",
+   "doi": "10.1016/j.cell.2016.11.038",
+   "author": "Dixit",
+   "year": "2016",
+   "title": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+   "unstructured": ""
+  },
+  {
+   "n": 2,
+   "key": "10.1016/j.patter.2026.101726_bib2",
+   "doi": "10.1016/j.csbj.2024.04.058",
+   "author": "Gavriilidis",
+   "year": "2024",
+   "title": "A mini-review on perturbation modelling across single-cell omic modalities",
+   "unstructured": ""
+  },
+  {
+   "n": 3,
+   "key": "10.1016/j.patter.2026.101726_bib3",
+   "doi": "10.1002/ctm2.694",
+   "author": "Jovic",
+   "year": "2022",
+   "title": "Single-cell RNA sequencing technologies and applications: A brief overview",
+   "unstructured": ""
+  },
+  {
+   "n": 4,
+   "key": "10.1016/j.patter.2026.101726_bib4",
+   "doi": "10.1038/s41467-023-43458-x",
+   "author": "Janesick",
+   "year": "2023",
+   "title": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 5,
+   "key": "10.1016/j.patter.2026.101726_bib5",
+   "doi": "10.1038/srep39921",
+   "author": "Tung",
+   "year": "2017",
+   "title": "Batch effects and the effective design of single-cell gene expression studies",
+   "unstructured": ""
+  },
+  {
+   "n": 6,
+   "key": "10.1016/j.patter.2026.101726_bib6",
+   "doi": "10.1186/s13059-019-1850-9",
+   "author": "Tran",
+   "year": "2020",
+   "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+   "unstructured": ""
+  },
+  {
+   "n": 7,
+   "key": "10.1016/j.patter.2026.101726_bib7",
+   "doi": "",
+   "author": "Batson",
+   "year": "2019",
+   "title": "Molecular Cross-Validation for Single-Cell RNA-seq",
+   "unstructured": ""
+  },
+  {
+   "n": 8,
+   "key": "10.1016/j.patter.2026.101726_bib8",
+   "doi": "10.1016/j.gpb.2018.08.003",
+   "author": "Wang",
+   "year": "2018",
+   "title": "VASC: Dimension Reduction and Visualization of Single-Cell RNA-Seq Data by Deep Variational Autoencoder",
+   "unstructured": ""
+  },
+  {
+   "n": 9,
+   "key": "10.1016/j.patter.2026.101726_bib9",
+   "doi": "10.1186/s12859-020-3401-5",
+   "author": "Lin",
+   "year": "2020",
+   "title": "A deep adversarial variational autoencoder model for dimensionality reduction in single-cell RNA sequencing analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 10,
+   "key": "10.1016/j.patter.2026.101726_bib10",
+   "doi": "10.1016/j.gpb.2022.11.011",
+   "author": "Brendel",
+   "year": "2022",
+   "title": "Application of Deep Learning on Single-Cell RNA Sequencing Data Analysis: A Review",
+   "unstructured": ""
+  },
+  {
+   "n": 11,
+   "key": "10.1016/j.patter.2026.101726_bib11",
+   "doi": "10.1038/s41592-019-0494-8",
+   "author": "Lotfollahi",
+   "year": "2019",
+   "title": "scGen predicts single-cell perturbation responses",
+   "unstructured": ""
+  },
+  {
+   "n": 12,
+   "key": "10.1016/j.patter.2026.101726_bib12",
+   "doi": "10.1038/s41467-024-49620-3",
+   "author": "Tong",
+   "year": "2024",
+   "title": "Deep representation learning of chemical-induced transcriptional profile for phenotype-based drug discovery",
+   "unstructured": ""
+  },
+  {
+   "n": 13,
+   "key": "10.1016/j.patter.2026.101726_bib13",
+   "doi": "10.1016/j.cell.2017.10.049",
+   "author": "Subramanian",
+   "year": "2017",
+   "title": "A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles",
+   "unstructured": ""
+  },
+  {
+   "n": 14,
+   "key": "10.1016/j.patter.2026.101726_bib14",
+   "doi": "",
+   "author": "Sohn",
+   "year": "2015",
+   "title": "Learning Structured Output Representation using Deep Conditional Generative Models",
+   "unstructured": ""
+  },
+  {
+   "n": 15,
+   "key": "10.1016/j.patter.2026.101726_bib15",
+   "doi": "10.1038/s41467-025-67481-2",
+   "author": "Wang",
+   "year": "2025",
+   "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 16,
+   "key": "10.1016/j.patter.2026.101726_bib16",
+   "doi": "10.1038/s41592-024-02201-0",
+   "author": "Cui",
+   "year": "2024",
+   "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+   "unstructured": ""
+  },
+  {
+   "n": 17,
+   "key": "10.1016/j.patter.2026.101726_bib17",
+   "doi": "10.1038/s41592-024-02305-7",
+   "author": "Hao",
+   "year": "2024",
+   "title": "Large-scale foundation model on single-cell transcriptomics",
+   "unstructured": ""
+  },
+  {
+   "n": 18,
+   "key": "10.1016/j.patter.2026.101726_bib18",
+   "doi": "10.1038/s41586-023-06139-9",
+   "author": "Theodoris",
+   "year": "2023",
+   "title": "Transfer learning enables predictions in network biology",
+   "unstructured": ""
+  },
+  {
+   "n": 19,
+   "key": "10.1016/j.patter.2026.101726_bib19",
+   "doi": "10.1038/nrm2503",
+   "author": "Karlebach",
+   "year": "2008",
+   "title": "Modelling and analysis of gene regulatory networks",
+   "unstructured": ""
+  },
+  {
+   "n": 20,
+   "key": "10.1016/j.patter.2026.101726_bib20",
+   "doi": "10.1093/bioinformatics/btw074",
+   "author": "Chen",
+   "year": "2016",
+   "title": "Gene expression inference with deep learning",
+   "unstructured": ""
+  },
+  {
+   "n": 21,
+   "key": "10.1016/j.patter.2026.101726_bib21",
+   "doi": "10.1038/s41540-023-00312-6",
+   "author": "Kim",
+   "year": "2023",
+   "title": "Gene regulatory network reconstruction: harnessing the power of single-cell multi-omic data",
+   "unstructured": ""
+  },
+  {
+   "n": 22,
+   "key": "10.1016/j.patter.2026.101726_bib22",
+   "doi": "10.1038/s41592-025-02772-6",
+   "author": "Ahlmann-Eltze",
+   "year": "2025",
+   "title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+   "unstructured": ""
+  },
+  {
+   "n": 23,
+   "key": "10.1016/j.patter.2026.101726_bib23",
+   "doi": "10.1186/s12864-025-11600-2",
+   "author": "Csendes",
+   "year": "2025",
+   "title": "Benchmarking foundation cell models for post-perturbation RNA-seq prediction",
+   "unstructured": ""
+  },
+  {
+   "n": 24,
+   "key": "10.1016/j.patter.2026.101726_bib24",
+   "doi": "",
+   "author": "Li",
+   "year": "2026",
+   "title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
+   "unstructured": ""
+  },
+  {
+   "n": 25,
+   "key": "10.1016/j.patter.2026.101726_bib25",
+   "doi": "",
+   "author": "Kingma",
+   "year": "2014",
+   "title": "Auto-Encoding Variational Bayes",
+   "unstructured": ""
+  },
+  {
+   "n": 26,
+   "key": "10.1016/j.patter.2026.101726_bib26",
+   "doi": "",
+   "author": "Xu",
+   "year": "2019",
+   "title": "How Powerful are Graph Neural Networks?",
+   "unstructured": ""
+  },
+  {
+   "n": 27,
+   "key": "10.1016/j.patter.2026.101726_bib27",
+   "doi": "",
+   "author": "Hetzel",
+   "year": "2022",
+   "title": "Predicting Cellular Responses to Novel Drug Perturbations at a Single-Cell Resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 28,
+   "key": "10.1016/j.patter.2026.101726_bib28",
+   "doi": "10.1038/s41587-023-01905-6",
+   "author": "Roohani",
+   "year": "2024",
+   "title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS",
+   "unstructured": ""
+  },
+  {
+   "n": 29,
+   "key": "10.1016/j.patter.2026.101726_bib29",
+   "doi": "10.1093/nar/gkj109",
+   "author": "Stark",
+   "year": "2006",
+   "title": "BioGRID: a general repository for interaction datasets",
+   "unstructured": ""
+  },
+  {
+   "n": 30,
+   "key": "10.1016/j.patter.2026.101726_bib30",
+   "doi": "10.1093/nar/gkg034",
+   "author": "von Mering",
+   "year": "2003",
+   "title": "STRING: a database of predicted functional associations between proteins",
+   "unstructured": ""
+  },
+  {
+   "n": 31,
+   "key": "10.1016/j.patter.2026.101726_bib31",
+   "doi": "10.1016/j.cell.2026.08.035",
+   "author": "Zhang",
+   "year": "2026",
+   "title": "Tahoe-100M: mapping drug-induced molecular phenotypes at single-cell resolution",
+   "unstructured": ""
+  },
+  {
+   "n": 32,
+   "key": "10.1016/j.patter.2026.101726_bib32",
+   "doi": "10.1016/s0049-3848(03)00379-7",
+   "author": "Vane",
+   "year": "2003",
+   "title": "The mechanism of action of aspirin",
+   "unstructured": ""
+  },
+  {
+   "n": 33,
+   "key": "10.1016/j.patter.2026.101726_bib33",
+   "doi": "10.1038/s41392-023-01705-z",
+   "author": "Bahar",
+   "year": "2023",
+   "title": "Targeting the RAS/RAF/MAPK pathway for cancer therapy: from mechanism to clinical studies",
+   "unstructured": ""
+  },
+  {
+   "n": 34,
+   "key": "10.1016/j.patter.2026.101726_bib34",
+   "doi": "10.1038/s41392-024-01757-9",
+   "author": "Guo",
+   "year": "2024",
+   "title": "NF-κB in biology and targeted therapy: new insights and translational implications",
+   "unstructured": ""
+  },
+  {
+   "n": 35,
+   "key": "10.1016/j.patter.2026.101726_bib35",
+   "doi": "10.1126/science.aav0758",
+   "author": "Wang",
+   "year": "2019",
+   "title": "Nuclear hnRNPA2B1 initiates and amplifies the innate immune response to DNA viruses",
+   "unstructured": ""
+  },
+  {
+   "n": 36,
+   "key": "10.1016/j.patter.2026.101726_bib36",
+   "doi": "10.1182/blood-2011-08-376087",
+   "author": "Kantarjian",
+   "year": "2012",
+   "title": "Dasatinib or imatinib in newly diagnosed chronic-phase chronic myeloid leukemia: 2-year follow-up from a randomized phase 3 trial (DASISION)",
+   "unstructured": ""
+  },
+  {
+   "n": 37,
+   "key": "10.1016/j.patter.2026.101726_bib37",
+   "doi": "10.1038/s41416-021-01519-2",
+   "author": "Rosell",
+   "year": "2021",
+   "title": "Coregulation of pathways in lung cancer patients with EGFR mutation: therapeutic opportunities",
+   "unstructured": ""
+  },
+  {
+   "n": 38,
+   "key": "10.1016/j.patter.2026.101726_bib38",
+   "doi": "10.3389/fimmu.2020.612784",
+   "author": "Qu",
+   "year": "2020",
+   "title": "Integrated Analysis of the ETS Family in Melanoma Reveals a Regulatory Role of ETV7 in the Immune Microenvironment",
+   "unstructured": ""
+  },
+  {
+   "n": 39,
+   "key": "10.1016/j.patter.2026.101726_bib39",
+   "doi": "",
+   "author": "Zhu",
+   "year": "2025",
+   "title": "Elucidating the tumor microenvironment interactions in breast, cervical, and ovarian cancer through single-cell RNA sequencing",
+   "unstructured": ""
+  },
+  {
+   "n": 40,
+   "key": "10.1016/j.patter.2026.101726_bib40",
+   "doi": "10.3389/fonc.2014.00285",
+   "author": "Pflaum",
+   "year": "2014",
+   "title": "p53 Family and Cellular Stress Responses in Cancer",
+   "unstructured": ""
+  },
+  {
+   "n": 41,
+   "key": "10.1016/j.patter.2026.101726_bib41",
+   "doi": "10.1101/cshperspect.a014217",
+   "author": "Dang",
+   "year": "2013",
+   "title": "MYC, Metabolism, Cell Growth, and Tumorigenesis",
+   "unstructured": ""
+  },
+  {
+   "n": 42,
+   "key": "10.1016/j.patter.2026.101726_bib42",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2024",
+   "title": "CDK1 and CCNA2 play important roles in oral squamous cell carcinoma",
+   "unstructured": ""
+  },
+  {
+   "n": 43,
+   "key": "10.1016/j.patter.2026.101726_bib43",
+   "doi": "10.1172/jci130319",
+   "author": "Bhattacharya",
+   "year": "2021",
+   "title": "The integrated stress response mediates necrosis in murine Mycobacterium tuberculosis granulomas",
+   "unstructured": ""
+  },
+  {
+   "n": 44,
+   "key": "10.1016/j.patter.2026.101726_bib44",
+   "doi": "10.1091/mbc.e12-08-0631",
+   "author": "Tsai",
+   "year": "2012",
+   "title": "Differential regulation of HMG-CoA reductase and Insig-1 by enzymes of the ubiquitin-proteasome system",
+   "unstructured": ""
+  },
+  {
+   "n": 45,
+   "key": "10.1016/j.patter.2026.101726_bib45",
+   "doi": "",
+   "author": "",
+   "year": "",
+   "title": "",
+   "unstructured": "Theis Lab (2025) . Out-of-core Analysis — Vevo Tahoe-100m data analysis. https://theislab.github.io/vevo_Tahoe_100m_analysis/vevo_100m_pca.html."
+  },
+  {
+   "n": 46,
+   "key": "10.1016/j.patter.2026.101726_bib46",
+   "doi": "10.1038/s41587-023-01733-8",
+   "author": "Virshup",
+   "year": "2023",
+   "title": "The scverse project provides a computational ecosystem for single-cell omics data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 47,
+   "key": "10.1016/j.patter.2026.101726_bib47",
+   "doi": "10.1186/s13059-017-1382-0",
+   "author": "Wolf",
+   "year": "2018",
+   "title": "SCANPY: large-scale single-cell gene expression data analysis",
+   "unstructured": ""
+  },
+  {
+   "n": 48,
+   "key": "10.1016/j.patter.2026.101726_bib48",
+   "doi": "",
+   "author": "Zhang",
+   "year": "2021",
+   "title": "Graph Neural Networks and Their Current Applications in Bioinformatics",
+   "unstructured": ""
+  },
+  {
+   "n": 49,
+   "key": "10.1016/j.patter.2026.101726_bib49",
+   "doi": "10.3389/fgene.2021.695399",
+   "author": "Ovens",
+   "year": "2021",
+   "title": "Comparative Analyses of Gene Co-expression Networks: Implementations and Applications in the Study of Evolution",
+   "unstructured": ""
+  },
+  {
+   "n": 50,
+   "key": "10.1016/j.patter.2026.101726_bib50",
+   "doi": "",
+   "author": "Kramer",
+   "year": "2013",
+   "title": "K-Nearest Neighbors",
+   "unstructured": ""
+  },
+  {
+   "n": 51,
+   "key": "10.1016/j.patter.2026.101726_bib51",
+   "doi": "10.1126/science.1065103",
+   "author": "Maslov",
+   "year": "2002",
+   "title": "Specificity and Stability in Topology of Protein Networks",
+   "unstructured": ""
+  },
+  {
+   "n": 52,
+   "key": "10.1016/j.patter.2026.101726_bib52",
+   "doi": "",
+   "author": "He",
+   "year": "2016",
+   "title": "Deep Residual Learning for Image Recognition",
+   "unstructured": ""
+  },
+  {
+   "n": 53,
+   "key": "10.1016/j.patter.2026.101726_bib53",
+   "doi": "10.1109/tip.2003.819861",
+   "author": "Wang",
+   "year": "2004",
+   "title": "Image quality assessment: from error visibility to structural similarity",
+   "unstructured": ""
+  },
+  {
+   "n": 54,
+   "key": "10.1016/j.patter.2026.101726_bib54",
+   "doi": "10.1038/s41596-024-01020-z",
+   "author": "Xu",
+   "year": "2024",
+   "title": "Using clusterProfiler to characterize multiomics data",
+   "unstructured": ""
+  },
+  {
+   "n": 55,
+   "key": "10.1016/j.patter.2026.101726_bib55",
+   "doi": "10.1038/75556",
+   "author": "Ashburner",
+   "year": "2000",
+   "title": "Gene Ontology: tool for the unification of biology",
+   "unstructured": ""
+  },
+  {
+   "n": 56,
+   "key": "10.1016/j.patter.2026.101726_bib56",
+   "doi": "",
+   "author": "Aleksander",
+   "year": "2023",
+   "title": "The Gene Ontology knowledgebase in 2023",
+   "unstructured": ""
+  },
+  {
+   "n": 57,
+   "key": "10.1016/j.patter.2026.101726_bib57",
+   "doi": "10.1093/nar/27.1.29",
+   "author": "Ogata",
+   "year": "1999",
+   "title": "KEGG: Kyoto Encyclopedia of Genes and Genomes",
+   "unstructured": ""
+  },
+  {
+   "n": 58,
+   "key": "10.1016/j.patter.2026.101726_bib58",
+   "doi": "10.1093/nar/gkae909",
+   "author": "Kanehisa",
+   "year": "2025",
+   "title": "KEGG: biological systems database as a model of the real world",
+   "unstructured": ""
+  },
+  {
+   "n": 59,
+   "key": "10.1016/j.patter.2026.101726_bib59",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "author": "Liberzon",
+   "year": "2015",
+   "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+   "unstructured": ""
+  },
+  {
+   "n": 60,
+   "key": "10.1016/j.patter.2026.101726_bib60",
+   "doi": "10.1016/j.trecan.2018.02.003",
+   "author": "Levitin",
+   "year": "2018",
+   "title": "Single-Cell Transcriptomic Analysis of Tumor Heterogeneity",
+   "unstructured": ""
+  },
+  {
+   "n": 61,
+   "key": "10.1016/j.patter.2026.101726_bib61",
+   "doi": "10.1038/nbt.3192",
+   "author": "Satija",
+   "year": "2015",
+   "title": "Spatial reconstruction of single-cell gene expression data",
+   "unstructured": ""
+  },
+  {
+   "n": 62,
+   "key": "10.1016/j.patter.2026.101726_bib62",
+   "doi": "10.1093/nar/gkz757",
+   "author": "Chen",
+   "year": "2020",
+   "title": "miRDB: an online database for prediction of functional microRNA targets",
+   "unstructured": ""
+  },
+  {
+   "n": 63,
+   "key": "10.1016/j.patter.2026.101726_bib63",
+   "doi": "10.1093/nar/gkt1248",
+   "author": "Li",
+   "year": "2014",
+   "title": "starBase v2.0: decoding miRNA-ceRNA, miRNA-ncRNA and protein–RNA interaction networks from large-scale CLIP-Seq data",
+   "unstructured": ""
+  },
+  {
+   "n": 64,
+   "key": "10.1016/j.patter.2026.101726_bib64",
+   "doi": "10.1038/nmeth.4463",
+   "author": "Aibar",
+   "year": "2017",
+   "title": "SCENIC: single-cell regulatory network inference and clustering",
+   "unstructured": ""
+  },
+  {
+   "n": 65,
+   "key": "10.1016/j.patter.2026.101726_bib65",
+   "doi": "10.1038/s41467-021-21246-9",
+   "author": "Jin",
+   "year": "2021",
+   "title": "Inference and analysis of cell-cell communication using CellChat",
+   "unstructured": ""
+  },
+  {
+   "n": 66,
+   "key": "10.1016/j.patter.2026.101726_bib66",
+   "doi": "10.1093/bioinformatics/btr671",
+   "author": "Xiao",
+   "year": "2014",
+   "title": "A novel significance score for gene selection and ranking",
+   "unstructured": ""
+  },
+  {
+   "n": 67,
+   "key": "10.1016/j.patter.2026.101726_bib67",
+   "doi": "10.1186/s13073-021-00894-y",
+   "author": "Zhao",
+   "year": "2021",
+   "title": "Deconvolution of cell type-specific drug responses in human tumor tissue with single-cell RNA-seq",
+   "unstructured": ""
+  },
+  {
+   "n": 68,
+   "key": "10.1016/j.patter.2026.101726_bib68",
+   "doi": "10.1038/s41592-023-02144-y",
+   "author": "Peidli",
+   "year": "2024",
+   "title": "scPerturb: harmonized single-cell perturbation data",
+   "unstructured": ""
+  },
+  {
+   "n": 69,
+   "key": "10.1016/j.patter.2026.101726_bib69",
+   "doi": "",
+   "author": "Peidli",
+   "year": "2022",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 70,
+   "key": "10.1016/j.patter.2026.101726_bib70",
+   "doi": "",
+   "author": "Wang",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 71,
+   "key": "10.1016/j.patter.2026.101726_bib71",
+   "doi": "",
+   "author": "Wang",
+   "year": "2026",
+   "title": "",
+   "unstructured": ""
+  },
+  {
+   "n": 72,
+   "key": "10.1016/j.patter.2026.101726_bib72",
+   "doi": "",
+   "author": "Hancock",
+   "year": "2021",
+   "title": "Jetstream2: accelerating cloud computing via Jetstream",
+   "unstructured": ""
+  },
+  {
+   "n": 73,
+   "key": "10.1016/j.patter.2026.101726_bib73",
+   "doi": "",
+   "author": "Boerner",
+   "year": "2023",
+   "title": "ACCESS: advancing innovation: NSF’s Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support",
+   "unstructured": ""
+  }
+ ],
+ "references_openalex": [
+  {
+   "openalex_id": "https://openalex.org/W2194775991",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2016,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Kaiming He",
+    "Xiangyu Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2133665775",
+   "doi": "10.1109/tip.2003.819861",
+   "title": "Image quality assessment: from error visibility to structural similarity",
+   "year": 2004,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Zhou Wang",
+    "Alan Conrad Bovik",
+    "Hamid R. Sheikh",
+    "Eero P. Simoncelli"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W1959608418",
+   "doi": "10.48550/arxiv.1312.6114",
+   "title": "Auto-Encoding Variational Bayes",
+   "year": 2013,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Diederik P. Kingma",
+    "Max Welling"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2103017472",
+   "doi": "10.1038/75556",
+   "title": "Gene Ontology: tool for the unification of biology",
+   "year": 2000,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Michael Ashburner",
+    "Catherine A. Ball",
+    "Judith A. Blake",
+    "David Botstein",
+    "Heather Butler",
+    "J. Michael Cherry",
+    "Allan Peter Davis",
+    "Kara J. Dolinski",
+    "Selina S. Dwight",
+    "Janan T. Eppig"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2214074259",
+   "doi": "10.1016/j.cels.2015.12.004",
+   "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+   "year": 2015,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Arthur Liberzon",
+    "Chet Birger",
+    "Helga Thorvaldsdóttir",
+    "Mahmoud Ghandi",
+    "Jill P. Mesirov",
+    "Pablo Tamayo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2800392236",
+   "doi": "10.1186/s13059-017-1382-0",
+   "title": "SCANPY: large-scale single-cell gene expression data analysis",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "F. Alexander Wolf",
+    "Philipp Angerer",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3132661792",
+   "doi": "10.1038/s41467-021-21246-9",
+   "title": "Inference and analysis of cell-cell communication using CellChat",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Suoqin Jin",
+    "Christian Fernando Guerrero‐Juarez",
+    "Lihua Zhang",
+    "Ivan Chang",
+    "Raúl Ramos",
+    "Chen‐Hsiang Kuan",
+    "Peggy S. Myung",
+    "Maksim V. Plikus",
+    "Qing Nie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2069089843",
+   "doi": "10.1038/nbt.3192",
+   "title": "Spatial reconstruction of single-cell gene expression data",
+   "year": 2015,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rahul Satija",
+    "Jeffrey A. Farrell",
+    "David G. Gennert",
+    "Alexander F. Schier",
+    "Aviv Regev"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2159482845",
+   "doi": "10.1093/nar/27.1.29",
+   "title": "KEGG: Kyoto Encyclopedia of Genes and Genomes",
+   "year": 1999,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hiroyuki Ogata",
+    "Susumu Goto",
+    "Kazushige Sato",
+    "Wataru Fujibuchi",
+    "Hidemasa U. Bono",
+    "Minoru I. Kanehisa"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2616922646",
+   "doi": "10.1038/nmeth.4463",
+   "title": "SCENIC: single-cell regulatory network inference and clustering",
+   "year": 2017,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sara Aibar",
+    "Carmen Bravo González‐Blas",
+    "Thomas Moerman",
+    "Vân Anh Huynh‐Thu",
+    "Hana Imrichová",
+    "Gert Hulselmans",
+    "Florian Rambow",
+    "Jean‐Christophe Marine",
+    "Pierre Geurts",
+    "Jan Aerts"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2117977572",
+   "doi": "10.1093/nar/gkt1248",
+   "title": "starBase v2.0: decoding miRNA-ceRNA, miRNA-ncRNA and protein–RNA interaction networks from large-scale CLIP-Seq data",
+   "year": 2013,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Jun-Hao Li",
+    "Shun Liu",
+    "Hui Zhou",
+    "Liang‐Hu Qu",
+    "Jianhua Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2163485494",
+   "doi": "10.1093/nar/gkj109",
+   "title": "BioGRID: a general repository for interaction datasets",
+   "year": 2005,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Chris Stark",
+    "Bobby‐Joe Breitkreutz",
+    "Teresa Reguly",
+    "Lorrie Boucher",
+    "Ashton Breitkreutz",
+    "Mike Tyers"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4323036511",
+   "doi": "10.1093/genetics/iyad031",
+   "title": "The Gene Ontology knowledgebase in 2023",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Suzi Aleksander",
+    "James P. Balhoff",
+    "Seth Carbon",
+    "J. Michael Cherry",
+    "Harold J. Drabkin",
+    "Dustin Ebert",
+    "Marc Feuermann",
+    "Pascale Gaudet",
+    "Nomi L. Harris",
+    "David P. Hill"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2612467560",
+   "doi": "10.1016/j.cell.2017.10.049",
+   "title": "A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles",
+   "year": 2017,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Aravind Subramanian",
+    "Rajiv Narayan",
+    "Steven M. Corsello",
+    "David D. Peck",
+    "Ted E. Natoli",
+    "Xiaodong Lü",
+    "Joshua Gould",
+    "John F. Davis",
+    "Andrew A. Tubelli",
+    "Jacob K. Asiedu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2156737316",
+   "doi": "10.1126/science.1065103",
+   "title": "Specificity and Stability in Topology of Protein Networks",
+   "year": 2002,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Sergei Maslov",
+    "Kim Sneppen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2970358232",
+   "doi": "10.1093/nar/gkz757",
+   "title": "miRDB: an online database for prediction of functional microRNA targets",
+   "year": 2019,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Yuhao Chen",
+    "Xiaowei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2106391842",
+   "doi": "10.1093/nar/gkg034",
+   "title": "STRING: a database of predicted functional associations between proteins",
+   "year": 2003,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christian von Mering",
+    "Martijn A. Huynen",
+    "Daniel M. Jaeggi",
+    "Steffen Schmidt",
+    "Peer Bork",
+    "Berend Snel"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2561754210",
+   "doi": "10.1016/j.cell.2016.11.038",
+   "title": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Atray C. Dixit",
+    "Oren Parnas",
+    "Biyu Li",
+    "Jenny Chen",
+    "Charles P. Fulco",
+    "Livnat Jerby‐Arnon",
+    "Nemanja Despot Marjanovic",
+    "Danielle Ashley Dionne",
+    "Tyler Burks",
+    "Raktima Raychowdhury"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4378838672",
+   "doi": "10.1038/s41586-023-06139-9",
+   "title": "Transfer learning enables predictions in network biology",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Christina V. Theodoris",
+    "Ling Xiao",
+    "Anant Chopra",
+    "Mark D. Chaffin",
+    "Zeina Reda Al Sayed",
+    "Matthew C. Hill",
+    "Helene Mantineo",
+    "Elizabeth M. Brydon",
+    "Zexian Zeng",
+    "Xiaole Shirley Liu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4220837089",
+   "doi": "10.1002/ctm2.694",
+   "title": "Single‐cell RNA sequencing technologies and applications: A brief overview",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dragomirka Jovic",
+    "Xue Liang",
+    "Hua Zeng",
+    "Lin Lin",
+    "Fengping Xu",
+    "Yonglun Luo"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2062029454",
+   "doi": "10.1038/nrm2503",
+   "title": "Modelling and analysis of gene regulatory networks",
+   "year": 2008,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Guy Karlebach",
+    "Ron Shamir"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2037182281",
+   "doi": "10.1016/s0049-3848(03)00379-7",
+   "title": "The mechanism of action of aspirin",
+   "year": 2003,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "John Robert Vane",
+    "Renia M. Botting"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3002417351",
+   "doi": "10.1186/s13059-019-1850-9",
+   "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hoa Thi Tran",
+    "Kok Siong Ang",
+    "Marion Chevrier",
+    "Xiaomeng Zhang",
+    "Nicole Yee Shin Lee",
+    "Michelle Goh",
+    "Jinmiao Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389938094",
+   "doi": "10.1038/s41467-023-43458-x",
+   "title": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Amanda Janesick",
+    "Robert I. Shelansky",
+    "Andrew D. Gottscho",
+    "Florian Wagner",
+    "Stephen R. Williams",
+    "Morgane Rouault",
+    "Ghezal Beliakoff",
+    "Carolyn A. Morrison",
+    "Michelli F. Oliveira",
+    "Jordan Sicherman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4389861133",
+   "doi": "10.1038/s41392-023-01705-z",
+   "title": "Targeting the RAS/RAF/MAPK pathway for cancer therapy: from mechanism to clinical studies",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Md Entaz Bahar",
+    "Hyun Joon Kim",
+    "Deok Ryong Kim"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2965552103",
+   "doi": "10.1038/s41592-019-0494-8",
+   "title": "scGen predicts single-cell perturbation responses",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Mohammad Lotfollahi",
+    "F. Alexander Wolf",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W964460774",
+   "doi": "10.1007/978-3-032-06637-4_2",
+   "title": "K-Nearest Neighbors",
+   "year": 2013,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Oliver Krämer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4385948771",
+   "doi": "10.1038/s41587-023-01905-6",
+   "title": "Machine learning predicts cellular response to genetic perturbation",
+   "year": 2023,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Yusuf H Roohani",
+    "Kexin Huang",
+    "Jure Leskovec"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2057206328",
+   "doi": "10.1182/blood-2011-08-376087",
+   "title": "Dasatinib or imatinib in newly diagnosed chronic-phase chronic myeloid leukemia: 2-year follow-up from a randomized phase 3 trial (DASISION)",
+   "year": 2011,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hagop M. Kantarjian",
+    "Neil P. Shah",
+    "Jörge E. Cortes",
+    "Michele Baccarani",
+    "M B Agarwal",
+    "María Soledad Undurraga",
+    "Jianxiang Wang",
+    "Juan Julio Kassack Ipiña",
+    "Dong‐Wook Kim",
+    "Michinori Ogura"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3188579603",
+   "doi": "10.3389/fgene.2021.690049",
+   "title": "Graph Neural Networks and Their Current Applications in Bioinformatics",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaomeng Zhang",
+    "Liang Li",
+    "Lin Liu",
+    "Mingjing Tang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2264017649",
+   "doi": "10.1093/bioinformatics/btw074",
+   "title": "Gene expression inference with deep learning",
+   "year": 2016,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Yifei Chen",
+    "Yi Li",
+    "Rajiv Narayan",
+    "Aravind Subramanian",
+    "Xiaohui S. Xie"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4362737480",
+   "doi": "10.1038/s41587-023-01733-8",
+   "title": "The scverse project provides a computational ecosystem for single-cell omics data analysis",
+   "year": 2023,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Isaac Virshup",
+    "Danila Bredikhin",
+    "Lukas Heumos",
+    "Giovanni Palla",
+    "Gregor Sturm",
+    "Adam Gayoso",
+    "Ilia Kats",
+    "Mikaela Koutrouli",
+    "Scverse Community",
+    "Philipp Angerer"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2951638683",
+   "doi": "10.1038/srep39921",
+   "title": "Batch effects and the effective design of single-cell gene expression studies",
+   "year": 2017,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Po‐Yuan Tung",
+    "John Blischak",
+    "Chiaowen Joyce Hsiao",
+    "David A. Knowles",
+    "Jonathan E. Burnett",
+    "Jonathan K. Pritchard",
+    "Yoav Gilad"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2962454748",
+   "doi": "10.1126/science.aav0758",
+   "title": "Nuclear hnRNPA2B1 initiates and amplifies the innate immune response to DNA viruses",
+   "year": 2019,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Lei Wang",
+    "Mingyue Wen",
+    "Xuetao Cao"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2130850760",
+   "doi": "10.1093/bioinformatics/btr671",
+   "title": "A novel significance score for gene selection and ranking",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yufei Xiao",
+    "Tzu‐Hung Hsiao",
+    "Uthra Suresh",
+    "Hung-I Harry Chen",
+    "Xiaowu Wu",
+    "Steven E. Wolf",
+    "Yidong Chen"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4391262585",
+   "doi": "10.1038/s41592-023-02144-y",
+   "title": "scPerturb: harmonized single-cell perturbation data",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stefan Peidli",
+    "Tessa D. Green",
+    "Ciyue Shen",
+    "Torsten Groß",
+    "Joseph K. Min",
+    "Samuele Garda",
+    "Bo Yuan",
+    "Linus J. Schumacher",
+    "Jake P. Taylor‐King",
+    "Debora Susan Marks"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2043157255",
+   "doi": "10.3389/fonc.2014.00285",
+   "title": "p53 Family and Cellular Stress Responses in Cancer",
+   "year": 2014,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Johanna Pflaum",
+    "S Schlosser",
+    "Martina MÃ ⁄ ller"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2952016241",
+   "doi": "10.1016/j.gpb.2018.08.003",
+   "title": "VASC: Dimension Reduction and Visualization of Single-Cell RNA-Seq Data by Deep Variational Autoencoder",
+   "year": 2018,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Dongfang Wang",
+    "Jin Gu"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4387774515",
+   "doi": "10.1038/s41540-023-00312-6",
+   "title": "Gene regulatory network reconstruction: harnessing the power of single-cell multi-omic data",
+   "year": 2023,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Daniel J. Kim",
+    "Andy Tran",
+    "Hani Jieun Kim",
+    "Yingxin Lin",
+    "Jean Yee Hwa Yang",
+    "Pengyi Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2793258150",
+   "doi": "10.1016/j.trecan.2018.02.003",
+   "title": "Single-Cell Transcriptomic Analysis of Tumor Heterogeneity",
+   "year": 2018,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Hanna Mendes Levitin",
+    "Jinzhou Yuan",
+    "Peter A. Sims"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3185877329",
+   "doi": "10.1145/3437359.3465565",
+   "title": "Jetstream2: Accelerating cloud computing via Jetstream",
+   "year": 2021,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "David Y. Hancock",
+    "Jeremy Fischer",
+    "John Michael Lowe",
+    "Winona Snapp‐Childs",
+    "Marlon Pierce",
+    "Suresh Marru",
+    "J. Eric Coulter",
+    "Matthew W. Vaughn",
+    "Brian W. Beck",
+    "Nirav C. Merchant"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4311474543",
+   "doi": "10.1016/j.gpb.2022.11.011",
+   "title": "Application of Deep Learning on Single-Cell RNA Sequencing Data Analysis: A Review",
+   "year": 2022,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Matthew Brendel",
+    "Chang Su",
+    "Zilong Bai",
+    "Hao Zhang",
+    "Olivier Elemento",
+    "Fei Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3160156316",
+   "doi": "10.1186/s13073-021-00894-y",
+   "title": "Deconvolution of cell type-specific drug responses in human tumor tissue with single-cell RNA-seq",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Wenting Zhao",
+    "Athanassios Dovas",
+    "Eleonora Francesca Spinazzi",
+    "Hanna Mendes Levitin",
+    "Matei Alexandru Banu",
+    "Pavan S. Upadhyayula",
+    "Tejaswi D. Sudhakar",
+    "Tamara Marie",
+    "Marc L. Otten",
+    "Michael B. Sisti"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3011464861",
+   "doi": "10.1186/s12859-020-3401-5",
+   "title": "A deep adversarial variational autoencoder model for dimensionality reduction in single-cell RNA sequencing analysis",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Eugene Lin",
+    "Sudipto Mukherjee",
+    "Sreeram Kannan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3195700689",
+   "doi": "10.3389/fgene.2021.695399",
+   "title": "Comparative Analyses of Gene Co-expression Networks: Implementations and Applications in the Study of Evolution",
+   "year": 2021,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Katie L. Ovens",
+    "Brian Frank Eames",
+    "Ian McQuillan"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2142491346",
+   "doi": "10.1091/mbc.e12-08-0631",
+   "title": "Differential regulation of HMG-CoA reductase and Insig-1 by enzymes of the ubiquitin-proteasome system",
+   "year": 2012,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Yien Che Tsai",
+    "Gil S. Leichner",
+    "Margaret M.P. Pearce",
+    "Gaye Lynn Wilson",
+    "Richard J.H. Wojcikiewicz",
+    "Joseph Roitelman",
+    "Allan M. Weissman"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3193128200",
+   "doi": "10.1038/s41416-021-01519-2",
+   "title": "Coregulation of pathways in lung cancer patients with EGFR mutation: therapeutic opportunities",
+   "year": 2021,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Rafael Rosell",
+    "Andrés Felipe Cardona",
+    "Oscar G. Arrieta",
+    "Andrés Aguilar",
+    "Masaoki Ito",
+    "Carlos Pedraz‐Valdunciel",
+    "Jordi Codony‐Servat",
+    "Mariacarmela Santarpía"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3110971871",
+   "doi": "10.1172/jci130319",
+   "title": "The integrated stress response mediates necrosis in murine Mycobacterium tuberculosis granulomas",
+   "year": 2021,
+   "oa_status": "bronze",
+   "is_oa": true,
+   "authors": [
+    "Bidisha Bhattacharya",
+    "Shiqi Xiao",
+    "Sujoy Chatterjee",
+    "Michael E. Urbanowski",
+    "Alvaro A. Ordoñez",
+    "Elizabeth A. Ihms",
+    "Garima Agrahari",
+    "Shichun Lun",
+    "Robert Berland",
+    "Alexander V. Pichugin"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W2976333423",
+   "doi": "10.1101/786269",
+   "title": "Molecular Cross-Validation for Single-Cell RNA-seq",
+   "year": 2019,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Joshua Batson",
+    "Löıc A. Royer",
+    "James T. Webber"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W3114522053",
+   "doi": "10.3389/fimmu.2020.612784",
+   "title": "Integrated Analysis of the ETS Family in Melanoma Reveals a Regulatory Role of ETV7 in the Immune Microenvironment",
+   "year": 2020,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Hui Qu",
+    "Hui Zhao",
+    "Xi Zhang",
+    "Yang Liu",
+    "Feng Li",
+    "Li-Yan Sun",
+    "Zewen Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4403479110",
+   "doi": "10.1093/nar/gkae909",
+   "title": "KEGG: biological systems database as a model of the real world",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Minoru I. Kanehisa",
+    "Miho Furumichi",
+    "Yoko Sato",
+    "Yuriko Matsuura",
+    "Mari Ishiguro-Watanabe"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392343318",
+   "doi": "10.1038/s41392-024-01757-9",
+   "title": "NF-κB in biology and targeted therapy: new insights and translational implications",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qing Guo",
+    "Yizi Jin",
+    "Xinyu Chen",
+    "Xiaomin Ye",
+    "Xin Shen",
+    "Mingxi Lin",
+    "Cheng Zeng",
+    "Teng Zhou",
+    "Jian Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4392168151",
+   "doi": "10.1038/s41592-024-02201-0",
+   "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Haotian Cui",
+    "Chloe Wang",
+    "Hassaan Maan",
+    "Kuan Pang",
+    "Fengning Luo",
+    "Nan Duan",
+    "Bo Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400735087",
+   "doi": "10.1038/s41596-024-01020-z",
+   "title": "Using clusterProfiler to characterize multiomics data",
+   "year": 2024,
+   "oa_status": "closed",
+   "is_oa": false,
+   "authors": [
+    "Shuangbin Xu",
+    "Erqiang Hu",
+    "Yantong Cai",
+    "Zijing Xie",
+    "Xiao Min Luo",
+    "Li Zhan",
+    "Wenli Tang",
+    "Qianwen Wang",
+    "Bingdong Liu",
+    "Rui Wang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4399387478",
+   "doi": "10.1038/s41592-024-02305-7",
+   "title": "Large-scale foundation model on single-cell transcriptomics",
+   "year": 2024,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Minsheng Hao",
+    "Jing Gong",
+    "Xin Ying Zeng",
+    "Chi-Ming Liu",
+    "Yucheng Guo",
+    "Xingyi Cheng",
+    "Taifeng Wang",
+    "Jianzhu Ma",
+    "Xuegong Zhang",
+    "Le Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4412929241",
+   "doi": "10.1038/s41592-025-02772-6",
+   "title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+   "year": 2025,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Constantin Ahlmann-Eltze",
+    "Wolfgang K. Huber",
+    "Simon Anders"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7213451809",
+   "doi": "10.1016/j.cell.2026.08.035",
+   "title": "Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution",
+   "year": 2026,
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "authors": [
+    "Jesse M. Zhang",
+    "Airol A. Ubas",
+    "Valentine Svensson",
+    "Nicole Thomas",
+    "Vishvak Subramanyam",
+    "Christopher Carpenter",
+    "Aidan F. Winters",
+    "Richard de Borja",
+    "Noam B. Teyssier",
+    "Neha Thakar"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7133242378",
+   "doi": "10.52202/068431-1937",
+   "title": "Predicting Cellular Responses to Novel Drug Perturbations at a Single-Cell Resolution",
+   "year": 2022,
+   "oa_status": "diamond",
+   "is_oa": true,
+   "authors": [
+    "Leon Hetzel",
+    "Simon Boehm",
+    "Niki Kilbertus",
+    "Stephan Günnemann",
+    "Mohammad Lotfollahi",
+    "Fabian Joachim Theis"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4409705874",
+   "doi": "10.1186/s12864-025-11600-2",
+   "title": "Benchmarking foundation cell models for post-perturbation RNA-seq prediction",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Gerold Csendes",
+    "Gema Sanz",
+    "Kristóf Z. Szalay",
+    "Bence Szalai"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4400000609",
+   "doi": "10.1038/s41467-024-49620-3",
+   "title": "Deep representation learning of chemical-induced transcriptional profile for phenotype-based drug discovery",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaochu Tong",
+    "Ning Qu",
+    "Xiangtai Kong",
+    "Shengkun Ni",
+    "Jingyi Zhou",
+    "Kun Wang",
+    "Lehan Zhang",
+    "Yiming Wen",
+    "Jiangshan Shi",
+    "Sulin Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4395482102",
+   "doi": "10.1016/j.csbj.2024.04.058",
+   "title": "A mini-review on perturbation modelling across single-cell omic modalities",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "George I. Gavriilidis",
+    "Vasileios Vasileiou",
+    "Aspasia Orfanou",
+    "Naveed Ishaque",
+    "Fotis E Psomopoulos"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410510777",
+   "doi": "10.1038/s41467-025-67481-2",
+   "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Qing Wang",
+    "Yining Pan",
+    "Minghao Zhou",
+    "Zijia Tang",
+    "Yanfei Wang",
+    "Guangyu Wang",
+    "Qianqian Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7155543416",
+   "doi": "10.1038/s41467-026-80303-3",
+   "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
+   "year": 2026,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Bo Li",
+    "Qing Wang",
+    "Shihang Wang",
+    "Bob Zhang",
+    "Yuzhong Peng",
+    "Pinxian Zeng",
+    "Chengliang Liu",
+    "Ziyang Tang",
+    "Xiaojun Yao",
+    "Chu‐Xia Deng"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4410591062",
+   "doi": "10.1038/s41598-025-03017-4",
+   "title": "Elucidating the tumor microenvironment interactions in breast, cervical, and ovarian cancer through single-cell RNA sequencing",
+   "year": 2025,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Xiaoyue Zhu",
+    "Liang Zhang",
+    "Xiaomin Yu",
+    "Pengxian Yan",
+    "Xiaoyu Zhang",
+    "Yunlong Zhao",
+    "Dongze Wang",
+    "Xiu‐An Yang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7221657974",
+   "doi": "10.5281/zenodo.23329392",
+   "title": "CellPert: source code and trained model weights",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qing Wang",
+    "Sen Guo",
+    "Jialu Liang",
+    "Weizhou Zhang",
+    "Jie Xu",
+    "Qianqian Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W7221728789",
+   "doi": "10.5281/zenodo.23329470",
+   "title": "CellPert: processed LINCS L1000 and Mini Tahoe-100M datasets",
+   "year": 2026,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Qing Wang",
+    "Sen Guo",
+    "Jialu Liang",
+    "Weizhou Zhang",
+    "Jie Xu",
+    "Qianqian Song"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4394963792",
+   "doi": "10.1097/md.0000000000037831",
+   "title": "CDK1 and CCNA2 play important roles in oral squamous cell carcinoma",
+   "year": 2024,
+   "oa_status": "gold",
+   "is_oa": true,
+   "authors": [
+    "Junbo Zhang",
+    "Yongbin Di",
+    "Bohao Zhang",
+    "Tianke Li",
+    "Dan Dan Li",
+    "Haolei Zhang"
+   ]
+  },
+  {
+   "openalex_id": "https://openalex.org/W4393533910",
+   "doi": "10.25452/figshare.plus.24160713",
+   "title": "scPerturb Single-Cell Perturbation Data: RNA and protein h5ad files",
+   "year": 2022,
+   "oa_status": "green",
+   "is_oa": true,
+   "authors": [
+    "Stefan Peidli",
+    "Tessa D. Green",
+    "Ciyue Shen",
+    "Torsten Groß",
+    "Joseph K. Min",
+    "Samuele Garda",
+    "Bo Yuan",
+    "Linus J. Schumacher",
+    "Jake P. Taylor‐King",
+    "Debora Susan Marks"
+   ]
+  }
+ ]
+}
