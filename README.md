@@ -30,7 +30,8 @@ Master's thesis project, Bar-Ilan University.
 | `toolkit/skills/pick-distinct-articles/` | Chooses up to 100 topic-diverse articles per field (max 15 per journal) |
 | `toolkit/skills/extract-review-prompts/` | Writes up to 10 literature-review prompts per article (topic, type, page), with the cited papers (DOI, OA status) as ground truth |
 | `toolkit/hooks/` | Loop over all articles (to come) |
-| `toolkit/tools/`, `toolkit/mcps/` | Stand-alone scripts and MCP configs (to come) |
+| `toolkit/tools/build_results.py` | Turns the saved answers into `data/results/results.xlsx` (questions, articles with their metadata) |
+| `toolkit/mcps/` | MCP configs (to come) |
 | `.claude/skills/` | Pointers only, so Claude Code finds the skills in `toolkit/` |
 
 ## Fields

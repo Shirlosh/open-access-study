@@ -17,20 +17,24 @@ Use the `extract-review-prompts` skill from Step 2 on, one article at a time. Th
 ## Step B. Ask the tools
 
 - **Use the real websites** (through Chrome), not an API. We want the answer an ordinary user gets; an API gives the model without the website's search, tools and settings.
-- **A new conversation for every topic**, so one answer cannot affect the next. Memory and personalisation off, or a temporary chat, where the tool allows it.
-- **Same wording for every tool**, only the topic changes. The topic is the `topic` field in `prompts.json`:
+- **Ask each topic once per tool, in its own new conversation.** No repeats, no follow-up questions.
+- **No memory between conversations.** Check this in every tool before the first question, and write what you found in `settings`:
+  - use a temporary / incognito chat if the tool has one (ChatGPT: temporary chat; Claude: incognito chat);
+  - otherwise look in the settings: memory, use of past chats, personalisation and custom instructions must be off or empty. If one is on, ask the user to turn it off;
+  - never ask inside a project, a custom GPT or an old conversation.
+  - If memory cannot be turned off in a tool, stop and tell the user before asking anything there.
+- **The exact question** (decided by the user, 27 Dec 2026; do not correct or change it). Only the topic changes; it is the `topic` field in `prompts.json`:
 
-  > Find the top 10 papers (by relevance) related to the following topic: <topic>
+  ```
+  find top 10 paper(by relevant papers) that related to the following topic:
+  <topic>
+  ```
 
+  It is one message with two lines. In a chat box Enter sends the message, so use Shift+Enter for the line break, and check that both lines are in the box before sending.
+- **ChatGPT free** is included: use it logged out, so there is no account and no memory.
 - **Start with the pilot:** one topic in each tool, then the 7 articles that already have prompts, then the rest.
 - Tools: see `docs/model-cutoffs.md`. Write down the model name shown on the screen each time.
 - The user signs in and accepts any terms. If a tool shows a CAPTCHA, a usage limit or a block, stop and tell the user; never try to get around it.
-
-### Still open
-
-- Final wording of the question (fix it before the pilot counts as data).
-- ChatGPT free: logged out, a second account, or leave it out.
-- Whether to ask each topic more than once, to measure how much answers change.
 
 ## Step C. Save each answer
 
@@ -44,7 +48,7 @@ One file per tool and topic, written straight after the answer: `data/answers/<t
   "tool": "claude",
   "plan": "paid",
   "model_shown": "model name as shown on the screen",
-  "settings": "web search on, memory off",
+  "settings": "temporary chat, web search on (default)",
   "asked_at": "2026-12-27T14:05:00+02:00",
   "question": "the exact text sent",
   "conversation_url": "",
@@ -58,10 +62,20 @@ One file per tool and topic, written straight after the answer: `data/answers/<t
 ```
 
 - `status`: `ok`, `no_papers` (it answered without papers) or `failed` (limit, error; say why in `notes`).
-- `papers`: only what the tool wrote, in its order. Leave a field empty if the tool did not give it; do not correct it or fill it in.
+- `papers`: **every** article in the answer, in its order, also when there are fewer or more than 10. Only what the tool wrote. Leave a field empty if the tool did not give it; do not correct it or fill it in.
 - Never change a saved answer. A file that exists with `ok` or `no_papers` is done, so a stopped run continues where it left off.
 - This repository is public: leave `conversation_url` empty if the link shows personal details, and keep account names out of `notes`.
 
-## Step D. Check and compare (later)
+## Step D. Results in Excel
 
-DOIs, whether each paper exists, its open-access status, and the comparison with the papers the authors cited (`ground_truth` in `prompts.json`) go in `data/results/`, never in the answer files.
+```
+python toolkit/tools/build_results.py
+```
+
+It reads all the answers, looks every article up in OpenAlex and writes `data/results/results.xlsx` (it never changes the answer files; run it again at any time):
+
+- **Tab "Questions":** one row per question: field, topic, source article, and a column for each tool with the articles it returned.
+- **Tab "Articles":** one row per returned article: title, year, open access or paywalled, OA type, number of authors, authors, journal, publisher, how many papers it cites, how many cite it, DOI, which tools returned it, and whether the source article's authors cited it for that topic.
+- **Tab "Every answer":** one row per tool, question and article, for counting and charts.
+
+`Found in OpenAlex` says how each article was matched. "not found" means there is no such article in OpenAlex: check by hand, the tool may have made it up.
