@@ -6,20 +6,21 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 
 | Field | Journals | Journals with 10 | Journals with fewer | Journals with none | Articles chosen |
 |---|---|---|---|---|---|
-| biology | 28 | 26 | 2 | 0 | 275 |
+| biology | 28 | 25 | 3 | 0 | 274 |
 | computer-science | 12 | 8 | 4 | 0 | 99 |
 | economics | 8 | 6 | 2 | 0 | 73 |
 | education | 19 | 15 | 3 | 1 | 164 |
-| mathematics | 18 | 7 | 6 | 5 | 108 |
-| physics | 12 | 10 | 1 | 1 | 105 |
+| mathematics | 18 | 7 | 6 | 5 | 104 |
+| physics | 12 | 8 | 3 | 1 | 102 |
 | psychology | 11 | 7 | 4 | 0 | 87 |
-| **total** | 108 | 79 | 22 | 7 | 911 |
+| **total** | 108 | 76 | 25 | 7 | 903 |
 
 ## Journals with fewer than 10
 
 | Field | Journal | OA research articles since cutoff | Dropped | Chosen | Note |
 |---|---|---|---|---|---|
 | biology | Cell Surface | 8 | 2 | 6 | few OA research articles since cutoff |
+| biology | PLOS BIOLOGY | 185 | 63 | 9 | not enough after dropping earlier versions |
 | biology | Cambridge Prisms: Extinction | 11 | 2 | 9 | not enough after dropping earlier versions |
 | computer-science | Journal of Statistical Software | 6 | 3 | 3 | few OA research articles since cutoff |
 | computer-science | COMPUTATIONAL LINGUISTICS | 32 | 27 | 5 | not enough after dropping earlier versions |
@@ -31,10 +32,10 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 | education | Journal of New Approaches in Educational Research | 3 | 0 | 3 | few OA research articles since cutoff |
 | education | International Journal of Child Care and Education Policy | 4 | 1 | 3 | few OA research articles since cutoff |
 | education | Autism & Developmental Language Impairments | 0 | 0 | 0 | no OA research articles since cutoff |
-| mathematics | Bulletin of Mathematical Sciences | 10 | 1 | 9 | not enough after dropping earlier versions |
+| mathematics | Bulletin of Mathematical Sciences | 10 | 2 | 8 | not enough after dropping earlier versions |
 | mathematics | JOURNAL OF THE EUROPEAN MATHEMATICAL SOCIETY | 30 | 30 | 0 | not enough after dropping earlier versions |
-| mathematics | EMS Surveys in Mathematical Sciences | 14 | 11 | 3 | not enough after dropping earlier versions |
-| mathematics | Journal of Applied Mathematics and Computing | 7 | 3 | 4 | few OA research articles since cutoff |
+| mathematics | EMS Surveys in Mathematical Sciences | 14 | 13 | 1 | not enough after dropping earlier versions |
+| mathematics | Journal of Applied Mathematics and Computing | 7 | 4 | 3 | few OA research articles since cutoff |
 | mathematics | ANNALES DE L INSTITUT HENRI POINCARE-ANALYSE NON LINEAIRE | 6 | 6 | 0 | few OA research articles since cutoff |
 | mathematics | Constructive Mathematical Analysis | 10 | 5 | 5 | not enough after dropping earlier versions |
 | mathematics | Forum of Mathematics Pi | 4 | 4 | 0 | few OA research articles since cutoff |
@@ -43,7 +44,9 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 | mathematics | Quantum Topology | 4 | 4 | 0 | few OA research articles since cutoff |
 | mathematics | COMMENTARII MATHEMATICI HELVETICI | 2 | 2 | 0 | few OA research articles since cutoff |
 | physics | Living Reviews in Relativity | 0 | 0 | 0 | no OA research articles since cutoff |
-| physics | PRX Quantum | 133 | 128 | 5 | not enough after dropping earlier versions |
+| physics | Physical Review X | 155 | 138 | 9 | not enough after dropping earlier versions |
+| physics | PRX Quantum | 133 | 129 | 4 | not enough after dropping earlier versions |
+| physics | NUCLEAR FUSION | 286 | 28 | 9 | not enough after dropping earlier versions |
 | psychology | Advances in Methods and Practices in Psychological Science | 9 | 6 | 3 | few OA research articles since cutoff |
 | psychology | European Journal of Psychology Applied to Legal Context | 3 | 1 | 2 | few OA research articles since cutoff |
 | psychology | Psychosocial Intervention | 3 | 0 | 3 | few OA research articles since cutoff |
@@ -70,7 +73,7 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 | biology | Cell Surface | The Cell Surface | 8 | 2 | 6 **(fewer than 10)** |
 | biology | GENOME BIOLOGY | Genome biology | 153 | 57 | 10 |
 | biology | BRIEFINGS IN BIOINFORMATICS | Briefings in Bioinformatics | 178 | 23 | 10 |
-| biology | PLOS BIOLOGY | PLoS Biology | 185 | 62 | 10 |
+| biology | PLOS BIOLOGY | PLoS Biology | 185 | 63 | 9 **(fewer than 10)** |
 | biology | MOLECULAR & CELLULAR PROTEOMICS | Molecular & Cellular Proteomics | 78 | 17 | 10 |
 | biology | Journal of Biological Engineering | Journal of Biological Engineering | 59 | 2 | 10 |
 | biology | EXCLI Journal | EXCLI journal | 19 | 4 | 10 |
@@ -120,13 +123,13 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 | education | BMC Medical Education | BMC Medical Education | 878 | 4 | 10 |
 | education | International Journal of Child Care and Education Policy | International journal of child care and education policy/International journal of child care and education | 4 | 1 | 3 **(fewer than 10)** |
 | education | Autism & Developmental Language Impairments | Autism & Developmental Language Impairments | 0 | 0 | 0 **(fewer than 10)** |
-| mathematics | Bulletin of Mathematical Sciences | Bulletin of Mathematical Sciences | 10 | 1 | 9 **(fewer than 10)** |
+| mathematics | Bulletin of Mathematical Sciences | Bulletin of Mathematical Sciences | 10 | 2 | 8 **(fewer than 10)** |
 | mathematics | Results in Control and Optimization | Results in Control and Optimization | 109 | 0 | 10 |
 | mathematics | MATHEMATICAL AND COMPUTER MODELLING OF DYNAMICAL SYSTEMS | Mathematical and Computer Modelling of Dynamical Systems | 16 | 1 | 10 |
 | mathematics | Advances in Nonlinear Analysis | Advances in Nonlinear Analysis | 27 | 1 | 10 |
 | mathematics | JOURNAL OF THE EUROPEAN MATHEMATICAL SOCIETY | Journal of the European Mathematical Society | 30 | 30 | 0 **(fewer than 10)** |
-| mathematics | EMS Surveys in Mathematical Sciences | EMS Surveys in Mathematical Sciences | 14 | 11 | 3 **(fewer than 10)** |
-| mathematics | Journal of Applied Mathematics and Computing | Journal of Applied Mathematics and Computing | 7 | 3 | 4 **(fewer than 10)** |
+| mathematics | EMS Surveys in Mathematical Sciences | EMS Surveys in Mathematical Sciences | 14 | 13 | 1 **(fewer than 10)** |
+| mathematics | Journal of Applied Mathematics and Computing | Journal of Applied Mathematics and Computing | 7 | 4 | 3 **(fewer than 10)** |
 | mathematics | ANNALES DE L INSTITUT HENRI POINCARE-ANALYSE NON LINEAIRE | Annales de l Institut Henri Poincaré C Analyse Non Linéaire | 6 | 6 | 0 **(fewer than 10)** |
 | mathematics | Constructive Mathematical Analysis | Constructive Mathematical Analysis | 10 | 5 | 5 **(fewer than 10)** |
 | mathematics | Forum of Mathematics Pi | Forum of Mathematics Pi | 4 | 4 | 0 **(fewer than 10)** |
@@ -142,14 +145,14 @@ Up to 10 OA research articles per journal, first published on or after 2026-08-0
 | physics | Nano-Micro Letters | Nano-Micro Letters | 34 | 0 | 10 |
 | physics | Interdisciplinary Materials | Interdisciplinary materials | 12 | 1 | 10 |
 | physics | Energy Material Advances | Energy Material Advances | 41 | 0 | 10 |
-| physics | Physical Review X | Physical Review X | 155 | 137 | 10 |
+| physics | Physical Review X | Physical Review X | 155 | 138 | 9 **(fewer than 10)** |
 | physics | Nano Convergence | Nano Convergence | 11 | 1 | 10 |
-| physics | PRX Quantum | PRX Quantum | 133 | 128 | 5 **(fewer than 10)** |
+| physics | PRX Quantum | PRX Quantum | 133 | 129 | 4 **(fewer than 10)** |
 | physics | Journal of Materiomics | Journal of Materiomics | 64 | 0 | 10 |
 | physics | Advances in Physics-X | Advances in Physics X | 18 | 2 | 10 |
 | physics | npj Quantum Information | npj Quantum Information | 85 | 70 | 10 |
 | physics | Cell Reports Physical Science | Cell Reports Physical Science | 183 | 19 | 10 |
-| physics | NUCLEAR FUSION | Nuclear Fusion | 286 | 27 | 10 |
+| physics | NUCLEAR FUSION | Nuclear Fusion | 286 | 28 | 9 **(fewer than 10)** |
 | psychology | Advances in Methods and Practices in Psychological Science | Advances in Methods and Practices in Psychological Science | 9 | 6 | 3 **(fewer than 10)** |
 | psychology | European Journal of Psychology Applied to Legal Context | The European Journal of Psychology Applied to Legal Context | 3 | 1 | 2 **(fewer than 10)** |
 | psychology | Communications Psychology | Communications Psychology | 39 | 18 | 10 |

@@ -35,9 +35,9 @@ Example groups from biology: one group of lactate/lactylation and cancer papers,
 - Where there was a real choice (biology, education, mathematics), the selection covers more topics than just taking the most cited: biology 82 vs 75, education 50 vs 43, mathematics 48 vs 44.
 - "Topics" = number of different OpenAlex topics among the chosen articles. The report also gives the average similarity between them (lower = more varied).
 
-## Update (27 Dec 2026): 109 articles replaced
+## Update (27 Dec 2026): 113 articles replaced
 
-109 selected articles had an earlier version before the cutoff (see the `collect-articles` README). The other 553 were kept, and the free places were filled with `--keep`: each with the remaining candidate least similar to those already chosen. Now **659** articles: 100 in biology, education, mathematics and physics, 99 in computer science, 87 in psychology, 73 in economics. Current numbers: `data/articles/selected/report.md`.
+113 selected articles were dropped, nearly all because of an earlier version before the cutoff (see the `collect-articles` README). The other 549 were kept, and the free places were filled with `--keep`: each with the remaining candidate least similar to those already chosen. Now **659** articles: 100 in biology, education, mathematics and physics, 99 in computer science, 87 in psychology, 73 in economics. Current numbers: `data/articles/selected/report.md`.
 
 Output: `data/articles/selected/` (`<field>.xlsx`, `selected.xlsx`, `report.md`).
 

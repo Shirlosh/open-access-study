@@ -19,10 +19,10 @@ Master's thesis project, Bar-Ilan University.
 | `data/journals/filtered-excel/` | Same files with duplicates removed (one row per journal) |
 | `data/journals/` | `report.md`, `duplicates.json`, `decisions.json`: how duplicates were resolved |
 | `data/articles/candidates-pilot/` | Pilot of article collection on 2 journals |
-| `data/articles/candidates/` | Candidate articles: up to 10 OA articles per journal after 1 Aug 2026 (907), with `report.md` |
+| `data/articles/candidates/` | Candidate articles: up to 10 OA articles per journal after 1 Aug 2026 (903), with `report.md` |
 | `data/articles/selected/` | Final articles: up to 100 most varied per field (659), `selected.xlsx` has them all |
 | `data/articles/<field>/` | One folder per article; the PDFs and texts are not pushed to GitHub (see `.gitignore`) |
-| `data/articles/dropped/<field>/` | Articles removed on 27 Dec 2026 because an earlier version was online before the cutoff (reasons in `selected/earlier-versions.csv`). Do not use |
+| `data/articles/dropped/<field>/` | Articles removed on 27 Dec 2026 nearly all because an earlier version was online before the cutoff (reasons in `selected/earlier-versions.csv`). Do not use |
 | `data/articles/<field>/<key>/prompts.json` | The article's literature-review prompts with their cited papers |
 | `data/answers/` | What each AI tool answered, one file per tool and prompt; `README.md` there has the plan, the tools with their addresses, and the format |
 | `docs/model-cutoffs.md` | Tools we test, their models and training cutoffs; why articles start at 1 August 2026 |

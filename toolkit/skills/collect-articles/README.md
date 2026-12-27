@@ -67,14 +67,15 @@ All 922 candidates were checked again with `--recheck`, then the titles of the s
 | Computer science | 102 | 99 | 20 |
 | Economics | 73 | 73 | 3 |
 | Education | 164 | 164 | 4 |
-| Mathematics | 110 | 107 | 5 |
-| Physics | 108 | 103 | 14 |
+| Mathematics | 110 | 104 | 8 |
+| Physics | 108 | 102 | 15 |
 | Psychology | 89 | 87 | 16 |
-| **Total** | 922 | **907** | **109 of 662** |
+| **Total** | 922 | **903** | **113 of 662** |
 
 - A dropped article's place went to the next most cited article of the same journal, from the list of 3 Dec 2026.
 - The dropped articles and the reason for each: `data/articles/selected/earlier-versions.csv`.
-- **Limit:** a preprint under a clearly different title that nobody linked to the article can still be missed.
+- 4 of the 113 were dropped by hand: two EMS Surveys articles (a copy on the author's website before the cutoff, and a subscription is needed until they are in an issue), one closed article (its "free" repository copy has no file) and one accepted but not yet published article.
+- **Limit:** authors' personal websites are not checked, and a preprint under a clearly different title that nobody linked to the article can still be missed.
 
 ## Files
 
