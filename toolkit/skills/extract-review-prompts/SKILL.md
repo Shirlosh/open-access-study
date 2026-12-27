@@ -142,14 +142,14 @@ Write `data/articles/<field>/<key>/prompts.draft.json`:
 ## Step 6. Check and save
 
 ```
-python toolkit/skills/extract-review-prompts/scripts/finalize_prompts.py data/articles/<field>/<key> [--prompts-dir data/prompts]
+python toolkit/skills/extract-review-prompts/scripts/finalize_prompts.py data/articles/<field>/<key>
 ```
-For a test run set `--prompts-dir` to the results folder of the current test version, e.g. `toolkit/skills/extract-review-prompts/test/v3-simple-prompts/results`.
+Only for a test run add `--prompts-dir` with the results folder of the current test version, e.g. `toolkit/skills/extract-review-prompts/test/v3-simple-prompts/results`.
 
 It finds the DOI and OA status of every cited paper and checks the rules.
 - `ERROR` lines must be fixed: edit the draft and run again, up to 3 times. If an error still cannot be fixed, tell the user.
 - `WARNING` lines: check them; fix if easy.
-- On success it saves `prompts.json` in the article folder and `<prompts-dir>/<field>/<key>.json`. In the saved file each prompt has the full `prompt` text, and `cited` is split into `ground_truth` (papers with a DOI, plus `title`, `year`, `oa_status`, `is_oa`) and `unresolved_citations` (no DOI found). Format: this skill's README.
+- On success it saves `prompts.json` in the article folder (and a copy in `--prompts-dir`, if given). In the saved file each prompt has the full `prompt` text, and `cited` is split into `ground_truth` (papers with a DOI, plus `title`, `year`, `oa_status`, `is_oa`) and `unresolved_citations` (no DOI found). Format: this skill's README.
 
 ## Step 7. Report
 

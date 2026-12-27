@@ -21,8 +21,9 @@ Master's thesis project, Bar-Ilan University.
 | `data/articles/candidates-pilot/` | Pilot of article collection on 2 journals |
 | `data/articles/candidates/` | Candidate articles: up to 10 OA articles per journal after 1 Aug 2026 (922), with `report.md` |
 | `data/articles/selected/` | Final articles: up to 100 most varied per field (662), `selected.xlsx` has them all |
-| `data/articles/<field>/` | Downloaded article PDFs (not pushed to GitHub, see `.gitignore`) |
-| `data/prompts/` | Literature-review prompts with their cited papers (to come) |
+| `data/articles/<field>/` | One folder per article; the PDFs and texts are not pushed to GitHub (see `.gitignore`) |
+| `data/articles/<field>/<key>/prompts.json` | The article's literature-review prompts with their cited papers |
+| `data/answers/` | What each AI tool answered, one file per tool and prompt; `README.md` there has the plan and the format |
 | `docs/model-cutoffs.md` | Tools we test, their models and training cutoffs; why articles start at 1 August 2026 |
 | `toolkit/skills/filter-journal/` | Removes duplicate journals and picks the right field for each |
 | `toolkit/skills/collect-articles/` | Finds OA research articles after the cutoff, drops preprints, top 10 per journal by citations |

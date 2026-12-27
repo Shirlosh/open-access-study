@@ -2,11 +2,11 @@
 the rules, and save the final file.
 
 Usage:
-  python finalize_prompts.py <article_folder> [--prompts-dir data/prompts]
+  python finalize_prompts.py <article_folder> [--prompts-dir <test results folder>]
 
 Reads <article_folder>/meta.json (from prepare_article.py) and <article_folder>/prompts.draft.json
 (written by Claude, see SKILL.md). Prints ERRORS (must fix) and WARNINGS (check). When there are no
-errors it writes <article_folder>/prompts.json and <prompts-dir>/<field>/<key>.json.
+errors it writes <article_folder>/prompts.json; with --prompts-dir (test runs) also a copy in <prompts-dir>/<field>/<key>.json.
 Exit code 0 = saved, 1 = errors to fix.
 """
 import argparse
@@ -218,7 +218,7 @@ def as_prompt(topic, text=""):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("folder")
-    ap.add_argument("--prompts-dir", default="data/prompts")
+    ap.add_argument("--prompts-dir", help="for test runs: also save a copy here")
     a = ap.parse_args()
     load_env()
     folder = Path(a.folder)
@@ -227,11 +227,13 @@ def main():
     text = " ".join((folder / "text.md").read_text(encoding="utf-8").split()) if (folder / "text.md").exists() else ""
     errors, warnings = [], []
     article = {k: meta.get(k) for k in ("doi", "key", "field", "journal", "title", "publication_date")}
-    out = Path(a.prompts_dir) / meta["field"]
+    targets = [folder / "prompts.json"]
+    if a.prompts_dir:
+        targets.append(Path(a.prompts_dir) / meta["field"] / f"{meta['key']}.json")
 
     def save(final):
-        out.mkdir(parents=True, exist_ok=True)
-        for p in (folder / "prompts.json", out / f"{meta['key']}.json"):
+        for p in targets:
+            p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(json.dumps(final, indent=1, ensure_ascii=False), encoding="utf-8")
 
     # an article that cannot give prompts (no literature review / no in-text citations) is recorded as excluded
@@ -240,7 +242,7 @@ def main():
             print("ERROR   status is 'excluded' but 'exclude_reason' is empty")
             sys.exit(1)
         save({"article": article, "status": "excluded", "exclude_reason": draft["exclude_reason"], "prompts": []})
-        print(f"EXCLUDED  {meta['doi']}: {draft['exclude_reason']} -> {out / (meta['key'] + '.json')}")
+        print(f"EXCLUDED  {meta['doi']}: {draft['exclude_reason']} -> {', '.join(map(str, targets))}")
         return
 
     ps = draft.get("prompts", [])
@@ -358,7 +360,7 @@ def main():
     save(final)
     gt = [c for p in final["prompts"] for c in p["ground_truth"]]
     print(f"SAVED  {len(final['prompts'])} prompts, {len(gt)} cited papers "
-          f"({sum(1 for c in gt if c.get('is_oa'))} OA) -> {out / (meta['key'] + '.json')}")
+          f"({sum(1 for c in gt if c.get('is_oa'))} OA) -> {', '.join(map(str, targets))}")
 
 
 if __name__ == "__main__":

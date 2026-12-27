@@ -32,7 +32,7 @@ The first version wrote 5 long research questions per article (`test/v1-question
 | 3. Topics | Claude | Lists the topics in order, one simple idea each (split even when ideas share citations), drops gap/aim/contribution and topics without citations; keeps at most 10. |
 | 4. Write | Claude | Writes each topic as a short plain phrase and marks it descriptive or theoretical. |
 | 5. Citations | Claude | Lists the cited papers of each topic, copying their reference-list entries. |
-| 6. Check and save | script `finalize_prompts.py` | Finds each cited paper's DOI and OA status, checks the rules, saves `data/prompts/<field>/<key>.json`. |
+| 6. Check and save | script `finalize_prompts.py` | Finds each cited paper's DOI and OA status, checks the rules, saves `prompts.json` in the article folder. |
 
 ### Rules (checked by the script)
 
@@ -51,7 +51,7 @@ Papers cited without a DOI (books, reports) are kept in the file but left out of
 
 ## Output: one file per article
 
-`data/prompts/<field>/<key>.json`
+`data/articles/<field>/<key>/prompts.json`
 
 ```json
 {
